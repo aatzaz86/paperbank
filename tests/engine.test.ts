@@ -5,13 +5,13 @@ import type { LongSection } from "../src/lib/types";
 import { generateBoardPaper, generateChapterTest, swapSlot, slotOrder, optionOrder, rng } from "../src/lib/generator";
 
 let checks = 0;
-for (const [subject, prefix] of [["physics", "P9"], ["chemistry", "C9"], ["biology", "B9"]] as const) {
+for (const [subject, prefix] of [["physics", "P9"], ["chemistry", "C9"], ["biology", "B9"], ["mathematics", "M9"]] as const) {
 const bank = getBank(`punjab-9-${subject}`)!;
 const pattern = getPattern(subject, 9)!;
 
 for (let seed = 1; seed <= 500; seed++) {
   const p = generateBoardPaper(pattern, bank, seed);
-  assert.equal(p.totalMarks, 60);
+  assert.equal(p.totalMarks, pattern.total);
   const picks = p.sections.flatMap((s) => s.slots.map((x) => x.pick)).filter(Boolean);
   assert.equal(new Set(picks).size, picks.length, "no question repeats");
   // MCQ and short slots follow the pattern's chapter counts

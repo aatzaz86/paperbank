@@ -6,6 +6,8 @@ import topicsC9 from "@/data/topics-punjab-9-chemistry.json";
 import oldC9 from "@/data/oldpapers-punjab-9-chemistry.json";
 import topicsB9 from "@/data/topics-punjab-9-biology.json";
 import oldB9 from "@/data/oldpapers-punjab-9-biology.json";
+import topicsM9 from "@/data/topics-punjab-9-mathematics.json";
+import oldM9 from "@/data/oldpapers-punjab-9-mathematics.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -26,6 +28,10 @@ const SOURCES: Record<string, Sources> = {
   "punjab-9-biology": {
     topics: (topicsB9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldB9 as unknown as { papers: OldPaper[] }).papers,
+  },
+  "punjab-9-mathematics": {
+    topics: (topicsM9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldM9 as unknown as { papers: OldPaper[] }).papers,
   },
 };
 

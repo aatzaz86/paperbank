@@ -183,8 +183,12 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
     if (first) total += g.attempt * first.marksEach;
   }
   // long sections carry their group's attempt rule in "instruction"; store attempt counts for display
-  for (const [name, g] of Object.entries(pattern.choice_groups ?? {}))
-    sections.filter((s) => s.instruction === name).forEach((s) => (s.instruction = `Attempt any ${g.attempt} of ${g.of.length}`));
+  // with more than one group (maths: any 2 of Q5-Q7 and any 1 of Q8-Q9) each rule names its questions
+  const groups = Object.entries(pattern.choice_groups ?? {});
+  for (const [name, g] of groups) {
+    const range = groups.length > 1 ? ` of questions ${g.of[0].replace("Q", "")}–${g.of[g.of.length - 1].replace("Q", "")}` : ` of ${g.of.length}`;
+    sections.filter((s) => s.instruction === name).forEach((s) => (s.instruction = `Attempt any ${g.attempt}${range}`));
+  }
 
   warnings.push(...missingWarnings(sections));
   return {
@@ -324,7 +328,15 @@ export function slotOrder(section: PaperSection, set: number, seed: number): Slo
 /** Order in which long questions are printed for a set (they swap places with each other). */
 export function longOrder(sections: PaperSection[], set: number, seed: number): PaperSection[] {
   if (set === 0) return sections;
-  return shuffle(sections, rng(seed + set * 104729));
+  // shuffle only inside each choice group (same instruction), so "any 1 of questions 8–9" stays true
+  const r = rng(seed + set * 104729);
+  const out: PaperSection[] = [];
+  for (const ins of [...new Set(sections.map((s) => s.instruction))]) {
+    const group = sections.filter((s) => s.instruction === ins);
+    // "question 9 is compulsory" names a question number, so that group keeps its order
+    out.push(...(/compulsory/i.test(ins) ? group : shuffle(group, r)));
+  }
+  return out;
 }
 
 /** Option order of an MCQ for a set. Set A keeps a, b, c, d. */

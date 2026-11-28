@@ -177,7 +177,7 @@ export function App() {
             </button>
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>
               <span className="cname">Board paper 2027</span>
-              <span className="cmeta">A full 60-mark paper in the exact 2027 Punjab pattern, ready in one tap.</span>
+              <span className="cmeta">A full {pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.</span>
             </button>
             <button type="button" className="card" onClick={() => go("oldpapers")}>
               <span className="cname">Old papers</span>
@@ -298,7 +298,7 @@ export function App() {
       <>
         {header}
         <PaperScreen
-          title="Board paper 2027" subtitle="Punjab Board · exact 2027 pattern · 60 marks"
+          title="Board paper 2027" subtitle={`Punjab Board · exact 2027 pattern · ${pattern?.total ?? 60} marks`}
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("home")} backLabel={book.label}
           onNew={() => setSeed(newSeed())}

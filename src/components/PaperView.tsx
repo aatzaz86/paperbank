@@ -46,7 +46,9 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const longs = longOrder(paper.sections.filter((s) => s.type === "long"), set, paper.seed);
   const objMarks = objective.reduce((n, s) => n + s.attempt * s.marksEach, 0);
   const subjMarks = paper.totalMarks - objMarks;
-  const longAttemptNote = longs[0]?.instruction ?? "";
+  const longAttemptNote = [...new Set(longs.map((s) => s.instruction).filter(Boolean))]
+    .map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t))
+    .join("; ");
   const longStartNo = objective.length + shorts.length + 1;
   const sname = SET_NAMES[set];
 
@@ -127,7 +129,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         const q = get(sl.pick);
         return (
           <div className="lpart" key={sl.key}>
-            <span>({sl.part})</span>
+            <span>{s.slots.length > 1 ? `(${sl.part})` : ""}</span>
             <span>{q ? <>{q.q} {tag(q)}</> : <Missing slot={sl} />}</span>
             <span className="mk">({sl.marks})</span>
             <SwapButton slot={sl} onSwap={onSwap} />

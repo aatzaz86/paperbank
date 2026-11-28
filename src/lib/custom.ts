@@ -144,20 +144,20 @@ export function oldPaperToPaper(op: OldPaper, cls: number, subject: string): Pap
       slots: items.map((i) => ({ key: i.id, type: "short", ch: i.ch ?? 0, marks: shortMarks, pick: i.id })),
     });
   }
-  for (const qn of ["5", "6", "7"]) {
-    const parts = op.items.filter((i) => i.type === "long" && i.no.startsWith(qn));
+  for (const qn of ["5", "6", "7", "8", "9"]) {
+    const parts = op.items.filter((i) => i.type === "long" && i.no.replace(/[ab]$/, "") === qn);
     if (!parts.length) continue;
     sections.push({
-      id: `Q${qn}`, part: "subjective", type: "long", title: "", instruction: "Attempt any 2 of 3",
+      id: `Q${qn}`, part: "subjective", type: "long", title: "", instruction: op.longNote ?? "Attempt any 2 of 3",
       given: 1, attempt: 1, marksEach: parts.reduce((n, p) => n + (p.marks ?? 0), 0),
-      slots: parts.map((p) => ({ key: p.id, type: "long", ch: p.ch ?? 0, part: p.no.endsWith("a") ? "a" : "b", marks: p.marks ?? 0, pick: p.id })),
+      slots: parts.map((p) => ({ key: p.id, type: "long", ch: p.ch ?? 0, part: p.no.endsWith("b") ? "b" : "a", marks: p.marks ?? 0, pick: p.id })),
     });
   }
   const short = sections.filter((s) => s.type === "short").reduce((n, s) => n + s.attempt * s.marksEach, 0);
   const long9 = sections.filter((s) => s.type === "long")[0]?.marksEach ?? 9;
   return {
     seed: 1, mode: "board", subject, cls, chapters: [], sections,
-    totalMarks: mcq.length + short + 2 * long9,
+    totalMarks: mcq.length + short + (op.longAttempt ?? 2) * long9,
     time: { objective_min: 15, subjective_min: 105 }, warnings: [],
   };
 }
@@ -176,7 +176,13 @@ export function remixOldPaper(cat: Catalog, op: OldPaper, seed: number, cls: num
   const chapters = [...new Set(op.items.filter((i) => i.st === "cur" && i.ch).map((i) => i.ch as number))];
   const pools = { mcq: poolFor(cat, live, "mcq"), short: poolFor(cat, live, "short"), long: poolFor(cat, live, "long") };
   const missing: string[] = [];
-  const sections = base.sections.map((s) => ({
+  // a long question printed as one whole question (e.g. a maths theorem) becomes parts (a) and (b) of half the marks each
+  const split = base.sections.map((s) =>
+    s.type === "long" && s.slots.length === 1
+      ? { ...s, slots: (["a", "b"] as const).map((part) => ({ ...s.slots[0], key: `${s.slots[0].key}${part}`, part, marks: s.marksEach / 2, pick: part === "a" ? s.slots[0].pick : null })) }
+      : s,
+  );
+  const sections = split.map((s) => ({
     ...s,
     slots: s.slots.map((sl) => {
       const old = sl.pick ? cat.byId.get(sl.pick) : undefined;

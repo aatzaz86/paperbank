@@ -204,6 +204,8 @@ export interface OldPaper {
   items: OldPaperItem[];
   shortAttempt?: number; // short questions to attempt per group (default 5)
   shortMarks?: number; // marks per short question (default 2)
+  longAttempt?: number; // long questions to attempt (default 2)
+  longNote?: string; // instruction printed with the long questions (default "Attempt any 2 of 3")
 }
 
 export interface Topic {

@@ -5,7 +5,12 @@ For each subject:
 - src/data/banks/punjab-9-<subject>.json      (textbook-based questions)
 - src/data/oldpapers-punjab-9-<subject>.json  (board papers 2022-2025 with repeat counts)
 MCQ options are shuffled with a fixed seed so correct answers are spread over a-d."""
-import json, os, random, collections, sys
+import json, os, random, collections, sys, re
+
+ROMAN = {"a": "i", "b": "ii", "c": "iii", "d": "iv"}
+def roman_parts(t):
+    """(a) (b) inside one long part would clash with the paper's own parts (a)/(b): write them (i) (ii) instead."""
+    return re.sub(r"\(([a-d])\)", lambda m: f"({ROMAN[m.group(1)]})", t)
 
 SUBJECTS = {
     "physics": dict(prefix="P9", textbook="PCTB 2026-27, English medium",
@@ -22,6 +27,15 @@ SUBJECTS = {
                     drafts=["scripts/drafts/biology9_ch1_5.py", "scripts/drafts/biology9_ch6_10.py"],
                     long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                     oldpapers="scripts/drafts/oldpapers_b9.py", short_rule={}),
+    "mathematics": dict(prefix="M9", textbook="PCTB new curriculum, 2025-26 English medium",
+                        drafts=["scripts/drafts/math9_ch1_6.py", "scripts/drafts/math9_ch7_13.py"],
+                        long_marks={"a": 4, "b": 4}, long_kind={"a": "numerical", "b": "numerical"},
+                        oldpapers="scripts/drafts/oldpapers_m9.py",
+                        # old maths papers: any 6 of 9 short questions (2 marks); 3 long questions with Q9 compulsory,
+                        # but 2022 (smart syllabus) asked for any 2
+                        roman_subparts=True, short_default=(6, 2), long_attempt=3, long_rule={2022: 2},
+                        long_note="Attempt any 3 questions; question 9 is compulsory.",
+                        long_note_rule={2022: "Attempt any 2 questions."}, short_rule={}),
 }
 
 def load(path):
@@ -52,6 +66,8 @@ def export(subject, cfg):
         for part, key in (("a", "LONG_A"), ("b", "LONG_B")):
             for q in d[key]:
                 kind = q.get("kind", cfg["long_kind"][part])
+                if cfg.get("roman_subparts"):
+                    q = dict(q, q=roman_parts(q["q"]), ans=roman_parts(q["ans"]))
                 bank["long"].append({"id": nid(q["ch"], "L" + part.upper()), "ch": q["ch"], "sec": q["sec"], "page": q["page"],
                                      "diff": q["diff"], "part": part, "marks": cfg["long_marks"][part], "kind": kind, "q": q["q"],
                                      "ans": q["ans"], "status": "draft"})
@@ -68,7 +84,9 @@ def export(subject, cfg):
         items = []
         for it in p["items"]:
             pids = sorted(seen[(it["type"], it["key"])], reverse=True)
-            row = {"id": f"OP-{p['id']}-{it['no']}", "type": it["type"], "no": it["no"], "q": it["q"], "ch": it["ch"], "sec": it["sec"],
+            # a long question printed whole (maths Q9) would share its number with an MCQ, so it gets "L"
+            whole = it["type"] == "long" and it["no"].isdigit()
+            row = {"id": f"OP-{p['id']}-{it['no']}{'L' if whole else ''}", "type": it["type"], "no": it["no"], "q": it["q"], "ch": it["ch"], "sec": it["sec"],
                    "st": it["st"], "key": it["key"], "asked": len(pids), "papers": pids}
             if it["type"] == "mcq":
                 row["o"] = it["o"]
@@ -76,8 +94,12 @@ def export(subject, cfg):
             if it["type"] == "long": row.update(marks=it["marks"], part=it["no"][-1])
             items.append(row)
         paper = {"id": p["id"], "year": p["year"], "group": p["group"], "board": p["board"], "note": p.get("note", ""), "items": items}
-        if p["year"] in cfg["short_rule"]:
-            paper["shortAttempt"], paper["shortMarks"] = cfg["short_rule"][p["year"]]
+        rule = cfg["short_rule"].get(p["year"], cfg.get("short_default"))
+        if rule:
+            paper["shortAttempt"], paper["shortMarks"] = rule
+        if "long_attempt" in cfg:
+            paper["longAttempt"] = cfg["long_rule"].get(p["year"], cfg["long_attempt"])
+            paper["longNote"] = cfg["long_note_rule"].get(p["year"], cfg["long_note"])
         papers.append(paper)
     out = {"subject": subject, "class": 9, "board": "punjab",
            "about": "Annual board papers 2022-2025 (old textbook), typed from scans. st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",

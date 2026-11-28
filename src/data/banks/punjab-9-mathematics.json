@@ -1,0 +1,4142 @@
+{
+ "board": "punjab",
+ "class": 9,
+ "subject": "mathematics",
+ "textbook": "PCTB new curriculum, 2025-26 English medium",
+ "mcq": [
+  {
+   "id": "M9-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "Which of the following is an irrational number?",
+   "o": [
+    "√16",
+    "√7",
+    "0.25",
+    "3/4"
+   ],
+   "a": 1,
+   "why": "√7 cannot be written as p/q.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "easy",
+   "q": "The decimal 0.333… is equal to:",
+   "o": [
+    "3",
+    "3/10",
+    "33/100",
+    "1/3"
+   ],
+   "a": 3,
+   "why": "Recurring decimal 0.333… = 1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "A terminating decimal represents a:",
+   "o": [
+    "surd",
+    "rational number",
+    "irrational number",
+    "imaginary number"
+   ],
+   "a": 1,
+   "why": "Terminating decimals are rational.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 5,
+   "diff": "medium",
+   "q": "π is a/an:",
+   "o": [
+    "natural number",
+    "integer",
+    "irrational number",
+    "rational number"
+   ],
+   "a": 2,
+   "why": "Its decimal is non-terminating and non-recurring.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M05",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 6,
+   "diff": "easy",
+   "q": "For real numbers a and b, a + b = b + a is the:",
+   "o": [
+    "identity property",
+    "commutative property of addition",
+    "distributive property",
+    "associative property"
+   ],
+   "a": 1,
+   "why": "Order does not matter.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M06",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 7,
+   "diff": "easy",
+   "q": "The additive inverse of −5 is:",
+   "o": [
+    "5",
+    "1/5",
+    "0",
+    "−5"
+   ],
+   "a": 0,
+   "why": "−5 + 5 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M07",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 7,
+   "diff": "easy",
+   "q": "The multiplicative inverse of 2/3 is:",
+   "o": [
+    "3/2",
+    "−2/3",
+    "1",
+    "2/3"
+   ],
+   "a": 0,
+   "why": "(2/3)(3/2) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M08",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 7,
+   "diff": "medium",
+   "q": "a(b + c) = ab + ac is the:",
+   "o": [
+    "distributive property",
+    "associative property",
+    "closure property",
+    "commutative property"
+   ],
+   "a": 0,
+   "why": "Multiplication distributes over addition.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M09",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 11,
+   "diff": "easy",
+   "q": "The value of 8^(2/3) is:",
+   "o": [
+    "4",
+    "2",
+    "16",
+    "64"
+   ],
+   "a": 0,
+   "why": "8^(1/3) = 2, 2² = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M10",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 11,
+   "diff": "medium",
+   "q": "In the surd ∛5, the index is:",
+   "o": [
+    "1/3",
+    "15",
+    "5",
+    "3"
+   ],
+   "a": 3,
+   "why": "∛ means index 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 12,
+   "diff": "medium",
+   "q": "√12 in simplest form is:",
+   "o": [
+    "4√3",
+    "6√2",
+    "2√3",
+    "3√2"
+   ],
+   "a": 2,
+   "why": "√(4·3) = 2√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M12",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 13,
+   "diff": "medium",
+   "q": "The rationalizing factor of 1/√5 is:",
+   "o": [
+    "√5",
+    "1/5",
+    "−√5",
+    "5"
+   ],
+   "a": 0,
+   "why": "Multiply by √5/√5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-M13",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 13,
+   "diff": "medium",
+   "q": "The conjugate of 3 + √2 is:",
+   "o": [
+    "3 − √2",
+    "√2 − 3",
+    "−3 + √2",
+    "3√2"
+   ],
+   "a": 0,
+   "why": "Change the sign of the surd term.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "The scientific notation of 45000 is:",
+   "o": [
+    "4.5 × 10⁴",
+    "4.5 × 10³",
+    "0.45 × 10⁵",
+    "45 × 10³"
+   ],
+   "a": 0,
+   "why": "Move the decimal 4 places left.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "The scientific notation of 0.00032 is:",
+   "o": [
+    "3.2 × 10⁻⁴",
+    "3.2 × 10⁻³",
+    "32 × 10⁻⁵",
+    "3.2 × 10⁴"
+   ],
+   "a": 0,
+   "why": "Move the decimal 4 places right.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "q": "6.1 × 10⁻² in ordinary notation is:",
+   "o": [
+    "610",
+    "0.061",
+    "0.61",
+    "0.0061"
+   ],
+   "a": 1,
+   "why": "Move the decimal two places left.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "If aˣ = y, then x is called the ______ of y to the base a.",
+   "o": [
+    "logarithm",
+    "antilogarithm",
+    "characteristic",
+    "power"
+   ],
+   "a": 0,
+   "why": "x = logₐ y.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "log₂ 8 is equal to:",
+   "o": [
+    "3",
+    "4",
+    "8",
+    "2"
+   ],
+   "a": 0,
+   "why": "2³ = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "logₐ 1 is equal to:",
+   "o": [
+    "undefined",
+    "1",
+    "a",
+    "0"
+   ],
+   "a": 3,
+   "why": "a⁰ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "logₐ a is equal to:",
+   "o": [
+    "1",
+    "10",
+    "a",
+    "0"
+   ],
+   "a": 0,
+   "why": "a¹ = a.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "easy",
+   "q": "Logarithms to the base 10 are called:",
+   "o": [
+    "antilogarithms",
+    "common logarithms",
+    "natural logarithms",
+    "characteristics"
+   ],
+   "a": 1,
+   "why": "Common (Briggs) logarithms.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "q": "The characteristic of log 4570 is:",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "−3"
+   ],
+   "a": 1,
+   "why": "4570 = 4.57 × 10³.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M10",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 26,
+   "diff": "medium",
+   "q": "The characteristic of log 0.0352 is:",
+   "o": [
+    "−2",
+    "2",
+    "−1",
+    "−3"
+   ],
+   "a": 0,
+   "why": "0.0352 = 3.52 × 10⁻², written as bar 2 (2̄).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M11",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "q": "The decimal part of the logarithm of a number is called the:",
+   "o": [
+    "index",
+    "antilog",
+    "characteristic",
+    "mantissa"
+   ],
+   "a": 3,
+   "why": "Mantissa (from log tables).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-M12",
+   "ch": 2,
+   "sec": "2.3.4",
+   "page": 29,
+   "diff": "medium",
+   "q": "Logarithms to the base e are called:",
+   "o": [
+    "common logarithms",
+    "Briggs logarithms",
+    "decimal logarithms",
+    "natural logarithms"
+   ],
+   "a": 3,
+   "why": "ln x = logₑ x, e ≈ 2.718.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M01",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 39,
+   "diff": "easy",
+   "q": "A set with no element is called the:",
+   "o": [
+    "universal set",
+    "singleton set",
+    "empty set",
+    "finite set"
+   ],
+   "a": 2,
+   "why": "Written ∅ or { }.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M02",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 40,
+   "diff": "easy",
+   "q": "A set with only one element is called a:",
+   "o": [
+    "subset",
+    "null set",
+    "singleton set",
+    "power set"
+   ],
+   "a": 2,
+   "why": "e.g. {0}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M03",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 40,
+   "diff": "medium",
+   "q": "The number of subsets of a set with 3 elements is:",
+   "o": [
+    "3",
+    "8",
+    "6",
+    "9"
+   ],
+   "a": 1,
+   "why": "2³ = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M04",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 40,
+   "diff": "medium",
+   "q": "If A ⊆ B and B ⊆ A, then:",
+   "o": [
+    "A ∩ B = ∅",
+    "B is empty",
+    "A ⊂ B",
+    "A = B"
+   ],
+   "a": 3,
+   "why": "Equal sets.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 42,
+   "diff": "easy",
+   "q": "A ∪ B contains elements that are in:",
+   "o": [
+    "A but not B",
+    "both A and B",
+    "A or B or both",
+    "neither A nor B"
+   ],
+   "a": 2,
+   "why": "Union.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 42,
+   "diff": "easy",
+   "q": "If A = {1, 2, 3} and B = {2, 3, 4}, then A ∩ B is:",
+   "o": [
+    "∅",
+    "{1, 2, 3, 4}",
+    "{2, 3}",
+    "{1, 4}"
+   ],
+   "a": 2,
+   "why": "Common elements.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "q": "If A = {1, 2, 3} and B = {2, 3, 4}, then A − B is:",
+   "o": [
+    "{1, 4}",
+    "{2, 3}",
+    "{4}",
+    "{1}"
+   ],
+   "a": 3,
+   "why": "In A but not in B.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "q": "If U = {1, 2, …, 6} and A = {2, 4, 6}, then A′ is:",
+   "o": [
+    "{1, 2, 3}",
+    "{2, 4, 6}",
+    "{1, 3, 5}",
+    "∅"
+   ],
+   "a": 2,
+   "why": "Complement.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 44,
+   "diff": "medium",
+   "q": "Two sets are disjoint if:",
+   "o": [
+    "A ∩ B = ∅",
+    "A ∪ B = ∅",
+    "A = B",
+    "A ⊆ B"
+   ],
+   "a": 0,
+   "why": "No common element.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 45,
+   "diff": "medium",
+   "q": "According to De Morgan's law, (A ∪ B)′ equals:",
+   "o": [
+    "A′ ∩ B′",
+    "A ∩ B",
+    "A − B",
+    "A′ ∪ B′"
+   ],
+   "a": 0,
+   "why": "Complement of union = intersection of complements.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-M11",
+   "ch": 3,
+   "sec": "3.2.3",
+   "page": 49,
+   "diff": "hard",
+   "q": "In a class of 40, 25 like tea, 20 like coffee and 10 like both. The number who like neither is:",
+   "o": [
+    "10",
+    "15",
+    "5",
+    "0"
+   ],
+   "a": 2,
+   "why": "n(T ∪ C) = 25 + 20 − 10 = 35; 40 − 35 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 65,
+   "diff": "easy",
+   "q": "The factors of x² − 9 are:",
+   "o": [
+    "(x + 9)(x − 1)",
+    "(x − 3)(x + 3)",
+    "(x − 9)(x + 1)",
+    "(x − 3)²"
+   ],
+   "a": 1,
+   "why": "Difference of squares.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 66,
+   "diff": "easy",
+   "q": "The common factor of 6x²y and 9xy² is:",
+   "o": [
+    "3xy",
+    "9xy",
+    "3x²y²",
+    "6xy"
+   ],
+   "a": 0,
+   "why": "HCF of coefficients 3, lowest powers x, y.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 67,
+   "diff": "medium",
+   "q": "x² + 5x + 6 = ",
+   "o": [
+    "(x + 5)(x + 1)",
+    "(x + 1)(x + 6)",
+    "(x − 2)(x − 3)",
+    "(x + 2)(x + 3)"
+   ],
+   "a": 3,
+   "why": "2 + 3 = 5, 2 × 3 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 68,
+   "diff": "medium",
+   "q": "a² + 2ab + b² is equal to:",
+   "o": [
+    "(a − b)²",
+    "(a + b)²",
+    "(a + b)(a − b)",
+    "a² − b²"
+   ],
+   "a": 1,
+   "why": "Perfect square.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 69,
+   "diff": "medium",
+   "q": "x³ − 8 = ",
+   "o": [
+    "(x − 2)(x² + 2x + 4)",
+    "(x − 2)³",
+    "(x − 2)(x² − 2x + 4)",
+    "(x + 2)(x² − 2x + 4)"
+   ],
+   "a": 0,
+   "why": "a³ − b³ = (a − b)(a² + ab + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 69,
+   "diff": "medium",
+   "q": "2x² + 7x + 3 = ",
+   "o": [
+    "(x + 7)(2x − 3)",
+    "(2x + 3)(x + 1)",
+    "(2x − 1)(x − 3)",
+    "(2x + 1)(x + 3)"
+   ],
+   "a": 3,
+   "why": "Split 7x as 6x + x.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M07",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "a³ + b³ = ",
+   "o": [
+    "(a + b)³",
+    "(a + b)(a² − ab + b²)",
+    "(a + b)(a² + b²)",
+    "(a − b)(a² + ab + b²)"
+   ],
+   "a": 1,
+   "why": "Sum of cubes.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 74,
+   "diff": "medium",
+   "q": "The HCF of x² − 4 and x² + 4x + 4 is:",
+   "o": [
+    "x − 2",
+    "x + 2",
+    "1",
+    "(x + 2)²"
+   ],
+   "a": 1,
+   "why": "(x − 2)(x + 2) and (x + 2)².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 75,
+   "diff": "medium",
+   "q": "The LCM of 4a²b and 6ab² is:",
+   "o": [
+    "12ab",
+    "24a³b³",
+    "2ab",
+    "12a²b²"
+   ],
+   "a": 3,
+   "why": "LCM of 4, 6 is 12; highest powers a², b².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-M10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 76,
+   "diff": "medium",
+   "q": "For two expressions p and q, HCF × LCM equals:",
+   "o": [
+    "p ÷ q",
+    "p − q",
+    "p × q",
+    "p + q"
+   ],
+   "a": 2,
+   "why": "Product of the expressions.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "The solution of 3x − 5 = 10 is:",
+   "o": [
+    "x = 5",
+    "x = 3",
+    "x = 15",
+    "x = 5/3"
+   ],
+   "a": 0,
+   "why": "3x = 15.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "The solution of (x/2) + 3 = 7 is:",
+   "o": [
+    "x = 8",
+    "x = 4",
+    "x = 2",
+    "x = 20"
+   ],
+   "a": 0,
+   "why": "x/2 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "The solution of 2(x − 1) = x + 4 is:",
+   "o": [
+    "x = 3",
+    "x = 6",
+    "x = 2",
+    "x = 5"
+   ],
+   "a": 1,
+   "why": "2x − 2 = x + 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 85,
+   "diff": "easy",
+   "q": "The solution of x + 3 > 5 is:",
+   "o": [
+    "x > 2",
+    "x ≥ 2",
+    "x > 8",
+    "x < 2"
+   ],
+   "a": 0,
+   "why": "Subtract 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 86,
+   "diff": "medium",
+   "q": "The solution of −2x ≤ 6 is:",
+   "o": [
+    "x ≤ 3",
+    "x ≤ −3",
+    "x ≥ 3",
+    "x ≥ −3"
+   ],
+   "a": 3,
+   "why": "Dividing by a negative reverses the sign.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 87,
+   "diff": "medium",
+   "q": "The graph of x > 2 on a number line uses:",
+   "o": [
+    "a solid dot at 2 with arrow left",
+    "a solid dot at 2 with arrow right",
+    "an open circle at 2 with arrow right",
+    "an open circle at 2 with arrow left"
+   ],
+   "a": 2,
+   "why": "2 is not included.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 88,
+   "diff": "medium",
+   "q": "Which point satisfies x + y < 4?",
+   "o": [
+    "(3, 2)",
+    "(2, 3)",
+    "(4, 0)",
+    "(1, 1)"
+   ],
+   "a": 3,
+   "why": "1 + 1 = 2 < 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 89,
+   "diff": "medium",
+   "q": "The boundary line of 2x + y ≥ 6 is drawn as a:",
+   "o": [
+    "solid line",
+    "point",
+    "curve",
+    "dotted line"
+   ],
+   "a": 0,
+   "why": "≥ includes the line.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 97,
+   "diff": "easy",
+   "q": "1° is equal to:",
+   "o": [
+    "100 minutes",
+    "60 seconds",
+    "60 minutes",
+    "3600 minutes"
+   ],
+   "a": 2,
+   "why": "1° = 60′.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 99,
+   "diff": "medium",
+   "q": "25.5° in degrees and minutes is:",
+   "o": [
+    "25° 50′",
+    "25° 30′",
+    "25° 15′",
+    "25° 5′"
+   ],
+   "a": 1,
+   "why": "0.5° = 30′.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 100,
+   "diff": "easy",
+   "q": "π radians is equal to:",
+   "o": [
+    "360°",
+    "90°",
+    "180°",
+    "57.3°"
+   ],
+   "a": 2,
+   "why": "π rad = 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 100,
+   "diff": "medium",
+   "q": "60° in radians is:",
+   "o": [
+    "π/2",
+    "π/6",
+    "π/4",
+    "π/3"
+   ],
+   "a": 3,
+   "why": "60 × π/180.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 101,
+   "diff": "medium",
+   "q": "The length of the arc of a circle of radius r subtending θ radians at the centre is:",
+   "o": [
+    "½r²θ",
+    "rθ",
+    "2πr",
+    "r/θ"
+   ],
+   "a": 1,
+   "why": "l = rθ.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M06",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 102,
+   "diff": "medium",
+   "q": "The area of a sector of radius r and angle θ radians is:",
+   "o": [
+    "πr²",
+    "rθ",
+    "r²θ",
+    "½r²θ"
+   ],
+   "a": 3,
+   "why": "Area = ½r²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 104,
+   "diff": "easy",
+   "q": "In a right triangle, sin θ = ",
+   "o": [
+    "perpendicular/hypotenuse",
+    "base/hypotenuse",
+    "hypotenuse/base",
+    "perpendicular/base"
+   ],
+   "a": 0,
+   "why": "Opposite over hypotenuse.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 106,
+   "diff": "medium",
+   "q": "sin(90° − θ) is equal to:",
+   "o": [
+    "sec θ",
+    "cos θ",
+    "sin θ",
+    "tan θ"
+   ],
+   "a": 1,
+   "why": "Complementary angles.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M09",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 107,
+   "diff": "easy",
+   "q": "sin²θ + cos²θ = ",
+   "o": [
+    "2",
+    "1",
+    "tan θ",
+    "0"
+   ],
+   "a": 1,
+   "why": "Fundamental identity.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 108,
+   "diff": "medium",
+   "q": "1 + tan²θ = ",
+   "o": [
+    "cot²θ",
+    "cos²θ",
+    "cosec²θ",
+    "sec²θ"
+   ],
+   "a": 3,
+   "why": "Divide sin²θ + cos²θ = 1 by cos²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M11",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 111,
+   "diff": "easy",
+   "q": "sin 30° = ",
+   "o": [
+    "1",
+    "1/2",
+    "√3/2",
+    "1/√2"
+   ],
+   "a": 1,
+   "why": "Special angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M12",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 111,
+   "diff": "easy",
+   "q": "tan 45° = ",
+   "o": [
+    "√3",
+    "0",
+    "1/√3",
+    "1"
+   ],
+   "a": 3,
+   "why": "Opposite = adjacent.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M13",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 112,
+   "diff": "medium",
+   "q": "cos 60° + sin 30° = ",
+   "o": [
+    "1",
+    "√3",
+    "0",
+    "1/2"
+   ],
+   "a": 0,
+   "why": "1/2 + 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-M14",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 113,
+   "diff": "medium",
+   "q": "In a right triangle with hypotenuse 10 cm and one angle 30°, the side opposite 30° is:",
+   "o": [
+    "5√3 cm",
+    "5 cm",
+    "20 cm",
+    "10√3 cm"
+   ],
+   "a": 1,
+   "why": "10 sin 30° = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 124,
+   "diff": "easy",
+   "q": "The distance between (0, 0) and (3, 4) is:",
+   "o": [
+    "5",
+    "7",
+    "1",
+    "25"
+   ],
+   "a": 0,
+   "why": "√(9 + 16) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 125,
+   "diff": "medium",
+   "q": "The distance between (1, 2) and (4, 6) is:",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "a": 2,
+   "why": "√(3² + 4²) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "The midpoint of (2, 4) and (6, 8) is:",
+   "o": [
+    "(4, 6)",
+    "(2, 2)",
+    "(3, 4)",
+    "(8, 12)"
+   ],
+   "a": 0,
+   "why": "((2 + 6)/2, (4 + 8)/2).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "medium",
+   "q": "Points that lie on the same straight line are called:",
+   "o": [
+    "coplanar",
+    "concurrent",
+    "congruent",
+    "collinear"
+   ],
+   "a": 3,
+   "why": "Collinear points.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 129,
+   "diff": "easy",
+   "q": "The slope of the line through (1, 2) and (3, 6) is:",
+   "o": [
+    "−2",
+    "4",
+    "2",
+    "1/2"
+   ],
+   "a": 2,
+   "why": "(6 − 2)/(3 − 1) = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 130,
+   "diff": "medium",
+   "q": "The slope of a horizontal line is:",
+   "o": [
+    "undefined",
+    "1",
+    "0",
+    "−1"
+   ],
+   "a": 2,
+   "why": "No rise.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 130,
+   "diff": "medium",
+   "q": "The slope of a vertical line is:",
+   "o": [
+    "0",
+    "undefined",
+    "−1",
+    "1"
+   ],
+   "a": 1,
+   "why": "Run is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "medium",
+   "q": "Two non-vertical lines with slopes m₁ and m₂ are perpendicular if:",
+   "o": [
+    "m₁m₂ = −1",
+    "m₁ + m₂ = 0",
+    "m₁m₂ = 1",
+    "m₁ = m₂"
+   ],
+   "a": 0,
+   "why": "Product of slopes is −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M09",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "medium",
+   "q": "The slope and y-intercept of y = 3x − 5 are:",
+   "o": [
+    "−3, 5",
+    "3, −5",
+    "−5, 3",
+    "3, 5"
+   ],
+   "a": 1,
+   "why": "y = mx + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M10",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 135,
+   "diff": "medium",
+   "q": "The equation of the line with x-intercept 2 and y-intercept 3 is:",
+   "o": [
+    "x/2 + y/3 = 1",
+    "x/3 + y/2 = 1",
+    "2x + 3y = 1",
+    "3x + 2y = 1"
+   ],
+   "a": 0,
+   "why": "Two-intercept form x/a + y/b = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-M11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "q": "Lines y = 2x + 1 and y = 2x − 4 are:",
+   "o": [
+    "the same line",
+    "parallel",
+    "intersecting at (0, 1)",
+    "perpendicular"
+   ],
+   "a": 1,
+   "why": "Equal slopes.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 161,
+   "diff": "easy",
+   "q": "Two figures having the same shape but not necessarily the same size are called:",
+   "o": [
+    "symmetric",
+    "equal",
+    "similar",
+    "congruent"
+   ],
+   "a": 2,
+   "why": "Similar figures.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 162,
+   "diff": "medium",
+   "q": "In similar triangles, corresponding angles are:",
+   "o": [
+    "equal",
+    "proportional",
+    "complementary",
+    "supplementary"
+   ],
+   "a": 0,
+   "why": "Equal angles, proportional sides.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 163,
+   "diff": "medium",
+   "q": "If ΔABC ~ ΔDEF with AB = 4 cm and DE = 8 cm, the scale factor from ΔABC to ΔDEF is:",
+   "o": [
+    "4",
+    "8",
+    "1/2",
+    "2"
+   ],
+   "a": 3,
+   "why": "8/4 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 166,
+   "diff": "medium",
+   "q": "If two similar figures have scale factor k, the ratio of their areas is:",
+   "o": [
+    "2k",
+    "k",
+    "k³",
+    "k²"
+   ],
+   "a": 3,
+   "why": "Areas scale by k².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 167,
+   "diff": "medium",
+   "q": "Two similar triangles have sides in the ratio 2 : 3. The ratio of their areas is:",
+   "o": [
+    "2 : 3",
+    "8 : 27",
+    "3 : 2",
+    "4 : 9"
+   ],
+   "a": 3,
+   "why": "Square the ratio.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 172,
+   "diff": "medium",
+   "q": "If two similar solids have scale factor k, the ratio of their volumes is:",
+   "o": [
+    "k",
+    "3k",
+    "k²",
+    "k³"
+   ],
+   "a": 3,
+   "why": "Volumes scale by k³.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M07",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 173,
+   "diff": "hard",
+   "q": "Two similar cubes have edges 2 cm and 6 cm. The ratio of their volumes is:",
+   "o": [
+    "1 : 6",
+    "1 : 9",
+    "1 : 3",
+    "1 : 27"
+   ],
+   "a": 3,
+   "why": "(1/3)³ = 1/27.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-M08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 168,
+   "diff": "hard",
+   "q": "Two similar figures have areas 25 cm² and 100 cm². The ratio of their corresponding sides is:",
+   "o": [
+    "5 : 100",
+    "1 : 2",
+    "1 : 4",
+    "1 : 16"
+   ],
+   "a": 1,
+   "why": "√(25/100) = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 185,
+   "diff": "easy",
+   "q": "The graph of y = 2x + 1 is a:",
+   "o": [
+    "parabola",
+    "straight line",
+    "circle",
+    "hyperbola"
+   ],
+   "a": 1,
+   "why": "Linear function.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 187,
+   "diff": "easy",
+   "q": "The graph of y = x² is a:",
+   "o": [
+    "exponential curve",
+    "hyperbola",
+    "straight line",
+    "parabola"
+   ],
+   "a": 3,
+   "why": "Quadratic function.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 188,
+   "diff": "medium",
+   "q": "The vertex of the graph of y = x² − 4 is:",
+   "o": [
+    "(2, 0)",
+    "(0, 4)",
+    "(−4, 0)",
+    "(0, −4)"
+   ],
+   "a": 3,
+   "why": "Lowest point at x = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 188,
+   "diff": "medium",
+   "q": "The graph of y = −x² opens:",
+   "o": [
+    "downward",
+    "to the right",
+    "to the left",
+    "upward"
+   ],
+   "a": 0,
+   "why": "Negative coefficient of x².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 190,
+   "diff": "medium",
+   "q": "The graph of y = 1/x is called a:",
+   "o": [
+    "straight line",
+    "cubic curve",
+    "parabola",
+    "hyperbola"
+   ],
+   "a": 3,
+   "why": "Reciprocal function.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 190,
+   "diff": "medium",
+   "q": "For y = 1/x, y is not defined at:",
+   "o": [
+    "x = −1",
+    "y = 0",
+    "x = 1",
+    "x = 0"
+   ],
+   "a": 3,
+   "why": "Division by zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 191,
+   "diff": "medium",
+   "q": "The graph of y = 2ˣ cuts the y-axis at:",
+   "o": [
+    "(0, 1)",
+    "(0, 0)",
+    "(1, 0)",
+    "(0, 2)"
+   ],
+   "a": 0,
+   "why": "2⁰ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M08",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 189,
+   "diff": "medium",
+   "q": "The graph of y = x³ passes through:",
+   "o": [
+    "(1, 3)",
+    "(2, 6)",
+    "(2, 8)",
+    "(3, 9)"
+   ],
+   "a": 2,
+   "why": "2³ = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-M09",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 186,
+   "diff": "medium",
+   "q": "The point where the graph of y = 3x − 6 cuts the x-axis is:",
+   "o": [
+    "(−2, 0)",
+    "(2, 0)",
+    "(6, 0)",
+    "(0, −6)"
+   ],
+   "a": 1,
+   "why": "0 = 3x − 6 → x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 200,
+   "diff": "easy",
+   "q": "A triangle can be constructed when its three sides are given (SSS) if:",
+   "o": [
+    "two sides are equal",
+    "the sum of two sides equals the third",
+    "all sides are equal",
+    "the sum of any two sides is greater than the third"
+   ],
+   "a": 3,
+   "why": "Triangle inequality.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 204,
+   "diff": "easy",
+   "q": "The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:",
+   "o": [
+    "orthocentre",
+    "circumcentre",
+    "incentre",
+    "centroid"
+   ],
+   "a": 1,
+   "why": "Equidistant from the vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 205,
+   "diff": "easy",
+   "q": "The point of concurrency of the angle bisectors of a triangle is the:",
+   "o": [
+    "centroid",
+    "circumcentre",
+    "orthocentre",
+    "incentre"
+   ],
+   "a": 3,
+   "why": "Equidistant from the sides.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 206,
+   "diff": "easy",
+   "q": "The point of concurrency of the altitudes of a triangle is the:",
+   "o": [
+    "centroid",
+    "orthocentre",
+    "incentre",
+    "circumcentre"
+   ],
+   "a": 1,
+   "why": "Altitudes meet at the orthocentre.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M05",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 207,
+   "diff": "medium",
+   "q": "The point where the medians of a triangle meet is the:",
+   "o": [
+    "orthocentre",
+    "circumcentre",
+    "centroid",
+    "incentre"
+   ],
+   "a": 2,
+   "why": "Centroid.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M06",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 207,
+   "diff": "medium",
+   "q": "The centroid divides each median in the ratio:",
+   "o": [
+    "1 : 1",
+    "1 : 3",
+    "2 : 1",
+    "3 : 1"
+   ],
+   "a": 2,
+   "why": "2 : 1 from the vertex.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M07",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 208,
+   "diff": "medium",
+   "q": "The locus of points at a fixed distance from a fixed point is a:",
+   "o": [
+    "straight line",
+    "circle",
+    "angle bisector",
+    "parabola"
+   ],
+   "a": 1,
+   "why": "Circle with that centre.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M08",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 208,
+   "diff": "medium",
+   "q": "The locus of points equidistant from two fixed points A and B is the:",
+   "o": [
+    "circle on AB",
+    "line AB",
+    "midpoint of AB",
+    "perpendicular bisector of AB"
+   ],
+   "a": 3,
+   "why": "Perpendicular bisector.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-M09",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 204,
+   "diff": "medium",
+   "q": "In a right triangle, the circumcentre lies:",
+   "o": [
+    "at the right-angle vertex",
+    "inside the triangle",
+    "at the midpoint of the hypotenuse",
+    "outside the triangle"
+   ],
+   "a": 2,
+   "why": "Hypotenuse is a diameter.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 216,
+   "diff": "easy",
+   "q": "Data that has not been arranged in groups or classes is called:",
+   "o": [
+    "class interval",
+    "grouped data",
+    "frequency",
+    "ungrouped data"
+   ],
+   "a": 3,
+   "why": "Raw (ungrouped) data.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 217,
+   "diff": "easy",
+   "q": "The difference between the largest and smallest values of data is the:",
+   "o": [
+    "mean",
+    "range",
+    "median",
+    "mode"
+   ],
+   "a": 1,
+   "why": "Range = x_max − x_min.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "The class mark (mid-point) of the class 20–29 is:",
+   "o": [
+    "25",
+    "24.5",
+    "49",
+    "24"
+   ],
+   "a": 1,
+   "why": "(20 + 29)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "The class boundaries of the class 10–19 are:",
+   "o": [
+    "9–20",
+    "9.5–19.5",
+    "10–19",
+    "10.5–19.5"
+   ],
+   "a": 1,
+   "why": "Subtract and add 0.5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 221,
+   "diff": "medium",
+   "q": "A histogram is a graph of:",
+   "o": [
+    "a pie chart",
+    "a line through class marks only",
+    "a frequency distribution using adjacent bars",
+    "cumulative frequencies"
+   ],
+   "a": 2,
+   "why": "Bars without gaps.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "easy",
+   "q": "The mean of 2, 4, 6, 8, 10 is:",
+   "o": [
+    "6",
+    "8",
+    "30",
+    "5"
+   ],
+   "a": 0,
+   "why": "30/5 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M07",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "easy",
+   "q": "The median of 3, 7, 5, 9, 1 is:",
+   "o": [
+    "25",
+    "3",
+    "7",
+    "5"
+   ],
+   "a": 3,
+   "why": "Arrange: 1, 3, 5, 7, 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 231,
+   "diff": "easy",
+   "q": "The mode of 2, 3, 3, 5, 7, 3, 5 is:",
+   "o": [
+    "5",
+    "2",
+    "7",
+    "3"
+   ],
+   "a": 3,
+   "why": "3 occurs most often.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-M09",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "q": "The median of 4, 8, 6, 10 is:",
+   "o": [
+    "7",
+    "8",
+    "6",
+    "14"
+   ],
+   "a": 0,
+   "why": "(6 + 8)/2 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 244,
+   "diff": "easy",
+   "q": "The probability of an impossible event is:",
+   "o": [
+    "1/2",
+    "1",
+    "0",
+    "−1"
+   ],
+   "a": 2,
+   "why": "It never happens.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 244,
+   "diff": "easy",
+   "q": "The probability of a sure event is:",
+   "o": [
+    "100",
+    "0",
+    "1/2",
+    "1"
+   ],
+   "a": 3,
+   "why": "It always happens.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M03",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "easy",
+   "q": "When a fair coin is tossed, the probability of getting a head is:",
+   "o": [
+    "2",
+    "1",
+    "1/2",
+    "0"
+   ],
+   "a": 2,
+   "why": "1 out of 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M04",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "medium",
+   "q": "When a fair die is rolled, the probability of getting an even number is:",
+   "o": [
+    "1/2",
+    "2/3",
+    "1/3",
+    "1/6"
+   ],
+   "a": 0,
+   "why": "3 out of 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M05",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 244,
+   "diff": "medium",
+   "q": "The sample space of tossing a coin twice has:",
+   "o": [
+    "2 outcomes",
+    "6 outcomes",
+    "3 outcomes",
+    "4 outcomes"
+   ],
+   "a": 3,
+   "why": "HH, HT, TH, TT.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M06",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 246,
+   "diff": "medium",
+   "q": "If P(A) = 0.3, then P(not A) is:",
+   "o": [
+    "0",
+    "0.7",
+    "0.3",
+    "1.3"
+   ],
+   "a": 1,
+   "why": "1 − 0.3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M07",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 247,
+   "diff": "medium",
+   "q": "A card is drawn from a well-shuffled pack of 52 cards. The probability that it is a king is:",
+   "o": [
+    "1/52",
+    "4/13",
+    "1/4",
+    "1/13"
+   ],
+   "a": 3,
+   "why": "4/52.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M08",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 252,
+   "diff": "medium",
+   "q": "A die is rolled 60 times and 6 appears 12 times. The relative frequency of getting 6 is:",
+   "o": [
+    "12",
+    "1/5",
+    "1/6",
+    "1/12"
+   ],
+   "a": 1,
+   "why": "12/60.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-M09",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "medium",
+   "q": "The probability of any event lies between:",
+   "o": [
+    "−1 and 1",
+    "1 and 2",
+    "0 and 1",
+    "0 and 100"
+   ],
+   "a": 2,
+   "why": "0 ≤ P(E) ≤ 1.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "M9-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "Differentiate between rational and irrational numbers with examples.",
+   "ans": "A rational number can be written as p/q (q ≠ 0), e.g. 3/4, −2, 0.5. An irrational number cannot be written as p/q; its decimal is non-terminating, non-recurring, e.g. √2, π.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Express the recurring decimal 0.454545… as a fraction p/q.",
+   "ans": "Let x = 0.4545…; 100x = 45.4545…; 99x = 45; x = 45/99 = 5/11.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Write 7/8 and 2/3 as decimals and state whether they terminate.",
+   "ans": "7/8 = 0.875 (terminating); 2/3 = 0.666… (non-terminating, recurring).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 5,
+   "diff": "medium",
+   "q": "Is √3 + 2 rational or irrational? Give a reason.",
+   "ans": "Irrational: the sum of a rational number (2) and an irrational number (√3) is always irrational.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S05",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 6,
+   "diff": "easy",
+   "q": "Name the property used: (a) 5 + 0 = 5  (b) 3 × (4 × 2) = (3 × 4) × 2.",
+   "ans": "(a) Additive identity. (b) Associative property of multiplication.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S06",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 7,
+   "diff": "medium",
+   "q": "Verify the distributive property for a = 2, b = 3, c = 4.",
+   "ans": "a(b + c) = 2(7) = 14; ab + ac = 6 + 8 = 14. Both sides are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S07",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 11,
+   "diff": "easy",
+   "q": "Simplify (27)^(2/3).",
+   "ans": "27^(1/3) = 3, so 27^(2/3) = 3² = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S08",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 12,
+   "diff": "medium",
+   "q": "Simplify √50 + √18 − √8.",
+   "ans": "5√2 + 3√2 − 2√2 = 6√2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S09",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 12,
+   "diff": "medium",
+   "q": "Simplify (2√3)(5√6).",
+   "ans": "10√18 = 10 × 3√2 = 30√2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S10",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 13,
+   "diff": "medium",
+   "q": "Rationalize the denominator of 6/√3.",
+   "ans": "6√3/3 = 2√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-S11",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 13,
+   "diff": "medium",
+   "q": "Rationalize the denominator of 1/(2 + √3).",
+   "ans": "(2 − √3)/((2 + √3)(2 − √3)) = (2 − √3)/(4 − 3) = 2 − √3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "Write 0.000072 and 5600000 in scientific notation.",
+   "ans": "7.2 × 10⁻⁵ and 5.6 × 10⁶.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "Write 3.05 × 10⁴ and 8.4 × 10⁻³ in ordinary notation.",
+   "ans": "30500 and 0.0084.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "Write 2⁵ = 32 in logarithmic form.",
+   "ans": "log₂ 32 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "Write log₃ 81 = 4 in exponential form.",
+   "ans": "3⁴ = 81.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 24,
+   "diff": "medium",
+   "q": "Find the value of x if log₄ x = 3.",
+   "ans": "x = 4³ = 64.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 24,
+   "diff": "medium",
+   "q": "Find the value of x if logₓ 125 = 3.",
+   "ans": "x³ = 125, so x = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 24,
+   "diff": "medium",
+   "q": "Evaluate log₅ (1/25).",
+   "ans": "1/25 = 5⁻², so log₅(1/25) = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "q": "Write the characteristic of log 573.2 and log 0.0081.",
+   "ans": "573.2 = 5.732 × 10², characteristic 2. 0.0081 = 8.1 × 10⁻³, characteristic 3̄ (−3).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "easy",
+   "q": "Define characteristic and mantissa.",
+   "ans": "The integral part of a common logarithm is the characteristic; the decimal (fractional, positive) part is the mantissa, found from log tables.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S10",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 27,
+   "diff": "medium",
+   "q": "What is an antilogarithm? Find antilog 2.",
+   "ans": "If log x = y, then x = antilog y. antilog 2 = 10² = 100.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-S11",
+   "ch": 2,
+   "sec": "2.3.4",
+   "page": 29,
+   "diff": "medium",
+   "q": "Differentiate between common and natural logarithms.",
+   "ans": "Common logarithms have base 10 (log x). Natural logarithms have base e ≈ 2.718 (ln x).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S01",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 39,
+   "diff": "easy",
+   "q": "Define a set and give an example.",
+   "ans": "A well-defined collection of distinct objects, e.g. A = {a, e, i, o, u}, the set of English vowels.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S02",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 40,
+   "diff": "easy",
+   "q": "Differentiate between finite and infinite sets.",
+   "ans": "A finite set has a countable number of elements, e.g. {1, 2, 3}. An infinite set has unlimited elements, e.g. N = {1, 2, 3, …}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S03",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 40,
+   "diff": "medium",
+   "q": "Write all subsets of A = {a, b}.",
+   "ans": "∅, {a}, {b}, {a, b} (2² = 4 subsets).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S04",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 41,
+   "diff": "medium",
+   "q": "Differentiate between equal and equivalent sets.",
+   "ans": "Equal sets have exactly the same elements, e.g. {1, 2} = {2, 1}. Equivalent sets have the same number of elements, e.g. {1, 2} and {a, b}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 42,
+   "diff": "easy",
+   "q": "If A = {1, 3, 5, 7} and B = {3, 4, 5}, find A ∪ B and A ∩ B.",
+   "ans": "A ∪ B = {1, 3, 4, 5, 7}; A ∩ B = {3, 5}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "q": "If A = {1, 3, 5, 7} and B = {3, 4, 5}, find A − B and B − A.",
+   "ans": "A − B = {1, 7}; B − A = {4}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "q": "If U = {1, 2, …, 10} and A = {2, 3, 5, 7}, find A′.",
+   "ans": "A′ = {1, 4, 6, 8, 9, 10}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 45,
+   "diff": "medium",
+   "q": "Verify A ∪ B = B ∪ A for A = {1, 2} and B = {2, 3}.",
+   "ans": "A ∪ B = {1, 2, 3}; B ∪ A = {1, 2, 3}. Both are equal, so union is commutative.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 45,
+   "diff": "medium",
+   "q": "State De Morgan's laws.",
+   "ans": "(A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-S10",
+   "ch": 3,
+   "sec": "3.2.3",
+   "page": 49,
+   "diff": "medium",
+   "q": "In a group of 50 students, 30 play cricket, 25 play hockey and 10 play both. How many play neither?",
+   "ans": "n(C ∪ H) = 30 + 25 − 10 = 45; neither = 50 − 45 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 65,
+   "diff": "easy",
+   "q": "Factorize 5x² − 20.",
+   "ans": "5(x² − 4) = 5(x − 2)(x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 66,
+   "diff": "easy",
+   "q": "Factorize ax + ay + bx + by.",
+   "ans": "a(x + y) + b(x + y) = (x + y)(a + b).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 67,
+   "diff": "medium",
+   "q": "Factorize x² − 7x + 12.",
+   "ans": "(x − 3)(x − 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 67,
+   "diff": "medium",
+   "q": "Factorize x² + 2x − 15.",
+   "ans": "(x + 5)(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 68,
+   "diff": "medium",
+   "q": "Factorize 4x² + 12x + 9.",
+   "ans": "(2x + 3)².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 69,
+   "diff": "medium",
+   "q": "Factorize 3x² − 10x + 8.",
+   "ans": "3x² − 6x − 4x + 8 = 3x(x − 2) − 4(x − 2) = (x − 2)(3x − 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S07",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "Factorize 27x³ + 1.",
+   "ans": "(3x + 1)(9x² − 3x + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S08",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "Factorize 8a³ − 27b³.",
+   "ans": "(2a − 3b)(4a² + 6ab + 9b²).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 74,
+   "diff": "medium",
+   "q": "Find the HCF of x² − 5x + 6 and x² − 9.",
+   "ans": "(x − 2)(x − 3) and (x − 3)(x + 3); HCF = x − 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 75,
+   "diff": "medium",
+   "q": "Find the LCM of x² − 1 and x² + 2x + 1.",
+   "ans": "(x − 1)(x + 1) and (x + 1)²; LCM = (x − 1)(x + 1)².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-S11",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 76,
+   "diff": "medium",
+   "q": "The HCF of two expressions is x + 1 and their product is (x + 1)²(x − 2). Find their LCM.",
+   "ans": "LCM = product ÷ HCF = (x + 1)²(x − 2)/(x + 1) = (x + 1)(x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "Solve 4x + 7 = 2x + 15.",
+   "ans": "2x = 8, x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "Solve (x − 1)/3 + (x + 2)/2 = 4.",
+   "ans": "Multiply by 6: 2(x − 1) + 3(x + 2) = 24 → 5x + 4 = 24 → x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "The sum of three consecutive integers is 51. Find them.",
+   "ans": "x + (x + 1) + (x + 2) = 51 → 3x = 48 → x = 16. Integers: 16, 17, 18.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 84,
+   "diff": "medium",
+   "q": "Solve 3(2x − 1) − 2(x + 3) = 7.",
+   "ans": "6x − 3 − 2x − 6 = 7 → 4x = 16 → x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 85,
+   "diff": "easy",
+   "q": "Define a linear inequality and give an example.",
+   "ans": "A statement in which a linear expression is compared using <, >, ≤ or ≥, e.g. 2x + 3 < 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 86,
+   "diff": "medium",
+   "q": "Solve 5x − 3 ≥ 2x + 9 and show it on a number line.",
+   "ans": "3x ≥ 12 → x ≥ 4. Solid dot at 4 with arrow to the right.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 86,
+   "diff": "medium",
+   "q": "Solve −3 < 2x + 1 ≤ 7.",
+   "ans": "−4 < 2x ≤ 6 → −2 < x ≤ 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 88,
+   "diff": "medium",
+   "q": "Check whether (2, 1) lies in the solution region of 3x − y > 4.",
+   "ans": "3(2) − 1 = 5 > 4, so (2, 1) is in the solution region.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-S09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 89,
+   "diff": "medium",
+   "q": "How do you decide which side of the line to shade for x + 2y ≤ 6?",
+   "ans": "Draw the solid line x + 2y = 6, test the origin: 0 + 0 = 0 ≤ 6 is true, so shade the side containing (0, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 98,
+   "diff": "easy",
+   "q": "Convert 45° 30′ into decimal degrees.",
+   "ans": "30′ = 30/60 = 0.5°, so 45.5°.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 99,
+   "diff": "medium",
+   "q": "Convert 32.25° into degrees, minutes and seconds.",
+   "ans": "0.25° × 60 = 15′, so 32° 15′ 0″.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 100,
+   "diff": "easy",
+   "q": "Convert 150° into radians.",
+   "ans": "150 × π/180 = 5π/6 radians.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 100,
+   "diff": "easy",
+   "q": "Convert 3π/4 radians into degrees.",
+   "ans": "(3π/4) × 180/π = 135°.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 101,
+   "diff": "medium",
+   "q": "Find the arc length of a circle of radius 6 cm subtending 2 radians at the centre.",
+   "ans": "l = rθ = 6 × 2 = 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S06",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 102,
+   "diff": "medium",
+   "q": "Find the area of a sector of radius 4 cm with central angle π/4.",
+   "ans": "A = ½r²θ = ½ × 16 × π/4 = 2π ≈ 6.28 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 104,
+   "diff": "easy",
+   "q": "Define the trigonometric ratios sin, cos and tan for an acute angle of a right triangle.",
+   "ans": "sin θ = perpendicular/hypotenuse, cos θ = base/hypotenuse, tan θ = perpendicular/base.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 105,
+   "diff": "medium",
+   "q": "If sin θ = 3/5 and θ is acute, find cos θ and tan θ.",
+   "ans": "Base = √(25 − 9) = 4, so cos θ = 4/5, tan θ = 3/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S09",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 108,
+   "diff": "medium",
+   "q": "Prove that (1 − sin²θ) sec²θ = 1.",
+   "ans": "1 − sin²θ = cos²θ, and cos²θ × sec²θ = cos²θ × 1/cos²θ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 108,
+   "diff": "medium",
+   "q": "Prove that tan θ + cot θ = sec θ cosec θ.",
+   "ans": "sinθ/cosθ + cosθ/sinθ = (sin²θ + cos²θ)/(sinθ cosθ) = 1/(sinθ cosθ) = sec θ cosec θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S11",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 111,
+   "diff": "medium",
+   "q": "Find the value of 2 sin 30° cos 60° + tan 45°.",
+   "ans": "2 × ½ × ½ + 1 = ½ + 1 = 3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S12",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 112,
+   "diff": "medium",
+   "q": "Find the value of sin² 60° + cos² 45°.",
+   "ans": "(√3/2)² + (1/√2)² = 3/4 + 1/2 = 5/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-S13",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 114,
+   "diff": "medium",
+   "q": "In right triangle ABC, ∠C = 90°, ∠A = 30° and c = 12 cm. Find a.",
+   "ans": "a = c sin 30° = 12 × ½ = 6 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 124,
+   "diff": "easy",
+   "q": "Find the distance between A(−2, 3) and B(4, −5).",
+   "ans": "AB = √((4 + 2)² + (−5 − 3)²) = √(36 + 64) = √100 = 10 units.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "Find the midpoint of the line segment joining P(−3, 7) and Q(5, −1).",
+   "ans": "M = ((−3 + 5)/2, (7 − 1)/2) = (1, 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "medium",
+   "q": "M(2, 3) is the midpoint of AB where A is (−1, 5). Find B.",
+   "ans": "(−1 + x)/2 = 2 → x = 5; (5 + y)/2 = 3 → y = 1. B = (5, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "medium",
+   "q": "Show that A(1, 2), B(3, 4) and C(5, 6) are collinear.",
+   "ans": "AB = √8 = 2√2, BC = √8 = 2√2, AC = √32 = 4√2. AB + BC = AC, so the points are collinear.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 128,
+   "diff": "medium",
+   "q": "Show that A(0, 0), B(4, 0) and C(0, 3) form a right triangle.",
+   "ans": "AB = 4, AC = 3, BC = √(16 + 9) = 5. AB² + AC² = 16 + 9 = 25 = BC², so ∠A = 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 129,
+   "diff": "easy",
+   "q": "Find the slope of the line through (−2, 5) and (4, −7).",
+   "ans": "m = (−7 − 5)/(4 + 2) = −12/6 = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "medium",
+   "q": "Show that the line through (1, 1) and (3, 5) is parallel to the line through (0, 2) and (2, 6).",
+   "ans": "m₁ = 4/2 = 2, m₂ = 4/2 = 2. Equal slopes, so the lines are parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "medium",
+   "q": "Show that the lines with slopes 3/4 and −4/3 are perpendicular.",
+   "ans": "m₁m₂ = (3/4)(−4/3) = −1, so the lines are perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S09",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "easy",
+   "q": "Find the equation of the line with slope 2 and y-intercept −3.",
+   "ans": "y = 2x − 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S10",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "q": "Find the equation of the line through (2, −1) with slope 3.",
+   "ans": "y + 1 = 3(x − 2) → y = 3x − 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-S11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 136,
+   "diff": "medium",
+   "q": "Find the slope and y-intercept of 4x + 2y − 6 = 0.",
+   "ans": "2y = −4x + 6 → y = −2x + 3; slope −2, y-intercept 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 161,
+   "diff": "easy",
+   "q": "Differentiate between similar and congruent figures.",
+   "ans": "Congruent figures have the same shape and size. Similar figures have the same shape; corresponding angles are equal and corresponding sides are proportional, but sizes may differ.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 162,
+   "diff": "easy",
+   "q": "State the conditions for two triangles to be similar.",
+   "ans": "Corresponding angles are equal (AA), or corresponding sides are proportional (SSS), or two sides are proportional and the included angles are equal (SAS).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 163,
+   "diff": "medium",
+   "q": "ΔABC ~ ΔPQR with AB = 6 cm, BC = 8 cm and PQ = 9 cm. Find QR.",
+   "ans": "k = 9/6 = 1.5; QR = 8 × 1.5 = 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 164,
+   "diff": "medium",
+   "q": "A 1.5 m tall boy casts a shadow of 2 m. At the same time a pole casts a shadow of 8 m. Find the height of the pole.",
+   "ans": "Similar triangles: h/8 = 1.5/2 → h = 6 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 166,
+   "diff": "medium",
+   "q": "Two similar triangles have corresponding sides 3 cm and 5 cm. If the area of the smaller is 18 cm², find the area of the larger.",
+   "ans": "Ratio of areas = (5/3)² = 25/9; area = 18 × 25/9 = 50 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S06",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 167,
+   "diff": "medium",
+   "q": "The areas of two similar squares are 16 cm² and 49 cm². Find the ratio of their sides.",
+   "ans": "√16 : √49 = 4 : 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S07",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 168,
+   "diff": "medium",
+   "q": "A map has scale 1 : 1000. A park has area 6 cm² on the map. Find its actual area in m².",
+   "ans": "Area factor = 1000² = 10⁶; actual = 6 × 10⁶ cm² = 600 m².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S08",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 172,
+   "diff": "medium",
+   "q": "Two similar cylinders have heights 4 cm and 12 cm. Find the ratio of their volumes.",
+   "ans": "k = 3; volume ratio = 1 : 27.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S09",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 173,
+   "diff": "medium",
+   "q": "Two similar spheres have volumes 8 cm³ and 125 cm³. Find the ratio of their radii.",
+   "ans": "∛8 : ∛125 = 2 : 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-S10",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 174,
+   "diff": "medium",
+   "q": "A model car is made with scale factor 1/20. If the real car's fuel tank holds 40 000 cm³, how much does the model's tank hold?",
+   "ans": "Volume factor = (1/20)³ = 1/8000; 40 000/8000 = 5 cm³.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 185,
+   "diff": "easy",
+   "q": "Make a table of values for y = 2x − 1 for x = −1, 0, 1, 2.",
+   "ans": "x: −1, 0, 1, 2 → y: −3, −1, 1, 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 186,
+   "diff": "medium",
+   "q": "Find the points where the graph of 2x + 3y = 6 cuts the axes.",
+   "ans": "x-axis (y = 0): x = 3 → (3, 0). y-axis (x = 0): y = 2 → (0, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 187,
+   "diff": "medium",
+   "q": "Make a table of values for y = x² − 2x for x = −1, 0, 1, 2, 3.",
+   "ans": "y: 3, 0, −1, 0, 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 188,
+   "diff": "medium",
+   "q": "Write the axis of symmetry and vertex of y = x² − 6x + 5.",
+   "ans": "x = −b/2a = 3; y = 9 − 18 + 5 = −4. Axis x = 3, vertex (3, −4).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 188,
+   "diff": "medium",
+   "q": "From the graph of y = x² − 4, read the roots of x² − 4 = 0.",
+   "ans": "The curve cuts the x-axis at (−2, 0) and (2, 0), so x = −2 and x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 189,
+   "diff": "medium",
+   "q": "Make a table of values for y = x³ for x = −2, −1, 0, 1, 2.",
+   "ans": "y: −8, −1, 0, 1, 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 190,
+   "diff": "medium",
+   "q": "Make a table of values for y = 4/x for x = 1, 2, 4, −1, −2.",
+   "ans": "y: 4, 2, 1, −4, −2. (x = 0 is not allowed.)",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S08",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 191,
+   "diff": "medium",
+   "q": "Make a table of values for y = 2ˣ for x = −1, 0, 1, 2, 3.",
+   "ans": "y: 0.5, 1, 2, 4, 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-S09",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 190,
+   "diff": "medium",
+   "q": "Name the type of graph: (i) y = 5 − 2x (ii) y = 3x² (iii) y = 2/x.",
+   "ans": "(i) straight line (ii) parabola (iii) hyperbola (reciprocal).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 200,
+   "diff": "easy",
+   "q": "Can a triangle be constructed with sides 3 cm, 4 cm and 8 cm? Give a reason.",
+   "ans": "No. 3 + 4 = 7 < 8, so the triangle inequality fails.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 201,
+   "diff": "medium",
+   "q": "Write the steps to construct ΔABC with AB = 5 cm, ∠A = 60° and ∠B = 45°.",
+   "ans": "Draw AB = 5 cm; at A draw a 60° ray; at B draw a 45° ray; the rays meet at C. ΔABC is required.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 204,
+   "diff": "easy",
+   "q": "Define circumcentre.",
+   "ans": "The point where the perpendicular bisectors of the sides of a triangle meet. It is equidistant from the three vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 205,
+   "diff": "easy",
+   "q": "Define incentre.",
+   "ans": "The point where the bisectors of the angles of a triangle meet. It is equidistant from the three sides.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S05",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 206,
+   "diff": "easy",
+   "q": "Define altitude and orthocentre.",
+   "ans": "An altitude is the perpendicular from a vertex to the opposite side. The altitudes meet at the orthocentre.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S06",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 207,
+   "diff": "easy",
+   "q": "Define median and centroid.",
+   "ans": "A median joins a vertex to the midpoint of the opposite side. The medians meet at the centroid.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S07",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 208,
+   "diff": "easy",
+   "q": "What is a locus? Give an example.",
+   "ans": "The path traced by a point moving under a given condition, e.g. points 3 cm from a fixed point O form a circle of radius 3 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S08",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 208,
+   "diff": "medium",
+   "q": "Describe the locus of points equidistant from two intersecting lines.",
+   "ans": "The pair of lines bisecting the angles between the two lines.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-S09",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 208,
+   "diff": "medium",
+   "q": "Describe the locus of points 2 cm from a straight line l.",
+   "ans": "Two lines parallel to l, one on each side, each 2 cm from l.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 217,
+   "diff": "easy",
+   "q": "Find the range of 23, 45, 12, 67, 34, 56.",
+   "ans": "67 − 12 = 55.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "Find the class marks and class boundaries of the classes 10–14 and 15–19.",
+   "ans": "Class marks 12 and 17; boundaries 9.5–14.5 and 14.5–19.5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 221,
+   "diff": "easy",
+   "q": "Differentiate between a histogram and a frequency polygon.",
+   "ans": "A histogram shows class frequencies as adjacent bars over class boundaries. A frequency polygon joins the points (class mark, frequency) with straight lines.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "easy",
+   "q": "Find the mean of 12, 15, 18, 20, 25.",
+   "ans": "Σx = 90; mean = 90/5 = 18.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 225,
+   "diff": "medium",
+   "q": "The mean of 5 numbers is 20. Four of them are 15, 18, 22 and 25. Find the fifth.",
+   "ans": "Total = 100; 100 − 80 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 226,
+   "diff": "medium",
+   "q": "Find the mean: x = 1, 2, 3, 4 with f = 3, 5, 8, 4.",
+   "ans": "Σfx = 3 + 10 + 24 + 16 = 53; Σf = 20; mean = 2.65.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S07",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "q": "Find the median of 15, 9, 21, 12, 18, 6.",
+   "ans": "Arrange: 6, 9, 12, 15, 18, 21; median = (12 + 15)/2 = 13.5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 231,
+   "diff": "easy",
+   "q": "Find the mode of 4, 6, 6, 7, 8, 8, 8, 9.",
+   "ans": "Mode = 8 (occurs 3 times).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-S09",
+   "ch": 12,
+   "sec": "12.2.5",
+   "page": 235,
+   "diff": "medium",
+   "q": "Which average is best for the most common shoe size sold in a shop? Give a reason.",
+   "ans": "The mode, because the shop wants the size that occurs most often.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 244,
+   "diff": "easy",
+   "q": "Define sample space and event.",
+   "ans": "The set of all possible outcomes of an experiment is the sample space. Any subset of the sample space is an event.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "easy",
+   "q": "A die is rolled. Find the probability of getting a number greater than 4.",
+   "ans": "Favourable {5, 6}; P = 2/6 = 1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S03",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "medium",
+   "q": "Two coins are tossed. Find the probability of getting at least one head.",
+   "ans": "S = {HH, HT, TH, TT}; favourable 3; P = 3/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S04",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "medium",
+   "q": "A bag has 5 red and 3 blue balls. One ball is drawn. Find P(red) and P(blue).",
+   "ans": "P(red) = 5/8, P(blue) = 3/8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S05",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 246,
+   "diff": "medium",
+   "q": "The probability that it will rain today is 0.35. Find the probability that it will not rain.",
+   "ans": "1 − 0.35 = 0.65.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S06",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 247,
+   "diff": "medium",
+   "q": "A card is drawn from a pack of 52. Find the probability that it is not a heart.",
+   "ans": "P(heart) = 13/52 = 1/4; P(not heart) = 3/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S07",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 248,
+   "diff": "medium",
+   "q": "A number is chosen from 1 to 20. Find the probability that it is a multiple of 3.",
+   "ans": "{3, 6, 9, 12, 15, 18}: 6 numbers; P = 6/20 = 3/10.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S08",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 252,
+   "diff": "medium",
+   "q": "A coin is tossed 50 times and shows tails 28 times. Find the relative frequency of tails.",
+   "ans": "28/50 = 0.56.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-S09",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 253,
+   "diff": "medium",
+   "q": "Differentiate between theoretical probability and relative frequency.",
+   "ans": "Theoretical probability is found from equally likely outcomes (favourable/total). Relative frequency is found from an experiment: number of times the event occurs ÷ number of trials.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "M9-C1-LA01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "(i) Express the recurring decimals 0.2323… and 1.666… as fractions. (ii) Represent √2 on the number line (state the steps).",
+   "ans": "0.2323… : 100x − x = 23 → x = 23/99. 1.666…: 10x − x = 15 → x = 15/9 = 5/3. √2: draw a unit square on the number line from 0 to 1; its diagonal has length √2 (Pythagoras); with compass centred at 0 and radius equal to the diagonal, cut the number line; the point is √2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-LA02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 12,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: (i) (√5 + √3)(√5 − √3)  (ii) 2√45 − 3√20 + √80.",
+   "ans": "(i) 5 − 3 = 2. (ii) 2(3√5) − 3(2√5) + 4√5 = 6√5 − 6√5 + 4√5 = 4√5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-LA03",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 13,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Rationalize the denominator and simplify: (√5 − √2)/(√5 + √2).",
+   "ans": "Multiply by (√5 − √2)/(√5 − √2): (5 − 2√10 + 2)/(5 − 2) = (7 − 2√10)/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-LA04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 11,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify using laws of indices: (i) (x³y²)² ÷ (x²y)³  (ii) (16)^(3/4) × (8)^(−2/3).",
+   "ans": "(i) x⁶y⁴ ÷ x⁶y³ = y. (ii) 16^(3/4) = 8; 8^(−2/3) = 1/4; product = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-LA01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 42,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If U = {1, 2, …, 10}, A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7}, verify De Morgan's laws.",
+   "ans": "A ∪ B = {1,…,7}, (A ∪ B)′ = {8, 9, 10}; A′ = {6,…,10}, B′ = {1, 2, 3, 8, 9, 10}; A′ ∩ B′ = {8, 9, 10} ✓. A ∩ B = {4, 5}, (A ∩ B)′ = {1, 2, 3, 6, 7, 8, 9, 10} = A′ ∪ B′ ✓.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-LA02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 47,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If A = {1, 2, 3, 4}, B = {3, 4, 5} and C = {4, 5, 6}, verify A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).",
+   "ans": "B ∩ C = {4, 5}, A ∪ (B ∩ C) = {1, 2, 3, 4, 5}. A ∪ B = {1, 2, 3, 4, 5}, A ∪ C = {1, 2, 3, 4, 5, 6}; intersection = {1, 2, 3, 4, 5}. Both sides equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-LA03",
+   "ch": 3,
+   "sec": "3.2.3",
+   "page": 49,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In a survey of 100 people, 60 read newspaper A, 45 read B and 25 read both. Draw a Venn diagram and find how many read (i) only A (ii) only B (iii) neither.",
+   "ans": "Only A = 60 − 25 = 35; only B = 45 − 25 = 20; at least one = 35 + 20 + 25 = 80; neither = 100 − 80 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-LA01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve: (i) (2x + 1)/3 − (x − 2)/4 = 2  (ii) The length of a rectangle is 3 cm more than its width and its perimeter is 26 cm. Find its dimensions.",
+   "ans": "(i) ×12: 4(2x + 1) − 3(x − 2) = 24 → 5x + 10 = 24 → x = 14/5. (ii) 2(w + w + 3) = 26 → 4w + 6 = 26 → w = 5 cm, l = 8 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-LA02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 89,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw the graph of the system x + y ≤ 4, x ≥ 0, y ≥ 0 and shade the solution region. Name its corner points.",
+   "ans": "Draw the solid line x + y = 4 through (4, 0) and (0, 4); the origin satisfies 0 ≤ 4, so shade towards the origin, in the first quadrant. The region is the triangle with corners (0, 0), (4, 0) and (0, 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-LA03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 86,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve and graph on a number line: (i) 3(x − 2) < 2x + 1  (ii) 1 ≤ (2x − 1)/3 < 3.",
+   "ans": "(i) 3x − 6 < 2x + 1 → x < 7 (open circle at 7, arrow left). (ii) 3 ≤ 2x − 1 < 9 → 4 ≤ 2x < 10 → 2 ≤ x < 5 (solid dot at 2, open circle at 5).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-LA01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the value of x: (i) log₅ x = 3  (ii) logₓ 64 = 6  (iii) log₂ (1/16) = x  (iv) log₁₀ 0.001 = x.",
+   "ans": "(i) x = 5³ = 125. (ii) x⁶ = 64, x = 2. (iii) 2ˣ = 2⁻⁴, x = −4. (iv) 10ˣ = 10⁻³, x = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-LA02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 27,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "(i) Write the characteristic of log 0.00456 and log 45 600. (ii) Using a calculator, find log 3.142 and antilog 0.5.",
+   "ans": "(i) 0.00456 = 4.56 × 10⁻³ → characteristic 3̄; 45 600 = 4.56 × 10⁴ → characteristic 4. (ii) log 3.142 ≈ 0.4972; antilog 0.5 = 10^0.5 ≈ 3.162.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-LA01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 67,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Factorize: (i) x² − 13x + 40  (ii) 2x² + 5x − 12.",
+   "ans": "(i) (x − 5)(x − 8). (ii) 2x² + 8x − 3x − 12 = 2x(x + 4) − 3(x + 4) = (x + 4)(2x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-LA02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 75,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the HCF and LCM of 12x²y³, 18x³y and 30xy².",
+   "ans": "HCF = 6xy (HCF of 12, 18, 30 is 6; lowest powers x, y). LCM = 180x³y³ (LCM of 12, 18, 30 is 180; highest powers x³, y³).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-LA01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 100,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "(i) Convert 225° into radians and 7π/12 radians into degrees. (ii) Find the radius of a circle in which an arc of length 15 cm subtends an angle of 1.5 radians.",
+   "ans": "(i) 225 × π/180 = 5π/4 rad; 7π/12 × 180/π = 105°. (ii) r = l/θ = 15/1.5 = 10 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-LA02",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 111,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Without using a calculator, find the value of (i) sin 60° cos 30° + cos 60° sin 30°  (ii) (tan 60° − tan 30°)/(1 + tan 60° tan 30°).",
+   "ans": "(i) (√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1. (ii) (√3 − 1/√3)/(1 + 1) = (2/√3)/2 = 1/√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-LB01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 24,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find x: (i) log₂ x = 5  (ii) logₓ 81 = 4  (iii) log₁₀ x = −2  (iv) log₃ 27 = x.",
+   "ans": "(i) x = 2⁵ = 32. (ii) x⁴ = 81, x = 3. (iii) x = 10⁻² = 0.01. (iv) 3ˣ = 27, x = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-LB02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Write in scientific notation: (i) 0.000506 (ii) 93000000. Write in ordinary notation: (iii) 2.4 × 10⁵ (iv) 7.03 × 10⁻⁴.",
+   "ans": "(i) 5.06 × 10⁻⁴ (ii) 9.3 × 10⁷ (iii) 240000 (iv) 0.000703.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C2-LB03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Using a calculator or tables, find (i) log 2.45 (ii) log 245 (iii) antilog 1.3802.",
+   "ans": "(i) log 2.45 ≈ 0.3892. (ii) log 245 = 2 + 0.3892 = 2.3892. (iii) antilog 1.3802 ≈ 24.0.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-LB01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 69,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Factorize: (i) 6x² − x − 2  (ii) x³ + 64.",
+   "ans": "(i) 6x² − 4x + 3x − 2 = 2x(3x − 2) + 1(3x − 2) = (3x − 2)(2x + 1). (ii) (x + 4)(x² − 4x + 16).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-LB02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 74,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the HCF and LCM of x² + 3x + 2 and x² + 4x + 3, and verify that HCF × LCM equals the product.",
+   "ans": "x² + 3x + 2 = (x + 1)(x + 2); x² + 4x + 3 = (x + 1)(x + 3). HCF = x + 1; LCM = (x + 1)(x + 2)(x + 3). HCF × LCM = (x + 1)²(x + 2)(x + 3) = product ✓.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C4-LB03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 68,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Factorize: (i) x⁴ − 16  (ii) 9x² − 12xy + 4y².",
+   "ans": "(i) (x² − 4)(x² + 4) = (x − 2)(x + 2)(x² + 4). (ii) (3x − 2y)².",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-LB01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 105,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If tan θ = 5/12 and θ is acute, find the other five trigonometric ratios.",
+   "ans": "Hypotenuse = √(25 + 144) = 13. sin θ = 5/13, cos θ = 12/13, cot θ = 12/5, sec θ = 13/12, cosec θ = 13/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-LB02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 101,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A pendulum of length 50 cm swings through an angle of 36°. Find the length of the arc described by its tip (π ≈ 3.1416).",
+   "ans": "θ = 36 × π/180 = π/5 ≈ 0.6283 rad; l = rθ = 50 × 0.6283 ≈ 31.42 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-LB03",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 114,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve the right triangle ABC with ∠C = 90°, a = 7 cm and b = 24 cm.",
+   "ans": "c = √(49 + 576) = 25 cm. tan A = 7/24 → A ≈ 16.26° (16° 16′); B = 90° − A ≈ 73.74° (73° 44′).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C6-LB04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 108,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Prove that (sin θ + cos θ)² + (sin θ − cos θ)² = 2.",
+   "ans": "Expand: sin²θ + 2sinθcosθ + cos²θ + sin²θ − 2sinθcosθ + cos²θ = 2(sin²θ + cos²θ) = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-LB01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 12,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: (i) (√3 + √2)²  (ii) 3√12 − 2√27 + √48.",
+   "ans": "(i) 3 + 2√6 + 2 = 5 + 2√6. (ii) 6√3 − 6√3 + 4√3 = 4√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C1-LB02",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 13,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If x = 3 + 2√2, find (i) 1/x  (ii) x + 1/x  (iii) x² + 1/x².",
+   "ans": "(i) 1/x = (3 − 2√2)/(9 − 8) = 3 − 2√2. (ii) x + 1/x = 6. (iii) x² + 1/x² = (x + 1/x)² − 2 = 34.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-LB01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If U = {1, 2, …, 8}, A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, find (i) A′ (ii) B′ (iii) A − B (iv) (A ∩ B)′.",
+   "ans": "(i) {5, 6, 7, 8} (ii) {1, 2, 7, 8} (iii) {1, 2} (iv) A ∩ B = {3, 4}, so (A ∩ B)′ = {1, 2, 5, 6, 7, 8}.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C3-LB02",
+   "ch": 3,
+   "sec": "3.2.3",
+   "page": 49,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In a school of 80 students, 50 study Urdu, 40 study Arabic and 20 study both. Find how many study (i) only Urdu (ii) only Arabic (iii) neither.",
+   "ans": "(i) 50 − 20 = 30. (ii) 40 − 20 = 20. (iii) 80 − (30 + 20 + 20) = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-LB01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 84,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "(i) Solve (x + 4)/5 − (x − 3)/2 = 1. (ii) A father is 3 times as old as his son. After 12 years he will be twice as old. Find their present ages.",
+   "ans": "(i) ×10: 2(x + 4) − 5(x − 3) = 10 → −3x + 23 = 10 → x = 13/3. (ii) 3x + 12 = 2(x + 12) → x = 12; son 12 years, father 36 years.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C5-LB02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 86,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve and show on a number line: (i) 2(3 − x) > x − 6  (ii) −1 ≤ 3x + 2 ≤ 8.",
+   "ans": "(i) 6 − 2x > x − 6 → 12 > 3x → x < 4 (open circle at 4, arrow left). (ii) −3 ≤ 3x ≤ 6 → −1 ≤ x ≤ 2 (solid dots at −1 and 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-LA01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 128,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Show that the points A(1, 1), B(4, 5), C(8, 2) and D(5, −2) are the vertices of a square.",
+   "ans": "AB = BC = CD = DA = 5. AC = √(49 + 1) = √50, BD = √(1 + 49) = √50. Equal sides and equal diagonals, so ABCD is a square.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-LA02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the perimeter of the triangle with vertices A(0, 0), B(6, 0) and C(3, 4), and show it is isosceles.",
+   "ans": "AB = 6, BC = √(9 + 16) = 5, AC = √(9 + 16) = 5. AC = BC, so isosceles; perimeter = 16 units.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-LA03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 135,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the equation of the line through A(−1, 3) and B(2, −3). Also find its x- and y-intercepts.",
+   "ans": "m = −6/3 = −2; y − 3 = −2(x + 1) → y = −2x + 1 (2x + y − 1 = 0). y-intercept 1; x-intercept 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-LA04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the equation of the line through (3, 4) perpendicular to the line 2x − y + 5 = 0.",
+   "ans": "Slope of given line = 2, so required slope = −1/2. y − 4 = −½(x − 3) → 2y − 8 = −x + 3 → x + 2y − 11 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-LA01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 187,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Draw the graph of y = x² − 2x − 3 for −2 ≤ x ≤ 4. From the graph find the roots of x² − 2x − 3 = 0.",
+   "ans": "Table x: −2, −1, 0, 1, 2, 3, 4 → y: 5, 0, −3, −4, −3, 0, 5. Vertex (1, −4). The curve cuts the x-axis at x = −1 and x = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-LA02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 186,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Draw the graphs of y = x + 1 and y = 5 − x on the same axes and find their point of intersection.",
+   "ans": "y = x + 1: (0, 1), (2, 3), (4, 5). y = 5 − x: (0, 5), (2, 3), (5, 0). They meet at (2, 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-LA03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 191,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Draw the graph of y = 2ˣ for −2 ≤ x ≤ 3. Use it to estimate the value of 2^1.5.",
+   "ans": "Table x: −2, −1, 0, 1, 2, 3 → y: 0.25, 0.5, 1, 2, 4, 8. The curve passes through (0, 1); reading at x = 1.5 gives y ≈ 2.8 (exact 2.83).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-LA01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 226,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the mean, median class and modal class of the following data: Marks 0–9, 10–19, 20–29, 30–39, 40–49 with frequencies 4, 6, 10, 7, 3.",
+   "ans": "Class marks 4.5, 14.5, 24.5, 34.5, 44.5; Σf = 30; Σfx = 18 + 87 + 245 + 241.5 + 133.5 = 725; mean ≈ 24.17. n/2 = 15: cumulative 4, 10, 20, so the median class is 20–29. Modal class 20–29 (frequency 10).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-LA02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 220,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The ages of 20 students are: 12, 13, 14, 12, 15, 13, 14, 14, 12, 13, 15, 14, 13, 12, 14, 15, 13, 14, 13, 14. Make a frequency table and find the mean, median and mode.",
+   "ans": "12: 4, 13: 6, 14: 7, 15: 3. Mean = (48 + 78 + 98 + 45)/20 = 269/20 = 13.45. Median = average of the 10th and 11th values = (13 + 14)/2 = 13.5. Mode = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-LA03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 221,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a histogram and a frequency polygon for: classes 10–19, 20–29, 30–39, 40–49, 50–59 with frequencies 3, 8, 12, 5, 2.",
+   "ans": "Use class boundaries 9.5, 19.5, …, 59.5 on the x-axis and draw bars of heights 3, 8, 12, 5, 2. For the polygon, plot (14.5, 3), (24.5, 8), (34.5, 12), (44.5, 5), (54.5, 2), join them, and close at (4.5, 0) and (64.5, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-LA01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 163,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "ΔABC ~ ΔPQR with AB = 5 cm, BC = 7 cm, CA = 6 cm and PQ = 7.5 cm. Find QR, RP and the ratio of the perimeters.",
+   "ans": "k = 7.5/5 = 1.5. QR = 10.5 cm, RP = 9 cm. Perimeters 18 cm and 27 cm, ratio 2 : 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-LA02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 173,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two similar cones have radii 3 cm and 6 cm. (i) Find the ratio of their volumes. (ii) If the larger cone has volume 480 cm³, find the volume of the smaller.",
+   "ans": "(i) k = 2, volumes 1 : 8. (ii) 480/8 = 60 cm³.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-LA01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 201,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Construct ΔABC with mAB = 5 cm, mBC = 4 cm and m∠B = 60°. Draw the medians and mark the centroid.",
+   "ans": "Draw AB = 5 cm, angle 60° at B, cut BC = 4 cm, join AC. Bisect each side to find its midpoint; join each vertex to the midpoint of the opposite side. The medians meet at G, the centroid.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-LA02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 202,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Construct ΔPQR with mPQ = 6 cm, m∠P = 45° and m∠Q = 75°. Measure ∠R and the side QR.",
+   "ans": "Draw PQ = 6 cm; angles 45° at P and 75° at Q meet at R. ∠R = 180° − 120° = 60°. QR = 6 sin 45°/sin 60° ≈ 4.9 cm (measure to check).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-LA01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A coin is tossed three times. (i) Write the sample space. (ii) Find the probability of getting exactly two heads. (iii) Find the probability of at least one tail.",
+   "ans": "(i) {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}. (ii) 3/8. (iii) 1 − P(HHH) = 7/8.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-LA02",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 249,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A number is chosen at random from 1 to 30. Find the probability that it is (i) even (ii) a prime number (iii) divisible by 5.",
+   "ans": "(i) 15/30 = 1/2. (ii) Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 → 10/30 = 1/3. (iii) 6/30 = 1/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-LB01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 164,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. If AD = 3 cm, DB = 2 cm and AE = 4.5 cm, find EC. Also find DE if BC = 10 cm.",
+   "ans": "ΔADE ~ ΔABC. AD/DB = AE/EC → 3/2 = 4.5/EC → EC = 3 cm. DE/BC = AD/AB = 3/5 → DE = 6 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-LB02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 167,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two similar triangles have areas 36 cm² and 81 cm². (i) Find the ratio of their sides. (ii) If a side of the smaller is 8 cm, find the corresponding side of the larger.",
+   "ans": "(i) √36 : √81 = 6 : 9 = 2 : 3. (ii) 8 × 3/2 = 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C9-LB03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 173,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two similar jugs have heights 15 cm and 20 cm. The smaller holds 540 cm³. Find the capacity of the larger. Also find the ratio of their surface areas.",
+   "ans": "k = 20/15 = 4/3; capacity = 540 × (4/3)³ = 540 × 64/27 = 1280 cm³. Surface areas 9 : 16.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-LB01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 204,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Construct ΔABC with AB = 6 cm, BC = 5 cm and CA = 4.5 cm. Draw the perpendicular bisectors of its sides and verify that they are concurrent. Draw the circumcircle.",
+   "ans": "Draw AB = 6 cm; arcs of 5 cm from B and 4.5 cm from A meet at C. Bisect each side with equal arcs above and below; the three bisectors meet at one point O (circumcentre). With centre O and radius OA draw the circle through A, B and C.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-LB02",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 205,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Construct ΔPQR with PQ = 5.5 cm, ∠P = 60° and ∠Q = 50°. Draw its angle bisectors and verify that they are concurrent. Draw the incircle.",
+   "ans": "Draw PQ, angles 60° at P and 50° at Q meet at R (∠R = 70°). Bisect each angle; the bisectors meet at I (incentre). Draw a perpendicular from I to PQ; with that radius draw the circle touching all three sides.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C11-LB03",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 206,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Construct ΔLMN with LM = 5 cm, MN = 6 cm and ∠M = 75°. Draw its altitudes and verify that they are concurrent.",
+   "ans": "Draw MN = 6 cm, angle 75° at M, cut 5 cm for L, join LN. From each vertex draw a perpendicular to the opposite side; the three altitudes meet at one point H (orthocentre).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-LB01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 245,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two dice are rolled. Find the probability that (i) the sum is 7 (ii) the sum is greater than 9 (iii) both show the same number.",
+   "ans": "36 outcomes. (i) 6 ways → 1/6. (ii) sum 10: 3, 11: 2, 12: 1 → 6 ways → 1/6. (iii) 6 doubles → 1/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-LB02",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 248,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A bag contains 4 red, 5 green and 6 yellow balls. One ball is drawn. Find the probability that it is (i) green (ii) not yellow (iii) red or green.",
+   "ans": "Total 15. (i) 5/15 = 1/3. (ii) 9/15 = 3/5. (iii) 9/15 = 3/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C13-LB03",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 252,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A spinner with 4 equal parts (A, B, C, D) is spun 80 times: A 18, B 22, C 25, D 15. Find the relative frequency of each outcome and compare it with the theoretical probability.",
+   "ans": "A 18/80 = 0.225, B 0.275, C 0.3125, D 0.1875. Theoretical probability of each is 0.25; with more spins the relative frequencies are expected to come closer to 0.25.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-LB01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The vertices of a triangle are A(2, 1), B(6, 1) and C(4, 5). (i) Find the midpoints of its sides. (ii) Show that the triangle is isosceles.",
+   "ans": "(i) AB: (4, 1); BC: (5, 3); CA: (3, 3). (ii) CA = √(4 + 16) = √20, CB = √(4 + 16) = √20, so CA = CB: isosceles.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C7-LB02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the equation of the line through (1, 2) parallel to the line 3x − y + 4 = 0, and find where it cuts the x-axis.",
+   "ans": "Slope 3. y − 2 = 3(x − 1) → y = 3x − 1 (3x − y − 1 = 0). x-intercept: 0 = 3x − 1 → x = 1/3, point (1/3, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-LB01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 190,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Draw the graph of y = 6/x for x = −6, −3, −2, −1, 1, 2, 3, 6. What happens to y as x gets close to 0?",
+   "ans": "Table y: −1, −2, −3, −6, 6, 3, 2, 1. The graph is a hyperbola in the 1st and 3rd quadrants; as x → 0 the value of y grows without bound (it is not defined at x = 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C10-LB02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 189,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Draw the graph of y = x³ − 4x for −3 ≤ x ≤ 3 and read where it cuts the x-axis.",
+   "ans": "Table x: −3, −2, −1, 0, 1, 2, 3 → y: −15, 0, 3, 0, −3, 0, 15. It cuts the x-axis at x = −2, 0, 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-LB01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the mean, median and mode of: 7, 3, 9, 5, 3, 8, 6, 3, 10, 6.",
+   "ans": "Sum = 60, mean = 6. Arranged: 3, 3, 3, 5, 6, 6, 7, 8, 9, 10; median = (6 + 6)/2 = 6. Mode = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M9-C12-LB02",
+   "ch": 12,
+   "sec": "12.2.5",
+   "page": 236,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The weekly wages (Rs. thousands) of 7 workers are 12, 15, 14, 13, 60, 15, 16. Find the mean and the median, and say which better represents a typical wage.",
+   "ans": "Mean = 145/7 ≈ 20.71; median (12, 13, 14, 15, 15, 16, 60) = 15. The median is better: the one high wage of 60 pulls the mean up.",
+   "status": "draft"
+  }
+ ]
+}

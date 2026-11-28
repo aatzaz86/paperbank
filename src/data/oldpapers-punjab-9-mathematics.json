@@ -1,0 +1,7763 @@
+{
+ "subject": "mathematics",
+ "class": 9,
+ "board": "punjab",
+ "about": "Annual board papers 2022-2025 (old textbook), typed from scans. st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
+ "papers": [
+  {
+   "id": "2025-G1",
+   "year": 2025,
+   "group": "I",
+   "board": "BISE Gujranwala",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2025-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "If |2 4; 3 a| = 0, then a is equal to:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "determinant",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "9",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The real part of 2ab(−i + i⁴) is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-parts",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "2ab",
+      "−2ab",
+      "2abi",
+      "−2abi"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "log_b a × log_c b can also be written as:",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-change-base",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "logₐ c",
+      "logₐ b",
+      "log_c a",
+      "log_b c"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "(√x + y)(√x − y) is equal to:",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-product",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "x² − y²",
+      "x² + y²",
+      "x² + y",
+      "x − y²"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The factors of 5x² − 17xy − 12y² are:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "(x + 4y)(5x + 3y)",
+      "(x − 4y)(5x − 3y)",
+      "(x − 4y)(5x + 3y)",
+      "(5x − 4y)(x + 3y)"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The LCM of 15x², 45xy and 30xyz is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-monomials",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "90x²yz",
+      "90xyz",
+      "15xyz",
+      "15x²yz"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "x = 0 is a solution of the inequality:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-check",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "x > 0",
+      "3x + 5 < 0",
+      "x + 2 < 0",
+      "x − 2 < 0"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Which ordered pair satisfies the equation y = 2x?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "point-on-graph",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "(1, 2)",
+      "(2, 1)",
+      "(2, 2)",
+      "(0, 1)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The distance between (1, 1) and (0, 0) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "1",
+      "2",
+      "√2",
+      "0"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Two lines can intersect at ______ point(s).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "lines-intersect",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The medians of a triangle are:",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "medians-concurrent",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "Different",
+      "Equal",
+      "Same",
+      "Concurrent"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The right bisectors of the sides of a triangle are:",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "perp-bisectors-concurrent",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "Congruent",
+      "Concurrent",
+      "Parallel",
+      "Intersect"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "Ratio has ______ unit.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "No",
+      "One",
+      "cm",
+      "m"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "Similar figures have ______ area.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "similar-area",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "Greater",
+      "Different",
+      "Same",
+      "Smaller"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "If two medians of a triangle are congruent, then the triangle will be:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "isosceles-medians",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "Isosceles",
+      "Equilateral",
+      "Right angle",
+      "Acute angle"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "If A = [−1 3; 2 0], find A⁻¹.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-inverse",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Define a singular matrix with an example.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-singular",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Simplify: 5^(2³) ÷ (5²)³.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Express 1/(1 + 2i) in the standard form a + bi.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-simplify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Calculate: log₃ 2 × log₂ 81.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-change-base",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Find the value of x: log₄ 256 = x.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Evaluate (3x²√y + 6)/(5(x + y)) if x = −4 and y = 9.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "algebraic-evaluate",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Define a surd with an example.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-define",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: 144a² + 1 + 24a.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-perfect-square",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Using factorization, find the square root of 4x² − 12xy + 9y².",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Solve for x: |3x − 5| = 4.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve: √(3x + 4) = 2.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "radical-equation",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Verify whether the point (2, 3) lies on the line 2x − y + 1 = 0 or not.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "point-on-line",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define the origin in the cartesian plane.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "origin-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define an equilateral triangle and draw its figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "equilateral-define",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the distance between the points A(0, 0) and B(1, 1).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is meant by the H.S postulate of triangles?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruence-hs",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "If the given figure ABCD is a parallelogram (∠A = 55°, ∠D = (5m + 10)°, ∠C = 11x°), find x and m.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-unknowns",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define the bisector of an angle with a figure.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisector-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "2 cm, 3 cm and 5 cm cannot be the lengths of the sides of a triangle. Give the reason.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "triangle-inequality",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "In the isosceles ΔPQR shown in the figure, find the values of x and y.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "isosceles-unknowns",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Three sides of a triangle are 6, x and 18. For what value of x will it become the base of a right-angled triangle?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the unknown value x in the given right triangle (legs 5 cm and 4 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define the area of a figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-define",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the area of the given triangle (base 16 cm, height 10 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define the centroid of a triangle.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-define",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Define the orthocentre of a triangle.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "orthocentre-define",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Solve the system of linear equations by Cramer's rule: x + y = 0, 2x − y = −3.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Simplify: ∛(aˡ/aᵐ) × ∛(aᵐ/aⁿ) × ∛(aⁿ/aˡ).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to find the value of (438)³ √0.056 / (388)⁴.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If x + 1/x = 7, find the values of x² + 1/x² and x⁴ + 1/x⁴.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-square",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Factorize the polynomial by factor theorem: x³ − 6x² + 3x + 10.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Find the square root of the expression by division method: 4x⁴ + 12x³ + x² − 12x + 4.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G1-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve: 2x/(2x + 5) = 2/3 − 5/(4x + 10), x ≠ −5/2.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC with mAB = 4.2 cm, mBC = 6 cm and mCA = 5.2 cm, and draw the bisectors of its angles.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisectors-construct",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G1-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that the right bisectors of the sides of a triangle are concurrent. OR Prove that parallelograms on equal bases and having the same (or equal) altitude are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2025-G2",
+   "year": 2025,
+   "group": "II",
+   "board": "BISE Gujranwala",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2025-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "[2 0; 0 2] is called a ______ matrix.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-types",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "Null",
+      "Unit",
+      "Scalar",
+      "Singular"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The conjugate of 5 − 4i is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-conjugate",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ],
+     "o": [
+      "−5 + 4i",
+      "−5 − 4i",
+      "5 − 4i",
+      "5 + 4i"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The logarithm of unity to any base is:",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-one",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "0",
+      "1",
+      "10",
+      "e"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "(√a + √b)(√a − √b) is equal to:",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-product",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "a² + b²",
+      "a² − b²",
+      "a − b",
+      "a + b"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The factors of 8x³ + 27y³ are:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-cubes",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "(2x + 3y)(4x² − 6xy + 9y²)",
+      "(2x + 3y)(4x² + 9y²)",
+      "(2x − 3y)(4x² − 9y²)",
+      "(2x − 3y)(4x² + 6xy + 9y²)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The H.C.F. of a³ + b³ and a² − ab + b² is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-expressions",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "a + b",
+      "a² − ab + b²",
+      "(a − b)²",
+      "a² + b²"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "A statement involving any one of the symbols <, >, ≤ or ≥ is called:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ],
+     "o": [
+      "Equation",
+      "Identity",
+      "Inequality",
+      "Linear equation"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "If x = 2 and y = 2x + 1, then y =",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "linear-function-value",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The midpoint of the points (0, 0) and (−2, −2) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 5,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "(1, 1)",
+      "(−1, −1)",
+      "(1, 0)",
+      "(0, 1)"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "A ray has ______ end point(s).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ray-define",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "A diagonal of a parallelogram divides it into ______ congruent triangles.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-diagonal",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "5",
+      "3",
+      "4",
+      "2"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Bisection means to divide into ______ equal parts.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "bisect-meaning",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "A line segment has only ______ midpoint(s).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "midpoint-unique",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "If a and b are the length and width of a rectangle, then its area is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-rectangle",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "a ÷ b",
+      "a − b",
+      "a × b",
+      "a + b"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "The medians of a triangle cut each other in the ratio:",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-ratio",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "o": [
+      "4 : 1",
+      "2 : 1",
+      "3 : 1",
+      "1 : 1"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define a rectangular matrix and give one example.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-types",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "If A = [−1 2; 2 1], find A + [1 1; 1 1].",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-add-sub",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Define non-terminating decimal fractions. Give an example.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "decimal-types",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Simplify in the form a + bi: (2 + 3i)/(4 − i).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-simplify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Express 5.014 × 10⁻⁵ in ordinary notation.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "scientific-notation",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write 2 log 3 + 3 log 4 − log 2 in the form of a single logarithm.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-laws",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Perform the indicated operation and simplify: (x² − 49) · (5x + 2)/(x + 7).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rational-expression",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Simplify: (√5 + √3)².",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-product",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: pqr + qr² − pr² − r³.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-grouping",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Find the H.C.F. of 39x⁷y³z and 91x⁵y⁶z⁷.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-monomials",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define a linear equation and give an example.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "linear-equation-define",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve the equation: (x − 3)/3 − (x − 2)/2 = −1.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define the origin and write down its co-ordinates.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "origin-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Verify whether the point (5, 3) lies on the line 2x − y + 1 = 0 or not.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "point-on-line",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define non-collinear points.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "collinear-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the distance between the points A(6, −3) and B(3, −3).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Find the value of m for the given congruent triangles (BD = 5m − 3, DC = 2m + 6).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-unknowns",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "If the sum of two opposite angles of a parallelogram is 110°, find the measures of its other angles.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-angles",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define the bisector of an angle.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisector-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Check whether 2 cm, 3 cm and 5 cm can be the lengths of the sides of a triangle or not.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "triangle-inequality",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define ratio.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Verify that the triangle with sides a = 9 cm, b = 12 cm, c = 15 cm is a right-angled triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-verify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the value of x in the given right triangle (side 6 cm, hypotenuse 10 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define triangular region.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangular-region",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the area of the given parallelogram (base 8 cm, height 4 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define circumcentre.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "circumcentre-define",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Construct a triangle ABC in which mAB = 4.2 cm, mBC = 3.9 cm and mCA = 3.6 cm.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Solve by using Cramer's rule: x − y = −1, x − 2y = −1.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Solve: (3 − 4i)(x + yi) = 1 + 0i.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-equal",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to find the value of (0.678 × 9.01)/0.0234.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If x + 1/x = 4, find the value of x³ + 1/x³.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-cube",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "For what value of m is P(x) = 4x³ − 7x² + 6x − 3m exactly divisible by x + 2?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Find the square root by division method: 4x²/y² + 8x/y + 16 + 12y/x + 9y²/x².",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G2-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve: x + 1/3 = 2(x − 2/3) − 6x.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct a triangle PQR with mPQ = 4.5 cm, mQR = 3.9 cm and m∠R = 45°, and draw its altitudes.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "altitudes-construct",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G2-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that any point equidistant from the end points of a line segment is on the right bisector of it. OR Prove that parallelograms on equal bases and having the same altitude are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2024-G1",
+   "year": 2024,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2024-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Simplify a/(9a² − b²) + 1/(3a − b) =",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "algebraic-fraction-add",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "4a/(9a² − b²)",
+      "(4a − b)/(9a² − b²)",
+      "(4a + b)/(9a² − b²)",
+      "b/(9a² − b²)"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Congruent triangles are of:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Concurrent",
+      "Same size and shape",
+      "Different",
+      "Parallel"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The symbol used for congruency of two triangles is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruence-symbol",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "≅",
+      "~",
+      "Δ",
+      "="
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "A triangle having two sides congruent is called:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "isosceles",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ],
+     "o": [
+      "Scalene",
+      "Right angled",
+      "Equilateral",
+      "Isosceles"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The identity matrix of order 2-by-2 is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-matrix",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "[1 1; 0 1]",
+      "[0 1; 1 0]",
+      "[1 0; 0 1]",
+      "[1 0; 1 0]"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "If x is no larger than 10, then:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-words",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "x ≥ 8",
+      "x ≤ 10",
+      "x < 10",
+      "x > 10"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The bisectors of the angles of a triangle are:",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisectors-concurrent",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "Parallel",
+      "Perpendicular",
+      "Congruent",
+      "Concurrent"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The conjugate of the surd x + √y is:",
+     "ch": 1,
+     "sec": "1.2.3",
+     "st": "cur",
+     "key": "surd-conjugate",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ],
+     "o": [
+      "−x + √y",
+      "x − √y",
+      "−x − √y",
+      "√x − y"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Triangles on equal bases and of equal altitudes are ______ in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "equal-area-triangles",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "Equal",
+      "Unequal",
+      "Different",
+      "Similar"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The point (2, −3) lies in quadrant:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "quadrant",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "logₐ mⁿ =",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-power-law",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "n logₐ m",
+      "m logₐ n",
+      "logₐ m",
+      "logₐ n"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Find m so that x² + 4x + m is a complete square:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "complete-square-m",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "8",
+      "−8",
+      "4",
+      "−4"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G1-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "The distance between the points (0, 0) and (1, 1) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "0",
+      "1",
+      "2",
+      "√2"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "i¹⁹ =",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "iota-power",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "1",
+      "−1",
+      "i",
+      "−i"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "If two opposite sides of a quadrilateral are congruent and parallel, it is a:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-condition",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ],
+     "o": [
+      "Parallelogram",
+      "Square",
+      "Rhombus",
+      "Trapezium"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "If A = [−1 2; 0 1] and B = [2 1; −1 2], find A − B.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-add-sub",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Simplify and write the answer in a + bi form: −2/(1 + i).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-simplify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Simplify: (x³)² ÷ x^(3²).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Find the value of a if logₐ 6 = 0.5.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Solve: i⁷.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "iota-power",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Reduce the rational expression to lowest form: 8a(x + 1) / 2(x² − 1).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rational-expression",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Simplify: ⁵√(243x⁵y¹⁰z¹⁵).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "radical-simplify",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Factorize: 5x³ − 20x.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-common",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: 1 − 125x³.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-cubes",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Find the L.C.M. of 102xy²z, 85x²yz and 187xyz².",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-monomials",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define non-strict inequality.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve for x: |3x − 5| = 4.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Find the values of m and c of the line 4x − 2y = 2 by expressing it in the form y = mx + c.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "slope-intercept",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Draw the graph of 2x − y = 2.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "graph-linear",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define isosceles triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "isosceles",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the distance between A(3, −5) and B(2, −4).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Find the value of the unknowns in the given congruent triangles.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-unknowns",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Find the unknowns in the given parallelogram.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-unknowns",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is meant by the right bisector of a line segment?",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "right-bisector-define",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "If 3 cm and 4 cm are the lengths of two sides of a right-angled triangle, what should be the third length?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-third-side",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define ratio.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "State Pythagoras theorem.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-state",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the value of x in the given right triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What is meant by a triangular region?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangular-region",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the area of the given rectangle (6 cm by 2 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Construct ΔXYZ in which mYZ = 7.6 cm, mXY = 6.1 cm and m∠X = 90°.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "What is meant by the median of a triangle?",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "median-define",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Solve by matrix inversion method: −4x − y = −9, 3x + y = 5.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Simplify: (aᵖ/a^q)^(p+q) · (a^q/aʳ)^(q+r) ÷ 5(aᵖ · aʳ)^(p−r), a ≠ 0.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to solve: (438)³ √0.056 / (388)⁴.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If 5x − 1/(5x) = 6, find the value of 125x³ − 1/(125x³).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-cube",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Factorize by factor theorem: x³ − 2x² − x + 2.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Find the values of l and m for which the expression x⁴ + 4x³ + 16x² + lx + m will become a perfect square.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "perfect-square-lm",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G1-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve the equation: 2/(3x + 6) = 1/6 − 1/(2x + 4), x ≠ −2.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC in which mBC = 4.2 cm, mCA = 3.5 cm and m∠C = 75°.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle-long",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G1-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that any point equidistant from the end points of a line segment is on the right bisector of it. OR Prove that triangles on the same base and of the same (equal) altitudes are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2024-G2",
+   "year": 2024,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2024-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Diagonals of a parallelogram ______ each other at a point.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-diagonals",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "Intersect",
+      "Do not intersect",
+      "Parallel",
+      "None of these"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The L.C.M. of a² + b² and a⁴ − b⁴ is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-expressions",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "a² + b²",
+      "a² − b²",
+      "a⁴ − b⁴",
+      "a − b"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The mid-point of the points (2, 2) and (0, 0) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 5,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "(1, 1)",
+      "(1, 0)",
+      "(0, 1)",
+      "(−1, −1)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "A triangle having two sides congruent is called:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "isosceles",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ],
+     "o": [
+      "Scalene",
+      "Right angled",
+      "Trapezium",
+      "Isosceles"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "A statement involving any of the symbols <, >, ≤ or ≥ is called:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ],
+     "o": [
+      "Equation",
+      "Inequality",
+      "Identity",
+      "Linear equation"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The relation x = logₐ y implies:",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-define",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "aʸ = x",
+      "yᵃ = x",
+      "yˣ = a",
+      "aˣ = y"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "One and only one line can be drawn through ______ points.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "line-two-points",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "One",
+      "Two",
+      "Three",
+      "Many"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "A⁻¹ = (1/?) Adj A",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-inverse",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "|A|",
+      "A",
+      "[A]",
+      "Ā"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The factors of x² − 5x + 6 are:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "x + 1, x + 6",
+      "x − 2, x − 3",
+      "x + 6, x − 1",
+      "x + 2, x + 3"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The conjugate of −5 − i is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-conjugate",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ],
+     "o": [
+      "−5 + i",
+      "5 + i",
+      "5 − i",
+      "−5 − i"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "If y = 2x + 1 and x = 2, then y is:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "linear-function-value",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Area of ______ = base × altitude.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-parallelogram",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "Triangle",
+      "Square",
+      "Parallelogram",
+      "Circle"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G2-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "The symbol used for perpendicular is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "perpendicular-symbol",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "↔",
+      "=",
+      "→",
+      "⊥"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "If x = 2 + √3, then 1/x =",
+     "ch": 1,
+     "sec": "1.2.3",
+     "st": "cur",
+     "key": "rationalize",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "√3 + 2",
+      "−2 + √3",
+      "2 − √3",
+      "−2 − √3"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G2-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "A point on the right bisector of a line segment is equidistant from its:",
+     "ch": 11,
+     "sec": "11.5",
+     "st": "cur",
+     "key": "right-bisector-property",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "Mid-point",
+      "End points",
+      "Vertex",
+      "Any point"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "If A = [−4 2; 2 1] and B = [−3; −2], find AB.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-multiply",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Simplify: x^(5²) ÷ (x⁵)².",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Find the values of x and y if x + iy + 1 = 4 − 3i.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-equal",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Find the value of x: log₆₄ 8 = x/2.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Find the value of x if log x = 0.1821.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "antilog",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Simplify: (√2 + 1/√3)(√2 − 1/√3).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-product",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "If x = √3 + 2, find x + 1/x.",
+     "ch": 1,
+     "sec": "1.2.3",
+     "st": "cur",
+     "key": "rationalize-sum",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Factorize: 4x² + 12x + 5.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: 1 − 27y³.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-cubes",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Find the L.C.M. of x² − 25x + 100 and x² − x − 20 by factorization.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-expressions",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Solve the inequality: 4 − ½x ≥ −7 + ¼x.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-solve",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve the equation: (x − 3)/2 − (x − 2)/2 = −1.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Find the values of m and c of the line 2x − 3y = −5 by expressing it in the form y = mx + c.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "slope-intercept",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Draw the graph of x = −3.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "graph-linear",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Find the distance between the points A(6, −2) and B(6, −3).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the mid-point of the line segment joining A(2, −6) and B(3, −6).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Define congruent triangles.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-define",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Define parallelogram.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-define",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "In the given congruent triangles LMO and LNO, find the unknown values of x and m.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-unknowns",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "If 3 cm and 4 cm are the lengths of two sides of a right-angled triangle, what should be the third length?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-third-side",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define similar triangles.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "similar-define",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Verify whether a triangle with sides a = 1.5 cm, b = 2 cm, c = 2.5 cm is right-angled or not.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-verify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the unknown value of x in the given right triangle (legs 1 cm and 1 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define the interior of a triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangle-interior",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the area of the given square of side 5 cm.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define centroid.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-define",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Construct ΔABC in which mAB = 3 cm, mAC = 3.2 cm and m∠A = 45°.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Solve the system of linear equations by Cramer's rule: 6x − 2y = 8, 5x + y = −4.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Show that: (xᵃ/xᵇ)^(a+b) × (xᵇ/xᶜ)^(b+c) × (xᶜ/xᵃ)^(c+a) = 1.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to find the value of (438)³ √0.056 / (388)⁴.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If x + 1/x = 3, find the value of x³ + 1/x³.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-cube",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Factorize the polynomial by factor theorem: x³ − 2x² − x + 2.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Find the H.C.F. by division method: x⁴ + x³ − 2x² + x − 3 and 5x³ + 3x² − 17x + 6.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-division",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G2-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve: −5 ≤ (4 − 3x)/2 < 1.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-double",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC with mAB = 4 cm, mBC = 4.8 cm, mAC = 3.6 cm and draw the perpendicular bisectors of its sides.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "perp-bisectors-construct",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G2-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that the bisectors of the angles of a triangle are concurrent. OR Prove that triangles on equal bases and of equal altitudes are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2023-G1",
+   "year": 2023,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2023-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The product of [x  y] and [2; −1] is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-multiply",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "[2x + y]",
+      "[x − 2y]",
+      "[2x − y]",
+      "[x + 2y]"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Which set has the closure property with respect to addition?",
+     "ch": 1,
+     "sec": "1.1.5",
+     "st": "cur",
+     "key": "closure-property",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "{0}",
+      "{0, −1}",
+      "{0, 1}",
+      "{1, √2, 1/2}"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "log e = ______, where e ≈ 2.718.",
+     "ch": 2,
+     "sec": "2.3.4",
+     "st": "cur",
+     "key": "log-e",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "0",
+      "0.4343",
+      "∞",
+      "1"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "(√a + √b)(√a − √b) is equal to:",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-product",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "a² + b²",
+      "a² − b²",
+      "a + b",
+      "a − b"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The factors of 5x² − 17xy − 12y² are:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "(x + 4y), (5x + 3y)",
+      "(x − 4y), (5x − 3y)",
+      "(x − 4y), (5x + 3y)",
+      "(5x − 4y), (x + 3y)"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The L.C.M. of a² + b² and a⁴ − b⁴ is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-expressions",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "a² + b²",
+      "a⁴ − b⁴",
+      "a² − b²",
+      "a − b"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Which is a solution of the inequality 3 − 4x ≤ 11?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-solve",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "−8",
+      "−2",
+      "−14/4",
+      "None of these"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "If (x, 0) = (0, y), then (x, y) is:",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "rem",
+     "key": "ordered-pair-equal",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "(0, 0)",
+      "(0, 1)",
+      "(1, 0)",
+      "(1, 1)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The distance between the points (1, 0) and (0, 1) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "0",
+      "1",
+      "√2",
+      "2"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The sum of the interior angles of a triangle is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangle-angle-sum",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "90°",
+      "180°",
+      "360°",
+      "0°"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The total number of medians in a triangle is:",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "medians-count",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The right bisectors of the sides of a triangle are:",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "perp-bisectors-concurrent",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "Parallel",
+      "Collinear",
+      "Concurrent",
+      "Non-concurrent"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "The ratio between two elements a and b is represented by:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "a + b",
+      "a × b",
+      "a − b",
+      "a : b"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G1-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "The region enclosed by the bounding lines of a closed figure is called ______ of the figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-define",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "Perimeter",
+      "Area",
+      "Volume",
+      "None of these"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "The medians of a triangle cut each other in the ratio:",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-ratio",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "o": [
+      "4 : 1",
+      "3 : 1",
+      "2 : 1",
+      "1 : 1"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What is meant by the adjoint of a matrix?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-adjoint",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "If A = [2 3; 1 0] and B = [5 −4; −2 −1], find 2A + 3B.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-add-sub",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Simplify: 4(3)ⁿ / (3ⁿ⁺¹ − 3ⁿ).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Simplify: ⁴√(81y⁻¹²x⁻⁸).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "radical-simplify",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Calculate: log₃ 2 × log₂ 81.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-change-base",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Find the value of x: log x = 0.0044.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "antilog",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "If a + b = 10 and a − b = 6, find the value of a² + b².",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-square",
+     "asked": 3,
+     "papers": [
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Simplify: ⁵√(243x⁵y¹⁰z¹⁵).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "radical-simplify",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: 125x³ − 216y³.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-cubes",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Use factorization to find the square root of 4x² − 12x + 9.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Solve the inequality: 4x − 10.3 ≤ 21x − 1.8.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-solve",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define strict inequalities.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Write the equation 3 − 2x + y = 0 in the form y = mx + c.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "slope-intercept",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define the cartesian plane.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "cartesian-plane",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Find the distance between the points A(−4, √2) and B(−4, −3).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Define a right-angled triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "right-triangle-define",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is meant by H.S ≅ H.S?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruence-hs",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "One exterior angle formed on producing one side of a parallelogram is 40°. Find the measures of its interior angles.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-angles",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define the bisection of an angle.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisector-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Justify that 2 cm, 3 cm and 5 cm are not the lengths of the sides of a triangle.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "triangle-inequality",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define ratio.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Define similar triangles.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "similar-define",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the value of x in the given right triangle (hypotenuse √2 cm, base 1 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Find the area of the given square of side 4 cm.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Verify that the triangle with sides a = 5 cm, b = 12 cm, c = 13 cm is right-angled.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-verify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define orthocentre.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "orthocentre-define",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Construct ΔABC in which mAB = 4.8 cm, mBC = 3.7 cm and m∠B = 60°.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Solve the equations with the help of the matrix inverse method: 3x − 4y = 4, x + 2y = 8.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Simplify: (a^(2l)/a^(l+m)) (a^(2m)/a^(m+n)) (a^(2n)/a^(n+l)).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use logarithm tables to find the value of ⁵√2.709 × ⁷√1.239.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If a + b + c = 7 and ab + bc + ca = 9, find the value of a² + b² + c².",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-square",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Factorize by factor theorem: x³ − x² − 22x + 40.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Simplify to the lowest form: (x³ − 8)/(x² − 4) × (x² + 6x + 8)/(x² + 2x + 4).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rational-expression",
+     "asked": 3,
+     "papers": [
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G1-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve the inequalities: −6 < (x − 2)/4 < 6.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-double",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC with mAB = 4 cm, mBC = 4.8 cm, mAC = 3.6 cm, draw the perpendicular bisectors of its sides and verify that they are concurrent.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "perp-bisectors-construct",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G1-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that the right bisectors of the sides of a triangle are concurrent. OR Prove that triangles on equal bases and of equal altitudes are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2023-G2",
+   "year": 2023,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2023-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "4x + 3y − 2 is an algebraic:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "algebraic-expression",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Expression",
+      "Sentence",
+      "Equation",
+      "Inequation"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The symbol used for \"is perpendicular to\" is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "perpendicular-symbol",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "∥",
+      "⊥",
+      "≅",
+      "↔"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Congruent figures have the same:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Mode",
+      "Area",
+      "Median",
+      "Diagonal"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Bisection means to divide into ______ equal parts.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "bisect-meaning",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The imaginary part of −i(3i + 2) is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-parts",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "2ab",
+      "−2",
+      "3",
+      "−3"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "In a parallelogram, opposite sides are:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-sides",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Opposite",
+      "Diagonal",
+      "Same",
+      "Congruent"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "One angle on the base of an isosceles triangle is 30°. What is the measure of its vertical angle?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "isosceles-angles",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "30°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The logarithm of unity to any base is:",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-one",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "1",
+      "10",
+      "e",
+      "0"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The factors of 5x² − 17xy − 12y² are:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "(x + 4y), (5x + 3y)",
+      "(x − 4y), (5x − 3y)",
+      "(x − 4y), (5x + 3y)",
+      "(5x − 4y), (x + 3y)"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "[√2 0; 0 √2] is called a ______ matrix.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-types",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "Zero",
+      "Unit",
+      "Scalar",
+      "Singular"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The mid-point of the points (2, −2) and (−2, 2) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 5,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "(0, 0)",
+      "(1, 0)",
+      "(0, 1)",
+      "(1, 1)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "______ has no unit.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "Ratio",
+      "Proportion",
+      "Congruence",
+      "Equality"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "If the capacity c of an elevator is at most 1600 pounds, then:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-words",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "c < 1600",
+      "c ≥ 1600",
+      "c ≤ 1600",
+      "c > 1600"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G2-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "The H.C.F. of a³ + b³ and a² − ab + b² is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-expressions",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "a + b",
+      "a² + b²",
+      "(a − b)²",
+      "a² − ab + b²"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "If y = 2x + 1 and x = 2, then y is:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "linear-function-value",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define a singular matrix.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-singular",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "If A = [3 0; −1 2] and B = [6; 5], find AB.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-multiply",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Simplify: ∛(−8/27).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "radical-simplify",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Simplify and write the answer in a + bi form: −2/(1 + i).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "complex-simplify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Find the value of x: log₃ x = 4.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Find the value of x: log x = 0.1821.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "antilog",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Reduce to the lowest form: 8a(x + 1) / 2(x² − 1).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rational-expression",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: x² − 11x − 42.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Find the L.C.M. of 39x⁷y³z and 91x⁵y⁶z⁷.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-monomials",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define a linear inequality and write its standard form.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve: −(1/3)x + 5 ≤ 1.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-solve",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Plot the point (4, −5) on graph paper.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "plot-point",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define the cartesian plane.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "cartesian-plane",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Find the distance between the points A(3, −11) and B(3, −4).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Define an equilateral triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "equilateral-define",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is meant by S.S.S ≅ S.S.S?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruence-sss",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Define parallelogram.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-define",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define the bisector of a line segment.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "right-bisector-define",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "3 cm, 4 cm and 7 cm are not the lengths of the sides of a triangle. Give the reason.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "triangle-inequality",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define ratio.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ratio-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "State Pythagoras theorem.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-state",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the value of x in the given right triangle (legs 4 cm and 3 cm).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define the altitude of a triangle.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "altitude-define",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the area of the given figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define the incentre of a triangle.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "incentre-define",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Construct ΔXYZ in which mXY = 5.5 cm, mZX = 4.5 cm and m∠Z = 90°.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Use the matrix inversion method to solve the linear equations: 4x + 2y = 8, 3x − y = −1.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Simplify: ((81)ⁿ × 3⁵ − (3)⁴ⁿ⁻¹(243)) / ((9²ⁿ)(3³)).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to find the value of 0.8176 × 13.64.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If x² + y² + z² = 78 and xy + yz + zx = 59, find the value of x + y + z.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-square",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Factorize by factor theorem: x³ − 2x² − x + 2.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Find the square root by division method: x⁴ − 10x³ + 37x² − 60x + 36.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G2-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve: |(x + 5)/(2 − x)| = 6.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC with mAB = 5.3 cm, m∠A = 45° and m∠B = 30°, and draw the perpendicular bisectors of its sides.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "perp-bisectors-construct",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G2-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that any point on the right bisector of a line segment is equidistant from its end points. OR Prove that parallelograms on the same base and between the same parallel lines (or of the same altitude) are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2022-G1",
+   "year": 2022,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "2022 was a smart-syllabus year: any 2 long questions were attempted. MCQs 2 and 3 are unreadable in the scan and are left out.",
+   "items": [
+    {
+     "id": "OP-2022-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Arthur Cayley introduced the theory of matrices in:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "cayley-matrices",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "1854",
+      "1856",
+      "1858",
+      "1860"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "4x + 3y − 2 is an algebraic:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "algebraic-expression",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Expression",
+      "Sentence",
+      "Equation",
+      "Inequation"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Find m so that x² + 4x + m is a complete square:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "complete-square-m",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "8",
+      "−8",
+      "4",
+      "16"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The square root of a² − 2a + 1 is:",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "±(a − 1)",
+      "±(a + 1)",
+      "(a − 1)",
+      "a + 1"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The solution set of |x − 4| = −4 is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "{−8}",
+      "{ }",
+      "{0}",
+      "{8}"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The point (−3, −3) lies in quadrant:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "quadrant",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The mid-point of the line segment joining A(2, 5) and B(−1, 1) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 5,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "(3, 7)",
+      "(1/3, 2)",
+      "(1, 6)",
+      "(1/2, 3)"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The symbol used for approximately is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "approx-symbol",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "≈",
+      "=",
+      "≠",
+      "≅"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "In a parallelogram, opposite sides are:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-sides",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Non-congruent",
+      "Parallel",
+      "Un-parallel",
+      "Unequal"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "In shape, congruent triangles are:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Different",
+      "Parallel",
+      "Similar",
+      "Non-similar"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "Equality of ______ ratios is called proportion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "proportion-define",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Five",
+      "Four",
+      "Three",
+      "Two"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G1-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "A triangular region means the ______ of a triangle and its interior.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangular-region",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "Union",
+      "Outlines",
+      "Complement",
+      "Intersection"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "The medians of a triangle cut each other in the ratio:",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-ratio",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "o": [
+      "4 : 1",
+      "3 : 1",
+      "2 : 1",
+      "1 : 1"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What do you mean by the order of a matrix?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-order",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "If A = [1 2; 0 1], verify that (Aᵗ)ᵗ = A.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-transpose",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Simplify by using laws of indices: (8/125)^(−4/3).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Simplify: √(25x¹⁰ⁿ y⁸ᵐ).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "radical-simplify",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Find the value of x when log₃ x = 4.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Calculate using laws of logarithm: log₂ 3 × log₃ 8.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-change-base",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "If a + b = 7 and a − b = 3, find the value of 4ab.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-square",
+     "asked": 3,
+     "papers": [
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Simplify: ⁵√(243x⁵y¹⁰z¹⁵).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "radical-simplify",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: 12x² − 36x + 27.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-perfect-square",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Use factorization to find the square root of 4x² − 12xy + 9y².",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Solve the equation: (2/3)x − (1/2)x = x + 1/6.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve: |2x + 5| = 11.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Find the values of m and c of the line 2x + 3y − 1 = 0 by expressing it in the form y = mx + c.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "slope-intercept",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Verify whether the point (−1, 1) lies on the line 2x − y + 1 = 0 or not.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "point-on-line",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define a right-angled triangle.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "right-triangle-define",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the distance between the points A(−8, 1) and B(6, 1).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is meant by H.S ≅ H.S?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruence-hs",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Find the values of the unknowns m° and x° in the given figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-unknowns",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "In the given congruent triangles LMO and LNO, find the unknowns x and m.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-unknowns",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "If 3 cm and 4 cm are the lengths of two sides of a right-angled triangle, what should be the third length?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-third-side",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define congruent triangles.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruent-define",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "The three sides of a triangle are 8, x and 17. For what value of x will it become the base of a right-angled triangle?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Verify whether a triangle with sides a = 5 cm, b = 12 cm, c = 13 cm is right-angled or not.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-verify",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define the altitude of a triangle.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "altitude-define",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the area of the given figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Construct ΔABC in which mAB = 3 cm, mAC = 3.2 cm and m∠A = 45°.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Define centroid.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-define",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Use the matrix inversion method to solve the linear equations: 4x + 2y = 8, 3x − y = −1.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-solve",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Use laws of exponents to simplify: ((81)ⁿ · 3⁵ − (3)⁴ⁿ⁻¹(243)) / ((9²ⁿ)(3³)).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to find the value of (1.23)(0.6975) / ((0.0075)(1278)).",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Simplify: 1/(x − 1) − 1/(x + 1) − 2/(x² + 1) − 4/(x⁴ − 1).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rational-expression",
+     "asked": 3,
+     "papers": [
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "If (x + 2) is a factor of 3x² − 4kx − 4k², find the value(s) of k.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Find the H.C.F. by division method: x⁴ + x³ − 2x² + x − 3 and 5x³ + 3x² − 17x + 6.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-division",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G1-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve for x: |3 − 5x|/4 − 1/3 = 2/3.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC with mAB = 4.5 cm, mBC = 3.1 cm and mCA = 5.2 cm, and draw the bisectors of its angles.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisectors-construct",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G1-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that the right bisectors of the sides of a triangle are concurrent. OR Prove that triangles on equal bases and of equal altitudes are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 2,
+   "longNote": "Attempt any 2 questions."
+  },
+  {
+   "id": "2022-G2",
+   "year": 2022,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "2022 was a smart-syllabus year: any 2 long questions were attempted.",
+   "items": [
+    {
+     "id": "OP-2022-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The conjugate of the surd a + √b is:",
+     "ch": 1,
+     "sec": "1.2.3",
+     "st": "cur",
+     "key": "surd-conjugate",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ],
+     "o": [
+      "−a + √b",
+      "a − √b",
+      "√a − √b",
+      "√a + √b"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "In a triangle, there can be ______ right angle(s).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangle-right-angle",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "3",
+      "1",
+      "0",
+      "2"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Equality of ______ ratios is called proportion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "proportion-define",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Five",
+      "Four",
+      "Three",
+      "Two"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "If two opposite sides of a quadrilateral are congruent and parallel, it is a:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-condition",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ],
+     "o": [
+      "Parallelogram",
+      "Triangle",
+      "Rhombus",
+      "Trapezium"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Every real number is a:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "real-complex",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "Positive integer",
+      "Rational number",
+      "Negative integer",
+      "Complex number"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "If two intersecting lines form equal adjacent angles, the lines are:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "perpendicular-lines",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "Collinear",
+      "Proportional",
+      "Parallel",
+      "Perpendicular"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "A quadrilateral having each angle equal to 90° is called a:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rectangle-define",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "Parallelogram",
+      "Rectangle",
+      "Trapezium",
+      "Rhombus"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The logarithm of any number to itself as base is:",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-self",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "1",
+      "0",
+      "−1",
+      "10"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Find m so that x² + 4x + m is a complete square:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "complete-square-m",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "8",
+      "−8",
+      "4",
+      "16"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "[√2 0; 0 √2] is called a ______ matrix.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-types",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "Zero",
+      "Unit",
+      "Scalar",
+      "Singular"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The mid-point of the points (2, 2) and (0, 0) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 5,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "(1, 1)",
+      "(1, 0)",
+      "(0, 1)",
+      "(−1, −1)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Any point on the bisector of an angle is ______ from its arms.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisector-property",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "Perpendicular",
+      "Proportional",
+      "Collinear",
+      "Equidistant"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "If x is no larger than 10, then:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-words",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "x ≥ 8",
+      "x ≤ 10",
+      "x < 10",
+      "x > 10"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "The H.C.F. of x − 2 and x² + x − 6 is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-expressions",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "x² + x − 6",
+      "x + 3",
+      "x − 2",
+      "x + 2"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G2-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "The point (2, −3) lies in quadrant:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "quadrant",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define matrix.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-define",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Find the product of [3 0] and [4; 0].",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-multiply",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Simplify: (x³)² ÷ x^(3²).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Simplify by using laws of indices: (8/125)^(−4/3).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Find the value of x when log₈₁ 9 = x.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 6,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write log 25 − 2 log 3 as a single logarithm.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-laws",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "If a + b = 10 and a − b = 6, find the value of a² + b².",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-square",
+     "asked": 3,
+     "papers": [
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Evaluate (x³y − 2z)/(xz) when x = 3, y = −1 and z = −2.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "algebraic-evaluate",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Factorize: 3x − 243x⁵.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-common",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Use factorization to find the square root of 4x² − 12xy + 9y².",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "rem",
+     "key": "square-root-expression",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Solve: |2x + 5| = 11.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "absolute-equation",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Solve the inequality: 4x − 10.3 ≤ 21x − 1.8.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-solve",
+     "asked": 4,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Verify whether the point (2, 3) lies on the line 2x − y + 1 = 0 or not.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "point-on-line",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define an ordered pair of real numbers.",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "rem",
+     "key": "ordered-pair-define",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define collinear points.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "collinear-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the distance between the points A(6, 3) and B(3, −3).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Define the S.A.S postulate.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "congruence-sas",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Define parallelogram.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "parallelogram-define",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define angle bisector.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisector-define",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What will be the angle for the shortest distance from an outside point to a line?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "shortest-distance-angle",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define similar triangles.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "similar-define",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "State Pythagoras theorem.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-state",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define triangular region.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "triangular-region",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define the centroid of a triangle.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "centroid-define",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the value of x in the given figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pythagoras-find-x",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Find the area of the given figure.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "area-figure",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "Construct ΔABC in which mAB = 4.2 cm, mBC = 3.9 cm and mCA = 3.6 cm.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 7,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "If B = [3 −1; 2 −2], find B⁻¹B.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "matrix-inverse",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Simplify: (a^(2l)/a^(l+m)) (a^(2m)/a^(m+n)) (a^(2n)/a^(n+l)).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 7,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Use log tables to find the value of (0.678 × 9.01)/0.0234.",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "rem",
+     "key": "log-table-compute",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If 5x − 6y = 13 and xy = 6, find the value of 125x³ − 216y³.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "identity-cube",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "For what value of m is the polynomial p(x) = 4x³ − 7x² + 6x − 3m exactly divisible by x + 2?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "factor-theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Simplify to the lowest form: (x⁴ − 8x)/(2x² + 5x − 3) × (2x − 1)/(x² + 2x + 4) × (x + 3)/(x² − 2x).",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "rational-expression",
+     "asked": 3,
+     "papers": [
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G2-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Solve the equation: 5(x − 3)/6 − x = 1 − x/9.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 4,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Construct ΔABC in which mAB = 4.2 cm, mBC = 6 cm and mCA = 5.2 cm.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle-long",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G2-9L",
+     "type": "long",
+     "no": "9",
+     "q": "Prove that the bisectors of the angles of a triangle are concurrent. OR Prove that parallelograms on the same base and between the same parallel lines (or of the same altitude) are equal in area.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "theorem",
+     "asked": 8,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 8,
+     "part": "9"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 2,
+   "longNote": "Attempt any 2 questions."
+  }
+ ]
+}

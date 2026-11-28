@@ -5,12 +5,14 @@ import patternsFile from "@/data/patterns.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
+import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
 import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./types";
 
 const BANKS: Record<string, QuestionBank> = {
   "punjab-9-physics": physics9 as QuestionBank,
   "punjab-9-chemistry": chemistry9 as QuestionBank,
   "punjab-9-biology": biology9 as QuestionBank,
+  "punjab-9-mathematics": mathematics9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

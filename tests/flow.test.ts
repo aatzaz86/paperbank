@@ -7,7 +7,7 @@ import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
 let total = 0;
-for (const [subject, oneCh, oneSec] of [["physics", 2, "2.12"], ["chemistry", 4, "4.7"], ["biology", 6, "6.2"]] as const) {
+for (const [subject, oneCh, oneSec] of [["physics", 2, "2.12"], ["chemistry", 4, "4.7"], ["biology", 6, "6.2"], ["mathematics", 7, "7.2"]] as const) {
 const cat = getCatalog(`punjab-9-${subject}`)!;
 assert.ok(cat, "catalog loads");
 
@@ -85,7 +85,7 @@ const pattern = getPattern(subject, 9)!;
 const { bank: mb, boardScore } = bankWithBoard(cat);
 for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
   const bp = generateBoardPaper(pattern, mb, 11, { prefer: boardScore, weight: w });
-  assert.equal(bp.totalMarks, 60);
+  assert.equal(bp.totalMarks, pattern.total);
   assert.equal(bp.warnings.length, 0, bp.warnings.join("; "));
   const picks = bp.sections.flatMap((s) => s.slots.map((x) => x.pick!));
   assert.equal(new Set(picks).size, picks.length);
@@ -99,7 +99,9 @@ for (const op of cat.oldPapers) {
   const base = oldPaperToPaper(op, 9, subject);
   const rx = remixOldPaper(cat, op, 3, 9, subject);
   assert.equal(rx.totalMarks, base.totalMarks);
-  assert.deepEqual(rx.sections.map((s) => s.slots.length), base.sections.map((s) => s.slots.length));
+  // a long question printed whole (maths Q9 theorem) is remixed as parts (a) + (b)
+  const whole = (s: (typeof base.sections)[number]) => s.type === "long" && s.slots.length === 1;
+  assert.deepEqual(rx.sections.map((s) => s.slots.length), base.sections.map((s) => (whole(s) ? 2 : s.slots.length)));
   const oldConcepts = new Set(op.items.map((i) => `${i.type}|${i.key}`));
   const picks = rx.sections.flatMap((s) => s.slots.map((x) => x.pick));
   assert.ok(picks.every(Boolean), `${op.id} remix fills every place`);
@@ -110,7 +112,7 @@ for (const op of cat.oldPapers) {
   }
   rx.sections.filter((s) => s.type === "long").forEach((s, k) => {
     const b = base.sections.filter((x) => x.type === "long")[k];
-    assert.deepEqual(s.slots.map((x) => x.part), b.slots.map((x) => x.part));
+    assert.deepEqual(s.slots.map((x) => x.part), whole(b) ? ["a", "b"] : b.slots.map((x) => x.part));
   });
 }
 
@@ -141,21 +143,30 @@ for (const op of cat.oldPapers) {
     }
 }
 // a test may skip any type of question
+const qLongMarks = (cat.bank.long.find((q) => q.part === "a")?.marks ?? 0) + (cat.bank.long.find((q) => q.part === "b")?.marks ?? 0);
 for (const size of [{ mcq: 0, short: 8, long: 2 }, { mcq: 10, short: 0, long: 2 }, { mcq: 10, short: 8, long: 0 }, { mcq: 0, short: 0, long: 3 }, { mcq: 12, short: 0, long: 0 }]) {
   const tp = buildCustomPaper(cat, pickTest(cat, [1, 2], size, 3), TEST_OPTIONS.half, 3, 9, subject);
   assert.equal(tp.sections.filter((x) => x.type === "mcq").reduce((n, x) => n + x.slots.length, 0), size.mcq);
   assert.equal(tp.sections.filter((x) => x.type === "short").reduce((n, x) => n + x.slots.length, 0), size.short);
   assert.equal(tp.sections.filter((x) => x.type === "long").length, size.long);
-  assert.equal(tp.totalMarks, size.mcq + (size.short ? 10 : 0) + Math.min(size.long, 2) * 9, JSON.stringify(size));
+  assert.equal(tp.totalMarks, size.mcq + (size.short ? 10 : 0) + Math.min(size.long, 2) * qLongMarks, JSON.stringify(size));
 }
 total += cat.items.length;
-// old papers rebuild to 60 marks with 12 MCQs, 24 short, 6 long parts
+// old papers rebuild to the printed total: science 60 marks (12 MCQs, 24+ short, 6 long parts);
+// maths 75 marks (15 MCQs, 27 short, Q5-Q8 in two parts + Q9 whole), 2022 smart syllabus fewer
+const maths = subject === "mathematics";
 for (const op of cat.oldPapers) {
   const pp = oldPaperToPaper(op, 9, subject);
-  assert.equal(pp.totalMarks, 60, op.id);
-  assert.equal(pp.sections[0].slots.length, 12);
+  const mcqs = pp.sections[0].slots.length;
+  if (maths) {
+    assert.equal(pp.totalMarks, mcqs + 36 + (op.year === 2022 ? 16 : 24), op.id);
+    assert.ok(mcqs >= 13 && (op.year === 2022 || mcqs === 15), op.id);
+  } else {
+    assert.equal(pp.totalMarks, 60, op.id);
+    assert.equal(mcqs, 12);
+  }
   assert.ok(pp.sections.filter((s) => s.type === "short").reduce((n, s) => n + s.slots.length, 0) >= 24);
-  assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), 6);
+  assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), maths ? 9 : 6, op.id);
   for (const s of pp.sections) for (const sl of s.slots) assert.ok(cat.byId.has(sl.pick!));
 }
 console.log(`  ${subject}: ${cat.items.length} questions, ${cat.oldPapers.length} old papers`);
