@@ -1,4 +1,5 @@
 // Checks for the topic → question → paper flow and the old papers. Run with: npm test
+import { makeUrdu, urLongNote } from "../src/lib/paperLang";
 import assert from "node:assert/strict";
 import { bankWithBoard, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
 import { addLongPart, bookHalves, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
@@ -169,6 +170,14 @@ for (const op of cat.oldPapers) {
   assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), maths ? 9 : 6, op.id);
   for (const s of pp.sections) for (const sl of s.slots) assert.ok(cat.byId.has(sl.pick!));
 }
+// every question and option has its Urdu, with formulas marked left-to-right in pairs
+const urOf = makeUrdu(cat.urdu);
+for (const i of cat.items)
+  for (const t of [i.q, ...(i.o ?? [])]) {
+    const u = urOf(t);
+    assert.ok(u, `${subject}: no Urdu for "${t}"`);
+    assert.equal(u.split("⟨").length, u.split("⟩").length, `${subject}: unbalanced ⟨⟩ in "${u}"`);
+  }
 console.log(`  ${subject}: ${cat.items.length} questions, ${cat.oldPapers.length} old papers`);
 }
 
@@ -177,4 +186,7 @@ assert.equal(toUrdu("Govt. High School Model Town, Lahore"), "گورنمنٹ ہ�
 assert.equal(toUrdu("GGHS No. 2 Gujranwala"), "جی جی ایچ ایس نمبر 2 گوجرانوالہ");
 assert.equal(toUrdu(""), "");
 
+// Urdu instructions for long questions
+assert.equal(urLongNote("Attempt any 2 of 3"), "3 میں سے کوئی سے 2 سوالات حل کریں");
+assert.equal(urLongNote("Attempt any 2 of questions 5–7; attempt any 1 of questions 8–9"), "سوال 5 تا 7 میں سے کوئی سے 2 حل کریں؛ سوال 8 تا 9 میں سے کوئی سے 1 حل کریں");
 console.log(`Flow checks passed (${total} questions in all).`);
