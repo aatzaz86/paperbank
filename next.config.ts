@@ -5,6 +5,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   images: { unoptimized: true },
+  // PREVIEW=1 builds with relative file paths, for hosting inside a sub-folder (the Claude preview).
+  ...(process.env.PREVIEW ? { assetPrefix: process.env.PREVIEW_PREFIX ?? "./" } : {}),
 };
 
 export default nextConfig;
