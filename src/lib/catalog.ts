@@ -64,10 +64,21 @@ export function getCatalog(key: string): Catalog | null {
 
 export const topicKey = (ch: number, sec: string) => `${ch}|${sec}`;
 
+/** Label shown next to anything outside the 2027 syllabus. */
+export const NOT_2027 = "Not in 2027";
+
+/** Every topic that is in the 2027 syllabus. */
+export function liveTopicKeys(cat: Catalog): Set<string> {
+  const out = new Set<string>();
+  for (const [ch, list] of Object.entries(cat.topics)) for (const t of list) if (!t.removed) out.add(topicKey(Number(ch), t.sec));
+  return out;
+}
+
 /**
  * Questions available for the chosen topics, for one question type.
  * Board questions are merged by concept: one entry per concept (the most recent wording),
- * carrying how many papers asked it. Board questions outside the current syllabus are left out.
+ * carrying how many papers asked it. Board questions on topics removed from the syllabus appear
+ * only when the teacher picked that topic; questions from the old book only are never offered.
  */
 export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType): QItem[] {
   const inTopics = (i: QItem) => i.ch !== null && i.sec !== null && topicKeys.has(topicKey(i.ch, i.sec));
@@ -76,7 +87,7 @@ export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType
   const board: QItem[] = [];
   // old papers are stored newest first, so the first one seen for a concept is the latest wording
   for (const i of cat.items) {
-    if (i.source !== "board" || i.type !== type || i.st !== "cur" || !inTopics(i)) continue;
+    if (i.source !== "board" || i.type !== type || i.st === "old" || !inTopics(i)) continue;
     const k = `${i.type}|${i.key}`;
     if (seen.has(k)) continue;
     seen.add(k);
@@ -101,4 +112,51 @@ export function mostRepeated(cat: Catalog, type: QuestionType, includeOutOfSylla
 
 export function countBy(cat: Catalog, type: QuestionType) {
   return cat.items.filter((i) => i.type === type && (i.source === "bank" || i.st === "cur")).length;
+}
+
+/**
+ * The textbook bank plus past board questions (2027 syllabus only, one per concept), in the bank's shape,
+ * so the board-paper engine can use both. Returns the bank and a score for each board question
+ * (how many papers asked it) so the engine can prefer them.
+ */
+export function bankWithBoard(cat: Catalog): { bank: QuestionBank; boardScore: Map<string, number> } {
+  const live = liveTopicKeys(cat);
+  const boardScore = new Map<string, number>();
+  const extra = (type: QuestionType) =>
+    poolFor(cat, live, type).filter((i) => i.source === "board").map((i) => {
+      boardScore.set(i.id, i.asked ?? 1);
+      return { id: i.id, ch: i.ch!, sec: i.sec!, page: 0, diff: "medium" as const, q: i.q, status: "approved" as const };
+    });
+  const mcq = extra("mcq").map((q) => ({ ...q, o: cat.byId.get(q.id)!.o ?? [], a: cat.byId.get(q.id)!.a ?? 0, why: "" }));
+  const short = extra("short").map((q) => ({ ...q, ans: "" }));
+  const long = extra("long").map((q) => {
+    const it = cat.byId.get(q.id)!;
+    const part = it.part === "a" ? "a" : "b";
+    return { ...q, part, marks: it.marks ?? (part === "a" ? 4 : 5), kind: part === "a" ? "descriptive" : "numerical", ans: "" } as const;
+  });
+  return {
+    bank: { ...cat.bank, mcq: [...cat.bank.mcq, ...mcq], short: [...cat.bank.short, ...short], long: [...cat.bank.long, ...long] },
+    boardScore,
+  };
+}
+
+// ---------- near-duplicate check (a textbook question and a board question can ask the same thing)
+
+const STOP = new Set("what which when where with that this from into have does their there about would could should these those being been were they them then than your will each also only same many much more most some such very upon".split(" "));
+const WORDS = new Map<string, Set<string>>();
+const words = (t: string) => {
+  let w = WORDS.get(t);
+  if (!w) WORDS.set(t, (w = wordSet(t)));
+  return w;
+};
+const wordSet = (t: string) => new Set(t.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter((w) => w.length >= 4 && !STOP.has(w)).map((w) => w.replace(/s$/, "")));
+
+/** True when two questions share most of their key words, e.g. two wordings of the same question. */
+export function similar(a: string, b: string): boolean {
+  const x = words(a), y = words(b);
+  const small = Math.min(x.size, y.size);
+  if (!small) return false;
+  let both = 0;
+  for (const w of x) if (y.has(w)) both++;
+  return small < 3 ? both === small && x.size === y.size : both / small >= 0.7;
 }

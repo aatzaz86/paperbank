@@ -15,6 +15,8 @@ interface Props {
   onSwap?: (slotKey: string) => void;
   /** Optional on-screen label for a question (never printed), e.g. "Board 2025 · asked 3×". */
   tagFor?: (item: QItem) => string | null;
+  /** Print "Paper A/B/C/D" in the heading (only when the teacher uses sets). */
+  showSet?: boolean;
 }
 
 const LETTERS = "abcd";
@@ -33,7 +35,7 @@ function SwapButton({ slot, onSwap }: { slot: Slot; onSwap?: (k: string) => void
   );
 }
 
-export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor }: Props) {
+export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor, showSet = true }: Props) {
   const get = (id: string | null) => (id ? index.get(id) : undefined);
   const tag = (item?: QItem) => {
     const t = item && tagFor ? tagFor(item) : null;
@@ -50,11 +52,10 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
 
   const header = (partLabel?: string) => (
     <>
-      <p className="p-school">{school.school || "School name"}</p>
-      {school.schoolUrdu.trim() && <p className="p-ur" lang="ur">{school.schoolUrdu}</p>}
+      <p className="p-school">{school.school.trim() || "Your School Name"}</p>
+      {school.urduOn && school.schoolUrdu.trim() && <p className="p-ur" lang="ur" dir="rtl">{school.schoolUrdu}</p>}
       <p className="p-test">
-        {school.testName || "Test"} · {subjectLabel} · Class {paper.cls}th · Paper {sname}
-        {partLabel ? ` · ${partLabel}` : ""}
+        {[school.testName.trim(), subjectLabel, `Class ${paper.cls}th`, showSet ? `Paper ${sname}` : "", partLabel ?? ""].filter(Boolean).join(" · ")}
       </p>
       <div className="p-meta">
         <div><b>Class:</b> {paper.cls}th</div>
@@ -140,7 +141,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const key = (
     <div className="ans break">
       <p className="p-school">Answer key · Paper {sname}</p>
-      <p className="p-test">{school.testName} · {subjectLabel} · Class {paper.cls}th</p>
+      <p className="p-test">{[school.testName.trim(), subjectLabel, `Class ${paper.cls}th`].filter(Boolean).join(" · ")}</p>
       {objective.map((s) => (
         <div key={s.id}>
           <div className="p-q"><span>{s.id.replace("Q", "")}. MCQs</span></div>

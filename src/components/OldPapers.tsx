@@ -2,12 +2,13 @@
 // Old board papers: browse by year, and see the most repeated questions.
 import { useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { mostRepeated, paperLabel } from "@/lib/catalog";
+import { mostRepeated, NOT_2027, paperLabel } from "@/lib/catalog";
 import type { QuestionType } from "@/lib/types";
 
 interface Props {
   catalog: Catalog;
   onOpen: (paperId: string) => void;
+  onRemix: (paperId: string) => void;
 }
 
 const TYPES: { type: QuestionType; label: string }[] = [
@@ -16,7 +17,7 @@ const TYPES: { type: QuestionType; label: string }[] = [
   { type: "long", label: "Long questions" },
 ];
 
-export function OldPapers({ catalog, onOpen }: Props) {
+export function OldPapers({ catalog, onOpen, onRemix }: Props) {
   const [tab, setTab] = useState<"papers" | "repeated">("papers");
   const [type, setType] = useState<QuestionType>("short");
   const [all, setAll] = useState(false);
@@ -27,7 +28,7 @@ export function OldPapers({ catalog, onOpen }: Props) {
     <main className="step">
       <div className="stephead">
         <h2>Old board papers</h2>
-        <p>Annual papers 2022 to 2025 (Lahore and Gujranwala boards). They follow the old Physics book, so questions outside the 2027 syllabus are marked.</p>
+        <p>Annual papers 2022 to 2025 (Lahore and Gujranwala boards). They follow the old Physics book, so questions outside the 2027 syllabus are marked “{NOT_2027}”. Open a paper to print it as it was, or remix it into a new paper with the same pattern.</p>
       </div>
       <div className="tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === "papers"} onClick={() => setTab("papers")}>Papers by year</button>
@@ -43,10 +44,14 @@ export function OldPapers({ catalog, onOpen }: Props) {
                 {catalog.oldPapers.filter((p) => p.year === y).map((p) => {
                   const cur = p.items.filter((i) => i.st === "cur").length;
                   return (
-                    <button key={p.id} type="button" className="card" onClick={() => onOpen(p.id)}>
+                    <div key={p.id} className="card two">
                       <span className="cname">{p.group === "I" ? "Group I" : "Group II"}</span>
                       <span className="cmeta">{p.board} · {p.items.length} questions · {cur} in 2027 syllabus</span>
-                    </button>
+                      <span className="cbtns">
+                        <button type="button" className="btn" onClick={() => onOpen(p.id)}>Open paper</button>
+                        <button type="button" className="btn" onClick={() => onRemix(p.id)}>Remix</button>
+                      </span>
+                    </div>
                   );
                 })}
               </div>
@@ -73,8 +78,8 @@ export function OldPapers({ catalog, onOpen }: Props) {
                   <span className="qbody">
                     <span className="qtext">{i.q}</span>
                     <span className="qmeta">
-                      {i.ch ? <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch]?.find((t) => t.sec === i.sec)?.name}</span> : <span className="board">Old book only</span>}
-                      {i.st === "rem" && <span className="board">Removed in 2027 syllabus</span>}
+                      {i.ch ? <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch]?.find((t) => t.sec === i.sec)?.name}</span> : <span>Old book only</span>}
+                      {i.st !== "cur" && <span className="not27">{NOT_2027}</span>}
                       <span>{i.papers!.map(paperLabel).join(", ")}</span>
                     </span>
                   </span>

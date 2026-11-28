@@ -2,28 +2,36 @@
 // App flow: Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
 import { useMemo, useState } from "react";
 import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
-import { getCatalog, paperLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, swapCustom, type CustomOptions, type Picks } from "@/lib/custom";
+import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel } from "@/lib/catalog";
+import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, swapCustom, type CustomOptions, type Picks } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
+import { NumberBox } from "./NumberBox";
 import type { Paper, QItem } from "@/lib/types";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
 import { OldPapers } from "./OldPapers";
 
-type View = "home" | "topics" | "questions" | "custom" | "board" | "oldpapers" | "oldpaper";
+type View = "home" | "topics" | "questions" | "custom" | "board" | "oldpapers" | "oldpaper" | "remix";
+type BoardSource = "bank" | "mix" | "board";
+
+const SOURCES: { id: BoardSource; label: string; hint: string }[] = [
+  { id: "bank", label: "Textbook", hint: "Questions written from the 2026-27 textbook." },
+  { id: "mix", label: "Mix", hint: "About half textbook questions, half past board questions." },
+  { id: "board", label: "Past papers", hint: "Past board questions wherever possible, most repeated first. Like a guess paper." },
+];
 
 const EMPTY: Picks = { mcq: [], short: [], long: [] };
 
 function boardTag(i: QItem): string | null {
   if (i.source !== "board") return null;
-  if (i.st === "old") return "Not in new book";
-  if (i.st === "rem") return "Removed in 2027 syllabus";
+  if (i.st === "old" || i.st === "rem") return NOT_2027;
   return (i.asked ?? 0) >= 2 ? `Asked ${i.asked}×` : null;
 }
 
 function pickTag(i: QItem): string | null {
   if (i.source !== "board") return null;
+  if (i.st === "rem") return NOT_2027;
   return (i.asked ?? 0) >= 2 ? `Board · asked ${i.asked}×` : `Board ${paperLabel(i.papers![0])}`;
 }
 
@@ -38,9 +46,12 @@ export function App() {
   const [seed, setSeed] = useState(20261128);
   const [override, setOverride] = useState<{ base: Paper; paper: Paper } | null>(null);
   const [oldId, setOldId] = useState<string | null>(null);
+  const [boardSrc, setBoardSrc] = useState<BoardSource>("bank");
 
   const catalog = useMemo(() => (book ? getCatalog(book.key) : null), [book]);
   const pattern = book ? getPattern(book.subject, book.cls) : null;
+  const merged = useMemo(() => (catalog ? bankWithBoard(catalog) : null), [catalog]);
+  const boardBank = boardSrc === "bank" || !merged ? catalog?.bank : merged.bank;
 
   const sortByChapter = (ids: string[]) =>
     [...ids].sort((a, b) => {
@@ -50,16 +61,18 @@ export function App() {
 
   const basePaper = useMemo<Paper | null>(() => {
     if (!catalog || !book || !pattern) return null;
-    if (view === "board") return generateBoardPaper(pattern, catalog.bank, seed);
+    if (view === "board")
+      return generateBoardPaper(pattern, boardBank!, seed, boardSrc === "bank" || !merged ? undefined : { prefer: merged.boardScore, weight: boardSrc === "mix" ? 0.5 : 1 });
     if (view === "custom")
-      return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: sortByChapter(picks.long) }, opts, seed, book.cls, book.subject);
-    if (view === "oldpaper" && oldId) {
+      return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: picks.long }, opts, seed, book.cls, book.subject);
+    if ((view === "oldpaper" || view === "remix") && oldId) {
       const op = catalog.oldPapers.find((p) => p.id === oldId);
-      return op ? oldPaperToPaper(op, book.cls, book.subject) : null;
+      if (!op) return null;
+      return view === "remix" ? remixOldPaper(catalog, op, seed, book.cls, book.subject) : oldPaperToPaper(op, book.cls, book.subject);
     }
     return null;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [catalog, book, pattern, view, seed, picks, opts, oldId]);
+  }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc]);
   const paper = override && override.base === basePaper ? override.paper : basePaper;
 
   const go = (v: View) => {
@@ -77,8 +90,9 @@ export function App() {
   if (book && (view === "questions" || view === "custom")) crumbs.push({ label: "Questions", on: view !== "questions" ? () => go("questions") : undefined });
   if (view === "custom") crumbs.push({ label: "Paper" });
   if (view === "board") crumbs.push({ label: "Board paper 2027" });
-  if (view === "oldpapers" || view === "oldpaper") crumbs.push({ label: "Old papers", on: view === "oldpaper" ? () => go("oldpapers") : undefined });
-  if (view === "oldpaper" && oldId) crumbs.push({ label: paperLabel(oldId) });
+  if (view === "oldpapers" || view === "oldpaper" || view === "remix") crumbs.push({ label: "Old papers", on: view !== "oldpapers" ? () => go("oldpapers") : undefined });
+  if ((view === "oldpaper" || view === "remix") && oldId) crumbs.push({ label: paperLabel(oldId), on: view === "remix" ? () => go("oldpaper") : undefined });
+  if (view === "remix") crumbs.push({ label: "Remix" });
 
   const header = (
     <header className={`top no-print${cls ? " small" : ""}`}>
@@ -155,7 +169,7 @@ export function App() {
             </button>
             <button type="button" className="card" onClick={() => go("oldpapers")}>
               <span className="cname">Old papers</span>
-              <span className="cmeta">{oldCount} board papers (2022–2025) and the most repeated questions.</span>
+              <span className="cmeta">{oldCount} board papers (2022–2025), the most repeated questions, and remix any paper into a new one.</span>
             </button>
           </div>
         </main>
@@ -183,17 +197,17 @@ export function App() {
     return (
       <>
         {header}
-        <OldPapers catalog={catalog} onOpen={(id) => { setOldId(id); go("oldpaper"); }} />
+        <OldPapers catalog={catalog} onOpen={(id) => { setOldId(id); go("oldpaper"); }} onRemix={(id) => { setOldId(id); setSeed(newSeed()); go("remix"); }} />
       </>
     );
 
   if (!paper) return null;
 
   const num = (v: number, set: (n: number) => void, max: number, id: string, label: string) => (
-    <label className="num" htmlFor={id}>
-      <span>{label}</span>
-      <input id={id} type="number" inputMode="numeric" min={1} max={max} value={v} onChange={(e) => set(Math.max(1, Math.min(max, Math.floor(Number(e.target.value) || 1))))} />
-    </label>
+    <div className="numrow">
+      <label htmlFor={id}>{label}</label>
+      <NumberBox id={id} value={Math.min(v, max)} min={1} max={max} label={label} onChange={set} />
+    </div>
   );
 
   if (view === "custom") {
@@ -203,7 +217,7 @@ export function App() {
         {header}
         <PaperScreen
           title="Your paper"
-          subtitle={`${picks.mcq.length} MCQs · ${picks.short.length} short · ${picks.long.length} long parts from ${topics.size} topics`}
+          subtitle={`${picks.mcq.length} MCQs · ${picks.short.length} short · ${picks.long.length} long questions from ${topics.size} topics`}
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("questions")} backLabel="Edit questions"
           onSwap={(k) => { const r = swapCustom(paper, catalog, topics, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
@@ -211,13 +225,11 @@ export function App() {
           extra={
             <fieldset>
               <legend>Paper rules</legend>
-              <div className="grid2">
-                {num(opts.shortAttemptPerGroup, (n) => setOpts({ ...opts, shortAttemptPerGroup: n }), 8, "sa", "Short: attempt per group of 8")}
-                {num(opts.longAttempt, (n) => setOpts({ ...opts, longAttempt: n }), Math.max(1, longQs), "la", `Long: attempt any (of ${longQs})`)}
-                {num(opts.objectiveMin, (n) => setOpts({ ...opts, objectiveMin: n }), 60, "om", "MCQ time (min)")}
-                {num(opts.subjectiveMin, (n) => setOpts({ ...opts, subjectiveMin: n }), 240, "sm", "Written time (min)")}
-              </div>
-              <p className="hint">Short questions print in groups of 8, like the board paper. Long parts (a) and (b) are paired into questions.</p>
+              {num(opts.shortAttemptPerGroup, (n) => setOpts({ ...opts, shortAttemptPerGroup: n }), 8, "sa", "Short: attempt how many of each 8")}
+              {num(opts.longAttempt, (n) => setOpts({ ...opts, longAttempt: n }), Math.max(1, longQs), "la", `Long: attempt how many of ${longQs}`)}
+              {num(opts.objectiveMin, (n) => setOpts({ ...opts, objectiveMin: n }), 60, "om", "MCQ time (minutes)")}
+              {num(opts.subjectiveMin, (n) => setOpts({ ...opts, subjectiveMin: n }), 240, "sm", "Written part time (minutes)")}
+              <p className="hint">Short questions print in groups of 8, like the board paper. Long questions keep the parts (a) and (b) you chose.</p>
             </fieldset>
           }
           notes={<p className="draft">Textbook-based questions are drafts awaiting teacher review. Board-paper questions are tagged on screen (tags don’t print).</p>}
@@ -232,26 +244,56 @@ export function App() {
         {header}
         <PaperScreen
           title="Board paper 2027" subtitle="Punjab Board · exact 2027 pattern · 60 marks"
-          paper={paper} catalog={catalog} subjectLabel={book.label} defaultTestName="Model Paper 2027"
+          paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("home")} backLabel={book.label}
           onNew={() => setSeed(newSeed())}
-          onSwap={(k) => { const r = swapSlot(paper, catalog.bank, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
-          notes={<p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based drafts, awaiting teacher review.</p>}
+          onSwap={(k) => { const r = swapSlot(paper, boardBank!, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          tagFor={pickTag}
+          extra={
+            <fieldset>
+              <legend>Questions from</legend>
+              <div className="seg three" role="group" aria-label="Questions from">
+                {SOURCES.map((o) => (
+                  <button key={o.id} type="button" aria-pressed={boardSrc === o.id} onClick={() => { setBoardSrc(o.id); setSeed(newSeed()); }}>{o.label}</button>
+                ))}
+              </div>
+              <p className="hint">{SOURCES.find((o) => o.id === boardSrc)!.hint} Same 2027 pattern and chapters either way.</p>
+            </fieldset>
+          }
+          notes={<p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>}
+        />
+      </>
+    );
+
+  const op = catalog.oldPapers.find((p) => p.id === oldId)!;
+
+  if (view === "remix")
+    return (
+      <>
+        {header}
+        <PaperScreen
+          title="Remixed paper" subtitle={`Same pattern as board paper ${paperLabel(op.id)}, with new questions from the 2027 syllabus`}
+          paper={paper} catalog={catalog} subjectLabel={book.label}
+          onBack={() => go("oldpaper")} backLabel={`Board paper ${paperLabel(op.id)}`}
+          onNew={() => setSeed(newSeed())} newLabel="Remix again"
+          onSwap={(k) => { const r = swapCustom(paper, catalog, liveTopicKeys(catalog), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          tagFor={pickTag}
+          notes={<p className="draft">Each question was swapped for another one from the same chapter and topic. Questions that are not in the 2027 syllabus were replaced with ones that are.{paper.warnings.length ? ` ${paper.warnings.join(" ")}` : ""}</p>}
         />
       </>
     );
 
   // old paper view
-  const op = catalog.oldPapers.find((p) => p.id === oldId)!;
   const outCount = op.items.filter((i) => i.st !== "cur").length;
   return (
     <>
       {header}
       <PaperScreen
         title={`Board paper ${paperLabel(op.id)}`} subtitle={`${op.board} · annual ${op.year} · old textbook`}
-        paper={paper} catalog={catalog} subjectLabel={book.label} defaultTestName={`Board Paper ${op.year} (Group ${op.group})`}
+        paper={paper} catalog={catalog} subjectLabel={book.label}
         onBack={() => go("oldpapers")} backLabel="Old papers"
         tagFor={boardTag}
+        actions={<button type="button" className="btn" onClick={() => { setSeed(newSeed()); go("remix"); }}>Remix into a new paper</button>}
         notes={<p className="warn">{outCount} of {op.items.length} questions are not in the 2027 syllabus; they are tagged on screen (tags don’t print). Answers for board short and long questions are not in our bank yet.{op.note ? ` Note: ${op.note}` : ""}</p>}
       />
     </>

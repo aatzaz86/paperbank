@@ -1,13 +1,16 @@
 "use client";
 // Step 4: pick MCQs, short and long questions from the chosen topics.
-import { useMemo, useState } from "react";
+// Long questions are built by the teacher: each question gets a part (a) and a part (b) of their choice.
+import { useEffect, useMemo, useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { paperLabel, poolFor } from "@/lib/catalog";
-import type { Picks } from "@/lib/custom";
+import { NOT_2027, paperLabel, poolFor } from "@/lib/catalog";
+import { addLongPart, longIds, removeLongPart, type LongPick, type Picks } from "@/lib/custom";
 import { rng, shuffle } from "@/lib/generator";
 import type { QItem, QuestionType } from "@/lib/types";
+import { NumberBox } from "./NumberBox";
 
-type Filter = "all" | "repeated" | "board" | "bank";
+type Filter = "all" | "repeated" | "board" | "bank" | "selected";
+type Part = "a" | "b";
 
 interface Props {
   catalog: Catalog;
@@ -21,7 +24,7 @@ interface Props {
 const TABS: { type: QuestionType; label: string; unit: string }[] = [
   { type: "mcq", label: "MCQs", unit: "MCQs" },
   { type: "short", label: "Short", unit: "short questions" },
-  { type: "long", label: "Long", unit: "long parts" },
+  { type: "long", label: "Long", unit: "long questions" },
 ];
 
 const DEFAULT_ADD: Record<QuestionType, number> = { mcq: 12, short: 8, long: 3 };
@@ -37,42 +40,118 @@ function autoOrder(pool: QItem[], seed: number): QItem[] {
   return [...rep, ...mixed];
 }
 
+const short = (t: string, n = 90) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
+
 export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake }: Props) {
   const [tab, setTab] = useState<QuestionType>("mcq");
+  const [part, setPart] = useState<Part>("a");
+  const [target, setTarget] = useState<number | null>(null); // long question waiting for a part
   const [filter, setFilter] = useState<Filter>("all");
   const [search, setSearch] = useState("");
   const [add, setAdd] = useState(DEFAULT_ADD);
   const [seed, setSeed] = useState(7);
+  const [toast, setToast] = useState("");
+
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(""), 3200);
+    return () => clearTimeout(t);
+  }, [toast]);
 
   const pools = useMemo(
     () => ({ mcq: poolFor(catalog, topicKeys, "mcq"), short: poolFor(catalog, topicKeys, "short"), long: poolFor(catalog, topicKeys, "long") }),
     [catalog, topicKeys],
   );
-  const pool = pools[tab];
-  const chosen = new Set(picks[tab]);
+  const pool = tab === "long" ? pools.long.filter((i) => i.part === part) : pools[tab];
+  const chosenIds = tab === "long" ? longIds(picks.long) : picks[tab];
+  const chosen = new Set(chosenIds);
+  const count = (t: QuestionType) => (t === "long" ? picks.long.length : picks[t].length);
 
   const shown = pool
-    .filter((i) => filter === "all" || (filter === "repeated" ? (i.asked ?? 0) >= 2 : i.source === filter))
+    .filter((i) => {
+      if (filter === "all") return true;
+      if (filter === "selected") return chosen.has(i.id);
+      if (filter === "repeated") return (i.asked ?? 0) >= 2;
+      return i.source === filter;
+    })
     .filter((i) => !search.trim() || i.q.toLowerCase().includes(search.trim().toLowerCase()))
     .sort((a, b) => (filter === "repeated" ? (b.asked ?? 0) - (a.asked ?? 0) : 0) || (a.ch ?? 0) - (b.ch ?? 0) || (a.sec ?? "").localeCompare(b.sec ?? "", undefined, { numeric: true }));
 
-  const toggle = (id: string) =>
-    onPicks({ ...picks, [tab]: chosen.has(id) ? picks[tab].filter((x) => x !== id) : [...picks[tab], id] });
+  const setLong = (long: LongPick[]) => onPicks({ ...picks, long });
+
+  const toggle = (i: QItem) => {
+    if (tab !== "long") {
+      onPicks({ ...picks, [tab]: chosen.has(i.id) ? picks[tab].filter((x) => x !== i.id) : [...picks[tab], i.id] });
+      return;
+    }
+    if (chosen.has(i.id)) {
+      setLong(removeLongPart(picks.long, i.id));
+      return;
+    }
+    const next = addLongPart(picks.long, i.id, part, target ?? undefined);
+    const at = next.findIndex((p) => p[part] === i.id);
+    setLong(next);
+    setTarget(null);
+    setToast(`Added as part (${part}) of long question ${at + 1}.`);
+  };
 
   const addForMe = () => {
-    const free = autoOrder(pool.filter((i) => !chosen.has(i.id)), seed);
     setSeed((s) => s + 1);
-    let extra: string[];
-    if (tab === "long") {
-      const as = free.filter((i) => i.part !== "b").slice(0, add.long).map((i) => i.id);
-      const bs = free.filter((i) => i.part === "b").slice(0, add.long).map((i) => i.id);
-      extra = [...as, ...bs];
-    } else extra = free.slice(0, add[tab]).map((i) => i.id);
-    onPicks({ ...picks, [tab]: [...picks[tab], ...extra] });
+    const n = add[tab];
+    if (tab !== "long") {
+      const extra = autoOrder(pools[tab].filter((i) => !chosen.has(i.id)), seed).slice(0, n).map((i) => i.id);
+      if (!extra.length) return setToast(`All ${TABS.find((t) => t.type === tab)!.unit} from these topics are already in your paper.`);
+      onPicks({ ...picks, [tab]: [...picks[tab], ...extra] });
+      setFilter("selected");
+      const what = extra.length === 1 ? (tab === "mcq" ? "MCQ" : "short question") : TABS.find((t) => t.type === tab)!.unit;
+      return setToast(`Added ${extra.length} ${what}${extra.length < n ? " (that is all that was left)" : ""}.`);
+    }
+    // long: complete questions missing a part first, then make new ones; (b) from a different chapter than (a) when possible
+    const usedNow = new Set(longIds(picks.long));
+    const freeA = autoOrder(pools.long.filter((i) => i.part === "a" && !usedNow.has(i.id)), seed);
+    const freeB = autoOrder(pools.long.filter((i) => i.part === "b" && !usedNow.has(i.id)), seed + 1);
+    const takeB = (avoidCh: number | null) => {
+      const k = freeB.findIndex((i) => i.ch !== avoidCh);
+      return k >= 0 ? freeB.splice(k, 1)[0] : freeB.shift();
+    };
+    const long = picks.long.map((p) => ({ ...p }));
+    for (const p of long) {
+      if (!p.a && freeA.length) p.a = freeA.shift()!.id;
+      if (!p.b && freeB.length) p.b = takeB(p.a ? catalog.byId.get(p.a)?.ch ?? null : null)?.id ?? null;
+    }
+    let made = 0;
+    while (made < n && (freeA.length || freeB.length)) {
+      const a = freeA.shift();
+      const b = takeB(a?.ch ?? null);
+      long.push({ a: a?.id ?? null, b: b?.id ?? null });
+      made++;
+    }
+    if (!made && long.every((p, k) => p.a === picks.long[k].a && p.b === picks.long[k].b))
+      return setToast("All long question parts from these topics are already in your paper.");
+    setLong(long);
+    setToast(`Added ${made} long question${made === 1 ? "" : "s"}. Change any part below.`);
   };
 
   const repeatedCount = pool.filter((i) => (i.asked ?? 0) >= 2).length;
   const total = picks.mcq.length + picks.short.length + picks.long.length;
+  const unit = TABS.find((t) => t.type === tab)!;
+  const chooseFor = (k: number, p: Part) => {
+    setTarget(k);
+    setPart(p);
+    setFilter("all");
+    setToast(`Now tick a part (${p}) below for long question ${k + 1}.`);
+  };
+
+  const meta = (i: QItem) => (
+    <span className="qmeta">
+      <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch ?? 0]?.find((t) => t.sec === i.sec)?.name}</span>
+      {i.type === "long" && <span>{i.marks} marks</span>}
+      {i.st === "rem" && <span className="not27">{NOT_2027}</span>}
+      {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map(paperLabel).join(", ")})</span>}
+      {i.source === "board" && (i.asked ?? 0) < 2 && <span className="board">Board paper {paperLabel(i.papers![0])}</span>}
+      {i.source === "bank" && <span className="bankt">Textbook p. {i.page}</span>}
+    </span>
+  );
 
   return (
     <main className="step">
@@ -84,15 +163,59 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
 
       <div className="tabs" role="tablist">
         {TABS.map((t) => (
-          <button key={t.type} type="button" role="tab" aria-selected={tab === t.type} onClick={() => setTab(t.type)}>
-            {t.label} <span className="pill">{picks[t.type].length}</span>
+          <button key={t.type} type="button" role="tab" aria-selected={tab === t.type} onClick={() => { setTab(t.type); setTarget(null); if (filter === "selected") setFilter("all"); }}>
+            {t.label} <span className="pill">{count(t.type)}</span>
           </button>
         ))}
       </div>
 
+      {tab === "long" && (
+        <section className="longbuild" aria-label="Your long questions">
+          <h3>Your long questions <span>({picks.long.length})</span></h3>
+          {picks.long.length === 0 ? (
+            <p className="hint">Tick a part (a) and a part (b) below, or press “Add” and change any part you don’t like.</p>
+          ) : (
+            <ol>
+              {picks.long.map((p, k) => (
+                <li key={k} className={target === k ? "on" : ""}>
+                  {(["a", "b"] as const).map((pt) => {
+                    const it = p[pt] ? catalog.byId.get(p[pt]!) : undefined;
+                    return (
+                      <div key={pt} className={`lp${target === k && part === pt ? " wait" : ""}`}>
+                        <b>({pt})</b>
+                        {it ? (
+                          <>
+                            <span className="lt">{short(it.q)} <small>Ch {it.ch} · {it.marks} marks</small>{it.st === "rem" && <em className="not27">{NOT_2027}</em>}</span>
+                            <button type="button" className="link" onClick={() => { setLong(picks.long.map((q, j) => (j === k ? { ...q, [pt]: null } : q))); chooseFor(k, pt); }}>Change</button>
+                            <button type="button" className="x" aria-label={`Remove part (${pt}) of question ${k + 1}`} onClick={() => setLong(removeLongPart(picks.long, it.id))}>×</button>
+                          </>
+                        ) : (
+                          <button type="button" className="link" onClick={() => chooseFor(k, pt)}>
+                            {target === k && part === pt ? `Choosing part (${pt})… tick one below` : `+ Choose part (${pt})`}
+                          </button>
+                        )}
+                      </div>
+                    );
+                  })}
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
+      )}
+
       <div className="toolbar">
+        {tab === "long" && (
+          <div className="seg" role="group" aria-label="Which part">
+            {(["a", "b"] as const).map((p) => (
+              <button key={p} type="button" aria-pressed={part === p} onClick={() => setPart(p)}>
+                Part ({p}) <small>{p === "a" ? "theory" : "numerical / theory"}</small>
+              </button>
+            ))}
+          </div>
+        )}
         <div className="chips" role="group" aria-label="Filter">
-          {([["all", "All"], ["repeated", `Most repeated (${repeatedCount})`], ["board", "Board papers"], ["bank", "Textbook-based"]] as [Filter, string][]).map(([f, l]) => (
+          {([["all", "All"], ["repeated", `Most repeated (${repeatedCount})`], ["board", "Board papers"], ["bank", "Textbook-based"], ["selected", `Selected (${pool.filter((i) => chosen.has(i.id)).length})`]] as [Filter, string][]).map(([f, l]) => (
             <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l}</button>
           ))}
         </div>
@@ -101,32 +224,25 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
 
       <div className="addrow">
         <span>Add</span>
-        <input type="number" min={1} max={40} value={add[tab]} aria-label="How many to add"
-          onChange={(e) => setAdd({ ...add, [tab]: Math.max(1, Math.min(40, Math.floor(Number(e.target.value) || 1))) })} />
-        <span>{tab === "long" ? "long questions (a + b)" : TABS.find((t) => t.type === tab)!.unit} for me</span>
+        <NumberBox value={add[tab]} min={1} max={40} label={`How many ${unit.unit} to add`} onChange={(n) => setAdd({ ...add, [tab]: n })} />
+        <span>{tab === "long" ? "long questions (a + b)" : unit.unit} for me</span>
         <button type="button" className="btn" onClick={addForMe}>Add</button>
         <span className="hint">Most repeated board questions come first.</span>
-        {picks[tab].length > 0 && <button type="button" className="link" onClick={() => onPicks({ ...picks, [tab]: [] })}>Clear {TABS.find((t) => t.type === tab)!.label.toLowerCase()}</button>}
+        {count(tab) > 0 && <button type="button" className="link" onClick={() => { onPicks({ ...picks, [tab]: [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
       </div>
 
       {shown.length === 0 ? (
-        <p className="empty">No questions match. Try another filter or add more topics.</p>
+        <p className="empty">{filter === "selected" ? "Nothing selected here yet." : "No questions match. Try another filter or add more topics."}</p>
       ) : (
         <ul className="qlist">
           {shown.map((i) => (
             <li key={i.id} className={chosen.has(i.id) ? "on" : ""}>
               <label>
-                <input type="checkbox" checked={chosen.has(i.id)} onChange={() => toggle(i.id)} />
+                <input type="checkbox" checked={chosen.has(i.id)} onChange={() => toggle(i)} />
                 <span className="qbody">
                   <span className="qtext">{i.type === "long" && <b>({i.part}) </b>}{i.q}</span>
                   {i.type === "mcq" && i.o && <span className="qopts">{i.o.map((o, k) => <span key={k} className={k === i.a ? "right" : ""}>({"abcd"[k]}) {o}</span>)}</span>}
-                  <span className="qmeta">
-                    <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch ?? 0]?.find((t) => t.sec === i.sec)?.name}</span>
-                    {i.type === "long" && <span>{i.marks} marks</span>}
-                    {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map(paperLabel).join(", ")})</span>}
-                    {i.source === "board" && (i.asked ?? 0) < 2 && <span className="board">Board paper {paperLabel(i.papers![0])}</span>}
-                    {i.source === "bank" && <span className="bankt">Textbook p. {i.page}</span>}
-                  </span>
+                  {meta(i)}
                 </span>
               </label>
             </li>
@@ -135,9 +251,10 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       )}
 
       <div className="stickybar">
-        <span>{picks.mcq.length} MCQs · {picks.short.length} short · {picks.long.length} long parts</span>
+        <span>{picks.mcq.length} MCQs · {picks.short.length} short · {picks.long.length} long</span>
         <button type="button" className="btn main" disabled={!total} onClick={onMake}>Make paper →</button>
       </div>
+      <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>
     </main>
   );
 }

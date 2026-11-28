@@ -6,6 +6,7 @@ import type { Catalog } from "@/lib/catalog";
 import { loadSchool, saveSchool, SET_NAMES, type SchoolDetails } from "@/lib/school";
 import { printOrSave } from "@/lib/exportPaper";
 import { PaperView } from "./PaperView";
+import { toUrdu } from "@/lib/urdu";
 
 interface Props {
   title: string;
@@ -17,18 +18,17 @@ interface Props {
   backLabel: string;
   onSwap?: (slotKey: string) => boolean;
   onNew?: () => void;
+  newLabel?: string;
   tagFor?: (item: QItem) => string | null;
   notes?: ReactNode;
   extra?: ReactNode;
-  defaultTestName?: string;
+  /** Extra buttons in the top bar, next to Print. */
+  actions?: ReactNode;
 }
 
-export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onNew, tagFor, notes, extra, defaultTestName }: Props) {
+export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onNew, newLabel = "New questions", tagFor, notes, extra, actions }: Props) {
   // This screen only appears after a click, never during the static build, so reading saved details here is safe.
-  const [school, setSchool] = useState<SchoolDetails>(() => {
-    const s = loadSchool();
-    return defaultTestName ? { ...s, testName: defaultTestName } : s;
-  });
+  const [school, setSchool] = useState<SchoolDetails>(loadSchool);
   const [set, setSet] = useState(0);
   const [showKey, setShowKey] = useState(false);
   const [toast, setToast] = useState("");
@@ -41,17 +41,19 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
     return () => clearTimeout(t);
   }, [toast]);
 
-  const setS = (k: keyof SchoolDetails) => (e: React.ChangeEvent<HTMLInputElement>) => setSchool((s) => ({ ...s, [k]: e.target.value }));
+  const setS = (k: "school" | "testName" | "date") => (e: React.ChangeEvent<HTMLInputElement>) => setSchool((s) => ({ ...s, [k]: e.target.value }));
+  const urdu = school.urduAuto ? toUrdu(school.school) : school.schoolUrdu;
+  const printed: SchoolDetails = { ...school, schoolUrdu: urdu };
   const swap = onSwap
     ? (key: string) => {
         if (!onSwap(key)) setToast("No other question from these topics is left to swap in.");
       }
     : undefined;
 
-  const fileName = `${subjectLabel}-class${paper.cls}-${(school.testName || "paper").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-set-${SET_NAMES[set].toLowerCase()}.html`;
+  const fileName = `${subjectLabel}-class${paper.cls}-${(school.testName.trim() || "paper").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-set-${SET_NAMES[set].toLowerCase()}.html`;
   const print = async () => {
     setBusy(true);
-    const msg = await printOrSave(fileName, `${school.testName} · ${subjectLabel} · Class ${paper.cls} · Paper ${SET_NAMES[set]}`);
+    const msg = await printOrSave(fileName, [school.testName.trim(), subjectLabel, `Class ${paper.cls}`, `Paper ${SET_NAMES[set]}`].filter(Boolean).join(" · "));
     setBusy(false);
     if (msg) setToast(msg);
   };
@@ -64,15 +66,26 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         <p className="sub">{subtitle}</p>
         {extra}
         <fieldset>
-          <legend>School details</legend>
-          <label htmlFor="school">School name</label>
-          <input id="school" type="text" value={school.school} onChange={setS("school")} />
-          <label htmlFor="urdu">School name in Urdu (optional)</label>
-          <input id="urdu" type="text" dir="rtl" className="ur" value={school.schoolUrdu} onChange={setS("schoolUrdu")} />
-          <div className="grid2">
-            <div><label htmlFor="test">Test name</label><input id="test" type="text" value={school.testName} onChange={setS("testName")} /></div>
-            <div><label htmlFor="date">Date</label><input id="date" type="text" placeholder="e.g. 5 Dec 2026" value={school.date} onChange={setS("date")} /></div>
-          </div>
+          <legend>Paper heading</legend>
+          <label htmlFor="school">School name (English)</label>
+          <input id="school" type="text" placeholder="e.g. Govt. High School Model Town, Lahore" value={school.school} onChange={setS("school")} />
+          <label className="check"><input type="checkbox" checked={school.urduOn} onChange={(e) => setSchool((s) => ({ ...s, urduOn: e.target.checked }))} /> <span>Also print the name in Urdu</span></label>
+          {school.urduOn && (
+            <>
+              <label htmlFor="urdu" className="sr">School name in Urdu</label>
+              <input id="urdu" type="text" dir="rtl" lang="ur" className="ur" placeholder="خود لکھا جائے گا" value={urdu}
+                onChange={(e) => setSchool((s) => ({ ...s, urduAuto: false, schoolUrdu: e.target.value }))} />
+              <p className="hint">
+                {school.urduAuto ? "Written automatically from the English name. Tap it to correct the spelling." : "Your own Urdu spelling."}
+                {!school.urduAuto && <> <button type="button" className="link" onClick={() => setSchool((s) => ({ ...s, urduAuto: true }))}>Write again from English</button></>}
+              </p>
+            </>
+          )}
+          <label htmlFor="test">Paper title</label>
+          <input id="test" type="text" placeholder="e.g. First Term Test 2026" value={school.testName} onChange={setS("testName")} />
+          <p className="hint">Printed under the school name, with the subject (<b>{subjectLabel}</b>) and class (<b>{paper.cls}th</b>) added for you.</p>
+          <label htmlFor="date">Date</label>
+          <input id="date" type="text" placeholder="e.g. 5 Dec 2026" value={school.date} onChange={setS("date")} />
         </fieldset>
         <fieldset>
           <legend>Paper set</legend>
@@ -90,12 +103,13 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         <div className="bar no-print">
           <div className="total">{paper.totalMarks} marks<span> · Paper {SET_NAMES[set]}</span></div>
           <div className="actions">
-            {onNew && <button type="button" className="btn" onClick={() => { onNew(); setToast("New questions picked."); }}>New questions</button>}
+            {actions}
+            {onNew && <button type="button" className="btn" onClick={() => { onNew(); setToast("Done: new questions picked."); }}>{newLabel}</button>}
             <button type="button" className="btn main" onClick={print} disabled={busy}>{busy ? "Preparing…" : "Print / Save PDF"}</button>
           </div>
         </div>
         {notes && <div className="notes no-print">{notes}</div>}
-        <PaperView paper={paper} index={catalog.byId} school={school} set={set} subjectLabel={subjectLabel} showKey={showKey} onSwap={swap} tagFor={tagFor} />
+        <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey} onSwap={swap} tagFor={tagFor} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>
     </main>

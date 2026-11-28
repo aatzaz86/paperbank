@@ -1,8 +1,10 @@
 // Checks for the topic → question → paper flow and the old papers. Run with: npm test
 import assert from "node:assert/strict";
-import { getCatalog, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, pairLongParts, swapCustom } from "../src/lib/custom";
-import { rng } from "../src/lib/generator";
+import { bankWithBoard, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
+import { addLongPart, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
+import { generateBoardPaper, rng } from "../src/lib/generator";
+import { getPattern } from "../src/lib/bank";
+import { toUrdu } from "../src/lib/urdu";
 
 const cat = getCatalog("punjab-9-physics")!;
 assert.ok(cat, "catalog loads");
@@ -16,6 +18,7 @@ for (const i of cat.items) {
 
 // whole book pool: board questions merged by concept, no removed/old ones
 const all = live;
+assert.deepEqual([...liveTopicKeys(cat)].sort(), [...live].sort());
 for (const t of ["mcq", "short", "long"] as const) {
   const pool = poolFor(cat, all, t);
   assert.ok(pool.length > 0);
@@ -23,6 +26,11 @@ for (const t of ["mcq", "short", "long"] as const) {
   assert.equal(new Set(keys).size, keys.length, `${t}: one entry per board concept`);
   assert.ok(pool.every((i) => i.source === "bank" || i.st === "cur"));
 }
+
+// a removed topic ticked by the teacher gives its past board questions (marked rem), never old-book ones
+const remTopic = cat.items.find((i) => i.source === "board" && i.st === "rem")!;
+const remPool = poolFor(cat, new Set([topicKey(remTopic.ch!, remTopic.sec!)]), remTopic.type);
+assert.ok(remPool.length > 0 && remPool.every((i) => i.st === "rem"));
 
 // one topic only gives questions from that topic
 const one = new Set([topicKey(2, "2.12")]);
@@ -38,8 +46,17 @@ assert.ok(rep.every((i) => new Set(i.papers).size === i.asked));
 const mcq = poolFor(cat, all, "mcq").slice(0, 12).map((i) => i.id);
 const short = poolFor(cat, all, "short").slice(0, 16).map((i) => i.id);
 const longPool = poolFor(cat, all, "long");
-const long = [...longPool.filter((i) => i.part === "a").slice(0, 3), ...longPool.filter((i) => i.part === "b").slice(0, 3)].map((i) => i.id);
-assert.equal(pairLongParts(cat, long).length, 3);
+const as = longPool.filter((i) => i.part === "a").slice(0, 3).map((i) => i.id);
+const bs = longPool.filter((i) => i.part === "b").slice(0, 3).map((i) => i.id);
+// teacher builds long questions part by part: b's fill the questions that have only an a
+let long = as.reduce((l, id) => addLongPart(l, id, "a"), [] as ReturnType<typeof addLongPart>);
+long = bs.reduce((l, id) => addLongPart(l, id, "b"), long);
+assert.deepEqual(long.map((p) => [p.a, p.b]), as.map((a, k) => [a, bs[k]]));
+// teacher's chosen (b) goes into the question they pointed at
+const chosenB = longPool.filter((i) => i.part === "b")[5].id;
+const moved = addLongPart(long.map((p, k) => (k === 1 ? { ...p, b: null } : p)), chosenB, "b", 1);
+assert.equal(moved[1].b, chosenB);
+assert.equal(removeLongPart(removeLongPart(long, as[0]), bs[0]).length, 2, "an empty question disappears");
 const paper = buildCustomPaper(cat, { mcq, short, long }, DEFAULT_CUSTOM, 5, 9, "physics");
 assert.equal(paper.sections.filter((s) => s.type === "short").length, 2, "16 shorts print as two groups of 8");
 const longMarks = paper.sections.filter((s) => s.type === "long").map((s) => s.marksEach);
@@ -52,6 +69,49 @@ const after = p2.sections.flatMap((s) => s.slots).find((s) => s.key === ls.key)!
 assert.equal(cat.byId.get(after.pick!)!.part, ls.part);
 const ids = p2.sections.flatMap((s) => s.slots.map((x) => x.pick));
 assert.equal(new Set(ids).size, ids.length);
+
+// a question with only part (a) still prints
+const single = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, 9, "physics");
+assert.equal(single.sections[0].slots.length, 1);
+
+// board paper from past questions: same pattern, no gaps, past questions used
+const pattern = getPattern("physics", 9)!;
+const { bank: mb, boardScore } = bankWithBoard(cat);
+for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
+  const bp = generateBoardPaper(pattern, mb, 11, { prefer: boardScore, weight: w });
+  assert.equal(bp.totalMarks, 60);
+  assert.equal(bp.warnings.length, 0, bp.warnings.join("; "));
+  const picks = bp.sections.flatMap((s) => s.slots.map((x) => x.pick!));
+  assert.equal(new Set(picks).size, picks.length);
+  const fromBoard = picks.filter((id) => boardScore.has(id)).length;
+  assert.ok(fromBoard >= min, `weight ${w}: ${fromBoard} board questions`);
+  for (const id of picks) assert.ok(!boardScore.has(id) || cat.byId.get(id)!.st === "cur");
+}
+
+// remix: same layout, nothing out of syllabus, nothing from the original paper
+for (const op of cat.oldPapers) {
+  const base = oldPaperToPaper(op, 9, "physics");
+  const rx = remixOldPaper(cat, op, 3, 9, "physics");
+  assert.equal(rx.totalMarks, base.totalMarks);
+  assert.deepEqual(rx.sections.map((s) => s.slots.length), base.sections.map((s) => s.slots.length));
+  const oldConcepts = new Set(op.items.map((i) => `${i.type}|${i.key}`));
+  const picks = rx.sections.flatMap((s) => s.slots.map((x) => x.pick));
+  assert.ok(picks.every(Boolean), `${op.id} remix fills every place`);
+  assert.equal(new Set(picks).size, picks.length);
+  for (const id of picks) {
+    const it = cat.byId.get(id!)!;
+    assert.ok(it.source === "bank" || (it.st === "cur" && !oldConcepts.has(`${it.type}|${it.key}`)), `${op.id}: ${id}`);
+  }
+  rx.sections.filter((s) => s.type === "long").forEach((s, k) => {
+    const b = base.sections.filter((x) => x.type === "long")[k];
+    assert.deepEqual(s.slots.map((x) => x.part), b.slots.map((x) => x.part));
+  });
+}
+
+// Urdu school name
+assert.equal(toUrdu("Govt. High School Model Town, Lahore"), "گورنمنٹ ہائی اسکول ماڈل ٹاؤن، لاہور");
+assert.equal(toUrdu("GGHS No. 2 Gujranwala"), "جی جی ایچ ایس نمبر 2 گوجرانوالہ");
+assert.equal(toUrdu(""), "");
 
 // old papers rebuild to 60 marks with 12 MCQs, 24 short, 6 long parts
 for (const op of cat.oldPapers) {

@@ -1,14 +1,21 @@
 # PaperKit: project notes for Claude
 
 PaperKit makes board-pattern test papers for Pakistani schools. The owner is not a programmer:
-explain changes in plain words, make small steps, and keep the app working after every step.
+explain changes in plain words (he writes in Roman Urdu; reply the same way), make small steps, and keep the app working after every step.
+The owner is building a BRAND: every screen should look finished and trustworthy. No placeholder text on printed papers, no rough edges.
 
 ## What exists today
 - Next.js 16 + React 19 + TypeScript, static export (`output: "export"` in `next.config.ts`). No server, no database yet.
 - One page app, flow in `src/components/App.tsx`: class → book → book home with three cards:
-  1. Make your own paper: `TopicPicker.tsx` (whole book / chapters / topics) → `QuestionPicker.tsx` (MCQs, Short, Long tabs; filters for most repeated / board / our bank) → `PaperScreen.tsx`.
-  2. Board paper 2027: full paper from the pattern → `PaperScreen.tsx`.
-  3. Old papers: `OldPapers.tsx` (papers by year + most repeated MCQs/short/long).
+  1. Make your own paper: `TopicPicker.tsx` (whole book / chapters / topics) → `QuestionPicker.tsx` (MCQs, Short, Long tabs; filters most repeated / board / textbook / selected) → `PaperScreen.tsx`.
+     Long questions: the teacher builds each one from a part (a) and a part (b) of their choice (`LongPick` in `custom.ts`).
+  2. Board paper 2027: full paper from the pattern; "Questions from" = Textbook / Mix / Past papers (most repeated first).
+  3. Old papers: `OldPapers.tsx` (papers by year + most repeated). Any old paper can be printed as it was, or remixed (`remixOldPaper`): same layout and chapters, new 2027-syllabus questions.
+- Owner's rules (do not undo):
+  - Never strike out topics or questions outside the syllabus. Show the label "Not in 2027" (`NOT_2027`) next to them; the teacher may still pick them.
+  - Paper heading: school name in English, Urdu name under it written automatically (`src/lib/urdu.ts`), optional, editable. The line under it = teacher's own paper title + subject + class (filled in). Never pre-fill a title like "Board Paper 2025".
+  - Number boxes use `NumberBox.tsx` (free typing + − / + buttons). Plain number inputs that clamp on every key were a bug.
+  - No two near-identical questions in one generated paper (`similar` in `catalog.ts`).
 - `PaperScreen.tsx` = sidebar (school details, sets, answer key) + `PaperView.tsx` (printed paper + key).
 - `src/lib/catalog.ts` joins bank + topics + old papers into one list of `QItem`s (`poolFor`, `mostRepeated`).
 - `src/lib/custom.ts` builds the teacher's own paper and turns an old paper into a printable paper.

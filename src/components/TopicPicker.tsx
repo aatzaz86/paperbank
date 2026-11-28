@@ -2,7 +2,7 @@
 // Step 3: choose chapters and topics (or the whole book).
 import { useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { topicKey } from "@/lib/catalog";
+import { NOT_2027, topicKey } from "@/lib/catalog";
 import type { ChapterInfo } from "@/lib/types";
 
 interface Props {
@@ -24,21 +24,30 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
     keys.forEach((k) => (on ? next.add(k) : next.delete(k)));
     onChange(next);
   };
-  const countIn = (ch: number, sec: string) =>
-    catalog.items.filter((i) => i.ch === ch && i.sec === sec && (i.source === "bank" || i.st === "cur")).length;
+  const countIn = (ch: number, sec: string) => {
+    const keys = new Set<string>();
+    let n = 0;
+    for (const i of catalog.items) {
+      if (i.ch !== ch || i.sec !== sec || i.st === "old") continue;
+      if (i.source === "bank") n++;
+      else keys.add(`${i.type}|${i.key}`); // a board question asked in several papers counts once
+    }
+    return n + keys.size;
+  };
+  const extra = [...selected].filter((k) => !allKeys.includes(k)).length;
 
   return (
     <main className="step">
       <div className="stephead">
         <h2>Choose topics</h2>
-        <p>Tick whole chapters, open a chapter to pick single topics, or take the whole book.</p>
+        <p>Tick whole chapters, open a chapter to pick single topics, or take the whole book. Topics marked “{NOT_2027}” are left out unless you tick them yourself.</p>
       </div>
       <div className="toolbar">
         <button type="button" className={`btn${wholeBook ? " main" : ""}`} aria-pressed={wholeBook} onClick={() => setMany(allKeys, !wholeBook)}>
           {wholeBook ? "✓ Whole book selected" : "Select whole book"}
         </button>
         {selected.size > 0 && <button type="button" className="btn" onClick={() => onChange(new Set())}>Clear</button>}
-        <span className="count">{selected.size} topic{selected.size === 1 ? "" : "s"} selected</span>
+        <span className="count">{selected.size} topic{selected.size === 1 ? "" : "s"} selected{extra ? ` (${extra} not in 2027)` : ""}</span>
       </div>
 
       <ul className="chapters">
@@ -63,17 +72,11 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
                 <ul className="topics">
                   {(catalog.topics[c.no] ?? []).map((t) => {
                     const k = topicKey(c.no, t.sec);
-                    if (t.removed)
-                      return (
-                        <li key={k} className="removed">
-                          <span>{t.sec} {t.name}</span><em>Not in 2027 syllabus</em>
-                        </li>
-                      );
                     return (
-                      <li key={k}>
+                      <li key={k} className={t.removed ? "out" : undefined}>
                         <label className="check">
                           <input type="checkbox" checked={selected.has(k)} onChange={() => setMany([k], !selected.has(k))} />
-                          <span>{t.sec} {t.name}</span>
+                          <span>{t.sec} {t.name}{t.removed && <em className="not27">{NOT_2027}</em>}</span>
                         </label>
                         <span className="n">{countIn(c.no, t.sec)} questions</span>
                       </li>

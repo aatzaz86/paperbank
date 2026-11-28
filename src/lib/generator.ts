@@ -12,6 +12,7 @@ import type {
   QuestionType,
   Slot,
 } from "./types";
+import { similar } from "./catalog";
 
 // ---------- seeded random numbers
 
@@ -56,10 +57,52 @@ function countFor(bank: QuestionBank, type: QuestionType, ch: number, part?: "a"
   return bank.long.filter((q) => q.ch === ch && q.status !== "rejected" && (!part || q.part === part)).length;
 }
 
-function fill(bank: QuestionBank, slots: Slot[], used: Set<string>, rand: () => number) {
+/**
+ * Where questions should come from. `prefer` scores questions to favour (e.g. past board questions,
+ * scored by how often they were asked); `weight` is the chance (0–1) of taking a favoured one when available.
+ */
+export interface Preference {
+  prefer: Map<string, number>;
+  weight: number;
+}
+
+function choose(c: string[], rand: () => number, pref?: Preference): string | null {
+  if (!c.length) return null;
+  if (pref && pref.weight > 0) {
+    const fav = c.filter((id) => pref.prefer.has(id));
+    if (fav.length && rand() < pref.weight) {
+      // more often asked → more likely picked
+      const total = fav.reduce((n, id) => n + pref.prefer.get(id)! ** 2, 0);
+      let r = rand() * total;
+      for (const id of fav) if ((r -= pref.prefer.get(id)! ** 2) <= 0) return id;
+      return fav[fav.length - 1];
+    }
+    if (pref.weight < 1) {
+      const rest = c.filter((id) => !pref.prefer.has(id));
+      if (rest.length) return rest[Math.floor(rand() * rest.length)];
+    }
+  }
+  return c[Math.floor(rand() * c.length)];
+}
+
+const TEXT = new WeakMap<QuestionBank, Map<string, string>>();
+
+/** Leave out questions that ask nearly the same thing as one already in the paper (when anything else is left). */
+function unlike(bank: QuestionBank, c: string[], used: Set<string>): string[] {
+  if (!used.size) return c;
+  let text = TEXT.get(bank);
+  if (!text) {
+    text = new Map([...bank.mcq, ...bank.short, ...bank.long].map((q) => [q.id, q.q]));
+    TEXT.set(bank, text);
+  }
+  const taken = [...used].map((id) => text.get(id) ?? "");
+  const ok = c.filter((id) => !taken.some((t) => similar(t, text!.get(id) ?? "")));
+  return ok.length ? ok : c;
+}
+
+function fill(bank: QuestionBank, slots: Slot[], used: Set<string>, rand: () => number, pref?: Preference) {
   for (const s of slots) {
-    const c = candidates(bank, s, used);
-    s.pick = c.length ? c[Math.floor(rand() * c.length)] : null;
+    s.pick = choose(unlike(bank, candidates(bank, s, used), used), rand, pref);
     if (s.pick) used.add(s.pick);
   }
 }
@@ -72,7 +115,7 @@ const SHORT_TITLE = "Write short answers to any";
 
 // ---------- board paper (exact board pattern)
 
-export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, seed: number): Paper {
+export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, seed: number, pref?: Preference): Paper {
   const rand = rng(seed);
   const used = new Set<string>();
   const sections: PaperSection[] = [];
@@ -90,7 +133,7 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
         for (let i = 0; i < n; i++)
           slots.push({ key: `${s.id}-${slots.length + 1}`, type: s.type, ch: Number(ch), marks: s.marks_each, pick: null });
       });
-      fill(bank, slots, used, rand);
+      fill(bank, slots, used, rand, pref);
       sections.push({
         id: s.id,
         part: s.part,
@@ -118,7 +161,7 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
       taken.push(ch);
       slots.push({ key: `${s.id}-${p.label}`, type: "long", ch, part: p.label, kind: kindFor(p.label), marks: p.marks, pick: null });
     }
-    fill(bank, slots, used, rand);
+    fill(bank, slots, used, rand, pref);
     sections.push({
       id: s.id,
       part: "subjective",

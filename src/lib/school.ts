@@ -2,22 +2,24 @@
 // once logins exist they will be saved to the teacher's account.
 
 export interface SchoolDetails {
-  school: string;
-  schoolUrdu: string;
-  teacher: string;
-  testName: string;
+  school: string; // in English, as the teacher types it
+  urduOn: boolean; // also print the name in Urdu under the English name
+  urduAuto: boolean; // Urdu is written automatically from the English name (until the teacher edits it)
+  schoolUrdu: string; // the teacher's own Urdu spelling, used when urduAuto is false
+  testName: string; // the teacher's title for this paper, e.g. "First Term Test 2026"
   date: string;
 }
 
 export const DEFAULT_SCHOOL: SchoolDetails = {
-  school: "Govt. High School Model Town, Lahore",
-  schoolUrdu: "گورنمنٹ ہائی اسکول ماڈل ٹاؤن، لاہور",
-  teacher: "Mr. Ahmed Raza",
-  testName: "First Term Test",
+  school: "",
+  urduOn: true,
+  urduAuto: true,
+  schoolUrdu: "",
+  testName: "",
   date: "",
 };
 
-const KEY = "paperkit.school.v1";
+const KEY = "paperkit.school.v2";
 
 export function loadSchool(): SchoolDetails {
   try {

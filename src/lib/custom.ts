@@ -1,12 +1,35 @@
 // Papers built from questions the teacher picked, and papers rebuilt from old board papers.
 import type { Catalog } from "./catalog";
-import { poolFor } from "./catalog";
+import { liveTopicKeys, poolFor, similar } from "./catalog";
+import { rng } from "./generator";
 import type { OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
+
+/** One long question as the teacher built it: a part (a) and a part (b), either may be empty. */
+export interface LongPick {
+  a: string | null;
+  b: string | null;
+}
 
 export interface Picks {
   mcq: string[];
   short: string[];
-  long: string[];
+  long: LongPick[];
+}
+
+export const longIds = (long: LongPick[]) => long.flatMap((p) => [p.a, p.b]).filter(Boolean) as string[];
+
+/** Put one long part into the teacher's questions: fills the first question missing that part, else starts a new one. */
+export function addLongPart(long: LongPick[], id: string, part: "a" | "b", into?: number): LongPick[] {
+  const next = long.map((p) => ({ ...p }));
+  const at = into !== undefined && into < next.length && !next[into][part] ? into : next.findIndex((p) => !p[part]);
+  if (at >= 0) next[at][part] = id;
+  else next.push(part === "a" ? { a: id, b: null } : { a: null, b: id });
+  return next;
+}
+
+/** Take one long part out; a question left with no parts is removed. */
+export function removeLongPart(long: LongPick[], id: string): LongPick[] {
+  return long.map((p) => ({ a: p.a === id ? null : p.a, b: p.b === id ? null : p.b })).filter((p) => p.a || p.b);
 }
 
 export interface CustomOptions {
@@ -27,15 +50,6 @@ export const DEFAULT_CUSTOM: CustomOptions = {
 
 const chOf = (i?: QItem) => i?.ch ?? 0;
 
-/** Pair long parts into questions: each (a) with the next (b); leftovers stand alone. */
-export function pairLongParts(cat: Catalog, ids: string[]): string[][] {
-  const as = ids.filter((id) => cat.byId.get(id)?.part !== "b");
-  const bs = ids.filter((id) => cat.byId.get(id)?.part === "b");
-  const out: string[][] = [];
-  const n = Math.max(as.length, bs.length);
-  for (let i = 0; i < n; i++) out.push([as[i], bs[i]].filter(Boolean) as string[]);
-  return out;
-}
 
 export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions, seed: number, cls: number, subject: string): Paper {
   const sections: PaperSection[] = [];
@@ -57,12 +71,12 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
       slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks: 2, pick: id })),
     });
   }
-  const longs = pairLongParts(cat, picks.long);
+  const longs = picks.long.filter((p) => p.a || p.b);
   const longAttempt = Math.min(longs.length, Math.max(1, opts.longAttempt));
-  longs.forEach((ids, i) => {
-    const slots: Slot[] = ids.map((id, k) => {
+  longs.forEach((pair, i) => {
+    const slots: Slot[] = (["a", "b"] as const).filter((part) => pair[part]).map((part) => {
+      const id = pair[part]!;
       const it = cat.byId.get(id);
-      const part = (it?.part ?? (k === 0 ? "a" : "b")) as "a" | "b";
       return { key: `L-${i}-${part}`, type: "long", ch: chOf(it), part, marks: it?.marks ?? (part === "a" ? 4 : 5), pick: id };
     });
     sections.push({
@@ -146,4 +160,44 @@ export function oldPaperToPaper(op: OldPaper, cls: number, subject: string): Pap
     totalMarks: mcq.length + short + 2 * long9,
     time: { objective_min: 15, subjective_min: 105 }, warnings: [],
   };
+}
+
+/**
+ * Remix an old board paper: same layout, same chapter in each place, but every question is replaced
+ * by a different one from the 2027 syllabus (our textbook questions or other board questions).
+ * Places whose old question is not in the new book get a question from another chapter of the paper.
+ */
+export function remixOldPaper(cat: Catalog, op: OldPaper, seed: number, cls: number, subject: string): Paper {
+  const base = oldPaperToPaper(op, cls, subject);
+  const rand = rng(seed);
+  const live = liveTopicKeys(cat);
+  const oldKeys = new Set(op.items.map((i) => `${i.type}|${i.key}`));
+  const used = new Set<string>();
+  const chapters = [...new Set(op.items.filter((i) => i.st === "cur" && i.ch).map((i) => i.ch as number))];
+  const pools = { mcq: poolFor(cat, live, "mcq"), short: poolFor(cat, live, "short"), long: poolFor(cat, live, "long") };
+  const missing: string[] = [];
+  const sections = base.sections.map((s) => ({
+    ...s,
+    slots: s.slots.map((sl) => {
+      const old = sl.pick ? cat.byId.get(sl.pick) : undefined;
+      const fresh = pools[sl.type].filter(
+        (i) => !used.has(i.id) && !(i.source === "board" && oldKeys.has(`${i.type}|${i.key}`)) && (sl.type !== "long" || i.part === sl.part),
+      );
+      const inSyllabus = old?.st === "cur" && old.ch;
+      const tiers = inSyllabus
+        ? [fresh.filter((i) => i.ch === old!.ch && i.sec === old!.sec), fresh.filter((i) => i.ch === old!.ch), fresh]
+        : [fresh.filter((i) => i.ch !== null && chapters.includes(i.ch)), fresh];
+      const pickedText = [...used].map((id) => cat.byId.get(id)!.q);
+      const notAlike = (l: QItem[]) => l.filter((i) => !pickedText.some((t) => similar(t, i.q)));
+      const from = tiers.map(notAlike).find((t) => t.length) ?? tiers.find((t) => t.length) ?? [];
+      if (!from.length) {
+        missing.push(sl.key);
+        return { ...sl, pick: null };
+      }
+      const pick = from[Math.floor(rand() * from.length)];
+      used.add(pick.id);
+      return { ...sl, pick: pick.id, ch: pick.ch ?? sl.ch, marks: sl.marks };
+    }),
+  }));
+  return { ...base, seed, mode: "chapter", sections, chapters: chapters.sort((a, b) => a - b), warnings: missing.length ? [`${missing.length} places could not be filled.`] : [] };
 }
