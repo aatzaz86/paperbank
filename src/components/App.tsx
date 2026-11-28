@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, swapCustom, type CustomOptions, type Picks } from "@/lib/custom";
+import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, pickTest, remixOldPaper, swapCustom, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { Paper, QItem } from "@/lib/types";
@@ -11,8 +11,9 @@ import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
 import { OldPapers } from "./OldPapers";
+import { TestSetup } from "./TestSetup";
 
-type View = "home" | "topics" | "questions" | "custom" | "board" | "oldpapers" | "oldpaper" | "remix";
+type View = "home" | "topics" | "questions" | "custom" | "board" | "oldpapers" | "oldpaper" | "remix" | "tests" | "test";
 type BoardSource = "bank" | "mix" | "board";
 
 const SOURCES: { id: BoardSource; label: string; hint: string }[] = [
@@ -47,6 +48,10 @@ export function App() {
   const [override, setOverride] = useState<{ base: Paper; paper: Paper } | null>(null);
   const [oldId, setOldId] = useState<string | null>(null);
   const [boardSrc, setBoardSrc] = useState<BoardSource>("bank");
+  const [testScope, setTestScope] = useState<TestScope>("chapter");
+  const [testChs, setTestChs] = useState<number[]>([]);
+  const [testSize, setTestSize] = useState<TestSize>(TEST_SIZES.chapter);
+  const [testOpts, setTestOpts] = useState<CustomOptions>(TEST_OPTIONS.chapter);
 
   const catalog = useMemo(() => (book ? getCatalog(book.key) : null), [book]);
   const pattern = book ? getPattern(book.subject, book.cls) : null;
@@ -65,6 +70,7 @@ export function App() {
       return generateBoardPaper(pattern, boardBank!, seed, boardSrc === "bank" || !merged ? undefined : { prefer: merged.boardScore, weight: boardSrc === "mix" ? 0.5 : 1 });
     if (view === "custom")
       return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: picks.long }, opts, seed, book.cls, book.subject);
+    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed), testOpts, seed, book.cls, book.subject);
     if ((view === "oldpaper" || view === "remix") && oldId) {
       const op = catalog.oldPapers.find((p) => p.id === oldId);
       if (!op) return null;
@@ -72,7 +78,7 @@ export function App() {
     }
     return null;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc]);
+  }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc, testChs, testSize, testOpts]);
   const paper = override && override.base === basePaper ? override.paper : basePaper;
 
   const go = (v: View) => {
@@ -90,6 +96,8 @@ export function App() {
   if (book && (view === "questions" || view === "custom")) crumbs.push({ label: "Questions", on: view !== "questions" ? () => go("questions") : undefined });
   if (view === "custom") crumbs.push({ label: "Paper" });
   if (view === "board") crumbs.push({ label: "Board paper 2027" });
+  if (view === "tests" || view === "test") crumbs.push({ label: "Tests", on: view === "test" ? () => go("tests") : undefined });
+  if (view === "test") crumbs.push({ label: testScope === "chapter" ? "Chapter test" : testScope === "half" ? "Half book" : "Full book" });
   if (view === "oldpapers" || view === "oldpaper" || view === "remix") crumbs.push({ label: "Old papers", on: view !== "oldpapers" ? () => go("oldpapers") : undefined });
   if ((view === "oldpaper" || view === "remix") && oldId) crumbs.push({ label: paperLabel(oldId), on: view === "remix" ? () => go("oldpaper") : undefined });
   if (view === "remix") crumbs.push({ label: "Remix" });
@@ -159,6 +167,10 @@ export function App() {
         <main className="home">
           <h2 className="steptitle">{book.label} · Class {book.cls}</h2>
           <div className="cards big three">
+            <button type="button" className="card" onClick={() => go("tests")}>
+              <span className="cname">Make a test</span>
+              <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
+            </button>
             <button type="button" className="card" onClick={() => go("topics")}>
               <span className="cname">Make your own paper</span>
               <span className="cmeta">Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones.</span>
@@ -190,6 +202,16 @@ export function App() {
       <>
         {header}
         <QuestionPicker catalog={catalog} topicKeys={topics} picks={picks} onPicks={setPicks} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
+      </>
+    );
+
+  if (view === "tests")
+    return (
+      <>
+        {header}
+        <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs}
+          onScope={(sc) => { setTestScope(sc); setTestSize(TEST_SIZES[sc]); setTestOpts(TEST_OPTIONS[sc]); }}
+          onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
     );
 
@@ -233,6 +255,37 @@ export function App() {
             </fieldset>
           }
           notes={<p className="draft">Textbook-based questions are drafts awaiting teacher review. Board-paper questions are tagged on screen (tags don’t print).</p>}
+        />
+      </>
+    );
+  }
+
+  if (view === "test") {
+    const longQs = paper.sections.filter((x) => x.type === "long").length;
+    const what = testScope === "full" ? "Full book" : testScope === "half" ? `Half book · chapters ${testChs[0]}–${testChs[testChs.length - 1]}` : `Chapter${testChs.length > 1 ? "s" : ""} ${testChs.join(", ")}`;
+    return (
+      <>
+        {header}
+        <PaperScreen
+          title={testScope === "chapter" ? "Chapter test" : testScope === "half" ? "Half book test" : "Full book test"} subtitle={what}
+          paper={paper} catalog={catalog} subjectLabel={book.label}
+          onBack={() => go("tests")} backLabel="Change test"
+          onNew={() => setSeed(newSeed())}
+          onSwap={(k) => { const r = swapCustom(paper, catalog, topicsOfChapters(catalog, testChs), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          tagFor={pickTag}
+          extra={
+            <fieldset>
+              <legend>Test size and rules</legend>
+              {num(testSize.mcq, (n) => setTestSize({ ...testSize, mcq: n }), 40, "tm", "MCQs")}
+              {num(testSize.short, (n) => setTestSize({ ...testSize, short: n }), 40, "ts", "Short questions (groups of 8)")}
+              {num(testSize.long, (n) => setTestSize({ ...testSize, long: n }), 8, "tl", "Long questions")}
+              {num(testOpts.shortAttemptPerGroup, (n) => setTestOpts({ ...testOpts, shortAttemptPerGroup: n }), 8, "tsa", "Short: attempt how many of each 8")}
+              {num(testOpts.longAttempt, (n) => setTestOpts({ ...testOpts, longAttempt: n }), Math.max(1, longQs), "tla", `Long: attempt how many of ${longQs}`)}
+              {num(testOpts.objectiveMin, (n) => setTestOpts({ ...testOpts, objectiveMin: n }), 60, "tom", "MCQ time (minutes)")}
+              {num(testOpts.subjectiveMin, (n) => setTestOpts({ ...testOpts, subjectiveMin: n }), 240, "tsm", "Written part time (minutes)")}
+            </fieldset>
+          }
+          notes={<p className="draft">Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print).</p>}
         />
       </>
     );

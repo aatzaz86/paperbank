@@ -176,3 +176,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .viewbar .seg{flex:none}
 .viewbar .seg button{padding:0 16px}
 .viewbar .hint{margin:0}
+.card.pick[aria-checked=true]{border-color:var(--green);box-shadow:0 0 0 2px var(--green) inset}
+.testpick{margin:16px 0}
+.testpick h3{font-size:17px;margin:0 0 8px}
+.testpick .seg{max-width:560px}

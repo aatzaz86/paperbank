@@ -1603,6 +1603,40 @@
    "status": "draft"
   },
   {
+   "id": "C9-C6-M08",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 83,
+   "diff": "easy",
+   "q": "The sign used to show a reversible reaction is:",
+   "o": [
+    "→",
+    "=",
+    "⇌",
+    "↑"
+   ],
+   "a": 2,
+   "why": "Double half-arrows.",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C6-M09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 86,
+   "diff": "medium",
+   "q": "At equilibrium, the amounts of reactants and products:",
+   "o": [
+    "become zero",
+    "keep changing",
+    "become equal always",
+    "remain constant"
+   ],
+   "a": 3,
+   "why": "Rates are equal, so amounts stay constant (not necessarily equal).",
+   "status": "draft"
+  },
+  {
    "id": "C9-C7-M01",
    "ch": 7,
    "sec": "7.1",
@@ -1610,10 +1644,10 @@
    "diff": "easy",
    "q": "Citric acid is found in:",
    "o": [
-    "vinegar",
     "ant sting",
+    "sour milk",
     "lemon and orange",
-    "sour milk"
+    "vinegar"
    ],
    "a": 2,
    "why": "Table 7.1.",
@@ -1627,12 +1661,12 @@
    "diff": "easy",
    "q": "Formic acid is found in:",
    "o": [
-    "ant sting",
-    "tamarind",
     "amla",
-    "tomato"
+    "ant sting",
+    "tomato",
+    "tamarind"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Table 7.1.",
    "status": "draft"
   },
@@ -1644,12 +1678,12 @@
    "diff": "easy",
    "q": "Lactic acid is present in:",
    "o": [
+    "vinegar",
     "lemon",
     "tamarind",
-    "sour milk and curd",
-    "vinegar"
+    "sour milk and curd"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Table 7.1.",
    "status": "draft"
   },
@@ -1661,10 +1695,10 @@
    "diff": "easy",
    "q": "A base that dissolves in water is called:",
    "o": [
+    "a salt",
     "an indicator",
-    "an acid",
     "an alkali",
-    "a salt"
+    "an acid"
    ],
    "a": 2,
    "why": "Alkali, e.g. NaOH.",
@@ -1678,12 +1712,12 @@
    "diff": "easy",
    "q": "Bases turn red litmus:",
    "o": [
-    "blue",
-    "red",
     "yellow",
+    "red",
+    "blue",
     "colourless"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Bases turn red litmus blue.",
    "status": "draft"
   },
@@ -1712,12 +1746,12 @@
    "diff": "medium",
    "q": "Which of these is a weak acid?",
    "o": [
-    "CH₃COOH",
-    "H₂SO₄",
     "HCl",
-    "HNO₃"
+    "HNO₃",
+    "CH₃COOH",
+    "H₂SO₄"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Organic acids ionize only slightly.",
    "status": "draft"
   },
@@ -1729,12 +1763,12 @@
    "diff": "medium",
    "q": "Which of these is a weak base?",
    "o": [
+    "NH₄OH",
     "NaOH",
     "Ba(OH)₂",
-    "KOH",
-    "NH₄OH"
+    "KOH"
    ],
-   "a": 3,
+   "a": 0,
    "why": "NH₄OH and Al(OH)₃ ionize partially.",
    "status": "draft"
   },
@@ -1746,12 +1780,12 @@
    "diff": "medium",
    "q": "Sulphuric acid ionizes in two steps because it is:",
    "o": [
-    "monoprotic",
-    "diprotic",
     "an organic acid",
-    "a base"
+    "monoprotic",
+    "a base",
+    "diprotic"
    ],
-   "a": 1,
+   "a": 3,
    "why": "It has two replaceable protons.",
    "status": "draft"
   },
@@ -1763,9 +1797,9 @@
    "diff": "easy",
    "q": "According to Bronsted-Lowry, an acid is a:",
    "o": [
-    "electron donor",
-    "proton acceptor",
     "OH⁻ donor",
+    "proton acceptor",
+    "electron donor",
     "proton donor"
    ],
    "a": 3,
@@ -1780,12 +1814,12 @@
    "diff": "medium",
    "q": "A substance that can behave both as an acid and as a base is called:",
    "o": [
-    "saturated",
     "neutral",
-    "alkaline",
-    "amphoteric"
+    "amphoteric",
+    "saturated",
+    "alkaline"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Water is amphoteric.",
    "status": "draft"
   },
@@ -1797,12 +1831,12 @@
    "diff": "medium",
    "q": "In NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, the conjugate acid is:",
    "o": [
-    "OH⁻",
-    "NH₃",
     "NH₄⁺",
-    "H₂O"
+    "H₂O",
+    "OH⁻",
+    "NH₃"
    ],
-   "a": 2,
+   "a": 0,
    "why": "NH₄⁺ is formed when NH₃ accepts a proton.",
    "status": "draft"
   },
@@ -1814,9 +1848,9 @@
    "diff": "easy",
    "q": "Reactive metals such as Mg and Zn react with dilute acids to give a salt and:",
    "o": [
-    "oxygen",
-    "hydrogen",
     "carbon dioxide",
+    "hydrogen",
+    "oxygen",
     "chlorine"
    ],
    "a": 1,
@@ -1831,12 +1865,12 @@
    "diff": "easy",
    "q": "Acids react with metal carbonates to release:",
    "o": [
-    "CO₂",
     "O₂",
-    "NH₃",
-    "H₂"
+    "CO₂",
+    "H₂",
+    "NH₃"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Carbonate + acid → salt + water + CO₂.",
    "status": "draft"
   },
@@ -1848,12 +1882,12 @@
    "diff": "medium",
    "q": "Alkalis react with ammonium salts to liberate:",
    "o": [
-    "chlorine",
     "ammonia",
-    "hydrogen",
-    "oxygen"
+    "oxygen",
+    "chlorine",
+    "hydrogen"
    ],
-   "a": 1,
+   "a": 0,
    "why": "NH₄Cl + NaOH → NaCl + H₂O + NH₃.",
    "status": "draft"
   },
@@ -1865,12 +1899,12 @@
    "diff": "easy",
    "q": "In the modern periodic table, elements are arranged in increasing order of their:",
    "o": [
-    "atomic number",
+    "valency",
     "density",
-    "atomic mass",
-    "valency"
+    "atomic number",
+    "atomic mass"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Modern periodic law.",
    "status": "draft"
   },
@@ -1882,12 +1916,12 @@
    "diff": "easy",
    "q": "The total number of periods in the modern periodic table is:",
    "o": [
-    "8",
     "18",
+    "7",
     "9",
-    "7"
+    "8"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Seven periods.",
    "status": "draft"
   },
@@ -1899,12 +1933,12 @@
    "diff": "easy",
    "q": "The total number of groups in the modern periodic table is:",
    "o": [
-    "18",
-    "16",
     "8",
-    "7"
+    "16",
+    "7",
+    "18"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Eighteen groups.",
    "status": "draft"
   },
@@ -1917,11 +1951,11 @@
    "q": "Each period, except the first, starts with an alkali metal and ends with a:",
    "o": [
     "transition metal",
+    "noble gas",
     "halogen",
-    "metalloid",
-    "noble gas"
+    "metalloid"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Each period completes a shell.",
    "status": "draft"
   },
@@ -1933,12 +1967,12 @@
    "diff": "medium",
    "q": "Elements of group 2 are called:",
    "o": [
-    "alkaline earth metals",
-    "halogens",
+    "noble gases",
     "alkali metals",
-    "noble gases"
+    "halogens",
+    "alkaline earth metals"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Table 8.2.",
    "status": "draft"
   },
@@ -1950,12 +1984,12 @@
    "diff": "medium",
    "q": "The outermost electronic configuration of group 17 elements is:",
    "o": [
+    "ns² np⁶",
     "ns² np⁵",
     "ns²",
-    "ns¹",
-    "ns² np⁶"
+    "ns¹"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Seven outer electrons.",
    "status": "draft"
   },
@@ -1967,12 +2001,12 @@
    "diff": "medium",
    "q": "Transition metals are placed in groups:",
    "o": [
-    "18",
-    "1 and 2",
     "13 to 17",
-    "3 to 12"
+    "18",
+    "3 to 12",
+    "1 and 2"
    ],
-   "a": 3,
+   "a": 2,
    "why": "d-block elements.",
    "status": "draft"
   },
@@ -1984,10 +2018,10 @@
    "diff": "medium",
    "q": "An element with configuration 2, 8, 2 belongs to:",
    "o": [
+    "period 2, group 2",
     "period 3, group 12",
-    "period 2, group 8",
     "period 3, group 2",
-    "period 2, group 2"
+    "period 2, group 8"
    ],
    "a": 2,
    "why": "Three shells → period 3; two outer electrons → group 2.",
@@ -2001,12 +2035,12 @@
    "diff": "medium",
    "q": "Group 1 elements form ions with a charge of:",
    "o": [
-    "−1",
     "−2",
     "+2",
-    "+1"
+    "+1",
+    "−1"
    ],
-   "a": 3,
+   "a": 2,
    "why": "They lose one electron.",
    "status": "draft"
   },
@@ -2020,10 +2054,10 @@
    "o": [
     "two different bonded atoms",
     "two molecules",
-    "two identical bonded atoms",
-    "an atom and an electron"
+    "an atom and an electron",
+    "two identical bonded atoms"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Definition used in the book.",
    "status": "draft"
   },
@@ -2054,10 +2088,10 @@
    "o": [
     "increases",
     "first increases then becomes zero",
-    "stays the same",
-    "decreases"
+    "decreases",
+    "stays the same"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Nuclear charge increases while electrons enter the same shell.",
    "status": "draft"
   },
@@ -2071,10 +2105,10 @@
    "o": [
     "+738 kJ mol⁻¹",
     "−328 kJ mol⁻¹",
-    "+496 kJ mol⁻¹",
-    "+1312 kJ mol⁻¹"
+    "+1312 kJ mol⁻¹",
+    "+496 kJ mol⁻¹"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Book value.",
    "status": "draft"
   },
@@ -2086,12 +2120,12 @@
    "diff": "medium",
    "q": "Down a group, ionization energy:",
    "o": [
-    "increases",
-    "becomes zero",
     "decreases",
-    "stays constant"
+    "stays constant",
+    "increases",
+    "becomes zero"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Atomic size increases, so outer electrons are held less strongly.",
    "status": "draft"
   },
@@ -2103,12 +2137,12 @@
    "diff": "medium",
    "q": "The energy released when an electron is added to a fluorine atom is:",
    "o": [
-    "77 kJ mol⁻¹",
     "496 kJ mol⁻¹",
-    "1680 kJ mol⁻¹",
-    "328 kJ mol⁻¹"
+    "77 kJ mol⁻¹",
+    "328 kJ mol⁻¹",
+    "1680 kJ mol⁻¹"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Electron affinity of F.",
    "status": "draft"
   },
@@ -2120,12 +2154,12 @@
    "diff": "easy",
    "q": "The most electronegative element is:",
    "o": [
-    "chlorine",
-    "fluorine",
+    "nitrogen",
     "oxygen",
-    "nitrogen"
+    "fluorine",
+    "chlorine"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Fluorine (4.0).",
    "status": "draft"
   },
@@ -2138,9 +2172,9 @@
    "q": "Group 1 elements are called:",
    "o": [
     "alkali metals",
+    "noble gases",
     "transition metals",
-    "halogens",
-    "noble gases"
+    "halogens"
    ],
    "a": 0,
    "why": "They form alkalis with water.",
@@ -2155,9 +2189,9 @@
    "q": "Which alkali metal reacts most violently with water?",
    "o": [
     "All equally",
-    "Lithium",
+    "Sodium",
     "Potassium",
-    "Sodium"
+    "Lithium"
    ],
    "a": 2,
    "why": "Reactivity increases down the group: Li steadily, Na vigorously, K violently.",
@@ -2171,12 +2205,12 @@
    "diff": "medium",
    "q": "The first element of group 1 that is a gas and a non-metal is:",
    "o": [
-    "hydrogen",
     "helium",
     "sodium",
+    "hydrogen",
     "lithium"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Hydrogen.",
    "status": "draft"
   },
@@ -2188,12 +2222,12 @@
    "diff": "medium",
    "q": "Down group 1, the density of the metals generally:",
    "o": [
-    "becomes zero",
     "increases",
+    "decreases",
     "stays the same",
-    "decreases"
+    "becomes zero"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Mass increases more than volume.",
    "status": "draft"
   },
@@ -2205,12 +2239,12 @@
    "diff": "easy",
    "q": "Halogens exist as:",
    "o": [
+    "diatomic molecules",
     "triatomic molecules",
     "metal crystals",
-    "diatomic molecules",
     "monoatomic molecules"
    ],
-   "a": 2,
+   "a": 0,
    "why": "F₂, Cl₂, Br₂, I₂.",
    "status": "draft"
   },
@@ -2223,11 +2257,11 @@
    "q": "The word halogen means:",
    "o": [
     "acid-forming",
-    "salt-forming",
+    "light-giving",
     "noble",
-    "light-giving"
+    "salt-forming"
    ],
-   "a": 1,
+   "a": 3,
    "why": "They react with metals to form salts.",
    "status": "draft"
   },
@@ -2240,9 +2274,9 @@
    "q": "The oxidising power of halogens:",
    "o": [
     "decreases down the group",
-    "is the same for all",
+    "increases down the group",
     "is zero for chlorine",
-    "increases down the group"
+    "is the same for all"
    ],
    "a": 0,
    "why": "Cl₂ > Br₂ > I₂.",
@@ -2256,10 +2290,10 @@
    "diff": "medium",
    "q": "The hydrogen halide that is a liquid at ordinary temperature is:",
    "o": [
-    "HBr",
-    "HF",
     "HI",
-    "HCl"
+    "HF",
+    "HCl",
+    "HBr"
    ],
    "a": 1,
    "why": "HF is a liquid; others are gases.",
@@ -2273,12 +2307,12 @@
    "diff": "easy",
    "q": "Water in swimming pools is sterilized with:",
    "o": [
-    "chlorine",
-    "fluorine",
     "iodine",
-    "bromine"
+    "chlorine",
+    "bromine",
+    "fluorine"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Book information box.",
    "status": "draft"
   },
@@ -2290,9 +2324,9 @@
    "diff": "medium",
    "q": "In the Haber process for making ammonia, the catalyst used is:",
    "o": [
+    "platinum",
     "nickel",
     "vanadium pentoxide",
-    "platinum",
     "iron"
    ],
    "a": 3,
@@ -2308,11 +2342,11 @@
    "q": "The catalyst now preferred in the contact process for sulphuric acid is:",
    "o": [
     "Ni",
-    "Pt",
+    "V₂O₅",
     "Fe",
-    "V₂O₅"
+    "Pt"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Platinum is poisoned by arsenic, so V₂O₅ is used.",
    "status": "draft"
   },
@@ -2324,12 +2358,12 @@
    "diff": "medium",
    "q": "Catalysts used in the catalytic converter of a car are:",
    "o": [
-    "Fe, Co, Ni",
-    "Na, K and Li",
     "Cu, Ag and Au",
-    "Pt, Pd and Rh"
+    "Fe, Co, Ni",
+    "Pt, Pd and Rh",
+    "Na, K and Li"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Platinum, palladium and rhodium.",
    "status": "draft"
   },
@@ -2341,8 +2375,8 @@
    "diff": "easy",
    "q": "Noble gases show very little chemical reactivity because:",
    "o": [
-    "they have no electrons",
     "they are metals",
+    "they have no electrons",
     "they are liquids",
     "their outer shells are complete"
    ],
@@ -2358,12 +2392,12 @@
    "diff": "easy",
    "q": "Which noble gas has only two electrons in its outermost shell?",
    "o": [
-    "Krypton",
+    "Helium",
     "Neon",
-    "Argon",
-    "Helium"
+    "Krypton",
+    "Argon"
    ],
-   "a": 3,
+   "a": 0,
    "why": "He: 1s².",
    "status": "draft"
   },
@@ -2376,11 +2410,11 @@
    "q": "The most abundant gas in the atmosphere is:",
    "o": [
     "oxygen",
-    "carbon dioxide",
+    "nitrogen",
     "argon",
-    "nitrogen"
+    "carbon dioxide"
    ],
-   "a": 3,
+   "a": 1,
    "why": "About 78%.",
    "status": "draft"
   },
@@ -2392,12 +2426,12 @@
    "diff": "easy",
    "q": "The percentage of oxygen in the air by volume is about:",
    "o": [
-    "1%",
-    "78%",
+    "21%",
     "0.04%",
-    "21%"
+    "1%",
+    "78%"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Table 10.1.",
    "status": "draft"
   },
@@ -2410,9 +2444,9 @@
    "q": "The percentage of carbon dioxide in the air is about:",
    "o": [
     "0.04%",
+    "1%",
     "0.934%",
-    "21%",
-    "1%"
+    "21%"
    ],
    "a": 0,
    "why": "Minor constituent.",
@@ -2426,12 +2460,12 @@
    "diff": "medium",
    "q": "Argon makes up about ______ of the air.",
    "o": [
+    "21%",
     "0.934%",
     "78%",
-    "21%",
     "0.04%"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Table 10.1.",
    "status": "draft"
   },
@@ -2444,9 +2478,9 @@
    "q": "The gas that stops red blood cells from carrying oxygen is:",
    "o": [
     "CO₂",
-    "N₂",
+    "O₃",
     "CO",
-    "O₃"
+    "N₂"
    ],
    "a": 2,
    "why": "Carbon monoxide is extremely poisonous.",
@@ -2460,12 +2494,12 @@
    "diff": "medium",
    "q": "Oxides of sulphur and oxides of nitrogen are collectively written as:",
    "o": [
-    "S₂O and N₂O",
+    "SOₓ and NOₓ",
     "SO and NO",
-    "SO₄ and NO₃",
-    "SOₓ and NOₓ"
+    "S₂O and N₂O",
+    "SO₄ and NO₃"
    ],
-   "a": 3,
+   "a": 0,
    "why": "SOₓ and NOₓ.",
    "status": "draft"
   },
@@ -2478,11 +2512,11 @@
    "q": "The major source of air pollution is:",
    "o": [
     "volcanoes only",
+    "rain",
     "photosynthesis",
-    "combustion of fossil fuels",
-    "rain"
+    "combustion of fossil fuels"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Burning oil, gas and coal.",
    "status": "draft"
   },
@@ -2511,12 +2545,12 @@
    "diff": "medium",
    "q": "The 'Father of Acid Rain' is:",
    "o": [
-    "Robert Angus Smith",
-    "Dalton",
     "Lowry",
+    "Dalton",
+    "Robert Angus Smith",
     "Arrhenius"
    ],
-   "a": 0,
+   "a": 2,
    "why": "He linked acid rain with pollution in Manchester (1852).",
    "status": "draft"
   },
@@ -2528,12 +2562,12 @@
    "diff": "medium",
    "q": "Acid rain damages buildings and statues because it is:",
    "o": [
-    "corrosive",
     "radioactive",
     "very cold",
+    "corrosive",
     "alkaline"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Its corrosive nature.",
    "status": "draft"
   },
@@ -2545,12 +2579,12 @@
    "diff": "easy",
    "q": "The self-linking property of carbon is called:",
    "o": [
+    "catenation",
     "hydrogenation",
     "cracking",
-    "isomerism",
-    "catenation"
+    "isomerism"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Catenation lets carbon form chains and rings.",
    "status": "draft"
   },
@@ -2562,12 +2596,12 @@
    "diff": "easy",
    "q": "Compounds in which carbon forms only single bonds are called:",
    "o": [
-    "saturated",
-    "aromatic",
     "unsaturated",
+    "aromatic",
+    "saturated",
     "ionic"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Saturated compounds, e.g. methane.",
    "status": "draft"
   },
@@ -2579,12 +2613,12 @@
    "diff": "easy",
    "q": "The general formula of alkanes is:",
    "o": [
-    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
     "CₙH₂ₙ₋₂",
-    "CₙHₙ",
-    "CₙH₂ₙ"
+    "CₙH₂ₙ₊₂",
+    "CₙHₙ"
    ],
-   "a": 0,
+   "a": 2,
    "why": "CₙH₂ₙ₊₂.",
    "status": "draft"
   },
@@ -2598,10 +2632,10 @@
    "o": [
     "ethane",
     "propane",
-    "methane",
-    "butane"
+    "butane",
+    "methane"
    ],
-   "a": 2,
+   "a": 3,
    "why": "CH₄.",
    "status": "draft"
   },
@@ -2614,11 +2648,11 @@
    "q": "The formula of the alkane having three carbon atoms is:",
    "o": [
     "C₃H₆",
+    "C₃H₁₀",
     "C₃H₄",
-    "C₃H₈",
-    "C₃H₁₀"
+    "C₃H₈"
    ],
-   "a": 2,
+   "a": 3,
    "why": "n = 3: C₃H₈ (propane).",
    "status": "draft"
   },
@@ -2632,10 +2666,10 @@
    "o": [
     "they dissolve in water",
     "they contain double bonds",
-    "they are gases",
-    "all four valencies of carbon are satisfied by single bonds"
+    "all four valencies of carbon are satisfied by single bonds",
+    "they are gases"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Only C–C and C–H single bonds.",
    "status": "draft"
   },
@@ -2647,12 +2681,12 @@
    "diff": "medium",
    "q": "The IUPAC name of a four-carbon chain with one methyl branch on carbon 2 is:",
    "o": [
-    "2-methylbutane",
-    "butane",
+    "2-methylpropane",
     "n-pentane",
-    "2-methylpropane"
+    "butane",
+    "2-methylbutane"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Book example: longest chain four carbons → butane; methyl on C-2.",
    "status": "draft"
   },
@@ -2665,11 +2699,11 @@
    "q": "The system of naming organic compounds is devised by:",
    "o": [
     "WHO",
+    "NASA",
     "UNESCO",
-    "IUPAC",
-    "NASA"
+    "IUPAC"
    ],
-   "a": 2,
+   "a": 3,
    "why": "International Union of Pure and Applied Chemistry.",
    "status": "draft"
   },
@@ -2681,12 +2715,12 @@
    "diff": "medium",
    "q": "Breaking of large hydrocarbon molecules into smaller ones by heating with a catalyst is called:",
    "o": [
+    "catenation",
     "cracking",
     "combustion",
-    "catenation",
     "hydrogenation"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Cracking.",
    "status": "draft"
   },
@@ -2698,12 +2732,12 @@
    "diff": "medium",
    "q": "The catalyst used in the cracking of naphtha at about 500 °C is:",
    "o": [
+    "zeolite",
     "nickel",
-    "platinum",
     "iron",
-    "zeolite"
+    "platinum"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Zeolite.",
    "status": "draft"
   },
@@ -2715,12 +2749,12 @@
    "diff": "medium",
    "q": "Alkanes can be prepared from alkenes and alkynes by adding hydrogen in the presence of:",
    "o": [
-    "iron",
+    "nickel",
     "zeolite",
     "V₂O₅",
-    "nickel"
+    "iron"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Hydrogenation with Ni catalyst at about 200 °C.",
    "status": "draft"
   },
@@ -2732,12 +2766,12 @@
    "diff": "hard",
    "q": "Which alkane cannot be prepared by hydrogenation of an alkene or alkyne?",
    "o": [
-    "propane",
-    "ethane",
     "methane",
+    "ethane",
+    "propane",
     "butane"
    ],
-   "a": 2,
+   "a": 0,
    "why": "No alkene or alkyne has only one carbon.",
    "status": "draft"
   }
@@ -3621,6 +3655,26 @@
    "diff": "medium",
    "q": "Give an example of dynamic equilibrium between physical states of water.",
    "ans": "In a closed bottle, water evaporates and vapour condenses at the same rate: H₂O(l) ⇌ H₂O(g), so the amount of liquid stays constant.",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C6-S08",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 83,
+   "diff": "easy",
+   "q": "Give one example each of a reversible and an irreversible reaction.",
+   "ans": "Reversible: N₂ + 3H₂ ⇌ 2NH₃. Irreversible: AgNO₃ + NaCl → AgCl + NaNO₃ (goes to completion in solution).",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C6-S09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 86,
+   "diff": "medium",
+   "q": "Why must a system be closed for equilibrium to be set up?",
+   "ans": "In an open system a product (often a gas) escapes, so the backward reaction cannot take place and the reaction goes to completion instead of reaching equilibrium.",
    "status": "draft"
   },
   {
@@ -4612,6 +4666,32 @@
    "status": "draft"
   },
   {
+   "id": "C9-C6-LA02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 83,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain reversible and irreversible changes with the help of hydrated copper sulphate and cobalt chloride.",
+   "ans": "Heating blue hydrated CuSO₄·5H₂O drives off water of crystallization and leaves white anhydrous CuSO₄; adding water turns it blue again, so the change is reversible. Blue anhydrous CoCl₂ takes up moisture to form purple dihydrate and then pink hexahydrate; heating reverses it. An irreversible change, such as AgNO₃ + NaCl → AgCl + NaNO₃, goes to completion and cannot return.",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C10-LA01",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 134,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is acid rain? Describe how it is formed and its effects on soil, aquatic life and buildings.",
+   "ans": "Rain with pH about 4.2–4.4 (Robert Angus Smith first linked it with pollution, 1852). Burning fossil fuels releases SO₂ and oxides of nitrogen, which mix with moisture to form acid droplets; wind carries them far and they fall as rain, snow, hail or fog. Effects: soil becomes acidic and loses nutrients, lowering crop yield; lakes become acidic, harming fish and other aquatic life; forests are damaged; corrosive acid damages buildings, monuments, statues, bridges and railings.",
+   "status": "draft"
+  },
+  {
    "id": "C9-C7-LA01",
    "ch": 7,
    "sec": "7.2",
@@ -4703,7 +4783,7 @@
    "status": "draft"
   },
   {
-   "id": "C9-C10-LA01",
+   "id": "C9-C10-LA02",
    "ch": 10,
    "sec": "10.2",
    "page": 132,
@@ -4742,6 +4822,58 @@
    "status": "draft"
   },
   {
+   "id": "C9-C6-LB01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 85,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "State the conditions needed for dynamic equilibrium. Why is it called dynamic?",
+   "ans": "It is reached only by a reversible reaction in a closed system, when the rate of the forward reaction equals the rate of the backward reaction. It is dynamic because both reactions keep going; only the amounts of reactants and products stay constant. Time to reach it depends on the reaction and conditions (ammonia at about 400 °C with a catalyst: minutes).",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C8-LB01",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 111,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the trend of atomic radius in a period and in a group.",
+   "ans": "Across a period (Li to Ne) electrons enter the same shell while the nuclear charge increases, so they are pulled closer and the radius decreases. Down a group a new shell is added at each step, so the radius increases. Example: covalent radius of carbon is 77 pm (half of 154 pm).",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C9-LB01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 122,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How do halogens act as oxidising agents? Explain the displacement of one halogen by another.",
+   "ans": "Halogens gain electrons easily, so they oxidise other substances; oxidising power decreases down the group (Cl₂ > Br₂ > I₂). A more reactive halogen displaces a less reactive halogen from its salt solution: Cl₂ + 2KBr → 2KCl + Br₂; Br₂ + 2NaI → 2NaBr + I₂.",
+   "status": "draft"
+  },
+  {
+   "id": "C9-C11-LB01",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 150,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is cracking? Why is it important?",
+   "ans": "Cracking breaks large hydrocarbon molecules into smaller ones by heating at high temperature with a catalyst; naphtha at about 500 °C with zeolite gives hydrocarbons of 5 to 10 carbons. It is important because large hydrocarbons are in less demand while small ones (fuels) are in more demand, so cracking balances supply with demand and increases fuel supply.",
+   "status": "draft"
+  },
+  {
    "id": "C9-C5-LB01",
    "ch": 5,
    "sec": "5.2",
@@ -4768,7 +4900,7 @@
    "status": "draft"
   },
   {
-   "id": "C9-C6-LB01",
+   "id": "C9-C6-LB02",
    "ch": 6,
    "sec": "6.1",
    "page": 83,
@@ -4820,7 +4952,7 @@
    "status": "draft"
   },
   {
-   "id": "C9-C8-LB01",
+   "id": "C9-C8-LB02",
    "ch": 8,
    "sec": "8.3",
    "page": 109,
@@ -4833,7 +4965,7 @@
    "status": "draft"
   },
   {
-   "id": "C9-C9-LB01",
+   "id": "C9-C9-LB02",
    "ch": 9,
    "sec": "9.3",
    "page": 122,
@@ -4885,7 +5017,7 @@
    "status": "draft"
   },
   {
-   "id": "C9-C11-LB01",
+   "id": "C9-C11-LB02",
    "ch": 11,
    "sec": "11.1",
    "page": 146,

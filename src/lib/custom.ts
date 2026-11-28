@@ -1,7 +1,7 @@
 // Papers built from questions the teacher picked, and papers rebuilt from old board papers.
 import type { Catalog } from "./catalog";
 import { liveTopicKeys, poolFor, similar } from "./catalog";
-import { rng } from "./generator";
+import { rng, shuffle } from "./generator";
 import type { OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
 
 /** One long question as the teacher built it: a part (a) and a part (b), either may be empty. */
@@ -200,4 +200,94 @@ export function remixOldPaper(cat: Catalog, op: OldPaper, seed: number, cls: num
     }),
   }));
   return { ...base, seed, mode: "chapter", sections, chapters: chapters.sort((a, b) => a - b), warnings: missing.length ? [`${missing.length} places could not be filled.`] : [] };
+}
+
+// ---------- ready-made tests: chapter-wise, half book, full book
+
+export type TestScope = "chapter" | "half" | "full";
+
+export interface TestSize {
+  mcq: number;
+  short: number;
+  long: number; // long questions, each with a part (a) and a part (b)
+}
+
+/** Default sizes: chapter test ≈ 27 marks, half book ≈ 50 marks, full book = 60 marks like the board paper. */
+export const TEST_SIZES: Record<TestScope, TestSize> = {
+  chapter: { mcq: 8, short: 8, long: 2 },
+  half: { mcq: 12, short: 16, long: 3 },
+  full: { mcq: 12, short: 24, long: 3 },
+};
+
+export const TEST_OPTIONS: Record<TestScope, CustomOptions> = {
+  chapter: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 1, objectiveMin: 10, subjectiveMin: 50 },
+  half: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 2, objectiveMin: 15, subjectiveMin: 90 },
+  full: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 2, objectiveMin: 15, subjectiveMin: 105 },
+};
+
+/** The two halves of a book: the first half gets the extra chapter when the count is odd. */
+export function bookHalves(chapters: number[]): [number[], number[]] {
+  const cut = Math.ceil(chapters.length / 2);
+  return [chapters.slice(0, cut), chapters.slice(cut)];
+}
+
+/** 2027-syllabus topics of the given chapters. */
+export function topicsOfChapters(cat: Catalog, chapters: number[]): Set<string> {
+  const live = liveTopicKeys(cat);
+  return new Set([...live].filter((k) => chapters.includes(Number(k.split("|")[0]))));
+}
+
+/**
+ * Pick questions for a test, spread evenly over the chapters (round robin in a shuffled order),
+ * mixing textbook and board questions and skipping near-duplicates. Long questions get (a) and (b)
+ * from different chapters when the test has more than one chapter.
+ */
+export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number): Picks {
+  const rand = rng(seed);
+  const topics = topicsOfChapters(cat, chapters);
+  const taken: string[] = [];
+  const spread = (pool: QItem[], n: number): QItem[] => {
+    const byCh = new Map<number, QItem[]>();
+    for (const i of shuffle(pool, rand)) byCh.set(i.ch ?? 0, [...(byCh.get(i.ch ?? 0) ?? []), i]);
+    const out: QItem[] = [];
+    let order = shuffle([...byCh.keys()], rand);
+    while (out.length < n && order.length) {
+      for (const ch of order) {
+        if (out.length >= n) break;
+        const list = byCh.get(ch)!;
+        const k = list.findIndex((i) => !taken.some((t) => similar(t, i.q)));
+        const pick = k >= 0 ? list.splice(k, 1)[0] : list.shift();
+        if (pick) { out.push(pick); taken.push(pick.q); }
+      }
+      order = order.filter((ch) => byCh.get(ch)!.length);
+    }
+    return out;
+  };
+  const mcq = spread(poolFor(cat, topics, "mcq"), size.mcq).map((i) => i.id);
+  const short = spread(poolFor(cat, topics, "short"), size.short).map((i) => i.id);
+  const longPool = poolFor(cat, topics, "long");
+  const as = spread(longPool.filter((i) => i.part === "a"), size.long);
+  const bs = spread(longPool.filter((i) => i.part === "b"), size.long);
+  // pair each (a) with a (b) from another chapter where possible
+  const long: LongPick[] = as.map((a) => {
+    const k = bs.findIndex((b) => b.ch !== a.ch);
+    const b = k >= 0 ? bs.splice(k, 1)[0] : bs.shift();
+    return { a: a.id, b: b?.id ?? null };
+  });
+  for (const b of bs) long.push({ a: null, b: b.id });
+  // fix any question whose (a) and (b) ended up from the same chapter by swapping (b) parts between questions
+  const chOf = (id: string | null) => (id ? cat.byId.get(id)?.ch ?? null : null);
+  for (let i = 0; i < long.length; i++) {
+    if (!long[i].a || !long[i].b || chOf(long[i].a) !== chOf(long[i].b)) continue;
+    const j = long.findIndex((p, k) => k !== i && p.b && chOf(p.b) !== chOf(long[i].a) && chOf(long[i].b) !== chOf(p.a));
+    if (j >= 0) [long[i].b, long[j].b] = [long[j].b, long[i].b];
+    else {
+      // take an unused (b) from another chapter
+      const used = new Set(long.flatMap((p) => [p.a, p.b]));
+      const spare = longPool.find((x) => x.part === "b" && !used.has(x.id) && x.ch !== chOf(long[i].a));
+      if (spare) long[i].b = spare.id;
+    }
+  }
+  const byChapter = (ids: string[]) => [...ids].sort((x, y) => (cat.byId.get(x)!.ch ?? 0) - (cat.byId.get(y)!.ch ?? 0));
+  return { mcq: byChapter(mcq), short: byChapter(short), long };
 }

@@ -1,7 +1,7 @@
 // Checks for the topic → question → paper flow and the old papers. Run with: npm test
 import assert from "node:assert/strict";
 import { bankWithBoard, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
-import { addLongPart, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
+import { addLongPart, bookHalves, pickTest, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
 import { generateBoardPaper, rng } from "../src/lib/generator";
 import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
@@ -114,6 +114,27 @@ for (const op of cat.oldPapers) {
   });
 }
 
+// ready-made tests: every chapter alone, each half, the full book
+{
+  const chs = getPattern(subject, 9)!.chapters.filter((c) => !c.excluded).map((c) => c.no);
+  const [h1, h2] = bookHalves(chs);
+  const cases: [string, number[], keyof typeof TEST_SIZES, number][] = [
+    ...chs.map((c) => [`ch${c}`, [c], "chapter", 27] as [string, number[], keyof typeof TEST_SIZES, number]),
+    ["half1", h1, "half", 50], ["half2", h2, "half", 50], ["full", chs, "full", 60],
+  ];
+  for (const [name, list, scope, marks] of cases)
+    for (let seed = 1; seed <= 20; seed++) {
+      const picks = pickTest(cat, list, TEST_SIZES[scope], seed);
+      const tp = buildCustomPaper(cat, picks, TEST_OPTIONS[scope], seed, 9, subject);
+      assert.equal(tp.totalMarks, marks, `${subject} ${name} marks`);
+      const ids = tp.sections.flatMap((x) => x.slots.map((y) => y.pick!));
+      assert.equal(ids.length, TEST_SIZES[scope].mcq + TEST_SIZES[scope].short + 2 * TEST_SIZES[scope].long, `${subject} ${name} full`);
+      assert.equal(new Set(ids).size, ids.length);
+      for (const id of ids) assert.ok(list.includes(cat.byId.get(id)!.ch!), `${subject} ${name}: ${id} outside chapters`);
+      if (list.length > 1) for (const p of picks.long) assert.notEqual(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch);
+      if (list.length > 2) assert.ok(new Set(picks.mcq.map((id) => cat.byId.get(id)!.ch)).size >= Math.min(list.length, 6), "spread over chapters");
+    }
+}
 total += cat.items.length;
 // old papers rebuild to 60 marks with 12 MCQs, 24 short, 6 long parts
 for (const op of cat.oldPapers) {
