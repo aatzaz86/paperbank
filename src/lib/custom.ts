@@ -2,7 +2,7 @@
 import type { Catalog } from "./catalog";
 import { liveTopicKeys, poolFor, similar } from "./catalog";
 import { rng, shuffle } from "./generator";
-import type { OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
+import type { BoardPattern, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
 
 /** One long question as the teacher built it: a part (a) and a part (b), either may be empty. */
 export interface LongPick {
@@ -290,4 +290,32 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
   }
   const byChapter = (ids: string[]) => [...ids].sort((x, y) => (cat.byId.get(x)!.ch ?? 0) - (cat.byId.get(y)!.ch ?? 0));
   return { mcq: byChapter(mcq), short: byChapter(short), long };
+}
+
+// ---------- per-subject rules taken from the board pattern (e.g. maths: short questions in groups of 9, attempt 6)
+
+
+export function shortRuleOf(pattern: BoardPattern): { group: number; attempt: number } {
+  const s = pattern.sections.find((x) => x.type === "short") as McqOrShortSection | undefined;
+  return s ? { group: s.given, attempt: s.attempt } : { group: 8, attempt: 5 };
+}
+
+/** Paper rules for a subject: short-question groups follow the board pattern. */
+export function optionsFor(pattern: BoardPattern, base: CustomOptions): CustomOptions {
+  const r = shortRuleOf(pattern);
+  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt };
+}
+
+/** Ready-made test sizes for a subject. The full-book test matches the board paper's counts. */
+export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: TestSize; opts: CustomOptions } {
+  const r = shortRuleOf(pattern);
+  const mcqGiven = (pattern.sections.find((x) => x.type === "mcq") as McqOrShortSection | undefined)?.given ?? 12;
+  const longs = pattern.sections.filter((x) => x.type === "long").length || 3;
+  const longAttempt = Object.values(pattern.choice_groups ?? {}).reduce((n, g) => n + g.attempt, 0) || 2;
+  const size: TestSize =
+    scope === "chapter" ? { mcq: 8, short: r.group, long: 2 } :
+    scope === "half" ? { mcq: 12, short: 2 * r.group, long: 3 } :
+    { mcq: mcqGiven, short: 3 * r.group, long: longs };
+  const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "full" ? longAttempt : TEST_OPTIONS[scope].longAttempt });
+  return { size, opts };
 }

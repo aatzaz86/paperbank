@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, pickTest, remixOldPaper, swapCustom, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize } from "@/lib/custom";
+import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { Paper, QItem } from "@/lib/types";
@@ -148,7 +148,7 @@ export function App() {
           <h2 className="steptitle">Choose a book</h2>
           <div className="cards">
             {subjects.filter((s) => s.cls === cls).map((s) => (
-              <button key={s.key} type="button" className={`card${s.available ? "" : " soon"}`} disabled={!s.available} onClick={() => { setBook(s); setView("home"); }}>
+              <button key={s.key} type="button" className={`card${s.available ? "" : " soon"}`} disabled={!s.available} onClick={() => { setBook(s); setView("home"); const pt = getPattern(s.subject, s.cls); if (pt) setOpts(optionsFor(pt, DEFAULT_CUSTOM)); }}>
                 <span className="cname">{s.label}</span>
                 <span className="cmeta">{s.available ? `${s.questionCount} questions + old papers` : "Coming soon"}</span>
               </button>
@@ -167,7 +167,7 @@ export function App() {
         <main className="home">
           <h2 className="steptitle">{book.label} · Class {book.cls}</h2>
           <div className="cards big three">
-            <button type="button" className="card" onClick={() => go("tests")}>
+            <button type="button" className="card" onClick={() => { const t = testSetupFor(pattern, "chapter"); setTestScope("chapter"); setTestChs([]); setTestSize(t.size); setTestOpts(t.opts); go("tests"); }}>
               <span className="cname">Make a test</span>
               <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
             </button>
@@ -210,8 +210,8 @@ export function App() {
       <>
         {header}
         <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs}
-          size={testSize} onSize={setTestSize}
-          onScope={(sc) => { setTestScope(sc); setTestSize((z) => ({ mcq: z.mcq ? TEST_SIZES[sc].mcq : 0, short: z.short ? TEST_SIZES[sc].short : 0, long: z.long ? TEST_SIZES[sc].long : 0 })); setTestOpts(TEST_OPTIONS[sc]); }}
+          size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
+          onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
     );
@@ -248,11 +248,11 @@ export function App() {
           extra={
             <fieldset>
               <legend>Paper rules</legend>
-              {num(opts.shortAttemptPerGroup, (n) => setOpts({ ...opts, shortAttemptPerGroup: n }), 8, "sa", "Short: attempt how many of each 8")}
+              {num(opts.shortAttemptPerGroup, (n) => setOpts({ ...opts, shortAttemptPerGroup: n }), opts.shortGroupSize, "sa", `Short: attempt how many of each ${opts.shortGroupSize}`)}
               {num(opts.longAttempt, (n) => setOpts({ ...opts, longAttempt: n }), Math.max(1, longQs), "la", `Long: attempt how many of ${longQs}`)}
               {num(opts.objectiveMin, (n) => setOpts({ ...opts, objectiveMin: n }), 60, "om", "MCQ time (minutes)")}
               {num(opts.subjectiveMin, (n) => setOpts({ ...opts, subjectiveMin: n }), 240, "sm", "Written part time (minutes)")}
-              <p className="hint">Short questions print in groups of 8, like the board paper. Long questions keep the parts (a) and (b) you chose.</p>
+              <p className="hint">Short questions print in groups of {opts.shortGroupSize}, like the board paper. Long questions keep the parts (a) and (b) you chose.</p>
             </fieldset>
           }
           notes={<p className="draft">Textbook-based questions are drafts awaiting teacher review. Board-paper questions are tagged on screen (tags don’t print).</p>}
@@ -280,7 +280,7 @@ export function App() {
               {num(testSize.mcq, (n) => setTestSize({ ...testSize, mcq: n }), 40, "tm", "MCQs (0 = skip)", 0)}
               {num(testSize.short, (n) => setTestSize({ ...testSize, short: n }), 40, "ts", "Short questions (0 = skip)", 0)}
               {num(testSize.long, (n) => setTestSize({ ...testSize, long: n }), 8, "tl", "Long questions (0 = skip)", 0)}
-              {testSize.short > 0 && num(testOpts.shortAttemptPerGroup, (n) => setTestOpts({ ...testOpts, shortAttemptPerGroup: n }), 8, "tsa", "Short: attempt how many of each 8")}
+              {testSize.short > 0 && num(testOpts.shortAttemptPerGroup, (n) => setTestOpts({ ...testOpts, shortAttemptPerGroup: n }), testOpts.shortGroupSize, "tsa", `Short: attempt how many of each ${testOpts.shortGroupSize}`)}
               {longQs > 0 && num(testOpts.longAttempt, (n) => setTestOpts({ ...testOpts, longAttempt: n }), longQs, "tla", `Long: attempt how many of ${longQs}`)}
               {testSize.mcq > 0 && num(testOpts.objectiveMin, (n) => setTestOpts({ ...testOpts, objectiveMin: n }), 60, "tom", "MCQ time (minutes)")}
               {testSize.short + testSize.long > 0 && num(testOpts.subjectiveMin, (n) => setTestOpts({ ...testOpts, subjectiveMin: n }), 240, "tsm", "Written part time (minutes)")}

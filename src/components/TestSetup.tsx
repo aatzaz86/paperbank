@@ -11,6 +11,10 @@ interface Props {
   onSelected: (chs: number[]) => void;
   size: TestSize;
   onSize: (s: TestSize) => void;
+  defaults: TestSize; // sizes for the current test type, used when a skipped type is switched back on
+  shortRule: { group: number; attempt: number };
+  longMarks: number;
+  longAttempt: number;
   onMake: () => void;
 }
 
@@ -20,10 +24,10 @@ const PARTS: { key: keyof TestSize; label: string }[] = [
   { key: "long", label: "Long questions" },
 ];
 
-const marks = (s: TestScope, z: TestSize = TEST_SIZES[s]) =>
-  z.mcq + Math.ceil(z.short / 8) * 10 + Math.min(z.long, s === "chapter" ? 1 : 2) * 9;
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, onMake }: Props) {
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, defaults, shortRule, longMarks, longAttempt, onMake }: Props) {
+  const marks = (s: TestScope, z: TestSize = s === scope ? size : TEST_SIZES[s]) =>
+    z.mcq + Math.ceil(z.short / shortRule.group) * shortRule.attempt * 2 + Math.min(z.long, s === "chapter" ? 1 : longAttempt) * longMarks;
   const live = chapters.filter((c) => !c.excluded);
   const nos = live.map((c) => c.no);
   const [first, second] = bookHalves(nos);
@@ -32,12 +36,12 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
   const halfPicked = selected.join() === first.join() ? 0 : selected.join() === second.join() ? 1 : -1;
   const anyPart = size.mcq + size.short + size.long > 0;
   const ready = (scope === "full" || selected.length > 0) && anyPart;
-  const togglePart = (k: keyof TestSize) => onSize({ ...size, [k]: size[k] > 0 ? 0 : TEST_SIZES[scope][k] });
+  const togglePart = (k: keyof TestSize) => onSize({ ...size, [k]: size[k] > 0 ? 0 : defaults[k] });
 
   const cards: { id: TestScope; title: string; text: string }[] = [
-    { id: "chapter", title: "Chapter-wise test", text: `One or more chapters · about ${marks("chapter")} marks` },
-    { id: "half", title: "Half book test", text: `${range(first)} or ${range(second)} · about ${marks("half")} marks` },
-    { id: "full", title: "Full book test", text: `All ${live.length} chapters · ${marks("full")} marks, like the board paper` },
+    { id: "chapter", title: "Chapter-wise test", text: "One or more chapters · a short class test" },
+    { id: "half", title: "Half book test", text: `${range(first)} or ${range(second)}` },
+    { id: "full", title: "Full book test", text: `All ${live.length} chapters · like the board paper` },
   ];
 
   return (

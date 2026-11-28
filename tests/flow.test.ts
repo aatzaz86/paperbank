@@ -1,7 +1,7 @@
 // Checks for the topic → question → paper flow and the old papers. Run with: npm test
 import assert from "node:assert/strict";
 import { bankWithBoard, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
-import { addLongPart, bookHalves, pickTest, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
+import { addLongPart, bookHalves, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
 import { generateBoardPaper, rng } from "../src/lib/generator";
 import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
@@ -118,17 +118,22 @@ for (const op of cat.oldPapers) {
 {
   const chs = getPattern(subject, 9)!.chapters.filter((c) => !c.excluded).map((c) => c.no);
   const [h1, h2] = bookHalves(chs);
-  const cases: [string, number[], keyof typeof TEST_SIZES, number][] = [
-    ...chs.map((c) => [`ch${c}`, [c], "chapter", 27] as [string, number[], keyof typeof TEST_SIZES, number]),
-    ["half1", h1, "half", 50], ["half2", h2, "half", 50], ["full", chs, "full", 60],
+  const pat = getPattern(subject, 9)!;
+  const lm = (cat.bank.long.find((q) => q.part === "a")?.marks ?? 0) + (cat.bank.long.find((q) => q.part === "b")?.marks ?? 0);
+  const cases: [string, number[], keyof typeof TEST_SIZES][] = [
+    ...chs.map((c) => [`ch${c}`, [c], "chapter"] as [string, number[], keyof typeof TEST_SIZES]),
+    ["half1", h1, "half"], ["half2", h2, "half"], ["full", chs, "full"],
   ];
-  for (const [name, list, scope, marks] of cases)
+  for (const [name, list, scope] of cases)
     for (let seed = 1; seed <= 20; seed++) {
-      const picks = pickTest(cat, list, TEST_SIZES[scope], seed);
-      const tp = buildCustomPaper(cat, picks, TEST_OPTIONS[scope], seed, 9, subject);
+      const { size, opts } = testSetupFor(pat, scope);
+      const picks = pickTest(cat, list, size, seed);
+      const tp = buildCustomPaper(cat, picks, opts, seed, 9, subject);
+      const marks = size.mcq + Math.ceil(size.short / opts.shortGroupSize) * opts.shortAttemptPerGroup * 2 + Math.min(size.long, opts.longAttempt) * lm;
       assert.equal(tp.totalMarks, marks, `${subject} ${name} marks`);
+      if (scope === "full") assert.equal(tp.totalMarks, pat.total, `${subject} full-book test has the board paper's total`);
       const ids = tp.sections.flatMap((x) => x.slots.map((y) => y.pick!));
-      assert.equal(ids.length, TEST_SIZES[scope].mcq + TEST_SIZES[scope].short + 2 * TEST_SIZES[scope].long, `${subject} ${name} full`);
+      assert.equal(ids.length, size.mcq + size.short + 2 * size.long, `${subject} ${name} full`);
       assert.equal(new Set(ids).size, ids.length);
       for (const id of ids) assert.ok(list.includes(cat.byId.get(id)!.ch!), `${subject} ${name}: ${id} outside chapters`);
       if (list.length > 1) for (const p of picks.long) assert.notEqual(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch);
