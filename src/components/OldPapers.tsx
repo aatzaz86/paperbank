@@ -7,6 +7,7 @@ import type { QuestionType } from "@/lib/types";
 
 interface Props {
   catalog: Catalog;
+  bookLabel: string;
   onOpen: (paperId: string) => void;
   onRemix: (paperId: string) => void;
 }
@@ -17,7 +18,7 @@ const TYPES: { type: QuestionType; label: string }[] = [
   { type: "long", label: "Long questions" },
 ];
 
-export function OldPapers({ catalog, onOpen, onRemix }: Props) {
+export function OldPapers({ catalog, bookLabel, onOpen, onRemix }: Props) {
   const [tab, setTab] = useState<"papers" | "repeated">("papers");
   const [type, setType] = useState<QuestionType>("short");
   const [all, setAll] = useState(false);
@@ -28,7 +29,7 @@ export function OldPapers({ catalog, onOpen, onRemix }: Props) {
     <main className="step">
       <div className="stephead">
         <h2>Old board papers</h2>
-        <p>Annual papers 2022 to 2025 (Lahore and Gujranwala boards). They follow the old Physics book, so questions outside the 2027 syllabus are marked “{NOT_2027}”. Open a paper to print it as it was, or remix it into a new paper with the same pattern.</p>
+        <p>Annual papers 2022 to 2025 ({[...new Set(catalog.oldPapers.map((p) => p.board.replace("BISE ", "")))].join(" and ")} boards). They follow the old {bookLabel} book, so questions outside the 2027 syllabus are marked “{NOT_2027}”. Open a paper to print it as it was, or remix it into a new paper with the same pattern.</p>
       </div>
       <div className="tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === "papers"} onClick={() => setTab("papers")}>Papers by year</button>
@@ -78,7 +79,7 @@ export function OldPapers({ catalog, onOpen, onRemix }: Props) {
                   <span className="qbody">
                     <span className="qtext">{i.q}</span>
                     <span className="qmeta">
-                      {i.ch ? <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch]?.find((t) => t.sec === i.sec)?.name}</span> : <span>Old book only</span>}
+                      {i.ch ? <span>Ch {i.ch} · {(() => { const t = catalog.topics[i.ch!]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span> : <span>Old book only</span>}
                       {i.st !== "cur" && <span className="not27">{NOT_2027}</span>}
                       <span>{i.papers!.map(paperLabel).join(", ")}</span>
                     </span>

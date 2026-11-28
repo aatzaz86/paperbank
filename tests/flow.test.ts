@@ -6,7 +6,9 @@ import { generateBoardPaper, rng } from "../src/lib/generator";
 import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
-const cat = getCatalog("punjab-9-physics")!;
+let total = 0;
+for (const [subject, oneCh, oneSec] of [["physics", 2, "2.12"], ["chemistry", 4, "4.7"]] as const) {
+const cat = getCatalog(`punjab-9-${subject}`)!;
 assert.ok(cat, "catalog loads");
 
 // every bank question and every current-syllabus board question sits in a live (not removed) topic
@@ -32,9 +34,13 @@ const remTopic = cat.items.find((i) => i.source === "board" && i.st === "rem")!;
 const remPool = poolFor(cat, new Set([topicKey(remTopic.ch!, remTopic.sec!)]), remTopic.type);
 assert.ok(remPool.length > 0 && remPool.every((i) => i.st === "rem"));
 
+// misprinted board MCQs (no correct option) are never offered for new papers
+assert.ok(poolFor(cat, all, "mcq").every((i) => i.source === "bank" || i.a !== undefined));
+
 // one topic only gives questions from that topic
-const one = new Set([topicKey(2, "2.12")]);
-assert.ok(poolFor(cat, one, "long").every((i) => i.ch === 2 && i.sec === "2.12"));
+const one = new Set([topicKey(oneCh, oneSec)]);
+assert.ok(poolFor(cat, one, "long").length > 0);
+assert.ok(poolFor(cat, one, "long").every((i) => i.ch === oneCh && i.sec === oneSec));
 
 // most repeated is sorted and counts distinct papers
 const rep = mostRepeated(cat, "short", true);
@@ -57,7 +63,7 @@ const chosenB = longPool.filter((i) => i.part === "b")[5].id;
 const moved = addLongPart(long.map((p, k) => (k === 1 ? { ...p, b: null } : p)), chosenB, "b", 1);
 assert.equal(moved[1].b, chosenB);
 assert.equal(removeLongPart(removeLongPart(long, as[0]), bs[0]).length, 2, "an empty question disappears");
-const paper = buildCustomPaper(cat, { mcq, short, long }, DEFAULT_CUSTOM, 5, 9, "physics");
+const paper = buildCustomPaper(cat, { mcq, short, long }, DEFAULT_CUSTOM, 5, 9, subject);
 assert.equal(paper.sections.filter((s) => s.type === "short").length, 2, "16 shorts print as two groups of 8");
 const longMarks = paper.sections.filter((s) => s.type === "long").map((s) => s.marksEach);
 assert.equal(paper.totalMarks, 12 + 2 * 5 * 2 + 2 * longMarks[0]);
@@ -71,11 +77,11 @@ const ids = p2.sections.flatMap((s) => s.slots.map((x) => x.pick));
 assert.equal(new Set(ids).size, ids.length);
 
 // a question with only part (a) still prints
-const single = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, 9, "physics");
+const single = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, 9, subject);
 assert.equal(single.sections[0].slots.length, 1);
 
 // board paper from past questions: same pattern, no gaps, past questions used
-const pattern = getPattern("physics", 9)!;
+const pattern = getPattern(subject, 9)!;
 const { bank: mb, boardScore } = bankWithBoard(cat);
 for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
   const bp = generateBoardPaper(pattern, mb, 11, { prefer: boardScore, weight: w });
@@ -90,8 +96,8 @@ for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
 
 // remix: same layout, nothing out of syllabus, nothing from the original paper
 for (const op of cat.oldPapers) {
-  const base = oldPaperToPaper(op, 9, "physics");
-  const rx = remixOldPaper(cat, op, 3, 9, "physics");
+  const base = oldPaperToPaper(op, 9, subject);
+  const rx = remixOldPaper(cat, op, 3, 9, subject);
   assert.equal(rx.totalMarks, base.totalMarks);
   assert.deepEqual(rx.sections.map((s) => s.slots.length), base.sections.map((s) => s.slots.length));
   const oldConcepts = new Set(op.items.map((i) => `${i.type}|${i.key}`));
@@ -108,18 +114,22 @@ for (const op of cat.oldPapers) {
   });
 }
 
-// Urdu school name
-assert.equal(toUrdu("Govt. High School Model Town, Lahore"), "گورنمنٹ ہائی اسکول ماڈل ٹاؤن، لاہور");
-assert.equal(toUrdu("GGHS No. 2 Gujranwala"), "جی جی ایچ ایس نمبر 2 گوجرانوالہ");
-assert.equal(toUrdu(""), "");
-
+total += cat.items.length;
 // old papers rebuild to 60 marks with 12 MCQs, 24 short, 6 long parts
 for (const op of cat.oldPapers) {
-  const pp = oldPaperToPaper(op, 9, "physics");
+  const pp = oldPaperToPaper(op, 9, subject);
   assert.equal(pp.totalMarks, 60, op.id);
   assert.equal(pp.sections[0].slots.length, 12);
   assert.equal(pp.sections.filter((s) => s.type === "short").reduce((n, s) => n + s.slots.length, 0), 24);
   assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), 6);
   for (const s of pp.sections) for (const sl of s.slots) assert.ok(cat.byId.has(sl.pick!));
 }
-console.log(`Flow checks passed (${cat.items.length} questions, ${cat.oldPapers.length} old papers).`);
+console.log(`  ${subject}: ${cat.items.length} questions, ${cat.oldPapers.length} old papers`);
+}
+
+// Urdu school name
+assert.equal(toUrdu("Govt. High School Model Town, Lahore"), "گورنمنٹ ہائی اسکول ماڈل ٹاؤن، لاہور");
+assert.equal(toUrdu("GGHS No. 2 Gujranwala"), "جی جی ایچ ایس نمبر 2 گوجرانوالہ");
+assert.equal(toUrdu(""), "");
+
+console.log(`Flow checks passed (${total} questions in all).`);

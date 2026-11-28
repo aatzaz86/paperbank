@@ -2,6 +2,8 @@
 // in one list of QItem so screens can filter and pick without caring where a question came from.
 import topicsP9 from "@/data/topics-punjab-9-physics.json";
 import oldP9 from "@/data/oldpapers-punjab-9-physics.json";
+import topicsC9 from "@/data/topics-punjab-9-chemistry.json";
+import oldC9 from "@/data/oldpapers-punjab-9-chemistry.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -14,6 +16,10 @@ const SOURCES: Record<string, Sources> = {
   "punjab-9-physics": {
     topics: (topicsP9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldP9 as { papers: OldPaper[] }).papers,
+  },
+  "punjab-9-chemistry": {
+    topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldC9 as unknown as { papers: OldPaper[] }).papers,
   },
 };
 
@@ -88,6 +94,7 @@ export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType
   // old papers are stored newest first, so the first one seen for a concept is the latest wording
   for (const i of cat.items) {
     if (i.source !== "board" || i.type !== type || i.st === "old" || !inTopics(i)) continue;
+    if (i.type === "mcq" && i.a === undefined) continue; // misprinted MCQ with no correct option: never reuse it
     const k = `${i.type}|${i.key}`;
     if (seen.has(k)) continue;
     seen.add(k);
@@ -127,7 +134,7 @@ export function bankWithBoard(cat: Catalog): { bank: QuestionBank; boardScore: M
       boardScore.set(i.id, i.asked ?? 1);
       return { id: i.id, ch: i.ch!, sec: i.sec!, page: 0, diff: "medium" as const, q: i.q, status: "approved" as const };
     });
-  const mcq = extra("mcq").map((q) => ({ ...q, o: cat.byId.get(q.id)!.o ?? [], a: cat.byId.get(q.id)!.a ?? 0, why: "" }));
+  const mcq = extra("mcq").map((q) => ({ ...q, o: cat.byId.get(q.id)!.o ?? [], a: cat.byId.get(q.id)!.a!, why: "" }));
   const short = extra("short").map((q) => ({ ...q, ans: "" }));
   const long = extra("long").map((q) => {
     const it = cat.byId.get(q.id)!;

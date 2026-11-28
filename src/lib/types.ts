@@ -202,10 +202,14 @@ export interface OldPaper {
   board: string;
   note: string;
   items: OldPaperItem[];
+  shortAttempt?: number; // short questions to attempt per group (default 5)
+  shortMarks?: number; // marks per short question (default 2)
 }
 
 export interface Topic {
-  sec: string;
+  sec: string; // unique id within the chapter, e.g. "2.3" or "2.3R" (the removed part of 2.3)
+  label?: string; // section number to show, when it differs from sec
   name: string;
+  page?: number;
   removed: boolean;
 }

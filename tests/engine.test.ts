@@ -1,11 +1,13 @@
 // Run with: npm test
 import assert from "node:assert/strict";
 import { getBank, getPattern } from "../src/lib/bank";
+import type { LongSection } from "../src/lib/types";
 import { generateBoardPaper, generateChapterTest, swapSlot, slotOrder, optionOrder, rng } from "../src/lib/generator";
 
-const bank = getBank("punjab-9-physics")!;
-const pattern = getPattern("physics", 9)!;
 let checks = 0;
+for (const [subject, prefix] of [["physics", "P9"], ["chemistry", "C9"]] as const) {
+const bank = getBank(`punjab-9-${subject}`)!;
+const pattern = getPattern(subject, 9)!;
 
 for (let seed = 1; seed <= 500; seed++) {
   const p = generateBoardPaper(pattern, bank, seed);
@@ -23,12 +25,12 @@ for (let seed = 1; seed <= 500; seed++) {
   for (const s of p.sections.filter((x) => x.type === "long")) {
     const [a, b] = s.slots;
     assert.notEqual(a.ch, b.ch, `${s.id} parts from different chapters`);
-    const block = ({ Q5: [1, 2, 3], Q6: [4, 5, 6], Q7: [7, 8, 9] } as Record<string, number[]>)[s.id];
-    assert.ok(block.includes(a.ch) && block.includes(b.ch));
+    const parts = (pattern.sections.find((x) => x.id === s.id) as LongSection).parts;
+    assert.ok(parts[0].chapters.includes(a.ch) && parts[1].chapters.includes(b.ch), `${s.id} chapters follow the pattern`);
     for (const sl of s.slots) if (sl.pick) assert.ok(sl.pick.includes(`-L${sl.part!.toUpperCase()}`), "part kind matches");
   }
   // every picked question really belongs to its slot's chapter
-  for (const s of p.sections) for (const sl of s.slots) if (sl.pick) assert.ok(sl.pick.startsWith(`P9-C${sl.ch}-`));
+  for (const s of p.sections) for (const sl of s.slots) if (sl.pick) assert.ok(sl.pick.startsWith(`${prefix}-C${sl.ch}-`));
   checks++;
 }
 // same seed -> same paper
@@ -63,8 +65,9 @@ assert.equal(new Set(picks1).size, picks1.length);
 const sec = p0.sections[0];
 const b = slotOrder(sec, 1, p0.seed);
 assert.deepEqual(b.map((x) => x.key).sort(), sec.slots.map((x) => x.key).sort());
-assert.deepEqual([...optionOrder("P9-C1-M01", 1, 5)].sort(), [0, 1, 2, 3]);
+assert.deepEqual([...optionOrder(`${prefix}-C1-M01`, 1, 5)].sort(), [0, 1, 2, 3]);
 
 // whole book is in the bank: a board paper never has empty slots
-for (let seed = 1; seed <= 300; seed++) assert.equal(generateBoardPaper(pattern, bank, seed).warnings.length, 0, `board seed ${seed}`);
+for (let seed = 1; seed <= 300; seed++) assert.equal(generateBoardPaper(pattern, bank, seed).warnings.length, 0, `${subject} board seed ${seed}`);
+}
 console.log(`All engine checks passed (${checks} papers generated).`);

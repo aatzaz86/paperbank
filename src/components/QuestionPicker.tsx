@@ -144,7 +144,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
 
   const meta = (i: QItem) => (
     <span className="qmeta">
-      <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch ?? 0]?.find((t) => t.sec === i.sec)?.name}</span>
+      <span>Ch {i.ch} · {(() => { const t = catalog.topics[i.ch ?? 0]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span>
       {i.type === "long" && <span>{i.marks} marks</span>}
       {i.st === "rem" && <span className="not27">{NOT_2027}</span>}
       {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map(paperLabel).join(", ")})</span>}

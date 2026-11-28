@@ -76,9 +76,9 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
                       <li key={k} className={t.removed ? "out" : undefined}>
                         <label className="check">
                           <input type="checkbox" checked={selected.has(k)} onChange={() => setMany([k], !selected.has(k))} />
-                          <span>{t.sec} {t.name}{t.removed && <em className="not27">{NOT_2027}</em>}</span>
+                          <span>{t.label ?? t.sec} {t.name}{t.removed && <em className="not27">{NOT_2027}</em>}</span>
                         </label>
-                        <span className="n">{countIn(c.no, t.sec)} questions</span>
+                        <span className="n">{countIn(c.no, t.sec)} question{countIn(c.no, t.sec) === 1 ? "" : "s"}</span>
                       </li>
                     );
                   })}

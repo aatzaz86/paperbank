@@ -132,9 +132,9 @@ export function oldPaperToPaper(op: OldPaper, cls: number, subject: string): Pap
     given: mcq.length, attempt: mcq.length, marksEach: 1,
     slots: mcq.map((i) => ({ key: i.id, type: "mcq", ch: i.ch ?? 0, marks: 1, pick: i.id })),
   });
-  // 2022 (smart syllabus year): any 4 of 8 short questions for 10 marks, i.e. 2.5 marks each
-  const attemptShort = op.year === 2022 ? 4 : 5;
-  const shortMarks = op.year === 2022 ? 2.5 : 2;
+  // usually any 5 of 8 short questions at 2 marks; some years differ (physics 2022: any 4 for 10 marks)
+  const attemptShort = op.shortAttempt ?? 5;
+  const shortMarks = op.shortMarks ?? 2;
   for (const qn of ["2", "3", "4"]) {
     const items = op.items.filter((i) => i.type === "short" && i.no.startsWith(`${qn}.`));
     if (!items.length) continue;
