@@ -12,12 +12,12 @@
    "diff": "easy",
    "q": "Which one of the following is a non-physical quantity?",
    "o": [
-    "Length",
     "Temperature",
     "Fear",
+    "Length",
     "Time"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Fear cannot be measured with an instrument; it depends on the observer.",
    "status": "draft"
   },
@@ -29,10 +29,10 @@
    "diff": "easy",
    "q": "Which one of the following is a derived quantity?",
    "o": [
-    "Mass",
+    "Temperature",
     "Electric current",
     "Density",
-    "Temperature"
+    "Mass"
    ],
    "a": 2,
    "why": "Density is described in terms of mass and volume (length).",
@@ -46,12 +46,12 @@
    "diff": "easy",
    "q": "How many base units are there in the International System of Units (SI)?",
    "o": [
+    "7",
     "5",
     "6",
-    "7",
     "9"
    ],
-   "a": 2,
+   "a": 0,
    "why": "SI has seven base units.",
    "status": "draft"
   },
@@ -64,9 +64,9 @@
    "q": "The SI unit of the amount of a substance is:",
    "o": [
     "mole",
-    "candela",
+    "kilogram",
     "kelvin",
-    "kilogram"
+    "candela"
    ],
    "a": 0,
    "why": "Amount of substance is measured in mole (mol).",
@@ -80,10 +80,10 @@
    "diff": "easy",
    "q": "The SI unit of the intensity of light is:",
    "o": [
-    "lux",
+    "ampere",
     "candela",
     "watt",
-    "ampere"
+    "lux"
    ],
    "a": 1,
    "why": "Intensity of light is a base quantity measured in candela (cd).",
@@ -98,11 +98,11 @@
    "q": "Which SI base unit already contains a prefix?",
    "o": [
     "metre",
-    "second",
     "kilogram",
-    "ampere"
+    "ampere",
+    "second"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Kilogram is the only base unit with a prefix (kilo).",
    "status": "draft"
   },
@@ -114,12 +114,12 @@
    "diff": "easy",
    "q": "One micrometre is equal to:",
    "o": [
-    "10⁻³ m",
     "10⁻⁶ m",
-    "10⁻⁹ m",
-    "10⁻¹² m"
+    "10⁻³ m",
+    "10⁻¹² m",
+    "10⁻⁹ m"
    ],
-   "a": 1,
+   "a": 0,
    "why": "micro = 10⁻⁶.",
    "status": "draft"
   },
@@ -131,10 +131,10 @@
    "diff": "easy",
    "q": "The prefix used for 10⁹ is:",
    "o": [
-    "mega",
-    "giga",
     "tera",
-    "kilo"
+    "giga",
+    "kilo",
+    "mega"
    ],
    "a": 1,
    "why": "giga (G) = 10⁹.",
@@ -149,8 +149,8 @@
    "q": "0.00052 m written in scientific notation is:",
    "o": [
     "5.2 × 10⁻⁴ m",
-    "5.2 × 10⁻³ m",
     "52 × 10⁻⁵ m",
+    "5.2 × 10⁻³ m",
     "0.52 × 10⁻³ m"
    ],
    "a": 0,
@@ -165,12 +165,12 @@
    "diff": "easy",
    "q": "The least count of a metre rule is:",
    "o": [
-    "1 cm",
-    "1 mm",
     "0.1 mm",
-    "0.01 mm"
+    "0.01 mm",
+    "1 cm",
+    "1 mm"
    ],
-   "a": 1,
+   "a": 3,
    "why": "The smallest division on a metre rule is 1 mm.",
    "status": "draft"
   },
@@ -182,12 +182,12 @@
    "diff": "easy",
    "q": "The least count of a standard Vernier Callipers is:",
    "o": [
-    "1 mm",
-    "0.5 mm",
     "0.1 mm",
-    "0.01 mm"
+    "0.01 mm",
+    "1 mm",
+    "0.5 mm"
    ],
-   "a": 2,
+   "a": 0,
    "why": "1 mm ÷ 10 Vernier divisions = 0.1 mm (0.01 cm).",
    "status": "draft"
   },
@@ -199,12 +199,12 @@
    "diff": "medium",
    "q": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. Its least count is:",
    "o": [
-    "0.01 mm",
     "0.05 mm",
     "0.1 mm",
-    "0.5 mm"
+    "0.5 mm",
+    "0.01 mm"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Least count = pitch ÷ circular divisions = 0.5 mm ÷ 50 = 0.01 mm.",
    "status": "draft"
   },
@@ -217,8 +217,8 @@
    "q": "The most suitable instrument for measuring the diameter of a thin wire is:",
    "o": [
     "metre rule",
-    "measuring tape",
     "Vernier Callipers",
+    "measuring tape",
     "micrometer screw gauge"
    ],
    "a": 3,
@@ -233,12 +233,12 @@
    "diff": "medium",
    "q": "Which part of a Vernier Callipers is used to measure the depth of a beaker?",
    "o": [
-    "Outer jaws",
     "Inner jaws",
-    "Tail (depth gauge)",
-    "Main scale"
+    "Outer jaws",
+    "Main scale",
+    "Tail (depth gauge)"
    ],
-   "a": 2,
+   "a": 3,
    "why": "The narrow strip behind the main scale (tail) measures depth.",
    "status": "draft"
   },
@@ -251,11 +251,11 @@
    "q": "The ratchet of a screw gauge is used to:",
    "o": [
     "move the main scale",
-    "prevent over-tightening",
+    "increase the pitch",
     "remove zero error",
-    "increase the pitch"
+    "prevent over-tightening"
    ],
-   "a": 1,
+   "a": 3,
    "why": "The ratchet clicks to stop the spindle pressing too hard on the object.",
    "status": "draft"
   },
@@ -267,12 +267,12 @@
    "diff": "medium",
    "q": "Parallax error in reading a metre rule happens when:",
    "o": [
+    "the object is placed at zero",
     "the rule is too long",
     "the eye is not directly above the reading",
-    "the object is placed at zero",
     "the rule is made of wood"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Reading from an angle makes the object appear longer or shorter.",
    "status": "draft"
   },
@@ -284,12 +284,12 @@
    "diff": "easy",
    "q": "When reading the level of water in a measuring cylinder, the eye should be in line with the:",
    "o": [
-    "top of the meniscus",
     "bottom of the meniscus",
     "middle of the cylinder",
-    "top of the cylinder"
+    "top of the cylinder",
+    "top of the meniscus"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Water curves downward (concave); the reading is taken at the bottom of the meniscus.",
    "status": "draft"
   },
@@ -301,12 +301,12 @@
    "diff": "easy",
    "q": "The volume of an irregular solid that does not fit in a measuring cylinder is found using a:",
    "o": [
-    "displacement (overflow) can",
     "Vernier Callipers",
     "screw gauge",
-    "spring balance"
+    "spring balance",
+    "displacement (overflow) can"
    ],
-   "a": 0,
+   "a": 3,
    "why": "The solid displaces its own volume of water, which is collected and measured.",
    "status": "draft"
   },
@@ -318,10 +318,10 @@
    "diff": "medium",
    "q": "How many significant figures are there in 0.0340 m?",
    "o": [
-    "2",
+    "5",
     "3",
     "4",
-    "5"
+    "2"
    ],
    "a": 1,
    "why": "Leading zeros are not significant; the zero after 4 (right of the decimal) is. Digits 3, 4, 0.",
@@ -335,12 +335,12 @@
    "diff": "medium",
    "q": "3.46 m rounded off to two significant figures is:",
    "o": [
-    "3.4 m",
     "3.5 m",
+    "3.46 m",
     "3.0 m",
-    "3.46 m"
+    "3.4 m"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The dropped digit 6 is more than 5, so the retained digit increases by one.",
    "status": "draft"
   },
@@ -352,12 +352,12 @@
    "diff": "hard",
    "q": "Using the textbook's rule for the digit 5, 4.45 × 10² m rounded to two significant figures is:",
    "o": [
-    "4.4 × 10² m",
-    "4.5 × 10² m",
     "4.0 × 10² m",
+    "4.5 × 10² m",
+    "4.4 × 10² m",
     "5.0 × 10² m"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The digit before 5 is 4 (even), so it stays the same (textbook rule, p. 22–23).",
    "status": "draft"
   },
@@ -386,12 +386,12 @@
    "diff": "easy",
    "q": "Which one of the following is a scalar quantity?",
    "o": [
-    "Velocity",
     "Force",
-    "Energy",
-    "Acceleration"
+    "Acceleration",
+    "Velocity",
+    "Energy"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Energy has magnitude only.",
    "status": "draft"
   },
@@ -403,12 +403,12 @@
    "diff": "easy",
    "q": "Vectors are added graphically using the:",
    "o": [
-    "head-to-head rule",
-    "tail-to-tail rule",
+    "right-hand rule",
     "head-to-tail rule",
-    "right-hand rule"
+    "head-to-head rule",
+    "tail-to-tail rule"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Head of one vector is joined to the tail of the next.",
    "status": "draft"
   },
@@ -421,11 +421,11 @@
    "q": "In the head-to-tail rule, the resultant vector is drawn from the:",
    "o": [
     "head of the first vector to the tail of the last",
-    "tail of the first vector to the head of the last",
     "head of the last vector to the origin",
-    "middle of the first vector to the head of the last"
+    "middle of the first vector to the head of the last",
+    "tail of the first vector to the head of the last"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Resultant: tail of the first to the head of the last vector.",
    "status": "draft"
   },
@@ -437,12 +437,12 @@
    "diff": "medium",
    "q": "The angle of a vector is measured from the positive x-axis in the:",
    "o": [
+    "downward direction",
     "clockwise direction",
     "anticlockwise direction",
-    "downward direction",
     "direction of the y-axis only"
    ],
-   "a": 1,
+   "a": 2,
    "why": "It is measured from the right side of the x-axis, anticlockwise.",
    "status": "draft"
   },
@@ -454,12 +454,12 @@
    "diff": "easy",
    "q": "A passenger sitting in a moving train is at rest with respect to:",
    "o": [
+    "the railway track",
     "the platform",
     "the trees outside",
-    "other passengers in the train",
-    "the railway track"
+    "other passengers in the train"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Rest and motion are relative; the passenger does not change position relative to fellow passengers.",
    "status": "draft"
   },
@@ -472,11 +472,11 @@
    "q": "For any moving body, the magnitude of displacement is:",
    "o": [
     "always greater than the distance",
-    "always equal to the distance",
     "equal to or less than the distance",
+    "always equal to the distance",
     "always zero"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Displacement is the shortest path, so it can never exceed the distance.",
    "status": "draft"
   },
@@ -488,12 +488,12 @@
    "diff": "easy",
    "q": "The speed shown by the speedometer of a car is its:",
    "o": [
-    "average speed",
     "instantaneous speed",
+    "relative velocity",
     "uniform speed",
-    "relative velocity"
+    "average speed"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A speedometer shows the speed at that instant.",
    "status": "draft"
   },
@@ -505,12 +505,12 @@
    "diff": "medium",
    "q": "A speed of 72 km h⁻¹ is equal to:",
    "o": [
+    "36 m s⁻¹",
     "7.2 m s⁻¹",
     "20 m s⁻¹",
-    "36 m s⁻¹",
     "72 m s⁻¹"
    ],
-   "a": 1,
+   "a": 2,
    "why": "72 × 1000 ÷ 3600 = 20 m s⁻¹.",
    "status": "draft"
   },
@@ -522,12 +522,12 @@
    "diff": "easy",
    "q": "The SI unit of acceleration is:",
    "o": [
-    "m s⁻¹",
-    "m s⁻²",
+    "m² s⁻¹",
     "m s",
-    "m² s⁻¹"
+    "m s⁻²",
+    "m s⁻¹"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Acceleration = change in velocity ÷ time.",
    "status": "draft"
   },
@@ -539,12 +539,12 @@
    "diff": "easy",
    "q": "Deceleration (retardation) means:",
    "o": [
-    "zero acceleration",
-    "negative acceleration",
+    "increasing speed",
     "uniform velocity",
-    "increasing speed"
+    "negative acceleration",
+    "zero acceleration"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Velocity is decreasing, so acceleration is negative.",
    "status": "draft"
   },
@@ -556,9 +556,9 @@
    "diff": "medium",
    "q": "A car's velocity increases from 10 m s⁻¹ to 30 m s⁻¹ in 5 s. Its acceleration is:",
    "o": [
-    "2 m s⁻²",
-    "4 m s⁻²",
     "6 m s⁻²",
+    "4 m s⁻²",
+    "2 m s⁻²",
     "8 m s⁻²"
    ],
    "a": 1,
@@ -573,12 +573,12 @@
    "diff": "easy",
    "q": "A horizontal line on a distance–time graph shows that the body is:",
    "o": [
-    "at rest",
     "moving with constant speed",
+    "at rest",
     "accelerating",
     "decelerating"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Distance does not change with time.",
    "status": "draft"
   },
@@ -590,12 +590,12 @@
    "diff": "medium",
    "q": "A distance–time graph that curves upward shows that the body is:",
    "o": [
-    "at rest",
     "moving with uniform speed",
     "accelerating",
-    "decelerating"
+    "decelerating",
+    "at rest"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Equal time intervals cover more and more distance.",
    "status": "draft"
   },
@@ -607,12 +607,12 @@
    "diff": "medium",
    "q": "A speed–time graph is a horizontal line parallel to the time axis. The acceleration of the body is:",
    "o": [
-    "zero",
     "constant and positive",
     "negative",
+    "zero",
     "increasing"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Speed does not change, so acceleration is zero.",
    "status": "draft"
   },
@@ -624,10 +624,10 @@
    "diff": "easy",
    "q": "The area under a speed–time graph is numerically equal to the:",
    "o": [
-    "acceleration",
-    "distance covered",
     "speed",
-    "force"
+    "distance covered",
+    "force",
+    "acceleration"
    ],
    "a": 1,
    "why": "Area under the speed–time graph = distance covered.",
@@ -642,11 +642,11 @@
    "q": "A stone is dropped from rest. Its velocity after 3 s is (g = 10 m s⁻²):",
    "o": [
     "3 m s⁻¹",
+    "45 m s⁻¹",
     "10 m s⁻¹",
-    "30 m s⁻¹",
-    "45 m s⁻¹"
+    "30 m s⁻¹"
    ],
-   "a": 2,
+   "a": 3,
    "why": "v = gt = 10 × 3 = 30 m s⁻¹.",
    "status": "draft"
   },
@@ -658,27 +658,27 @@
    "diff": "medium",
    "q": "A ball is thrown vertically upward. At its highest point its velocity is:",
    "o": [
+    "equal to its initial velocity",
     "maximum",
-    "zero",
     "equal to g",
-    "equal to its initial velocity"
+    "zero"
    ],
-   "a": 1,
+   "a": 3,
    "why": "The ball stops momentarily before falling back.",
    "status": "draft"
   },
   {
    "id": "P9-C2-M19",
    "ch": 2,
-   "sec": "Relativity",
+   "sec": "2.14",
    "page": 47,
    "diff": "easy",
    "q": "The universal speed limit, which no object with mass can reach, is about:",
    "o": [
     "3 × 10⁶ m s⁻¹",
     "3 × 10⁸ m s⁻¹",
-    "3 × 10¹⁰ m s⁻¹",
-    "340 m s⁻¹"
+    "340 m s⁻¹",
+    "3 × 10¹⁰ m s⁻¹"
    ],
    "a": 1,
    "why": "Speed of light ≈ 3 × 10⁸ m s⁻¹.",
@@ -693,11 +693,11 @@
    "q": "Which one of the following is a non-contact force?",
    "o": [
     "Friction",
-    "Tension",
     "Magnetic force",
-    "Normal force"
+    "Normal force",
+    "Tension"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A magnet attracts iron without touching it.",
    "status": "draft"
   },
@@ -709,12 +709,12 @@
    "diff": "easy",
    "q": "Which one of the following is a contact force?",
    "o": [
-    "Gravitational force",
-    "Electrostatic force",
     "Air resistance",
-    "Magnetic force"
+    "Electrostatic force",
+    "Magnetic force",
+    "Gravitational force"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Air resistance acts where the object touches the air.",
    "status": "draft"
   },
@@ -726,12 +726,12 @@
    "diff": "easy",
    "q": "The upward force exerted by a liquid on an object immersed in it is called:",
    "o": [
-    "tension",
-    "upthrust",
     "drag",
-    "weight"
+    "tension",
+    "weight",
+    "upthrust"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Upthrust lets a ship float by balancing its weight.",
    "status": "draft"
   },
@@ -743,12 +743,12 @@
    "diff": "medium",
    "q": "The value of the gravitational constant G is:",
    "o": [
-    "6.67 × 10⁻¹¹ N m² kg⁻²",
     "9.8 N kg⁻¹",
-    "6.67 × 10¹¹ N m² kg⁻²",
-    "3 × 10⁸ N m² kg⁻²"
+    "6.67 × 10⁻¹¹ N m² kg⁻²",
+    "3 × 10⁸ N m² kg⁻²",
+    "6.67 × 10¹¹ N m² kg⁻²"
    ],
-   "a": 0,
+   "a": 1,
    "why": "G = 6.67 × 10⁻¹¹ N m² kg⁻².",
    "status": "draft"
   },
@@ -760,12 +760,12 @@
    "diff": "easy",
    "q": "Newton's first law of motion is also called the law of:",
    "o": [
-    "inertia",
-    "acceleration",
+    "gravitation",
     "momentum",
-    "gravitation"
+    "inertia",
+    "acceleration"
    ],
-   "a": 0,
+   "a": 2,
    "why": "It describes inertia.",
    "status": "draft"
   },
@@ -777,12 +777,12 @@
    "diff": "easy",
    "q": "The mass of a body is a measure of its:",
    "o": [
-    "speed",
-    "inertia",
+    "momentum",
     "weight",
-    "momentum"
+    "inertia",
+    "speed"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The greater the mass, the greater the inertia.",
    "status": "draft"
   },
@@ -811,9 +811,9 @@
    "diff": "medium",
    "q": "A net force of 20 N acts on a 4 kg body. Its acceleration is:",
    "o": [
-    "0.2 m s⁻²",
-    "5 m s⁻²",
     "16 m s⁻²",
+    "5 m s⁻²",
+    "0.2 m s⁻²",
     "80 m s⁻²"
    ],
    "a": 1,
@@ -828,12 +828,12 @@
    "diff": "medium",
    "q": "Action and reaction forces never cancel each other because they:",
    "o": [
-    "are unequal",
-    "act in the same direction",
+    "act at different times",
     "act on different bodies",
-    "act at different times"
+    "are unequal",
+    "act in the same direction"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Action acts on one body and reaction on the other.",
    "status": "draft"
   },
@@ -846,9 +846,9 @@
    "q": "The weight of a 50 kg person on the Earth (g = 10 N kg⁻¹) is:",
    "o": [
     "5 N",
-    "50 N",
+    "5000 N",
     "500 N",
-    "5000 N"
+    "50 N"
    ],
    "a": 2,
    "why": "w = mg = 50 × 10 = 500 N.",
@@ -862,12 +862,12 @@
    "diff": "easy",
    "q": "The SI unit of gravitational field strength is:",
    "o": [
-    "N kg⁻¹",
-    "N m",
     "kg N⁻¹",
-    "N m⁻²"
+    "N kg⁻¹",
+    "N m⁻²",
+    "N m"
    ],
-   "a": 0,
+   "a": 1,
    "why": "g = weight ÷ mass, so N kg⁻¹.",
    "status": "draft"
   },
@@ -879,12 +879,12 @@
    "diff": "medium",
    "q": "Which statement about mass and weight is correct?",
    "o": [
+    "Both are measured in newtons",
     "Mass changes from place to place",
     "Weight changes from place to place",
-    "Both are vector quantities",
-    "Both are measured in newtons"
+    "Both are vector quantities"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Weight depends on g, which varies with place and altitude; mass stays the same.",
    "status": "draft"
   },
@@ -897,9 +897,9 @@
    "q": "Rolling friction is about how many times smaller than sliding friction?",
    "o": [
     "2",
-    "10",
+    "1000",
     "100",
-    "1000"
+    "10"
    ],
    "a": 2,
    "why": "The textbook gives about one hundred times smaller.",
@@ -913,12 +913,12 @@
    "diff": "easy",
    "q": "When the air resistance on a falling object becomes equal to its weight, the object falls with:",
    "o": [
-    "increasing speed",
     "terminal velocity",
+    "acceleration g",
     "zero velocity",
-    "acceleration g"
+    "increasing speed"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Forces balance, so it falls at a constant (terminal) velocity.",
    "status": "draft"
   },
@@ -930,12 +930,12 @@
    "diff": "medium",
    "q": "Friction is called a dissipative force because the energy used against it is changed mainly into:",
    "o": [
+    "sound",
     "light",
     "heat",
-    "sound",
     "potential energy"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Rubbing hands get warm; machines heat up.",
    "status": "draft"
   },
@@ -949,8 +949,8 @@
    "o": [
     "their weight",
     "air resistance",
-    "their mass",
-    "rolling friction"
+    "rolling friction",
+    "their mass"
    ],
    "a": 1,
    "why": "Air flows smoothly over a slanting front, so resistance is smaller.",
@@ -964,12 +964,12 @@
    "diff": "easy",
    "q": "The SI unit of momentum is:",
    "o": [
+    "N m",
     "kg m s⁻²",
     "kg m s⁻¹",
-    "N m",
     "J"
    ],
-   "a": 1,
+   "a": 2,
    "why": "p = mv, so kg m s⁻¹ (also N s).",
    "status": "draft"
   },
@@ -981,12 +981,12 @@
    "diff": "medium",
    "q": "The impulse of a force is equal to the:",
    "o": [
+    "force ÷ time",
     "change in momentum",
     "change in velocity",
-    "mass × acceleration",
-    "force ÷ time"
+    "mass × acceleration"
    ],
-   "a": 0,
+   "a": 1,
    "why": "F × Δt = m(v₂ − v₁) = change in momentum.",
    "status": "draft"
   },
@@ -998,12 +998,12 @@
    "diff": "medium",
    "q": "A 0.5 kg ball moves at 8 m s⁻¹. Its momentum is:",
    "o": [
-    "4 kg m s⁻¹",
-    "8.5 kg m s⁻¹",
     "16 kg m s⁻¹",
-    "0.0625 kg m s⁻¹"
+    "4 kg m s⁻¹",
+    "0.0625 kg m s⁻¹",
+    "8.5 kg m s⁻¹"
    ],
-   "a": 0,
+   "a": 1,
    "why": "p = mv = 0.5 × 8 = 4 kg m s⁻¹.",
    "status": "draft"
   },
@@ -1015,13 +1015,1305 @@
    "diff": "easy",
    "q": "If no external force acts on an isolated system, its total momentum:",
    "o": [
-    "increases",
-    "decreases",
     "remains constant",
-    "becomes zero"
+    "increases",
+    "becomes zero",
+    "decreases"
+   ],
+   "a": 0,
+   "why": "Principle of conservation of momentum.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "Parallel forces acting in the same direction are called:",
+   "o": [
+    "like parallel forces",
+    "unlike parallel forces",
+    "balanced forces",
+    "a couple"
+   ],
+   "a": 0,
+   "why": "Like parallel forces act in the same direction.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 83,
+   "diff": "easy",
+   "q": "The SI unit of torque is:",
+   "o": [
+    "J s",
+    "N m",
+    "N",
+    "N m⁻¹"
+   ],
+   "a": 1,
+   "why": "Torque = force × moment arm, so newton metre.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 83,
+   "diff": "medium",
+   "q": "The torque of a force is zero when its line of action:",
+   "o": [
+    "is far from the axis",
+    "passes through the axis of rotation",
+    "is horizontal",
+    "is perpendicular to the moment arm"
+   ],
+   "a": 1,
+   "why": "The moment arm becomes zero.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 82,
+   "diff": "easy",
+   "q": "Door handles are fixed far from the hinges so that:",
+   "o": [
+    "friction is reduced",
+    "the door becomes lighter",
+    "a smaller force gives a larger torque",
+    "the door looks better"
    ],
    "a": 2,
-   "why": "Principle of conservation of momentum.",
+   "why": "A larger moment arm gives more turning effect for the same force.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 84,
+   "diff": "easy",
+   "q": "Two equal and opposite parallel forces acting at different points of a body form a:",
+   "o": [
+    "normal force",
+    "couple",
+    "resultant force",
+    "like parallel pair"
+   ],
+   "a": 1,
+   "why": "Definition of a couple (e.g. turning a steering wheel).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 85,
+   "diff": "easy",
+   "q": "A force is usually resolved into how many perpendicular components?",
+   "o": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "a": 3,
+   "why": "An x-component and a y-component.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M07",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 86,
+   "diff": "medium",
+   "q": "A force of 20 N acts at 60° with the x-axis. Its x-component is:",
+   "o": [
+    "10 N",
+    "17.3 N",
+    "5 N",
+    "20 N"
+   ],
+   "a": 0,
+   "why": "Fx = F cos 60° = 20 × 0.5 = 10 N.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M08",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 86,
+   "diff": "medium",
+   "q": "The direction of a force from its components is given by:",
+   "o": [
+    "θ = tan⁻¹(Fy/Fx)",
+    "θ = tan⁻¹(Fx/Fy)",
+    "θ = Fy × Fx",
+    "θ = sin⁻¹(Fx/F)"
+   ],
+   "a": 0,
+   "why": "tan θ = Fy/Fx.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M09",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 87,
+   "diff": "easy",
+   "q": "According to the principle of moments, a balanced body has:",
+   "o": [
+    "zero clockwise moments",
+    "sum of clockwise moments = sum of anticlockwise moments",
+    "only anticlockwise moments",
+    "no forces acting on it"
+   ],
+   "a": 1,
+   "why": "Principle of moments.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M10",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 90,
+   "diff": "easy",
+   "q": "A body is in equilibrium if it has:",
+   "o": [
+    "zero velocity only",
+    "zero acceleration",
+    "uniform acceleration",
+    "maximum speed"
+   ],
+   "a": 1,
+   "why": "A body in equilibrium has no acceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M11",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 91,
+   "diff": "medium",
+   "q": "A paratrooper falling with uniform velocity is in:",
+   "o": [
+    "static equilibrium",
+    "unstable equilibrium",
+    "no equilibrium",
+    "dynamic equilibrium"
+   ],
+   "a": 3,
+   "why": "Moving with uniform velocity: dynamic equilibrium.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M12",
+   "ch": 4,
+   "sec": "4.9",
+   "page": 92,
+   "diff": "easy",
+   "q": "The second condition of equilibrium is:",
+   "o": [
+    "Σv = 0",
+    "ΣF = 0",
+    "Σm = 0",
+    "Στ = 0"
+   ],
+   "a": 3,
+   "why": "The sum of all torques must be zero.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M13",
+   "ch": 4,
+   "sec": "4.10",
+   "page": 95,
+   "diff": "medium",
+   "q": "A cone balanced on its tip is in:",
+   "o": [
+    "dynamic equilibrium",
+    "neutral equilibrium",
+    "stable equilibrium",
+    "unstable equilibrium"
+   ],
+   "a": 3,
+   "why": "After a slight tilt it moves further away and falls.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M14",
+   "ch": 4,
+   "sec": "4.10",
+   "page": 95,
+   "diff": "medium",
+   "q": "A cylinder resting on its curved surface on a horizontal floor is in:",
+   "o": [
+    "neutral equilibrium",
+    "unstable equilibrium",
+    "stable equilibrium",
+    "no equilibrium"
+   ],
+   "a": 0,
+   "why": "Its centre of mass stays at the same height when it rolls.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M15",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 98,
+   "diff": "easy",
+   "q": "Centripetal force on a body moving in a circle is directed:",
+   "o": [
+    "along the tangent",
+    "away from the centre",
+    "upwards",
+    "towards the centre"
+   ],
+   "a": 3,
+   "why": "It always points towards the centre of the circle.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M16",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 98,
+   "diff": "medium",
+   "q": "A 0.5 kg ball moves in a circle of radius 2 m at 4 m s⁻¹. The centripetal force is:",
+   "o": [
+    "4 N",
+    "8 N",
+    "2 N",
+    "1 N"
+   ],
+   "a": 0,
+   "why": "F = mv²/r = 0.5 × 16 ÷ 2 = 4 N.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-M17",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 99,
+   "diff": "easy",
+   "q": "The centripetal force that keeps the Moon in its orbit is provided by:",
+   "o": [
+    "air resistance",
+    "friction",
+    "tension",
+    "the gravity of the Earth"
+   ],
+   "a": 3,
+   "why": "Earth's gravitational pull acts towards the centre of the orbit.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 108,
+   "diff": "easy",
+   "q": "The SI unit of work is:",
+   "o": [
+    "watt",
+    "newton",
+    "joule",
+    "pascal"
+   ],
+   "a": 2,
+   "why": "1 J = 1 N × 1 m.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 107,
+   "diff": "easy",
+   "q": "The work done is zero when the angle between force and displacement is:",
+   "o": [
+    "180°",
+    "45°",
+    "90°",
+    "0°"
+   ],
+   "a": 2,
+   "why": "W = FS cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 107,
+   "diff": "easy",
+   "q": "A force of 10 N moves a box 5 m in its own direction. The work done is:",
+   "o": [
+    "500 J",
+    "50 J",
+    "15 J",
+    "2 J"
+   ],
+   "a": 1,
+   "why": "W = FS = 10 × 5 = 50 J.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 107,
+   "diff": "medium",
+   "q": "The area under a force–distance graph represents:",
+   "o": [
+    "work done",
+    "acceleration",
+    "momentum",
+    "power"
+   ],
+   "a": 0,
+   "why": "Area = F × S = work.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 109,
+   "diff": "easy",
+   "q": "The energy a body has because of its motion is called:",
+   "o": [
+    "chemical energy",
+    "nuclear energy",
+    "potential energy",
+    "kinetic energy"
+   ],
+   "a": 3,
+   "why": "Definition of kinetic energy.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "medium",
+   "q": "The kinetic energy of a 2 kg body moving at 3 m s⁻¹ is:",
+   "o": [
+    "18 J",
+    "3 J",
+    "9 J",
+    "6 J"
+   ],
+   "a": 2,
+   "why": "Ek = ½mv² = ½ × 2 × 9 = 9 J.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "medium",
+   "q": "If the speed of a body is doubled, its kinetic energy becomes:",
+   "o": [
+    "half",
+    "three times",
+    "four times",
+    "double"
+   ],
+   "a": 2,
+   "why": "Ek depends on v², so 2² = 4 times.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 111,
+   "diff": "medium",
+   "q": "The potential energy of a 5 kg body at a height of 4 m is (g = 10 m s⁻²):",
+   "o": [
+    "20 J",
+    "2000 J",
+    "50 J",
+    "200 J"
+   ],
+   "a": 3,
+   "why": "Ep = mgh = 5 × 10 × 4 = 200 J.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 111,
+   "diff": "easy",
+   "q": "The energy stored in a compressed or stretched spring is called:",
+   "o": [
+    "heat energy",
+    "elastic potential energy",
+    "kinetic energy",
+    "nuclear energy"
+   ],
+   "a": 1,
+   "why": "Elastic potential energy.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M10",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 112,
+   "diff": "easy",
+   "q": "According to the principle of conservation of energy, energy:",
+   "o": [
+    "can only change from one form to another",
+    "can be destroyed",
+    "can be created",
+    "is always lost"
+   ],
+   "a": 0,
+   "why": "Total energy stays the same.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M11",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 117,
+   "diff": "easy",
+   "q": "Which one of these is a renewable source of energy?",
+   "o": [
+    "Coal",
+    "Natural gas",
+    "Solar energy",
+    "Oil"
+   ],
+   "a": 2,
+   "why": "Solar energy is replaced naturally and will not run out.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M12",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 120,
+   "diff": "easy",
+   "q": "One horsepower is equal to:",
+   "o": [
+    "1000 W",
+    "746 W",
+    "100 W",
+    "500 W"
+   ],
+   "a": 1,
+   "why": "1 hp = 746 W.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M13",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 119,
+   "diff": "medium",
+   "q": "A machine does 600 J of work in 2 minutes. Its power is:",
+   "o": [
+    "1200 W",
+    "300 W",
+    "50 W",
+    "5 W"
+   ],
+   "a": 3,
+   "why": "P = W/t = 600 ÷ 120 = 5 W.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M14",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 121,
+   "diff": "medium",
+   "q": "According to the textbook, the efficiency of an electric motor is about:",
+   "o": [
+    "35%",
+    "80%",
+    "100%",
+    "15%"
+   ],
+   "a": 1,
+   "why": "Table of efficiencies: electric motor about 80%.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-M15",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 121,
+   "diff": "medium",
+   "q": "The efficiency of a real machine is always:",
+   "o": [
+    "less than 100%",
+    "zero",
+    "more than 100%",
+    "exactly 100%"
+   ],
+   "a": 0,
+   "why": "Some energy is always wasted, mostly as heat against friction.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 128,
+   "diff": "easy",
+   "q": "The property of a body to regain its original shape after the deforming force is removed is:",
+   "o": [
+    "density",
+    "pressure",
+    "plasticity",
+    "elasticity"
+   ],
+   "a": 3,
+   "why": "Definition of elasticity.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 128,
+   "diff": "medium",
+   "q": "If a spring is stretched beyond its elastic limit, it:",
+   "o": [
+    "is permanently deformed",
+    "returns to its original length",
+    "obeys Hooke's law",
+    "becomes stiffer"
+   ],
+   "a": 0,
+   "why": "Beyond the elastic limit the change is permanent.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 129,
+   "diff": "easy",
+   "q": "Hooke's law is written as:",
+   "o": [
+    "F = ma",
+    "P = F/A",
+    "F = kx",
+    "W = Fs"
+   ],
+   "a": 2,
+   "why": "Force is proportional to extension within the elastic limit.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "The slope of a force–extension graph gives the:",
+   "o": [
+    "work done",
+    "elastic limit",
+    "density",
+    "spring constant"
+   ],
+   "a": 3,
+   "why": "Gradient = F/x = k.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 131,
+   "diff": "easy",
+   "q": "The SI unit of density is:",
+   "o": [
+    "kg m⁻²",
+    "N m⁻³",
+    "g cm⁻²",
+    "kg m⁻³"
+   ],
+   "a": 3,
+   "why": "Density = mass ÷ volume.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 131,
+   "diff": "easy",
+   "q": "The density of water is:",
+   "o": [
+    "13600 kg m⁻³",
+    "1.3 kg m⁻³",
+    "1000 kg m⁻³",
+    "100 kg m⁻³"
+   ],
+   "a": 2,
+   "why": "Table of densities: water 1000 kg m⁻³.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M07",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 133,
+   "diff": "easy",
+   "q": "The SI unit of pressure is the:",
+   "o": [
+    "newton",
+    "pascal",
+    "watt",
+    "joule"
+   ],
+   "a": 1,
+   "why": "1 Pa = 1 N m⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M08",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 133,
+   "diff": "easy",
+   "q": "A sharp knife cuts easily because it:",
+   "o": [
+    "has more force",
+    "is heavier",
+    "has a small area, so pressure is large",
+    "has a large area"
+   ],
+   "a": 2,
+   "why": "P = F/A: a small area gives a large pressure.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M09",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 134,
+   "diff": "medium",
+   "q": "The pressure at a depth h in a liquid of density ρ is:",
+   "o": [
+    "ρh",
+    "gh/ρ",
+    "ρgh",
+    "ρ/gh"
+   ],
+   "a": 2,
+   "why": "P = ρgh.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M10",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 136,
+   "diff": "medium",
+   "q": "The standard atmospheric pressure at sea level is about:",
+   "o": [
+    "1.013 × 10³ Pa",
+    "760 Pa",
+    "1.013 × 10⁵ Pa",
+    "1.013 × 10⁷ Pa"
+   ],
+   "a": 2,
+   "why": "About 1.013 × 10⁵ Pa.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M11",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 136,
+   "diff": "easy",
+   "q": "As we go higher above sea level, atmospheric pressure:",
+   "o": [
+    "increases",
+    "decreases",
+    "becomes infinite",
+    "stays the same"
+   ],
+   "a": 1,
+   "why": "Less air above us, so lower pressure.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M12",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 140,
+   "diff": "easy",
+   "q": "A hydraulic press works on:",
+   "o": [
+    "Newton's first law",
+    "Hooke's law",
+    "the principle of moments",
+    "Pascal's law"
+   ],
+   "a": 3,
+   "why": "Pressure is transmitted equally through the liquid.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-M13",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 140,
+   "diff": "medium",
+   "q": "In a hydraulic press, a small force on the small piston produces a large force on the large piston. The press acts as a:",
+   "o": [
+    "pressure reducer",
+    "force multiplier",
+    "energy multiplier",
+    "speed multiplier"
+   ],
+   "a": 1,
+   "why": "F₂ = F₁ × A₂/A₁.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 151,
+   "diff": "easy",
+   "q": "The quantity that determines the direction of flow of heat between two bodies is:",
+   "o": [
+    "internal energy",
+    "mass",
+    "volume",
+    "temperature"
+   ],
+   "a": 3,
+   "why": "Heat flows from higher to lower temperature.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 151,
+   "diff": "easy",
+   "q": "Heat flows from a body at:",
+   "o": [
+    "lower to higher temperature",
+    "higher to lower temperature",
+    "smaller to larger volume",
+    "larger to smaller mass"
+   ],
+   "a": 1,
+   "why": "Thermal energy moves from hot to cold.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 151,
+   "diff": "medium",
+   "q": "The sum of the kinetic and potential energies of the molecules of a body is its:",
+   "o": [
+    "internal energy",
+    "temperature",
+    "specific heat",
+    "heat"
+   ],
+   "a": 0,
+   "why": "Definition of internal energy.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 153,
+   "diff": "easy",
+   "q": "On the Fahrenheit scale, the lower and upper fixed points are:",
+   "o": [
+    "0 and 180",
+    "32 and 212",
+    "0 and 100",
+    "273 and 373"
+   ],
+   "a": 1,
+   "why": "Ice point 32 °F, steam point 212 °F.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "easy",
+   "q": "Absolute zero is:",
+   "o": [
+    "−100 °C",
+    "−273 °C",
+    "0 °C",
+    "273 °C"
+   ],
+   "a": 1,
+   "why": "Absolute zero ≈ −273 °C (0 K).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "medium",
+   "q": "A temperature of 27 °C on the Kelvin scale is:",
+   "o": [
+    "273 K",
+    "300 K",
+    "327 K",
+    "246 K"
+   ],
+   "a": 1,
+   "why": "T(K) = 27 + 273 = 300 K.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "medium",
+   "q": "37 °C on the Fahrenheit scale is:",
+   "o": [
+    "310 °F",
+    "100 °F",
+    "98.6 °F",
+    "66.6 °F"
+   ],
+   "a": 2,
+   "why": "F = 9/5 × 37 + 32 = 98.6 °F.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 153,
+   "diff": "medium",
+   "q": "The size of one kelvin is equal to:",
+   "o": [
+    "1.8 °C",
+    "1 °F",
+    "273 °C",
+    "1 °C"
+   ],
+   "a": 3,
+   "why": "Both scales have 100 divisions between the fixed points.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M09",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 152,
+   "diff": "medium",
+   "q": "Mercury is used in thermometers partly because it:",
+   "o": [
+    "is opaque and easily seen",
+    "boils at 78 °C",
+    "is transparent",
+    "wets the glass"
+   ],
+   "a": 0,
+   "why": "Mercury is opaque with a silvery colour, so the thread is easy to see.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-M10",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 155,
+   "diff": "medium",
+   "q": "A thermocouple thermometer is especially useful for measuring:",
+   "o": [
+    "room temperature only",
+    "very high and rapidly changing temperatures",
+    "body temperature",
+    "temperatures below absolute zero"
+   ],
+   "a": 1,
+   "why": "It has a small mass of metal and responds quickly.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 162,
+   "diff": "easy",
+   "q": "Which one of these is a magnetic material?",
+   "o": [
+    "Wood",
+    "Copper",
+    "Nickel",
+    "Brass"
+   ],
+   "a": 2,
+   "why": "Iron, nickel and cobalt are attracted by magnets.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 163,
+   "diff": "easy",
+   "q": "A freely suspended bar magnet comes to rest pointing:",
+   "o": [
+    "in any direction",
+    "up–down",
+    "north–south",
+    "east–west"
+   ],
+   "a": 2,
+   "why": "Its north pole points north.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 163,
+   "diff": "easy",
+   "q": "The north pole of one magnet and the north pole of another magnet:",
+   "o": [
+    "do nothing",
+    "cancel",
+    "repel",
+    "attract"
+   ],
+   "a": 2,
+   "why": "Like poles repel.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 163,
+   "diff": "medium",
+   "q": "The sure test to show that an object is a magnet is:",
+   "o": [
+    "attraction",
+    "its weight",
+    "repulsion",
+    "its colour"
+   ],
+   "a": 2,
+   "why": "A magnetic material is attracted by both poles; only a magnet can be repelled.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 164,
+   "diff": "medium",
+   "q": "If a bar magnet is broken into two pieces:",
+   "o": [
+    "the pieces become non-magnetic",
+    "both pieces lose magnetism",
+    "one piece has N and the other S",
+    "each piece has both N and S poles"
+   ],
+   "a": 3,
+   "why": "An isolated magnetic pole is not possible.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M06",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 165,
+   "diff": "easy",
+   "q": "Temporary magnets are usually made of:",
+   "o": [
+    "steel",
+    "copper",
+    "alnico",
+    "soft iron"
+   ],
+   "a": 3,
+   "why": "Soft iron gains and loses magnetism easily.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M07",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 165,
+   "diff": "medium",
+   "q": "In the nail-chain activity, the chain of iron nails collapses when removed from the magnet, but the steel nails stay attached because steel:",
+   "o": [
+    "has no poles",
+    "becomes a permanent magnet",
+    "is heavier",
+    "is non-magnetic"
+   ],
+   "a": 1,
+   "why": "Magnetism induced in steel is permanent.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M08",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 166,
+   "diff": "medium",
+   "q": "The direction of a magnetic field at a point is the direction in which the:",
+   "o": [
+    "south pole of a compass needle points",
+    "current flows",
+    "north pole of a compass needle points",
+    "iron filings fall"
+   ],
+   "a": 2,
+   "why": "Defined by the N-pole of a compass needle.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M09",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 167,
+   "diff": "medium",
+   "q": "A point where the magnetic fields of two magnets cancel each other is called a:",
+   "o": [
+    "focus",
+    "neutral point",
+    "domain",
+    "pole"
+   ],
+   "a": 1,
+   "why": "Neutral point.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M10",
+   "ch": 8,
+   "sec": "8.7",
+   "page": 169,
+   "diff": "medium",
+   "q": "The strength of an electromagnet can be increased by:",
+   "o": [
+    "increasing the number of turns of the coil",
+    "removing the iron core",
+    "reducing the current",
+    "using a copper core"
+   ],
+   "a": 0,
+   "why": "More turns (or more current) gives a stronger field.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M11",
+   "ch": 8,
+   "sec": "8.7",
+   "page": 172,
+   "diff": "easy",
+   "q": "Maglev trains have very little friction because they:",
+   "o": [
+    "float above the guideway using magnetism",
+    "move slowly",
+    "run on oil",
+    "have rubber wheels"
+   ],
+   "a": 0,
+   "why": "Magnetic levitation: no wheels touching the track.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-M12",
+   "ch": 8,
+   "sec": "8.9",
+   "page": 174,
+   "diff": "easy",
+   "q": "A magnet loses its magnetism quickly when it is:",
+   "o": [
+    "kept in a box",
+    "cooled",
+    "painted",
+    "heated strongly"
+   ],
+   "a": 3,
+   "why": "Heating, hammering, or a solenoid with A.C. demagnetise a magnet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 182,
+   "diff": "easy",
+   "q": "The study of non-living things comes under the:",
+   "o": [
+    "physical sciences",
+    "social sciences",
+    "medical sciences",
+    "biological sciences"
+   ],
+   "a": 0,
+   "why": "Physical sciences deal with non-living things.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "easy",
+   "q": "The branch of physics that deals with sound is:",
+   "o": [
+    "thermodynamics",
+    "acoustics",
+    "mechanics",
+    "optics"
+   ],
+   "a": 1,
+   "why": "Acoustics: audible sound energy.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "easy",
+   "q": "The branch of physics that deals with light is:",
+   "o": [
+    "electromagnetism",
+    "geophysics",
+    "acoustics",
+    "optics"
+   ],
+   "a": 3,
+   "why": "Optics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 184,
+   "diff": "medium",
+   "q": "The behaviour of particles at the atomic and subatomic level is explained by:",
+   "o": [
+    "quantum mechanics",
+    "classical mechanics",
+    "acoustics",
+    "optics"
+   ],
+   "a": 0,
+   "why": "Quantum mechanics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 186,
+   "diff": "medium",
+   "q": "The study of the internal structure of the Earth, its magnetic field and earthquakes is:",
+   "o": [
+    "geophysics",
+    "astrophysics",
+    "medical physics",
+    "biophysics"
+   ],
+   "a": 0,
+   "why": "Geophysics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 185,
+   "diff": "easy",
+   "q": "X-rays, ultrasound and MRI are applications of:",
+   "o": [
+    "geophysics",
+    "acoustics only",
+    "climate physics",
+    "medical physics"
+   ],
+   "a": 3,
+   "why": "Medical physics applies physics to diagnosis and treatment.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M07",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 188,
+   "diff": "easy",
+   "q": "A possible explanation that is tested by experiments is called a:",
+   "o": [
+    "hypothesis",
+    "law",
+    "unit",
+    "fact"
+   ],
+   "a": 0,
+   "why": "Hypothesis.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M08",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 190,
+   "diff": "medium",
+   "q": "A theory that has been tested many times and is generally accepted becomes a:",
+   "o": [
+    "guess",
+    "observation",
+    "hypothesis",
+    "law"
+   ],
+   "a": 3,
+   "why": "It is then called a law.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-M09",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 189,
+   "diff": "medium",
+   "q": "A theory is scientific only if it makes predictions that can be tested and possibly proven false. This idea is called:",
+   "o": [
+    "observation",
+    "accuracy",
+    "precision",
+    "falsifiability"
+   ],
+   "a": 3,
+   "why": "Falsifiability.",
    "status": "draft"
   }
  ],
@@ -1319,7 +2611,7 @@
   {
    "id": "P9-C2-S15",
    "ch": 2,
-   "sec": "Relativity",
+   "sec": "2.14",
    "page": 47,
    "diff": "easy",
    "q": "What is meant by the universal speed limit?",
@@ -1485,6 +2777,636 @@
    "q": "Why does a gun recoil when a bullet is fired?",
    "ans": "Total momentum before firing is zero, so after firing the gun gains momentum equal and opposite to the bullet's and moves backward.",
    "status": "draft"
+  },
+  {
+   "id": "P9-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "Differentiate between like and unlike parallel forces.",
+   "ans": "Like parallel forces act parallel in the same direction; unlike parallel forces act parallel but in opposite directions.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 83,
+   "diff": "easy",
+   "q": "Define torque. Write its SI unit.",
+   "ans": "Torque (moment of force) is the product of force and moment arm, τ = F × L. Unit: N m.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 82,
+   "diff": "medium",
+   "q": "Define moment arm and line of action of a force.",
+   "ans": "Line of action: the line along which the force acts. Moment arm: the perpendicular distance of the line of action from the axis of rotation.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 84,
+   "diff": "easy",
+   "q": "What is a couple? Give two examples.",
+   "ans": "Two equal and opposite parallel forces acting at different points of a body. Examples: turning a steering wheel, opening a water tap or the lid of a jar.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 83,
+   "diff": "medium",
+   "q": "Why is it easier to open a nut with a long spanner?",
+   "ans": "A long spanner gives a larger moment arm, so the same force produces a larger torque.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 84,
+   "diff": "medium",
+   "q": "What is meant by resolution of a force? Write the formulas of its rectangular components.",
+   "ans": "Splitting a force into perpendicular components. Fx = F cos θ, Fy = F sin θ.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S07",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 87,
+   "diff": "easy",
+   "q": "State the principle of moments.",
+   "ans": "When a body is balanced, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that point.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S08",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 90,
+   "diff": "medium",
+   "q": "Differentiate between static and dynamic equilibrium with one example each.",
+   "ans": "Static: body at rest (book on a table). Dynamic: body moving with uniform velocity (paratrooper falling at constant speed).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S09",
+   "ch": 4,
+   "sec": "4.9",
+   "page": 92,
+   "diff": "easy",
+   "q": "State the two conditions of equilibrium.",
+   "ans": "First: the vector sum of all forces is zero (ΣF = 0). Second: the sum of all torques about any point is zero (Στ = 0).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S10",
+   "ch": 4,
+   "sec": "4.10",
+   "page": 95,
+   "diff": "medium",
+   "q": "Define neutral equilibrium. Give an example.",
+   "ans": "After a disturbance the body comes to rest in a new position without any change in the height of its centre of mass. Example: a cylinder or ball on a horizontal surface.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S11",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 98,
+   "diff": "easy",
+   "q": "Define centripetal force and write its formula.",
+   "ans": "The force that keeps a body moving in a circle at constant speed, directed towards the centre. F = mv²/r.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-S12",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 99,
+   "diff": "medium",
+   "q": "What happens to a stone whirled in a circle on a string if the string is released? Why?",
+   "ans": "It flies off along the tangent and moves in a straight line, because the tension that provided the centripetal force is removed.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 106,
+   "diff": "easy",
+   "q": "Define work. When is the work done zero?",
+   "ans": "Work = force × distance moved in the direction of the force. It is zero when there is no displacement or when the force is perpendicular to the displacement.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 108,
+   "diff": "easy",
+   "q": "Define one joule.",
+   "ans": "One joule of work is done when a force of one newton moves a body one metre in its own direction.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 107,
+   "diff": "medium",
+   "q": "A person carries a bag while walking on a level road. Why is no work done on the bag by the upward force?",
+   "ans": "The upward force is perpendicular to the horizontal displacement, so W = FS cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 109,
+   "diff": "easy",
+   "q": "Define energy. Write its SI unit.",
+   "ans": "Energy is the ability of a body to do work. Unit: joule (J).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 109,
+   "diff": "easy",
+   "q": "Define kinetic energy and write its formula.",
+   "ans": "Energy of a body due to its motion. Ek = ½mv².",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "easy",
+   "q": "Define gravitational potential energy and write its formula.",
+   "ans": "Energy of a body due to its position (height) above the ground. Ep = mgh.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 112,
+   "diff": "easy",
+   "q": "State the principle of conservation of energy.",
+   "ans": "Energy cannot be created or destroyed; it can change from one form to another, but the total amount stays the same.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S08",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 117,
+   "diff": "medium",
+   "q": "Differentiate between renewable and non-renewable sources of energy with two examples each.",
+   "ans": "Renewable sources are replaced naturally (solar, wind). Non-renewable sources run out with use (coal, oil, natural gas, nuclear fuel).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S09",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 118,
+   "diff": "medium",
+   "q": "Why are fossil fuels called non-renewable?",
+   "ans": "They took millions of years to form from buried plants and animals; once used up, new ones would take millions of years to form.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S10",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 119,
+   "diff": "easy",
+   "q": "Define power and watt.",
+   "ans": "Power is the rate of doing work, P = W/t. One watt is one joule of work done in one second.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-S11",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 121,
+   "diff": "medium",
+   "q": "Define efficiency. Why can no machine be 100% efficient?",
+   "ans": "Efficiency = useful output energy ÷ total input energy × 100%. Some energy is always wasted, mainly as heat against friction.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 128,
+   "diff": "easy",
+   "q": "Define elasticity and elastic limit.",
+   "ans": "Elasticity: a body's ability to regain its size and shape after the deforming force is removed. Elastic limit: the limit beyond which the change becomes permanent.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 128,
+   "diff": "easy",
+   "q": "State Hooke's law. What does the spring constant tell us?",
+   "ans": "Within the elastic limit, extension is directly proportional to the applied force, F = kx. The spring constant k measures the stiffness of the spring.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 131,
+   "diff": "easy",
+   "q": "Define density and write its SI unit.",
+   "ans": "Density is mass per unit volume, ρ = m/V. Unit: kg m⁻³.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 132,
+   "diff": "easy",
+   "q": "Define pressure and write its SI unit.",
+   "ans": "Force acting normally per unit area, P = F/A. Unit: pascal (1 Pa = 1 N m⁻²).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "Why do elephants have large flat feet?",
+   "ans": "The large area spreads their weight, so the pressure on their bones and on the ground is less.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S06",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 134,
+   "diff": "medium",
+   "q": "Why does pressure in a liquid increase with depth? Write its formula.",
+   "ans": "At greater depth there is a taller column of liquid above, so its weight on unit area is larger. P = ρgh.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S07",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 136,
+   "diff": "medium",
+   "q": "We do not feel the huge atmospheric pressure. Why?",
+   "ans": "Our bodies have air and fluids inside at about the same pressure, and atmospheric pressure acts in all directions, so they balance.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S08",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 136,
+   "diff": "medium",
+   "q": "Why does atmospheric pressure decrease with altitude?",
+   "ans": "Higher up there is less air above and the air is less dense, so the pressure is lower.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S09",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 139,
+   "diff": "easy",
+   "q": "State Pascal's law.",
+   "ans": "Pressure applied at one point of an enclosed fluid is transmitted equally to all parts of the fluid without loss.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-S10",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 140,
+   "diff": "medium",
+   "q": "Why is a hydraulic press called a force multiplier?",
+   "ans": "F₂ = F₁ × A₂/A₁. Since the large piston has a larger area, a small force on the small piston gives a much larger force.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 151,
+   "diff": "easy",
+   "q": "Define temperature and heat.",
+   "ans": "Temperature is the degree of hotness or coldness; it decides the direction of heat flow. Heat is energy transferred because of a temperature difference.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 151,
+   "diff": "medium",
+   "q": "What is internal energy? What happens to it when a body is heated?",
+   "ans": "The sum of kinetic and potential energies of its molecules. Heating makes the molecules move faster, so internal energy and temperature rise.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 151,
+   "diff": "hard",
+   "q": "Why is it incorrect to say that a body contains heat?",
+   "ans": "A body contains internal energy. Heat is the name for energy only while it is moving from a hot body to a cold body.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 152,
+   "diff": "medium",
+   "q": "What is a thermometer? Write two properties of a good thermometric substance.",
+   "ans": "An instrument that measures temperature using a property that changes with temperature. Properties (any two): visible, uniform expansion, wide range, quick response, does not stick to glass.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 153,
+   "diff": "easy",
+   "q": "What are the upper and lower fixed points of a thermometer?",
+   "ans": "Lower fixed point: melting point of pure ice (0 °C). Upper fixed point: steam point of boiling water at standard pressure (100 °C).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "easy",
+   "q": "What is absolute zero?",
+   "ans": "The temperature at which the molecules stop moving (average kinetic energy zero): 0 K or about −273 °C, the lowest possible temperature.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "medium",
+   "q": "Convert 40 °C into the Fahrenheit and Kelvin scales.",
+   "ans": "F = 9/5 × 40 + 32 = 104 °F. K = 40 + 273 = 313 K.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 152,
+   "diff": "medium",
+   "q": "Why is alcohol in a thermometer coloured?",
+   "ans": "Alcohol is colourless, so it is coloured to make the thread visible.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-S09",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 155,
+   "diff": "medium",
+   "q": "On what principle does a thermocouple thermometer work?",
+   "ans": "Two wires of different metals joined at two junctions; a temperature difference between the junctions produces a small voltage, which is measured.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 162,
+   "diff": "easy",
+   "q": "Differentiate between magnetic and non-magnetic materials with two examples each.",
+   "ans": "Magnetic materials are attracted by a magnet (iron, nickel, cobalt). Non-magnetic materials are not (copper, wood, glass, plastic).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 163,
+   "diff": "medium",
+   "q": "How can you check whether an iron bar is a magnet or only a magnetic material?",
+   "ans": "Bring one end near both poles of a suspended magnet. If it is repelled by either pole, it is a magnet; if it is attracted by both, it is only a magnetic material.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 164,
+   "diff": "medium",
+   "q": "Is an isolated magnetic pole possible? Explain.",
+   "ans": "No. However many pieces a magnet is broken into, each piece has both a north and a south pole.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 164,
+   "diff": "easy",
+   "q": "What is induced magnetism?",
+   "ans": "Magnetism produced in a magnetic material (like an iron nail) when it is placed near or in contact with a magnet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S05",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 165,
+   "diff": "easy",
+   "q": "Differentiate between temporary and permanent magnets.",
+   "ans": "Temporary magnets (soft iron) lose magnetism when the magnetising field is removed. Permanent magnets (steel, alnico) keep their magnetism.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S06",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 166,
+   "diff": "easy",
+   "q": "Define magnetic field. How is its direction found?",
+   "ans": "The region around a magnet where another magnetic object feels a force. Its direction is the direction the N-pole of a compass needle points.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S07",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 167,
+   "diff": "medium",
+   "q": "Where is the magnetic field of a bar magnet strongest? How do field lines show this?",
+   "ans": "Near the poles, where the lines of force are closest together.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S08",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 167,
+   "diff": "easy",
+   "q": "Write any four uses of permanent magnets.",
+   "ans": "Any four: D.C. motors and generators, loudspeakers, door catchers, refrigerator door seals, separating iron from mixtures, removing iron splinters from eyes.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S09",
+   "ch": 8,
+   "sec": "8.7",
+   "page": 169,
+   "diff": "medium",
+   "q": "What is an electromagnet? How can its strength be increased?",
+   "ans": "An iron core that becomes a magnet when current flows in a coil around it. Increase the current or the number of turns.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S10",
+   "ch": 8,
+   "sec": "8.9",
+   "page": 173,
+   "diff": "easy",
+   "q": "Name two methods of magnetising a steel bar.",
+   "ans": "Stroking with a permanent magnet (single or double touch) and the electrical method (placing it in a solenoid carrying D.C.).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-S11",
+   "ch": 8,
+   "sec": "8.9",
+   "page": 174,
+   "diff": "easy",
+   "q": "Write three ways to demagnetise a magnet.",
+   "ans": "Heating it strongly, hammering it, and slowly pulling it out of a solenoid carrying alternating current.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 182,
+   "diff": "easy",
+   "q": "Define physics.",
+   "ans": "The fundamental science dealing with matter, energy, space, time and their interactions.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 182,
+   "diff": "easy",
+   "q": "Differentiate between biological and physical sciences.",
+   "ans": "Biological sciences study living things; physical sciences study non-living things (physics, chemistry, geology).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "easy",
+   "q": "Name any four branches of physics.",
+   "ans": "Any four: mechanics, heat and thermodynamics, acoustics, optics, electromagnetism, quantum mechanics, relativistic mechanics, nuclear physics, particle physics, solid state physics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "easy",
+   "q": "Define acoustics and optics.",
+   "ans": "Acoustics: study of audible sound. Optics: study of the physical aspects of light.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 185,
+   "diff": "medium",
+   "q": "What is meant by the interdisciplinary nature of physics? Give two examples.",
+   "ans": "Physics combines with other fields and provides their basic principles. Examples: biophysics, medical physics, geophysics, astrophysics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 185,
+   "diff": "easy",
+   "q": "Define biophysics and medical physics.",
+   "ans": "Biophysics uses physics to describe biological systems. Medical physics applies physics to diagnosis and treatment (X-rays, MRI, radiotherapy).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S07",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 187,
+   "diff": "easy",
+   "q": "List the main steps of the scientific method.",
+   "ans": "Identify the problem; observe and gather information; make a hypothesis; test it by experiment; analyse data to form a theory; repeated testing makes it a law.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S08",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 188,
+   "diff": "easy",
+   "q": "What is a hypothesis?",
+   "ans": "A possible explanation or guess, based on observations, that can be tested by experiments.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S09",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 190,
+   "diff": "medium",
+   "q": "Distinguish between a theory and a law.",
+   "ans": "A theory is a tested explanation of a set of observations. A law is a theory tested many times and generally accepted as true; it can also predict.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-S10",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 189,
+   "diff": "medium",
+   "q": "What is falsifiability?",
+   "ans": "A theory is scientific only if it makes predictions that can be tested and could be proven false.",
+   "status": "draft"
   }
  ],
  "long": [
@@ -1556,7 +3478,7 @@
   {
    "id": "P9-C2-LA02",
    "ch": 2,
-   "sec": "2.5, 2.6",
+   "sec": "2.5",
    "page": 36,
    "diff": "medium",
    "part": "a",
@@ -1863,6 +3785,747 @@
    "kind": "numerical",
    "q": "A person has a mass of 60 kg. Find his weight on the Earth (g = 10 N kg⁻¹) and on the Moon (g = 1.6 N kg⁻¹). Does his mass change?",
    "ans": "Earth: 60 × 10 = 600 N. Moon: 60 × 1.6 = 96 N. Mass stays 60 kg.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LA01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 82,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define torque. On what factors does it depend? Explain with the examples of a door and a spanner.",
+   "ans": "τ = F × L. Depends on the size of the force and the moment arm. Door: pushing at the handle (far from hinges) opens it easily. Spanner: holding it far from the nut needs less force.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LA02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 85,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is resolution of a force? Find the rectangular components of a force F acting at an angle θ with the x-axis.",
+   "ans": "Splitting a force into perpendicular components. From the right-angled triangle: Fx = F cos θ, Fy = F sin θ; F = √(Fx² + Fy²), θ = tan⁻¹(Fy/Fx).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LA03",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 87,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "State and explain the principle of moments with the help of a balanced metre rule.",
+   "ans": "Balanced rule on a wedge with weights w₁, w₂ on one side and w₃ on the other: w₁L₁ + w₂L₂ = w₃L₃, i.e. total anticlockwise moments = total clockwise moments.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LA04",
+   "ch": 4,
+   "sec": "4.9",
+   "page": 91,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "State and explain both conditions of equilibrium.",
+   "ans": "First: ΣF = 0 (ΣFx = 0, ΣFy = 0), translational equilibrium. Second: Στ = 0, rotational equilibrium. A couple has ΣF = 0 but Στ ≠ 0, so both are needed.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LA05",
+   "ch": 4,
+   "sec": "4.10",
+   "page": 94,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain stable, unstable and neutral equilibrium with one example each.",
+   "ans": "Stable: returns after a tilt (cone on its base). Unstable: moves further away (cone on its tip). Neutral: stays in the new position, centre of mass at the same height (cylinder on its side).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LA06",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 97,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is centripetal force? Why is it needed for circular motion? Give two of its sources.",
+   "ans": "Force towards the centre that keeps a body moving in a circle; velocity direction changes continuously, so a force perpendicular to velocity is needed. F = mv²/r. Sources: tension in a string, gravity for the Moon and satellites.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LA01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 107,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define work. Show that W = FS cos θ and discuss the cases θ = 0° and θ = 90°.",
+   "ans": "Only the component F cos θ along the motion does work, so W = FS cos θ. θ = 0°: W = FS (maximum). θ = 90°: W = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LA02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 109,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define kinetic energy. Derive the formula Ek = ½mv².",
+   "ans": "Stop the body with force F over distance S: Ek = FS. F = ma, a = v/t, S = average velocity × t = (v/2)t. So Ek = m(v/t)(vt/2) = ½mv².",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LA03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 111,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define potential energy. Derive Ep = mgh.",
+   "ans": "Work done to lift a body of weight mg through height h at constant velocity is stored: Ep = force × distance = mg × h.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LA04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 112,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "State the principle of conservation of energy. Explain it with a body falling from a height.",
+   "ans": "At height h: E = mgh. At height x: PE = mgx, KE = mg(h − x), total mgh. Just before the ground: KE = mgh. Total energy stays mgh.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LA05",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 121,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define power and efficiency. Explain why the efficiency of a petrol engine is low.",
+   "ans": "P = W/t (watt). Efficiency = useful output ÷ input × 100%. A petrol engine wastes most energy as heat, so its efficiency is only about 35%.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LA01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 128,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "State Hooke's law. Describe an experiment with a spring to verify it and draw the force–extension graph.",
+   "ans": "F = kx within the elastic limit. Hang a spring with pointer, add slotted weights, note extension each time; graph of F against x is a straight line through the origin; its slope is k.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LA02",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 132,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define pressure. Explain with two examples how a small or large area changes the pressure.",
+   "ans": "P = F/A. Sharp knife/thumb pin: small area, large pressure, cuts or pierces easily. Elephant's flat feet/wide straps: large area, small pressure.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LA03",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 133,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Derive an expression for the pressure at a depth h in a liquid of density ρ.",
+   "ans": "Column above area A: V = Ah, m = ρAh, weight F = ρAhg. P = F/A = ρgh.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LA04",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 139,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "State Pascal's law. Explain the working of a hydraulic press.",
+   "ans": "Pressure in an enclosed fluid is transmitted equally. Small piston A₁ with force F₁ gives P = F₁/A₁, transmitted to the large piston: F₂ = PA₂ = F₁A₂/A₁. A small force gives a large force to compress bales.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LA01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 150,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between heat and temperature. Explain internal energy.",
+   "ans": "Temperature: degree of hotness; decides direction of heat flow. Heat: energy in transit due to temperature difference. Internal energy: total KE + PE of molecules; heating raises it.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LA02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 153,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are fixed points? Explain the Celsius, Fahrenheit and Kelvin scales and the relations between them.",
+   "ans": "Ice point and steam point. Celsius 0–100 (100 parts), Fahrenheit 32–212 (180 parts), Kelvin 273–373; F = 9/5 C + 32; K = C + 273.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LA03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 152,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe a liquid-in-glass (mercury) thermometer. Why is mercury a suitable thermometric liquid?",
+   "ans": "Glass bulb of mercury joined to a narrow capillary; mercury expands with temperature and its thread reads the temperature on a scale. Mercury is opaque and silvery (easy to see) and expands uniformly.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LA04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe a thermocouple thermometer and give its uses.",
+   "ans": "Two different metal wires (e.g. copper and iron) joined at two junctions; a temperature difference produces a voltage read on a millivoltmeter, one junction kept at 0 °C. Used for very high and rapidly changing temperatures.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LA01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 163,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the main properties of magnets.",
+   "ans": "Attract magnetic materials; freely suspended magnet points north–south; like poles repel, unlike attract; repulsion identifies a magnet; poles always exist in pairs.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LA02",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 165,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain induced magnetism with an activity, and use it to show the difference between temporary and permanent magnets.",
+   "ans": "Hang a chain of iron nails from a magnet: each nail becomes a magnet by induction. Remove the top nail: iron chain collapses (temporary), steel nails stay attached for some time (permanent).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LA03",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 166,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a magnetic field? Describe how the magnetic field pattern of a bar magnet can be shown using iron filings or a compass.",
+   "ans": "Region where a magnetic object feels a force. Sprinkle iron filings on a glass sheet over the magnet and tap; or mark compass needle directions step by step. Lines go from N to S outside, closest at the poles.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LA04",
+   "ch": 8,
+   "sec": "8.7",
+   "page": 169,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is an electromagnet? Describe how to make one, and write the factors on which its strength depends.",
+   "ans": "Wind insulated copper wire around an iron nail, connect to cells through a switch; when ON it attracts clips, when OFF it releases them. Strength increases with current and number of turns.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LA01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe any four branches of physics.",
+   "ans": "Any four with one line each: mechanics (motion), heat and thermodynamics, acoustics (sound), optics (light), electromagnetism, quantum mechanics, nuclear physics, particle physics, solid state physics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LA02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 185,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the interdisciplinary nature of physics with examples.",
+   "ans": "Physics supplies principles to other fields: biophysics, medical physics (X-ray, MRI), astrophysics, geophysics, climate physics, computational physics.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LA03",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 187,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the steps of the scientific method.",
+   "ans": "Identify the problem; observation and data; hypothesis; experiment; analysis leading to theory; repeated testing leading to a law.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LA04",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 190,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between hypothesis, theory and law with examples.",
+   "ans": "Hypothesis: a testable guess (light travels in straight lines). Theory: hypothesis supported by careful experiments. Law: theory tested many times and accepted, able to predict (shadows of opaque objects).",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LB01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 84,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A spanner 30 cm long is used to open a nut. A force of 200 N is applied at its end at right angles. (a) Find the torque. (b) What force would give the same torque with a spanner 20 cm long?",
+   "ans": "(a) τ = 200 × 0.30 = 60 N m (b) F = 60 ÷ 0.20 = 300 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LB02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 87,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A force of 50 N acts on a box at 30° with the horizontal. Find its horizontal and vertical components.",
+   "ans": "Fx = 50 × cos 30° = 50 × 0.866 = 43.3 N; Fy = 50 × sin 30° = 25 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LB03",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 86,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The x-component of a force is 6 N and its y-component is 8 N. Find the magnitude and direction of the force.",
+   "ans": "F = √(6² + 8²) = 10 N; θ = tan⁻¹(8/6) ≈ 53.1° with the x-axis",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LB04",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 87,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A metre rule is balanced at its 50 cm mark. A 3 N weight hangs at the 30 cm mark and a 2 N weight at the 10 cm mark. What weight must hang at the 90 cm mark to balance the rule?",
+   "ans": "Anticlockwise: 3 × 20 + 2 × 40 = 140 N cm. Clockwise: W × 40. W = 140 ÷ 40 = 3.5 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LB05",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 98,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A 200 g stone tied to a 0.5 m string is whirled in a horizontal circle at 5 m s⁻¹. Find the centripetal force (tension) on it.",
+   "ans": "F = mv²/r = 0.2 × 25 ÷ 0.5 = 10 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C4-LB06",
+   "ch": 4,
+   "sec": "4.13",
+   "page": 98,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A car of mass 1000 kg takes a circular turn of radius 50 m at 36 km h⁻¹. Find the centripetal force needed.",
+   "ans": "v = 10 m s⁻¹. F = 1000 × 100 ÷ 50 = 2000 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LB01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 108,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A girl pulls a box with a force of 50 N at 60° with the horizontal and moves it 10 m along the floor. Find the work done.",
+   "ans": "W = FS cos θ = 50 × 10 × 0.5 = 250 J",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LB02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A car of mass 1200 kg moves at 72 km h⁻¹. Find its kinetic energy.",
+   "ans": "v = 20 m s⁻¹. Ek = ½ × 1200 × 400 = 2.4 × 10⁵ J",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LB03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 112,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A 0.5 kg ball is dropped from a height of 20 m. Find (a) its potential energy at the top (b) its speed just before it hits the ground. (g = 10 m s⁻², no air resistance)",
+   "ans": "(a) Ep = 0.5 × 10 × 20 = 100 J (b) ½mv² = 100 J, v = √(2 × 100 ÷ 0.5) = 20 m s⁻¹",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LB04",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 120,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A pump lifts 500 kg of water to a height of 12 m in one minute. Find the work done and the power of the pump.",
+   "ans": "W = mgh = 500 × 10 × 12 = 60 000 J; P = 60 000 ÷ 60 = 1000 W",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LB05",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 121,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "An electric motor takes 2000 J of electrical energy and gives 1500 J of useful mechanical energy. Find its efficiency and the energy wasted.",
+   "ans": "Efficiency = 1500 ÷ 2000 × 100% = 75%; wasted = 500 J",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C5-LB06",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 119,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A 40 kg girl runs up a staircase 6 m high in 12 s. Find the power she develops. (g = 10 m s⁻²)",
+   "ans": "W = 40 × 10 × 6 = 2400 J; P = 2400 ÷ 12 = 200 W",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LB01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 129,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A spring stretches by 4 cm when a force of 10 N is applied. Find (a) its spring constant (b) its extension under 15 N (within the elastic limit).",
+   "ans": "(a) k = 10 ÷ 0.04 = 250 N m⁻¹ (b) x = 15 ÷ 250 = 0.06 m = 6 cm",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LB02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 131,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A metal block measures 5 cm × 4 cm × 2 cm and has a mass of 320 g. Find its density in g cm⁻³ and kg m⁻³.",
+   "ans": "V = 40 cm³; ρ = 320 ÷ 40 = 8 g cm⁻³ = 8000 kg m⁻³",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LB03",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 132,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A box of weight 600 N rests on a base of 0.5 m × 0.4 m. Find the pressure it exerts on the floor.",
+   "ans": "A = 0.2 m²; P = 600 ÷ 0.2 = 3000 Pa",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LB04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the pressure of water at a depth of 15 m in a lake. Also find the total pressure there if atmospheric pressure is 1.013 × 10⁵ Pa. (ρ = 1000 kg m⁻³, g = 10 m s⁻²)",
+   "ans": "P = 1000 × 10 × 15 = 1.5 × 10⁵ Pa; total = 1.5 × 10⁵ + 1.013 × 10⁵ = 2.513 × 10⁵ Pa",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LB05",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 140,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The pistons of a hydraulic press have areas of 10 cm² and 500 cm². A force of 200 N is applied on the small piston. Find the force on the large piston.",
+   "ans": "F₂ = F₁ × A₂/A₁ = 200 × 500 ÷ 10 = 10 000 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C6-LB06",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 140,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The diameters of the small and large pistons of a hydraulic lift are 4 cm and 20 cm. A force of 100 N acts on the small piston. Find the force on the large piston.",
+   "ans": "A₂/A₁ = (20/4)² = 25; F₂ = 100 × 25 = 2500 N",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LB01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Convert 25 °C into the Fahrenheit and Kelvin scales.",
+   "ans": "F = 9/5 × 25 + 32 = 77 °F; K = 25 + 273 = 298 K",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LB02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Normal human body temperature is 98.6 °F. Convert it into the Celsius and Kelvin scales.",
+   "ans": "C = 5/9 × (98.6 − 32) = 37 °C; K = 37 + 273 = 310 K",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LB03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Convert 300 K into the Celsius and Fahrenheit scales.",
+   "ans": "C = 300 − 273 = 27 °C; F = 9/5 × 27 + 32 = 80.6 °F",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LB04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "At what temperature do the Celsius and Fahrenheit thermometers show the same reading? Show your working.",
+   "ans": "Let C = F = x: x = 9/5 x + 32, −4/5 x = 32, x = −40. So −40 °C = −40 °F",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C7-LB05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 154,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Liquid nitrogen boils at 77 K. Express this temperature in °C and °F.",
+   "ans": "C = 77 − 273 = −196 °C; F = 9/5 × (−196) + 32 = −320.8 °F",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LB01",
+   "ch": 8,
+   "sec": "8.9",
+   "page": 173,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the single-touch and double-touch methods of magnetising a steel bar. What polarity is produced at the ends?",
+   "ans": "Single touch: stroke the bar end to end several times with the same pole, lifting the magnet high each time. Double touch: stroke from the centre outward with unlike poles of two magnets together (more efficient). Ends get the opposite polarity to the stroking pole.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LB02",
+   "ch": 8,
+   "sec": "8.9",
+   "page": 174,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the electrical method of magnetising a steel bar. How is the polarity of its ends found?",
+   "ans": "Place the bar inside a solenoid of several hundred turns and pass direct current. Right-hand grip rule: grip with fingers along the current, thumb points to the N-pole.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LB03",
+   "ch": 8,
+   "sec": "8.9",
+   "page": 174,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe three methods of demagnetising a magnet and explain why each works.",
+   "ans": "Heating strongly, hammering (vibrations disturb the alignment and order inside the magnet), and slowly withdrawing it from a solenoid carrying A.C.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C8-LB04",
+   "ch": 8,
+   "sec": "8.7",
+   "page": 170,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is a circuit breaker? Describe how it uses an electromagnet to protect appliances.",
+   "ans": "A safety switch for a maximum safe current. Current passes through a copper strip, iron armature and electromagnet coil; if the current becomes too large the electromagnet pulls the armature away and the circuit switches OFF.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LB01",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 188,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the scientific method using the example that light travels in a straight line.",
+   "ans": "Observation: opaque objects form shadows. Hypothesis: light travels in straight lines. Experiment: torch seen through holes of cards in a line, not when one card is moved. Theory, and after repeated tests a law that predicts shadow shapes.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LB02",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 189,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is falsifiability? Why is it important in science? Give an example.",
+   "ans": "A theory must make predictions that can be tested and possibly proven false. It separates science from untestable beliefs; e.g. the prediction that a ball's shadow is round can be tested.",
+   "status": "draft"
+  },
+  {
+   "id": "P9-C9-LB03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 185,
+   "diff": "easy",
+   "part": "b",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe any four interdisciplinary fields of physics with one example of each.",
+   "ans": "Biophysics (mechanics of cells), medical physics (X-ray, MRI, radiotherapy), astrophysics (celestial bodies), geophysics (earthquakes, Earth's magnetic field), climate physics (atmosphere, climate change), computational physics.",
    "status": "draft"
   }
  ]

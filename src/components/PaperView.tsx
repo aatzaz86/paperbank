@@ -1,20 +1,20 @@
 "use client";
 // Renders a generated paper in the Punjab Board layout, plus an optional answer key.
-import type { AnyQuestion, LongQuestion, McqQuestion, Paper, PaperSection, QuestionType, ShortQuestion, Slot } from "@/lib/types";
+import type { Paper, PaperSection, QItem, Slot } from "@/lib/types";
 import { longOrder, optionOrder, slotOrder } from "@/lib/generator";
 import { formatMinutes, SET_NAMES, type SchoolDetails } from "@/lib/school";
 import { PAPER_CSS } from "./paperStyles";
 
-type Index = Map<string, { type: QuestionType; q: AnyQuestion }>;
-
 interface Props {
   paper: Paper;
-  index: Index;
+  index: Map<string, QItem>;
   school: SchoolDetails;
   set: number;
   subjectLabel: string;
   showKey: boolean;
   onSwap?: (slotKey: string) => void;
+  /** Optional on-screen label for a question (never printed), e.g. "Board 2025 · asked 3×". */
+  tagFor?: (item: QItem) => string | null;
 }
 
 const LETTERS = "abcd";
@@ -33,8 +33,12 @@ function SwapButton({ slot, onSwap }: { slot: Slot; onSwap?: (k: string) => void
   );
 }
 
-export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap }: Props) {
-  const get = (id: string | null) => (id ? index.get(id)?.q : undefined);
+export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor }: Props) {
+  const get = (id: string | null) => (id ? index.get(id) : undefined);
+  const tag = (item?: QItem) => {
+    const t = item && tagFor ? tagFor(item) : null;
+    return t ? <span className="qtag no-print">{t}</span> : null;
+  };
   const objective = paper.sections.filter((s) => s.part === "objective");
   const shorts = paper.sections.filter((s) => s.part === "subjective" && s.type === "short");
   const longs = longOrder(paper.sections.filter((s) => s.type === "long"), set, paper.seed);
@@ -71,17 +75,17 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
       <div className="p-q"><span>{s.id.replace("Q", "")}. {s.title}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
       <ol>
         {slotOrder(s, set, paper.seed).map((sl) => {
-          const q = get(sl.pick) as McqQuestion | undefined;
+          const q = get(sl.pick);
           return (
             <li key={sl.key}>
               <div className="row">
                 <div className="txt">
                   {q ? (
                     <>
-                      {q.q}
+                      {q.q} {tag(q)}
                       <div className="opts">
                         {optionOrder(q.id, set, paper.seed).map((o, k) => (
-                          <span key={k}>({LETTERS[k]}) {q.o[o]}</span>
+                          <span key={k}>({LETTERS[k]}) {q.o?.[o]}</span>
                         ))}
                       </div>
                     </>
@@ -101,11 +105,11 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
       <div className="p-q"><span>{s.id.replace("Q", "")}. {s.title}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
       <ol className="roman">
         {slotOrder(s, set, paper.seed).map((sl) => {
-          const q = get(sl.pick) as ShortQuestion | undefined;
+          const q = get(sl.pick);
           return (
             <li key={sl.key}>
               <div className="row">
-                <div className="txt">{q ? q.q : <Missing slot={sl} />}</div>
+                <div className="txt">{q ? <>{q.q} {tag(q)}</> : <Missing slot={sl} />}</div>
                 <SwapButton slot={sl} onSwap={onSwap} />
               </div>
             </li>
@@ -119,11 +123,11 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     <div className="long" key={s.id}>
       <div className="lhead">{longStartNo + i}.</div>
       {s.slots.map((sl) => {
-        const q = get(sl.pick) as LongQuestion | undefined;
+        const q = get(sl.pick);
         return (
           <div className="lpart" key={sl.key}>
             <span>({sl.part})</span>
-            <span>{q ? q.q : <Missing slot={sl} />}</span>
+            <span>{q ? <>{q.q} {tag(q)}</> : <Missing slot={sl} />}</span>
             <span className="mk">({sl.marks})</span>
             <SwapButton slot={sl} onSwap={onSwap} />
           </div>
@@ -142,8 +146,8 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           <div className="p-q"><span>{s.id.replace("Q", "")}. MCQs</span></div>
           <div className="ans-mcq">
             {slotOrder(s, set, paper.seed).map((sl, n) => {
-              const q = get(sl.pick) as McqQuestion | undefined;
-              return <span key={sl.key}>{n + 1}. {q ? LETTERS[optionOrder(q.id, set, paper.seed).indexOf(q.a)] : "–"}</span>;
+              const q = get(sl.pick);
+              return <span key={sl.key}>{n + 1}. {q && q.a !== undefined ? LETTERS[optionOrder(q.id, set, paper.seed).indexOf(q.a)] : "–"}</span>;
             })}
           </div>
         </div>
@@ -153,8 +157,8 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           <div className="p-q"><span>{s.id.replace("Q", "")}. Short questions</span></div>
           <ol className="roman">
             {slotOrder(s, set, paper.seed).map((sl) => {
-              const q = get(sl.pick) as ShortQuestion | undefined;
-              return <li key={sl.key}>{q ? q.ans : "–"}</li>;
+              const q = get(sl.pick);
+              return <li key={sl.key}>{q?.ans ?? "Answer not in our bank yet (board question)."}</li>;
             })}
           </ol>
         </div>
@@ -164,10 +168,10 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <div className="long" key={s.id}>
           <div className="lhead">{longStartNo + i}.</div>
           {s.slots.map((sl) => {
-            const q = get(sl.pick) as LongQuestion | undefined;
+            const q = get(sl.pick);
             return (
               <div className="lpart" key={sl.key}>
-                <span>({sl.part})</span><span>{q ? q.ans : "–"}</span>
+                <span>({sl.part})</span><span>{q?.ans ?? "Answer not in our bank yet (board question)."}</span>
               </div>
             );
           })}

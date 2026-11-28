@@ -1,0 +1,104 @@
+// Everything the app knows about one book: topics, textbook questions and board-paper questions,
+// in one list of QItem so screens can filter and pick without caring where a question came from.
+import topicsP9 from "@/data/topics-punjab-9-physics.json";
+import oldP9 from "@/data/oldpapers-punjab-9-physics.json";
+import { getBank } from "./bank";
+import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
+
+interface Sources {
+  topics: Record<string, Topic[]>;
+  oldPapers: OldPaper[];
+}
+
+const SOURCES: Record<string, Sources> = {
+  "punjab-9-physics": {
+    topics: (topicsP9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldP9 as { papers: OldPaper[] }).papers,
+  },
+};
+
+export interface Catalog {
+  key: string;
+  bank: QuestionBank;
+  topics: Record<number, Topic[]>;
+  oldPapers: OldPaper[];
+  items: QItem[]; // bank questions + every board question
+  byId: Map<string, QItem>;
+}
+
+export function paperLabel(pid: string): string {
+  const [year, g] = pid.split("-");
+  return `${year} ${g === "G1" ? "Group I" : "Group II"}`;
+}
+
+export function getCatalog(key: string): Catalog | null {
+  const bank = getBank(key);
+  const src = SOURCES[key];
+  if (!bank || !src) return null;
+  const items: QItem[] = [];
+  for (const q of bank.mcq) items.push({ ...q, type: "mcq", source: "bank" });
+  for (const q of bank.short) items.push({ ...q, type: "short", source: "bank", marks: 2 });
+  for (const q of bank.long) items.push({ ...q, type: "long", source: "bank" });
+  for (const p of src.oldPapers)
+    for (const it of p.items)
+      items.push({
+        id: it.id,
+        type: it.type,
+        source: "board",
+        ch: it.ch,
+        sec: it.sec,
+        q: it.q,
+        o: it.o,
+        a: it.a,
+        st: it.st,
+        key: it.key,
+        asked: it.asked,
+        papers: it.papers,
+        marks: it.type === "short" ? 2 : it.marks,
+        part: it.type === "long" ? (it.part === "a" ? "a" : "b") : undefined,
+      });
+  const topics: Record<number, Topic[]> = {};
+  for (const [c, t] of Object.entries(src.topics)) topics[Number(c)] = t;
+  return { key, bank, topics, oldPapers: src.oldPapers, items, byId: new Map(items.map((i) => [i.id, i])) };
+}
+
+export const topicKey = (ch: number, sec: string) => `${ch}|${sec}`;
+
+/**
+ * Questions available for the chosen topics, for one question type.
+ * Board questions are merged by concept: one entry per concept (the most recent wording),
+ * carrying how many papers asked it. Board questions outside the current syllabus are left out.
+ */
+export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType): QItem[] {
+  const inTopics = (i: QItem) => i.ch !== null && i.sec !== null && topicKeys.has(topicKey(i.ch, i.sec));
+  const bank = cat.items.filter((i) => i.source === "bank" && i.type === type && inTopics(i));
+  const seen = new Set<string>();
+  const board: QItem[] = [];
+  // old papers are stored newest first, so the first one seen for a concept is the latest wording
+  for (const i of cat.items) {
+    if (i.source !== "board" || i.type !== type || i.st !== "cur" || !inTopics(i)) continue;
+    const k = `${i.type}|${i.key}`;
+    if (seen.has(k)) continue;
+    seen.add(k);
+    board.push(i);
+  }
+  return [...board, ...bank];
+}
+
+/** Concepts asked in more than one board paper, most repeated first. */
+export function mostRepeated(cat: Catalog, type: QuestionType, includeOutOfSyllabus = false): QItem[] {
+  const seen = new Set<string>();
+  const out: QItem[] = [];
+  for (const i of cat.items) {
+    if (i.source !== "board" || i.type !== type || (i.asked ?? 0) < 2) continue;
+    if (!includeOutOfSyllabus && i.st !== "cur") continue;
+    if (seen.has(i.key!)) continue;
+    seen.add(i.key!);
+    out.push(i);
+  }
+  return out.sort((a, b) => (b.asked ?? 0) - (a.asked ?? 0) || (a.ch ?? 99) - (b.ch ?? 99));
+}
+
+export function countBy(cat: Catalog, type: QuestionType) {
+  return cat.items.filter((i) => i.type === type && (i.source === "bank" || i.st === "cur")).length;
+}

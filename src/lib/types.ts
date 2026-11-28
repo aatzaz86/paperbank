@@ -149,3 +149,63 @@ export interface ChapterTestOptions {
   objectiveMin: number;
   subjectiveMin: number;
 }
+
+// ---- Unified question item used by the question picker and the paper view.
+// Covers both our textbook-based bank ("bank") and questions typed from board papers ("board").
+
+export type SyllabusStatus = "cur" | "rem" | "old";
+
+export interface QItem {
+  id: string;
+  type: QuestionType;
+  source: "bank" | "board";
+  ch: number | null; // null = not in the current book
+  sec: string | null;
+  q: string;
+  o?: string[];
+  a?: number;
+  ans?: string;
+  why?: string;
+  part?: "a" | "b";
+  marks?: number;
+  kind?: string;
+  diff?: string;
+  page?: number;
+  // board-paper fields
+  st?: SyllabusStatus;
+  key?: string; // concept label used to count repeats
+  asked?: number; // how many board papers asked this concept (same question type)
+  papers?: string[]; // e.g. ["2025-G1", "2023-G2"]
+}
+
+export interface OldPaperItem {
+  id: string;
+  type: QuestionType;
+  no: string;
+  q: string;
+  ch: number | null;
+  sec: string | null;
+  st: SyllabusStatus;
+  key: string;
+  asked: number;
+  papers: string[];
+  o?: string[];
+  a?: number;
+  marks?: number;
+  part?: string;
+}
+
+export interface OldPaper {
+  id: string;
+  year: number;
+  group: string;
+  board: string;
+  note: string;
+  items: OldPaperItem[];
+}
+
+export interface Topic {
+  sec: string;
+  name: string;
+  removed: boolean;
+}

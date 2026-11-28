@@ -22,6 +22,7 @@ export const PAPER_CSS = `
 .paper .long .lhead{font-weight:700}
 .paper .lpart{display:grid;grid-template-columns:2em 1fr auto auto;gap:8px;align-items:start;margin:6px 0 6px 1.2em}
 .paper .lpart .mk{white-space:nowrap;font-weight:700}
+.paper .qtag{display:inline-block;font:600 11.5px/1.4 "Hanken Grotesk",sans-serif;color:#7a4a00;background:#fff3d6;border:1px solid #f0d9a6;border-radius:6px;padding:0 6px;margin-left:4px;vertical-align:1px}
 .paper .missing{display:block;border:1px dashed #b9b9b9;color:#777;font-style:italic;padding:2px 8px;border-radius:4px;font-size:14px}
 .paper .p-note{font-size:13px;margin:6px 0 0;font-style:italic}
 .paper .break{break-before:page;page-break-before:always}

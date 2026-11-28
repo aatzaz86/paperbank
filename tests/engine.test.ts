@@ -65,7 +65,6 @@ const b = slotOrder(sec, 1, p0.seed);
 assert.deepEqual(b.map((x) => x.key).sort(), sec.slots.map((x) => x.key).sort());
 assert.deepEqual([...optionOrder("P9-C1-M01", 1, 5)].sort(), [0, 1, 2, 3]);
 
-// board paper with only chapters 1-3 in the bank: chapters 4-9 show as missing
-const full = generateBoardPaper(pattern, bank, 1);
-console.log("Board paper warnings (expected until chapters 4-9 are added):", full.warnings.length);
+// whole book is in the bank: a board paper never has empty slots
+for (let seed = 1; seed <= 300; seed++) assert.equal(generateBoardPaper(pattern, bank, seed).warnings.length, 0, `board seed ${seed}`);
 console.log(`All engine checks passed (${checks} papers generated).`);

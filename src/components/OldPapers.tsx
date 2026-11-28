@@ -1,0 +1,90 @@
+"use client";
+// Old board papers: browse by year, and see the most repeated questions.
+import { useState } from "react";
+import type { Catalog } from "@/lib/catalog";
+import { mostRepeated, paperLabel } from "@/lib/catalog";
+import type { QuestionType } from "@/lib/types";
+
+interface Props {
+  catalog: Catalog;
+  onOpen: (paperId: string) => void;
+}
+
+const TYPES: { type: QuestionType; label: string }[] = [
+  { type: "mcq", label: "MCQs" },
+  { type: "short", label: "Short questions" },
+  { type: "long", label: "Long questions" },
+];
+
+export function OldPapers({ catalog, onOpen }: Props) {
+  const [tab, setTab] = useState<"papers" | "repeated">("papers");
+  const [type, setType] = useState<QuestionType>("short");
+  const [all, setAll] = useState(false);
+  const years = [...new Set(catalog.oldPapers.map((p) => p.year))];
+  const rep = mostRepeated(catalog, type, all);
+
+  return (
+    <main className="step">
+      <div className="stephead">
+        <h2>Old board papers</h2>
+        <p>Annual papers 2022 to 2025 (Lahore and Gujranwala boards). They follow the old Physics book, so questions outside the 2027 syllabus are marked.</p>
+      </div>
+      <div className="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected={tab === "papers"} onClick={() => setTab("papers")}>Papers by year</button>
+        <button type="button" role="tab" aria-selected={tab === "repeated"} onClick={() => setTab("repeated")}>Most repeated questions</button>
+      </div>
+
+      {tab === "papers" ? (
+        <div className="years">
+          {years.map((y) => (
+            <section key={y}>
+              <h3>{y}</h3>
+              <div className="cards">
+                {catalog.oldPapers.filter((p) => p.year === y).map((p) => {
+                  const cur = p.items.filter((i) => i.st === "cur").length;
+                  return (
+                    <button key={p.id} type="button" className="card" onClick={() => onOpen(p.id)}>
+                      <span className="cname">{p.group === "I" ? "Group I" : "Group II"}</span>
+                      <span className="cmeta">{p.board} · {p.items.length} questions · {cur} in 2027 syllabus</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
+      ) : (
+        <>
+          <div className="toolbar">
+            <div className="chips" role="group" aria-label="Question type">
+              {TYPES.map((t) => (
+                <button key={t.type} type="button" aria-pressed={type === t.type} onClick={() => setType(t.type)}>{t.label}</button>
+              ))}
+            </div>
+            <label className="check"><input type="checkbox" checked={all} onChange={(e) => setAll(e.target.checked)} /> <span>Include old-syllabus questions</span></label>
+          </div>
+          {rep.length === 0 ? (
+            <p className="empty">No repeated questions of this type yet.</p>
+          ) : (
+            <ol className="replist">
+              {rep.map((i) => (
+                <li key={i.id}>
+                  <span className="times">{i.asked}×</span>
+                  <span className="qbody">
+                    <span className="qtext">{i.q}</span>
+                    <span className="qmeta">
+                      {i.ch ? <span>Ch {i.ch} · {i.sec} {catalog.topics[i.ch]?.find((t) => t.sec === i.sec)?.name}</span> : <span className="board">Old book only</span>}
+                      {i.st === "rem" && <span className="board">Removed in 2027 syllabus</span>}
+                      <span>{i.papers!.map(paperLabel).join(", ")}</span>
+                    </span>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          )}
+          <p className="hint">Repeats are counted by topic: the same question asked with slightly different wording counts once per paper. The text shown is from the latest paper.</p>
+        </>
+      )}
+    </main>
+  );
+}

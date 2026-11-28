@@ -1,0 +1,469 @@
+{
+ "book": "Physics 9 (PCTB 2026-27)",
+ "note": "Some removals are parts of a section (e.g. applications of Hooke's law, magnetic relay); see exclusions file.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "name": "Physical and non-physical quantities",
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "name": "Base and derived quantities",
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "name": "International System of Units and prefixes",
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "name": "Scientific notation",
+    "removed": false
+   },
+   {
+    "sec": "1.5",
+    "name": "Length measuring instruments",
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "name": "Mass measuring instruments",
+    "removed": true
+   },
+   {
+    "sec": "1.7",
+    "name": "Time measuring instruments",
+    "removed": true
+   },
+   {
+    "sec": "1.8",
+    "name": "Volume measuring instruments",
+    "removed": false
+   },
+   {
+    "sec": "1.9",
+    "name": "Errors in measurements",
+    "removed": true
+   },
+   {
+    "sec": "1.10",
+    "name": "Uncertainty in a measurement",
+    "removed": true
+   },
+   {
+    "sec": "1.11",
+    "name": "Significant figures",
+    "removed": false
+   },
+   {
+    "sec": "1.12",
+    "name": "Precision and accuracy",
+    "removed": true
+   },
+   {
+    "sec": "1.13",
+    "name": "Rounding off the digits",
+    "removed": false
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "name": "Scalars and vectors",
+    "removed": false
+   },
+   {
+    "sec": "2.2",
+    "name": "Rest and motion",
+    "removed": false
+   },
+   {
+    "sec": "2.3",
+    "name": "Types of motion",
+    "removed": true
+   },
+   {
+    "sec": "2.4",
+    "name": "Distance and displacement",
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "name": "Speed and velocity",
+    "removed": false
+   },
+   {
+    "sec": "2.6",
+    "name": "Acceleration",
+    "removed": false
+   },
+   {
+    "sec": "2.7",
+    "name": "Graphical analysis of motion",
+    "removed": false
+   },
+   {
+    "sec": "2.8",
+    "name": "Gradient of a distance-time graph",
+    "removed": true
+   },
+   {
+    "sec": "2.9",
+    "name": "Speed-time graph",
+    "removed": false
+   },
+   {
+    "sec": "2.10",
+    "name": "Gradient of a speed-time graph",
+    "removed": true
+   },
+   {
+    "sec": "2.11",
+    "name": "Area under speed-time graph",
+    "removed": false
+   },
+   {
+    "sec": "2.12",
+    "name": "Equations of motion",
+    "removed": false
+   },
+   {
+    "sec": "2.13",
+    "name": "Free fall acceleration",
+    "removed": false
+   },
+   {
+    "sec": "2.14",
+    "name": "Universal speed limit (relativity)",
+    "removed": false
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "name": "Concept of force (contact and non-contact forces)",
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "name": "Fundamental forces",
+    "removed": true
+   },
+   {
+    "sec": "3.3",
+    "name": "Forces in a free-body diagram",
+    "removed": true
+   },
+   {
+    "sec": "3.4",
+    "name": "Newton's laws of motion",
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "name": "Limitations of Newton's laws",
+    "removed": true
+   },
+   {
+    "sec": "3.6",
+    "name": "Mass and weight",
+    "removed": false
+   },
+   {
+    "sec": "3.7",
+    "name": "Mechanical and electronic balances, force meter",
+    "removed": true
+   },
+   {
+    "sec": "3.8",
+    "name": "Friction",
+    "removed": false
+   },
+   {
+    "sec": "3.9",
+    "name": "Momentum and impulse",
+    "removed": false
+   },
+   {
+    "sec": "3.10",
+    "name": "Conservation of momentum",
+    "removed": false
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "name": "Like and unlike parallel forces",
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "name": "Addition of forces",
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "name": "Turning effect of a force (moment)",
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "name": "Resolution of vectors",
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "name": "Determination of a force from its components",
+    "removed": false
+   },
+   {
+    "sec": "4.6",
+    "name": "Principle of moments",
+    "removed": false
+   },
+   {
+    "sec": "4.7",
+    "name": "Centre of gravity and centre of mass",
+    "removed": true
+   },
+   {
+    "sec": "4.8",
+    "name": "Equilibrium",
+    "removed": false
+   },
+   {
+    "sec": "4.9",
+    "name": "Conditions of equilibrium",
+    "removed": false
+   },
+   {
+    "sec": "4.10",
+    "name": "States of equilibrium",
+    "removed": false
+   },
+   {
+    "sec": "4.11",
+    "name": "Improvement of stability",
+    "removed": true
+   },
+   {
+    "sec": "4.12",
+    "name": "Application of stability in real life",
+    "removed": true
+   },
+   {
+    "sec": "4.13",
+    "name": "Centripetal force",
+    "removed": false
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "name": "Work",
+    "removed": false
+   },
+   {
+    "sec": "5.2",
+    "name": "Energy (kinetic and potential)",
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "name": "Conservation of energy",
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "name": "Sources of energy",
+    "removed": true
+   },
+   {
+    "sec": "5.5",
+    "name": "Renewable and non-renewable energy sources",
+    "removed": false
+   },
+   {
+    "sec": "5.6",
+    "name": "Advantages and disadvantages of energy production",
+    "removed": true
+   },
+   {
+    "sec": "5.7",
+    "name": "Power",
+    "removed": false
+   },
+   {
+    "sec": "5.8",
+    "name": "Efficiency",
+    "removed": false
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "name": "Deformation of solids",
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "name": "Hooke's law",
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "name": "Density",
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "name": "Pressure",
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "name": "Pressure in liquids",
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "name": "Atmospheric pressure",
+    "removed": false
+   },
+   {
+    "sec": "6.7",
+    "name": "Measurement of atmospheric pressure",
+    "removed": true
+   },
+   {
+    "sec": "6.8",
+    "name": "Measurement of pressure by manometer",
+    "removed": true
+   },
+   {
+    "sec": "6.9",
+    "name": "Pascal's law and hydraulic systems",
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "name": "Kinetic molecular theory of matter",
+    "removed": true
+   },
+   {
+    "sec": "7.2",
+    "name": "Temperature and heat",
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "name": "Thermometers and temperature scales",
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "name": "Sensitivity, range and linearity of thermometers",
+    "removed": true
+   },
+   {
+    "sec": "7.5",
+    "name": "Structure of a liquid-in-glass thermometer",
+    "removed": true
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "name": "Magnetic materials",
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "name": "Properties of magnets",
+    "removed": false
+   },
+   {
+    "sec": "8.3",
+    "name": "Induced magnetism",
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "name": "Temporary and permanent magnets",
+    "removed": false
+   },
+   {
+    "sec": "8.5",
+    "name": "Magnetic fields",
+    "removed": false
+   },
+   {
+    "sec": "8.6",
+    "name": "Uses of permanent magnets",
+    "removed": false
+   },
+   {
+    "sec": "8.7",
+    "name": "Electromagnets",
+    "removed": false
+   },
+   {
+    "sec": "8.8",
+    "name": "Domain theory of magnetism",
+    "removed": true
+   },
+   {
+    "sec": "8.9",
+    "name": "Magnetisation and demagnetisation",
+    "removed": false
+   },
+   {
+    "sec": "8.10",
+    "name": "Applications of magnets in recording technology",
+    "removed": true
+   },
+   {
+    "sec": "8.11",
+    "name": "Soft iron as magnetic shield",
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "name": "Scope of physics",
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "name": "Branches of physics",
+    "removed": false
+   },
+   {
+    "sec": "9.3",
+    "name": "Interdisciplinary nature of physics",
+    "removed": false
+   },
+   {
+    "sec": "9.4",
+    "name": "Interdisciplinary research",
+    "removed": true
+   },
+   {
+    "sec": "9.5",
+    "name": "Scientific method",
+    "removed": false
+   },
+   {
+    "sec": "9.6",
+    "name": "Scientific base of technology and engineering",
+    "removed": true
+   }
+  ]
+ }
+}
