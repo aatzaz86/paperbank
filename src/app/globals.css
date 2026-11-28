@@ -172,3 +172,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .card .cbtns{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
 .card .cbtns .btn{min-height:40px}
 .longbuild .lp .lt+.link{margin-left:auto}
+.viewbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 10px}
+.viewbar .seg{flex:none}
+.viewbar .seg button{padding:0 16px}
+.viewbar .hint{margin:0}

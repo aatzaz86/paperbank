@@ -18,7 +18,7 @@ type BoardSource = "bank" | "mix" | "board";
 const SOURCES: { id: BoardSource; label: string; hint: string }[] = [
   { id: "bank", label: "Textbook", hint: "Questions written from the 2026-27 textbook." },
   { id: "mix", label: "Mix", hint: "About half textbook questions, half past board questions." },
-  { id: "board", label: "Past papers", hint: "Past board questions wherever possible, most repeated first. Like a guess paper." },
+  { id: "board", label: "Board", hint: "Past board questions wherever possible, most repeated first. Like a guess paper." },
 ];
 
 const EMPTY: Picks = { mcq: [], short: [], long: [] };

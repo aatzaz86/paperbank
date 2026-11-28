@@ -31,6 +31,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [school, setSchool] = useState<SchoolDetails>(loadSchool);
   const [set, setSet] = useState(0);
   const [showKey, setShowKey] = useState(false);
+  const [printView, setPrintView] = useState(false); // hide teacher-only labels and buttons, exactly as it prints
   const [toast, setToast] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -108,8 +109,16 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
             <button type="button" className="btn main" onClick={print} disabled={busy}>{busy ? "Preparing…" : "Print / Save PDF"}</button>
           </div>
         </div>
-        {notes && <div className="notes no-print">{notes}</div>}
-        <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey} onSwap={swap} tagFor={tagFor} />
+        <div className="viewbar no-print">
+          <div className="seg" role="group" aria-label="View">
+            <button type="button" aria-pressed={!printView} onClick={() => setPrintView(false)}>Teacher view</button>
+            <button type="button" aria-pressed={printView} onClick={() => setPrintView(true)}>Print view</button>
+          </div>
+          <span className="hint">{printView ? "Exactly what students get. No labels, no buttons." : "Yellow labels and Swap buttons are only for you. They never print."}</span>
+        </div>
+        {notes && !printView && <div className="notes no-print">{notes}</div>}
+        <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
+          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>
     </main>
