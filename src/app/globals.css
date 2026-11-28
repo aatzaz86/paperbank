@@ -1,42 +1,76 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
-}
+/* VOICE everyday tool for teachers: calm, exact, school-like
+   IDEA the printed exam paper lying on a school-green desk
+   PICTURE the live paper itself, large, updating as settings change
+   COLOUR school green ground, white paper, chalk-yellow accent for the main action
+   TYPE Hanken Grotesk for the app, Tinos for the paper, Noto Nastaliq Urdu for Urdu
+   LAYOUT settings column left, paper right; phone: settings collapse under the paper */
+:root{color-scheme:light dark;--bg:light-dark(#eef2ef,#0f1d18);--band:light-dark(#17362c,#0b1914);--panel:light-dark(#ffffff,#16271f);--ink:light-dark(#14201b,#e6eee9);--muted:light-dark(#566760,#9fb3a9);--line:light-dark(#d5ddd8,#2b4037);--accent:#f2c94c;--accentInk:#1d1a0c;--green:light-dark(#1f6b4f,#6fd1a6);--warn:light-dark(#8a4b00,#ffc27a);--warnBg:light-dark(#fff4e0,#2f2410)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit}
+.top{background:var(--band);color:#eef5f1;padding:26px max(4vw,16px) 30px}
+.top h1{margin:0;font-size:clamp(30px,4.4vw,44px);line-height:1.05;letter-spacing:-.02em}
+.top p{margin:6px 0 0;color:#b9cfc4;font-size:16px}
+.top.small{padding:12px max(4vw,16px)}
+.top.small h1{font-size:22px}
+/* home */
+.home{max-width:1100px;margin:0 auto;padding:28px max(4vw,16px) 48px}
+.classblock h2{font-size:22px;margin:8px 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:22px}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--green);border-radius:12px;padding:16px;cursor:pointer;min-height:88px}
+.card:hover:not(:disabled){border-color:var(--green)}
+.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card .cname{font-weight:700;font-size:18px}
+.card .cmeta{font-size:14px;color:var(--muted)}
+.card.soon{border-left-color:var(--line);cursor:default;opacity:.75}
+.foot{font-size:13px;color:var(--muted);margin-top:8px}
+/* builder */
+.builder{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:24px;padding:20px max(3vw,16px) 56px;max-width:1340px;margin:0 auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.panel h2{font-size:20px;margin:6px 0 0}
+.panel .sub{margin:2px 0 8px;color:var(--muted);font-size:14px}
+.link{background:none;border:0;color:var(--green);font-weight:600;padding:6px 0;cursor:pointer;min-height:36px}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0 6px}
+legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
+label{display:block;font-size:14px;color:var(--muted);margin:8px 0 4px}
+input[type=text],input[type=number]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:44px}
+input.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1;padding-block:0}
+input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.check{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:15px;margin:4px 0;min-height:36px}
+.check input{width:20px;height:20px;accent-color:var(--green);flex:none}
+.check.off{color:var(--muted)}
+.check em{font-style:normal;font-size:13px}
+.num{margin:0}
+.num span{display:block;font-size:13px;margin-bottom:3px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.hint{font-size:13px;color:var(--muted);margin:8px 0 0}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg.four{grid-template-columns:repeat(4,1fr)}
+.seg button{border:0;background:transparent;color:var(--ink);font-weight:600;min-height:44px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--green);color:#fff}
+.desk{display:grid;gap:12px;align-content:start}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.total{font-weight:700;font-size:20px}
+.total span{color:var(--muted);font-weight:400;font-size:16px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--green)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accentInk)}
+.btn:disabled{opacity:.6;cursor:wait}
+.notes p,.notes ul{margin:0}
+.notes .draft{font-size:14px;color:var(--muted)}
+.notes .warn{margin-top:6px;background:var(--warnBg);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:14px}
+.notes ul.warn{padding-left:28px}
+.desk .paper{border-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.18),0 8px 24px rgba(0,0,0,.08)}
+.swap{flex:none;font:600 13px "Hanken Grotesk",sans-serif;color:#1f6b4f;background:#eef6f1;border:1px solid #cfe3d8;border-radius:8px;min-height:30px;padding:0 9px;cursor:pointer}
+.swap:hover{background:#dcefe4}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--band);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+@media (max-width:920px){.builder{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none;order:2}.desk{order:1}}
+@media print{body{background:#fff}.builder{display:block;padding:0}.desk{display:block}.desk .paper{box-shadow:none}.no-print{display:none!important}}
