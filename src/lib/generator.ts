@@ -1,0 +1,293 @@
+// The paper engine: turns a board pattern (or chapter-test settings) into a paper,
+// picking questions from the bank. Every choice uses a seeded random generator,
+// so the same seed always gives the same paper.
+import type {
+  BoardPattern,
+  ChapterTestOptions,
+  LongSection,
+  McqOrShortSection,
+  Paper,
+  PaperSection,
+  QuestionBank,
+  QuestionType,
+  Slot,
+} from "./types";
+
+// ---------- seeded random numbers
+
+export function rng(seed: number): () => number {
+  let a = seed >>> 0 || 1;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function shuffle<T>(items: T[], rand: () => number): T[] {
+  const a = items.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+export function newSeed(): number {
+  return Math.floor(Math.random() * 2_000_000_000) + 1;
+}
+
+// ---------- candidates
+
+/** Questions that may fill a slot: right type, chapter and part, not rejected, not already used. */
+export function candidates(bank: QuestionBank, slot: Slot, used: Set<string>): string[] {
+  const ok = (q: { id: string; ch: number; status: string }) =>
+    q.ch === slot.ch && q.status !== "rejected" && !used.has(q.id);
+  if (slot.type === "mcq") return bank.mcq.filter(ok).map((q) => q.id);
+  if (slot.type === "short") return bank.short.filter(ok).map((q) => q.id);
+  return bank.long.filter((q) => ok(q) && (!slot.part || q.part === slot.part)).map((q) => q.id);
+}
+
+function countFor(bank: QuestionBank, type: QuestionType, ch: number, part?: "a" | "b"): number {
+  if (type === "mcq") return bank.mcq.filter((q) => q.ch === ch && q.status !== "rejected").length;
+  if (type === "short") return bank.short.filter((q) => q.ch === ch && q.status !== "rejected").length;
+  return bank.long.filter((q) => q.ch === ch && q.status !== "rejected" && (!part || q.part === part)).length;
+}
+
+function fill(bank: QuestionBank, slots: Slot[], used: Set<string>, rand: () => number) {
+  for (const s of slots) {
+    const c = candidates(bank, s, used);
+    s.pick = c.length ? c[Math.floor(rand() * c.length)] : null;
+    if (s.pick) used.add(s.pick);
+  }
+}
+
+function kindFor(part: "a" | "b"): "descriptive" | "numerical" {
+  return part === "a" ? "descriptive" : "numerical";
+}
+
+const SHORT_TITLE = "Write short answers to any";
+
+// ---------- board paper (exact board pattern)
+
+export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, seed: number): Paper {
+  const rand = rng(seed);
+  const used = new Set<string>();
+  const sections: PaperSection[] = [];
+  const warnings: string[] = [];
+
+  for (const sec of pattern.sections) {
+    if (sec.type === "english_task") {
+      warnings.push(`${sec.id}: English tasks are not supported yet.`);
+      continue;
+    }
+    if (sec.type === "mcq" || sec.type === "short") {
+      const s = sec as McqOrShortSection;
+      const slots: Slot[] = [];
+      Object.entries(s.from_chapters).forEach(([ch, n]) => {
+        for (let i = 0; i < n; i++)
+          slots.push({ key: `${s.id}-${slots.length + 1}`, type: s.type, ch: Number(ch), marks: s.marks_each, pick: null });
+      });
+      fill(bank, slots, used, rand);
+      sections.push({
+        id: s.id,
+        part: s.part,
+        type: s.type,
+        title: s.type === "mcq" ? "Choose the correct option." : `${SHORT_TITLE} ${s.attempt} questions.`,
+        instruction: "",
+        given: s.given,
+        attempt: s.attempt,
+        marksEach: s.marks_each,
+        slots,
+      });
+      continue;
+    }
+    // long question made of parts (a) and (b)
+    const s = sec as LongSection;
+    const distinct = /different chapters/.test(s.rule ?? "");
+    const slots: Slot[] = [];
+    const taken: number[] = [];
+    for (const p of s.parts) {
+      let allowed = p.chapters.filter((c) => !(distinct && taken.includes(c)));
+      if (!allowed.length) allowed = p.chapters;
+      const withQuestions = allowed.filter((c) => countFor(bank, "long", c, p.label) > 0);
+      const pool = withQuestions.length ? withQuestions : allowed;
+      const ch = pool[Math.floor(rand() * pool.length)];
+      taken.push(ch);
+      slots.push({ key: `${s.id}-${p.label}`, type: "long", ch, part: p.label, kind: kindFor(p.label), marks: p.marks, pick: null });
+    }
+    fill(bank, slots, used, rand);
+    sections.push({
+      id: s.id,
+      part: "subjective",
+      type: "long",
+      title: "",
+      instruction: s.group,
+      given: 1,
+      attempt: 1,
+      marksEach: s.marks_each,
+      slots,
+    });
+  }
+
+  // total marks: objective + short attempts + long choice groups
+  let total = 0;
+  for (const sec of sections) if (sec.type !== "long") total += sec.attempt * sec.marksEach;
+  for (const g of Object.values(pattern.choice_groups ?? {})) {
+    const first = sections.find((s) => s.id === g.of[0]);
+    if (first) total += g.attempt * first.marksEach;
+  }
+  // long sections carry their group's attempt rule in "instruction"; store attempt counts for display
+  for (const [name, g] of Object.entries(pattern.choice_groups ?? {}))
+    sections.filter((s) => s.instruction === name).forEach((s) => (s.instruction = `Attempt any ${g.attempt} of ${g.of.length}`));
+
+  warnings.push(...missingWarnings(sections));
+  return {
+    seed,
+    mode: "board",
+    subject: pattern.subject,
+    cls: pattern.class,
+    chapters: pattern.chapters.filter((c) => !c.excluded).map((c) => c.no),
+    sections,
+    totalMarks: total,
+    time: pattern.time,
+    warnings,
+  };
+}
+
+// ---------- chapter test (teacher chooses chapters and counts)
+
+/** Spread n slots across chapters, giving more to chapters that have more questions. */
+function spread(n: number, chapters: number[], bank: QuestionBank, type: QuestionType, rand: () => number, part?: "a" | "b"): number[] {
+  const left = new Map(chapters.map((c) => [c, countFor(bank, type, c, part)]));
+  const out: number[] = [];
+  let order = shuffle(chapters, rand);
+  let i = 0;
+  while (out.length < n) {
+    const withLeft = order.filter((c) => (left.get(c) ?? 0) > 0);
+    if (!withLeft.length) {
+      // bank exhausted: keep cycling so the paper shows empty slots
+      out.push(order[i++ % order.length]);
+      continue;
+    }
+    const c = withLeft[i++ % withLeft.length];
+    left.set(c, (left.get(c) ?? 0) - 1);
+    out.push(c);
+    if (i % withLeft.length === 0) order = shuffle(chapters, rand);
+  }
+  return out.sort((a, b) => a - b);
+}
+
+export function generateChapterTest(pattern: BoardPattern, bank: QuestionBank, opts: ChapterTestOptions, seed: number): Paper {
+  const rand = rng(seed);
+  const used = new Set<string>();
+  const chapters = [...opts.chapters].sort((a, b) => a - b);
+  const sections: PaperSection[] = [];
+
+  if (opts.mcq > 0) {
+    const slots = spread(opts.mcq, chapters, bank, "mcq", rand).map<Slot>((ch, i) => ({ key: `Q1-${i + 1}`, type: "mcq", ch, marks: 1, pick: null }));
+    fill(bank, slots, used, rand);
+    sections.push({ id: "Q1", part: "objective", type: "mcq", title: "Choose the correct option.", instruction: "", given: opts.mcq, attempt: opts.mcq, marksEach: 1, slots });
+  }
+  let qn = sections.length + 1;
+  if (opts.shortGiven > 0) {
+    const attempt = Math.min(opts.shortAttempt, opts.shortGiven);
+    const slots = spread(opts.shortGiven, chapters, bank, "short", rand).map<Slot>((ch, i) => ({ key: `Q${qn}-${i + 1}`, type: "short", ch, marks: 2, pick: null }));
+    fill(bank, slots, used, rand);
+    sections.push({ id: `Q${qn}`, part: "subjective", type: "short", title: `${SHORT_TITLE} ${attempt} questions.`, instruction: "", given: opts.shortGiven, attempt, marksEach: 2, slots });
+    qn++;
+  }
+  const longAttempt = Math.min(opts.longAttempt, opts.longGiven);
+  const aChapters = spread(opts.longGiven, chapters, bank, "long", rand, "a");
+  const bChapters = spread(opts.longGiven, chapters, bank, "long", rand, "b");
+  // prefer a different chapter for part (b) than part (a) when more than one chapter is chosen
+  if (chapters.length > 1) {
+    for (let i = 0; i < opts.longGiven; i++) {
+      if (bChapters[i] !== aChapters[i]) continue;
+      const j = bChapters.findIndex((c, k) => k !== i && c !== aChapters[i] && bChapters[i] !== aChapters[k]);
+      if (j > -1) [bChapters[i], bChapters[j]] = [bChapters[j], bChapters[i]];
+      else {
+        const other = chapters.find((c) => c !== aChapters[i] && countFor(bank, "long", c, "b") > 0);
+        if (other !== undefined) bChapters[i] = other;
+      }
+    }
+  }
+  for (let i = 0; i < opts.longGiven; i++) {
+    const a = aChapters[i];
+    const b = bChapters[i];
+    const slots: Slot[] = [
+      { key: `Q${qn}-a`, type: "long", ch: a, part: "a", kind: "descriptive", marks: 4, pick: null },
+      { key: `Q${qn}-b`, type: "long", ch: b, part: "b", kind: "numerical", marks: 5, pick: null },
+    ];
+    fill(bank, slots, used, rand);
+    sections.push({ id: `Q${qn}`, part: "subjective", type: "long", title: "", instruction: `Attempt any ${longAttempt} of ${opts.longGiven}`, given: 1, attempt: 1, marksEach: 9, slots });
+    qn++;
+  }
+  const total = opts.mcq + Math.min(opts.shortAttempt, opts.shortGiven) * 2 + longAttempt * 9;
+  return {
+    seed,
+    mode: "chapter",
+    subject: pattern.subject,
+    cls: pattern.class,
+    chapters,
+    sections,
+    totalMarks: total,
+    time: { objective_min: opts.objectiveMin, subjective_min: opts.subjectiveMin },
+    warnings: missingWarnings(sections),
+  };
+}
+
+function missingWarnings(sections: PaperSection[]): string[] {
+  const missing = new Map<string, number>();
+  for (const s of sections)
+    for (const sl of s.slots)
+      if (!sl.pick) {
+        const k = `${sl.type === "mcq" ? "MCQ" : sl.type === "short" ? "short question" : `long question part (${sl.part})`} from Chapter ${sl.ch}`;
+        missing.set(k, (missing.get(k) ?? 0) + 1);
+      }
+  return [...missing.entries()].map(([k, n]) => `Not enough questions in the bank: ${n} × ${k}.`);
+}
+
+// ---------- swapping one question
+
+/** Replace the question in one slot with another unused question from the same chapter and type. */
+export function swapSlot(paper: Paper, bank: QuestionBank, slotKey: string, rand: () => number = Math.random): { paper: Paper; swapped: boolean } {
+  const used = new Set<string>();
+  paper.sections.forEach((s) => s.slots.forEach((sl) => sl.pick && used.add(sl.pick)));
+  let swapped = false;
+  const sections = paper.sections.map((s) => ({
+    ...s,
+    slots: s.slots.map((sl) => {
+      if (sl.key !== slotKey) return sl;
+      const c = candidates(bank, sl, used);
+      if (!c.length) return sl;
+      swapped = true;
+      return { ...sl, pick: c[Math.floor(rand() * c.length)] };
+    }),
+  }));
+  return { paper: { ...paper, sections, warnings: missingWarnings(sections) }, swapped };
+}
+
+// ---------- paper sets (A, B, C, D)
+
+/** Order in which a section's slots are printed for a set. Set A keeps the original order. */
+export function slotOrder(section: PaperSection, set: number, seed: number): Slot[] {
+  if (set === 0 || section.type === "long") return section.slots;
+  return shuffle(section.slots, rng(seed + set * 7919 + section.id.charCodeAt(1) * 31));
+}
+
+/** Order in which long questions are printed for a set (they swap places with each other). */
+export function longOrder(sections: PaperSection[], set: number, seed: number): PaperSection[] {
+  if (set === 0) return sections;
+  return shuffle(sections, rng(seed + set * 104729));
+}
+
+/** Option order of an MCQ for a set. Set A keeps a, b, c, d. */
+export function optionOrder(questionId: string, set: number, seed: number): number[] {
+  if (set === 0) return [0, 1, 2, 3];
+  let h = seed + set * 15485863;
+  for (const ch of questionId) h = (Math.imul(h, 31) + ch.charCodeAt(0)) | 0;
+  return shuffle([0, 1, 2, 3], rng(h));
+}

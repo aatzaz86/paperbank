@@ -1,0 +1,70 @@
+// Data access. Today the banks are JSON files bundled with the app;
+// later these functions will read from the database (Supabase) instead,
+// and the rest of the app will not need to change.
+import patternsFile from "@/data/patterns.json";
+import physics9 from "@/data/banks/punjab-9-physics.json";
+import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./types";
+
+const BANKS: Record<string, QuestionBank> = {
+  "punjab-9-physics": physics9 as QuestionBank,
+};
+
+export interface SubjectEntry {
+  key: string;
+  board: string;
+  cls: number;
+  subject: string;
+  label: string;
+  available: boolean;
+  questionCount: number;
+}
+
+const LABELS: Record<string, string> = {
+  physics: "Physics",
+  chemistry: "Chemistry",
+  biology: "Biology",
+  mathematics: "Mathematics",
+  english: "English",
+};
+
+export function listSubjects(): SubjectEntry[] {
+  const patterns = (patternsFile as { patterns: BoardPattern[] }).patterns;
+  return patterns.map((p) => {
+    const key = `punjab-${p.class}-${p.subject}`;
+    const bank = BANKS[key];
+    return {
+      key,
+      board: "punjab",
+      cls: p.class,
+      subject: p.subject,
+      label: LABELS[p.subject] ?? p.subject,
+      available: Boolean(bank),
+      questionCount: bank ? bank.mcq.length + bank.short.length + bank.long.length : 0,
+    };
+  });
+}
+
+export function getBank(key: string): QuestionBank | null {
+  return BANKS[key] ?? null;
+}
+
+export function getPattern(subject: string, cls: number): BoardPattern | null {
+  const patterns = (patternsFile as { patterns: BoardPattern[] }).patterns;
+  return patterns.find((p) => p.subject === subject && p.class === cls) ?? null;
+}
+
+/** Index every question by id for quick lookup. */
+export function indexBank(bank: QuestionBank): Map<string, { type: QuestionType; q: AnyQuestion }> {
+  const m = new Map<string, { type: QuestionType; q: AnyQuestion }>();
+  bank.mcq.forEach((q) => m.set(q.id, { type: "mcq", q }));
+  bank.short.forEach((q) => m.set(q.id, { type: "short", q }));
+  bank.long.forEach((q) => m.set(q.id, { type: "long", q }));
+  return m;
+}
+
+/** Chapters that have at least one question of any type. */
+export function chaptersInBank(bank: QuestionBank): number[] {
+  const s = new Set<number>();
+  [...bank.mcq, ...bank.short, ...bank.long].forEach((q) => s.add(q.ch));
+  return [...s].sort((a, b) => a - b);
+}

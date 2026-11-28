@@ -1,0 +1,2269 @@
+{
+ "board": "punjab",
+ "exam": "annual 2027",
+ "generated": "2026-11-27",
+ "patterns": [
+  {
+   "subject": "physics",
+   "class": 9,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1238 (06 Nov 2026), Grade 9, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Physical Quantities and Measurements",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Kinematics",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Dynamics",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Turning Effects of Force",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Work, Energy and Power",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Mechanical Properties of Matter",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Thermal Properties of Matter",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Magnetism",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Nature of Science",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 1,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "1": 3,
+      "2": 2,
+      "3": 3
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "4": 3,
+      "5": 3,
+      "6": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "7": 3,
+      "8": 3,
+      "9": 2
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1,
+        2,
+        3
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        1,
+        2,
+        3
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        5,
+        6
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        4,
+        5,
+        6
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7,
+        8,
+        9
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7,
+        8,
+        9
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "topic_exclusions": "punjab/class-9/physics/syllabus/punjab_9_physics_syllabus_alp_2026-27.pdf"
+  },
+  {
+   "subject": "physics",
+   "class": 10,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1266 (20 Nov 2026, supersedes 1257), Grade 10, annual exam 2027",
+   "chapters": [
+    {
+     "no": 10,
+     "name": "Thermal Physics",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Transfer of Thermal Energy",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Waves",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Sound",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Light",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Electricity",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Electromagnetism",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Electromagnetic Induction and Electromagnetic Waves",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Electronics",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Atomic and Nuclear Physics",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Space and Environment",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "18": 2,
+      "19": 2,
+      "20": 2,
+      "21": 2
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10,
+        11,
+        12,
+        13
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        10,
+        11,
+        12,
+        13
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14,
+        15,
+        16,
+        17
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        14,
+        15,
+        16,
+        17
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18,
+        19,
+        20,
+        21
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        18,
+        19,
+        20,
+        21
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "topic_exclusions": "punjab/class-10/physics/syllabus/"
+  },
+  {
+   "subject": "chemistry",
+   "class": 9,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1238 (06 Nov 2026), Grade 9, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "States of Matter and Phase Changes",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Atomic Structure",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Chemical Bonding",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Stoichiometry",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Energetics",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Equilibria",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Acid Base Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Periodic Table and Periodicity",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Group Properties and Elements",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Environmental Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Empirical Data Collection and Analysis",
+     "excluded": true
+    },
+    {
+     "no": 13,
+     "name": "Laboratory and Practical Skills",
+     "excluded": true
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 3
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "5": 3,
+      "6": 2,
+      "7": 1,
+      "8": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "9": 3,
+      "10": 2,
+      "11": 3
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        2
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        8
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        10
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "topic_exclusions": "punjab/class-9/chemistry/syllabus/punjab_9_chemistry_syllabus_2026-27_alp.pdf"
+  },
+  {
+   "subject": "chemistry",
+   "class": 10,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1266 (20 Nov 2026, supersedes 1257), Grade 10, annual exam 2027",
+   "chapters": [
+    {
+     "no": 14,
+     "name": "States of Matter and Phase Changes",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Stoichiometry",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Electrochemistry",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Reaction Kinetics",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Salts",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Nitrogen and Sulphur",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Water",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Organic Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Monohydroxy Alkanes or Alcohols",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Carboxylic Acids",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 26,
+     "name": "Polymers",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "26": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "14": 2,
+      "15": 1,
+      "16": 1,
+      "17": 2,
+      "18": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "19": 2,
+      "20": 2,
+      "21": 2,
+      "22": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "23": 2,
+      "24": 2,
+      "25": 2,
+      "26": 2
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        15
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        20
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        22
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        23
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        25
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "notes": "Chapter 25 has no MCQ.",
+   "topic_exclusions": "punjab/class-10/chemistry/syllabus/punjab_10_chemistry_syllabus_2026-27_alp.pdf"
+  },
+  {
+   "subject": "biology",
+   "class": 9,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1238 (06 Nov 2026), Grade 9, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "The Science of Biology",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Biodiversity",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "The Cell",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Cell Cycle",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Tissues, Organs and Organ System",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Biomolecules",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Enzymes",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Bioenergetics",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Plant Physiology",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Reproduction in Plants",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Biostatistics",
+     "excluded": true
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 2,
+      "10": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "1": 4,
+      "2": 2,
+      "3": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "10": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "7": 2,
+      "8": 3,
+      "9": 3
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        10
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "topic_exclusions": "See patterns.md Biology class 9 list (topics, Key Points, Inquisitive questions and listed exercise items deleted)."
+  },
+  {
+   "subject": "biology",
+   "class": 10,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1266 (20 Nov 2026, supersedes 1257), Grade 10, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Human Digestive System",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Human Respiratory System",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Human Blood Circulatory System",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Human Urinary System",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Coordination",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Reproductive System",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Inheritance",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Biotechnology",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Diseases and Immunity",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Evolution",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "1": 2,
+      "2": 4,
+      "5": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "3": 2,
+      "4": 3,
+      "6": 1,
+      "7": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "from_chapters": {
+      "8": 2,
+      "9": 2,
+      "10": 4
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        5
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        8
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "topic_exclusions": "See patterns.md Biology class 10 list."
+  },
+  {
+   "subject": "mathematics",
+   "class": 9,
+   "total": 75,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 130
+   },
+   "source": "PECTAA ALP Notification 1238 (06 Nov 2026), Grade 9, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Real Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Logarithms",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Sets and Functions",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Factorization and Algebraic Manipulation",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Linear Equations and Inequalities",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Trigonometry",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Coordinate Geometry",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Logic",
+     "excluded": true
+    },
+    {
+     "no": 9,
+     "name": "Similar Figures",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Graphs of Functions",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Loci and Construction",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Information Handling",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Probability",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 1,
+      "6": 2,
+      "7": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "6": 3,
+      "7": 3,
+      "9": 3
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "10": 2,
+      "11": 2,
+      "12": 3,
+      "13": 2
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long2",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        2
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long2",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        4
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long2",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        6
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long3",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7,
+        10
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        9
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long3",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        12
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        11,
+        13
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    }
+   ],
+   "choice_groups": {
+    "long2": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    },
+    "long3": {
+     "attempt": 1,
+     "of": [
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "notes": "A part listing two chapters means 'chapter X or chapter Y'.",
+   "topic_exclusions": "punjab/class-9/mathematics/syllabus/punjab_9_mathematics_syllabus_smart_2026-27.pdf"
+  },
+  {
+   "subject": "mathematics",
+   "class": 10,
+   "total": 75,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 130
+   },
+   "source": "PECTAA ALP Notification 1266 (20 Nov 2026, supersedes 1257), Grade 10, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Complex Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Quadratic Equations and Inequalities",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Matrices and Determinants",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Functions and Graphs",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Algebraic Fractions",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Vectors in Plane",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Trigonometry",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Chords and Arcs of a Circle",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Tangent and Angles of a Circle",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Practical Geometry Circles",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Information Handling",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Probability",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "10": 1,
+      "9": 2,
+      "11": 2,
+      "12": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "1": 2,
+      "2": 3,
+      "3": 2,
+      "4": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "5": 2,
+      "6": 3,
+      "7": 2,
+      "8": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "9": 2,
+      "10": 2,
+      "11": 3,
+      "12": 2
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long2",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        2
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long2",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        4
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long2",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long3",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        8,
+        11
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long3",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        9,
+        12
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    }
+   ],
+   "choice_groups": {
+    "long2": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    },
+    "long3": {
+     "attempt": 1,
+     "of": [
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "notes": "A part listing two chapters means 'chapter X or chapter Y'.",
+   "topic_exclusions": "punjab/class-10/mathematics/syllabus/punjab_10_mathematics_syllabus_smart_2026-27.pdf"
+  },
+  {
+   "subject": "english",
+   "class": 9,
+   "total": 75,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 130
+   },
+   "source": "PECTAA ALP Notification 1238 (06 Nov 2026), Grade 9, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Unit 1",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Unit 2",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Unit 3",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Unit 4",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Unit 5",
+     "excluded": true
+    },
+    {
+     "no": 6,
+     "name": "Unit 6",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Unit 7",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Unit 8",
+     "excluded": true
+    },
+    {
+     "no": 9,
+     "name": "Unit 9",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Unit 10",
+     "excluded": true
+    },
+    {
+     "no": 11,
+     "name": "Unit 11",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1a",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Correct form of verb",
+     "source": "Grammar 9-10",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q1b",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Correct spelling",
+     "source": "Units 1,2,3,4,6+Review-I: 2; Units 7,9,11+Review-II: 2",
+     "given": 4,
+     "attempt": 4,
+     "marks": 4,
+     "notes": ""
+    },
+    {
+     "id": "Q1c",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Meaning of underlined word",
+     "source": "Units 1,2,3,4,6+Review-I: 2; Units 7,9,11+Review-II: 3",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q1d",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Correct option by grammar",
+     "source": "Textbook (excl. Units 5,8,10) + Grammar 9-10",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q2A",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Short answers",
+     "source": "Units 1,2,3,4,6+Review-I: 3; Units 7,9+Review-II (excl. play): 2",
+     "given": 5,
+     "attempt": 3,
+     "marks": 6,
+     "notes": "2 marks each"
+    },
+    {
+     "id": "Q2B",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Short answer from the play",
+     "source": "Unit 11 'The Dear Departed' + Review-II play portion",
+     "given": 2,
+     "attempt": 1,
+     "marks": 4,
+     "notes": ""
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Translate paragraph into Urdu / rewrite in simple English",
+     "source": "Units 1,2,4,6: 2 paragraphs; Unit 9: 1",
+     "given": 3,
+     "attempt": 2,
+     "marks": 8,
+     "notes": "4 marks each"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Poem summary OR stanza explanation with reference to context",
+     "source": "Poems in textbook (summary from one, stanza from the other)",
+     "given": 1,
+     "attempt": 1,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Use words/phrases/idioms in sentences",
+     "source": "Units 1,2,3,4,6+Review-I: 3; Units 7,9,11+Review-II: 5",
+     "given": 8,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Letter or story or dialogue",
+     "source": "Grammar 9-10",
+     "given": 3,
+     "attempt": 1,
+     "marks": 8,
+     "notes": ""
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Comprehension passage, 5 questions x 2",
+     "source": "Grammar 9-10",
+     "given": 1,
+     "attempt": 1,
+     "marks": 10,
+     "notes": ""
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Translate 5 sentences into English OR (English-medium exam only) paragraph of 10 sentences",
+     "source": "Grammar 9-10",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Change the voice",
+     "source": "Grammar 9-10",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    }
+   ],
+   "topic_exclusions": "Units 5, 8, 10 excluded (ALP 2026-27)."
+  },
+  {
+   "subject": "english",
+   "class": 10,
+   "total": 75,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 130
+   },
+   "source": "PECTAA ALP Notification 1266 (20 Nov 2026, supersedes 1257), Grade 10, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Unit 1",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Unit 2",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Unit 3",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Unit 4",
+     "excluded": true
+    },
+    {
+     "no": 5,
+     "name": "Unit 5",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Unit 6",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Unit 7",
+     "excluded": true
+    },
+    {
+     "no": 8,
+     "name": "Unit 8",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Unit 9",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Unit 10",
+     "excluded": true
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1a",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Correct form of verb",
+     "source": "Grammar 9-10",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q1b",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Correct spelling",
+     "source": "Units 1,2,3,5+Review-I: 2; Units 6,8,9+Review-II: 2",
+     "given": 4,
+     "attempt": 4,
+     "marks": 4,
+     "notes": ""
+    },
+    {
+     "id": "Q1c",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Meaning of underlined word",
+     "source": "Units 1,2,3,5+Review-I: 2; Units 6,8,9+Review-II: 3",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q1d",
+     "part": "objective",
+     "type": "english_task",
+     "task": "Correct option by grammar",
+     "source": "Units 1,2,3,5,6,8,9 + Grammar 9-10",
+     "given": 5,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Short answers",
+     "source": "Units 1,2,3,5+Review-I: 4; Units 6,8,9+Review-II: 4",
+     "given": 8,
+     "attempt": 5,
+     "marks": 10,
+     "notes": "2 marks each"
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Translate paragraph into Urdu / rewrite in simple English",
+     "source": "Units 1,2,3,5+Review-I: 1; Units 6,8,9+Review-II: 1",
+     "given": 2,
+     "attempt": 1,
+     "marks": 8,
+     "notes": ""
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Poem summary OR stanza explanation with reference to context",
+     "source": "Poems (Unit 7 'Time' excluded)",
+     "given": 1,
+     "attempt": 1,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Essay 150-200 words (1 of 3) OR paragraph 100-150 words (1 of 3)",
+     "source": "Grammar 9-10",
+     "given": 3,
+     "attempt": 1,
+     "marks": 15,
+     "notes": ""
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Change into indirect narration",
+     "source": "Grammar 9-10",
+     "given": 8,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Use pairs of words in sentences",
+     "source": "Grammar 9-10",
+     "given": 8,
+     "attempt": 5,
+     "marks": 5,
+     "notes": ""
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "english_task",
+     "task": "Translate Urdu paragraph into English OR (English-medium exam only) paragraph of 10 sentences",
+     "source": "Grammar 9-10",
+     "given": 1,
+     "attempt": 1,
+     "marks": 8,
+     "notes": ""
+    }
+   ],
+   "topic_exclusions": "Units 4, 7, 10 excluded (ALP 2026-27)."
+  }
+ ]
+}

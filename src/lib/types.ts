@@ -1,0 +1,151 @@
+// Shared types for question banks, board patterns and generated papers.
+
+export type ReviewStatus = "draft" | "approved" | "needs_fix" | "rejected";
+export type Difficulty = "easy" | "medium" | "hard";
+
+interface BaseQuestion {
+  id: string;
+  ch: number; // chapter number
+  sec: string; // textbook section, e.g. "1.5"
+  page: number; // textbook page
+  diff: Difficulty;
+  q: string;
+  status: ReviewStatus;
+}
+
+export interface McqQuestion extends BaseQuestion {
+  o: string[]; // four options
+  a: number; // index of the correct option
+  why: string;
+}
+
+export interface ShortQuestion extends BaseQuestion {
+  ans: string;
+}
+
+export interface LongQuestion extends BaseQuestion {
+  part: "a" | "b"; // (a) explain/describe, (b) numerical
+  marks: number;
+  kind: "descriptive" | "numerical";
+  ans: string;
+}
+
+export interface QuestionBank {
+  board: string;
+  class: number;
+  subject: string;
+  textbook: string;
+  mcq: McqQuestion[];
+  short: ShortQuestion[];
+  long: LongQuestion[];
+}
+
+export type QuestionType = "mcq" | "short" | "long";
+export type AnyQuestion = McqQuestion | ShortQuestion | LongQuestion;
+
+// ---- Board pattern (from src/data/patterns.json)
+
+export interface ChapterInfo {
+  no: number;
+  name: string;
+  excluded: boolean;
+}
+
+export interface McqOrShortSection {
+  id: string;
+  part: "objective" | "subjective";
+  type: "mcq" | "short";
+  marks_each: number;
+  given: number;
+  attempt: number;
+  from_chapters: Record<string, number>;
+}
+
+export interface LongPart {
+  label: "a" | "b";
+  chapters: number[];
+  marks: number;
+}
+
+export interface LongSection {
+  id: string;
+  part: "subjective";
+  type: "long";
+  group: string;
+  parts: LongPart[];
+  marks_each: number;
+  rule?: string;
+}
+
+export interface EnglishTaskSection {
+  id: string;
+  part: "objective" | "subjective";
+  type: "english_task";
+  task: string;
+  source: string;
+  given: number;
+  attempt: number;
+  marks: number;
+}
+
+export type PatternSection = McqOrShortSection | LongSection | EnglishTaskSection;
+
+export interface BoardPattern {
+  subject: string;
+  class: number;
+  total: number;
+  time: { objective_min: number; subjective_min: number };
+  source: string;
+  chapters: ChapterInfo[];
+  sections: PatternSection[];
+  choice_groups?: Record<string, { attempt: number; of: string[] }>;
+  notes?: string;
+}
+
+// ---- Generated paper
+
+/** One place on the paper that holds one question. */
+export interface Slot {
+  key: string; // stable id, e.g. "Q1-3" or "Q5-a"
+  type: QuestionType;
+  ch: number; // chapter this slot must come from
+  part?: "a" | "b";
+  kind?: "descriptive" | "numerical";
+  marks: number;
+  pick: string | null; // question id, or null when the bank has none left
+}
+
+export interface PaperSection {
+  id: string; // "Q1", "Q2" ...
+  part: "objective" | "subjective";
+  type: QuestionType;
+  title: string;
+  instruction: string;
+  given: number;
+  attempt: number;
+  marksEach: number;
+  slots: Slot[]; // for long sections: the (a) and (b) parts of one question
+}
+
+export interface Paper {
+  seed: number;
+  mode: "board" | "chapter";
+  subject: string;
+  cls: number;
+  chapters: number[];
+  sections: PaperSection[];
+  totalMarks: number;
+  time: { objective_min: number; subjective_min: number };
+  warnings: string[];
+}
+
+export interface ChapterTestOptions {
+  chapters: number[];
+  mcq: number;
+  shortGiven: number;
+  shortAttempt: number;
+  longGiven: number;
+  longAttempt: number;
+  objectiveMin: number;
+  subjectiveMin: number;
+}
