@@ -187,6 +187,8 @@ assert.equal(toUrdu("GGHS No. 2 Gujranwala"), "جی جی ایچ ایس نمبر 
 assert.equal(toUrdu(""), "");
 
 // Urdu instructions for long questions
+assert.equal(urLongNote("Attempt any 3 questions; question 9 is compulsory."), "کوئی سے 3 سوالات حل کریں؛ سوال نمبر 9 لازمی ہے");
+assert.equal(urLongNote("Attempt any 2 questions."), "کوئی سے 2 سوالات حل کریں");
 assert.equal(urLongNote("Attempt any 2 of 3"), "3 میں سے کوئی سے 2 سوالات حل کریں");
 assert.equal(urLongNote("Attempt any 2 of questions 5–7; attempt any 1 of questions 8–9"), "سوال 5 تا 7 میں سے کوئی سے 2 حل کریں؛ سوال 8 تا 9 میں سے کوئی سے 1 حل کریں");
 console.log(`Flow checks passed (${total} questions in all).`);

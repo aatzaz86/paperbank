@@ -8,7 +8,7 @@ import json, re, sys
 
 def needs(s):
     s2 = re.sub(r"\b(sin|cos|tan|cot|sec|cosec|log|ln|antilog|mod|LCM|HCF|cm|mm|km|kg|mol|min)\b", "", s)
-    return re.search(r"[A-Za-z]{3,}", s2) is not None
+    return re.search(r"[A-Za-z]{3,}", s2) is not None or re.search(r"\b(is|an|of|to|in|on|if|or|at|by|as|be|it)\b", s2) is not None
 
 def strings(subject):
     b = json.load(open(f"src/data/banks/punjab-9-{subject}.json"))

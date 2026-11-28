@@ -47,13 +47,13 @@ export const urShortTitle = (n: number) => `کوئی سے ${n} سوالات کے
 
 /** Urdu for the long-question rule, e.g. "Attempt any 2 of 3". */
 export function urLongNote(en: string): string {
+  const c = en.match(/^attempt any (\d+) questions?; question (\d+) is compulsory\.?$/i);
+  if (c) return `کوئی سے ${c[1]} سوالات حل کریں؛ سوال نمبر ${c[2]} لازمی ہے`;
   return en
     .split("; ")
     .map((part) => {
       let m = part.match(/^attempt any (\d+) of questions (\d+)–(\d+)$/i);
       if (m) return `سوال ${m[2]} تا ${m[3]} میں سے کوئی سے ${m[1]} حل کریں`;
-      m = part.match(/^attempt any (\d+) questions?; question (\d+) is compulsory\.?$/i);
-      if (m) return `کوئی سے ${m[1]} سوالات حل کریں؛ سوال نمبر ${m[2]} لازمی ہے`;
       m = part.match(/^attempt any (\d+) (?:of (\d+)|questions?)\.?$/i);
       if (m) return m[2] ? `${m[2]} میں سے کوئی سے ${m[1]} سوالات حل کریں` : `کوئی سے ${m[1]} سوالات حل کریں`;
       return part;
@@ -62,7 +62,10 @@ export function urLongNote(en: string): string {
 }
 
 /** True when a string has English words that need translating (numbers and formulas do not). */
-export const needsUrdu = (s: string) => /[A-Za-z]{3,}/.test(s.replace(/\b(sin|cos|tan|cot|sec|cosec|log|ln|antilog|mod|LCM|HCF|cm|mm|km|kg|mol|min)\b/g, ""));
+export const needsUrdu = (s: string) => {
+  const t = s.replace(/\b(sin|cos|tan|cot|sec|cosec|log|ln|antilog|mod|LCM|HCF|cm|mm|km|kg|mol|min)\b/g, "");
+  return /[A-Za-z]{3,}/.test(t) || /\b(is|an|of|to|in|on|if|or|at|by|as|be|it)\b/.test(t);
+};
 
 /** Split Urdu text into plain parts and ⟨left-to-right⟩ parts. */
 export function splitLtr(s: string): { t: string; ltr: boolean }[] {

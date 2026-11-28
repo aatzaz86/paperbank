@@ -90,6 +90,18 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         <p className="sub">{subtitle}</p>
         {extra}
         <fieldset>
+          <legend>Paper language</legend>
+          <div className="seg three" role="group" aria-label="Paper language">
+            {(Object.keys(LANG_LABEL) as PaperLang[]).map((l) => (
+              <button key={l} type="button" aria-pressed={setup.lang === l} onClick={() => pick("lang", l)} className={l === "ur" ? "ur-btn" : undefined}>{LANG_LABEL[l]}</button>
+            ))}
+          </div>
+          <p className="hint">
+            {setup.lang === "en" ? "Questions in English." : setup.lang === "ur" ? "Whole paper in Urdu (Urdu medium)." : "Each question in English with Urdu under it, like the board paper."}
+            {setup.lang !== "en" && <> Urdu ready for <b>{urReady} of {texts.length}</b> questions{urReady < texts.length ? "; the rest print in English for now." : "."}</>}
+          </p>
+        </fieldset>
+        <fieldset>
           <legend>Paper heading</legend>
           <label htmlFor="school">School name (English)</label>
           <input id="school" type="text" placeholder="e.g. Govt. High School Model Town, Lahore" value={school.school} onChange={setS("school")} />
@@ -120,18 +132,6 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           </div>
           <p className="hint">Same questions in a different order, with MCQ options mixed, so students sitting together cannot copy.</p>
           <label className="check"><input type="checkbox" checked={showKey} onChange={(e) => setShowKey(e.target.checked)} /> <span>Add answer key (separate page)</span></label>
-        </fieldset>
-        <fieldset>
-          <legend>Paper language</legend>
-          <div className="seg three" role="group" aria-label="Paper language">
-            {(Object.keys(LANG_LABEL) as PaperLang[]).map((l) => (
-              <button key={l} type="button" aria-pressed={setup.lang === l} onClick={() => pick("lang", l)} className={l === "ur" ? "ur-btn" : undefined}>{LANG_LABEL[l]}</button>
-            ))}
-          </div>
-          <p className="hint">
-            {setup.lang === "en" ? "Questions in English." : setup.lang === "ur" ? "Whole paper in Urdu (Urdu medium)." : "Each question in English with Urdu under it, like the board paper."}
-            {setup.lang !== "en" && <> Urdu ready for <b>{urReady} of {texts.length}</b> questions{urReady < texts.length ? "; the rest print in English for now." : "."}</>}
-          </p>
         </fieldset>
         <fieldset>
           <legend>Page setup</legend>
