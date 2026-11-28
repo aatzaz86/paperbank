@@ -32,6 +32,8 @@ The owner is building a BRAND: every screen should look finished and trustworthy
 - `src/data/topics-punjab-9-physics.json`: 89 textbook topics; 27 marked removed by the Smart Syllabus (built by `scripts/build_topics.py`).
 - `src/data/oldpapers-punjab-9-physics.json`: 8 past board papers 2022–2025 (336 items). These papers use the OLD textbook, so each question is tagged `st`: cur (in today's syllabus), rem (removed topic) or old (not in new book). Only `cur` questions appear in pickers by default. `key` groups the same concept so repeats can be counted; `asked` = number of papers.
 - Chemistry 9 (new curriculum book, 2025-26 English medium edition; printed page = PDF page − 4): `banks/punjab-9-chemistry.json` (161 MCQs, 145 short, 54 long parts; long (a) = 5 marks, (b) = 4 marks), `topics-punjab-9-chemistry.json` (65 topics, 14 removed; "2.3R"/"5.3R" are the removed parts of 2.3 and 5.3, shown with `label`), `oldpapers-punjab-9-chemistry.json` (8 papers 2022–2025, old book). Chapters 12 and 13 are deleted for 2027.
+- Biology 9 (new curriculum book, 2025-26 English medium; printed page = PDF page): `banks/punjab-9-biology.json` (153 MCQs, 153 short, 50 long parts; (a) 5, (b) 4 marks), `topics-punjab-9-biology.json` (60 topics, 13 removed; chapter 11 Biostatistics deleted), `oldpapers-punjab-9-biology.json` (8 papers 2022–2025, old book; long marks as printed, some years (a) 4 + (b) 5). Reused board long parts take the current marks for their part (`partMarks` in `catalog.ts`). Drafts: `biology9_ch1_5.py`, `biology9_ch6_10.py`, `oldpapers_b9.py`. The new book's levels of organization stop at the organism (no population/community).
+- Make a test (`TestSetup.tsx`, `pickTest` in `custom.ts`): chapter-wise (~27 marks), half book (50), full book (60). Questions spread round-robin over chapters; (a)/(b) from different chapters when possible.
 - Drafts: `scripts/drafts/chemistry9_ch1_4.py`, `chemistry9_ch5_11.py`, `oldpapers_c9.py`. Export all subjects with `python3 scripts/export_bank.py` (or one: `... chemistry`).
 - Board MCQs printed with no correct option are stored without `a` and never reused in new papers.
 - Old papers: short questions are "any 5 of 8 at 2 marks" unless the paper sets `shortAttempt`/`shortMarks` (physics 2022: any 4, 2.5 marks).
@@ -52,7 +54,7 @@ The owner is building a BRAND: every screen should look finished and trustworthy
 - `npm run build`: static site in `out/`.
 
 ## Next steps (owner's plan)
-1. Teacher review of Class 9 Physics and Chemistry questions; add answers for board short/long questions. Then Biology, Maths, English and Class 10 (source files collected by the owner).
+1. Teacher review of Class 9 Physics, Chemistry and Biology questions; add answers for board short/long questions. Then Maths, English and Class 10 (source files collected by the owner).
 2. Teacher review flow: only `approved` questions in real papers.
 3. Logins and saved papers (Supabase), then paid plans.
 4. Android app (wrap the web app), Urdu-medium questions, OMR checking.

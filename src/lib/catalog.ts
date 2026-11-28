@@ -4,6 +4,8 @@ import topicsP9 from "@/data/topics-punjab-9-physics.json";
 import oldP9 from "@/data/oldpapers-punjab-9-physics.json";
 import topicsC9 from "@/data/topics-punjab-9-chemistry.json";
 import oldC9 from "@/data/oldpapers-punjab-9-chemistry.json";
+import topicsB9 from "@/data/topics-punjab-9-biology.json";
+import oldB9 from "@/data/oldpapers-punjab-9-biology.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -20,6 +22,10 @@ const SOURCES: Record<string, Sources> = {
   "punjab-9-chemistry": {
     topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldC9 as unknown as { papers: OldPaper[] }).papers,
+  },
+  "punjab-9-biology": {
+    topics: (topicsB9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldB9 as unknown as { papers: OldPaper[] }).papers,
   },
 };
 
@@ -45,6 +51,10 @@ export function getCatalog(key: string): Catalog | null {
   for (const q of bank.mcq) items.push({ ...q, type: "mcq", source: "bank" });
   for (const q of bank.short) items.push({ ...q, type: "short", source: "bank", marks: 2 });
   for (const q of bank.long) items.push({ ...q, type: "long", source: "bank" });
+  // board long parts take the current marks for their part (old papers sometimes gave (a) 4 + (b) 5);
+  // the old paper itself still prints its own marks (see oldPaperToPaper)
+  const partMarks: Record<string, number> = {};
+  for (const q of bank.long) partMarks[q.part] ??= q.marks;
   for (const p of src.oldPapers)
     for (const it of p.items)
       items.push({
@@ -60,7 +70,7 @@ export function getCatalog(key: string): Catalog | null {
         key: it.key,
         asked: it.asked,
         papers: it.papers,
-        marks: it.type === "short" ? 2 : it.marks,
+        marks: it.type === "short" ? 2 : it.type === "long" ? partMarks[it.part === "a" ? "a" : "b"] ?? it.marks : it.marks,
         part: it.type === "long" ? (it.part === "a" ? "a" : "b") : undefined,
       });
   const topics: Record<number, Topic[]> = {};

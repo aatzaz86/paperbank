@@ -18,6 +18,10 @@ SUBJECTS = {
                       drafts=["scripts/drafts/chemistry9_ch1_4.py", "scripts/drafts/chemistry9_ch5_11.py"],
                       long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                       oldpapers="scripts/drafts/oldpapers_c9.py", short_rule={}),
+    "biology": dict(prefix="B9", textbook="PCTB new curriculum, 2025-26 English medium",
+                    drafts=["scripts/drafts/biology9_ch1_5.py", "scripts/drafts/biology9_ch6_10.py"],
+                    long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
+                    oldpapers="scripts/drafts/oldpapers_b9.py", short_rule={}),
 }
 
 def load(path):

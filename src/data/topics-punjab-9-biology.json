@@ -1,0 +1,446 @@
+{
+ "book": "Biology 9 (PCTB new curriculum; 2025-26 English medium edition)",
+ "note": "Chapter 11 (Biostatistics) and the glossary are removed for 2027. 'R' topics are removed parts of a section.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Biology and its branches",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "Relation of biology with other sciences",
+    "page": 8,
+    "removed": true
+   },
+   {
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Careers in biology",
+    "page": 10,
+    "removed": true
+   },
+   {
+    "sec": "1.4",
+    "label": "1.4",
+    "name": "Quranic instructions to reveal the study of life",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "1.5",
+    "label": "1.5",
+    "name": "Science as a collaborative field",
+    "page": 13,
+    "removed": true
+   },
+   {
+    "sec": "1.6",
+    "label": "1.6",
+    "name": "Scientific method",
+    "page": 14,
+    "removed": false
+   },
+   {
+    "sec": "1.7",
+    "label": "1.7",
+    "name": "Theory and law (principle)",
+    "page": 16,
+    "removed": false
+   },
+   {
+    "sec": "1.8",
+    "label": "1.8",
+    "name": "Malaria: an example of the biological method",
+    "page": 17,
+    "removed": true
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Biodiversity",
+    "page": 26,
+    "removed": false
+   },
+   {
+    "sec": "2.2",
+    "label": "2.2",
+    "name": "Classification (aims and basis)",
+    "page": 26,
+    "removed": false
+   },
+   {
+    "sec": "2.2R",
+    "label": "2.2",
+    "name": "Advantages of classification",
+    "page": 27,
+    "removed": true
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Taxonomic ranks",
+    "page": 27,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "History of classification",
+    "page": 29,
+    "removed": true
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Domains of living organisms",
+    "page": 31,
+    "removed": false
+   },
+   {
+    "sec": "2.6",
+    "label": "2.6",
+    "name": "Kingdoms of domain Eukarya",
+    "page": 33,
+    "removed": false
+   },
+   {
+    "sec": "2.7",
+    "label": "2.7",
+    "name": "Status of viruses in classification",
+    "page": 34,
+    "removed": false
+   },
+   {
+    "sec": "2.8",
+    "label": "2.8",
+    "name": "Binomial nomenclature",
+    "page": 36,
+    "removed": false
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "Cell and cell theory",
+    "page": 42,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "label": "3.2",
+    "name": "Structure of the cell (cell wall, membrane, organelles)",
+    "page": 42,
+    "removed": false
+   },
+   {
+    "sec": "3.3",
+    "label": "3.3",
+    "name": "Structural advantages of plant and animal cells",
+    "page": 53,
+    "removed": true
+   },
+   {
+    "sec": "3.4",
+    "label": "3.4",
+    "name": "Cell specialization",
+    "page": 54,
+    "removed": false
+   },
+   {
+    "sec": "3.4R",
+    "label": "3.4",
+    "name": "Division of labour within and across cells",
+    "page": 56,
+    "removed": true
+   },
+   {
+    "sec": "3.5",
+    "label": "3.5",
+    "name": "Stem cells",
+    "page": 57,
+    "removed": false
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "Cell cycle (interphase and division)",
+    "page": 63,
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Mitosis",
+    "page": 65,
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "label": "4.3",
+    "name": "Meiosis",
+    "page": 69,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Comparison between meiosis and mitosis",
+    "page": 73,
+    "removed": true
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Levels of organization",
+    "page": 79,
+    "removed": false
+   },
+   {
+    "sec": "5.1R",
+    "label": "5.1",
+    "name": "Emergent properties",
+    "page": 81,
+    "removed": true
+   },
+   {
+    "sec": "5.2",
+    "label": "5.2",
+    "name": "Organs and organ systems in plants",
+    "page": 82,
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "label": "5.3",
+    "name": "Organs and organ systems in humans",
+    "page": 85,
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "label": "5.4",
+    "name": "Homeostasis",
+    "page": 87,
+    "removed": false
+   },
+   {
+    "sec": "5.4R",
+    "label": "5.4",
+    "name": "Role of organ systems in homeostasis",
+    "page": 89,
+    "removed": true
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "Biomolecules and their importance",
+    "page": 93,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Carbohydrates",
+    "page": 95,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "Proteins",
+    "page": 98,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Lipids",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Nucleic acids (DNA and RNA)",
+    "page": 101,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "label": "6.6",
+    "name": "The working of DNA and RNA",
+    "page": 104,
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "Metabolism",
+    "page": 109,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "label": "7.2",
+    "name": "Enzymes and their characteristics",
+    "page": 110,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Mechanism of enzyme action",
+    "page": 112,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Factors affecting enzyme activity",
+    "page": 113,
+    "removed": false
+   },
+   {
+    "sec": "7.5",
+    "label": "7.5",
+    "name": "Enzyme inhibition",
+    "page": 115,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "ATP: the cell's energy currency",
+    "page": 120,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
+    "name": "Photosynthesis",
+    "page": 121,
+    "removed": false
+   },
+   {
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Cellular respiration",
+    "page": 124,
+    "removed": false
+   },
+   {
+    "sec": "8.3R",
+    "label": "8.3",
+    "name": "Use of respiratory energy in the body",
+    "page": 128,
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "label": "9.1",
+    "name": "Nutrition in plants",
+    "page": 134,
+    "removed": false
+   },
+   {
+    "sec": "9.1R",
+    "label": "9.1",
+    "name": "Roles of nitrogen and magnesium",
+    "page": 135,
+    "removed": true
+   },
+   {
+    "sec": "9.2",
+    "label": "9.2",
+    "name": "Transport in plants",
+    "page": 136,
+    "removed": false
+   },
+   {
+    "sec": "9.3",
+    "label": "9.3",
+    "name": "Transpiration",
+    "page": 138,
+    "removed": false
+   },
+   {
+    "sec": "9.4",
+    "label": "9.4",
+    "name": "Transport of water and salts",
+    "page": 140,
+    "removed": false
+   },
+   {
+    "sec": "9.5",
+    "label": "9.5",
+    "name": "Translocation of food",
+    "page": 141,
+    "removed": false
+   },
+   {
+    "sec": "9.6",
+    "label": "9.6",
+    "name": "Gaseous exchange in plants",
+    "page": 142,
+    "removed": false
+   },
+   {
+    "sec": "9.7",
+    "label": "9.7",
+    "name": "Excretion in plants",
+    "page": 144,
+    "removed": false
+   },
+   {
+    "sec": "9.8",
+    "label": "9.8",
+    "name": "Osmotic adjustments in plants",
+    "page": 146,
+    "removed": false
+   }
+  ],
+  "10": [
+   {
+    "sec": "10.1",
+    "label": "10.1",
+    "name": "Types of asexual reproduction",
+    "page": 151,
+    "removed": false
+   },
+   {
+    "sec": "10.2",
+    "label": "10.2",
+    "name": "Artificial propagation",
+    "page": 156,
+    "removed": false
+   },
+   {
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Sexual reproduction in plants",
+    "page": 158,
+    "removed": false
+   }
+  ]
+ }
+}

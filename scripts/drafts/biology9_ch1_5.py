@@ -1,0 +1,217 @@
+# Class 9 Biology (Punjab, PCTB new curriculum; 2025-26 English medium edition; 2027 exam) - draft questions, chapters 1-5.
+# Written in original wording from the textbook. Page = printed page number.
+# ALP 2026-27 removals avoided: 1.2, 1.3, 1.5, 1.8 (malaria); advantages and history of classification (2.2 part, 2.4);
+# 3.3, division of labour (p56-57); 4.4; emergent properties (p81-82), role of organ systems in homeostasis (p89).
+# Long part (a) = 5 marks, part (b) = 4 marks.
+
+def M(ch, sec, page, diff, q, o, a, why): return dict(ch=ch, sec=sec, page=page, diff=diff, q=q, o=o, a=a, why=why)
+def S(ch, sec, page, diff, q, ans): return dict(ch=ch, sec=sec, page=page, diff=diff, q=q, ans=ans)
+def L(ch, sec, page, diff, q, ans, kind=None):
+    d = dict(ch=ch, sec=sec, page=page, diff=diff, q=q, ans=ans)
+    if kind: d["kind"] = kind
+    return d
+
+MCQ = [
+ # ---- Chapter 1: The Science of Biology
+ M(1, "1.1", 6, "easy", "The word 'biology' comes from two words of which language?", ["Latin", "Greek", "Arabic", "English"], 1, "Bios (life) + logos (study) are Greek words."),
+ M(1, "1.1", 6, "easy", "The study of microorganisms such as bacteria and microscopic fungi is called:", ["zoology", "botany", "microbiology", "histology"], 2, "One of the three major fields of biology."),
+ M(1, "1.1", 7, "easy", "The microscopic study of tissues is called:", ["cytology", "histology", "anatomy", "morphology"], 1, "Histology."),
+ M(1, "1.1", 7, "easy", "The branch of biology that deals with the functioning of body parts is:", ["anatomy", "physiology", "morphology", "taxonomy"], 1, "Physiology."),
+ M(1, "1.1", 7, "medium", "The study of the transfer of characteristics from parents to offspring is:", ["embryology", "genetics", "palaeontology", "ecology"], 1, "Genetics."),
+ M(1, "1.1", 7, "easy", "The study of fossils is called:", ["palaeontology", "embryology", "histology", "cytology"], 0, "Palaeontology."),
+ M(1, "1.4", 12, "medium", "According to the Holy Quran (Al-Anbiya: 30), every living thing was made from:", ["clay", "water", "fire", "air"], 1, "\"We made every living thing from water.\""),
+ M(1, "1.4", 12, "medium", "The average water content of different organisms ranges between:", ["10% and 20%", "30% and 50%", "60% and 90%", "95% and 100%"], 2, "Book value: 60% to 90%."),
+ M(1, "1.6", 14, "easy", "The steps scientists follow in biological research are together called the:", ["biological method", "theory", "law", "hypothesis"], 0, "Scientific method applied to biology."),
+ M(1, "1.6", 15, "easy", "Observations that are measured and expressed in numbers are:", ["qualitative", "quantitative", "deductive", "hypothetical"], 1, "Quantitative observations."),
+ M(1, "1.6", 15, "medium", "Quantitative observations are more accurate than qualitative ones because they:", ["depend on personal opinion", "can be recorded in numbers and are invariable", "use only the sense of sight", "need no instruments"], 1, "They are invariable and measurable."),
+ M(1, "1.6", 16, "medium", "An 'if-then' statement drawn from a hypothesis is called a:", ["theory", "deduction", "law", "result"], 1, "Deductions are logical consequences of a hypothesis."),
+ M(1, "1.6", 16, "medium", "In an experiment, the group that is given all normal conditions is the:", ["experimental group", "control group", "test group", "variable group"], 1, "The control group is used for comparison."),
+ M(1, "1.7", 17, "easy", "A hypothesis that is supported by extensive evidence and repeated experiments becomes a:", ["deduction", "theory", "problem", "observation"], 1, "Theory."),
+ M(1, "1.7", 17, "medium", "Which of these is an example of a biological law?", ["Theory of evolution", "Mendel's laws of inheritance", "Cell theory", "Germ theory"], 1, "Hardy-Weinberg law and Mendel's laws are given as laws."),
+
+ # ---- Chapter 2: Biodiversity
+ M(2, "2.1", 26, "easy", "The variety of living organisms in an area is called:", ["taxonomy", "biodiversity", "classification", "ecology"], 1, "Biodiversity."),
+ M(2, "2.1", 26, "easy", "International Biodiversity Day is celebrated on:", ["22 May", "5 June", "22 April", "16 October"], 0, "The United Nations designated 22 May."),
+ M(2, "2.1", 26, "medium", "Biologists have discovered and classified almost ______ kinds of organisms.", ["two thousand", "two million", "two billion", "two hundred"], 1, "About two million."),
+ M(2, "2.3", 28, "easy", "The lowest level of classification is:", ["genus", "species", "family", "order"], 1, "Species."),
+ M(2, "2.3", 28, "easy", "In plants and fungi, the rank 'division' is used instead of:", ["class", "phylum", "order", "kingdom"], 1, "Division = phylum."),
+ M(2, "2.3", 28, "medium", "A group of similar organisms that can interbreed and produce fertile offspring is a:", ["genus", "family", "species", "population"], 2, "Definition of species."),
+ M(2, "2.5", 31, "easy", "The three domains of life are Archaea, Bacteria and:", ["Protista", "Eukarya", "Fungi", "Monera"], 1, "Three-domain system."),
+ M(2, "2.5", 32, "medium", "Archaebacteria that live in extremely salty environments are called:", ["methanogens", "halophiles", "thermophiles", "acidophiles"], 1, "Halo = salt."),
+ M(2, "2.5", 32, "medium", "The cell wall of bacteria is made of:", ["cellulose", "chitin", "peptidoglycan", "polypeptides only"], 2, "Peptidoglycan."),
+ M(2, "2.6", 33, "medium", "Plasmodium, which causes malaria, belongs to kingdom:", ["Fungi", "Protista", "Plantae", "Monera"], 1, "It is a parasitic protist."),
+ M(2, "2.6", 33, "easy", "Plant-like protists are called:", ["protozoa", "algae", "fungi", "moulds"], 1, "Algae have chlorophyll."),
+ M(2, "2.6", 34, "medium", "The cell wall of fungi is made of:", ["cellulose", "chitin", "peptidoglycan", "lignin"], 1, "Chitin."),
+ M(2, "2.6", 34, "easy", "Mosses, ferns, conifers and flowering plants belong to kingdom:", ["Protista", "Fungi", "Plantae", "Animalia"], 2, "Kingdom Plantae."),
+ M(2, "2.7", 35, "medium", "Prions are made of:", ["RNA only", "protein only", "DNA and protein", "lipids"], 1, "Viroids are RNA only."),
+ M(2, "2.7", 35, "medium", "Viruses are not placed in any domain because they:", ["are too large", "are acellular and lack the characteristics of the three domains", "are always harmless", "have cell walls"], 1, "They are acellular."),
+ M(2, "2.8", 36, "easy", "The system of giving each organism a two-part scientific name is called:", ["taxonomy", "binomial nomenclature", "classification", "systematics"], 1, "Introduced by Linnaeus."),
+ M(2, "2.8", 36, "easy", "The scientific name of humans is:", ["Homo sapiens", "Pisum sativum", "Rana tigrina", "Allium cepa"], 0, "Genus Homo, species sapiens."),
+ M(2, "2.8", 36, "medium", "In a scientific name, the first letter of the ______ name is written as a capital.", ["species", "genus", "family", "kingdom"], 1, "Genus capitalised, species small."),
+
+ # ---- Chapter 3: The Cell
+ M(3, "3.1", 42, "easy", "Cells were first described in cork by:", ["Robert Brown", "Robert Hooke", "Schleiden", "Virchow"], 1, "Robert Hooke."),
+ M(3, "3.2", 42, "medium", "The nucleus was discovered in plant cells by the Scottish scientist:", ["Robert Hooke", "Robert Brown", "Schleiden", "Flemming"], 1, "Robert Brown named the nucleus."),
+ M(3, "3.2", 43, "easy", "The cell wall of plants is mainly made of:", ["chitin", "cellulose", "peptidoglycan", "protein"], 1, "Cellulose."),
+ M(3, "3.2", 44, "medium", "The cell membrane is mainly made of:", ["cellulose and chitin", "lipids and proteins", "DNA and RNA", "starch"], 1, "Lipid bilayer with proteins (and some carbohydrates)."),
+ M(3, "3.2", 44, "medium", "The cell membrane is described as:", ["fully permeable", "impermeable", "selectively (partially) permeable", "rigid"], 2, "It allows some substances only."),
+ M(3, "3.2", 45, "easy", "The nucleolus is the site where ______ are made.", ["lysosomes", "ribosomes", "mitochondria", "chloroplasts"], 1, "Ribosomal subunits form in the nucleolus."),
+ M(3, "3.2", 47, "easy", "Protein synthesis takes place on:", ["ribosomes", "lysosomes", "vacuoles", "centrioles"], 0, "Ribosomes."),
+ M(3, "3.2", 48, "medium", "The organelle that modifies, packages and sends out proteins is the:", ["mitochondrion", "Golgi apparatus", "nucleus", "vacuole"], 1, "Golgi apparatus."),
+ M(3, "3.2", 49, "easy", "The powerhouse of the cell where cellular respiration produces energy is the:", ["chloroplast", "mitochondrion", "ribosome", "Golgi body"], 1, "Mitochondria."),
+ M(3, "3.2", 49, "medium", "Lysosomes contain:", ["chlorophyll", "digestive enzymes", "DNA only", "starch"], 1, "They break down wastes and worn-out parts."),
+ M(3, "3.2", 50, "easy", "Plastids that contain chlorophyll are:", ["chromoplasts", "leucoplasts", "chloroplasts", "amyloplasts"], 2, "Chloroplasts carry out photosynthesis."),
+ M(3, "3.2", 51, "medium", "Centrioles are found in:", ["plant cells only", "animal cells", "bacteria", "viruses"], 1, "They help form spindle fibres in animal cells."),
+ M(3, "3.2", 52, "medium", "Prokaryotic cells do not have a:", ["cell membrane", "ribosome", "membrane-bound nucleus", "cytoplasm"], 2, "Their DNA lies in the nucleoid."),
+ M(3, "3.4", 54, "easy", "The process by which newly formed cells become specialized is called:", ["division", "differentiation", "mutation", "replication"], 1, "Specialization or differentiation."),
+ M(3, "3.4", 54, "medium", "Red blood cells lack a nucleus so that they can:", ["divide faster", "carry more haemoglobin and oxygen", "make proteins", "move by cilia"], 1, "More space for haemoglobin."),
+ M(3, "3.5", 57, "medium", "Unspecialized cells that can divide and form different types of cells are called:", ["stem cells", "red blood cells", "guard cells", "nerve cells"], 0, "Stem cells."),
+
+ # ---- Chapter 4: Cell Cycle
+ M(4, "4.1", 63, "easy", "The regular series of events of growth, preparation and division in a cell is called the:", ["cell theory", "cell cycle", "life cycle", "metabolism"], 1, "Cell cycle."),
+ M(4, "4.1", 64, "easy", "DNA is replicated during the:", ["G1 phase", "S phase", "G2 phase", "M phase"], 1, "S = synthesis."),
+ M(4, "4.1", 64, "medium", "The phase in which the cell grows and makes enzymes needed for DNA replication is:", ["G1", "S", "G2", "G0"], 0, "First gap (growth) phase."),
+ M(4, "4.1", 65, "medium", "Cells that stop dividing enter a resting phase called:", ["G1", "G2", "G0", "S"], 2, "e.g. nerve cells."),
+ M(4, "4.2", 65, "easy", "Mitosis produces daughter cells that are:", ["haploid and different", "identical to the parent cell", "always four in number", "gametes"], 1, "Same number of chromosomes."),
+ M(4, "4.2", 66, "medium", "Chromosomes line up at the equator of the cell during:", ["prophase", "metaphase", "anaphase", "telophase"], 1, "Metaphase plate."),
+ M(4, "4.2", 66, "medium", "Sister chromatids separate and move to opposite poles during:", ["prophase", "metaphase", "anaphase", "telophase"], 2, "Anaphase."),
+ M(4, "4.2", 67, "medium", "In animal cells, cytokinesis takes place by the formation of a:", ["cell plate", "cleavage furrow", "phragmoplast", "cell wall"], 1, "The membrane pinches in."),
+ M(4, "4.2", 67, "medium", "In plant cells, cytokinesis takes place by the formation of a:", ["cleavage furrow", "cell plate (phragmoplast)", "spindle", "centriole"], 1, "Vesicles from Golgi form the cell plate."),
+ M(4, "4.2", 65, "medium", "Mitosis was first observed by:", ["Walther Flemming", "Robert Hooke", "Mendel", "Virchow"], 0, "Flemming described it."),
+ M(4, "4.2", 69, "medium", "The spreading of cancer cells to other parts of the body is called:", ["metastasis", "mitosis", "meiosis", "apoptosis"], 0, "Malignant tumours spread."),
+ M(4, "4.3", 69, "easy", "Meiosis produces cells with:", ["double the chromosome number", "the same chromosome number", "half the chromosome number", "no chromosomes"], 2, "Haploid cells."),
+ M(4, "4.3", 69, "medium", "Crossing over takes place during:", ["prophase I", "metaphase I", "anaphase II", "telophase II"], 0, "Between homologous chromosomes."),
+ M(4, "4.3", 69, "medium", "The points where crossing over takes place between homologous chromatids are called:", ["centromeres", "chiasmata", "spindles", "kinetochores"], 1, "Chiasmata."),
+ M(4, "4.3", 73, "medium", "The failure of homologous chromosomes to separate properly during meiosis is called:", ["disjunction", "non-disjunction", "crossing over", "synapsis"], 1, "It gives abnormal chromosome numbers."),
+
+ # ---- Chapter 5: Tissues, Organs and Organ Systems
+ M(5, "5.1", 79, "easy", "A group of similar cells performing the same function is a:", ["organ", "tissue", "organ system", "organism"], 1, "Tissue."),
+ M(5, "5.1", 80, "easy", "The simplest and smallest level of organization is the:", ["cell", "atom", "molecule", "organelle"], 1, "Levels begin with the atom and end with the organism."),
+ M(5, "5.1", 80, "medium", "The smallest level that shows the characteristics of life and can reproduce is the:", ["molecule", "organelle", "cell", "tissue"], 2, "The cell."),
+ M(5, "5.2", 82, "easy", "The vegetative organs of a flowering plant are:", ["flower, fruit, seed", "root, stem, leaves", "petals and sepals", "anther and ovary"], 1, "They do not take part in sexual reproduction."),
+ M(5, "5.2", 83, "medium", "Water and minerals are carried in the plant by:", ["phloem", "xylem", "epidermis", "mesophyll"], 1, "Xylem."),
+ M(5, "5.2", 83, "medium", "Food is carried in the plant by:", ["xylem", "phloem", "cortex", "stomata"], 1, "Phloem."),
+ M(5, "5.2", 83, "medium", "The tissue in a leaf where most photosynthesis takes place is the:", ["epidermis", "mesophyll", "xylem", "cuticle"], 1, "Mesophyll cells have many chloroplasts."),
+ M(5, "5.3", 85, "easy", "The organ that pumps blood throughout the body is the:", ["lung", "heart", "liver", "kidney"], 1, "Heart."),
+ M(5, "5.3", 86, "medium", "The tissue that lines body surfaces and cavities and forms glands is:", ["muscle tissue", "epithelial tissue", "connective tissue", "nervous tissue"], 1, "Epithelial tissue."),
+ M(5, "5.3", 86, "medium", "Which tissue lies beneath the epithelium and provides structural support?", ["Nervous tissue", "Connective tissue", "Muscle tissue", "Xylem"], 1, "Connective tissue."),
+ M(5, "5.4", 87, "easy", "The maintenance of a stable internal environment is called:", ["metabolism", "homeostasis", "respiration", "excretion"], 1, "Homeostasis."),
+ M(5, "5.4", 88, "medium", "Which of these is an example of homeostasis?", ["Growing taller", "Regulating body temperature", "Digesting food", "Reproduction"], 1, "Also blood pressure, blood sugar and pH."),
+]
+
+SHORT = [
+ # ---- Chapter 1
+ S(1, "1.1", 6, "easy", "Define biology.", "Biology is the science of life (Greek bios = life, logos = study). It studies the structures, functions and interactions of living organisms."),
+ S(1, "1.1", 6, "easy", "Differentiate between zoology and botany.", "Zoology is the study of animals: their structure, function, behaviour and diversity. Botany is the study of plants: their structure, growth, reproduction and interactions with the environment."),
+ S(1, "1.1", 6, "easy", "Name the three major fields of biology.", "Zoology, botany and microbiology."),
+ S(1, "1.1", 6, "easy", "Define anatomy and morphology.", "Morphology studies the form and outward appearance (shape, colour, pattern) of organisms. Anatomy studies their internal physical structure."),
+ S(1, "1.1", 7, "easy", "Define histology and cytology.", "Histology is the microscopic study of tissues. Cytology is the study of cells, their organelles and cell division."),
+ S(1, "1.1", 7, "medium", "What is studied in molecular biology?", "Biological molecules such as carbohydrates, proteins, lipids and nucleic acids, and basic life processes; molecular biologists also create genetically modified organisms."),
+ S(1, "1.1", 7, "easy", "What is embryology?", "The study of the development of an organism from a fertilized egg, including tissue and organ formation and birth defects."),
+ S(1, "1.4", 12, "medium", "What does the Holy Quran say about the origin of living things?", "Surah Al-Anbiya (30) says every living thing was made from water; Surah Al-Rehman (14) says man was created from clay like the potter. This hints at a common origin of life in water."),
+ S(1, "1.6", 14, "easy", "Define scientific method.", "The specific steps scientists follow to do scientific work: recognizing a problem, observations, hypothesis, deductions, experiments, results and conclusion. In biology it is called the biological method."),
+ S(1, "1.6", 14, "easy", "What is a biological problem?", "A question about living things that a biologist wants to answer, e.g. 'What factors are responsible for the increased growth of these plants?' It is the starting point of scientific inquiry."),
+ S(1, "1.6", 15, "medium", "Differentiate between qualitative and quantitative observations.", "Qualitative observations cannot be measured in numbers, e.g. colour or texture. Quantitative observations are measured and recorded in numbers, e.g. the number of birds on a tree; they are more accurate."),
+ S(1, "1.6", 15, "easy", "Define hypothesis.", "A tentative, testable statement or explanation made on the basis of observations to answer the biological problem."),
+ S(1, "1.6", 16, "easy", "What is a deduction? Give an example.", "A logical 'if-then' consequence of a hypothesis. E.g. if iron deficiency causes yellow leaves, then adding iron to the soil will improve leaf colour and growth."),
+ S(1, "1.6", 16, "medium", "Why are control and experimental groups used in an experiment?", "The experimental group is changed in one factor only (e.g. no CO₂), while the control group gets normal conditions. Comparing them shows whether that factor causes the result."),
+ S(1, "1.6", 17, "medium", "How are data organized in the scientific method?", "Results of experiments are recorded and organized in tables, graphs and charts, and analysed using mathematics and statistics to reach conclusions."),
+ S(1, "1.7", 17, "easy", "Differentiate between a theory and a law.", "A theory is a hypothesis supported by extensive evidence and repeated experiments (e.g. theory of evolution). A law is a theory proved again and again; it is a uniform fact of nature (e.g. Mendel's laws)."),
+
+ # ---- Chapter 2
+ S(2, "2.1", 26, "easy", "Define biodiversity.", "The variety of living organisms (species) present in different ecosystems of an area or of the Earth."),
+ S(2, "2.1", 26, "medium", "Write two benefits of biodiversity.", "1) It maintains ecosystem stability and biogeochemical cycles (carbon, nitrogen). 2) It provides natural resources: food, medicine, building materials and fuel (also climate regulation, economic benefits)."),
+ S(2, "2.2", 26, "easy", "What is classification? Write its aim.", "Grouping organisms into groups and subgroups on the basis of similarities and differences. Aim: to identify organisms easily and understand their relationships."),
+ S(2, "2.2", 27, "medium", "On what basis do biologists classify organisms today?", "On the basis of similar physical characteristics and, in recent times, genetic similarities and differences."),
+ S(2, "2.3", 27, "easy", "Name the taxonomic ranks in order.", "Domain, kingdom, phylum (division), class, order, family, genus, species."),
+ S(2, "2.3", 28, "easy", "Define species.", "A group of similar organisms that can interbreed and produce fertile offspring; it is the lowest level of classification."),
+ S(2, "2.5", 31, "medium", "Write two characteristics of domain Archaea.", "They are prokaryotes; their cell wall lacks peptidoglycan and is made of polypeptides; their ribosomal RNA resembles that of eukaryotes; their membrane has unique lipids allowing life in extreme conditions."),
+ S(2, "2.5", 32, "medium", "Name four types of archaebacteria.", "Methanogens (produce methane), halophiles (salty places), thermophiles (hot springs) and acidophiles (acidic places)."),
+ S(2, "2.6", 33, "medium", "Differentiate between algae and protozoa.", "Algae are plant-like protists with cellulose cell walls and chlorophyll; they are autotrophs (Euglena, diatoms). Protozoa are animal-like protists without cell walls; they are heterotrophs and ingest food."),
+ S(2, "2.6", 33, "easy", "Name two diseases caused by protists.", "Malaria (Plasmodium) and amoebic dysentery (Entamoeba)."),
+ S(2, "2.6", 34, "medium", "Write two characteristics of kingdom Fungi.", "Eukaryotic, mostly multicellular heterotrophs with cell walls of chitin; they absorb food (decomposers or parasites), e.g. mushrooms, yeast, moulds."),
+ S(2, "2.6", 34, "easy", "Write two characteristics of kingdom Animalia.", "Eukaryotic, multicellular heterotrophs without cell walls; they develop from embryos and ingest and digest food inside their bodies."),
+ S(2, "2.7", 35, "medium", "Why are viruses not included in the classification system?", "Viruses are acellular (not made of cells) and lack the characteristics of the three domains of life; they can reproduce only inside living cells."),
+ S(2, "2.7", 35, "medium", "Differentiate between prions and viroids.", "Prions are infectious particles made of protein only. Viroids are infectious particles made of RNA only and cause diseases in some plants."),
+ S(2, "2.8", 36, "easy", "What is binomial nomenclature?", "The system of naming each organism with two words: the first is the genus name (capitalised) and the second is the species name, e.g. Homo sapiens."),
+ S(2, "2.8", 36, "medium", "Write two rules of binomial nomenclature.", "1) The name has two parts: genus and species. 2) Genus begins with a capital letter, species with a small letter; the name is printed in italics or underlined when handwritten."),
+ S(2, "2.8", 36, "easy", "Write the scientific names of human and pea.", "Human: Homo sapiens. Pea: Pisum sativum."),
+
+ # ---- Chapter 3
+ S(3, "3.1", 42, "easy", "Why is the cell called the basic unit of life?", "All living things, from bacteria to whales, are made of cells, and cells carry out all the essential functions of life; they are the building blocks of organisms, like bricks of a house."),
+ S(3, "3.2", 43, "easy", "Write two functions of the cell wall.", "It gives shape and support to the cell and protects it; it prevents the cell from bursting when it takes in water."),
+ S(3, "3.2", 44, "medium", "Why is the cell membrane called selectively permeable?", "It allows only certain substances to pass in and out of the cell while stopping others, so it controls the cell's internal environment."),
+ S(3, "3.2", 45, "easy", "Write two functions of the nucleus.", "It contains DNA (chromosomes) and controls all activities of the cell; it directs protein synthesis and cell division."),
+ S(3, "3.2", 45, "medium", "What is the nucleolus? Write its function.", "A dense round body inside the nucleus; it makes ribosomal RNA and assembles ribosome subunits."),
+ S(3, "3.2", 46, "easy", "What are chromosomes?", "Thread-like structures in the nucleus made of DNA and proteins; they carry genes from parents to offspring."),
+ S(3, "3.2", 47, "medium", "Differentiate between rough and smooth endoplasmic reticulum.", "Rough ER has ribosomes on its surface and helps in protein synthesis and transport. Smooth ER has no ribosomes and makes lipids and helps in detoxification."),
+ S(3, "3.2", 48, "easy", "Write the function of the Golgi apparatus.", "It modifies, sorts and packages proteins and lipids into vesicles and sends them to their destinations; it also helps form lysosomes."),
+ S(3, "3.2", 49, "easy", "Why are mitochondria called the powerhouse of the cell?", "Cellular respiration takes place in them and releases energy in the form of ATP."),
+ S(3, "3.2", 49, "medium", "What are lysosomes? Write their function.", "Membrane-bound sacs containing digestive enzymes; they break down food particles, worn-out organelles and wastes."),
+ S(3, "3.2", 50, "medium", "Name the three types of plastids.", "Chloroplasts (green, photosynthesis), chromoplasts (coloured, give colour to flowers and fruits) and leucoplasts (colourless, store food)."),
+ S(3, "3.2", 51, "easy", "Write the function of centrioles.", "They help in the formation of spindle fibres during cell division in animal cells."),
+ S(3, "3.2", 52, "medium", "Write two differences between prokaryotic and eukaryotic cells.", "Prokaryotic cells have no membrane-bound nucleus or organelles (DNA in nucleoid), e.g. bacteria. Eukaryotic cells have a true nucleus and membrane-bound organelles such as mitochondria, e.g. plant and animal cells."),
+ S(3, "3.4", 54, "easy", "What is cell specialization?", "The process by which newly formed similar cells develop different sizes, structures and functions to perform special jobs (differentiation)."),
+ S(3, "3.4", 55, "medium", "How are red blood cells specialized for their function?", "They are biconcave and lack a nucleus, giving more surface area and space for haemoglobin to carry oxygen; they are small and flexible to pass through capillaries."),
+ S(3, "3.5", 57, "easy", "What are stem cells?", "Unspecialized cells that can divide repeatedly and can develop into different specialized types of cells."),
+
+ # ---- Chapter 4
+ S(4, "4.1", 63, "easy", "Define cell cycle.", "The regular series of events in the life of a cell that includes growth, preparation and division (interphase and M phase)."),
+ S(4, "4.1", 64, "medium", "Name the phases of interphase and write what happens in the S phase.", "G1, S and G2. In the S phase, the DNA of each chromosome is replicated, so each chromosome comes to have two sister chromatids."),
+ S(4, "4.1", 64, "medium", "What happens in the G2 phase?", "The cell continues to grow and makes proteins needed for division, especially for spindle fibres."),
+ S(4, "4.1", 65, "medium", "What is the G0 phase?", "A resting phase in which cells stop dividing; some cells such as nerve cells stay in it permanently."),
+ S(4, "4.2", 65, "easy", "Differentiate between karyokinesis and cytokinesis.", "Karyokinesis is the division of the nucleus; cytokinesis is the division of the cytoplasm into two cells."),
+ S(4, "4.2", 66, "medium", "What is the metaphase plate?", "The imaginary plane at the equator of the cell where chromosomes line up during metaphase, attached to spindle fibres."),
+ S(4, "4.2", 66, "medium", "What changes take place during telophase?", "Chromatids reach the poles and uncoil; the nuclear envelope and nucleolus reappear, forming two nuclei; spindle disappears."),
+ S(4, "4.2", 67, "medium", "How does cytokinesis differ in plant and animal cells?", "In animal cells the membrane pinches in, forming a cleavage furrow. In plant cells vesicles from the Golgi form a cell plate (phragmoplast) in the middle, which becomes the new cell wall."),
+ S(4, "4.2", 68, "medium", "Write two points of significance of mitosis.", "It produces genetically identical cells for growth and development, replacement of worn-out cells and repair (regeneration); it is also used in asexual reproduction."),
+ S(4, "4.2", 69, "medium", "Differentiate between benign and malignant tumours.", "A benign tumour stays in one place and does not spread. A malignant tumour (cancer) invades nearby tissues and its cells spread to other parts of the body (metastasis)."),
+ S(4, "4.3", 69, "easy", "Define meiosis.", "A type of cell division in which a diploid cell divides twice to produce four haploid cells with half the number of chromosomes, used to form gametes or spores."),
+ S(4, "4.3", 69, "medium", "What is crossing over?", "Exchange of segments between non-sister chromatids of homologous chromosomes during prophase I of meiosis, at points called chiasmata."),
+ S(4, "4.3", 72, "medium", "Write two points of significance of meiosis.", "It keeps the chromosome number constant from generation to generation by forming haploid gametes; crossing over produces genetic variation among offspring."),
+ S(4, "4.3", 73, "medium", "What is non-disjunction?", "The failure of homologous chromosomes or sister chromatids to separate properly during meiosis, giving gametes with extra or missing chromosomes."),
+
+ # ---- Chapter 5
+ S(5, "5.1", 80, "easy", "Name the levels of organization in a multicellular organism.", "Atom → molecule → organelle → cell → tissue → organ → organ system → organism."),
+ S(5, "5.1", 79, "easy", "Define tissue and organ.", "A tissue is a group of similar cells performing a similar function. An organ is made of different tissues working together for a specific function, e.g. stomach, leaf."),
+ S(5, "5.1", 80, "medium", "Differentiate between the molecule and organelle levels.", "At the molecule level, atoms combine to form molecules such as water, proteins and nucleic acids. At the organelle level, molecules combine to form subcellular structures with special functions, e.g. mitochondria for respiration, ribosomes for protein synthesis."),
+ S(5, "5.2", 82, "easy", "Name the vegetative and reproductive organs of a plant.", "Vegetative: root, stem and leaves. Reproductive: flowers (which form fruits and seeds)."),
+ S(5, "5.2", 83, "medium", "Name the tissues of a leaf.", "Epidermis (upper and lower, with cuticle and stomata), mesophyll (palisade and spongy) and vascular tissue (xylem and phloem in veins)."),
+ S(5, "5.2", 83, "medium", "Write two functions of the root.", "It anchors the plant in the soil and absorbs water and minerals; some roots also store food."),
+ S(5, "5.2", 84, "medium", "Name the cells of phloem and write their function.", "Sieve tube cells conduct food (sucrose); companion cells provide energy and help sieve tubes function."),
+ S(5, "5.3", 86, "medium", "Name the tissues that form the stomach.", "Epithelial tissue (lines the inner wall and makes glands), connective tissue, muscle tissue (churns food) and nervous tissue."),
+ S(5, "5.3", 87, "easy", "Name four organ systems of the human body.", "Digestive, respiratory, blood circulatory and nervous systems (also skeletal, muscular, excretory, reproductive)."),
+ S(5, "5.4", 87, "easy", "Define homeostasis. Give two examples.", "The ability of an organism to maintain a stable internal environment despite external changes, e.g. regulation of body temperature and blood sugar (also blood pressure, pH)."),
+ S(5, "5.4", 88, "medium", "Why is homeostasis important for cells?", "Cells work properly only when temperature, pH and the levels of salts, glucose and oxygen around them are kept in the normal range."),
+]
+
+LONG_A = [
+ L(1, "1.1", 6, "medium", "Define biology. Describe its major fields and any five branches.", "Biology is the science of life (bios + logos). Major fields: zoology (animals), botany (plants), microbiology (microorganisms). Branches: morphology (form), anatomy (internal structure), physiology (functions of body parts), histology (tissues), cytology (cells), molecular biology (biomolecules), embryology (development from fertilized egg), genetics (inheritance), palaeontology (fossils)."),
+ L(1, "1.6", 14, "medium", "Describe the steps of the scientific (biological) method.", "1) Recognize a biological problem. 2) Make qualitative and quantitative observations. 3) Form hypotheses (tentative testable explanations). 4) Draw deductions ('if-then'). 5) Perform experiments with experimental and control groups. 6) Record and organize results/data in tables and graphs. 7) Draw conclusions; a hypothesis proved repeatedly becomes a theory and then a law/principle."),
+ L(1, "1.7", 17, "medium", "Explain hypothesis, theory and law with examples.", "Hypothesis: tentative testable explanation of observations (iron deficiency causes yellow leaves). Theory: hypothesis supported by extensive evidence and repeated experiments by many researchers (theory of evolution). Law/principle: theory proved again and again, a uniform fact of nature (Mendel's laws, Hardy-Weinberg law). Scientists keep testing theories and try to disprove them."),
+ L(2, "2.3", 27, "medium", "Describe the taxonomic ranks with the example of human.", "Domain (Eukarya) → Kingdom (Animalia) → Phylum (Chordata) → Class (Mammalia) → Order (Primates) → Family (Hominidae) → Genus (Homo) → Species (sapiens). Each rank is divided into related groups of the next rank; species is the lowest rank: organisms that interbreed and produce fertile offspring. Division is used for phylum in plants and fungi."),
+ L(2, "2.5", 31, "medium", "Describe the three domains of living organisms.", "Archaea: prokaryotes, cell wall of polypeptides (no peptidoglycan), rRNA like eukaryotes, unique membrane lipids, live in extreme places (methanogens, halophiles, thermophiles, acidophiles). Bacteria: prokaryotes with peptidoglycan cell wall, found everywhere, mostly heterotrophic, some photosynthetic (cyanobacteria). Eukarya: cells with true nucleus and membrane-bound organelles; kingdoms Protista, Fungi, Plantae and Animalia."),
+ L(2, "2.6", 33, "medium", "Describe the four kingdoms of domain Eukarya.", "Protista: unicellular, colonial or simple multicellular eukaryotes; algae (autotrophs, cellulose walls), protozoa (heterotrophs, no wall), fungus-like protists; Plasmodium causes malaria. Fungi: mostly multicellular heterotrophs with chitin walls, absorb food (mushrooms, yeast, moulds). Plantae: multicellular autotrophs with cellulose walls, multicellular sex organs, form embryos (mosses, ferns, conifers, flowering plants). Animalia: multicellular heterotrophs without walls, develop from embryos, ingest food (vertebrates, invertebrates)."),
+ L(2, "2.8", 36, "easy", "What is binomial nomenclature? Write its rules and significance.", "Naming each organism with two words, genus and species (Linnaeus), e.g. Homo sapiens, Pisum sativum, Rana tigrina. Rules: genus capitalised, species small; italics in print or underlined in writing; each species has only one scientific name. Significance: the name is the same all over the world, avoiding confusion of common names and helping scientific communication."),
+ L(3, "3.2", 45, "medium", "Describe the structure and functions of the nucleus.", "The nucleus is surrounded by a double nuclear envelope with nuclear pores that control exchange with cytoplasm. Inside is nucleoplasm containing chromatin (DNA + proteins) which forms chromosomes during division, and one or more nucleoli that make ribosomes. Functions: controls all cell activities, stores genetic information, directs protein synthesis and cell division."),
+ L(3, "3.2", 47, "medium", "Describe the structure and functions of the endoplasmic reticulum, Golgi apparatus and lysosomes.", "ER: network of membranes; rough ER has ribosomes and makes and transports proteins; smooth ER makes lipids and detoxifies. Golgi apparatus: stacks of flattened sacs; modifies, packages and secretes proteins and lipids in vesicles; forms lysosomes. Lysosomes: sacs of digestive enzymes that digest food particles, worn-out organelles and wastes."),
+ L(3, "3.2", 52, "medium", "Compare prokaryotic and eukaryotic cells.", "Prokaryotic: no true nucleus (DNA in nucleoid), no membrane-bound organelles, small ribosomes, cell wall of peptidoglycan in bacteria, e.g. bacteria. Eukaryotic: true nucleus with nuclear envelope, membrane-bound organelles (mitochondria, ER, Golgi, chloroplasts in plants), larger ribosomes, e.g. protists, fungi, plants, animals."),
+ L(4, "4.2", 65, "medium", "Describe the phases of mitosis.", "Prophase: chromatin condenses into chromosomes with two chromatids; nuclear envelope and nucleolus disappear; spindle forms. Metaphase: chromosomes line up at the equator (metaphase plate) attached to spindle fibres. Anaphase: sister chromatids separate and move to opposite poles. Telophase: chromosomes uncoil, nuclear envelopes and nucleoli reform. Then cytokinesis divides the cytoplasm (cleavage furrow in animals, cell plate in plants)."),
+ L(4, "4.3", 69, "hard", "Describe meiosis I and write the significance of meiosis.", "Prophase I: homologous chromosomes pair (synapsis, forming tetrads) and crossing over occurs at chiasmata. Metaphase I: pairs line up at the equator. Anaphase I: homologous chromosomes separate to opposite poles. Telophase I: two haploid cells form; meiosis II then separates chromatids like mitosis, giving four haploid cells. Significance: keeps chromosome number constant across generations; crossing over gives genetic variation."),
+ L(5, "5.1", 79, "medium", "Describe the levels of organization in living things.", "Levels increase in complexity: atom (C, H, O) → molecule (water, protein, nucleic acid) → organelle (mitochondria for respiration, ribosomes for protein synthesis) → cell (smallest unit that shows life and reproduces) → tissue (similar cells, e.g. muscle tissue) → organ (different tissues, e.g. stomach, leaf) → organ system (e.g. digestive system) → organism. Unicellular organisms are a single cell; multicellular organisms have all these levels."),
+ L(5, "5.2", 82, "medium", "Describe the organs and organ systems of a flowering plant, with the tissues of a leaf.", "Shoot system (stem, leaves, flowers) and root system. Roots anchor and absorb water and minerals; stem supports and transports; leaves make food. Flowers, fruits and seeds are reproductive organs. Leaf tissues: epidermis with cuticle and stomata (guard cells), mesophyll (palisade and spongy) for photosynthesis, veins with xylem (water) and phloem (food)."),
+]
+
+LONG_B = [
+ L(1, "1.6", 15, "medium", "Explain observations and their types with examples.", "Observations are information gathered with the five senses and by reading previous research. Qualitative: cannot be measured in numbers (colour, texture). Quantitative: measured and expressed in numbers (number of birds in a tree, height of plants); they are more accurate because they are invariable and can be recorded."),
+ L(1, "1.6", 16, "medium", "Explain hypothesis and deduction with the example of iron deficiency in plants.", "Observation: leaves are discoloured and growth is stunted. Hypothesis: these are caused by a deficiency of iron in the soil. Deduction: if iron deficiency causes the symptoms, then adding iron to the soil will improve leaf colour and growth. Experiments then test the deduction using experimental and control groups."),
+ L(2, "2.1", 26, "easy", "Define biodiversity. Explain its importance.", "Biodiversity is the variety of organisms in different ecosystems. Importance: maintains ecosystem stability and biogeochemical cycles; plants and algae absorb CO₂ and regulate climate; provides food, medicine, building materials and fuel; supports industries like agriculture and tourism. 22 May is International Biodiversity Day."),
+ L(2, "2.7", 35, "medium", "Explain the status of viruses in classification.", "Viruses are acellular particles of nucleic acid and protein coat; they reproduce only inside living host cells and lack the characteristics of Archaea, Bacteria and Eukarya, so they are not placed in any domain. Prions (protein only) and viroids (RNA only) are also acellular and not classified. Example: coronavirus caused COVID-19 (2019)."),
+ L(3, "3.2", 43, "medium", "Describe the structure and functions of the cell membrane and cell wall.", "Cell wall: non-living outer layer in plants (cellulose), fungi (chitin) and bacteria (peptidoglycan); gives shape, support and protection. Cell membrane: thin, flexible layer of lipids and proteins (with some carbohydrates) around all cells; it is selectively permeable and controls the movement of substances in and out of the cell."),
+ L(3, "3.2", 49, "medium", "Describe mitochondria and chloroplasts.", "Mitochondria: double membrane, inner membrane folded into cristae, have own DNA and ribosomes; site of cellular respiration producing ATP (powerhouse). Chloroplasts: double membrane plastids in plant and algal cells with stacks of thylakoids (grana) containing chlorophyll in a fluid stroma; site of photosynthesis; also have own DNA."),
+ L(3, "3.4", 54, "medium", "What is cell specialization? Describe any two specialized cells.", "Newly formed cells develop special structures and functions (differentiation). Mesophyll cells: many chloroplasts for photosynthesis. Root hair cells: long extension for absorbing water and minerals. Red blood cells: no nucleus, biconcave, full of haemoglobin to carry oxygen. Nerve cells: long fibres to carry impulses."),
+ L(4, "4.1", 63, "medium", "Describe the phases of the cell cycle.", "Interphase: G1 (growth, proteins, organelles and enzymes for DNA replication), S (DNA replication; each chromosome gets two sister chromatids), G2 (more growth and proteins for spindle). M phase: mitosis (karyokinesis) followed by cytokinesis. Cells that stop dividing enter G0."),
+ L(4, "4.2", 68, "medium", "Write the significance of mitosis.", "Produces identical cells, keeping chromosome number constant. Growth and development of multicellular organisms. Replacement of old and damaged cells (skin, blood) and repair/regeneration. Asexual reproduction in many organisms. Uncontrolled mitosis causes tumours; malignant ones spread (metastasis)."),
+ L(5, "5.3", 85, "medium", "Describe the tissues that form the stomach.", "Epithelial tissue lines the inner wall and forms glands that secrete digestive juices; connective tissue lies beneath and gives support and carries blood vessels; smooth muscle tissue contracts to churn and mix food; nervous tissue coordinates the stomach's movements and secretions. Together they make the stomach an organ."),
+ L(5, "5.4", 87, "medium", "Define homeostasis. Explain its importance with examples.", "Homeostasis is maintaining a stable internal environment despite external changes, e.g. body temperature, blood pressure, blood sugar and pH. Cells work properly only in normal ranges of temperature, pH, salts, glucose and oxygen. During hard work muscles produce heat; the temperature-regulating centre in the brain causes sweating to cool the body."),
+]
