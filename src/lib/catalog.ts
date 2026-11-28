@@ -8,30 +8,39 @@ import topicsB9 from "@/data/topics-punjab-9-biology.json";
 import oldB9 from "@/data/oldpapers-punjab-9-biology.json";
 import topicsM9 from "@/data/topics-punjab-9-mathematics.json";
 import oldM9 from "@/data/oldpapers-punjab-9-mathematics.json";
+import urP9 from "@/data/urdu/punjab-9-physics.json";
+import urC9 from "@/data/urdu/punjab-9-chemistry.json";
+import urB9 from "@/data/urdu/punjab-9-biology.json";
+import urM9 from "@/data/urdu/punjab-9-mathematics.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
 interface Sources {
   topics: Record<string, Topic[]>;
   oldPapers: OldPaper[];
+  urdu: Record<string, string>; // English question/option text -> Urdu
 }
 
 const SOURCES: Record<string, Sources> = {
   "punjab-9-physics": {
     topics: (topicsP9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldP9 as { papers: OldPaper[] }).papers,
+    urdu: urP9 as Record<string, string>,
   },
   "punjab-9-chemistry": {
     topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldC9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: urC9 as Record<string, string>,
   },
   "punjab-9-biology": {
     topics: (topicsB9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldB9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: urB9 as Record<string, string>,
   },
   "punjab-9-mathematics": {
     topics: (topicsM9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldM9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: urM9 as Record<string, string>,
   },
 };
 
@@ -40,6 +49,7 @@ export interface Catalog {
   bank: QuestionBank;
   topics: Record<number, Topic[]>;
   oldPapers: OldPaper[];
+  urdu: Record<string, string>;
   items: QItem[]; // bank questions + every board question
   byId: Map<string, QItem>;
 }
@@ -81,7 +91,7 @@ export function getCatalog(key: string): Catalog | null {
       });
   const topics: Record<number, Topic[]> = {};
   for (const [c, t] of Object.entries(src.topics)) topics[Number(c)] = t;
-  return { key, bank, topics, oldPapers: src.oldPapers, items, byId: new Map(items.map((i) => [i.id, i])) };
+  return { key, bank, topics, oldPapers: src.oldPapers, urdu: src.urdu, items, byId: new Map(items.map((i) => [i.id, i])) };
 }
 
 export const topicKey = (ch: number, sec: string) => `${ch}|${sec}`;

@@ -1,0 +1,323 @@
+// Print, PDF and Word (.docx) files of the paper.
+// PDF: the browser draws the paper (so Urdu letters join correctly), we cut it into pages between questions.
+// Word: built from the paper itself, so teachers can edit it in MS Word.
+import type { Paper, PaperSection, QItem } from "./types";
+import { longOrder, optionOrder, slotOrder } from "./generator";
+import { formatMinutes, SET_NAMES, type SchoolDetails } from "./school";
+import { contentHeightPx, contentWidthPx, FONT_PX, MARGIN_MM, PAGE_MM, type PageSetup } from "./pageSetup";
+import { splitLtr, UR, UR_LETTERS, urClass, urLongNote, urMinutes, urShortTitle, urSubject } from "./paperLang";
+
+// ---------------------------------------------------------------- saving a file
+
+interface DownloadsApi {
+  save(req: { filename: string; data: string | Blob }): Promise<unknown>;
+}
+
+function claudeApi(): { use(name: string): Promise<DownloadsApi | null> } | null {
+  const c = (window as unknown as { claude?: { use?: unknown } }).claude;
+  return c && typeof c.use === "function" ? (c as { use(name: string): Promise<DownloadsApi | null> }) : null;
+}
+
+/** True inside the Claude preview, where the browser's print window is blocked. */
+export const printBlocked = () => typeof window !== "undefined" && claudeApi() !== null;
+
+/** Save a file to the teacher's device. Returns a short message for the screen. */
+export async function saveFile(filename: string, data: Blob): Promise<string> {
+  const claude = claudeApi();
+  if (claude) {
+    const dl = await claude.use("downloads");
+    if (!dl) return "Saving files isn't available in this preview.";
+    try {
+      await dl.save({ filename, data });
+      return `Saved ${filename}.`;
+    } catch (e) {
+      const code = (e as { code?: string })?.code;
+      return code === "declined" ? "Download cancelled." : "Couldn't save the file here.";
+    }
+  }
+  const url = URL.createObjectURL(data);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+  return `Saved ${filename}.`;
+}
+
+/** The browser's own print window, with the teacher's page setup. */
+export function printPaper(): string {
+  if (printBlocked()) return "Printing is blocked inside this preview. Use Save PDF, then print the PDF.";
+  window.print();
+  return "";
+}
+
+// ---------------------------------------------------------------- PDF
+
+/** Draw the paper (#paper) into a PDF with the given page setup. */
+export async function paperPdf(setup: PageSetup): Promise<Blob> {
+  const [{ default: html2canvas }, { jsPDF }] = await Promise.all([import("html2canvas-pro"), import("jspdf")]);
+  const src = document.getElementById("paper");
+  if (!src) throw new Error("no paper");
+  const widthPx = contentWidthPx(setup);
+  const pageH = contentHeightPx(setup);
+
+  // a copy of the paper at the printed width and text size, without teacher-only labels and buttons
+  const holder = document.createElement("div");
+  holder.style.cssText = `position:fixed;left:-20000px;top:0;width:${widthPx}px;background:#fff;z-index:-1`;
+  const clone = src.cloneNode(true) as HTMLElement;
+  clone.querySelectorAll(".no-print").forEach((n) => n.remove());
+  clone.classList.add("pdfmode");
+  clone.style.setProperty("--fs", `${FONT_PX[setup.font]}px`);
+  clone.style.width = `${widthPx}px`;
+  holder.appendChild(clone);
+  document.body.appendChild(holder);
+  try {
+    await document.fonts.ready;
+    const top = clone.getBoundingClientRect().top;
+    const total = clone.scrollHeight;
+    // safe places to start a new page: under a question, a part, a heading
+    const cuts = new Set<number>();
+    clone.querySelectorAll("li, .lpart, .long, .p-q, .p-part, .p-note, .p-fill, .p-meta, .p-test, .ans-mcq").forEach((el) => {
+      cuts.add(Math.ceil(el.getBoundingClientRect().bottom - top) + 2);
+    });
+    const forced = [...clone.querySelectorAll(".break")].map((el) => Math.floor(el.getBoundingClientRect().top - top)).filter((y) => y > 0);
+    const sorted = [...cuts].filter((y) => y < total).sort((a, b) => a - b);
+
+    const scale = 2.4;
+    const canvas = await html2canvas(clone, { scale, backgroundColor: "#ffffff", useCORS: true, logging: false, windowWidth: widthPx });
+
+    const [pw, ph] = PAGE_MM[setup.size];
+    const m = MARGIN_MM[setup.margin];
+    const pdf = new jsPDF({ unit: "mm", format: [pw, ph], orientation: "portrait", compress: true });
+    const mmPerPx = (pw - 2 * m) / widthPx;
+    let start = 0;
+    let first = true;
+    while (start < total - 1) {
+      const limit = start + pageH;
+      const force = forced.find((y) => y > start + 20 && y <= limit);
+      let end: number;
+      if (force) end = force;
+      else if (limit >= total) end = total;
+      else {
+        const fit = sorted.filter((y) => y > start + pageH * 0.4 && y <= limit);
+        end = fit.length ? fit[fit.length - 1] : limit;
+      }
+      const slice = document.createElement("canvas");
+      slice.width = canvas.width;
+      slice.height = Math.max(1, Math.round((end - start) * scale));
+      const ctx = slice.getContext("2d")!;
+      ctx.fillStyle = "#fff";
+      ctx.fillRect(0, 0, slice.width, slice.height);
+      ctx.drawImage(canvas, 0, Math.round(start * scale), canvas.width, slice.height, 0, 0, canvas.width, slice.height);
+      if (!first) pdf.addPage([pw, ph], "portrait");
+      pdf.addImage(slice.toDataURL("image/jpeg", 0.9), "JPEG", m, m, pw - 2 * m, (end - start) * mmPerPx, undefined, "FAST");
+      first = false;
+      start = end;
+    }
+    return pdf.output("blob");
+  } finally {
+    holder.remove();
+  }
+}
+
+// ---------------------------------------------------------------- Word (.docx)
+
+export interface DocxInput {
+  paper: Paper;
+  index: Map<string, QItem>;
+  school: SchoolDetails;
+  set: number;
+  subjectLabel: string;
+  showKey: boolean;
+  showSet: boolean;
+  setup: PageSetup;
+  ur: (en: string | undefined) => string | undefined;
+}
+
+const LETTERS = "abcd";
+const LRE = "‪", PDF_ = "‬";
+
+export async function paperDocx(inp: DocxInput): Promise<Blob> {
+  const d = await import("docx");
+  const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, AlignmentType, BorderStyle, PageBreak } = d;
+  const { paper, index, school, set, subjectLabel, setup, ur } = inp;
+  const lang = setup.lang;
+  const isUr = lang === "ur", isBoth = lang === "both";
+  const pt = FONT_PX[setup.font] * 0.75; // px -> pt
+  const hp = (k = 1) => Math.round(pt * k * 2); // half-points
+  const EN_FONT = "Times New Roman", UR_FONT = "Jameel Noori Nastaleeq";
+  const none = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
+  const noBorders = { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none };
+
+  const enRun = (t: string, o: { bold?: boolean; size?: number; italics?: boolean } = {}) =>
+    new TextRun({ text: t, bold: o.bold, italics: o.italics, size: o.size ?? hp(), font: EN_FONT });
+  const urRuns = (t: string, o: { bold?: boolean; size?: number } = {}) =>
+    splitLtr(t).map((p) =>
+      new TextRun({
+        text: p.ltr ? `${LRE}${p.t}${PDF_}` : p.t,
+        bold: o.bold,
+        size: o.size ?? hp(1.1),
+        sizeComplexScript: o.size ?? hp(1.1),
+        rightToLeft: !p.ltr,
+        font: p.ltr ? EN_FONT : { ascii: EN_FONT, hAnsi: EN_FONT, cs: UR_FONT },
+      }),
+    );
+  const P = (children: InstanceType<typeof TextRun>[], o: { align?: "center" | "left" | "right" | "both"; rtl?: boolean; after?: number; before?: number; indent?: number; pageBreak?: boolean } = {}) =>
+    new Paragraph({
+      children: o.pageBreak ? [new PageBreak(), ...children] : children,
+      bidirectional: o.rtl,
+      alignment: o.align === "center" ? AlignmentType.CENTER : o.align === "right" ? AlignmentType.RIGHT : o.align === "left" ? AlignmentType.LEFT : undefined,
+      spacing: { after: o.after ?? 60, before: o.before ?? 0 },
+      indent: o.indent ? { start: o.indent } : undefined,
+    });
+  /** A question line (English, Urdu, or English then Urdu). */
+  const qParas = (prefix: string, en: string, o: { indent?: number; bold?: boolean } = {}) => {
+    const u = ur(en);
+    if (isUr) return [P(u ? [...urRuns(prefix), ...urRuns(u, o)] : [enRun(prefix + en, o)], { rtl: !!u, align: u ? "right" : undefined, indent: o.indent })];
+    const out = [P([enRun(prefix + en, o)], { indent: o.indent, after: isBoth ? 0 : 60 })];
+    if (isBoth && u && !/^⟨[^⟩]*⟩$/.test(u)) out.push(P(urRuns(u, o), { rtl: true, align: "right" }));
+    return out;
+  };
+  const heading = (en: string, u: string, right?: string) => {
+    if (isUr) return [P([...urRuns(u, { bold: true }), ...(right ? urRuns(`   ${right}`, { bold: true }) : [])], { rtl: true, align: "right", before: 120 })];
+    const runs = [enRun(en, { bold: true }), ...(right ? [enRun(`   ${right}`, { bold: true })] : [])];
+    const out = P(runs, { before: 120, after: isBoth ? 0 : 60 });
+    return isBoth ? [out, P(urRuns(u, { bold: true }), { rtl: true, align: "right" })] : [out];
+  };
+  const cellP = (children: InstanceType<typeof TextRun>[], rtl = false) =>
+    new TableCell({ children: [new Paragraph({ children, bidirectional: rtl, alignment: rtl ? AlignmentType.RIGHT : undefined })], borders: noBorders });
+
+  const sname = SET_NAMES[set];
+  const objective = paper.sections.filter((s) => s.part === "objective");
+  const shorts = paper.sections.filter((s) => s.part === "subjective" && s.type === "short");
+  const longs = longOrder(paper.sections.filter((s) => s.type === "long"), set, paper.seed);
+  const objMarks = objective.reduce((n, s) => n + s.attempt * s.marksEach, 0);
+  const subjMarks = paper.totalMarks - objMarks;
+  const longNote = [...new Set(longs.map((s) => s.instruction).filter(Boolean))].map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t)).join("; ");
+  const longStartNo = objective.length + shorts.length + 1;
+  /** A label such as "Class:" in the paper's language; the colon stays outside the Urdu run so it sits correctly. */
+  const lblRuns = (en: string, u: string, bold = false) => [
+    ...(isUr ? urRuns(u, { bold, size: hp() }) : isBoth ? [enRun(`${en} / `, { bold }), ...urRuns(u, { bold, size: hp() })] : [enRun(en, { bold })]),
+    enRun(": ", { bold }),
+  ];
+
+  const header = (part?: boolean) => {
+    const out: (InstanceType<typeof Paragraph> | InstanceType<typeof Table>)[] = [];
+    out.push(P([enRun(school.school.trim() || "Your School Name", { bold: true, size: hp(1.5) })], { align: "center", after: 0, pageBreak: part }));
+    if (school.urduOn && school.schoolUrdu.trim()) out.push(P(urRuns(school.schoolUrdu, { size: hp(1.3) }), { align: "center", rtl: true, after: 0 }));
+    const line = isUr
+      ? [school.testName.trim(), urSubject(subjectLabel), urClass(paper.cls), inp.showSet ? `${UR.paper} ${UR.set[set]}` : "", part ? UR.subjective : ""].filter(Boolean).join(" · ")
+      : [school.testName.trim(), subjectLabel, `Class ${paper.cls}th`, inp.showSet ? `Paper ${sname}` : "", part ? "Subjective" : ""].filter(Boolean).join(" · ");
+    out.push(P(isUr ? urRuns(line, { size: hp(1.1) }) : [enRun(line, { size: hp(1.1) })], { align: "center", rtl: isUr, after: 120 }));
+    const meta: [string, string, string][] = [
+      ["Class", UR.class, isUr ? urClass(paper.cls).replace(`${UR.class} `, "") : `${paper.cls}th`],
+      ["Subject", UR.subject, isUr ? urSubject(subjectLabel) : subjectLabel],
+      ["Total marks", UR.total, String(paper.totalMarks)],
+      ["Date", UR.date, school.date || "__________"],
+    ];
+    const line2: [string, string, string][] = [["Name", UR.name, "____________________"], ["Roll No", UR.roll, "________"], ["Section", UR.section, "______"]];
+    out.push(
+      new Table({
+        width: { size: 100, type: WidthType.PERCENTAGE },
+        visuallyRightToLeft: isUr,
+        borders: { ...noBorders, top: { style: BorderStyle.SINGLE, size: 12, color: "111111" }, bottom: { style: BorderStyle.SINGLE, size: 6, color: "111111" } },
+        rows: [
+          new TableRow({ children: meta.map(([en, u, v]) => cellP([...lblRuns(en, u, true), ...(isUr && /[\u0600-\u06FF]/.test(v) ? urRuns(v, { size: hp() }) : [enRun(v)])], isUr)) }),
+        ],
+      }),
+    );
+    out.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, visuallyRightToLeft: isUr, borders: noBorders, rows: [new TableRow({ children: line2.map(([en, u, v]) => cellP([...lblRuns(en, u), enRun(v)], isUr)) })] }));
+    return out;
+  };
+
+  const body: (InstanceType<typeof Paragraph> | InstanceType<typeof Table>)[] = [...header()];
+  const marksOf = (s: PaperSection) => `(${s.attempt} × ${s.marksEach} = ${s.attempt * s.marksEach})`;
+
+  if (objective.length) {
+    body.push(...heading("Part I: Objective", UR.objective, isUr ? `${UR.time}: ${urMinutes(paper.time.objective_min)} · ${UR.marks}: ${objMarks}` : `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`));
+    body.push(...(isUr ? [P(urRuns(UR.note, { size: hp(0.9) }), { rtl: true, align: "right" })] : [P([enRun("Encircle the correct option. Cutting or overwriting will not be accepted.", { italics: true, size: hp(0.9) })])]));
+    for (const s of objective) {
+      body.push(...heading(`${s.id.replace("Q", "")}. ${s.title}`, `${s.id.replace("Q", "")}. ${UR.mcqTitle}`, marksOf(s)));
+      slotOrder(s, set, paper.seed).forEach((sl, n) => {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        if (!q) return;
+        body.push(...qParas(`${n + 1}. `, q.q, { indent: 280 }));
+        const order = optionOrder(q.id, set, paper.seed);
+        const optCell = (o: number, k: number) => {
+          const en = q.o?.[o] ?? "";
+          const u = ur(en);
+          const letter = isUr ? UR_LETTERS[k] : LETTERS[k];
+          if (isUr && u) return cellP(urRuns(`(${letter}) ${u}`, { size: hp() }), true);
+          const runs = [enRun(`(${letter}) ${en}`)];
+          if (isBoth && u && !/^⟨[^⟩]*⟩$/.test(u)) return new TableCell({ borders: noBorders, children: [new Paragraph({ children: runs }), new Paragraph({ children: urRuns(u, { size: hp() }), bidirectional: true, alignment: AlignmentType.RIGHT })] });
+          return cellP(runs);
+        };
+        body.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, visuallyRightToLeft: isUr, borders: noBorders, indent: { size: 400, type: WidthType.DXA }, rows: [new TableRow({ children: order.map(optCell) })] }));
+      });
+    }
+  }
+
+  const romanNo = (n: number) => ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi"][n] ?? String(n + 1);
+  if (shorts.length || longs.length) {
+    if (objective.length) body.push(...header(true));
+    body.push(...heading("Part II: Subjective", UR.subjective, isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`));
+    if (shorts.length) body.push(...heading("Section I", UR.sectionI));
+    for (const s of shorts) {
+      body.push(...heading(`${s.id.replace("Q", "")}. ${s.title}`, `${s.id.replace("Q", "")}. ${urShortTitle(s.attempt)}`, marksOf(s)));
+      slotOrder(s, set, paper.seed).forEach((sl, n) => {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        if (q) body.push(...qParas(`(${romanNo(n)}) `, q.q, { indent: 280 }));
+      });
+    }
+    if (longs.length) {
+      body.push(...heading("Section II", UR.sectionII, isUr ? urLongNote(longNote) : longNote));
+      if (isBoth) body.push(P(urRuns(urLongNote(longNote)), { rtl: true, align: "right" }));
+      longs.forEach((s, i) => {
+        body.push(P([enRun(`${longStartNo + i}.`, { bold: true })], { before: 100, rtl: isUr }));
+        for (const sl of s.slots) {
+          const q = sl.pick ? index.get(sl.pick) : undefined;
+          if (!q) continue;
+          const lab = s.slots.length > 1 ? `(${isUr ? (sl.part === "b" ? "ب" : "الف") : sl.part}) ` : "";
+          body.push(...qParas(lab, `${q.q}`, { indent: 280 }));
+          body.push(P([enRun(`(${sl.marks} marks)`, { italics: true, size: hp(0.85) })], { align: isUr ? "left" : "right", after: 40 }));
+        }
+      });
+    }
+  }
+
+  if (inp.showKey) {
+    body.push(P([enRun(`Answer key · Paper ${sname}`, { bold: true, size: hp(1.3) })], { align: "center", pageBreak: true }));
+    for (const s of objective) {
+      const keys = slotOrder(s, set, paper.seed).map((sl, n) => {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        return `${n + 1}. ${q && q.a !== undefined ? LETTERS[optionOrder(q.id, set, paper.seed).indexOf(q.a)] : "–"}`;
+      });
+      body.push(P([enRun("MCQs: ", { bold: true }), enRun(keys.join("   "))]));
+    }
+    for (const s of shorts) {
+      body.push(P([enRun(`${s.id.replace("Q", "")}. Short questions`, { bold: true })], { before: 100 }));
+      slotOrder(s, set, paper.seed).forEach((sl, n) => {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        body.push(P([enRun(`(${romanNo(n)}) ${q?.ans ?? "Answer not in our bank yet (board question)."}`)], { indent: 280 }));
+      });
+    }
+    longs.forEach((s, i) => {
+      for (const sl of s.slots) {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        body.push(P([enRun(`${longStartNo + i}(${sl.part}) ${q?.ans ?? "Answer not in our bank yet (board question)."}`)], { indent: 280 }));
+      }
+    });
+  }
+
+  const [pw, ph] = PAGE_MM[setup.size];
+  const tw = (mm: number) => Math.round((mm / 25.4) * 1440);
+  const doc = new Document({
+    creator: "PaperKit",
+    title: [school.testName.trim(), subjectLabel, `Class ${paper.cls}`].filter(Boolean).join(" · "),
+    styles: { default: { document: { run: { font: EN_FONT, size: hp() } } } },
+    sections: [{ properties: { page: { size: { width: tw(pw), height: tw(ph) }, margin: { top: tw(MARGIN_MM[setup.margin]), bottom: tw(MARGIN_MM[setup.margin]), left: tw(MARGIN_MM[setup.margin]), right: tw(MARGIN_MM[setup.margin]) } } }, children: body }],
+  });
+  return Packer.toBlob(doc);
+}

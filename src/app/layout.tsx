@@ -1,4 +1,9 @@
 import type { Metadata, Viewport } from "next";
+// Paper fonts are bundled with the app so printing and PDFs never depend on an outside font server.
+import "@fontsource/tinos/400.css";
+import "@fontsource/tinos/700.css";
+import "@fontsource/noto-nastaliq-urdu/400.css";
+import "@fontsource/noto-nastaliq-urdu/700.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -17,7 +22,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Tinos:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"
         />
       </head>
       <body>{children}</body>

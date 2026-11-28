@@ -4,7 +4,12 @@ import { useEffect, useState, type ReactNode } from "react";
 import type { Paper, QItem } from "@/lib/types";
 import type { Catalog } from "@/lib/catalog";
 import { loadSchool, saveSchool, SET_NAMES, type SchoolDetails } from "@/lib/school";
-import { printOrSave } from "@/lib/exportPaper";
+import { paperDocx, paperPdf, printBlocked, printPaper, saveFile } from "@/lib/exportFiles";
+import {
+  FONT_LABEL, LANG_LABEL, loadSetup, MARGIN_LABEL, printCss, saveSetup, SIZE_LABEL,
+  type FontSize, type Margin, type PageSetup, type PageSize, type PaperLang,
+} from "@/lib/pageSetup";
+import { makeUrdu } from "@/lib/paperLang";
 import { PaperView } from "./PaperView";
 import { toUrdu } from "@/lib/urdu";
 
@@ -33,9 +38,11 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [showKey, setShowKey] = useState(false);
   const [printView, setPrintView] = useState(false); // hide teacher-only labels and buttons, exactly as it prints
   const [toast, setToast] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
+  const [setup, setSetup] = useState<PageSetup>(loadSetup);
 
   useEffect(() => saveSchool(school), [school]);
+  useEffect(() => saveSetup(setup), [setup]);
   useEffect(() => {
     if (!toast) return;
     const t = setTimeout(() => setToast(""), 3000);
@@ -51,13 +58,29 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
       }
     : undefined;
 
-  const fileName = `${subjectLabel}-class${paper.cls}-${(school.testName.trim() || "paper").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-set-${SET_NAMES[set].toLowerCase()}.html`;
-  const print = async () => {
-    setBusy(true);
-    const msg = await printOrSave(fileName, [school.testName.trim(), subjectLabel, `Class ${paper.cls}`, `Paper ${SET_NAMES[set]}`].filter(Boolean).join(" · "));
-    setBusy(false);
+  const ur = makeUrdu(catalog.urdu);
+  const baseName = `${subjectLabel}-class${paper.cls}-${(school.testName.trim() || "paper").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-set-${SET_NAMES[set].toLowerCase()}${setup.lang === "en" ? "" : `-${setup.lang === "ur" ? "urdu" : "english-urdu"}`}`;
+  const print = () => {
+    const msg = printPaper();
     if (msg) setToast(msg);
   };
+  const save = async (kind: "pdf" | "docx") => {
+    setBusy(kind);
+    try {
+      const blob = kind === "pdf"
+        ? await paperPdf(setup)
+        : await paperDocx({ paper, index: catalog.byId, school: printed, set, subjectLabel, showKey, showSet: true, setup, ur });
+      setToast(await saveFile(`${baseName}.${kind}`, blob));
+    } catch {
+      setToast(`Couldn't make the ${kind === "pdf" ? "PDF" : "Word file"}. Please try again.`);
+    } finally {
+      setBusy("");
+    }
+  };
+  const pick = <K extends keyof PageSetup>(k: K, v: PageSetup[K]) => setSetup((s) => ({ ...s, [k]: v }));
+  // how much of this paper is ready in Urdu (for the teacher)
+  const texts = paper.sections.flatMap((s) => s.slots.map((sl) => (sl.pick ? catalog.byId.get(sl.pick)?.q : undefined))).filter((t): t is string => !!t);
+  const urReady = texts.filter((t) => ur(t)).length;
 
   return (
     <main className="builder">
@@ -98,6 +121,34 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           <p className="hint">Same questions in a different order, with MCQ options mixed, so students sitting together cannot copy.</p>
           <label className="check"><input type="checkbox" checked={showKey} onChange={(e) => setShowKey(e.target.checked)} /> <span>Add answer key (separate page)</span></label>
         </fieldset>
+        <fieldset>
+          <legend>Paper language</legend>
+          <div className="seg three" role="group" aria-label="Paper language">
+            {(Object.keys(LANG_LABEL) as PaperLang[]).map((l) => (
+              <button key={l} type="button" aria-pressed={setup.lang === l} onClick={() => pick("lang", l)} className={l === "ur" ? "ur-btn" : undefined}>{LANG_LABEL[l]}</button>
+            ))}
+          </div>
+          <p className="hint">
+            {setup.lang === "en" ? "Questions in English." : setup.lang === "ur" ? "Whole paper in Urdu (Urdu medium)." : "Each question in English with Urdu under it, like the board paper."}
+            {setup.lang !== "en" && <> Urdu ready for <b>{urReady} of {texts.length}</b> questions{urReady < texts.length ? "; the rest print in English for now." : "."}</>}
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Page setup</legend>
+          <span className="flabel">Paper size</span>
+          <div className="seg three" role="group" aria-label="Paper size">
+            {(Object.keys(SIZE_LABEL) as PageSize[]).map((v) => <button key={v} type="button" aria-pressed={setup.size === v} onClick={() => pick("size", v)}>{SIZE_LABEL[v]}</button>)}
+          </div>
+          <span className="flabel">Margins</span>
+          <div className="seg three" role="group" aria-label="Margins">
+            {(Object.keys(MARGIN_LABEL) as Margin[]).map((v) => <button key={v} type="button" aria-pressed={setup.margin === v} onClick={() => pick("margin", v)}>{MARGIN_LABEL[v]}</button>)}
+          </div>
+          <span className="flabel">Text size</span>
+          <div className="seg three" role="group" aria-label="Text size">
+            {(Object.keys(FONT_LABEL) as FontSize[]).map((v) => <button key={v} type="button" aria-pressed={setup.font === v} onClick={() => pick("font", v)}>{FONT_LABEL[v]}</button>)}
+          </div>
+          <p className="hint">Used for Print, PDF and Word. Saved on this device.</p>
+        </fieldset>
       </form>
 
       <section className="desk" aria-label="Paper preview">
@@ -106,7 +157,9 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           <div className="actions">
             {actions}
             {onNew && <button type="button" className="btn" onClick={() => { onNew(); setToast("Done: new questions picked."); }}>{newLabel}</button>}
-            <button type="button" className="btn main" onClick={print} disabled={busy}>{busy ? "Preparing…" : "Print / Save PDF"}</button>
+            <button type="button" className="btn" onClick={() => save("docx")} disabled={!!busy}>{busy === "docx" ? "Making Word…" : "Save Word"}</button>
+            <button type="button" className="btn" onClick={() => save("pdf")} disabled={!!busy}>{busy === "pdf" ? "Making PDF…" : "Save PDF"}</button>
+            <button type="button" className="btn main" onClick={print} disabled={!!busy} title={printBlocked() ? "Printing is blocked in this preview; use Save PDF" : undefined}>Print</button>
           </div>
         </div>
         <div className="viewbar no-print">
@@ -117,8 +170,9 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           <span className="hint">{printView ? "Exactly what students get. No labels, no buttons." : "Yellow labels and Swap buttons are only for you. They never print."}</span>
         </div>
         {notes && !printView && <div className="notes no-print">{notes}</div>}
+        <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
-          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} />
+          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} lang={setup.lang} ur={ur} teacher={!printView} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>
     </main>
