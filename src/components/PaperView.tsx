@@ -2,7 +2,7 @@
 // Renders a generated paper in the Punjab Board layout, plus an optional answer key.
 import type { Paper, PaperSection, QItem, Slot } from "@/lib/types";
 import { longOrder, optionOrder, slotOrder } from "@/lib/generator";
-import { formatMinutes, SET_NAMES, type SchoolDetails } from "@/lib/school";
+import { formatMinutes, roman, SET_NAMES, type SchoolDetails } from "@/lib/school";
 import { PAPER_CSS } from "./paperStyles";
 import type { PaperLang } from "@/lib/pageSetup";
 import { splitLtr, UR, UR_LETTERS, urClass, urLongNote, urMinutes, urShortTitle, urSubject } from "@/lib/paperLang";
@@ -111,10 +111,11 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     <section key={s.id}>
       <div className="p-q"><span>{dual(s.title, UR.mcqTitle, `${s.id.replace("Q", "")}. `)}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
       <ol>
-        {slotOrder(s, set, paper.seed).map((sl) => {
+        {slotOrder(s, set, paper.seed).map((sl, n) => {
           const q = get(sl.pick);
           return (
             <li key={sl.key}>
+              <span className="qn"><bdi dir="ltr">{n + 1}.</bdi></span>
               <div className="row">
                 <div className="txt">
                   {q ? (
@@ -141,10 +142,11 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     <section key={s.id}>
       <div className="p-q"><span>{dual(s.title, urShortTitle(s.attempt), `${s.id.replace("Q", "")}. `)}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
       <ol className="roman">
-        {slotOrder(s, set, paper.seed).map((sl) => {
+        {slotOrder(s, set, paper.seed).map((sl, n) => {
           const q = get(sl.pick);
           return (
             <li key={sl.key}>
+              <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
               <div className="row">
                 <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : <Missing slot={sl} />}</div>
                 <SwapButton slot={sl} onSwap={onSwap} />
@@ -193,9 +195,9 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <div key={s.id}>
           <div className="p-q"><span>{s.id.replace("Q", "")}. Short questions</span></div>
           <ol className="roman">
-            {slotOrder(s, set, paper.seed).map((sl) => {
+            {slotOrder(s, set, paper.seed).map((sl, n) => {
               const q = get(sl.pick);
-              return <li key={sl.key}><bdi dir="ltr">{q?.ans ?? "Answer not in our bank yet (board question)."}</bdi></li>;
+              return <li key={sl.key}><span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span><bdi dir="ltr">{q?.ans ?? "Answer not in our bank yet (board question)."}</bdi></li>;
             })}
           </ol>
         </div>

@@ -200,7 +200,8 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   /** A label such as "Class:" in the paper's language; the colon stays outside the Urdu run so it sits correctly. */
   const lblRuns = (en: string, u: string, bold = false) => [
     ...(isUr ? urRuns(u, { bold, size: hp() }) : isBoth ? [enRun(`${en} / `, { bold }), ...urRuns(u, { bold, size: hp() })] : [enRun(en, { bold })]),
-    enRun(": ", { bold }),
+    // the left-to-right mark keeps ": 9th" after the Urdu word instead of being pulled into it
+    enRun(lang === "en" ? ": " : "\u200E: ", { bold }),
   ];
 
   const header = (part?: boolean) => {
@@ -251,7 +252,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
           const letter = isUr ? UR_LETTERS[k] : LETTERS[k];
           if (isUr && u) return cellP(urRuns(`(${letter}) ${u}`, { size: hp() }), true);
           const runs = [enRun(`(${letter}) ${en}`)];
-          if (isBoth && u && !/^⟨[^⟩]*⟩$/.test(u)) return new TableCell({ borders: noBorders, children: [new Paragraph({ children: runs }), new Paragraph({ children: urRuns(u, { size: hp() }), bidirectional: true, alignment: AlignmentType.RIGHT })] });
+          if (isBoth && u && !/^⟨[^⟩]*⟩$/.test(u)) return new TableCell({ borders: noBorders, children: [new Paragraph({ children: runs }), new Paragraph({ children: urRuns(u, { size: hp() }), bidirectional: true, alignment: AlignmentType.LEFT })] });
           return cellP(runs);
         };
         body.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, visuallyRightToLeft: isUr, borders: noBorders, indent: { size: 400, type: WidthType.DXA }, rows: [new TableRow({ children: order.map(optCell) })] }));

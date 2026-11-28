@@ -28,9 +28,10 @@ export const PAPER_CSS = `
 .paper .p-q>span:first-child{flex:1}
 .paper .p-q.sub{margin-top:-4px}
 .paper .p-q .mk{font-weight:700;white-space:nowrap}
-.paper ol{margin:0;padding-inline-start:2.2em;padding-inline-end:0}
-.paper ol.roman{list-style:lower-roman}
-.paper li{margin:0 0 9px;padding-inline-start:4px}
+.paper ol{margin:0;padding:0;list-style:none}
+.paper li{margin:0 0 9px;display:flex;gap:.45em;align-items:baseline}
+.paper li>.qn{flex:none;min-width:2.4em;text-align:end}
+.paper li>.row,.paper li>bdi{flex:1;min-width:0}
 .paper .opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 12px;margin-top:2px}
 .paper .row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .paper .row>.txt{flex:1}
@@ -54,8 +55,8 @@ export const PAPER_CSS = `
 .paper .p-meta .ur,.paper .p-fill .ur{line-height:1.5}
 .paper.lang-ur .p-q,.paper.lang-ur .p-part{font-weight:700}
 .paper.lang-ur .p-note{font-style:normal}
-.paper.lang-ur ol.roman{list-style:lower-roman}
-.paper.lang-both .opts>span .ur{display:block}
+.paper.lang-ur li>.qn{font-family:Tinos,"Times New Roman",serif}
+.paper.lang-both .opts>span .ur{display:block;text-align:left}
 @media (max-width:640px){.paper .p-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.paper .p-fill{grid-template-columns:1fr 1fr}.paper .opts{grid-template-columns:repeat(2,minmax(0,1fr))}.paper .lpart{grid-template-columns:2.4em 1fr auto}}
 @media print{${PRINT_RULES(".paper")}.paper .long{break-inside:avoid;page-break-inside:avoid}.no-print{display:none!important}}
 ${PRINT_RULES(".paper.pdfmode")}
