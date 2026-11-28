@@ -1,9 +1,14 @@
 import type { Metadata, Viewport } from "next";
 // Paper fonts are bundled with the app so printing and PDFs never depend on an outside font server.
-import "@fontsource/tinos/400.css";
-import "@fontsource/tinos/700.css";
-import "@fontsource/noto-nastaliq-urdu/400.css";
-import "@fontsource/noto-nastaliq-urdu/700.css";
+// (only the character sets papers use: Latin, Greek for θ π Δ, Arabic script for Urdu)
+import "@fontsource/tinos/latin-400.css";
+import "@fontsource/tinos/latin-700.css";
+import "@fontsource/tinos/latin-ext-400.css";
+import "@fontsource/tinos/greek-400.css";
+import "@fontsource/tinos/greek-700.css";
+import "@fontsource/noto-nastaliq-urdu/arabic-400.css";
+import "@fontsource/noto-nastaliq-urdu/arabic-700.css";
+import "@fontsource/noto-nastaliq-urdu/latin-400.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
