@@ -1,7 +1,7 @@
 "use client";
 // Ready-made tests: pick chapter-wise, half book or full book, then the app makes the test.
 import type { ChapterInfo } from "@/lib/types";
-import { bookHalves, TEST_SIZES, type TestScope } from "@/lib/custom";
+import { bookHalves, TEST_SIZES, type TestScope, type TestSize } from "@/lib/custom";
 
 interface Props {
   chapters: ChapterInfo[];
@@ -9,22 +9,30 @@ interface Props {
   onScope: (s: TestScope) => void;
   selected: number[];
   onSelected: (chs: number[]) => void;
+  size: TestSize;
+  onSize: (s: TestSize) => void;
   onMake: () => void;
 }
 
-const marks = (s: TestScope) => {
-  const z = TEST_SIZES[s];
-  return z.mcq + Math.ceil(z.short / 8) * 10 + (s === "chapter" ? 1 : 2) * 9;
-};
+const PARTS: { key: keyof TestSize; label: string }[] = [
+  { key: "mcq", label: "MCQs" },
+  { key: "short", label: "Short questions" },
+  { key: "long", label: "Long questions" },
+];
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, onMake }: Props) {
+const marks = (s: TestScope, z: TestSize = TEST_SIZES[s]) =>
+  z.mcq + Math.ceil(z.short / 8) * 10 + Math.min(z.long, s === "chapter" ? 1 : 2) * 9;
+
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, onMake }: Props) {
   const live = chapters.filter((c) => !c.excluded);
   const nos = live.map((c) => c.no);
   const [first, second] = bookHalves(nos);
   const range = (l: number[]) => (l.length ? `Ch ${l[0]}–${l[l.length - 1]}` : "");
   const toggle = (no: number) => onSelected(selected.includes(no) ? selected.filter((x) => x !== no) : [...selected, no].sort((a, b) => a - b));
   const halfPicked = selected.join() === first.join() ? 0 : selected.join() === second.join() ? 1 : -1;
-  const ready = scope === "full" || selected.length > 0;
+  const anyPart = size.mcq + size.short + size.long > 0;
+  const ready = (scope === "full" || selected.length > 0) && anyPart;
+  const togglePart = (k: keyof TestSize) => onSize({ ...size, [k]: size[k] > 0 ? 0 : TEST_SIZES[scope][k] });
 
   const cards: { id: TestScope; title: string; text: string }[] = [
     { id: "chapter", title: "Chapter-wise test", text: `One or more chapters · about ${marks("chapter")} marks` },
@@ -80,8 +88,20 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, onMa
 
       {scope === "full" && <p className="hint testpick">All chapters in the 2027 syllabus: {live.map((c) => c.no).join(", ")}.</p>}
 
+      <section className="testpick">
+        <h3>What should the test have?</h3>
+        <div className="chips" role="group" aria-label="Question types">
+          {PARTS.map((p) => (
+            <button key={p.key} type="button" aria-pressed={size[p.key] > 0} onClick={() => togglePart(p.key)}>
+              {size[p.key] > 0 ? "✓ " : ""}{p.label}
+            </button>
+          ))}
+        </div>
+        <p className="hint">{anyPart ? `Tap to skip a type. About ${marks(scope, size)} marks.` : "Choose at least one type of question."}</p>
+      </section>
+
       <div className="stickybar">
-        <span>{scope === "full" ? "Full book" : selected.length ? `${selected.length} chapter${selected.length === 1 ? "" : "s"}: ${selected.join(", ")}` : "Pick at least one chapter"}</span>
+        <span>{!anyPart ? "Choose at least one type of question" : scope === "full" ? "Full book" : selected.length ? `${selected.length} chapter${selected.length === 1 ? "" : "s"}: ${selected.join(", ")}` : "Pick at least one chapter"}</span>
         <button type="button" className="btn main" disabled={!ready} onClick={onMake}>Make test →</button>
       </div>
     </main>

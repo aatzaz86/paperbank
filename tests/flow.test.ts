@@ -135,6 +135,14 @@ for (const op of cat.oldPapers) {
       if (list.length > 2) assert.ok(new Set(picks.mcq.map((id) => cat.byId.get(id)!.ch)).size >= Math.min(list.length, 6), "spread over chapters");
     }
 }
+// a test may skip any type of question
+for (const size of [{ mcq: 0, short: 8, long: 2 }, { mcq: 10, short: 0, long: 2 }, { mcq: 10, short: 8, long: 0 }, { mcq: 0, short: 0, long: 3 }, { mcq: 12, short: 0, long: 0 }]) {
+  const tp = buildCustomPaper(cat, pickTest(cat, [1, 2], size, 3), TEST_OPTIONS.half, 3, 9, subject);
+  assert.equal(tp.sections.filter((x) => x.type === "mcq").reduce((n, x) => n + x.slots.length, 0), size.mcq);
+  assert.equal(tp.sections.filter((x) => x.type === "short").reduce((n, x) => n + x.slots.length, 0), size.short);
+  assert.equal(tp.sections.filter((x) => x.type === "long").length, size.long);
+  assert.equal(tp.totalMarks, size.mcq + (size.short ? 10 : 0) + Math.min(size.long, 2) * 9, JSON.stringify(size));
+}
 total += cat.items.length;
 // old papers rebuild to 60 marks with 12 MCQs, 24 short, 6 long parts
 for (const op of cat.oldPapers) {

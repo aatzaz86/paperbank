@@ -210,7 +210,8 @@ export function App() {
       <>
         {header}
         <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs}
-          onScope={(sc) => { setTestScope(sc); setTestSize(TEST_SIZES[sc]); setTestOpts(TEST_OPTIONS[sc]); }}
+          size={testSize} onSize={setTestSize}
+          onScope={(sc) => { setTestScope(sc); setTestSize((z) => ({ mcq: z.mcq ? TEST_SIZES[sc].mcq : 0, short: z.short ? TEST_SIZES[sc].short : 0, long: z.long ? TEST_SIZES[sc].long : 0 })); setTestOpts(TEST_OPTIONS[sc]); }}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
     );
@@ -225,10 +226,10 @@ export function App() {
 
   if (!paper) return null;
 
-  const num = (v: number, set: (n: number) => void, max: number, id: string, label: string) => (
+  const num = (v: number, set: (n: number) => void, max: number, id: string, label: string, min = 1) => (
     <div className="numrow">
       <label htmlFor={id}>{label}</label>
-      <NumberBox id={id} value={Math.min(v, max)} min={1} max={max} label={label} onChange={set} />
+      <NumberBox id={id} value={Math.min(v, max)} min={min} max={max} label={label} onChange={set} />
     </div>
   );
 
@@ -276,13 +277,14 @@ export function App() {
           extra={
             <fieldset>
               <legend>Test size and rules</legend>
-              {num(testSize.mcq, (n) => setTestSize({ ...testSize, mcq: n }), 40, "tm", "MCQs")}
-              {num(testSize.short, (n) => setTestSize({ ...testSize, short: n }), 40, "ts", "Short questions (groups of 8)")}
-              {num(testSize.long, (n) => setTestSize({ ...testSize, long: n }), 8, "tl", "Long questions")}
-              {num(testOpts.shortAttemptPerGroup, (n) => setTestOpts({ ...testOpts, shortAttemptPerGroup: n }), 8, "tsa", "Short: attempt how many of each 8")}
-              {num(testOpts.longAttempt, (n) => setTestOpts({ ...testOpts, longAttempt: n }), Math.max(1, longQs), "tla", `Long: attempt how many of ${longQs}`)}
-              {num(testOpts.objectiveMin, (n) => setTestOpts({ ...testOpts, objectiveMin: n }), 60, "tom", "MCQ time (minutes)")}
-              {num(testOpts.subjectiveMin, (n) => setTestOpts({ ...testOpts, subjectiveMin: n }), 240, "tsm", "Written part time (minutes)")}
+              {num(testSize.mcq, (n) => setTestSize({ ...testSize, mcq: n }), 40, "tm", "MCQs (0 = skip)", 0)}
+              {num(testSize.short, (n) => setTestSize({ ...testSize, short: n }), 40, "ts", "Short questions (0 = skip)", 0)}
+              {num(testSize.long, (n) => setTestSize({ ...testSize, long: n }), 8, "tl", "Long questions (0 = skip)", 0)}
+              {testSize.short > 0 && num(testOpts.shortAttemptPerGroup, (n) => setTestOpts({ ...testOpts, shortAttemptPerGroup: n }), 8, "tsa", "Short: attempt how many of each 8")}
+              {longQs > 0 && num(testOpts.longAttempt, (n) => setTestOpts({ ...testOpts, longAttempt: n }), longQs, "tla", `Long: attempt how many of ${longQs}`)}
+              {testSize.mcq > 0 && num(testOpts.objectiveMin, (n) => setTestOpts({ ...testOpts, objectiveMin: n }), 60, "tom", "MCQ time (minutes)")}
+              {testSize.short + testSize.long > 0 && num(testOpts.subjectiveMin, (n) => setTestOpts({ ...testOpts, subjectiveMin: n }), 240, "tsm", "Written part time (minutes)")}
+              {testSize.mcq + testSize.short + testSize.long === 0 && <p className="hint">Add at least one type of question.</p>}
             </fieldset>
           }
           notes={<p className="draft">Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print).</p>}
