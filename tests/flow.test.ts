@@ -8,8 +8,8 @@ import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
 let total = 0;
-for (const [subject, oneCh, oneSec] of [["physics", 2, "2.12"], ["chemistry", 4, "4.7"], ["biology", 6, "6.2"], ["mathematics", 7, "7.2"], ["computer", 3, "3.4"]] as const) {
-const cat = getCatalog(`punjab-9-${subject}`)!;
+for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10]] as const) {
+const cat = getCatalog(`punjab-${cls}-${subject}`)!;
 assert.ok(cat, "catalog loads");
 
 // every bank question and every current-syllabus board question sits in a live (not removed) topic
@@ -64,7 +64,7 @@ const chosenB = longPool.filter((i) => i.part === "b")[5].id;
 const moved = addLongPart(long.map((p, k) => (k === 1 ? { ...p, b: null } : p)), chosenB, "b", 1);
 assert.equal(moved[1].b, chosenB);
 assert.equal(removeLongPart(removeLongPart(long, as[0]), bs[0]).length, 2, "an empty question disappears");
-const paper = buildCustomPaper(cat, { mcq, short, long }, DEFAULT_CUSTOM, 5, 9, subject);
+const paper = buildCustomPaper(cat, { mcq, short, long }, DEFAULT_CUSTOM, 5, cls, subject);
 assert.equal(paper.sections.filter((s) => s.type === "short").length, 2, "16 shorts print as two groups of 8");
 const longMarks = paper.sections.filter((s) => s.type === "long").map((s) => s.marksEach);
 assert.equal(paper.totalMarks, 12 + 2 * 5 * 2 + 2 * longMarks[0]);
@@ -78,11 +78,11 @@ const ids = p2.sections.flatMap((s) => s.slots.map((x) => x.pick));
 assert.equal(new Set(ids).size, ids.length);
 
 // a question with only part (a) still prints
-const single = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, 9, subject);
+const single = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, cls, subject);
 assert.equal(single.sections[0].slots.length, 1);
 
 // board paper from past questions: same pattern, no gaps, past questions used
-const pattern = getPattern(subject, 9)!;
+const pattern = getPattern(subject, cls)!;
 const { bank: mb, boardScore } = bankWithBoard(cat);
 for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
   const bp = generateBoardPaper(pattern, mb, 11, { prefer: boardScore, weight: w });
@@ -97,8 +97,8 @@ for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
 
 // remix: same layout, nothing out of syllabus, nothing from the original paper
 for (const op of cat.oldPapers) {
-  const base = oldPaperToPaper(op, 9, subject);
-  const rx = remixOldPaper(cat, op, 3, 9, subject);
+  const base = oldPaperToPaper(op, cls, subject);
+  const rx = remixOldPaper(cat, op, 3, cls, subject);
   assert.equal(rx.totalMarks, base.totalMarks);
   // a long question printed whole (maths Q9 theorem) is remixed as parts (a) + (b)
   const whole = (s: (typeof base.sections)[number]) => s.type === "long" && s.slots.length === 1;
@@ -119,9 +119,9 @@ for (const op of cat.oldPapers) {
 
 // ready-made tests: every chapter alone, each half, the full book
 {
-  const chs = getPattern(subject, 9)!.chapters.filter((c) => !c.excluded).map((c) => c.no);
+  const chs = getPattern(subject, cls)!.chapters.filter((c) => !c.excluded).map((c) => c.no);
   const [h1, h2] = bookHalves(chs);
-  const pat = getPattern(subject, 9)!;
+  const pat = getPattern(subject, cls)!;
   const lm = (cat.bank.long.find((q) => q.part === "a")?.marks ?? 0) + (cat.bank.long.find((q) => q.part === "b")?.marks ?? 0);
   const cases: [string, number[], keyof typeof TEST_SIZES][] = [
     ...chs.map((c) => [`ch${c}`, [c], "chapter"] as [string, number[], keyof typeof TEST_SIZES]),
@@ -131,7 +131,7 @@ for (const op of cat.oldPapers) {
     for (let seed = 1; seed <= 20; seed++) {
       const { size, opts } = testSetupFor(pat, scope);
       const picks = pickTest(cat, list, size, seed);
-      const tp = buildCustomPaper(cat, picks, opts, seed, 9, subject);
+      const tp = buildCustomPaper(cat, picks, opts, seed, cls, subject);
       const marks = size.mcq + Math.ceil(size.short / opts.shortGroupSize) * opts.shortAttemptPerGroup * 2 + Math.min(size.long, opts.longAttempt) * lm;
       assert.equal(tp.totalMarks, marks, `${subject} ${name} marks`);
       if (scope === "full") assert.equal(tp.totalMarks, pat.total, `${subject} full-book test has the board paper's total`);
@@ -146,7 +146,7 @@ for (const op of cat.oldPapers) {
 // a test may skip any type of question
 const qLongMarks = (cat.bank.long.find((q) => q.part === "a")?.marks ?? 0) + (cat.bank.long.find((q) => q.part === "b")?.marks ?? 0);
 for (const size of [{ mcq: 0, short: 8, long: 2 }, { mcq: 10, short: 0, long: 2 }, { mcq: 10, short: 8, long: 0 }, { mcq: 0, short: 0, long: 3 }, { mcq: 12, short: 0, long: 0 }]) {
-  const tp = buildCustomPaper(cat, pickTest(cat, [1, 2], size, 3), TEST_OPTIONS.half, 3, 9, subject);
+  const tp = buildCustomPaper(cat, pickTest(cat, getPattern(subject, cls)!.chapters.filter((c) => !c.excluded).slice(0, 2).map((c) => c.no), size, 3), TEST_OPTIONS.half, 3, cls, subject);
   assert.equal(tp.sections.filter((x) => x.type === "mcq").reduce((n, x) => n + x.slots.length, 0), size.mcq);
   assert.equal(tp.sections.filter((x) => x.type === "short").reduce((n, x) => n + x.slots.length, 0), size.short);
   assert.equal(tp.sections.filter((x) => x.type === "long").length, size.long);
@@ -159,7 +159,7 @@ total += cat.items.length;
 const maths = subject === "mathematics";
 const computer = subject === "computer";
 for (const op of cat.oldPapers) {
-  const pp = oldPaperToPaper(op, 9, subject);
+  const pp = oldPaperToPaper(op, cls, subject);
   const mcqs = pp.sections[0].slots.length;
   if (computer) {
     assert.equal(pp.totalMarks, 50, op.id);
@@ -183,7 +183,7 @@ for (const i of cat.items)
     assert.ok(u, `${subject}: no Urdu for "${t}"`);
     assert.equal(u.split("⟨").length, u.split("⟩").length, `${subject}: unbalanced ⟨⟩ in "${u}"`);
   }
-console.log(`  ${subject}: ${cat.items.length} questions, ${cat.oldPapers.length} old papers`);
+console.log(`  ${subject} ${cls}: ${cat.items.length} questions, ${cat.oldPapers.length} old papers`);
 }
 
 // Urdu school name

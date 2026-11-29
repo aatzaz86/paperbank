@@ -1,0 +1,576 @@
+{
+ "book": "Physics 10 (PECTAA 2026-27 English medium)",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1266); some exercise questions in live topics are excluded too.",
+ "chapters": {
+  "10": [
+   {
+    "sec": "10.1",
+    "label": "10.1",
+    "name": "Thermal expansion of solids, liquids and gases",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "10.2",
+    "label": "10.2",
+    "name": "Specific heat capacity",
+    "page": 7,
+    "removed": true
+   },
+   {
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Change of state",
+    "page": 10,
+    "removed": false
+   },
+   {
+    "sec": "10.4",
+    "label": "10.4",
+    "name": "Evaporation",
+    "page": 10,
+    "removed": true
+   },
+   {
+    "sec": "10.5",
+    "label": "10.5",
+    "name": "Latent heat",
+    "page": 13,
+    "removed": false
+   },
+   {
+    "sec": "10.6",
+    "label": "10.6",
+    "name": "Superconductivity",
+    "page": 15,
+    "removed": true
+   }
+  ],
+  "11": [
+   {
+    "sec": "11.1",
+    "label": "11.1",
+    "name": "Conduction",
+    "page": 20,
+    "removed": false
+   },
+   {
+    "sec": "11.2",
+    "label": "11.2",
+    "name": "Convection in liquids and gases",
+    "page": 21,
+    "removed": false
+   },
+   {
+    "sec": "11.3",
+    "label": "11.3",
+    "name": "Heat transfer through radiation",
+    "page": 25,
+    "removed": true
+   },
+   {
+    "sec": "11.4",
+    "label": "11.4",
+    "name": "Greenhouse effect",
+    "page": 29,
+    "removed": false
+   }
+  ],
+  "12": [
+   {
+    "sec": "12.1",
+    "label": "12.1",
+    "name": "Waves and nature of waves",
+    "page": 33,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "label": "12.2",
+    "name": "Mechanical and electromagnetic waves",
+    "page": 34,
+    "removed": false
+   },
+   {
+    "sec": "12.3",
+    "label": "12.3",
+    "name": "Characteristics of waves and wave equation",
+    "page": 37,
+    "removed": false
+   },
+   {
+    "sec": "12.4",
+    "label": "12.4",
+    "name": "Properties of waves",
+    "page": 39,
+    "removed": true
+   },
+   {
+    "sec": "12.5",
+    "label": "12.5",
+    "name": "Seismic and tsunami waves",
+    "page": 41,
+    "removed": true
+   }
+  ],
+  "13": [
+   {
+    "sec": "13.1",
+    "label": "13.1",
+    "name": "Production and propagation of sound",
+    "page": 47,
+    "removed": false
+   },
+   {
+    "sec": "13.2",
+    "label": "13.2",
+    "name": "Speed of sound",
+    "page": 50,
+    "removed": false
+   },
+   {
+    "sec": "13.3",
+    "label": "13.3",
+    "name": "Characteristics of sound",
+    "page": 50,
+    "removed": false
+   },
+   {
+    "sec": "13.4",
+    "label": "13.4",
+    "name": "Reflection of sound (echo)",
+    "page": 53,
+    "removed": true
+   },
+   {
+    "sec": "13.5",
+    "label": "13.5",
+    "name": "Refraction and diffraction of sound",
+    "page": 55,
+    "removed": true
+   },
+   {
+    "sec": "13.6",
+    "label": "13.6",
+    "name": "Audible frequency, infrasound and ultrasound",
+    "page": 56,
+    "removed": false
+   },
+   {
+    "sec": "13.7",
+    "label": "13.7",
+    "name": "Acoustic protection of buildings",
+    "page": 59,
+    "removed": true
+   }
+  ],
+  "14": [
+   {
+    "sec": "14.1",
+    "label": "14.1",
+    "name": "Reflection of light and mirrors",
+    "page": 64,
+    "removed": false
+   },
+   {
+    "sec": "14.2",
+    "label": "14.2",
+    "name": "Refraction of light",
+    "page": 66,
+    "removed": false
+   },
+   {
+    "sec": "14.2R",
+    "label": "14.2",
+    "name": "Prism and total internal reflection",
+    "page": 69,
+    "removed": true
+   },
+   {
+    "sec": "14.3",
+    "label": "14.3",
+    "name": "Optical fibre",
+    "page": 73,
+    "removed": true
+   },
+   {
+    "sec": "14.4",
+    "label": "14.4",
+    "name": "Thin lenses and image formation",
+    "page": 74,
+    "removed": false
+   },
+   {
+    "sec": "14.5",
+    "label": "14.5",
+    "name": "Optical devices",
+    "page": 80,
+    "removed": true
+   },
+   {
+    "sec": "14.6",
+    "label": "14.6",
+    "name": "Image formation in the eye",
+    "page": 81,
+    "removed": false
+   },
+   {
+    "sec": "14.7",
+    "label": "14.7",
+    "name": "Gravitational lens and acoustic lens",
+    "page": 83,
+    "removed": true
+   },
+   {
+    "sec": "14.8",
+    "label": "14.8",
+    "name": "Dispersion of light by prism",
+    "page": 84,
+    "removed": true
+   }
+  ],
+  "15": [
+   {
+    "sec": "15.1",
+    "label": "15.1",
+    "name": "Electric charge",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "15.2",
+    "label": "15.2",
+    "name": "Electrostatic induction and electroscope",
+    "page": 91,
+    "removed": false
+   },
+   {
+    "sec": "15.3",
+    "label": "15.3",
+    "name": "Applications of electrostatics",
+    "page": 93,
+    "removed": true
+   },
+   {
+    "sec": "15.4",
+    "label": "15.4",
+    "name": "Coulomb's law",
+    "page": 95,
+    "removed": false
+   },
+   {
+    "sec": "15.5",
+    "label": "15.5",
+    "name": "Electric field and field lines",
+    "page": 96,
+    "removed": false
+   },
+   {
+    "sec": "15.6",
+    "label": "15.6",
+    "name": "Conduction of electric charges",
+    "page": 98,
+    "removed": true
+   },
+   {
+    "sec": "15.7",
+    "label": "15.7",
+    "name": "Accumulation of charges",
+    "page": 99,
+    "removed": true
+   }
+  ],
+  "16": [
+   {
+    "sec": "16.1",
+    "label": "16.1",
+    "name": "Electric current",
+    "page": 106,
+    "removed": false
+   },
+   {
+    "sec": "16.2",
+    "label": "16.2",
+    "name": "Electromotive force and potential difference",
+    "page": 108,
+    "removed": false
+   },
+   {
+    "sec": "16.3",
+    "label": "16.3",
+    "name": "Ohm's law",
+    "page": 112,
+    "removed": false
+   },
+   {
+    "sec": "16.4",
+    "label": "16.4",
+    "name": "Combination of resistances",
+    "page": 113,
+    "removed": true
+   },
+   {
+    "sec": "16.5",
+    "label": "16.5",
+    "name": "Electrical resistivity",
+    "page": 115,
+    "removed": false
+   },
+   {
+    "sec": "16.6",
+    "label": "16.6",
+    "name": "Potential divider, thermistors and LDRs",
+    "page": 116,
+    "removed": false
+   },
+   {
+    "sec": "16.7",
+    "label": "16.7",
+    "name": "Resistor colour codes",
+    "page": 117,
+    "removed": true
+   },
+   {
+    "sec": "16.8",
+    "label": "16.8",
+    "name": "Common uses of electricity",
+    "page": 119,
+    "removed": true
+   },
+   {
+    "sec": "16.9",
+    "label": "16.9",
+    "name": "Electric power, Joule's law and kWh",
+    "page": 119,
+    "removed": false
+   },
+   {
+    "sec": "16.10",
+    "label": "16.10",
+    "name": "Household circuits and safety",
+    "page": 121,
+    "removed": true
+   }
+  ],
+  "17": [
+   {
+    "sec": "17.1",
+    "label": "17.1",
+    "name": "Magnetic effects of steady current",
+    "page": 127,
+    "removed": false
+   },
+   {
+    "sec": "17.2",
+    "label": "17.2",
+    "name": "Force on a current-carrying conductor",
+    "page": 130,
+    "removed": false
+   },
+   {
+    "sec": "17.3",
+    "label": "17.3",
+    "name": "Turning effect on a current-carrying coil",
+    "page": 131,
+    "removed": false
+   },
+   {
+    "sec": "17.4",
+    "label": "17.4",
+    "name": "Electric motor",
+    "page": 132,
+    "removed": true
+   },
+   {
+    "sec": "17.5",
+    "label": "17.5",
+    "name": "Uses of magnetic effects of current",
+    "page": 133,
+    "removed": true
+   },
+   {
+    "sec": "17.6",
+    "label": "17.6",
+    "name": "Earth's magnetic field",
+    "page": 135,
+    "removed": false
+   }
+  ],
+  "18": [
+   {
+    "sec": "18.1",
+    "label": "18.1",
+    "name": "Electromagnetic induction, Faraday's and Lenz's laws",
+    "page": 139,
+    "removed": false
+   },
+   {
+    "sec": "18.2",
+    "label": "18.2",
+    "name": "A.C. generator",
+    "page": 143,
+    "removed": true
+   },
+   {
+    "sec": "18.3",
+    "label": "18.3",
+    "name": "Transformer",
+    "page": 144,
+    "removed": false
+   },
+   {
+    "sec": "18.4",
+    "label": "18.4",
+    "name": "Deflection of electron beam",
+    "page": 146,
+    "removed": true
+   },
+   {
+    "sec": "18.5",
+    "label": "18.5",
+    "name": "Waveform on oscilloscope",
+    "page": 147,
+    "removed": true
+   },
+   {
+    "sec": "18.6",
+    "label": "18.6",
+    "name": "Scattering of light",
+    "page": 149,
+    "removed": true
+   },
+   {
+    "sec": "18.7",
+    "label": "18.7",
+    "name": "Particle nature of light",
+    "page": 150,
+    "removed": false
+   }
+  ],
+  "19": [
+   {
+    "sec": "19.1",
+    "label": "19.1",
+    "name": "Semiconductors, diodes and LEDs",
+    "page": 154,
+    "removed": false
+   },
+   {
+    "sec": "19.2",
+    "label": "19.2",
+    "name": "Analog and digital electronics",
+    "page": 158,
+    "removed": true
+   },
+   {
+    "sec": "19.3",
+    "label": "19.3",
+    "name": "Boolean logic",
+    "page": 159,
+    "removed": true
+   },
+   {
+    "sec": "19.4",
+    "label": "19.4",
+    "name": "Logic gates",
+    "page": 161,
+    "removed": false
+   },
+   {
+    "sec": "19.5",
+    "label": "19.5",
+    "name": "Applications of logic gates",
+    "page": 163,
+    "removed": true
+   }
+  ],
+  "20": [
+   {
+    "sec": "20.1",
+    "label": "20.1",
+    "name": "Atomic structure",
+    "page": 168,
+    "removed": true
+   },
+   {
+    "sec": "20.2",
+    "label": "20.2",
+    "name": "Atomic nucleus",
+    "page": 169,
+    "removed": true
+   },
+   {
+    "sec": "20.3",
+    "label": "20.3",
+    "name": "Isotopes",
+    "page": 170,
+    "removed": true
+   },
+   {
+    "sec": "20.4",
+    "label": "20.4",
+    "name": "Radioactivity and alpha, beta, gamma radiations",
+    "page": 171,
+    "removed": false
+   },
+   {
+    "sec": "20.5",
+    "label": "20.5",
+    "name": "Radioactive decay",
+    "page": 173,
+    "removed": true
+   },
+   {
+    "sec": "20.6",
+    "label": "20.6",
+    "name": "Nuclear reactions: fission and fusion",
+    "page": 175,
+    "removed": false
+   },
+   {
+    "sec": "20.7",
+    "label": "20.7",
+    "name": "Interconversion of matter and energy",
+    "page": 177,
+    "removed": false
+   },
+   {
+    "sec": "20.8",
+    "label": "20.8",
+    "name": "Activity, half-life and carbon dating",
+    "page": 178,
+    "removed": false
+   },
+   {
+    "sec": "20.9",
+    "label": "20.9",
+    "name": "Effects and uses of nuclear radiation",
+    "page": 181,
+    "removed": true
+   }
+  ],
+  "21": [
+   {
+    "sec": "21.1",
+    "label": "21.1",
+    "name": "Sun and planetary data",
+    "page": 187,
+    "removed": true
+   },
+   {
+    "sec": "21.2",
+    "label": "21.2",
+    "name": "Global warming and geothermal activity",
+    "page": 190,
+    "removed": false
+   },
+   {
+    "sec": "21.3",
+    "label": "21.3",
+    "name": "Radiation exposure",
+    "page": 193,
+    "removed": false
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 """Build the app's data files from the question drafts.
-Usage: python3 scripts/export_bank.py            (all subjects)
+Usage: python3 scripts/export_bank.py            (all subjects; class 10 entries are named e.g. physics10)
        python3 scripts/export_bank.py chemistry  (one subject)
 For each subject:
 - src/data/banks/punjab-9-<subject>.json      (textbook-based questions)
@@ -43,6 +43,10 @@ SUBJECTS = {
                      # 2026 papers: any 4 of 6 short questions (2 marks); Q5-Q7 one 8-mark question each, attempt any 2
                      short_default=(4, 2), long_attempt=2, long_rule={}, long_note="Attempt any 2 questions.",
                      long_note_rule={}, short_rule={}),
+    "physics10": dict(subject="physics", cls=10, prefix="P10", textbook="PECTAA 2026-27, English medium",
+                      drafts=["scripts/drafts/physics10_ch10_15.py", "scripts/drafts/physics10_ch16_21.py"],
+                      long_marks={"a": 4, "b": 5}, long_kind={"a": "descriptive", "b": "numerical"},
+                      oldpapers="scripts/drafts/oldpapers_p10.py", short_rule={}),
 }
 
 def load(path):
@@ -50,9 +54,10 @@ def load(path):
     exec(open(path).read(), ns)
     return ns
 
-def export(subject, cfg):
+def export(name, cfg):
+    subject, cls = cfg.get("subject", name), cfg.get("cls", 9)
     drafts = [load(p) for p in cfg["drafts"] if os.path.exists(p)]
-    bank = {"board": "punjab", "class": 9, "subject": subject, "textbook": cfg["textbook"], "mcq": [], "short": [], "long": []}
+    bank = {"board": "punjab", "class": cls, "subject": subject, "textbook": cfg["textbook"], "mcq": [], "short": [], "long": []}
     count = collections.Counter()
 
     def nid(ch, kind):
@@ -78,8 +83,8 @@ def export(subject, cfg):
                 bank["long"].append({"id": nid(q["ch"], "L" + part.upper()), "ch": q["ch"], "sec": q["sec"], "page": q["page"],
                                      "diff": q["diff"], "part": part, "marks": cfg["long_marks"][part], "kind": kind, "q": q["q"],
                                      "ans": q["ans"], "status": "draft"})
-    json.dump(bank, open(f"src/data/banks/punjab-9-{subject}.json", "w"), ensure_ascii=False, indent=1)
-    print(subject, "bank:", {k: len(v) for k, v in bank.items() if isinstance(v, list)}, "answers:", dict(collections.Counter(q["a"] for q in bank["mcq"])))
+    json.dump(bank, open(f"src/data/banks/punjab-{cls}-{subject}.json", "w"), ensure_ascii=False, indent=1)
+    print(name, "bank:", {k: len(v) for k, v in bank.items() if isinstance(v, list)}, "answers:", dict(collections.Counter(q["a"] for q in bank["mcq"])))
 
     op = load(cfg["oldpapers"])["PAPERS"]
     seen = collections.defaultdict(set)
@@ -108,11 +113,11 @@ def export(subject, cfg):
             paper["longAttempt"] = cfg["long_rule"].get(p["year"], cfg["long_attempt"])
             paper["longNote"] = cfg["long_note_rule"].get(p["year"], cfg["long_note"])
         papers.append(paper)
-    out = {"subject": subject, "class": 9, "board": "punjab",
+    out = {"subject": subject, "class": cls, "board": "punjab",
            "about": "Annual board papers typed from scans (physics, chemistry, biology, maths: 2022-2025, old textbook; computer: 2026 only). st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
            "papers": papers}
-    json.dump(out, open(f"src/data/oldpapers-punjab-9-{subject}.json", "w"), ensure_ascii=False, indent=1)
-    print(subject, "old papers:", len(papers), "questions:", sum(len(p["items"]) for p in papers))
+    json.dump(out, open(f"src/data/oldpapers-punjab-{cls}-{subject}.json", "w"), ensure_ascii=False, indent=1)
+    print(name, "old papers:", len(papers), "questions:", sum(len(p["items"]) for p in papers))
 
 for s in (sys.argv[1:] or SUBJECTS):
     export(s, SUBJECTS[s])

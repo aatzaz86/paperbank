@@ -1,7 +1,7 @@
 """Urdu translation helper.
   python3 scripts/urdu_todo.py <subject> list [start] [count]   -> prints untranslated English strings, numbered (stable order)
   python3 scripts/urdu_todo.py <subject> merge <file>           -> merges lines "N|urdu" from file into src/data/urdu/punjab-9-<subject>.json
-  python3 scripts/urdu_todo.py <subject> stats
+  python3 scripts/urdu_todo.py <subject> stats        (class 10: physics10, chemistry10, ...)
 Strings: question text of bank questions and of board questions in the 2027 syllabus (cur/rem), and MCQ options with words.
 In Urdu, ⟨ ⟩ marks text that must read left-to-right (formulas, symbols, English names)."""
 import json, re, sys
@@ -10,9 +10,15 @@ def needs(s):
     s2 = re.sub(r"\b(sin|cos|tan|cot|sec|cosec|log|ln|antilog|mod|LCM|HCF|cm|mm|km|kg|mol|min)\b", "", s)
     return re.search(r"[A-Za-z]{3,}", s2) is not None or re.search(r"\b(is|an|of|to|in|on|if|or|at|by|as|be|it)\b", s2) is not None
 
-def strings(subject):
-    b = json.load(open(f"src/data/banks/punjab-9-{subject}.json"))
-    o = json.load(open(f"src/data/oldpapers-punjab-9-{subject}.json"))
+def split(name):
+    """physics -> (physics, 9); physics10 -> (physics, 10)"""
+    m = re.match(r"([a-z]+?)(10)?$", name)
+    return m.group(1), int(m.group(2) or 9)
+
+def strings(name):
+    subject, cls = split(name)
+    b = json.load(open(f"src/data/banks/punjab-{cls}-{subject}.json"))
+    o = json.load(open(f"src/data/oldpapers-punjab-{cls}-{subject}.json"))
     out, seen = [], set()
     def add(t):
         if t and t not in seen and needs(t):
@@ -30,7 +36,8 @@ def strings(subject):
 
 def main():
     subject, cmd = sys.argv[1], sys.argv[2]
-    path = f"src/data/urdu/punjab-9-{subject}.json"
+    sub, cls = split(subject)
+    path = f"src/data/urdu/punjab-{cls}-{sub}.json"
     have = json.load(open(path))
     allS = strings(subject)
     if cmd == "stats":

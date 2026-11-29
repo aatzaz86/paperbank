@@ -1,0 +1,5770 @@
+{
+ "subject": "physics",
+ "class": 10,
+ "board": "punjab",
+ "about": "Annual board papers typed from scans (physics, chemistry, biology, maths: 2022-2025, old textbook; computer: 2026 only). st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
+ "papers": [
+  {
+   "id": "2025-G1",
+   "year": 2025,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2025-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Half-life of an isotope is one day. What quantity remains after 2 days?",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "half-life-fraction",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "Half",
+      "One quarter",
+      "One eighth",
+      "None of these"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The presence of a magnetic field can be detected by a:",
+     "ch": 17,
+     "sec": "17.1",
+     "st": "cur",
+     "key": "detect-magnetic-field",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "small mass",
+      "stationary positive charge",
+      "stationary negative charge",
+      "magnetic compass"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Ohm's law is:",
+     "ch": 16,
+     "sec": "16.3",
+     "st": "cur",
+     "key": "ohms-law-formula",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "I × V = R",
+      "V = R/I",
+      "V = I/R",
+      "V = IR"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "If the mass of the bob is increased 3 times, the time period of a simple pendulum:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pendulum-mass",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "increases",
+      "remains the same",
+      "decreases",
+      "all of these"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The refractive index of ice is:",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "refractive-index-value",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "1.30",
+      "1.31",
+      "1.32",
+      "1.33"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Sound is which form of energy?",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sound-energy-form",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2025-G1"
+     ],
+     "o": [
+      "Electrical",
+      "Mechanical",
+      "Thermal",
+      "Chemical"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "One byte is equal to:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "byte-bits",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "8 bits",
+      "16 bits",
+      "64 bits",
+      "128 bits"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "A positive electric charge:",
+     "ch": 15,
+     "sec": "15.1",
+     "st": "cur",
+     "key": "like-charges",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2024-G2"
+     ],
+     "o": [
+      "attracts positive",
+      "attracts neutral",
+      "repels positive",
+      "repels neutral"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which of these does not change during refraction of light?",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "refraction-frequency",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2"
+     ],
+     "o": [
+      "Speed",
+      "Frequency",
+      "Direction",
+      "Wavelength"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The output of a NAND gate is zero if:",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "nand-output",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "A = 0, B = 0",
+      "A = 1, B = 1",
+      "A = 0, B = 1",
+      "A = 1, B = 0"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The equivalent resistance of two equal resistors in series is 8 Ω. In parallel it will be:",
+     "ch": 16,
+     "sec": "16.4",
+     "st": "rem",
+     "key": "series-parallel-equal",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "2 Ω",
+      "4 Ω",
+      "8 Ω",
+      "12 Ω"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "In computer terminology, information means:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-define",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "o": [
+      "any data",
+      "raw data",
+      "processed data",
+      "large data"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Differentiate between compression and rarefaction.",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "compression-rarefaction",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Write two properties of simple harmonic motion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "shm-properties",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "What is spring constant? Write its formula.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "spring-constant",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Does electric potential depend upon the test charge?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "potential-test-charge",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "How would you define potential difference between two points? Define its unit.",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "potential-difference-define",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is meant by Faraday cage?",
+     "ch": 15,
+     "sec": "15.7",
+     "st": "rem",
+     "key": "faraday-cage",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Write the symbol and truth table of a NAND gate.",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "nand-gate",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What do you know about the discovery of the electron?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "electron-discovery",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Write two methods to reduce noise pollution.",
+     "ch": 13,
+     "sec": "13.7",
+     "st": "rem",
+     "key": "noise-pollution",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define intensity level of sound and write its unit.",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "intensity-level",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Differentiate between noise and music.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "noise-music",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What is current? Also write its formula.",
+     "ch": 16,
+     "sec": "16.1",
+     "st": "cur",
+     "key": "current-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define the unit of resistance.",
+     "ch": 16,
+     "sec": "16.3",
+     "st": "cur",
+     "key": "ohm-define",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Describe Joule's law and write its formula.",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "joules-law",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Define fax machine.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "fax-machine",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Write down two uses of the internet.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "internet-uses",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is the difference between regular and irregular reflection?",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "regular-irregular-reflection",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What is the mirror formula? Write its mathematical form.",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "mirror-formula",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "An object is placed 6 cm in front of a concave mirror of focal length 10 cm. Determine the position of the image.",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "mirror-image-position",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Define the right-hand grip rule.",
+     "ch": 17,
+     "sec": "17.1",
+     "st": "cur",
+     "key": "right-hand-grip-rule",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is a D.C. motor?",
+     "ch": 17,
+     "sec": "17.4",
+     "st": "rem",
+     "key": "dc-motor",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "State the principle of an A.C. generator.",
+     "ch": 18,
+     "sec": "18.2",
+     "st": "rem",
+     "key": "ac-generator",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is atomic number? Write its symbol.",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "atomic-number",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Find the number of protons and neutrons in the nuclide ¹³₆X.",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "protons-neutrons-nuclide",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Describe the construction of a ripple tank and hence explain the phenomena of reflection and diffraction.",
+     "ch": 12,
+     "sec": "12.4",
+     "st": "rem",
+     "key": "ripple-tank",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "How many negatively charged particles would carry a charge of 100 μC? (Charge on one particle = 1.6 × 10⁻¹⁹ C)",
+     "ch": 15,
+     "sec": "15.1",
+     "st": "cur",
+     "key": "number-of-electrons",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Explain the parallel combination of resistors with the help of a diagram.",
+     "ch": 16,
+     "sec": "16.4",
+     "st": "rem",
+     "key": "parallel-resistors",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A marine survey ship sends a sound wave straight to the seabed and receives an echo 1.5 s later. The speed of sound in sea water is 1500 m s⁻¹. Find the depth of the sea.",
+     "ch": 13,
+     "sec": "13.6",
+     "st": "cur",
+     "key": "sonar-depth",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is a transformer? State the principle of its working and write a note on its types.",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "A convex lens of focal length 6 cm is used to form a virtual image three times the size of the object. Where must the lens be placed?",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "lens-virtual-image",
+     "asked": 1,
+     "papers": [
+      "2025-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2025-G2",
+   "year": 2025,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2025-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The relation between v, f and λ of a wave is:",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "wave-equation",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G1"
+     ],
+     "o": [
+      "vf = λ",
+      "fλ = v",
+      "vλ = f",
+      "v = λ/f"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Sound is which form of energy?",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sound-energy-form",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2025-G1"
+     ],
+     "o": [
+      "Mechanical",
+      "Electrical",
+      "Thermal",
+      "Chemical"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The SI unit of capacitance of a capacitor is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitance-unit",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "V (volt)",
+      "A (ampere)",
+      "F (farad)",
+      "N (newton)"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Which quantity does not change during refraction of light?",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "refraction-frequency",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2"
+     ],
+     "o": [
+      "its direction",
+      "its speed",
+      "its wavelength",
+      "its frequency"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Five joules of work is needed to shift 10 C of charge from one place to another. The potential difference between the places is:",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "pd-work-charge",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "0.5 V",
+      "2 V",
+      "5 V",
+      "10 V"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "An electric current in conductors is due to the flow of:",
+     "ch": 16,
+     "sec": "16.1",
+     "st": "cur",
+     "key": "current-carriers",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "positive ions",
+      "negative ions",
+      "positive charges",
+      "free electrons"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The direction of induced e.m.f. in a circuit is in accordance with the conservation of:",
+     "ch": 18,
+     "sec": "18.1",
+     "st": "cur",
+     "key": "lenz-conservation",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ],
+     "o": [
+      "mass",
+      "energy",
+      "charge",
+      "momentum"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The half-life of carbon-14 is:",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "carbon14-half-life",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "123 years",
+      "30 years",
+      "5730 years",
+      "7530 years"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The process by which electrons are emitted by a hot metal surface is known as:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "thermionic-emission",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "boiling",
+      "evaporation",
+      "conduction",
+      "thermionic emission"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2025-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "What does the term e-mail stand for?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "email",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Emergency mail",
+      "Electronic mail",
+      "Extra mail",
+      "External mail"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2025-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Release of energy by the Sun is due to:",
+     "ch": 20,
+     "sec": "20.6",
+     "st": "cur",
+     "key": "sun-fusion",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "nuclear fission",
+      "chemical reaction",
+      "nuclear fusion",
+      "burning of gases"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2025-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The formula for electric potential is:",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "potential-formula",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "o": [
+      "V = W/q",
+      "V = qW",
+      "V = q/W",
+      "V = 2qW"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2025-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Write down the formula of spring constant and its SI unit.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "spring-constant",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Define restoring force.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "restoring-force",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Write down two features of simple harmonic motion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "shm-properties",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Define electric intensity and write down its SI unit.",
+     "ch": 15,
+     "sec": "15.5",
+     "st": "cur",
+     "key": "electric-intensity",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Define electric potential and write down its SI unit.",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "potential-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write down two uses of capacitors.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitor-uses",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "What is the difference between ADC and DAC?",
+     "ch": 19,
+     "sec": "19.2",
+     "st": "rem",
+     "key": "adc-dac",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Define electronics.",
+     "ch": 19,
+     "sec": "19.1",
+     "st": "cur",
+     "key": "electronics-define",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "How is sound produced?",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sound-production",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define quality of sound.",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "sound-quality",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is meant by silent whistle?",
+     "ch": 13,
+     "sec": "13.6",
+     "st": "cur",
+     "key": "silent-whistle",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define current and write down its formula.",
+     "ch": 16,
+     "sec": "16.1",
+     "st": "cur",
+     "key": "current-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What is meant by e.m.f.?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "emf-define",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Find R if V = 60 V and I = 2 A.",
+     "ch": 16,
+     "sec": "16.3",
+     "st": "cur",
+     "key": "ohms-law-numeric",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "What do you know about radio waves?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "radio-waves",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Define information.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-define",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Write down the laws of reflection.",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "laws-of-reflection",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Define refractive index.",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "refractive-index",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What is a pinhole camera?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pinhole-camera",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Describe Fleming's left-hand rule.",
+     "ch": 17,
+     "sec": "17.2",
+     "st": "cur",
+     "key": "flemings-left-hand-rule",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "A transformer supplies 12 V to a model train that draws 0.8 A. Calculate the current in the primary coil if the AC source voltage is 240 V.",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer-current",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What is the basic difference between a generator and a motor?",
+     "ch": 18,
+     "sec": "18.2",
+     "st": "rem",
+     "key": "generator-motor",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Write down the definitions of atomic number and atomic mass number.",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "atomic-number",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define isotopes and write down one example.",
+     "ch": 20,
+     "sec": "20.3",
+     "st": "rem",
+     "key": "isotopes",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2025-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "What is a ripple tank? Explain refraction of waves with reference to the ripple tank.",
+     "ch": 12,
+     "sec": "12.4",
+     "st": "rem",
+     "key": "ripple-tank",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A point charge of +2 C is transferred from a point at potential 100 V to a point at potential 50 V. What would be the energy supplied by the charge?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "energy-potential-charge",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Define loudness of sound. On what factors does the loudness of sound depend? Explain.",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A potential difference of 10 V across a conductor drives a current of 1.5 A through it. How much energy is obtained from the current in 2 minutes?",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "electrical-energy",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2025-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Define fission reaction and describe the nuclear fission reaction of uranium-235.",
+     "ch": 20,
+     "sec": "20.6",
+     "st": "cur",
+     "key": "nuclear-fission",
+     "asked": 1,
+     "papers": [
+      "2025-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2025-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "An object 10 cm in front of a convex mirror forms an image 5 cm behind the mirror. What is the focal length of the mirror?",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "mirror-focal-length",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2024-G1",
+   "year": 2024,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2024-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The relation between v, f and λ of a wave is:",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "wave-equation",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G1"
+     ],
+     "o": [
+      "vf = λ",
+      "fλ = v",
+      "λv = f",
+      "v = λ/f"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The loudness of a sound is most closely related to its:",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness-amplitude",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "frequency",
+      "period",
+      "wavelength",
+      "amplitude"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The image formed by a camera is:",
+     "ch": 14,
+     "sec": "14.5",
+     "st": "rem",
+     "key": "camera-image",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "real, inverted and diminished",
+      "virtual, upright and diminished",
+      "virtual, upright and magnified",
+      "real, inverted and magnified"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Capacitance is defined as:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitance-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "VC",
+      "QV",
+      "Q/V",
+      "V/Q"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "What happens to the brightness of lamps connected in series as more lamps are added?",
+     "ch": 16,
+     "sec": "16.4",
+     "st": "rem",
+     "key": "series-lamps",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "increases",
+      "decreases",
+      "remains the same",
+      "cannot be predicted"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The turns ratio of a transformer is 10. It means:",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "turns-ratio",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "Iₛ = 10Iₚ",
+      "Nₛ = Nₚ/10",
+      "Nₛ = 10Nₚ",
+      "Vₛ = Vₚ/10"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The logical operation performed by the gate shown (an AND symbol with a small circle at its output) is:",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "nand-symbol",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "NAND",
+      "NOR",
+      "AND",
+      "OR"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "From which of the following can we get information about almost everything?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "internet-information",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "Books",
+      "Teacher",
+      "Computer",
+      "Internet"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The half-life of a certain isotope is one day. What quantity of the isotope remains after two days?",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "half-life-fraction",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "One-half",
+      "One-quarter",
+      "One-eighth",
+      "None of these"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Which is used for the diagnosis of brain tumour?",
+     "ch": 20,
+     "sec": "20.9",
+     "st": "rem",
+     "key": "radioisotope-uses",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "P-32",
+      "I-131",
+      "H-3",
+      "N-152"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Which refers to computer programmes and the manuals that support them?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "software-define",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "Data",
+      "Hardware",
+      "Software",
+      "Information"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "To make a burglar alarm we use a:",
+     "ch": 19,
+     "sec": "19.5",
+     "st": "rem",
+     "key": "burglar-alarm",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "o": [
+      "NOT gate",
+      "OR gate",
+      "NOR gate",
+      "NAND gate"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define time period and frequency.",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "period-frequency",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "If 100 waves pass through a point of a medium in 20 seconds, what is the frequency of the waves?",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "frequency-numeric",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Give several examples of motion in everyday life that are simple harmonic motion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "shm-examples",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Write some uses of capacitors.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitor-uses",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write two characteristics of series combination of capacitors.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitors-series",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is the difference between a fixed capacitor and a variable capacitor?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitor-types",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "What is the difference between a cell and a battery?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "cell-battery",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Define resistance and write its unit.",
+     "ch": 16,
+     "sec": "16.5",
+     "st": "cur",
+     "key": "resistance-define",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define loudness of sound. How does it change with an increase in amplitude?",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "How can you reduce the level of noise pollution?",
+     "ch": 13,
+     "sec": "13.7",
+     "st": "rem",
+     "key": "noise-pollution",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is meant by sonar (sound navigation and ranging)?",
+     "ch": 13,
+     "sec": "13.6",
+     "st": "cur",
+     "key": "sonar",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What is the difference between data and information?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "data-information",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "How are light signals sent through an optical fibre?",
+     "ch": 14,
+     "sec": "14.3",
+     "st": "rem",
+     "key": "optical-fibre",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is the difference between hardware and software?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "hardware-software",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Define atomic number and mass number.",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "atomic-number",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "How can scientists estimate the age of a dead tree using C-14?",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "carbon-dating",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define the power of a lens and write its formula.",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "lens-power",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "According to the sign conventions, when is the object distance taken positive and negative for a spherical mirror?",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "sign-convention",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Describe the principal focus of a convex lens with a ray diagram.",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "principal-focus",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Write two uses of logic gates.",
+     "ch": 19,
+     "sec": "19.5",
+     "st": "rem",
+     "key": "logic-gate-uses",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Draw the symbol of a NOT gate and write its truth table.",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "not-gate",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define the term thermionic emission.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "thermionic-emission",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Write the working principle of an electric motor.",
+     "ch": 17,
+     "sec": "17.4",
+     "st": "rem",
+     "key": "dc-motor",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What is the right-hand rule to determine the magnetic poles of a current-carrying coil?",
+     "ch": 17,
+     "sec": "17.1",
+     "st": "cur",
+     "key": "solenoid-rule",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "What is meant by refraction of waves? Explain the refraction of water waves diagrammatically using a ripple tank.",
+     "ch": 12,
+     "sec": "12.4",
+     "st": "rem",
+     "key": "ripple-tank",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Two capacitors of 6 μF and 12 μF are connected in series with a 12 V battery. Find the equivalent capacitance and the potential difference across each capacitor.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitors-series-numeric",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Explain the transmission of radio waves through space.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "radio-transmission",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A sound wave has a frequency of 2 kHz and wavelength 35 cm. How long will it take to travel 1.5 km?",
+     "ch": 13,
+     "sec": "13.2",
+     "st": "cur",
+     "key": "sound-travel-time",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is an electron gun? How does it work in a CRO?",
+     "ch": 18,
+     "sec": "18.5",
+     "st": "rem",
+     "key": "electron-gun-cro",
+     "asked": 1,
+     "papers": [
+      "2024-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "A step-up transformer has a turns ratio of 1 : 100. An alternating supply of 20 V is connected across the primary coil. What is the secondary voltage?",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer-voltage",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2024-G2",
+   "year": 2024,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2024-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "A positive electric charge:",
+     "ch": 15,
+     "sec": "15.1",
+     "st": "cur",
+     "key": "like-charges",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2024-G2"
+     ],
+     "o": [
+      "attracts other positive charge",
+      "repels other positive charge",
+      "attracts a neutral charge",
+      "repels a neutral charge"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "In a simple pendulum, which component of weight acts as the restoring force?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pendulum-restoring",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "mg sin θ",
+      "mg cos θ",
+      "mg sec θ",
+      "mg cosec θ"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "An AND gate can be formed by using two:",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "and-from-nand",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "NOT gates",
+      "OR gates",
+      "NAND gates",
+      "NOR gates"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Which is an example of longitudinal waves?",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "longitudinal-example",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "sound waves",
+      "light waves",
+      "radio waves",
+      "water waves"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The brain of any computer system is the:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "cpu",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "monitor",
+      "CPU",
+      "memory",
+      "control unit"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Farsightedness can be corrected by using a:",
+     "ch": 14,
+     "sec": "14.6",
+     "st": "cur",
+     "key": "farsightedness-correction",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "diverging mirror",
+      "converging mirror",
+      "diverging lens",
+      "converging lens"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Which quantity is not changed during refraction of light?",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "refraction-frequency",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2024-G2"
+     ],
+     "o": [
+      "its direction",
+      "its speed",
+      "its wavelength",
+      "its frequency"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "What is the power rating of a lamp connected to a 12 V source when it carries 2.5 A current?",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "power-iv",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "4.6 W",
+      "14.5 W",
+      "30 W",
+      "60 W"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The direction of induced e.m.f. in a circuit is in accordance with the conservation of:",
+     "ch": 18,
+     "sec": "18.1",
+     "st": "cur",
+     "key": "lenz-conservation",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ],
+     "o": [
+      "mass",
+      "charge",
+      "momentum",
+      "energy"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2024-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "We can see sound waves by using a/an:",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "oscilloscope-sound",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "microscope",
+      "telescope",
+      "oscilloscope",
+      "stethoscope"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2024-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "A wave transfers:",
+     "ch": 12,
+     "sec": "12.1",
+     "st": "cur",
+     "key": "wave-transfers-energy",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "o": [
+      "energy",
+      "frequency",
+      "wavelength",
+      "velocity"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2024-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Which of these radiations has the greatest penetrating power?",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "gamma-penetration",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "a beta particle",
+      "a gamma ray",
+      "an alpha particle",
+      "all have the same"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2024-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define simple harmonic motion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "shm-define",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "How does damping progressively reduce the amplitude of oscillation?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "damping",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "What is the difference between a cell and a battery?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "cell-battery",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "State Coulomb's law.",
+     "ch": 15,
+     "sec": "15.4",
+     "st": "cur",
+     "key": "coulombs-law",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Define electric potential and write its unit.",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "potential-define",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Two capacitors of 6 μF and 12 μF are connected in parallel with a 12 V battery. Find their equivalent capacitance.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitors-parallel",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Why can electric current not pass through an insulator?",
+     "ch": 15,
+     "sec": "15.6",
+     "st": "rem",
+     "key": "insulator-current",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Define specific resistance and write its unit.",
+     "ch": 16,
+     "sec": "16.5",
+     "st": "cur",
+     "key": "resistivity",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What is meant by intensity of sound? Write its unit.",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "intensity-level",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Write the audible frequency range of bats and rats.",
+     "ch": 13,
+     "sec": "13.6",
+     "st": "cur",
+     "key": "animal-hearing-range",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is meant by echo? Write one use.",
+     "ch": 13,
+     "sec": "13.4",
+     "st": "rem",
+     "key": "echo",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What is the relation between information technology and telecommunication?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "it-telecom",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What do you know about INTELSAT and SATCOM?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "intelsat",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is the difference between hardware and software?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "hardware-software",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "How can we find the need of phosphate fertilizer for a plant?",
+     "ch": 20,
+     "sec": "20.9",
+     "st": "rem",
+     "key": "radioisotope-uses",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "How can we monitor the thyroid gland in the human body?",
+     "ch": 20,
+     "sec": "20.9",
+     "st": "rem",
+     "key": "radioisotope-uses",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "State the laws of refraction of light.",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "laws-of-refraction",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Describe the types of reflection with diagrams.",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "regular-irregular-reflection",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "How is the focal length related to the radius of curvature?",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "focal-length-radius",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What do magnetic field lines show? Explain.",
+     "ch": 17,
+     "sec": "17.1",
+     "st": "cur",
+     "key": "field-lines",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Differentiate between step-up and step-down transformers.",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "step-up-down",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "State the principle of an A.C. generator.",
+     "ch": 18,
+     "sec": "18.2",
+     "st": "rem",
+     "key": "ac-generator",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Define thermionic emission.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "thermionic-emission",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Show that the given circuit (inputs A and B each passed through a NOT gate, then into a NOR gate) acts as an AND gate.",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "nor-to-and",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2024-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Write down the characteristics of the series combination of resistors with a circuit diagram.",
+     "ch": 16,
+     "sec": "16.4",
+     "st": "rem",
+     "key": "series-resistors",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A simple pendulum completes one vibration in two seconds. Calculate its length when g = 10 m s⁻².",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pendulum-length",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write the names of any four parts of a computer-based information system and explain them.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-system",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Carbon-14 has a half-life of 5730 years. How long will it take for the quantity of carbon-14 in a sample to drop to one-eighth of the total quantity?",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "half-life-time",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2024-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Define nuclear fusion and explain it.",
+     "ch": 20,
+     "sec": "20.6",
+     "st": "cur",
+     "key": "nuclear-fusion",
+     "asked": 1,
+     "papers": [
+      "2024-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2024-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "A sound wave has a frequency of 2 kHz and wavelength of 35 cm. How long will it take to travel 1.5 km?",
+     "ch": 13,
+     "sec": "13.2",
+     "st": "cur",
+     "key": "sound-travel-time",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2024-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2023-G1",
+   "year": 2023,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2023-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The half-life of a certain isotope is one day. What quantity of the isotope remains after two days?",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "half-life-fraction",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "One-half",
+      "One-quarter",
+      "One-eighth",
+      "One-sixteenth"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The brain of any computer system is the:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "cpu",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "monitor",
+      "memory",
+      "CPU",
+      "control unit"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The particles emitted from a hot cathode surface are called:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "thermionic-emission",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "positive ions",
+      "negative ions",
+      "protons",
+      "electrons"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "If the current in a wire placed perpendicular to a magnetic field increases, the force on the wire:",
+     "ch": 17,
+     "sec": "17.2",
+     "st": "cur",
+     "key": "force-current",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "increases",
+      "decreases",
+      "remains the same",
+      "will be zero"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "What is the power rating of a lamp connected to a 12 V source when it carries 2.5 A current?",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "power-iv",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "60 W",
+      "30 W",
+      "14.5 W",
+      "4.8 W"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Capacitance is defined as:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitance-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "VC",
+      "QV",
+      "Q/V",
+      "V/Q"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2023-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The index of refraction depends on the:",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "refractive-index-speed",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "object distance",
+      "image distance",
+      "focal length",
+      "speed of light"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "How does sound travel from its source to your ear?",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sound-propagation",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "by changes in air pressure",
+      "by vibration in wire or string",
+      "by electromagnetic waves",
+      "by infrared waves"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "When water waves enter the region of shallow water, their wavelength:",
+     "ch": 12,
+     "sec": "12.4",
+     "st": "rem",
+     "key": "shallow-water-wavelength",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "remains the same",
+      "becomes zero",
+      "increases",
+      "decreases"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The intensity of sound of a lawn mower is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "lawn-mower-intensity",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "10¹ W m⁻²",
+      "10⁻² W m⁻²",
+      "10⁻⁵ W m⁻²",
+      "10⁻⁸ W m⁻²"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The half-life of cobalt-60 is:",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "cobalt-half-life",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "2.85 years",
+      "12.3 years",
+      "30 years",
+      "40 years"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The power of a hair dryer is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "hair-dryer-power",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "o": [
+      "1500 watts",
+      "1200 watts",
+      "800 watts",
+      "1000 watts"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What are the two components of a CRO?",
+     "ch": 18,
+     "sec": "18.5",
+     "st": "rem",
+     "key": "cro",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Draw a labelled diagram of a ball and bowl system.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ball-bowl",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "State the laws of refraction of light.",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "laws-of-refraction",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "What is restoring force? Give an example.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "restoring-force",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Define electromagnetic waves with an example.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "em-waves",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is an electron gun?",
+     "ch": 18,
+     "sec": "18.5",
+     "st": "rem",
+     "key": "electron-gun-cro",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Differentiate between convex and concave mirrors.",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "convex-concave-mirror",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What is meant by critical angle? Draw its diagram.",
+     "ch": 14,
+     "sec": "14.2R",
+     "st": "rem",
+     "key": "critical-angle",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define loudness of sound.",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "What is meant by intensity level of sound? What is its unit?",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "intensity-level",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define capacitor and write its formula.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitance-define",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Draw a labelled diagram of an electroscope.",
+     "ch": 15,
+     "sec": "15.2",
+     "st": "cur",
+     "key": "electroscope",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Which instrument is used to observe sound waves?",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "oscilloscope-sound",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is meant by primary memory?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "primary-memory",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "What is ATM? Write one of its advantages.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "atm",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is electronic mail (e-mail)? Write one of its benefits.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "email",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is mutual induction?",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "mutual-induction",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Describe Fleming's left-hand rule to find the direction of force.",
+     "ch": 17,
+     "sec": "17.2",
+     "st": "cur",
+     "key": "flemings-left-hand-rule",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Differentiate between direct current and alternating current.",
+     "ch": 16,
+     "sec": "16.1",
+     "st": "cur",
+     "key": "dc-ac",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Differentiate between natural and artificial radioactivity.",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "natural-artificial-radioactivity",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is cosmic radiation? Give examples.",
+     "ch": 21,
+     "sec": "21.3",
+     "st": "cur",
+     "key": "cosmic-radiation",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "How can potential difference be measured?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "voltmeter",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "How many watt-hours are there in 1000 joules?",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "watt-hour",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What is ionization? What is its power?",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "ionization",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "What is a prism? Explain with a diagram the path of light through a prism. Also define angle of deviation.",
+     "ch": 14,
+     "sec": "14.2R",
+     "st": "rem",
+     "key": "prism",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A pendulum of length 0.99 m is taken to the Moon by an astronaut. Its period is 4.9 s. What is the value of g on the surface of the Moon?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pendulum-moon",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Explain electrostatics with the example of electrostatic powder spray painting.",
+     "ch": 15,
+     "sec": "15.3",
+     "st": "rem",
+     "key": "electrostatic-applications",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "If the intensity level of sound at Anarkali Bazaar, Lahore is 80 dB, what will be the intensity of sound there?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "intensity-level-numeric",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is meant by half-life? Explain with the help of a graph.",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "half-life",
+     "asked": 1,
+     "papers": [
+      "2023-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "A step-up transformer has a turns ratio of 1 : 100. An alternating supply of 20 V is connected across the primary coil. What is the secondary voltage?",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer-voltage",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2023-G2",
+   "year": 2023,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2023-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Which of the following is not processing?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "data-processing",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "arranging",
+      "manipulating",
+      "calculating",
+      "gathering"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "A device which converts mechanical energy into electrical energy is called a/an:",
+     "ch": 18,
+     "sec": "18.2",
+     "st": "rem",
+     "key": "generator-energy",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "A.C. generator",
+      "D.C. motor",
+      "transformer",
+      "electroscope"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The speed of light in water is:",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "speed-light-water",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "2.3 × 10⁸ m s⁻¹",
+      "3.0 × 10⁸ m s⁻¹",
+      "2.5 × 10⁸ m s⁻¹",
+      "2.0 × 10⁸ m s⁻¹"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The process by which electrons are emitted by a hot metal surface is known as:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "thermionic-emission",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "boiling",
+      "evaporation",
+      "conduction",
+      "thermionic emission"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Which part of a D.C. motor reverses the direction of current through the coil every half cycle?",
+     "ch": 17,
+     "sec": "17.4",
+     "st": "rem",
+     "key": "commutator",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "armature",
+      "commutator",
+      "brushes",
+      "slip rings"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The loudness of a sound is most closely related to its:",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness-amplitude",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "frequency",
+      "period",
+      "wavelength",
+      "amplitude"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2023-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The image formed by a camera is:",
+     "ch": 14,
+     "sec": "14.5",
+     "st": "rem",
+     "key": "camera-image",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "real, inverted and diminished",
+      "virtual, upright and diminished",
+      "virtual, upright and magnified",
+      "real, inverted and magnified"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Capacitance is defined as:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitance-define",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "VC",
+      "Q/V",
+      "QV",
+      "V/Q"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The number of neutrons in the uranium isotope ²³⁸₉₂U is:",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "protons-neutrons-nuclide",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "92",
+      "146",
+      "238",
+      "330"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "When did Graham Bell make a simple telephone?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "telephone",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "1876",
+      "1886",
+      "1870",
+      "1867"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "What happens to the brightness of lamps connected in series as more and more lamps are added?",
+     "ch": 16,
+     "sec": "16.4",
+     "st": "rem",
+     "key": "series-lamps",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ],
+     "o": [
+      "increases",
+      "decreases",
+      "remains the same",
+      "cannot be predicted"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2023-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "When a heavy nucleus splits into two lighter nuclei, the process would:",
+     "ch": 20,
+     "sec": "20.6",
+     "st": "cur",
+     "key": "fission-energy",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "o": [
+      "release nuclear energy",
+      "absorb nuclear energy",
+      "release chemical energy",
+      "absorb chemical energy"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2023-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Write the two important features of simple harmonic motion.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "shm-properties",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "What is meant by damped oscillations?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "damping",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "What is restoring force? Give an example.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "restoring-force",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Show the types of reflection with diagrams.",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "regular-irregular-reflection",
+     "asked": 3,
+     "papers": [
+      "2025-G1",
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Define Snell's law. Write its formula.",
+     "ch": 14,
+     "sec": "14.2",
+     "st": "cur",
+     "key": "snells-law",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is meant by digitization?",
+     "ch": 19,
+     "sec": "19.2",
+     "st": "rem",
+     "key": "adc-dac",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Write the symbol and truth table of a NOT gate.",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "not-gate",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Explain the deflection of electrons by an electric field.",
+     "ch": 18,
+     "sec": "18.4",
+     "st": "rem",
+     "key": "electron-deflection",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define quality of sound.",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "sound-quality",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Calculate the sound intensity level of rustling of leaves.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "intensity-level-numeric",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define electric field intensity.",
+     "ch": 15,
+     "sec": "15.5",
+     "st": "cur",
+     "key": "electric-intensity",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "In what direction will a positively charged particle move in an electric field?",
+     "ch": 15,
+     "sec": "15.5",
+     "st": "cur",
+     "key": "charge-in-field",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Draw the electric field lines for two opposite and equal point charges.",
+     "ch": 15,
+     "sec": "15.5",
+     "st": "cur",
+     "key": "field-lines-charges",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Write the names of the components of a computer-based information system.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-system",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Why is optical fibre a more useful tool for communication?",
+     "ch": 14,
+     "sec": "14.3",
+     "st": "rem",
+     "key": "optical-fibre",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is the difference between a compact disc and a floppy disk?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "cd-floppy",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define natural radioactivity.",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "natural-artificial-radioactivity",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Write the working principle of an electric motor.",
+     "ch": 17,
+     "sec": "17.4",
+     "st": "rem",
+     "key": "dc-motor",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What is the difference between ohmic and non-ohmic materials?",
+     "ch": 16,
+     "sec": "16.3",
+     "st": "cur",
+     "key": "ohmic-nonohmic",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "State Joule's law. Write its equation.",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "joules-law",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What are cosmic radiations? Give examples.",
+     "ch": 21,
+     "sec": "21.3",
+     "st": "cur",
+     "key": "cosmic-radiation",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Can a transformer operate on D.C.?",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer-dc",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is Lenz's law?",
+     "ch": 18,
+     "sec": "18.1",
+     "st": "cur",
+     "key": "lenz-law",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Write two isotopes of hydrogen.",
+     "ch": 20,
+     "sec": "20.3",
+     "st": "rem",
+     "key": "isotopes",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2023-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Explain the two types of mechanical waves with diagrams.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "transverse-longitudinal",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "An object 10 cm in front of a convex mirror forms an image 5 cm behind the mirror. What is the focal length of the mirror?",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "mirror-focal-length",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2023-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "What is the flow of information? Explain it with a diagram.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-flow",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "The force of repulsion between two identical positive charges is 0.8 N when they are 0.1 m apart. Find the value of each charge.",
+     "ch": 15,
+     "sec": "15.4",
+     "st": "cur",
+     "key": "coulomb-find-charge",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2023-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Define an electromagnet. Draw the circuit of a relay switch and discuss the role of the electromagnet in it.",
+     "ch": 17,
+     "sec": "17.5",
+     "st": "rem",
+     "key": "relay",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2023-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Cobalt-60 is a radioactive element with a half-life of 5.2 years. What fraction of the original sample will be left after 26 years?",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "half-life-fraction-time",
+     "asked": 1,
+     "papers": [
+      "2023-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2022-G1",
+   "year": 2022,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2022-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "What does the term e-mail stand for?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "email",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "Emergency mail",
+      "Electronic mail",
+      "Extra mail",
+      "External mail"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Michael Faraday belonged to:",
+     "ch": 18,
+     "sec": "18.1",
+     "st": "cur",
+     "key": "faraday-country",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "Britain",
+      "USA",
+      "KSA",
+      "Russia"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Release of energy by the Sun is due to:",
+     "ch": 20,
+     "sec": "20.6",
+     "st": "cur",
+     "key": "sun-fusion",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "nuclear fission",
+      "nuclear fusion",
+      "burning of gases",
+      "chemical reaction"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Which characteristic of a wave is independent of the others?",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "amplitude-independent",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "speed",
+      "frequency",
+      "amplitude",
+      "wavelength"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The charge on an alpha particle is:",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "alpha-charge",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "2e",
+      "3e",
+      "4e",
+      "5e"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "For a normal person, the audible frequency range of sound lies between:",
+     "ch": 13,
+     "sec": "13.6",
+     "st": "cur",
+     "key": "audible-range",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "10 Hz - 10 kHz",
+      "20 Hz - 20 kHz",
+      "25 Hz - 25 kHz",
+      "30 Hz - 30 kHz"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "How many components does a CBIS have?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-system",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "2",
+      "3",
+      "5",
+      "6"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The instrument used to detect the nature of charge is the:",
+     "ch": 15,
+     "sec": "15.2",
+     "st": "cur",
+     "key": "electroscope",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "stroboscope",
+      "electroscope",
+      "spectroscope",
+      "microscope"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "An object is 14 cm in front of a convex mirror. The image is 5.8 cm behind the mirror. The focal length of the mirror is:",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "mirror-focal-length",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "−4.1 cm",
+      "−8.2 cm",
+      "−9.9 cm",
+      "−20 cm"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The output of a NAND gate is written as:",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "nand-equation",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "X = A + B",
+      "X = A − B",
+      "X = A·B",
+      "X = NOT(A + B)"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "One watt is equal to:",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "watt-define",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "o": [
+      "J s",
+      "J s⁻¹",
+      "J",
+      "s"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "An AND gate can be formed by using two:",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "and-from-nand",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "NAND gates",
+      "OR gates",
+      "NOR gates",
+      "NOT gates"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What is the cause of flow of current in electrolytes?",
+     "ch": 16,
+     "sec": "16.1",
+     "st": "cur",
+     "key": "current-electrolyte",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "State Ohm's law and write its equation.",
+     "ch": 16,
+     "sec": "16.3",
+     "st": "cur",
+     "key": "ohms-law",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Can magnetic poles be separated? How?",
+     "ch": 17,
+     "sec": "17.1",
+     "st": "cur",
+     "key": "poles-separate",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "What is the right-hand rule to determine the magnetic poles of a current-carrying coil?",
+     "ch": 17,
+     "sec": "17.1",
+     "st": "cur",
+     "key": "solenoid-rule",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write the working principle of an electric motor.",
+     "ch": 17,
+     "sec": "17.4",
+     "st": "rem",
+     "key": "dc-motor",
+     "asked": 4,
+     "papers": [
+      "2025-G1",
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Is it possible for an element to have different types of atoms? Explain.",
+     "ch": 20,
+     "sec": "20.3",
+     "st": "rem",
+     "key": "isotopes",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Give two examples of the production of radioisotopes.",
+     "ch": 20,
+     "sec": "20.9",
+     "st": "rem",
+     "key": "radioisotope-production",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Find the number of protons and neutrons in the nuclide ¹³₆X.",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "protons-neutrons-nuclide",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define loudness. On what factors does the loudness of sound depend?",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define sound waves and give an example.",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sound-waves-define",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Enlist four uses of capacitors.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitor-uses",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define Coulomb's law and write its equation.",
+     "ch": 15,
+     "sec": "15.4",
+     "st": "cur",
+     "key": "coulombs-law",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define the Internet and write two of its services.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "internet-uses",
+     "asked": 2,
+     "papers": [
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is the difference between RAM and ROM?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "ram-rom",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Calculate the frequency of a sound wave of speed 340 m s⁻¹ and wavelength 0.5 m.",
+     "ch": 13,
+     "sec": "13.2",
+     "st": "cur",
+     "key": "sound-frequency-numeric",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What are browsers? Give two examples.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "browsers",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is meant by diffraction of waves?",
+     "ch": 12,
+     "sec": "12.4",
+     "st": "rem",
+     "key": "diffraction",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Define spring constant and write its formula.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "spring-constant",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Describe the conditions for total internal reflection.",
+     "ch": 14,
+     "sec": "14.2R",
+     "st": "rem",
+     "key": "critical-angle",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Differentiate between the core and cladding of an optical fibre.",
+     "ch": 14,
+     "sec": "14.3",
+     "st": "rem",
+     "key": "optical-fibre",
+     "asked": 3,
+     "papers": [
+      "2024-G1",
+      "2023-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is meant by the near point of the eye?",
+     "ch": 14,
+     "sec": "14.6",
+     "st": "cur",
+     "key": "near-point",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "How is the filament heated in an oscilloscope and why is it heated?",
+     "ch": 18,
+     "sec": "18.5",
+     "st": "rem",
+     "key": "electron-gun-cro",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Draw the symbol of an OR gate and write its truth table.",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "or-gate",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "If f = 2 Hz and λ = 0.2 m, calculate the speed and time period.",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "wave-speed-period",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "What is electromagnetic induction? Explain it with an activity.",
+     "ch": 18,
+     "sec": "18.1",
+     "st": "cur",
+     "key": "em-induction",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Ashes from a campfire deep in a cave show carbon-14 activity of only one-eighth of the activity of fresh wood. How long ago was the campfire made? (Half-life of C-14 = 5730 years)",
+     "ch": 20,
+     "sec": "20.8",
+     "st": "cur",
+     "key": "carbon-dating-numeric",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Explain electrostatics with the example of electrostatic powder spray painting.",
+     "ch": 15,
+     "sec": "15.3",
+     "st": "rem",
+     "key": "electrostatic-applications",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A doctor counts 72 heartbeats in one minute. Calculate the frequency and period of the heartbeats.",
+     "ch": 12,
+     "sec": "12.3",
+     "st": "cur",
+     "key": "heartbeat-frequency",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Name the parts of a cathode ray oscilloscope and show them with a diagram.",
+     "ch": 18,
+     "sec": "18.5",
+     "st": "rem",
+     "key": "cro",
+     "asked": 1,
+     "papers": [
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "A pendulum of length 0.99 m is taken to the Moon by an astronaut. Its period is 4.9 s. What is the value of g on the surface of the Moon?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pendulum-moon",
+     "asked": 2,
+     "papers": [
+      "2023-G1",
+      "2022-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2022-G2",
+   "year": 2022,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2022-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "If the length of a pendulum is doubled, its time period will be:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "pendulum-length-period",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "√2 T",
+      "2T",
+      "T/2",
+      "T/√2"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The characteristic of sound by which we can distinguish between two sounds of the same loudness and pitch is called:",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "sound-quality",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "pitch",
+      "quality",
+      "loudness",
+      "intensity"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The image formed by a concave mirror is:",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "concave-mirror-image",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "real",
+      "virtual",
+      "real or virtual",
+      "real and virtual"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Two capacitors of 12 μF and 6 μF are connected in parallel with a 12 V battery. The equivalent capacitance is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "capacitors-parallel",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "6 μF",
+      "12 μF",
+      "1.2 μF",
+      "18 μF"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "What is the voltage across a 3 Ω resistor when 6 A of current passes through it?",
+     "ch": 16,
+     "sec": "16.3",
+     "st": "cur",
+     "key": "ohms-law-numeric",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "36 V",
+      "9 V",
+      "18 V",
+      "2 V"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "An application of mutual induction is the:",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "mutual-induction",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "D.C. motor",
+      "transformer",
+      "relay",
+      "A.C. motor"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The Boolean expression for a NAND gate is:",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "nand-equation",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "X = NOT(A·B)",
+      "X = A·B",
+      "X = NOT(A + B)",
+      "X = A + B"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The number of components of a computer-based information system is:",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "information-system",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2022-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which of these radiations has the greatest penetrating power?",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "gamma-penetration",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "gamma rays",
+      "alpha particles",
+      "beta particles",
+      "all have the same"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The number of protons in ²³⁸₉₂U is:",
+     "ch": 20,
+     "sec": "20.2",
+     "st": "rem",
+     "key": "protons-neutrons-nuclide",
+     "asked": 2,
+     "papers": [
+      "2023-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "146",
+      "238",
+      "196",
+      "92"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2022-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "A current of 3 A flows through a wire for one minute. The charge that passes is:",
+     "ch": 16,
+     "sec": "16.1",
+     "st": "cur",
+     "key": "charge-current-time",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "3 C",
+      "180 C",
+      "180 × 10⁻³ C",
+      "20 C"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2022-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The unit of sound intensity is:",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "intensity-unit",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "o": [
+      "W m⁻²",
+      "W m⁻¹",
+      "W m²",
+      "W m"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2022-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define electric power and write the name of its unit.",
+     "ch": 16,
+     "sec": "16.9",
+     "st": "cur",
+     "key": "power-define",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Define specific resistance and write its formula.",
+     "ch": 16,
+     "sec": "16.5",
+     "st": "cur",
+     "key": "resistivity",
+     "asked": 2,
+     "papers": [
+      "2024-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Write the equation of equivalent resistance of a parallel combination of resistors and draw its circuit diagram.",
+     "ch": 16,
+     "sec": "16.4",
+     "st": "rem",
+     "key": "parallel-resistors",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Define transformer and write its principle.",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write two factors which affect the induced e.m.f.",
+     "ch": 18,
+     "sec": "18.1",
+     "st": "cur",
+     "key": "induced-emf-factors",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "How can the magnetic force acting on a current-carrying wire be increased? Write two methods.",
+     "ch": 17,
+     "sec": "17.2",
+     "st": "cur",
+     "key": "force-current",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "What is meant by background radiation? Write an example.",
+     "ch": 21,
+     "sec": "21.3",
+     "st": "cur",
+     "key": "background-radiation",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Write two characteristics of beta particles.",
+     "ch": 20,
+     "sec": "20.4",
+     "st": "cur",
+     "key": "beta-particles",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What is the necessary condition for the production of sound?",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sound-production",
+     "asked": 2,
+     "papers": [
+      "2025-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "On what factors does loudness depend?",
+     "ch": 13,
+     "sec": "13.3",
+     "st": "cur",
+     "key": "loudness",
+     "asked": 4,
+     "papers": [
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is the unit of loudness? Define it.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "loudness-unit",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "State Coulomb's law of electrostatics and write its mathematical form.",
+     "ch": 15,
+     "sec": "15.4",
+     "st": "cur",
+     "key": "coulombs-law",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What is meant by the terms electric field and electric intensity?",
+     "ch": 15,
+     "sec": "15.5",
+     "st": "cur",
+     "key": "electric-intensity",
+     "asked": 3,
+     "papers": [
+      "2025-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Is electric intensity a vector quantity? What will be its direction?",
+     "ch": 15,
+     "sec": "15.5",
+     "st": "cur",
+     "key": "electric-intensity-vector",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Contrast between hardware and software.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "hardware-software",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Which two types of waves are used in modern telecommunication?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "telecom-waves",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "With the help of a diagram show the kinetic and potential energy values at different positions in a mass-spring system.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "mass-spring-energy",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "How does damping progressively reduce the amplitude of oscillation?",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "damping",
+     "asked": 3,
+     "papers": [
+      "2024-G2",
+      "2023-G2",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What is the nature of the image formed by a plane mirror?",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "plane-mirror-image",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Why is the focal length of a convex mirror taken as negative?",
+     "ch": 14,
+     "sec": "14.1",
+     "st": "cur",
+     "key": "sign-convention",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is the difference between principal axis and principal focus?",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "principal-focus",
+     "asked": 2,
+     "papers": [
+      "2024-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Draw a graph of analogue and digital signals.",
+     "ch": 19,
+     "sec": "19.2",
+     "st": "rem",
+     "key": "analog-digital",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Draw circuit diagrams of the OR operation and the AND operation.",
+     "ch": 19,
+     "sec": "19.3",
+     "st": "rem",
+     "key": "switch-logic",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Make the truth table of an OR gate.",
+     "ch": 19,
+     "sec": "19.4",
+     "st": "cur",
+     "key": "or-gate",
+     "asked": 2,
+     "papers": [
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2022-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "What is e.m.f.? Explain the method to measure e.m.f. with a diagram.",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "emf-measure",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A step-down transformer has a turns ratio of 100 : 1. An AC voltage of 170 V is applied to the primary. If the current in the primary is 1.0 mA, what is the current in the secondary?",
+     "ch": 18,
+     "sec": "18.3",
+     "st": "cur",
+     "key": "transformer-current",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "How are optical fibres used as a channel for transmitting light signals? Explain with a diagram.",
+     "ch": 14,
+     "sec": "14.3",
+     "st": "rem",
+     "key": "optical-fibre",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "The electric potential at a point in an electric field is 10⁴ V. If a charge of 100 μC is brought from infinity to this point, what is the work done on it?",
+     "ch": 16,
+     "sec": "16.2",
+     "st": "cur",
+     "key": "work-potential",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2022-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Define simple harmonic motion and prove with an example that a mass attached to a spring shows simple harmonic motion. Draw a labelled diagram.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "mass-spring-shm",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2022-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "An object 4 cm high is placed 12 cm from a convex lens of focal length 8 cm. Calculate the position and size of the image.",
+     "ch": 14,
+     "sec": "14.4",
+     "st": "cur",
+     "key": "lens-image-numeric",
+     "asked": 1,
+     "papers": [
+      "2022-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  }
+ ]
+}

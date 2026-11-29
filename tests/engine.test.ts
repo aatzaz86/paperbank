@@ -5,9 +5,10 @@ import type { LongSection } from "../src/lib/types";
 import { generateBoardPaper, generateChapterTest, swapSlot, slotOrder, optionOrder, rng } from "../src/lib/generator";
 
 let checks = 0;
-for (const [subject, prefix] of [["physics", "P9"], ["chemistry", "C9"], ["biology", "B9"], ["mathematics", "M9"], ["computer", "CS9"]] as const) {
-const bank = getBank(`punjab-9-${subject}`)!;
-const pattern = getPattern(subject, 9)!;
+for (const [subject, prefix, cls] of [["physics", "P9", 9], ["chemistry", "C9", 9], ["biology", "B9", 9], ["mathematics", "M9", 9], ["computer", "CS9", 9], ["physics", "P10", 10]] as const) {
+const bank = getBank(`punjab-${cls}-${subject}`)!;
+const pattern = getPattern(subject, cls)!;
+const liveChs = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);
 
 for (let seed = 1; seed <= 500; seed++) {
   const p = generateBoardPaper(pattern, bank, seed);
@@ -40,7 +41,7 @@ assert.deepEqual(generateBoardPaper(pattern, bank, 42), generateBoardPaper(patte
 
 // chapter test on chapters 1-3 should be complete (no empty slots)
 for (let seed = 1; seed <= 500; seed++) {
-  const p = generateChapterTest(pattern, bank, { chapters: subject === "computer" ? [1, 3, 4] : [1, 2, 3], mcq: 12, shortGiven: 12, shortAttempt: 8, longGiven: 3, longAttempt: 2, objectiveMin: 15, subjectiveMin: 75 }, seed);
+  const p = generateChapterTest(pattern, bank, { chapters: liveChs.slice(0, 3), mcq: 12, shortGiven: 12, shortAttempt: 8, longGiven: 3, longAttempt: 2, objectiveMin: 15, subjectiveMin: 75 }, seed);
   assert.equal(p.warnings.length, 0, `seed ${seed}: ${p.warnings.join("; ")}`);
   assert.equal(p.totalMarks, 12 + 16 + 18);
   const picks = p.sections.flatMap((s) => s.slots.map((x) => x.pick));
@@ -49,7 +50,7 @@ for (let seed = 1; seed <= 500; seed++) {
   checks++;
 }
 // single chapter test works too
-const one = generateChapterTest(pattern, bank, { chapters: [subject === "computer" ? 3 : 2], mcq: 10, shortGiven: 8, shortAttempt: 5, longGiven: 2, longAttempt: 1, objectiveMin: 10, subjectiveMin: 50 }, 7);
+const one = generateChapterTest(pattern, bank, { chapters: [liveChs[1]], mcq: 10, shortGiven: 8, shortAttempt: 5, longGiven: 2, longAttempt: 1, objectiveMin: 10, subjectiveMin: 50 }, 7);
 assert.equal(one.warnings.length, 0, one.warnings.join("; "));
 
 // swap keeps chapter and type, never repeats
@@ -67,7 +68,7 @@ assert.equal(new Set(picks1).size, picks1.length);
 const sec = p0.sections[0];
 const b = slotOrder(sec, 1, p0.seed);
 assert.deepEqual(b.map((x) => x.key).sort(), sec.slots.map((x) => x.key).sort());
-assert.deepEqual([...optionOrder(`${prefix}-C1-M01`, 1, 5)].sort(), [0, 1, 2, 3]);
+assert.deepEqual([...optionOrder(`${prefix}-C${liveChs[0]}-M01`, 1, 5)].sort(), [0, 1, 2, 3]);
 
 // whole book is in the bank: a board paper never has empty slots
 for (let seed = 1; seed <= 300; seed++) assert.equal(generateBoardPaper(pattern, bank, seed).warnings.length, 0, `${subject} board seed ${seed}`);
