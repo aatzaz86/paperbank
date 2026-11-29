@@ -2,7 +2,7 @@
 // App flow: Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
 import { useMemo, useState } from "react";
 import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
-import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel } from "@/lib/catalog";
+import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
 import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
@@ -181,7 +181,7 @@ export function App() {
             </button>
             <button type="button" className="card" onClick={() => go("oldpapers")}>
               <span className="cname">Old papers</span>
-              <span className="cmeta">{oldCount} board papers (2022–2025), the most repeated questions, and remix any paper into a new one.</span>
+              <span className="cmeta">{oldCount} board papers ({yearsLabel(catalog.oldPapers)}), the most repeated questions, and remix any paper into a new one.</span>
             </button>
           </div>
         </main>
@@ -344,7 +344,7 @@ export function App() {
     <>
       {header}
       <PaperScreen
-        title={`Board paper ${paperLabel(op.id)}`} subtitle={`${op.board} · annual ${op.year} · old textbook`}
+        title={`Board paper ${paperLabel(op.id)}`} subtitle={`${op.board} · annual ${op.year} · ${op.year >= 2026 ? "2025-26 textbook" : "old textbook"}`}
         paper={paper} catalog={catalog} subjectLabel={book.label}
         onBack={() => go("oldpapers")} backLabel="Old papers"
         tagFor={boardTag}

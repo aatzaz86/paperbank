@@ -1,0 +1,5784 @@
+{
+ "board": "punjab",
+ "class": 9,
+ "subject": "computer",
+ "textbook": "PCTB revised 2026-27 (Computer Science & Entrepreneurship)",
+ "mcq": [
+  {
+   "id": "CS9-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "The primary function of a system is:",
+   "o": [
+    "To achieve a common goal",
+    "To create new systems",
+    "To work independently",
+    "To provide entertainment"
+   ],
+   "a": 0,
+   "why": "A system's parts work together for one goal.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "One of the fundamental concepts of any system is its:",
+   "o": [
+    "price",
+    "objective",
+    "age",
+    "size"
+   ],
+   "a": 1,
+   "why": "Objective, components, environment, communication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "Which of these is an example of a simple system?",
+   "o": [
+    "A thermostat",
+    "The human body",
+    "A computer network",
+    "The Internet"
+   ],
+   "a": 0,
+   "why": "The book gives a thermostat as a simple system.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "The basic concepts that describe a system are:",
+   "o": [
+    "users, hardware, software",
+    "sensors, actuators, controllers",
+    "inputs, outputs, processes",
+    "objectives, components, environment, communication"
+   ],
+   "a": 3,
+   "why": "Four basic concepts of a system.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "Everything outside a system that interacts with it is called its:",
+   "o": [
+    "communication",
+    "objective",
+    "environment",
+    "component"
+   ],
+   "a": 2,
+   "why": "Environment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "medium",
+   "q": "A combination of technology and people that collects, processes, stores and shares data is a/an:",
+   "o": [
+    "operating system",
+    "device driver",
+    "network",
+    "information system"
+   ],
+   "a": 3,
+   "why": "Information system.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M07",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "The first computer virus, made in 1971, was called:",
+   "o": [
+    "Brain",
+    "Creeper",
+    "Trojan",
+    "Melissa"
+   ],
+   "a": 1,
+   "why": "Creeper.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M08",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which software is used to improve system performance and security?",
+   "o": [
+    "Application software",
+    "Utility software",
+    "Device driver",
+    "Operating system"
+   ],
+   "a": 1,
+   "why": "Antivirus, disk cleanup and backup tools are utilities.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M09",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which of the following is application software?",
+   "o": [
+    "Microsoft Word",
+    "Disk Cleanup",
+    "BIOS",
+    "Device Manager"
+   ],
+   "a": 0,
+   "why": "A word processor helps the user do a task.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M10",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "Printer and graphics card drivers are examples of:",
+   "o": [
+    "games",
+    "web browsers",
+    "application software",
+    "device drivers"
+   ],
+   "a": 3,
+   "why": "Device drivers are system software.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "q": "Software that acts as a bridge between the hardware and user applications is:",
+   "o": [
+    "a media player",
+    "a game",
+    "system software",
+    "application software"
+   ],
+   "a": 2,
+   "why": "System software.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "q": "Which of these is a web browser?",
+   "o": [
+    "Google Chrome",
+    "Linux",
+    "Minecraft",
+    "VLC Media Player"
+   ],
+   "a": 0,
+   "why": "Chrome, Firefox and Safari are browsers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M13",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 23,
+   "diff": "medium",
+   "q": "The main characteristic of the Von Neumann architecture is:",
+   "o": [
+    "separate memory for data and instructions",
+    "a single memory for both instructions and data",
+    "parallel execution of instructions",
+    "multiple CPUs for different tasks"
+   ],
+   "a": 1,
+   "why": "Program and data share one memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M14",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "easy",
+   "q": "The part of the CPU that performs arithmetic and logical operations is the:",
+   "o": [
+    "ALU",
+    "CU",
+    "bus",
+    "RAM"
+   ],
+   "a": 0,
+   "why": "Arithmetic Logic Unit.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M15",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "q": "The part of the CPU that directs the ALU and memory according to program instructions is the:",
+   "o": [
+    "control unit",
+    "input device",
+    "register",
+    "data bus"
+   ],
+   "a": 0,
+   "why": "Control unit.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M16",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "q": "The bus that carries information about where data is to go is the:",
+   "o": [
+    "control bus",
+    "data bus",
+    "address bus",
+    "system clock"
+   ],
+   "a": 2,
+   "why": "Address bus holds destination information.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M17",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "The memory address of the next instruction is held in the:",
+   "o": [
+    "program counter",
+    "ALU",
+    "data bus",
+    "instruction register"
+   ],
+   "a": 0,
+   "why": "Program counter (PC).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M18",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "In the Von Neumann cycle, the instruction is decoded by the:",
+   "o": [
+    "control unit",
+    "monitor",
+    "keyboard",
+    "ALU"
+   ],
+   "a": 0,
+   "why": "The CU decodes the opcode.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M19",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "easy",
+   "q": "The correct order of the instruction cycle is:",
+   "o": [
+    "fetch, execute, decode, store",
+    "fetch, decode, execute, store",
+    "execute, fetch, decode, store",
+    "decode, fetch, store, execute"
+   ],
+   "a": 1,
+   "why": "Fetch, decode, execute, store.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M20",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 23,
+   "diff": "easy",
+   "q": "ASCII stands for:",
+   "o": [
+    "Advanced Standard Code for Information Interchange",
+    "Advanced Standard Communication for Information Interchange",
+    "American Standard Communication for Information Interchange",
+    "American Standard Code for Information Interchange"
+   ],
+   "a": 3,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M21",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 23,
+   "diff": "easy",
+   "q": "How many bits are used in standard ASCII?",
+   "o": [
+    "16",
+    "8",
+    "7",
+    "32"
+   ],
+   "a": 2,
+   "why": "128 characters need 7 bits.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M22",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 17,
+   "diff": "medium",
+   "q": "The ASCII code of capital letter 'P' is:",
+   "o": [
+    "65",
+    "80",
+    "97",
+    "112"
+   ],
+   "a": 1,
+   "why": "Pakistan example: P = 80.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M23",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 20,
+   "diff": "medium",
+   "q": "Extended ASCII uses 8 bits and can represent:",
+   "o": [
+    "256 characters",
+    "over a million characters",
+    "128 characters",
+    "1024 characters"
+   ],
+   "a": 0,
+   "why": "2^8 = 256.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M24",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 20,
+   "diff": "medium",
+   "q": "Which encoding is backward compatible with ASCII?",
+   "o": [
+    "None of these",
+    "UTF-32",
+    "UTF-8",
+    "UTF-16"
+   ],
+   "a": 2,
+   "why": "UTF-8 reads plain ASCII text.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M25",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "medium",
+   "q": "UTF-32 stores every character in:",
+   "o": [
+    "1 byte",
+    "3 bytes",
+    "4 bytes",
+    "2 bytes"
+   ],
+   "a": 2,
+   "why": "Fixed length of 4 bytes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M26",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 20,
+   "diff": "medium",
+   "q": "UTF-8 uses ______ bytes per character.",
+   "o": [
+    "exactly 2",
+    "exactly 1",
+    "1 to 4",
+    "exactly 4"
+   ],
+   "a": 2,
+   "why": "Variable length, 1 to 4 bytes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M27",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "easy",
+   "q": "1 kilobyte is equal to:",
+   "o": [
+    "8 bytes",
+    "1000 bytes",
+    "1024 bytes",
+    "1024 bits"
+   ],
+   "a": 2,
+   "why": "Book table: 1 KB = 1024 bytes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-M28",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "medium",
+   "q": "A storage device that uses flash memory for faster access is the:",
+   "o": [
+    "HDD",
+    "floppy disk",
+    "SSD",
+    "CD"
+   ],
+   "a": 2,
+   "why": "Solid State Drive.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 66,
+   "diff": "easy",
+   "q": "The primary objective of computer networks is to:",
+   "o": [
+    "enable resource sharing and data communication",
+    "improve software development",
+    "enhance graphics",
+    "increase computational power"
+   ],
+   "a": 0,
+   "why": "Resource sharing and data communication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 66,
+   "diff": "easy",
+   "q": "Which device connects multiple networks and directs data packets between them?",
+   "o": [
+    "Router",
+    "Switch",
+    "Hub",
+    "Modem"
+   ],
+   "a": 0,
+   "why": "Router.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "easy",
+   "q": "The largest network, called the 'network of networks', is the:",
+   "o": [
+    "PAN",
+    "intranet",
+    "Internet",
+    "LAN"
+   ],
+   "a": 2,
+   "why": "The Internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "medium",
+   "q": "The World Wide Web was invented by Tim Berners-Lee in:",
+   "o": [
+    "2001",
+    "1995",
+    "1989",
+    "1971"
+   ],
+   "a": 2,
+   "why": "1989.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M05",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 48,
+   "diff": "easy",
+   "q": "Devices such as computers, smartphones and printers connected to a network are called:",
+   "o": [
+    "routers",
+    "nodes",
+    "links",
+    "protocols"
+   ],
+   "a": 1,
+   "why": "Nodes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 49,
+   "diff": "easy",
+   "q": "How many basic components does data communication have?",
+   "o": [
+    "four",
+    "three",
+    "five",
+    "seven"
+   ],
+   "a": 2,
+   "why": "Sender, receiver, message, protocol, medium.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "easy",
+   "q": "A set of rules that governs data communication is called a:",
+   "o": [
+    "message",
+    "protocol",
+    "packet",
+    "medium"
+   ],
+   "a": 1,
+   "why": "Protocol.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "A switch forwards data to the correct device using its:",
+   "o": [
+    "MAC address",
+    "domain name",
+    "IP address",
+    "port number only"
+   ],
+   "a": 0,
+   "why": "Switches read the destination MAC address.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "A switch works at which layer of the OSI model?",
+   "o": [
+    "Network",
+    "Data Link",
+    "Transport",
+    "Physical"
+   ],
+   "a": 1,
+   "why": "Layer 2.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M10",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 52,
+   "diff": "medium",
+   "q": "Routers decide the best path for packets using a:",
+   "o": [
+    "routing table",
+    "firewall",
+    "MAC table",
+    "DNS server"
+   ],
+   "a": 0,
+   "why": "Routing table.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M11",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 52,
+   "diff": "easy",
+   "q": "A device that connects wireless devices to a wired network is a/an:",
+   "o": [
+    "repeater",
+    "hub",
+    "modem",
+    "access point"
+   ],
+   "a": 3,
+   "why": "Access Point (AP).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 67,
+   "diff": "easy",
+   "q": "Which network topology connects all devices to a central hub?",
+   "o": [
+    "Ring",
+    "Mesh",
+    "Star",
+    "Bus"
+   ],
+   "a": 2,
+   "why": "Star topology.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M13",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 53,
+   "diff": "medium",
+   "q": "In which topology does the whole network go down if the main cable fails?",
+   "o": [
+    "Bus",
+    "Mesh",
+    "Ring",
+    "Star"
+   ],
+   "a": 0,
+   "why": "All devices share one bus.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M14",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 55,
+   "diff": "medium",
+   "q": "The most reliable topology, in which every device is connected to every other device, is:",
+   "o": [
+    "mesh",
+    "ring",
+    "star",
+    "bus"
+   ],
+   "a": 0,
+   "why": "Mesh.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M15",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 54,
+   "diff": "medium",
+   "q": "In which topology does data travel in one direction in a circle through each device?",
+   "o": [
+    "Star",
+    "Ring",
+    "Mesh",
+    "Bus"
+   ],
+   "a": 1,
+   "why": "Ring.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M16",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 56,
+   "diff": "easy",
+   "q": "Data sent from a keyboard to a computer is an example of:",
+   "o": [
+    "half-duplex",
+    "simplex",
+    "packet switching",
+    "full-duplex"
+   ],
+   "a": 1,
+   "why": "One-way communication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M17",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 56,
+   "diff": "easy",
+   "q": "A walkie-talkie works in which mode?",
+   "o": [
+    "Broadcast",
+    "Full-duplex",
+    "Simplex",
+    "Half-duplex"
+   ],
+   "a": 3,
+   "why": "Both ways but one at a time.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M18",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 56,
+   "diff": "easy",
+   "q": "A telephone conversation is an example of:",
+   "o": [
+    "circuit board",
+    "full-duplex",
+    "half-duplex",
+    "simplex"
+   ],
+   "a": 1,
+   "why": "Both talk and listen together.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M19",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 57,
+   "diff": "easy",
+   "q": "The OSI model has:",
+   "o": [
+    "4 layers",
+    "5 layers",
+    "7 layers",
+    "9 layers"
+   ],
+   "a": 2,
+   "why": "Seven layers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M20",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 66,
+   "diff": "medium",
+   "q": "Which OSI layer handles node-to-node data transfer and error detection?",
+   "o": [
+    "Network",
+    "Data Link",
+    "Physical",
+    "Transport"
+   ],
+   "a": 1,
+   "why": "Data Link layer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M21",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 58,
+   "diff": "medium",
+   "q": "Which OSI layer finds the best path for data between networks?",
+   "o": [
+    "Physical",
+    "Presentation",
+    "Session",
+    "Network"
+   ],
+   "a": 3,
+   "why": "Network layer (like a GPS).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M22",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 59,
+   "diff": "medium",
+   "q": "Data encryption and compression are handled by the:",
+   "o": [
+    "Presentation layer",
+    "Physical layer",
+    "Data Link layer",
+    "Session layer"
+   ],
+   "a": 0,
+   "why": "Presentation layer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M23",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 59,
+   "diff": "easy",
+   "q": "The OSI layer closest to the end user is the:",
+   "o": [
+    "Application layer",
+    "Physical layer",
+    "Network layer",
+    "Transport layer"
+   ],
+   "a": 0,
+   "why": "Application layer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M24",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 59,
+   "diff": "medium",
+   "q": "An IPv4 address is made of:",
+   "o": [
+    "128 bits",
+    "16 bits",
+    "32 bits",
+    "64 bits"
+   ],
+   "a": 2,
+   "why": "About 4.3 billion addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M25",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 60,
+   "diff": "medium",
+   "q": "An IPv6 address is made of:",
+   "o": [
+    "32 bits",
+    "256 bits",
+    "128 bits",
+    "64 bits"
+   ],
+   "a": 2,
+   "why": "128-bit addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M26",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 66,
+   "diff": "easy",
+   "q": "The function of DNS is to:",
+   "o": [
+    "translate domain names to IP addresses",
+    "monitor traffic",
+    "secure data",
+    "assign IP addresses"
+   ],
+   "a": 0,
+   "why": "Domain Name System.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M27",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 60,
+   "diff": "medium",
+   "q": "The protocol that automatically gives IP addresses to devices on a network is:",
+   "o": [
+    "FTP",
+    "DNS",
+    "DHCP",
+    "SMTP"
+   ],
+   "a": 2,
+   "why": "DHCP.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M28",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 67,
+   "diff": "easy",
+   "q": "Which protocol gives reliable data transfer in TCP/IP?",
+   "o": [
+    "HTTP",
+    "FTP",
+    "UDP",
+    "TCP"
+   ],
+   "a": 3,
+   "why": "TCP.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M29",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 61,
+   "diff": "medium",
+   "q": "Which protocol is faster but less reliable?",
+   "o": [
+    "HTTP",
+    "TCP",
+    "UDP",
+    "IP"
+   ],
+   "a": 2,
+   "why": "UDP.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M30",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 67,
+   "diff": "medium",
+   "q": "Which method of data transmission uses a dedicated communication path?",
+   "o": [
+    "Half-duplex",
+    "Packet switching",
+    "Circuit switching",
+    "Full-duplex"
+   ],
+   "a": 2,
+   "why": "Circuit switching keeps one path.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M31",
+   "ch": 3,
+   "sec": "3.10",
+   "page": 67,
+   "diff": "easy",
+   "q": "The main purpose of a firewall is to:",
+   "o": [
+    "assign IP addresses",
+    "convert data into a secure format",
+    "translate domain names",
+    "monitor and control network traffic"
+   ],
+   "a": 3,
+   "why": "Firewall.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M32",
+   "ch": 3,
+   "sec": "3.11",
+   "page": 62,
+   "diff": "easy",
+   "q": "A Bluetooth link between a smartphone and a wireless headset forms a:",
+   "o": [
+    "MAN",
+    "PAN",
+    "WAN",
+    "LAN"
+   ],
+   "a": 1,
+   "why": "Personal Area Network.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M33",
+   "ch": 3,
+   "sec": "3.11",
+   "page": 63,
+   "diff": "medium",
+   "q": "A MAN can cover an area of up to about:",
+   "o": [
+    "1 kilometre",
+    "10 metres",
+    "5000 kilometres",
+    "50 kilometres"
+   ],
+   "a": 3,
+   "why": "City-wide, up to 50 km.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M34",
+   "ch": 3,
+   "sec": "3.11",
+   "page": 63,
+   "diff": "easy",
+   "q": "The largest example of a WAN is the:",
+   "o": [
+    "Bluetooth",
+    "Internet",
+    "school lab",
+    "intranet"
+   ],
+   "a": 1,
+   "why": "Internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-M35",
+   "ch": 3,
+   "sec": "3.12",
+   "page": 64,
+   "diff": "medium",
+   "q": "A private network inside a company that only its members can use is a/an:",
+   "o": [
+    "WAN",
+    "intranet",
+    "PAN",
+    "Internet"
+   ],
+   "a": 1,
+   "why": "Intranet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Which of the following best defines computational thinking?",
+   "o": [
+    "A technique used only in programming",
+    "An approach that ignores real-world problems",
+    "A problem-solving approach that uses systematic, algorithmic and logical thinking",
+    "Solving problems with mathematical calculations only"
+   ],
+   "a": 2,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Problem decomposition is important because it:",
+   "o": [
+    "is useful only for simple problems",
+    "breaks a problem into smaller, manageable parts",
+    "adds more details to the problem",
+    "removes the need to solve the problem"
+   ],
+   "a": 1,
+   "why": "Decomposition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Pattern recognition involves:",
+   "o": [
+    "breaking problems into pieces",
+    "finding and using similarities within problems",
+    "writing detailed algorithms",
+    "ignoring repeated elements"
+   ],
+   "a": 1,
+   "why": "Pattern recognition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Hiding the details to focus on the main idea is called:",
+   "o": [
+    "decomposition",
+    "pattern recognition",
+    "algorithm design",
+    "abstraction"
+   ],
+   "a": 3,
+   "why": "Abstraction.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "Algorithms are:",
+   "o": [
+    "graphical representations",
+    "lists of data",
+    "repeated patterns",
+    "step-by-step instructions for solving a problem"
+   ],
+   "a": 3,
+   "why": "Algorithm.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "The area of a square of side 4 can be found by adding the first four:",
+   "o": [
+    "even numbers",
+    "odd numbers",
+    "prime numbers",
+    "multiples of 4"
+   ],
+   "a": 1,
+   "why": "1 + 3 + 5 + 7 = 16.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "Which of these is a principle of computational thinking?",
+   "o": [
+    "Ignoring problem understanding",
+    "Problem simplification",
+    "Avoiding solution design",
+    "Using random solutions"
+   ],
+   "a": 1,
+   "why": "Problem simplification.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "The first step in problem solving according to computational thinking is:",
+   "o": [
+    "writing the solution",
+    "designing a flowchart",
+    "selecting a solution",
+    "understanding the problem"
+   ],
+   "a": 3,
+   "why": "Problem understanding.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M09",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 89,
+   "diff": "easy",
+   "q": "Flowcharts are used to:",
+   "o": [
+    "identify patterns",
+    "code a program",
+    "solve equations",
+    "represent algorithms graphically"
+   ],
+   "a": 3,
+   "why": "Visual representation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M10",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 74,
+   "diff": "easy",
+   "q": "In a flowchart, the oval symbol is used for:",
+   "o": [
+    "decision",
+    "input/output",
+    "start or end",
+    "process"
+   ],
+   "a": 2,
+   "why": "Terminal symbol.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M11",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 74,
+   "diff": "easy",
+   "q": "Which flowchart symbol shows a decision?",
+   "o": [
+    "Parallelogram",
+    "Diamond",
+    "Rectangle",
+    "Oval"
+   ],
+   "a": 1,
+   "why": "Diamond.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M12",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 74,
+   "diff": "easy",
+   "q": "Which flowchart symbol is used for input or output?",
+   "o": [
+    "Parallelogram",
+    "Diamond",
+    "Arrow",
+    "Rectangle"
+   ],
+   "a": 0,
+   "why": "Parallelogram.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M13",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 74,
+   "diff": "medium",
+   "q": "A rectangle in a flowchart represents a:",
+   "o": [
+    "start",
+    "flow direction",
+    "process",
+    "decision"
+   ],
+   "a": 2,
+   "why": "Process symbol.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M14",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 74,
+   "diff": "medium",
+   "q": "Flowcharts were popularized by John von Neumann and:",
+   "o": [
+    "Charles Babbage",
+    "Herman Goldstine",
+    "Tim Berners-Lee",
+    "Alan Turing"
+   ],
+   "a": 1,
+   "why": "Herman Goldstine.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M15",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 89,
+   "diff": "easy",
+   "q": "Pseudocode is:",
+   "o": [
+    "a type of flowchart",
+    "a description of an algorithm in plain language",
+    "a programming language",
+    "a debugging tool"
+   ],
+   "a": 1,
+   "why": "Pseudocode.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M16",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 79,
+   "diff": "medium",
+   "q": "Efficiency of an algorithm is measured in terms of:",
+   "o": [
+    "both time and space complexity",
+    "space complexity",
+    "cost complexity",
+    "time complexity"
+   ],
+   "a": 0,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M17",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 79,
+   "diff": "medium",
+   "q": "Time complexity is usually written using:",
+   "o": [
+    "ASCII codes",
+    "flowchart symbols",
+    "binary notation",
+    "Big O notation"
+   ],
+   "a": 3,
+   "why": "O(n), O(log n), O(n^2).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M18",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 80,
+   "diff": "medium",
+   "q": "The amount of memory an algorithm uses relative to the input size is its:",
+   "o": [
+    "space complexity",
+    "simulation",
+    "dry run",
+    "time complexity"
+   ],
+   "a": 0,
+   "why": "Space complexity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M19",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 89,
+   "diff": "easy",
+   "q": "Dry running a flowchart means:",
+   "o": [
+    "converting it into pseudocode",
+    "ignoring its details",
+    "writing it in a programming language",
+    "testing it by hand with sample data"
+   ],
+   "a": 3,
+   "why": "Manual walk-through.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-M20",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 82,
+   "diff": "medium",
+   "q": "Weather forecasting by computer models is an example of:",
+   "o": [
+    "abstraction",
+    "dry run",
+    "decomposition",
+    "simulation"
+   ],
+   "a": 3,
+   "why": "Simulation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 91,
+   "diff": "easy",
+   "q": "The process of creating websites and web applications is called:",
+   "o": [
+    "web hosting",
+    "web browsing",
+    "networking",
+    "web development"
+   ],
+   "a": 3,
+   "why": "Web development.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 92,
+   "diff": "medium",
+   "q": "Hotmail, one of the first web-based email services, was later bought by:",
+   "o": [
+    "Google",
+    "Apple",
+    "Microsoft",
+    "Yahoo"
+   ],
+   "a": 2,
+   "why": "Bought by Microsoft for $400 million.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "easy",
+   "q": "Which part of web development deals with what users see and interact with?",
+   "o": [
+    "Web server",
+    "Front-end",
+    "Back-end",
+    "Database"
+   ],
+   "a": 1,
+   "why": "Front-end development.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 93,
+   "diff": "medium",
+   "q": "PHP, Python and Ruby are examples of:",
+   "o": [
+    "web browsers",
+    "back-end programming languages",
+    "front-end languages",
+    "text editors"
+   ],
+   "a": 1,
+   "why": "Back-end languages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 93,
+   "diff": "medium",
+   "q": "Computers that store web pages and deliver them to users are called:",
+   "o": [
+    "web servers",
+    "databases",
+    "routers",
+    "browsers"
+   ],
+   "a": 0,
+   "why": "Web servers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 94,
+   "diff": "medium",
+   "q": "A developer who builds both the front-end and the back-end of a website is a:",
+   "o": [
+    "network engineer",
+    "database user",
+    "web designer",
+    "full-stack developer"
+   ],
+   "a": 3,
+   "why": "Full-stack.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 93,
+   "diff": "medium",
+   "q": "The first website was created by Tim Berners-Lee in:",
+   "o": [
+    "1995",
+    "1991",
+    "2000",
+    "1989"
+   ],
+   "a": 1,
+   "why": "1991, at info.cern.ch.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 94,
+   "diff": "easy",
+   "q": "HTML stands for:",
+   "o": [
+    "High Text Making Language",
+    "Hyper Transfer Markup Language",
+    "Home Tool Markup Language",
+    "Hyper Text Markup Language"
+   ],
+   "a": 3,
+   "why": "HyperText Markup Language.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 95,
+   "diff": "easy",
+   "q": "Notepad++, Sublime Text and Visual Studio Code are:",
+   "o": [
+    "web servers",
+    "databases",
+    "web browsers",
+    "text editors"
+   ],
+   "a": 3,
+   "why": "Text editors for writing HTML.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M10",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 95,
+   "diff": "easy",
+   "q": "An HTML file is saved with the extension:",
+   "o": [
+    ".doc",
+    ".exe",
+    ".txt",
+    ".html"
+   ],
+   "a": 3,
+   "why": ".html",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M11",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "q": "The root element of an HTML page is:",
+   "o": [
+    "<body>",
+    "<head>",
+    "<title>",
+    "<html>"
+   ],
+   "a": 3,
+   "why": "<html>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M12",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "q": "The text in the <title> tag appears in the:",
+   "o": [
+    "page body",
+    "footer",
+    "browser tab",
+    "address bar only"
+   ],
+   "a": 2,
+   "why": "Browser tab.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M13",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "easy",
+   "q": "Which tag is used for a paragraph?",
+   "o": [
+    "<ul>",
+    "<b>",
+    "<pr>",
+    "<p>"
+   ],
+   "a": 3,
+   "why": "<p>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M14",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "q": "Which of these is a singular (self-closing) tag?",
+   "o": [
+    "<h1>",
+    "<table>",
+    "<br>",
+    "<p>"
+   ],
+   "a": 2,
+   "why": "<br> and <img> need no closing tag.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M15",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "q": "<!DOCTYPE html> tells the browser that the document is:",
+   "o": [
+    "an image",
+    "a JavaScript file",
+    "an HTML5 document",
+    "a CSS file"
+   ],
+   "a": 2,
+   "why": "HTML5.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M16",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 98,
+   "diff": "easy",
+   "q": "HTML headings range from:",
+   "o": [
+    "<h1> to <h3>",
+    "<h0> to <h5>",
+    "<h1> to <h9>",
+    "<h1> to <h6>"
+   ],
+   "a": 3,
+   "why": "Six levels.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M17",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "easy",
+   "q": "Which tag is used to create a hyperlink?",
+   "o": [
+    "<link>",
+    "<nav>",
+    "<a>",
+    "<href>"
+   ],
+   "a": 2,
+   "why": "Anchor tag.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M18",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 99,
+   "diff": "medium",
+   "q": "A link that opens the email program starts with:",
+   "o": [
+    "ftp:",
+    "email:",
+    "http:",
+    "mailto:"
+   ],
+   "a": 3,
+   "why": "mailto:",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M19",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 99,
+   "diff": "easy",
+   "q": "Images are added to a web page with the tag:",
+   "o": [
+    "<image>",
+    "<src>",
+    "<img>",
+    "<pic>"
+   ],
+   "a": 2,
+   "why": "<img src=... alt=...>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M20",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "easy",
+   "q": "Which tag creates an unordered list?",
+   "o": [
+    "<ol>",
+    "<ul>",
+    "<list>",
+    "<li>"
+   ],
+   "a": 1,
+   "why": "Unordered = bulleted.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M21",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 100,
+   "diff": "easy",
+   "q": "Which tag is used to create an ordered (numbered) list?",
+   "o": [
+    "<a>",
+    "<ul>",
+    "<link>",
+    "<ol>"
+   ],
+   "a": 3,
+   "why": "<ol>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M22",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 100,
+   "diff": "medium",
+   "q": "In an HTML table, a row is made with the tag:",
+   "o": [
+    "<row>",
+    "<td>",
+    "<th>",
+    "<tr>"
+   ],
+   "a": 3,
+   "why": "Table row.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M23",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 100,
+   "diff": "medium",
+   "q": "Table header cells are made with:",
+   "o": [
+    "<head>",
+    "<td>",
+    "<tr>",
+    "<th>"
+   ],
+   "a": 3,
+   "why": "<th>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M24",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "easy",
+   "q": "Which tag displays a horizontal line?",
+   "o": [
+    "<br>",
+    "<hr>",
+    "<hline>",
+    "<line>"
+   ],
+   "a": 1,
+   "why": "<hr>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M25",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "medium",
+   "q": "An HTML comment begins with:",
+   "o": [
+    "<!--",
+    "//",
+    "#",
+    "/*"
+   ],
+   "a": 0,
+   "why": "<!-- comment -->",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M26",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "medium",
+   "q": "Which of these is NOT a correct HTML tag?",
+   "o": [
+    "<footnote>",
+    "<span>",
+    "<div>",
+    "<head>"
+   ],
+   "a": 0,
+   "why": "There is no <footnote> tag.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-M27",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 99,
+   "diff": "medium",
+   "q": "In the <img> tag, the 'alt' text helps:",
+   "o": [
+    "visually impaired users understand the image",
+    "link to another page",
+    "make the image bigger",
+    "change the colour"
+   ],
+   "a": 0,
+   "why": "Alternate text.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "What is data?",
+   "o": [
+    "Raw facts gathered about things",
+    "A collection of numbers only",
+    "A list of events",
+    "Processed information"
+   ],
+   "a": 0,
+   "why": "Data = raw facts.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 126,
+   "diff": "easy",
+   "q": "Which of the following is an example of qualitative data?",
+   "o": [
+    "Test scores out of 100",
+    "Favourite ice cream flavours",
+    "Number of students in a class",
+    "Temperature readings"
+   ],
+   "a": 1,
+   "why": "Descriptive, non-numeric.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "easy",
+   "q": "Data that consists of numbers that measure an amount is:",
+   "o": [
+    "unstructured",
+    "qualitative",
+    "categorical",
+    "quantitative"
+   ],
+   "a": 3,
+   "why": "Quantitative.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "medium",
+   "q": "Names of students such as Ali and Badar are an example of:",
+   "o": [
+    "qualitative data",
+    "arithmetical data",
+    "quantitative data",
+    "measurable data"
+   ],
+   "a": 0,
+   "why": "Non-numeric labels.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "q": "The number of cars in a parking lot is ______ data.",
+   "o": [
+    "unstructured",
+    "countable quantitative",
+    "qualitative",
+    "categorical"
+   ],
+   "a": 1,
+   "why": "Countable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 126,
+   "diff": "easy",
+   "q": "Data can be organised to make it easier to analyse by:",
+   "o": [
+    "keeping it in a messy notebook",
+    "writing long paragraphs",
+    "storing it in random files",
+    "making tables, charts and graphs"
+   ],
+   "a": 3,
+   "why": "Tables, charts, graphs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 126,
+   "diff": "easy",
+   "q": "The main purpose of data collection is to:",
+   "o": [
+    "format documents",
+    "delete old data",
+    "gather information to answer questions or make decisions",
+    "create random numbers"
+   ],
+   "a": 2,
+   "why": "Data collection.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M08",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "medium",
+   "q": "Which of the following is a type of graph?",
+   "o": [
+    "Questionnaire",
+    "Database",
+    "Spreadsheet",
+    "Scatter plot"
+   ],
+   "a": 3,
+   "why": "Line graphs, bar graphs, scatter plots, histograms.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M09",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 118,
+   "diff": "medium",
+   "q": "Google Forms and SurveyMonkey are tools used for:",
+   "o": [
+    "data visualization",
+    "programming",
+    "creating surveys",
+    "cloud backup"
+   ],
+   "a": 2,
+   "why": "Survey tools.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 118,
+   "diff": "medium",
+   "q": "Talking one-on-one with a teacher to learn about her experience is the data collection method called:",
+   "o": [
+    "online source",
+    "interview",
+    "survey",
+    "observation"
+   ],
+   "a": 1,
+   "why": "Interview.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M11",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 119,
+   "diff": "easy",
+   "q": "With respect to storage and processing, data has ______ types.",
+   "o": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "a": 0,
+   "why": "Structured and unstructured.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M12",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 120,
+   "diff": "medium",
+   "q": "Text of emails, social media posts, videos and images are examples of:",
+   "o": [
+    "databases",
+    "unstructured data",
+    "structured data",
+    "quantitative data"
+   ],
+   "a": 1,
+   "why": "Unstructured.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M13",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 119,
+   "diff": "medium",
+   "q": "Data kept in spreadsheets and traditional databases is:",
+   "o": [
+    "structured",
+    "biased",
+    "unstructured",
+    "qualitative"
+   ],
+   "a": 0,
+   "why": "Structured data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M14",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 126,
+   "diff": "easy",
+   "q": "The main purpose of data visualization is to:",
+   "o": [
+    "hide complex data",
+    "convert text into data",
+    "make data easier to understand by turning it into pictures",
+    "generate random numbers"
+   ],
+   "a": 2,
+   "why": "Visualization.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M15",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 126,
+   "diff": "medium",
+   "q": "Which tool is specially designed for detailed, interactive visualizations?",
+   "o": [
+    "Google Sheets",
+    "Tableau",
+    "Microsoft Excel",
+    "PowerPoint"
+   ],
+   "a": 1,
+   "why": "Tableau.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M16",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 120,
+   "diff": "medium",
+   "q": "Cleaning and organizing data before analysis is called:",
+   "o": [
+    "data pre-processing",
+    "remote access",
+    "data visualization",
+    "data backup"
+   ],
+   "a": 0,
+   "why": "Pre-processing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M17",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 121,
+   "diff": "medium",
+   "q": "If most students scored 50-80 but one scored 5, the score 5 is a/an:",
+   "o": [
+    "average",
+    "error",
+    "bias",
+    "outlier"
+   ],
+   "a": 3,
+   "why": "Outlier.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M18",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 121,
+   "diff": "medium",
+   "q": "A survey that includes students of only one school, used for the whole city, has a/an:",
+   "o": [
+    "bias",
+    "backup",
+    "error code",
+    "outlier"
+   ],
+   "a": 0,
+   "why": "Limited sample.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M19",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "easy",
+   "q": "A copy of important files stored separately to protect against loss is a:",
+   "o": [
+    "cache",
+    "virus",
+    "outlier",
+    "backup"
+   ],
+   "a": 3,
+   "why": "Data backup.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M20",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "medium",
+   "q": "Using a computer or network from a distant location is called:",
+   "o": [
+    "abstraction",
+    "encryption",
+    "simulation",
+    "remote access"
+   ],
+   "a": 3,
+   "why": "Remote access.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M21",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 123,
+   "diff": "medium",
+   "q": "Which feature of Google Docs lets you go back to an earlier version?",
+   "o": [
+    "remote access",
+    "version control",
+    "outlier removal",
+    "encryption"
+   ],
+   "a": 1,
+   "why": "Version control.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M22",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 127,
+   "diff": "medium",
+   "q": "The first step in the data science process is:",
+   "o": [
+    "data analysis",
+    "data collection",
+    "understanding the problem",
+    "data cleaning"
+   ],
+   "a": 2,
+   "why": "Book answer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M23",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 124,
+   "diff": "medium",
+   "q": "The language used to manage and query databases is:",
+   "o": [
+    "R",
+    "HTML",
+    "SQL",
+    "Python"
+   ],
+   "a": 2,
+   "why": "Structured Query Language.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M24",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 124,
+   "diff": "medium",
+   "q": "Pandas and Matplotlib are libraries of:",
+   "o": [
+    "Python",
+    "R",
+    "Excel",
+    "SQL"
+   ],
+   "a": 0,
+   "why": "Python libraries.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-M25",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 124,
+   "diff": "medium",
+   "q": "Data science combines computer science, mathematics/statistics and:",
+   "o": [
+    "biology only",
+    "geography",
+    "music",
+    "business knowledge"
+   ],
+   "a": 3,
+   "why": "Interdisciplinary nature.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "easy",
+   "q": "______ is a rapidly growing field.",
+   "o": [
+    "HTML",
+    "JavaScript",
+    "CSS",
+    "AI"
+   ],
+   "a": 3,
+   "why": "Artificial Intelligence.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "q": "The first AI program was:",
+   "o": [
+    "Machine Solver",
+    "Logic Theorist",
+    "System Expert",
+    "Logic Designer"
+   ],
+   "a": 1,
+   "why": "Logic Theorist, 1955.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "q": "The Logic Theorist was created by Allen Newell and:",
+   "o": [
+    "Kevin Ashton",
+    "Herbert A. Simon",
+    "Tim Berners-Lee",
+    "John von Neumann"
+   ],
+   "a": 1,
+   "why": "Newell and Simon.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 137,
+   "diff": "easy",
+   "q": "Which of the following is NOT a subfield of AI?",
+   "o": [
+    "DBMS",
+    "Machine learning",
+    "Natural language processing",
+    "Computer vision"
+   ],
+   "a": 0,
+   "why": "DBMS is database software.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 137,
+   "diff": "medium",
+   "q": "Which of these is an application of AI in healthcare?",
+   "o": [
+    "Personalized drug development",
+    "All of the above",
+    "Remote patient monitoring",
+    "Automated diagnosis"
+   ],
+   "a": 1,
+   "why": "All are AI uses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M06",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "Computers learning from experience without being explicitly programmed is:",
+   "o": [
+    "abstraction",
+    "machine learning",
+    "simulation",
+    "robotics"
+   ],
+   "a": 1,
+   "why": "Machine learning.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M07",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "medium",
+   "q": "Deep learning uses structures inspired by the brain called:",
+   "o": [
+    "routers",
+    "neural networks",
+    "databases",
+    "flowcharts"
+   ],
+   "a": 1,
+   "why": "Neural networks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M08",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "easy",
+   "q": "Siri and Alexa understand spoken questions using:",
+   "o": [
+    "NLP",
+    "SQL",
+    "robotics",
+    "computer vision"
+   ],
+   "a": 0,
+   "why": "Natural Language Processing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M09",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "medium",
+   "q": "The field of AI that helps computers understand images and videos is:",
+   "o": [
+    "NLP",
+    "data backup",
+    "computer vision",
+    "robotics"
+   ],
+   "a": 2,
+   "why": "Computer vision.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "easy",
+   "q": "The science of building and programming robots is called:",
+   "o": [
+    "IoT",
+    "machine learning",
+    "deep learning",
+    "robotics"
+   ],
+   "a": 3,
+   "why": "Robotics.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 137,
+   "diff": "medium",
+   "q": "The key difference between whitebox and blackbox AI models is:",
+   "o": [
+    "the complexity of the model",
+    "the performance of the model",
+    "the ability to understand the decision-making process",
+    "the training data used"
+   ],
+   "a": 2,
+   "why": "Explainable vs unexplainable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M12",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "q": "Neural networks and deep learning models are examples of:",
+   "o": [
+    "whitebox algorithms",
+    "blackbox algorithms",
+    "flowcharts",
+    "protocols"
+   ],
+   "a": 1,
+   "why": "Decisions are hard to interpret.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M13",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "q": "Google's AlphaGo defeated a world champion in the game of:",
+   "o": [
+    "chess",
+    "ludo",
+    "cricket",
+    "Go"
+   ],
+   "a": 3,
+   "why": "Go.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M14",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 133,
+   "diff": "easy",
+   "q": "In an IoT system, ______ collect data from the environment.",
+   "o": [
+    "actuators",
+    "sensors",
+    "devices",
+    "networks"
+   ],
+   "a": 1,
+   "why": "Sensors detect and measure.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M15",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 133,
+   "diff": "medium",
+   "q": "IoT devices that convert energy into motion are called:",
+   "o": [
+    "routers",
+    "servers",
+    "sensors",
+    "actuators"
+   ],
+   "a": 3,
+   "why": "Actuators.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M16",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 133,
+   "diff": "medium",
+   "q": "The term 'Internet of Things' was coined in 1999 by:",
+   "o": [
+    "Bill Gates",
+    "Tim Berners-Lee",
+    "Kevin Ashton",
+    "Allen Newell"
+   ],
+   "a": 2,
+   "why": "Kevin Ashton.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M17",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 137,
+   "diff": "medium",
+   "q": "Which of these is a security concern in IoT?",
+   "o": [
+    "Data privacy",
+    "Lack of standardization",
+    "All of the above",
+    "Device vulnerability"
+   ],
+   "a": 2,
+   "why": "All.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M18",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 137,
+   "diff": "medium",
+   "q": "Which is an application of IoT in transportation?",
+   "o": [
+    "Smart traffic management",
+    "Predictive maintenance of vehicles",
+    "Vehicle-to-vehicle communication",
+    "All of the above"
+   ],
+   "a": 3,
+   "why": "All.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M19",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 135,
+   "diff": "medium",
+   "q": "In 2020 the number of IoT devices in use worldwide was over:",
+   "o": [
+    "2 million",
+    "20 billion",
+    "200 million",
+    "200 billion"
+   ],
+   "a": 1,
+   "why": "Over 20 billion.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-M20",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 134,
+   "diff": "easy",
+   "q": "A home whose lights, temperature control and cameras are connected to the internet is a:",
+   "o": [
+    "smart home",
+    "LAN",
+    "server",
+    "data centre"
+   ],
+   "a": 0,
+   "why": "Smart home system.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 140,
+   "diff": "easy",
+   "q": "The golden rule of online etiquette is:",
+   "o": [
+    "to ignore everyone",
+    "to treat others as you want to be treated",
+    "to share private information",
+    "to hack others' accounts"
+   ],
+   "a": 1,
+   "why": "Golden Rule.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 145,
+   "diff": "easy",
+   "q": "It is important to use computers safely and responsibly to:",
+   "o": [
+    "use them more often",
+    "make the computer faster",
+    "protect our personal information and choose hardware and software wisely",
+    "avoid paying for software"
+   ],
+   "a": 2,
+   "why": "Safe use.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "Responsible computer usage includes:",
+   "o": [
+    "sharing passwords with friends",
+    "being careful about what you share and protecting yourself and others",
+    "ignoring updates",
+    "choosing the most expensive hardware"
+   ],
+   "a": 1,
+   "why": "Responsible use.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 145,
+   "diff": "medium",
+   "q": "To make sure hardware and software are compatible, you should check:",
+   "o": [
+    "the colour of the hardware",
+    "the brand",
+    "the price",
+    "the system requirements of the software against your computer's specifications"
+   ],
+   "a": 3,
+   "why": "Compatibility.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "Strong, unique passwords are important because they:",
+   "o": [
+    "avoid updates",
+    "help others guess them",
+    "make it harder for someone to access your accounts",
+    "make accounts easy to hack"
+   ],
+   "a": 2,
+   "why": "Strong passwords.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "medium",
+   "q": "Which of these is the strongest password?",
+   "o": [
+    "ali2010",
+    "password123",
+    "B3tterP@ssw0rd!",
+    "12345678"
+   ],
+   "a": 2,
+   "why": "Mix of letters, numbers and symbols.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "Unknown links and files from untrusted sources should be avoided because they may:",
+   "o": [
+    "contain helpful software",
+    "contain malware",
+    "be cheaper",
+    "make the device faster"
+   ],
+   "a": 1,
+   "why": "Malware.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M08",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 146,
+   "diff": "easy",
+   "q": "Two-Factor Authentication (2FA):",
+   "o": [
+    "removes the need for a password",
+    "makes the password easy to guess",
+    "adds a second form of verification",
+    "reduces updates"
+   ],
+   "a": 2,
+   "why": "Extra layer of security.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M09",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "easy",
+   "q": "______ makes it much harder for someone to hack into your account.",
+   "o": [
+    "3FA",
+    "2FA",
+    "Authentication",
+    "Factor"
+   ],
+   "a": 1,
+   "why": "Two-Factor Authentication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M10",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 146,
+   "diff": "easy",
+   "q": "You should be careful with public Wi-Fi for sensitive transactions because it is often:",
+   "o": [
+    "always encrypted",
+    "faster",
+    "less secure",
+    "free"
+   ],
+   "a": 2,
+   "why": "Less secure.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M11",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "medium",
+   "q": "Emails pretending to be from real companies to steal login details are called:",
+   "o": [
+    "backups",
+    "firewalls",
+    "phishing",
+    "encryption"
+   ],
+   "a": 2,
+   "why": "Phishing scams.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M12",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 146,
+   "diff": "easy",
+   "q": "An important part of responsible social media use is:",
+   "o": [
+    "sharing your home address",
+    "ignoring privacy settings",
+    "being respectful and not sharing sensitive information",
+    "posting photos without privacy settings"
+   ],
+   "a": 2,
+   "why": "Responsible use.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M13",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 146,
+   "diff": "easy",
+   "q": "If an unknown sender emails you asking for personal information, you should:",
+   "o": [
+    "click on its links",
+    "forward it to friends",
+    "ignore or delete it",
+    "give the information"
+   ],
+   "a": 2,
+   "why": "Ignore/delete.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M14",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 142,
+   "diff": "medium",
+   "q": "Apps should be downloaded only from:",
+   "o": [
+    "pop-up ads",
+    "trusted sources like Google Play Store",
+    "any website",
+    "email attachments"
+   ],
+   "a": 1,
+   "why": "Trusted stores.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-M15",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 142,
+   "diff": "medium",
+   "q": "Which of these is a cloud storage service?",
+   "o": [
+    "Printer",
+    "Trademark",
+    "Piracy",
+    "Dropbox"
+   ],
+   "a": 3,
+   "why": "Dropbox and Google Drive.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 159,
+   "diff": "easy",
+   "q": "Entrepreneurship is:",
+   "o": [
+    "the process of starting a new business or organization",
+    "working for a large company",
+    "buying and selling stocks",
+    "creating a marketing campaign"
+   ],
+   "a": 0,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 159,
+   "diff": "easy",
+   "q": "A key characteristic of entrepreneurs is:",
+   "o": [
+    "innovation",
+    "following established methods",
+    "seeking job security",
+    "avoiding risks"
+   ],
+   "a": 0,
+   "why": "Innovation and risk-taking.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "The word 'entrepreneur' comes from a French word that means:",
+   "o": [
+    "to invent",
+    "to earn",
+    "to undertake",
+    "to sell"
+   ],
+   "a": 2,
+   "why": "To undertake.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 150,
+   "diff": "easy",
+   "q": "Starting a new business involves:",
+   "o": [
+    "expansion",
+    "risk",
+    "fame",
+    "a huge building"
+   ],
+   "a": 1,
+   "why": "Risk-taking.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 159,
+   "diff": "easy",
+   "q": "An example of a digital technology used by modern entrepreneurs is:",
+   "o": [
+    "television commercials",
+    "door-to-door sales",
+    "mobile apps",
+    "newspaper advertisements"
+   ],
+   "a": 2,
+   "why": "Mobile apps.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M06",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 152,
+   "diff": "medium",
+   "q": "Buying and selling goods online is called:",
+   "o": [
+    "prototyping",
+    "SEO",
+    "market analysis",
+    "e-commerce"
+   ],
+   "a": 3,
+   "why": "E-commerce.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M07",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 153,
+   "diff": "medium",
+   "q": "Optimizing website content to rank higher in search results is:",
+   "o": [
+    "SEO",
+    "e-commerce",
+    "content marketing",
+    "email marketing"
+   ],
+   "a": 0,
+   "why": "Search Engine Optimization.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 154,
+   "diff": "medium",
+   "q": "Which platform is used to integrate payment gateways for secure transactions?",
+   "o": [
+    "Zendesk",
+    "PayPal",
+    "Shopify",
+    "Tableau"
+   ],
+   "a": 1,
+   "why": "PayPal.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M09",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 154,
+   "diff": "medium",
+   "q": "Zendesk provides:",
+   "o": [
+    "payment gateways",
+    "online stores",
+    "cloud storage",
+    "customer service solutions"
+   ],
+   "a": 3,
+   "why": "Customer support.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M10",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 159,
+   "diff": "medium",
+   "q": "Which of the following is NOT a technique for identifying market needs?",
+   "o": [
+    "Brainstorming",
+    "Market research",
+    "Surveys and questionnaires",
+    "Observation"
+   ],
+   "a": 0,
+   "why": "Brainstorming is creative problem solving.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M11",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 159,
+   "diff": "medium",
+   "q": "The first step in the design thinking process is:",
+   "o": [
+    "defining",
+    "empathizing",
+    "testing",
+    "prototyping"
+   ],
+   "a": 1,
+   "why": "Empathize, define, ideate, prototype, test.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M12",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 159,
+   "diff": "medium",
+   "q": "The primary purpose of a business plan is:",
+   "o": [
+    "to outline strategies for growth",
+    "to attract investors",
+    "to study market trends",
+    "to run digital marketing"
+   ],
+   "a": 0,
+   "why": "Book answer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M13",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 159,
+   "diff": "medium",
+   "q": "Market analysis involves:",
+   "o": [
+    "researching competitors and understanding customer needs",
+    "calculating revenue forecasts",
+    "running marketing campaigns",
+    "developing pricing strategies"
+   ],
+   "a": 0,
+   "why": "Market analysis.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M14",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 157,
+   "diff": "medium",
+   "q": "The part of a business plan that explains how the business will earn income is the:",
+   "o": [
+    "prototype",
+    "revenue model",
+    "market analysis",
+    "SDG"
+   ],
+   "a": 1,
+   "why": "Revenue model.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M15",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 159,
+   "diff": "medium",
+   "q": "Which Sustainable Development Goal is about affordable and clean energy?",
+   "o": [
+    "SDG 17",
+    "SDG 7",
+    "SDG 12",
+    "SDG 5"
+   ],
+   "a": 1,
+   "why": "SDG 7.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-M16",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 158,
+   "diff": "medium",
+   "q": "The United Nations has set ______ Sustainable Development Goals.",
+   "o": [
+    "7",
+    "20",
+    "17",
+    "12"
+   ],
+   "a": 2,
+   "why": "17 global goals.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "CS9-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 24,
+   "diff": "easy",
+   "q": "Define a system.",
+   "ans": "A system is an organized collection of interdependent parts that work together to perform a specific function or achieve a common goal, for example a computer system.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "medium",
+   "q": "What is an information system?",
+   "ans": "An information system is a combination of technology and people that collects, processes, stores and shares data to help an organization make decisions and work effectively.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "What is meant by the environment of a system?",
+   "ans": "Everything outside the system that interacts with it. It gives inputs to the system and receives its outputs, so it affects the system's performance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "Why is communication among components important in a system?",
+   "ans": "It makes the components work together in an organized, smooth way to reach the system's objective. Example: the CPU communicates with memory to fetch and store data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "What is the objective of a computer system?",
+   "ans": "Its main goal is to process data and give useful information to users.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "What is software?",
+   "ans": "Software is a collection of programs and instructions that tell a computer what to do and how to do it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S07",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 24,
+   "diff": "easy",
+   "q": "Define system software and give two examples.",
+   "ans": "System software manages the computer's resources and gives a platform for application software to run. Examples: operating systems (Windows, Linux) and device drivers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S08",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "Define application software and give two examples.",
+   "ans": "Software that helps the user perform specific tasks. Examples: word processors (MS Word) and web browsers (Google Chrome).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S09",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 24,
+   "diff": "medium",
+   "q": "Differentiate between system software and application software.",
+   "ans": "System software runs and manages the hardware and lets applications run; it is usually pre-installed (e.g. Windows). Application software helps the user do a specific task and is installed by the user when needed (e.g. MS Word).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S10",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "Give two examples of operating systems.",
+   "ans": "Microsoft Windows, macOS and Linux.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "q": "What are utility programs? Give two examples.",
+   "ans": "System programs that improve the performance and security of a computer, e.g. antivirus software, disk cleanup tools and backup software.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S12",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "Enlist the main components of the Von Neumann architecture.",
+   "ans": "Memory, Central Processing Unit (ALU and CU), input devices and output devices, connected by the system bus.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S13",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "Enlist the four main steps of the Von Neumann instruction cycle.",
+   "ans": "Fetching, decoding, execution and storing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S14",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "q": "What is a key advantage of the Von Neumann architecture?",
+   "ans": "Program instructions and data are kept in one shared memory, so the design is simple and the same memory can hold any program.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S15",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "q": "What is the function of the control unit (CU)?",
+   "ans": "The control unit directs the activities of the CPU. It tells the ALU and memory what to do according to the program instructions and makes sure every task is done properly and on time.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S16",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "q": "What is a system bus? Name its types.",
+   "ans": "A system bus is the path that moves data between components inside a computer. Its types are the data bus (carries data), address bus (carries destination address) and control bus (carries control signals).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S17",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "What happens in the fetching step?",
+   "ans": "The CPU takes the next instruction from memory. The program counter holds the address of the instruction; the instruction at that address is copied into the instruction register.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S18",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 24,
+   "diff": "easy",
+   "q": "What is the primary purpose of the ASCII encoding scheme?",
+   "ans": "ASCII gives each letter, digit and symbol a code number from 0 to 127 so that computers and devices can store and exchange text reliably.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S19",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 24,
+   "diff": "easy",
+   "q": "Define Unicode.",
+   "ans": "Unicode is an encoding standard that tries to map all characters of all the world's writing systems. It can represent over a million characters through UTF-8, UTF-16 and UTF-32.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S20",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 20,
+   "diff": "medium",
+   "q": "What is extended ASCII?",
+   "ans": "A version of ASCII that uses 8 bits and has 256 characters, adding extra symbols and accented letters to the original 128.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S21",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 20,
+   "diff": "medium",
+   "q": "Why is UTF-8 called backward compatible with ASCII?",
+   "ans": "Because a text file written in ASCII can be read by UTF-8 without any problem; UTF-8 understands the older ASCII codes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S22",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "medium",
+   "q": "Differentiate between UTF-16 and UTF-32.",
+   "ans": "UTF-16 is variable length and uses 2 or 4 bytes per character. UTF-32 is fixed length and uses 4 bytes for every character, so it is simple but uses more space.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-S23",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "easy",
+   "q": "Differentiate between HDD and SSD.",
+   "ans": "An HDD uses spinning disks to read and write data and offers large capacity. An SSD uses flash memory, so it gives faster access and better performance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 67,
+   "diff": "easy",
+   "q": "Define data communication.",
+   "ans": "Data communication is the exchange of data between a sender and a receiver through a communication medium, following a protocol.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 67,
+   "diff": "easy",
+   "q": "Enlist the components of data communication.",
+   "ans": "Sender, receiver, message, protocol and medium.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 67,
+   "diff": "easy",
+   "q": "Write the role of routers in a computer network.",
+   "ans": "A router connects different networks and directs data packets between them. It finds the best path for each packet using its routing table.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "Why are switches used?",
+   "ans": "A switch connects many devices within a network and sends each packet only to the device with the destination MAC address, so traffic is managed efficiently and the network is faster.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "easy",
+   "q": "Write the names of any four networking devices.",
+   "ans": "Hub, switch, router and access point.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "What is a MAC address?",
+   "ans": "A unique, permanent ID number given to every device that can connect to a network. It identifies the device on the local network.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 52,
+   "diff": "easy",
+   "q": "What is an access point?",
+   "ans": "A networking device that connects wireless devices such as phones and laptops to a wired network. It sends data from the wired network to the devices wirelessly and back.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 53,
+   "diff": "easy",
+   "q": "What is network topology?",
+   "ans": "Network topology is the way the devices (nodes) of a computer network are arranged and linked together.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 67,
+   "diff": "easy",
+   "q": "Define star topology.",
+   "ans": "In a star topology every node is connected to a central hub or switch, and all communication passes through it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S10",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 53,
+   "diff": "medium",
+   "q": "Write two advantages of star topology.",
+   "ans": "It is easy to add or remove a node, and if one cable or node fails the rest of the network keeps working (unless the central hub fails).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S11",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 55,
+   "diff": "medium",
+   "q": "Why is mesh topology called reliable?",
+   "ans": "Because every device is connected to every other device; if one link fails, data can take another route.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 53,
+   "diff": "medium",
+   "q": "Write one advantage and one disadvantage of bus topology.",
+   "ans": "Advantage: it is easy and cheap to set up. Disadvantage: if the main cable fails, the whole network goes down.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S13",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 55,
+   "diff": "easy",
+   "q": "What is meant by transmission mode?",
+   "ans": "Transmission mode describes the direction in which data flows between two devices: simplex, half-duplex or full-duplex.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S14",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 67,
+   "diff": "medium",
+   "q": "What is the difference between half-duplex and full-duplex communication?",
+   "ans": "In half-duplex, data flows both ways but only one way at a time (walkie-talkie). In full-duplex, data flows both ways at the same time (telephone).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S15",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 55,
+   "diff": "easy",
+   "q": "Define simplex communication with an example.",
+   "ans": "Data flows in only one direction; a device can only send or only receive. Example: keyboard to computer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S16",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 67,
+   "diff": "medium",
+   "q": "What are the main functions of the network layer in the OSI model?",
+   "ans": "It transfers data between different networks and chooses the best path from source to destination, using IP addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S17",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 57,
+   "diff": "medium",
+   "q": "What is the OSI model?",
+   "ans": "The Open Systems Interconnection model is a seven-layer framework that explains how networking protocols work together to send data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S18",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 58,
+   "diff": "medium",
+   "q": "What is the function of the session layer?",
+   "ans": "It sets up, maintains and ends the connections (sessions) between applications on different devices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S19",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 59,
+   "diff": "medium",
+   "q": "Differentiate between IPv4 and IPv6.",
+   "ans": "IPv4 uses 32-bit addresses (about 4.3 billion) written as four decimal numbers, e.g. 192.168.1.1. IPv6 uses 128-bit addresses, giving an almost limitless number, and was made because IPv4 addresses were running out.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S20",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 67,
+   "diff": "easy",
+   "q": "What is the purpose of DHCP?",
+   "ans": "The Dynamic Host Configuration Protocol automatically assigns IP addresses to devices when they join a network.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S21",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 60,
+   "diff": "easy",
+   "q": "What is DNS?",
+   "ans": "The Domain Name System translates domain names such as www.example.com into IP addresses so users can reach websites easily.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S22",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 67,
+   "diff": "medium",
+   "q": "Differentiate between TCP and UDP.",
+   "ans": "TCP makes sure data arrives reliably and in order. UDP sends data faster but does not guarantee delivery.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S23",
+   "ch": 3,
+   "sec": "3.10",
+   "page": 67,
+   "diff": "medium",
+   "q": "Explain the importance of encryption in network security.",
+   "ans": "Encryption changes data into a secure, coded form so that even if it is intercepted, unauthorized people cannot read it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S24",
+   "ch": 3,
+   "sec": "3.10",
+   "page": 67,
+   "diff": "medium",
+   "q": "How does a firewall contribute to network security?",
+   "ans": "A firewall monitors and controls incoming and outgoing network traffic and blocks traffic that breaks its security rules.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S25",
+   "ch": 3,
+   "sec": "3.11",
+   "page": 63,
+   "diff": "easy",
+   "q": "Define LAN and give an example.",
+   "ans": "A Local Area Network connects computers within a small area such as a home, school or office, e.g. the network of a school computer lab.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S26",
+   "ch": 3,
+   "sec": "3.11",
+   "page": 63,
+   "diff": "medium",
+   "q": "What is a WAN?",
+   "ans": "A Wide Area Network covers a large geographical area and connects many LANs and MANs, e.g. the network of a company's offices in different countries. The Internet is the largest WAN.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-S27",
+   "ch": 3,
+   "sec": "3.12",
+   "page": 64,
+   "diff": "medium",
+   "q": "What is an intranet?",
+   "ans": "A private network inside an organization that uses internet technology; only people of that organization can access it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "Define computational thinking.",
+   "ans": "Computational thinking is a problem-solving process that uses skills such as decomposition, pattern recognition, abstraction and algorithms to solve complex problems in a way a computer could carry out.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "What is decomposition in computational thinking?",
+   "ans": "Breaking a complicated problem into smaller, manageable parts and solving them one by one, e.g. building a birdhouse: design, gather materials, cut, assemble, paint, install.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "Describe abstraction in problem solving.",
+   "ans": "Abstraction hides unnecessary details and shows only the important parts, so we can focus on the main idea. Example: making tea - boil water, add tea, wait, pour.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 71,
+   "diff": "easy",
+   "q": "Define abstraction.",
+   "ans": "Abstraction is the process of hiding complex details and exposing only the necessary parts of a problem.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "What is an algorithm?",
+   "ans": "An algorithm is a precise, step-by-step set of instructions to solve a problem or complete a task, like a recipe.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "What is pattern recognition? Give an example.",
+   "ans": "Finding similarities or regularities in data or problems. Example: areas of squares are sums of odd numbers: 1, 1+3 = 4, 1+3+5 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S07",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 71,
+   "diff": "medium",
+   "q": "Write an algorithm to plant a tree.",
+   "ans": "Choose a spot; dig a hole twice the width of the root ball; place the tree upright; fill with soil and press gently; water well; add mulch; water regularly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 89,
+   "diff": "medium",
+   "q": "How does problem understanding help in computational thinking?",
+   "ans": "By finding the core issue, the requirements and the objectives first, we avoid wrong solutions; it is the first and most important step and leads to better solutions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 73,
+   "diff": "medium",
+   "q": "What is meant by problem simplification?",
+   "ans": "Breaking a problem into smaller sub-problems that are easier to solve, e.g. designing a website as layout, content and coding.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 72,
+   "diff": "easy",
+   "q": "Name the principles of computational thinking.",
+   "ans": "Problem understanding, problem simplification, and solution selection and design.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S11",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 90,
+   "diff": "easy",
+   "q": "Why do we use flowcharts?",
+   "ans": "Flowcharts show the steps of a process visually, so they give clarity, help communicate the process, help find problems and serve as documentation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S12",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 73,
+   "diff": "easy",
+   "q": "Define flowchart.",
+   "ans": "A flowchart is a visual representation of the steps of a process or algorithm, drawn with symbols connected by arrows.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S13",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 74,
+   "diff": "medium",
+   "q": "Draw and write the purpose of any two flowchart symbols.",
+   "ans": "Oval (terminal): start or end. Rectangle (process): a task or operation. Parallelogram: input/output. Diamond: decision (yes/no). Arrow: direction of flow.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S14",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 90,
+   "diff": "easy",
+   "q": "What is the purpose of pseudocode?",
+   "ans": "Pseudocode describes the steps of an algorithm in simple, informal language so the logic can be planned, understood and discussed without worrying about the syntax of a programming language.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S15",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 90,
+   "diff": "medium",
+   "q": "How do you differentiate between flowcharts and pseudocode?",
+   "ans": "A flowchart uses graphical symbols and arrows to show the flow (like a movie). Pseudocode uses plain language written step by step (like a story) and is easy to convert into code.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S16",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 76,
+   "diff": "medium",
+   "q": "Write pseudocode to check whether a number is even or odd.",
+   "ans": "Input No; if No % 2 == 0 then print 'Even' else print 'Odd'; end if.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S17",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 73,
+   "diff": "easy",
+   "q": "Name two algorithm design methods.",
+   "ans": "Flowcharts and pseudocode.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S18",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 79,
+   "diff": "medium",
+   "q": "What is time complexity?",
+   "ans": "Time complexity measures how the running time of an algorithm grows as the size of the input increases. It is written in Big O notation, e.g. O(n).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S19",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 80,
+   "diff": "medium",
+   "q": "What is space complexity?",
+   "ans": "Space complexity is the amount of memory an algorithm uses compared with the size of its input, including the input and any extra memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S20",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 80,
+   "diff": "easy",
+   "q": "What is a dry run?",
+   "ans": "Going through an algorithm by hand with sample data, step by step, to check that it works and to find errors.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S21",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 81,
+   "diff": "medium",
+   "q": "What is the importance of a dry run?",
+   "ans": "It catches logical errors early without using a computer, verifies that the algorithm is correct, and saves time and effort.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-S22",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 82,
+   "diff": "medium",
+   "q": "What is simulation? Give one benefit.",
+   "ans": "Simulation is using a computer program to model a real-world process so ideas can be tested without doing them in real life. Benefits: cheap, safe (e.g. testing a building fire) and repeatable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 91,
+   "diff": "easy",
+   "q": "What is web development?",
+   "ans": "Web development is the process of creating websites and web applications by using programming languages and tools to design, build and maintain them.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 92,
+   "diff": "medium",
+   "q": "Write any two reasons to learn web development.",
+   "ans": "It improves digital literacy (how websites work), opens career opportunities, builds problem solving, allows creativity, and helps start an online business.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "easy",
+   "q": "What is front-end development?",
+   "ans": "The part of web development that deals with what users see and interact with on a website, made with HTML, CSS and JavaScript.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 93,
+   "diff": "easy",
+   "q": "What is back-end development?",
+   "ans": "The behind-the-scenes part of a website: web servers, databases and application logic written in languages such as PHP, Python and Ruby.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 93,
+   "diff": "easy",
+   "q": "Write the names of any two back-end programming languages.",
+   "ans": "PHP, Python and Ruby.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 94,
+   "diff": "medium",
+   "q": "What is full-stack development?",
+   "ans": "Developing both the front-end and back-end of a web application. In a login system the full-stack developer makes the user interface and also handles authentication and the database.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 93,
+   "diff": "medium",
+   "q": "What is a web server?",
+   "ans": "A computer that stores web pages and delivers them to users when they enter a URL.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 94,
+   "diff": "easy",
+   "q": "What does HTML stand for?",
+   "ans": "HyperText Markup Language. It is the standard language used to create web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 95,
+   "diff": "easy",
+   "q": "What is a text editor?",
+   "ans": "A program in which we write HTML code, e.g. Notepad, Notepad++, Sublime Text, Visual Studio Code.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S10",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 95,
+   "diff": "medium",
+   "q": "Name the tools needed to set up a web development environment.",
+   "ans": "A text editor (e.g. Notepad++, VS Code) to write code and a web browser (e.g. Chrome, Firefox) to view and test the pages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S11",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 112,
+   "diff": "easy",
+   "q": "What is the purpose of the <head> tag in HTML?",
+   "ans": "The <head> section holds information about the page, such as the <title> shown in the browser tab; it is not shown in the page body.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S12",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "easy",
+   "q": "What are paired tags in HTML?",
+   "ans": "Tags that have an opening and a closing tag, e.g. <p> ... </p>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S13",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "q": "Differentiate between paired and singular tags.",
+   "ans": "Paired tags have an opening and a closing tag (<p> ... </p>). Singular (self-closing) tags need no closing tag (<img>, <br>).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S14",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "q": "How many types of HTML tags are there?",
+   "ans": "On the basis of structure there are two types: paired tags and singular (self-closing) tags.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S15",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "easy",
+   "q": "What is the use of the <body> tag?",
+   "ans": "It contains the content of the web page that is shown in the browser, such as headings, paragraphs and images.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S16",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 98,
+   "diff": "medium",
+   "q": "Why are headings important in HTML?",
+   "ans": "They organize content into sections, help search engines understand the page (SEO) and give consistent formatting; <h1> is the main title and <h2>-<h6> are subheadings.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S17",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "medium",
+   "q": "Explain the difference between an ordered list and an unordered list.",
+   "ans": "An ordered list (<ol>) shows numbered items; an unordered list (<ul>) shows bulleted items. Items in both use <li>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S18",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "easy",
+   "q": "How do you add a comment in HTML?",
+   "ans": "Write it between <!-- and -->, e.g. <!-- This is a comment -->. The browser does not show it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S19",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 112,
+   "diff": "medium",
+   "q": "Describe the syntax for creating a hyperlink in HTML.",
+   "ans": "<a href=\"https://www.example.com\">Visit Example</a>; href gives the address and the text between the tags is clickable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S20",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 113,
+   "diff": "medium",
+   "q": "What is the use of the <table> tag in HTML?",
+   "ans": "It shows data in rows and columns. Rows use <tr>, data cells <td> and header cells <th>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S21",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 99,
+   "diff": "medium",
+   "q": "Why are images used on web pages?",
+   "ans": "Images make pages attractive and engaging, help with branding (logos), and their alt text helps visually impaired users.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-S22",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 99,
+   "diff": "medium",
+   "q": "What is a mailto link?",
+   "ans": "A link starting with mailto: that opens the email program to send a message to the given address, e.g. <a href=\"mailto:example@example.com\">Send Email</a>.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 115,
+   "diff": "easy",
+   "q": "Define data.",
+   "ans": "Data is raw facts collected about things, such as numbers, words, measurements, images or sounds, which can be processed into useful information.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "easy",
+   "q": "Define qualitative data.",
+   "ans": "Qualitative data is categories or labels that describe qualities or characteristics, not quantities, e.g. names of students or types of fruit.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "easy",
+   "q": "Define quantitative data.",
+   "ans": "Quantitative data is numbers that measure the quantity or amount of something, e.g. heights, weights and test scores.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 127,
+   "diff": "medium",
+   "q": "Write two differences between qualitative and quantitative data.",
+   "ans": "Qualitative data is non-numeric and descriptive (colours, names); quantitative data is numeric and measurable (marks, height). Quantitative data can be used in calculations; qualitative cannot.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 127,
+   "diff": "easy",
+   "q": "What type of data is the number of students in your class?",
+   "ans": "Quantitative (countable, discrete) data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 127,
+   "diff": "medium",
+   "q": "Why is it important to organise data into tables or charts before analysing it?",
+   "ans": "Organised data saves time, reduces errors, improves clarity and makes it easier to see patterns and draw conclusions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "easy",
+   "q": "Write the names of data collection methods.",
+   "ans": "Surveys, questionnaires, interviews, observations and online data sources.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S08",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 127,
+   "diff": "medium",
+   "q": "Which method would you use to collect opinions of a large group about a new school policy?",
+   "ans": "A survey or questionnaire (for example an online Google Form), because it can reach many people quickly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S09",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "easy",
+   "q": "What are graphs used for?",
+   "ans": "Graphs are visual tools that show data and the relationships between data points, e.g. line graphs, bar graphs, scatter plots.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 127,
+   "diff": "medium",
+   "q": "For which purpose do we use a line graph?",
+   "ans": "To show how a value changes over time, so trends are easy to see (e.g. test scores across months).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S11",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 118,
+   "diff": "medium",
+   "q": "Write two best practices for designing a survey.",
+   "ans": "Be clear and specific, keep it short, use multiple choice and rating scales, keep answers anonymous, and test the survey before sending it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S12",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 119,
+   "diff": "medium",
+   "q": "Write a note on structured data.",
+   "ans": "Structured data is organised in a fixed format so it is easy to search and analyse, e.g. data in spreadsheets and databases (tables of rows and columns).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S13",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 120,
+   "diff": "easy",
+   "q": "What is unstructured data?",
+   "ans": "Free-form data that does not fit a fixed format, e.g. emails, social media posts, videos and images.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S14",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 127,
+   "diff": "medium",
+   "q": "Explain why data visualization is important.",
+   "ans": "It turns numbers into charts and graphs, so patterns, trends and relationships are easy to see and understand.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S15",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 127,
+   "diff": "medium",
+   "q": "How does Microsoft Power BI help in data visualization?",
+   "ans": "Power BI lets users make many kinds of visuals - charts, graphs and maps - to show data in an easy, intuitive way.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S16",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 120,
+   "diff": "medium",
+   "q": "What is data pre-processing?",
+   "ans": "The first step of working with data: checking, cleaning and organising it so that it is accurate and ready for analysis.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S17",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 121,
+   "diff": "medium",
+   "q": "What is an outlier? Give an example.",
+   "ans": "An unusual value that does not fit the pattern of the other data, e.g. a score of 5 when most students scored 50-80.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S18",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 121,
+   "diff": "medium",
+   "q": "What is data cleaning?",
+   "ans": "Removing or correcting errors, handling missing data (e.g. using the class average) and dealing with outliers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S19",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 122,
+   "diff": "medium",
+   "q": "Differentiate between quantitative and qualitative analysis.",
+   "ans": "Quantitative analysis studies numbers to find patterns, relationships and trends. Qualitative analysis studies non-numeric data such as text, images and sounds to understand meanings and experiences.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S20",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "easy",
+   "q": "What is a data backup?",
+   "ans": "A copy of important data stored separately from the original so it can be recovered after deletion, hardware failure or a virus.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S21",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "medium",
+   "q": "Why is it necessary to back up data regularly?",
+   "ans": "Because data can be lost by accidental deletion, hardware failure or viruses; a recent backup lets us restore files and resume work.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S22",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "easy",
+   "q": "What is remote access?",
+   "ans": "The ability to connect to and use a computer or network from a distant location.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S23",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "medium",
+   "q": "What is cloud storage?",
+   "ans": "Saving files on servers on the internet so they can be accessed, shared and backed up from any device.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S24",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 123,
+   "diff": "easy",
+   "q": "What is data science?",
+   "ans": "Data science uses computer skills, mathematics and business knowledge to gather and analyse data and turn it into useful insights for solving problems.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S25",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 124,
+   "diff": "medium",
+   "q": "How can we use Python in data science?",
+   "ans": "Python is used to analyse data and build models; its libraries Pandas (handling data) and Matplotlib (drawing graphs) help, e.g. to analyse survey results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-S26",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 124,
+   "diff": "easy",
+   "q": "What is SQL?",
+   "ans": "Structured Query Language, used to manage and query databases, e.g. to find all students who scored above 90.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 138,
+   "diff": "easy",
+   "q": "Define Artificial Intelligence (AI).",
+   "ans": "AI is the simulation of human thinking ability in computer systems so that they can think and learn like humans.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 138,
+   "diff": "easy",
+   "q": "Provide two examples of AI applications in healthcare.",
+   "ans": "Diagnosing diseases, personalizing treatment plans and predicting patient outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "q": "Write two applications of AI in education.",
+   "ans": "AI tools give personalized learning, automate administrative tasks and give insights into student performance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "How is AI used in agriculture?",
+   "ans": "For precision farming: predicting crop yields, automated irrigation and computer vision to detect diseases and pests.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "easy",
+   "q": "What is machine learning?",
+   "ans": "A type of AI in which computers learn from experience (many examples) and improve over time without being explicitly programmed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S06",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "easy",
+   "q": "What is deep learning?",
+   "ans": "A special kind of machine learning that uses neural networks, inspired by the human brain, to learn from large amounts of data and recognize patterns.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S07",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "easy",
+   "q": "What is meant by Natural Language Processing (NLP)?",
+   "ans": "Technology that helps computers understand, read, write and talk in human language, e.g. Siri, Alexa and word suggestions while typing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S08",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "easy",
+   "q": "What is computer vision?",
+   "ans": "A field of AI that lets computers see and understand the visual world by interpreting images and videos.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S09",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 131,
+   "diff": "easy",
+   "q": "What is robotics?",
+   "ans": "The science of building and programming robots, machines that do tasks for us such as cleaning floors or building cars.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S10",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 138,
+   "diff": "medium",
+   "q": "Explain the role of AI techniques in advancing machine learning models.",
+   "ans": "AI algorithms let machine learning models learn from data and perform tasks that need human intelligence more accurately, e.g. neural networks recognize patterns better.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "q": "Differentiate between whitebox and blackbox algorithms.",
+   "ans": "Whitebox (explainable) algorithms show clearly how a decision is made. Blackbox (unexplainable) algorithms, such as neural networks, make decisions that are hard to interpret.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S12",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 138,
+   "diff": "easy",
+   "q": "Define the Internet of Things (IoT).",
+   "ans": "IoT is a network of physical objects fitted with sensors, software and other technologies that exchange data with other devices and systems over the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S13",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 138,
+   "diff": "medium",
+   "q": "Describe the significance of IoT in connecting devices and systems.",
+   "ans": "IoT joins the physical and digital worlds; devices collect and share data that is analysed to improve efficiency, give better services and create new opportunities in healthcare, agriculture and smart homes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S14",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 138,
+   "diff": "medium",
+   "q": "Describe applications of IoT in transportation.",
+   "ans": "Connected vehicles, smart traffic lights and real-time tracking make transport safer and more efficient.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S15",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 133,
+   "diff": "easy",
+   "q": "What are sensors in IoT?",
+   "ans": "Devices that detect and measure physical properties such as temperature, humidity, light and motion; they collect data from the environment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S16",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 133,
+   "diff": "medium",
+   "q": "What is an actuator?",
+   "ans": "A device that converts energy into motion; in IoT it acts on data to produce an output, e.g. a motor that opens a valve.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S17",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 134,
+   "diff": "medium",
+   "q": "How is IoT used in healthcare?",
+   "ans": "IoT devices track vital signs, remind patients to take medicine and alert doctors in emergencies.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S18",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 135,
+   "diff": "medium",
+   "q": "Write two security measures for IoT devices.",
+   "ans": "Use strong, unique passwords; keep software and firmware updated; encrypt data sent between devices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-S19",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 134,
+   "diff": "easy",
+   "q": "What is a smart home?",
+   "ans": "A home whose appliances such as lights, temperature control and cameras are connected to the internet and can be controlled automatically or remotely.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 146,
+   "diff": "easy",
+   "q": "What is the importance of using computers safely and responsibly?",
+   "ans": "It protects our personal information, helps us choose safe hardware and software, and keeps our online behaviour respectful, so we get the benefits of technology without risks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 140,
+   "diff": "easy",
+   "q": "What is online etiquette?",
+   "ans": "Polite and respectful behaviour online; the golden rule is to treat others as you want to be treated.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 140,
+   "diff": "medium",
+   "q": "Why is choosing the right hardware and software important?",
+   "ans": "For safety (updated, secure systems), efficiency (tasks done quickly) and compatibility (hardware and software work well together).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 146,
+   "diff": "easy",
+   "q": "Why should you create strong, unique passwords?",
+   "ans": "So that no one can easily guess them and get into your accounts; a strong password mixes letters, numbers and special characters, e.g. B3tterP@ssw0rd!",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 146,
+   "diff": "medium",
+   "q": "How can you protect yourself from harmful links and downloads?",
+   "ans": "Do not click unknown links or open attachments from unknown senders, download only from trusted sources, verify the source and keep antivirus updated.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 146,
+   "diff": "easy",
+   "q": "What is Two-Factor Authentication (2FA)? Why is it useful?",
+   "ans": "After the password, a second proof such as a code sent to your phone is asked. It adds an extra layer of security, so hacking the account is much harder.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 146,
+   "diff": "medium",
+   "q": "Why should you avoid public Wi-Fi for sensitive transactions?",
+   "ans": "Public Wi-Fi in cafes and libraries is often less secure, so hackers can steal banking details; use a private network instead.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S08",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "medium",
+   "q": "What are online scams? How can you avoid them?",
+   "ans": "Tricks to make you give away personal information, e.g. phishing emails. Be skeptical of unasked requests and verify the source before replying.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S09",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "medium",
+   "q": "Why is it necessary to back up data regularly?",
+   "ans": "So important information is not lost if something goes wrong with the device; back up to an external hard drive or cloud storage like Google Drive or Dropbox.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S10",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "medium",
+   "q": "Why should you regularly review your account activity?",
+   "ans": "To notice unusual logins, messages or transactions; if something is suspicious, change the password at once and report it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S11",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 146,
+   "diff": "medium",
+   "q": "Why is it important to be careful about what you share on social media?",
+   "ans": "Information like home address or phone number can be misused; posts stay online, so think before you post and use privacy settings.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S12",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 142,
+   "diff": "medium",
+   "q": "How should cloud services be used responsibly?",
+   "ans": "Use strong passwords and do not share sensitive information such as passwords or financial details through cloud storage.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-S13",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 142,
+   "diff": "easy",
+   "q": "Why should apps be downloaded only from trusted sources?",
+   "ans": "Apps from unknown sources may contain harmful software; Google Play Store and Apple App Store are safer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 149,
+   "diff": "easy",
+   "q": "Define entrepreneurship.",
+   "ans": "Entrepreneurship is the process of starting and running a new business: finding a need in the market, making an idea to meet it and taking the risk to bring it to life.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "easy",
+   "q": "What is the meaning of the word entrepreneur?",
+   "ans": "It comes from a French word meaning 'to undertake'; an entrepreneur undertakes starting and running a new business.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "Write two key characteristics of entrepreneurs.",
+   "ans": "Innovation (creating something new or improving it) and risk-taking (willing to take chances knowing they may fail).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 151,
+   "diff": "medium",
+   "q": "Why is entrepreneurship important?",
+   "ans": "It drives economic growth, creates jobs and brings innovation and competition, giving better products and services.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 160,
+   "diff": "medium",
+   "q": "How do digital technologies help entrepreneurs reach a global audience?",
+   "ans": "Social media, mobile apps, cloud computing and e-commerce let businesses market and sell online to customers anywhere at low cost.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S06",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 160,
+   "diff": "easy",
+   "q": "What is an e-commerce platform?",
+   "ans": "An online platform such as Shopify that lets a business set up an online store, manage payments and give customer support.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S07",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 152,
+   "diff": "easy",
+   "q": "What is digital marketing?",
+   "ans": "Promoting products and services through digital channels such as social media, search engines and email.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 153,
+   "diff": "easy",
+   "q": "What is e-mail marketing?",
+   "ans": "Sending targeted emails to potential and existing customers to promote products and build relationships.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S09",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 153,
+   "diff": "medium",
+   "q": "What is Search Engine Optimization (SEO)?",
+   "ans": "Improving website content so it ranks higher in search engine results, increasing visibility and visitors.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 152,
+   "diff": "medium",
+   "q": "How does big data analytics help businesses?",
+   "ans": "It helps them understand market trends and customer behaviour and make decisions based on data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S11",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 160,
+   "diff": "medium",
+   "q": "Why is it important to identify market needs when generating a business idea?",
+   "ans": "Knowing what people need or want lets you make products or services that people will actually buy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S12",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 160,
+   "diff": "medium",
+   "q": "What is the main purpose of design thinking?",
+   "ans": "To solve problems creatively by focusing on users' needs: empathize, define, ideate, prototype and test.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S13",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 156,
+   "diff": "easy",
+   "q": "What is a business plan?",
+   "ans": "A detailed document that sets out the business goals and the strategies to reach them; a roadmap for the business.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S14",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 160,
+   "diff": "medium",
+   "q": "Write the importance of market analysis in a business plan.",
+   "ans": "It studies the target market, trends and competitors so the business understands customer needs and can plan and predict future trends.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S15",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 157,
+   "diff": "medium",
+   "q": "What is a revenue model?",
+   "ans": "The part of a business plan that shows how the business will earn income: pricing, sales forecasts and revenue streams.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S16",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 157,
+   "diff": "medium",
+   "q": "What is a prototype?",
+   "ans": "An early model of a product or service (sketch, digital model or physical sample) used to test and improve the idea.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S17",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 160,
+   "diff": "medium",
+   "q": "How can businesses contribute to environmental sustainability according to the SDGs?",
+   "ans": "By reducing carbon footprints, using renewable resources and minimizing waste.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-S18",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 158,
+   "diff": "easy",
+   "q": "Write any two principles of ethics in business.",
+   "ans": "Honesty, integrity, fairness and respect.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "CS9-C1-LA01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the basic concepts of a system.",
+   "ans": "A system is described by: (1) Objective - the goal it must achieve (a computer processes data into information); (2) Components - the parts, each with a role; (3) Environment - everything outside that gives inputs and takes outputs; (4) Communication - interaction among components so they work in an organized way, e.g. CPU with memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LA02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the components of the Von Neumann architecture.",
+   "ans": "Memory holds both data and instructions; CPU with ALU (arithmetic and logic) and CU (controls ALU and memory); input devices (keyboard, mouse) send data in; output devices (monitor, printer) show results; system bus (data, address and control buses) moves data among them.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LA03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is software? Explain system software and application software with examples.",
+   "ans": "Software is a set of programs that tell the computer what to do. System software manages hardware and gives a platform for applications: operating systems, device drivers, utility programs. Application software helps users do specific tasks: word processors, web browsers, games, media players. Differences in purpose, examples and installation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LA04",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how characters are encoded using Unicode. Give examples.",
+   "ans": "Unicode maps characters of all languages; forms UTF-8 (1-4 bytes, ASCII compatible; 'A' = 01000001, Urdu 'ب' = 2 bytes), UTF-16 (2 or 4 bytes; 'A' = 00000000 01000001), UTF-32 (fixed 4 bytes).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LA05",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 17,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is ASCII? Explain standard and extended ASCII with an example.",
+   "ans": "ASCII gives codes 0-127 to letters, digits and symbols using 7 bits, so text can be exchanged reliably. Example: P = 80, a = 97, k = 107. Extended ASCII uses 8 bits and 256 characters, adding accented letters and symbols.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LA01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 67,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the objectives of computer networks.",
+   "ans": "Resource sharing (one printer for an office), data communication (email, messaging, video calls such as Zoom), connectivity and collaboration (working together on a shared Google Drive document, remote access).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LA02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 67,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is network topology? Explain any two topologies with diagrams.",
+   "ans": "Topology = arrangement of nodes. Bus: all devices on one cable; easy but fails if the cable breaks. Star: all nodes to a central hub/switch; hub failure stops network. Ring: circular path, data in one direction. Mesh: every device to every other; very reliable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LA03",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 67,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define the OSI model. Explain any four of its layers.",
+   "ans": "OSI is a 7-layer framework for how protocols interact. Physical (raw bits over cables), Data Link (node-to-node transfer, error detection, MAC), Network (best path between networks, IP), Transport (reliable transfer, flow control, TCP), Session (start/keep/end sessions), Presentation (format, encrypt, compress), Application (services for users: email, web).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LA04",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 67,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is meant by protocols in data communication? Explain different protocols.",
+   "ans": "A protocol is a set of rules for data communication. HTTP (web pages), FTP (files), SMTP (email), DNS (names to IP), DHCP (assigns IP addresses), TCP (reliable), IP (addressing and routing), UDP (fast, less reliable).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LA05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 49,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is data communication? Explain its components with examples.",
+   "ans": "Exchange of data between sender and receiver through a medium. Components: sender (computer sending email), receiver (phone receiving it), message (email content), protocol (HTTP), medium (Ethernet cable, Wi-Fi).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LA06",
+   "ch": 3,
+   "sec": "3.11",
+   "page": 61,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types of networks with examples.",
+   "ans": "PAN (personal devices, Bluetooth headset, few metres), LAN (home, school lab), MAN (city, up to about 50 km, university branches), WAN (countries, the Internet), CAN (campus or business park).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LA01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 90,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define computational thinking and explain its components.",
+   "ans": "CT = problem-solving process that a computer could carry out. Decomposition (birdhouse), pattern recognition (areas of squares), abstraction (making tea), algorithms (planting a tree).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LA02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 90,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define flowchart and explain its different symbols.",
+   "ans": "Visual representation of steps with symbols and arrows. Oval: start/end; rectangle: process; parallelogram: input/output; diamond: decision; arrow: flow line. Importance: clarity, communication, problem solving, documentation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LA03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 90,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain pattern recognition in computational thinking. How does it help in problem solving?",
+   "ans": "Identifying regularities in data or problems. Example: square areas 1, 4, 9, 16, 25 are sums of consecutive odd numbers. Helps reuse known solutions, predict results and make general rules.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LA04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 72,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the principles of computational thinking.",
+   "ans": "Problem understanding (core issue, requirements, objectives - first step, Einstein quote), problem simplification (break into sub-problems, website example), solution selection and design (compare approaches, choose the most efficient, make an algorithm).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LA05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 79,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain time complexity and space complexity of an algorithm.",
+   "ans": "Time: how running time grows with input size (searching 10 vs 1000 names), Big O notation. Space: memory used relative to input, including input and extra memory. Used to compare algorithms.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LB01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the working of the Von Neumann architecture.",
+   "ans": "Fetching: CPU takes the instruction from memory; PC holds its address and it is placed in the IR. Decoding: CU decodes the opcode. Execution: ALU does calculations, CU moves data. Storing: result goes back to memory or to an output device. Example: adding two numbers in a calculator.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LB02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write down the advantages and disadvantages of the Von Neumann architecture.",
+   "ans": "Advantages: one memory for data and program makes the design simple and cheap; any program can be loaded into memory; the CU controls the steps in order. Disadvantages: data and instructions share one bus, so only one can be moved at a time (a bottleneck that slows the CPU); a faulty program can overwrite its own instructions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LB03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between system software and application software with examples.",
+   "ans": "Purpose: manages hardware vs helps user tasks. Examples: Windows, drivers, utilities vs MS Word, Chrome, games, VLC. Installation: usually pre-installed vs installed by the user. Dependence: applications need system software to run.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LB04",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain UTF-8, UTF-16 and UTF-32 with examples.",
+   "ans": "UTF-8: variable 1-4 bytes, compatible with ASCII ('A' = 01000001, 1 byte). UTF-16: 2 or 4 bytes, not ASCII compatible ('A' = 00000000 01000001). UTF-32: fixed 4 bytes per character, simple but uses more space.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C1-LB05",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 21,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How do computers store files? Explain storage devices and units of data size.",
+   "ans": "All files are stored as binary 0s and 1s. HDD (spinning disks, large), SSD (flash, fast), cloud storage (remote servers, backup). 1 byte = 8 bits; KB, MB, GB, TB, PB ... each 1024 of the one before.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LB01",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 55,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define transmission modes. Explain its primary modes with examples.",
+   "ans": "Transmission mode = direction of data flow. Simplex: one direction only (keyboard to computer). Half-duplex: both directions but one at a time (walkie-talkie). Full-duplex: both directions at the same time (telephone).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LB02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the working of a switch and a router.",
+   "ans": "Switch: connects devices in a network, works at Data Link layer, reads the destination MAC address and sends each packet only to that device. Router: connects different networks, data split into packets with destination address, finds the best path using a routing table (air travel example).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LB03",
+   "ch": 3,
+   "sec": "3.12",
+   "page": 67,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe real-world applications of computer networks in business, education and healthcare.",
+   "ans": "Business: communication, resource sharing, intranets. Education: online learning, virtual classrooms, LMS such as Moodle. Healthcare: sharing patient information, telemedicine, Electronic Health Records.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LB04",
+   "ch": 3,
+   "sec": "3.10",
+   "page": 61,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is network security? Explain its importance and methods.",
+   "ans": "Measures that protect data and stop unauthorized access. Importance: data protection, preventing attacks, privacy, availability. Methods: firewalls (control traffic), encryption (secure format), antivirus (removes malware).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LB05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 67,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In a simplex system data is sent at 500 bits per second. Find the time to send (i) 10 kilobits (ii) 10 kilobytes. (Take 1 kilobit = 1024 bits.)",
+   "ans": "(i) 10 kilobits = 10 x 1024 = 10240 bits; time = 10240 / 500 = 20.48 s. (ii) 10 kilobytes = 10 x 1024 x 8 = 81920 bits; time = 81920 / 500 = 163.84 s.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C3-LB06",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 59,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain IPv4 and IPv6 with examples.",
+   "ans": "IP address = unique identifier for a device. IPv4: 32 bits, 2^32 = 4,294,967,296 addresses, four numbers 0-255 (192.168.1.1). IPv6: 128 bits, almost limitless, hexadecimal groups (2001:0000:130F:...); made because IPv4 addresses ran out.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LB01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 90,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is an algorithm? Write an algorithm with an example.",
+   "ans": "Step-by-step instructions to solve a problem, like a recipe. Example: planting a tree in seven steps, or adding two numbers: start, input A and B, Sum = A + B, display Sum, stop.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LB02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is pseudocode? Differentiate between flowcharts and pseudocode.",
+   "ans": "Pseudocode: algorithm in simple informal language; benefits: clarity, planning, communication. Flowchart = graphical symbols and arrows, seen at a glance (movie); pseudocode = plain language step by step (story), easy to convert into code.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LB03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 75,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a flowchart to find whether a number is even or odd.",
+   "ans": "Start -> Read No -> decision No % 2 = 0? -> Yes: write 'No is Even'; No: write 'No is Odd' -> End.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LB04",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 81,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a dry run? Dry run the algorithm that finds the maximum of two numbers for 10 and 15.",
+   "ans": "Dry run = checking an algorithm by hand with sample data. Input num1 = 10, num2 = 15; is 10 > 15? False; so max = num2 = 15; output 15.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C4-LB05",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 82,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is simulation? Explain its uses and benefits with examples.",
+   "ans": "Computer model of a real process. Uses: testing algorithms with different data, exploring scenarios (plant growth). Benefits: cost-effective, safe (fire in a building), repeatable. Example: weather forecasting.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LA01",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 113,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process of setting up a development environment for web development.",
+   "ans": "Tools: text editor (Notepad, Notepad++, Sublime Text, VS Code) to write code; web browser (Chrome, Firefox, Edge) to view and test. Steps: open editor, write HTML, save with .html (select 'All Files' in Notepad), open the file in the browser, refresh after changes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LA02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the basic components of web development.",
+   "ans": "Front-end: what users see - HTML (structure), CSS (style), JavaScript (interactivity). Back-end: web servers, databases, back-end languages (PHP, Python, Ruby). Full-stack: both, e.g. a login system's UI plus authentication and database.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LA03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 97,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the basic structure of an HTML document with an example.",
+   "ans": "<!DOCTYPE html> (HTML5), <html> root, <head> meta information, <title> browser tab, <body> visible content, <h1> heading, <p> paragraph; example 'My First Web Page'. Paired and singular tags.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LA04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 92,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is web development? Why should we learn it?",
+   "ans": "Creating websites and web applications. Reasons: digital literacy, career opportunities, problem solving, creativity, entrepreneurship (selling crafts online).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LA01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 127,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the differences between qualitative and quantitative data with examples.",
+   "ans": "Qualitative: non-numeric, descriptive, categorical (names, fruit types, favourite flavours). Quantitative: numerical, measurable, countable, arithmetical (heights, test scores, number of cars, total price).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LA02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the methods of data collection with examples.",
+   "ans": "Surveys (favourite ice cream, Google Forms), questionnaires (school activities), interviews (teacher's challenges), observations (group project behaviour), online data sources (pet statistics).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LA03",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 120,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is data pre-processing? Explain its techniques.",
+   "ans": "Getting data ready by cleaning and organizing. Evaluate quality (missing, wrong, outdated?); identify errors (105 out of 100), outliers (5 among 50-80), biases (one school only); validation (completeness, accuracy) and cleaning (correct/delete errors, fill missing with average, decide on outliers).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LA04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 127,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the role of tables and charts in data analysis. Provide examples.",
+   "ans": "Organised data saves time, reduces errors and improves clarity. Tables (students' marks in subjects); charts (bar, line, pie) show patterns and trends; graphs (line, bar, scatter, histogram) show relationships.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LA05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 127,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the process of conducting a survey to gather data about students' favourite extracurricular activities.",
+   "ans": "Write clear, short questions with options; make it on Google Forms; test it; share the link; collect answers for a fixed period; enter in a spreadsheet and clean; make a bar or pie chart; present findings.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-LA01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 138,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the various applications of AI in different fields.",
+   "ans": "Healthcare (diagnosis, treatment plans), education (personalized learning, admin tasks), gaming (realistic characters), transportation (self-driving cars), finance (fraud detection), social media (recommendations), agriculture (crop yields, pest detection), e-commerce (chatbots).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-LA02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 138,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a note on the subfields of AI.",
+   "ans": "Machine learning (learns from examples), deep learning (neural networks), NLP (Siri, Alexa, word suggestions), computer vision (understand images and videos), robotics (robots that clean floors, build cars).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-LA03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types of AI algorithms.",
+   "ans": "Based on interpretability: explainable (whitebox) - decision process transparent and understandable; unexplainable (blackbox) - complex, hard to interpret, e.g. neural networks and deep learning (layers). AlphaGo example.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-LA01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 147,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance of responsible computer usage in today's digital world.",
+   "ans": "Protects personal information; right hardware and software for safety, efficiency, compatibility; respecting others online (golden rule); avoiding scams, viruses and data loss.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-LA02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 141,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how to use digital platforms securely.",
+   "ans": "Strong unique passwords, two-factor authentication, avoid public Wi-Fi for sensitive work, beware of scams and phishing, review account activity, back up important data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LA01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain why entrepreneurship is important for economic growth and innovation.",
+   "ans": "New businesses create jobs and new products, so the economy grows; competition gives better products; innovation changes how we live (smartphone); examples: tech startups, local bakeries; Pakistan's freelancing community.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LA02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 151,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the role of digital technologies in entrepreneurship.",
+   "ans": "Tools to improve operations and reach a global audience: social media (marketing, brand), mobile apps (services on phones), cloud computing (data and apps online, remote work), big data analytics (trends, customer behaviour).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LA03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 155,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain business idea generation: problem identification and design thinking.",
+   "ans": "Identify market needs by surveys, market research, observation (online shopping in Pakistan). Creative problem solving with design thinking: empathize, define, ideate, prototype, test (app for farmers).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LA04",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 160,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain digital entrepreneurship and write the principles of ethics in business.",
+   "ans": "Using the internet, digital platforms and technologies to create and run businesses (digital marketing, e-commerce). Ethics: honesty, integrity, fairness, respect.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LA05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 150,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is entrepreneurship? Explain the key characteristics of entrepreneurs with examples.",
+   "ans": "Starting a new business, taking risks. Examples: tech startups (Facebook, Google, Apple), local businesses. Characteristics: innovation, risk-taking (Walt Disney began in a garage).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LB01",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 113,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Create a basic HTML page that includes a heading, a paragraph, an image and a hyperlink.",
+   "ans": "<!DOCTYPE html><html><head><title>My Page</title></head><body><h1>Welcome</h1><p>I am learning HTML.</p><img src=\"school.jpg\" alt=\"My school\"><a href=\"https://www.example.com\">Visit Example</a></body></html>",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LB02",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 113,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Create a table using HTML which contains 3 rows and 2 columns.",
+   "ans": "<table><tr><th>Name</th><th>Age</th></tr><tr><td>Alice</td><td>14</td></tr><tr><td>Bob</td><td>15</td></tr></table>; <tr> rows, <th> headers, <td> data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LB03",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 99,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain lists in HTML. Write code for an ordered and an unordered list.",
+   "ans": "Lists make content organised and easy to scan. <ul><li>Item 1</li><li>Item 2</li></ul> gives bullets; <ol><li>First</li><li>Second</li></ol> gives numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C5-LB04",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 98,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain headings, paragraphs, links and images in HTML with examples.",
+   "ans": "<h1>-<h6> headings (organise, SEO, formatting); <p> paragraphs; <a href=...> links (also mailto:); <img src=... alt=...> images (attractive, branding, alt text). Comments <!-- -->.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LB01",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 127,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance and benefits of data visualization. Name its tools.",
+   "ans": "Turns numbers into pictures; patterns, trends and relationships become clear; helps decisions. Tools: Excel, Google Sheets, Tableau, Power BI.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LB02",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 122,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a detailed note on cloud storage and data backups.",
+   "ans": "Cloud storage saves files on the internet, access from any device, remote access, global collaboration. Backups: copies kept separately against deletion, hardware failure, viruses (Google Drive, USB); automatic backups, restore files, resume work. Collaborative tools: productivity, version control.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LB03",
+   "ch": 6,
+   "sec": "6.8",
+   "page": 123,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is data science? Explain its importance and tools.",
+   "ans": "Solving problems with data (detective example: study habits). Importance: better decisions in school, business, sports, health. Interdisciplinary: computer science, maths/statistics, business. Tools: Excel, Python (Pandas, Matplotlib), R, SQL.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LB04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 119,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain structured and unstructured data with examples.",
+   "ans": "With respect to storage and processing: structured - fixed format, easy to search (spreadsheets, databases); unstructured - free form (emails, social posts, videos, images).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C6-LB05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 127,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Analyse the benefits and challenges of using digital tools like Google Forms for data collection.",
+   "ans": "Benefits: free, fast, reach many people, automatic recording, easy charts, anonymity. Challenges: needs internet and devices, people may not answer honestly, sample may be biased, privacy of data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-LB01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 138,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the components of an IoT system.",
+   "ans": "Sensors (measure temperature, light, motion), actuators (energy into motion, act on data), devices (smartwatch, fridge, car), networks (wired or wireless paths), data analysis (on device, cloud or server).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-LB02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define IoT. Explain its applications and security measures.",
+   "ans": "Network of objects with sensors exchanging data over the internet. Applications: smart homes, healthcare (vital signs, reminders), transportation (connected vehicles, smart traffic lights). Security: strong passwords, regular updates, encryption.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C7-LB03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is AI? Explain its applications in healthcare, education and transportation.",
+   "ans": "Simulation of human thinking in computers (Logic Theorist 1955). Healthcare: diagnosis, treatment, predictions. Education: personalized learning, admin. Transport: self-driving cars, traffic management.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-LB01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 147,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the steps you should take to ensure the safe operation of digital platforms and devices.",
+   "ans": "Updated antivirus and software; strong passwords; 2FA; avoid public Wi-Fi for banking; avoid unknown links and apps from untrusted sources; review account activity; back up data; use privacy settings.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C8-LB02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 142,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain best practices in online behaviour for social media, email, cloud services and online applications.",
+   "ans": "Social media: think before posting, no address or phone publicly. Email: careful with unknown senders, links, attachments. Cloud: strong passwords, no sensitive data. Apps: only from Play Store or App Store.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LB01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 153,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the digital marketing strategies.",
+   "ans": "SEO (rank higher in search), social media marketing (promote, engage, brand awareness), content marketing (blogs, videos, infographics), email marketing (targeted emails). Reaches a global audience cheaply and is easy to measure.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LB02",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 160,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write down the components of a business plan.",
+   "ans": "Business plan = roadmap. Market analysis (target market, trends, competitors), revenue models (pricing, sales forecasts, revenue streams), prototyping and iteration (models, improvements from feedback).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LB03",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 160,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain ethical and sustainable entrepreneurship and the SDGs.",
+   "ans": "Fair, transparent business; sustainable growth for future generations. 17 UN SDGs: social (fair labour, education), environmental (carbon, renewables, waste), economic (jobs, innovation). Example: solar startup and SDG 7.",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LB04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 154,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how market research tools, online marketing tools and e-commerce platforms work together to help a business succeed.",
+   "ans": "Research finds needs and trends (surveys, observation); marketing tools reach customers (SEO, social media, email); e-commerce platforms sell and support (Shopify store, PayPal payments, Zendesk customer service).",
+   "status": "draft"
+  },
+  {
+   "id": "CS9-C9-LB05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 152,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is e-commerce? Explain e-commerce platforms with examples.",
+   "ans": "Buying and selling online. Platforms give online stores, payments and customer support: Shopify, PayPal, Zendesk. Pakistan's e-commerce market about $4 billion in 2021.",
+   "status": "draft"
+  }
+ ]
+}

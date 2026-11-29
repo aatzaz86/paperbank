@@ -36,6 +36,13 @@ SUBJECTS = {
                         roman_subparts=True, short_default=(6, 2), long_attempt=3, long_rule={2022: 2},
                         long_note="Attempt any 3 questions; question 9 is compulsory.",
                         long_note_rule={2022: "Attempt any 2 questions."}, short_rule={}),
+    "computer": dict(prefix="CS9", textbook="PCTB revised 2026-27 (Computer Science & Entrepreneurship)",
+                     drafts=["scripts/drafts/computer9_ch1_4.py", "scripts/drafts/computer9_ch5_9.py"],
+                     long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
+                     oldpapers="scripts/drafts/oldpapers_cs9.py",
+                     # 2026 papers: any 4 of 6 short questions (2 marks); Q5-Q7 one 8-mark question each, attempt any 2
+                     short_default=(4, 2), long_attempt=2, long_rule={}, long_note="Attempt any 2 questions.",
+                     long_note_rule={}, short_rule={}),
 }
 
 def load(path):
@@ -102,7 +109,7 @@ def export(subject, cfg):
             paper["longNote"] = cfg["long_note_rule"].get(p["year"], cfg["long_note"])
         papers.append(paper)
     out = {"subject": subject, "class": 9, "board": "punjab",
-           "about": "Annual board papers 2022-2025 (old textbook), typed from scans. st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
+           "about": "Annual board papers typed from scans (physics, chemistry, biology, maths: 2022-2025, old textbook; computer: 2026 only). st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
            "papers": papers}
     json.dump(out, open(f"src/data/oldpapers-punjab-9-{subject}.json", "w"), ensure_ascii=False, indent=1)
     print(subject, "old papers:", len(papers), "questions:", sum(len(p["items"]) for p in papers))

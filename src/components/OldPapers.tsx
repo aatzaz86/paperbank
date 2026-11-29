@@ -2,7 +2,7 @@
 // Old board papers: browse by year, and see the most repeated questions.
 import { useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { mostRepeated, NOT_2027, paperLabel } from "@/lib/catalog";
+import { mostRepeated, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
 import type { QuestionType } from "@/lib/types";
 
 interface Props {
@@ -23,13 +23,20 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix }: Props) {
   const [type, setType] = useState<QuestionType>("short");
   const [all, setAll] = useState(false);
   const years = [...new Set(catalog.oldPapers.map((p) => p.year))];
+  const boards = new Set(catalog.oldPapers.map((p) => p.board)).size;
   const rep = mostRepeated(catalog, type, all);
 
   return (
     <main className="step">
       <div className="stephead">
         <h2>Old board papers</h2>
-        <p>Annual papers 2022 to 2025 ({[...new Set(catalog.oldPapers.map((p) => p.board.replace("BISE ", "")))].join(" and ")} boards). They follow the old {bookLabel} book, so questions outside the 2027 syllabus are marked “{NOT_2027}”. Open a paper to print it as it was, or remix it into a new paper with the same pattern.</p>
+        <p>
+          Annual papers {yearsLabel(catalog.oldPapers).replace("–", " to ")} ({[...new Set(catalog.oldPapers.map((p) => p.board.replace("BISE ", "")))].join(" and ")} {boards === 1 ? "board" : "boards"}).{" "}
+          {years.length === 1
+            ? `The ${bookLabel} book changed completely in 2025-26, so only the papers set on the new book are here. Topics removed for 2027 are marked “${NOT_2027}”.`
+            : `They follow the old ${bookLabel} book, so questions outside the 2027 syllabus are marked “${NOT_2027}”.`}{" "}
+          Open a paper to print it as it was, or remix it into a new paper with the same pattern.
+        </p>
       </div>
       <div className="tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === "papers"} onClick={() => setTab("papers")}>Papers by year</button>

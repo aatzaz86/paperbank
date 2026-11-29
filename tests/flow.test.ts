@@ -8,7 +8,7 @@ import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
 let total = 0;
-for (const [subject, oneCh, oneSec] of [["physics", 2, "2.12"], ["chemistry", 4, "4.7"], ["biology", 6, "6.2"], ["mathematics", 7, "7.2"]] as const) {
+for (const [subject, oneCh, oneSec] of [["physics", 2, "2.12"], ["chemistry", 4, "4.7"], ["biology", 6, "6.2"], ["mathematics", 7, "7.2"], ["computer", 3, "3.4"]] as const) {
 const cat = getCatalog(`punjab-9-${subject}`)!;
 assert.ok(cat, "catalog loads");
 
@@ -154,20 +154,25 @@ for (const size of [{ mcq: 0, short: 8, long: 2 }, { mcq: 10, short: 0, long: 2 
 }
 total += cat.items.length;
 // old papers rebuild to the printed total: science 60 marks (12 MCQs, 24+ short, 6 long parts);
-// maths 75 marks (15 MCQs, 27 short, Q5-Q8 in two parts + Q9 whole), 2022 smart syllabus fewer
+// maths 75 marks (15 MCQs, 27 short, Q5-Q8 in two parts + Q9 whole), 2022 smart syllabus fewer;
+// computer 2026 50 marks (10 MCQs, 18 short, Q5-Q7 whole 8-mark questions, attempt 2)
 const maths = subject === "mathematics";
+const computer = subject === "computer";
 for (const op of cat.oldPapers) {
   const pp = oldPaperToPaper(op, 9, subject);
   const mcqs = pp.sections[0].slots.length;
-  if (maths) {
+  if (computer) {
+    assert.equal(pp.totalMarks, 50, op.id);
+    assert.equal(mcqs, 10);
+  } else if (maths) {
     assert.equal(pp.totalMarks, mcqs + 36 + (op.year === 2022 ? 16 : 24), op.id);
     assert.ok(mcqs >= 13 && (op.year === 2022 || mcqs === 15), op.id);
   } else {
     assert.equal(pp.totalMarks, 60, op.id);
     assert.equal(mcqs, 12);
   }
-  assert.ok(pp.sections.filter((s) => s.type === "short").reduce((n, s) => n + s.slots.length, 0) >= 24);
-  assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), maths ? 9 : 6, op.id);
+  assert.ok(pp.sections.filter((s) => s.type === "short").reduce((n, s) => n + s.slots.length, 0) >= (computer ? 18 : 24));
+  assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), maths ? 9 : computer ? 3 : 6, op.id);
   for (const s of pp.sections) for (const sl of s.slots) assert.ok(cat.byId.has(sl.pick!));
 }
 // every question and option has its Urdu, with formulas marked left-to-right in pairs

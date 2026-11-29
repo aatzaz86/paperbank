@@ -9,6 +9,7 @@ const UR_SUBJECT: Record<string, string> = {
   Chemistry: "کیمیا",
   Biology: "حیاتیات",
   Mathematics: "ریاضی",
+  "Computer Science & Entrepreneurship": "کمپیوٹر سائنس اینڈ انٹرپرینیورشپ",
   English: "انگریزی",
 };
 const UR_CLASS: Record<number, string> = { 9: "نہم", 10: "دہم", 11: "گیارہویں", 12: "بارہویں" };

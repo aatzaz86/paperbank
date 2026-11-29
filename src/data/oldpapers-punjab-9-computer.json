@@ -1,0 +1,1074 @@
+{
+ "subject": "computer",
+ "class": 9,
+ "board": "punjab",
+ "about": "Annual board papers typed from scans (physics, chemistry, biology, maths: 2022-2025, old textbook; computer: 2026 only). st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
+ "papers": [
+  {
+   "id": "2026-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "______ collects data from the environment.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "iot-sensors",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "Actuators",
+      "Sensors",
+      "Devices",
+      "Networks"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Which device is used to connect multiple networks and direct data packets between them?",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "cur",
+     "key": "router-connect-networks",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "Switch",
+      "Hub",
+      "Router",
+      "Modem"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "In a flowchart the oval symbol is used for:",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "flowchart-start-end",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ],
+     "o": [
+      "Start or end",
+      "Process",
+      "Input",
+      "Decision making"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "With respect to storage and processing, data has ______ types.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "structured-unstructured-types",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Which of the following Boolean expressions represents the OR operation?",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "rem",
+     "key": "boolean-or",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "A + B",
+      "A.B",
+      "A",
+      "A ⊕ B"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "______ makes it much harder for someone to hack into your account.",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "2fa",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "Authentication",
+      "Factor",
+      "2FA",
+      "3FA"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Which of the following is a valid binary number?",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "rem",
+     "key": "valid-binary",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ],
+     "o": [
+      "1101102",
+      "11011",
+      "1101B",
+      "A1101"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "A systematic approach to troubleshooting involves the following number of steps:",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "rem",
+     "key": "troubleshooting-steps",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ],
+     "o": [
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which of the following tags is used to create an ordered list in HTML?",
+     "ch": 5,
+     "sec": "5.5",
+     "st": "cur",
+     "key": "html-ordered-list",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "<link>",
+      "<a>",
+      "<ol>",
+      "<ul>"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "What is the primary function of a system?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "system-function",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "o": [
+      "To work independently",
+      "To achieve a common goal",
+      "To create new systems",
+      "To provide entertainment"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define the term sequential execution.",
+     "ch": null,
+     "sec": null,
+     "st": "old",
+     "key": "sequential-execution",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "What is meant by the binary system?",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "rem",
+     "key": "binary-system",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Convert 58 (decimal) into binary.",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "rem",
+     "key": "decimal-to-binary",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Write about digital signal.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "rem",
+     "key": "digital-signal",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "What do you know about ADC?",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "rem",
+     "key": "adc",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is the systematic process of troubleshooting?",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "rem",
+     "key": "troubleshooting-process",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Give two examples of operating systems.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "os-examples",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Why are switches used?",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "cur",
+     "key": "switch-use",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define abstraction.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "abstraction",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Differentiate between flowchart and pseudocode.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "flowchart-vs-pseudocode",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Write the names of any two back-end programming languages.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "backend-languages",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What are paired tags in HTML?",
+     "ch": 5,
+     "sec": "5.4",
+     "st": "cur",
+     "key": "html-tag-types",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Write a note on structured data.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "structured-data",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What is deep learning?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "deep-learning",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What is robotics?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "robotics",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Give an example of a patent.",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "rem",
+     "key": "patent",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define software piracy.",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "rem",
+     "key": "software-piracy",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Explain cloud computing.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "cloud-computing",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G1-5L",
+     "type": "long",
+     "no": "5",
+     "q": "Write down the advantages and disadvantages of the Von Neumann architecture.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "von-neumann",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "marks": 8,
+     "part": "5"
+    },
+    {
+     "id": "OP-2026-G1-6L",
+     "type": "long",
+     "no": "6",
+     "q": "Define topology and explain any two of its types.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "topology",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "marks": 8,
+     "part": "6"
+    },
+    {
+     "id": "OP-2026-G1-7L",
+     "type": "long",
+     "no": "7",
+     "q": "Explain the digital marketing strategies.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "digital-marketing",
+     "asked": 1,
+     "papers": [
+      "2026-G1"
+     ],
+     "marks": 8,
+     "part": "7"
+    }
+   ],
+   "shortAttempt": 4,
+   "shortMarks": 2,
+   "longAttempt": 2,
+   "longNote": "Attempt any 2 questions."
+  },
+  {
+   "id": "2026-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "______ is a rapidly growing field.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "ai-growing",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "AI",
+      "JavaScript",
+      "CSS",
+      "HTML"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Which network topology connects all devices to a central hub?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "star-topology",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "Ring",
+      "Mesh",
+      "Bus",
+      "Star"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Which symbol is used for the start or end of a process in a flowchart?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "flowchart-start-end",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ],
+     "o": [
+      "Rectangle",
+      "Oval",
+      "Arrow",
+      "Diamond"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Which of the following is an example of qualitative data?",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "qualitative-example",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "Temperature reading",
+      "Number of students in a class",
+      "Test scores out of 100",
+      "Favourite ice cream flavours"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "What is the dual of the Boolean expression A + 1 = 1?",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "rem",
+     "key": "boolean-dual",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "A + 0 = A",
+      "A.1 = A",
+      "A + A' = 1",
+      "A.0 = 0"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Which of these is an example of a cloud service?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "cloud-service",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "Facebook",
+      "Google Drive",
+      "WhatsApp",
+      "YouTube"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Which of the following is a valid binary number?",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "rem",
+     "key": "valid-binary",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ],
+     "o": [
+      "101102",
+      "110.113",
+      "11011",
+      "1101A"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "After implementing a solution, what is the next step in the troubleshooting process?",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "rem",
+     "key": "troubleshooting-steps",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ],
+     "o": [
+      "Verify full system functionality",
+      "Document findings, actions and outcomes",
+      "Test the theory to determine the cause",
+      "Establish a plan of action to resolve the problem"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which tag is used to display a horizontal line in HTML?",
+     "ch": 5,
+     "sec": "5.5",
+     "st": "cur",
+     "key": "html-hr",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "<br>",
+      "<line>",
+      "<hr>",
+      "<hline>"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "What is one of the fundamental concepts of any system?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "system-concept",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "o": [
+      "Its size",
+      "Its objective",
+      "Its age",
+      "Its price"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What do you know about an information system?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "information-system",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Solve: (11)₁₀ = (?)₂",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "rem",
+     "key": "decimal-to-binary",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "How is a set of integers represented?",
+     "ch": 1,
+     "sec": "1.5",
+     "st": "rem",
+     "key": "integer-representation",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Draw a truth table for the OR operation.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "rem",
+     "key": "boolean-or",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Differentiate between digital signal and analog signal.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "rem",
+     "key": "digital-signal",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Describe the importance of troubleshooting.",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "rem",
+     "key": "troubleshooting-process",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define application software.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "application-software",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Write the names of networking devices.",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "cur",
+     "key": "networking-devices",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Write one difference between flowchart and pseudocode.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "flowchart-vs-pseudocode",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define function.",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "rem",
+     "key": "js-function",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "How many types of HTML tags are there?",
+     "ch": 5,
+     "sec": "5.4",
+     "st": "cur",
+     "key": "html-tag-types",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is JavaScript?",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "rem",
+     "key": "javascript",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Write the names of data collection methods.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "data-collection-methods",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Provide two examples of AI applications in healthcare.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "ai-healthcare",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What do you know about deep learning?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "deep-learning",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is a trademark?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "rem",
+     "key": "trademark",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is a patent?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "rem",
+     "key": "patent",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define entrepreneurship.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "entrepreneurship",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-G2-5L",
+     "type": "long",
+     "no": "5",
+     "q": "In the Von Neumann model, explain the fetching, decoding, execution and storing cycle.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "von-neumann-cycle",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "marks": 8,
+     "part": "5"
+    },
+    {
+     "id": "OP-2026-G2-6L",
+     "type": "long",
+     "no": "6",
+     "q": "Define transmission modes and explain its primary modes.",
+     "ch": 3,
+     "sec": "3.5",
+     "st": "cur",
+     "key": "transmission-modes",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "marks": 8,
+     "part": "6"
+    },
+    {
+     "id": "OP-2026-G2-7L",
+     "type": "long",
+     "no": "7",
+     "q": "Describe the role of digital technologies in entrepreneurship.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "digital-technologies",
+     "asked": 1,
+     "papers": [
+      "2026-G2"
+     ],
+     "marks": 8,
+     "part": "7"
+    }
+   ],
+   "shortAttempt": 4,
+   "shortMarks": 2,
+   "longAttempt": 2,
+   "longNote": "Attempt any 2 questions."
+  }
+ ]
+}

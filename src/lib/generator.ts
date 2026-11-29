@@ -150,10 +150,16 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
     // long question made of parts (a) and (b)
     const s = sec as LongSection;
     const distinct = /different chapters/.test(s.rule ?? "");
+    // computer: one 8-mark question from one chapter, so part (b) stays in part (a)'s chapter when it can
+    const same = /same chapter/.test(s.rule ?? "");
     const slots: Slot[] = [];
     const taken: number[] = [];
     for (const p of s.parts) {
       let allowed = p.chapters.filter((c) => !(distinct && taken.includes(c)));
+      if (same && taken.length) {
+        const keep = allowed.filter((c) => c === taken[0] && countFor(bank, "long", c, p.label) > 0);
+        if (keep.length) allowed = keep;
+      }
       if (!allowed.length) allowed = p.chapters;
       const withQuestions = allowed.filter((c) => countFor(bank, "long", c, p.label) > 0);
       const pool = withQuestions.length ? withQuestions : allowed;

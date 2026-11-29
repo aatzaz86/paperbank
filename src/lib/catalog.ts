@@ -8,10 +8,13 @@ import topicsB9 from "@/data/topics-punjab-9-biology.json";
 import oldB9 from "@/data/oldpapers-punjab-9-biology.json";
 import topicsM9 from "@/data/topics-punjab-9-mathematics.json";
 import oldM9 from "@/data/oldpapers-punjab-9-mathematics.json";
+import topicsCS9 from "@/data/topics-punjab-9-computer.json";
+import oldCS9 from "@/data/oldpapers-punjab-9-computer.json";
 import urP9 from "@/data/urdu/punjab-9-physics.json";
 import urC9 from "@/data/urdu/punjab-9-chemistry.json";
 import urB9 from "@/data/urdu/punjab-9-biology.json";
 import urM9 from "@/data/urdu/punjab-9-mathematics.json";
+import urCS9 from "@/data/urdu/punjab-9-computer.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -42,6 +45,11 @@ const SOURCES: Record<string, Sources> = {
     oldPapers: (oldM9 as unknown as { papers: OldPaper[] }).papers,
     urdu: urM9 as Record<string, string>,
   },
+  "punjab-9-computer": {
+    topics: (topicsCS9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldCS9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: urCS9 as Record<string, string>,
+  },
 };
 
 export interface Catalog {
@@ -52,6 +60,14 @@ export interface Catalog {
   urdu: Record<string, string>;
   items: QItem[]; // bank questions + every board question
   byId: Map<string, QItem>;
+}
+
+/** "2026" or "2022–2025": the years the old papers cover. */
+export function yearsLabel(papers: OldPaper[]): string {
+  const ys = papers.map((p) => p.year);
+  if (!ys.length) return "";
+  const lo = Math.min(...ys), hi = Math.max(...ys);
+  return lo === hi ? `${lo}` : `${lo}–${hi}`;
 }
 
 export function paperLabel(pid: string): string {

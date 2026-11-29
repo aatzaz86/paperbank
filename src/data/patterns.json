@@ -1867,6 +1867,207 @@
    "topic_exclusions": "punjab/class-10/mathematics/syllabus/punjab_10_mathematics_syllabus_smart_2026-27.pdf"
   },
   {
+   "subject": "computer",
+   "class": 9,
+   "total": 50,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1255 (14 Nov 2026), Grade 9 Computer Science & Entrepreneurship, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Introduction to Computational Systems",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "System Design and Troubleshooting",
+     "excluded": true
+    },
+    {
+     "no": 3,
+     "name": "Introduction to Computer Networks",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Computational Thinking",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Web Development with HTML, CSS and JavaScript",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Data Science and Data Gathering",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Emerging Technologies in Computer Science",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Ethical, Social and Legal Concerns in Computer Usage",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Entrepreneurship in Digital Age",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 6,
+     "attempt": 4,
+     "from_chapters": {
+      "1": 2,
+      "4": 4
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 6,
+     "attempt": 4,
+     "from_chapters": {
+      "3": 1,
+      "5": 2,
+      "7": 3
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 6,
+     "attempt": 4,
+     "from_chapters": {
+      "6": 2,
+      "8": 3,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        1
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6,
+        9
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        6,
+        9
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   },
+   "notes": "Unit 2 is removed. The board asks one 8-mark question per unit; we print it as parts (a) and (b) of 4 marks from the same unit. Q7 comes from unit 6 or unit 9.",
+   "topic_exclusions": "PECTAA ALP 1255: unit 1 pp 8-16, unit 2 whole, unit 4 pp 83-86, unit 5 pp 101-110, unit 8 pp 142-144"
+  },
+  {
    "subject": "english",
    "class": 9,
    "total": 75,

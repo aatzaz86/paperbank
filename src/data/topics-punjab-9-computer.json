@@ -1,0 +1,366 @@
+{
+ "book": "Computer Science & Entrepreneurship 9 (PCTB revised 2026-27 edition)",
+ "note": "Unit 2 (System Design and Troubleshooting) is removed completely for 2027. Some exercise questions in live units are also excluded.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "name": "Theory of systems",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "name": "Software (system and application)",
+    "page": 4,
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "name": "Von Neumann architecture",
+    "page": 5,
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "name": "Number systems and conversions",
+    "page": 8,
+    "removed": true
+   },
+   {
+    "sec": "1.5",
+    "name": "Data representation in computing systems",
+    "page": 12,
+    "removed": true
+   },
+   {
+    "sec": "1.6",
+    "name": "Binary arithmetic operations",
+    "page": 14,
+    "removed": true
+   },
+   {
+    "sec": "1.7",
+    "name": "Common text encoding schemes (ASCII, Unicode) and file storage",
+    "page": 17,
+    "removed": false
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "name": "Digital systems, analog and digital signals",
+    "page": 26,
+    "removed": true
+   },
+   {
+    "sec": "2.2",
+    "name": "Boolean algebra and logic gates",
+    "page": 27,
+    "removed": true
+   },
+   {
+    "sec": "2.3",
+    "name": "Simplification of Boolean functions",
+    "page": 34,
+    "removed": true
+   },
+   {
+    "sec": "2.5",
+    "name": "System troubleshooting",
+    "page": 37,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "name": "Network as a system",
+    "page": 48,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "name": "Data communication",
+    "page": 49,
+    "removed": false
+   },
+   {
+    "sec": "3.3",
+    "name": "Networking devices",
+    "page": 50,
+    "removed": false
+   },
+   {
+    "sec": "3.4",
+    "name": "Network topologies",
+    "page": 53,
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "name": "Transmission modes",
+    "page": 55,
+    "removed": false
+   },
+   {
+    "sec": "3.6",
+    "name": "The OSI networking model",
+    "page": 57,
+    "removed": false
+   },
+   {
+    "sec": "3.7",
+    "name": "IPv4 and IPv6",
+    "page": 59,
+    "removed": false
+   },
+   {
+    "sec": "3.8",
+    "name": "Network protocols (DNS, DHCP, TCP/IP)",
+    "page": 60,
+    "removed": false
+   },
+   {
+    "sec": "3.9",
+    "name": "Network security",
+    "page": 61,
+    "removed": false
+   },
+   {
+    "sec": "3.10",
+    "name": "Network security methods",
+    "page": 61,
+    "removed": false
+   },
+   {
+    "sec": "3.11",
+    "name": "Types of networks",
+    "page": 61,
+    "removed": false
+   },
+   {
+    "sec": "3.12",
+    "name": "Real-world applications of networks",
+    "page": 64,
+    "removed": false
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "name": "Computational thinking (decomposition, patterns, abstraction, algorithms)",
+    "page": 69,
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "name": "Principles of computational thinking",
+    "page": 72,
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "name": "Algorithm design: flowcharts and pseudocode",
+    "page": 73,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "name": "Evaluating algorithms (time and space complexity)",
+    "page": 79,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "name": "Dry run and simulation",
+    "page": 80,
+    "removed": false
+   },
+   {
+    "sec": "4.6",
+    "name": "LARP",
+    "page": 83,
+    "removed": true
+   },
+   {
+    "sec": "4.7",
+    "name": "Error identification and debugging",
+    "page": 85,
+    "removed": true
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "name": "Web development",
+    "page": 91,
+    "removed": false
+   },
+   {
+    "sec": "5.2",
+    "name": "Components of web development",
+    "page": 92,
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "name": "Getting started with HTML",
+    "page": 94,
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "name": "HTML basic structure and tags",
+    "page": 97,
+    "removed": false
+   },
+   {
+    "sec": "5.5",
+    "name": "Creating content with HTML (headings, links, images, lists, tables)",
+    "page": 98,
+    "removed": false
+   },
+   {
+    "sec": "5.6",
+    "name": "Styling with CSS",
+    "page": 101,
+    "removed": true
+   },
+   {
+    "sec": "5.7",
+    "name": "Introduction to JavaScript",
+    "page": 107,
+    "removed": true
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "name": "Data",
+    "page": 115,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "name": "Qualitative and quantitative data",
+    "page": 115,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "name": "Organising data and data collection",
+    "page": 116,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "name": "Structured and unstructured data",
+    "page": 119,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "name": "Data visualization",
+    "page": 120,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "name": "Data pre-processing and analysis",
+    "page": 120,
+    "removed": false
+   },
+   {
+    "sec": "6.7",
+    "name": "Cloud storage and data backups",
+    "page": 122,
+    "removed": false
+   },
+   {
+    "sec": "6.8",
+    "name": "Introduction to data science",
+    "page": 123,
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "name": "Artificial intelligence, applications and subfields",
+    "page": 129,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "name": "AI algorithms (whitebox and blackbox)",
+    "page": 131,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "name": "Internet of Things (IoT)",
+    "page": 132,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "name": "Secure computer usage",
+    "page": 140,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "name": "Responsible computer usage and secure digital platforms",
+    "page": 140,
+    "removed": false
+   },
+   {
+    "sec": "8.3",
+    "name": "Best practices in online behaviour",
+    "page": 142,
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "name": "Intellectual property rights, piracy and social networking safety",
+    "page": 142,
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "name": "Entrepreneurship",
+    "page": 149,
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "name": "Entrepreneurship in the digital landscape",
+    "page": 151,
+    "removed": false
+   },
+   {
+    "sec": "9.3",
+    "name": "Business idea generation",
+    "page": 155,
+    "removed": false
+   },
+   {
+    "sec": "9.4",
+    "name": "Developing business plans",
+    "page": 156,
+    "removed": false
+   },
+   {
+    "sec": "9.5",
+    "name": "Ethical and sustainable entrepreneurship",
+    "page": 157,
+    "removed": false
+   }
+  ]
+ }
+}

@@ -176,10 +176,11 @@ export function remixOldPaper(cat: Catalog, op: OldPaper, seed: number, cls: num
   const chapters = [...new Set(op.items.filter((i) => i.st === "cur" && i.ch).map((i) => i.ch as number))];
   const pools = { mcq: poolFor(cat, live, "mcq"), short: poolFor(cat, live, "short"), long: poolFor(cat, live, "long") };
   const missing: string[] = [];
-  // a long question printed as one whole question (e.g. a maths theorem) becomes parts (a) and (b) of half the marks each
+  // a long question printed as one whole question (a maths theorem, a computer 8-mark question) becomes parts (a) and (b)
+  // of half the marks each; both parts keep the old question as their guide, so both come from its chapter
   const split = base.sections.map((s) =>
     s.type === "long" && s.slots.length === 1
-      ? { ...s, slots: (["a", "b"] as const).map((part) => ({ ...s.slots[0], key: `${s.slots[0].key}${part}`, part, marks: s.marksEach / 2, pick: part === "a" ? s.slots[0].pick : null })) }
+      ? { ...s, slots: (["a", "b"] as const).map((part) => ({ ...s.slots[0], key: `${s.slots[0].key}${part}`, part, marks: s.marksEach / 2, pick: s.slots[0].pick })) }
       : s,
   );
   const sections = split.map((s) => ({
