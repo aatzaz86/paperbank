@@ -100,6 +100,8 @@ export interface BoardPattern {
   sections: PatternSection[];
   choice_groups?: Record<string, { attempt: number; of: string[] }>;
   notes?: string;
+  /** Print all long questions as ONE question with parts (i), (ii)... (Pakistan Studies: Q5, attempt any 3 of 5). */
+  long_as_one?: boolean;
 }
 
 // ---- Generated paper
@@ -137,6 +139,8 @@ export interface Paper {
   totalMarks: number;
   time: { objective_min: number; subjective_min: number };
   warnings: string[];
+  /** Long questions print as one question with parts (i), (ii)... (see BoardPattern.long_as_one). */
+  longAsOne?: boolean;
 }
 
 export interface ChapterTestOptions {

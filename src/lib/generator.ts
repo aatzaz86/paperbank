@@ -207,6 +207,7 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
     totalMarks: total,
     time: pattern.time,
     warnings,
+    longAsOne: pattern.long_as_one || undefined,
   };
 }
 

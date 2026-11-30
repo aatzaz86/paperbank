@@ -1,7 +1,7 @@
 "use client";
 // Ready-made tests: pick chapter-wise, half book or full book, then the app makes the test.
 import type { ChapterInfo } from "@/lib/types";
-import { bookHalves, TEST_SIZES, type TestScope, type TestSize } from "@/lib/custom";
+import { bookHalves, TEST_SIZES, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 
 interface Props {
   chapters: ChapterInfo[];
@@ -11,6 +11,8 @@ interface Props {
   onSelected: (chs: number[]) => void;
   size: TestSize;
   onSize: (s: TestSize) => void;
+  typeChs: TypeChapters; // chapters for each type of question; empty = all the test's chapters
+  onTypeChs: (t: TypeChapters) => void;
   defaults: TestSize; // sizes for the current test type, used when a skipped type is switched back on
   shortRule: { group: number; attempt: number };
   shortGroups?: { given: number; attempt: number }[]; // board-sized short sections (full-book test of Pakistan Studies)
@@ -26,7 +28,7 @@ const PARTS: { key: keyof TestSize; label: string }[] = [
 ];
 
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake }: Props) {
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake }: Props) {
   const shortMarks = (n: number) =>
     shortGroups && n === shortGroups.reduce((k, g) => k + g.given, 0)
       ? shortGroups.reduce((k, g) => k + g.attempt * 2, 0)
@@ -40,6 +42,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
   const toggle = (no: number) => onSelected(selected.includes(no) ? selected.filter((x) => x !== no) : [...selected, no].sort((a, b) => a - b));
   const halfPicked = selected.join() === first.join() ? 0 : selected.join() === second.join() ? 1 : -1;
   const anyPart = size.mcq + size.short + size.long > 0;
+  const inTest = scope === "full" ? nos : selected;
   const ready = (scope === "full" || selected.length > 0) && anyPart;
   const togglePart = (k: keyof TestSize) => onSize({ ...size, [k]: size[k] > 0 ? 0 : defaults[k] });
 
@@ -95,7 +98,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
         </section>
       )}
 
-      {scope === "full" && <p className="hint testpick">All chapters in the 2027 syllabus: {live.map((c) => c.no).join(", ")}.</p>}
+      {scope === "full" && <p className="hint testpick">All chapters in the 2027 syllabus: {live.map((c) => c.no).join(", ")}.{chapters.some((c) => c.excluded) && ` Skipped by ALP 2026-27: chapter ${chapters.filter((c) => c.excluded).map((c) => c.no).join(", ")}.`}</p>}
 
       <section className="testpick">
         <h3>What should the test have?</h3>
@@ -108,6 +111,29 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
         </div>
         <p className="hint">{anyPart ? `Tap to skip a type. About ${marks(scope, size)} marks.` : "Choose at least one type of question."}</p>
       </section>
+
+      {inTest.length > 1 && anyPart && (
+        <section className="testpick">
+          <h3>Which chapters for each type? <small>(optional)</small></h3>
+          {PARTS.filter((p) => size[p.key] > 0).map((p) => {
+            const own = (typeChs[p.key] ?? []).filter((c) => inTest.includes(c));
+            const setOwn = (l: number[]) => onTypeChs({ ...typeChs, [p.key]: l });
+            return (
+              <div className="typech" key={p.key}>
+                <span className="tl">{p.label} from</span>
+                <div className="chips" role="group" aria-label={`${p.label} from chapters`}>
+                  <button type="button" aria-pressed={own.length === 0} onClick={() => setOwn([])}>All {scope === "full" ? "chapters" : "chosen"}</button>
+                  {inTest.map((c) => (
+                    <button key={c} type="button" aria-pressed={own.includes(c)}
+                      onClick={() => setOwn(own.includes(c) ? own.filter((x) => x !== c) : [...own, c].sort((a, b) => a - b))}>Ch {c}</button>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+          <p className="hint">For example: MCQs from chapters 1–3, short questions from chapter 5, long questions from chapter 8. “All” spreads them over every chapter of the test. If the chosen chapters have too few questions, the test gets fewer (Pakistan Studies short and long questions come only from each chapter’s exercise).</p>
+        </section>
+      )}
 
       <div className="stickybar">
         <span>{!anyPart ? "Choose at least one type of question" : scope === "full" ? "Full book" : selected.length ? `${selected.length} chapter${selected.length === 1 ? "" : "s"}: ${selected.join(", ")}` : "Pick at least one chapter"}</span>

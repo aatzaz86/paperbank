@@ -10,9 +10,11 @@ export interface PageSetup {
   size: PageSize;
   margin: Margin;
   font: FontSize;
+  /** Shrink the text of each part just enough that the objective and the subjective part each fit one page. */
+  fit: boolean;
 }
 
-export const DEFAULT_SETUP: PageSetup = { lang: "en", size: "A4", margin: "normal", font: "normal" };
+export const DEFAULT_SETUP: PageSetup = { lang: "en", size: "A4", margin: "normal", font: "normal", fit: true };
 
 /** Paper sizes in millimetres (portrait). */
 export const PAGE_MM: Record<PageSize, [number, number]> = { A4: [210, 297], Letter: [215.9, 279.4], Legal: [215.9, 355.6] };

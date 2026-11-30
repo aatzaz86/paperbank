@@ -52,6 +52,8 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   const [add, setAdd] = useState(DEFAULT_ADD);
   const [seed, setSeed] = useState(7);
   const [toast, setToast] = useState("");
+  // chapters for each type of question (e.g. MCQs from ch 1–3, short from ch 5); empty = every chosen chapter
+  const [chF, setChF] = useState<Record<QuestionType, number[]>>({ mcq: [], short: [], long: [] });
 
   useEffect(() => {
     if (!toast) return;
@@ -59,10 +61,13 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
     return () => clearTimeout(t);
   }, [toast]);
 
-  const pools = useMemo(
+  const allPools = useMemo(
     () => ({ mcq: poolFor(catalog, topicKeys, "mcq"), short: poolFor(catalog, topicKeys, "short"), long: poolFor(catalog, topicKeys, "long") }),
     [catalog, topicKeys],
   );
+  const chaptersOf = (t: QuestionType) => [...new Set(allPools[t].map((i) => i.ch ?? 0))].sort((a, b) => a - b);
+  const inCh = (t: QuestionType) => (i: QItem) => !chF[t].length || chF[t].includes(i.ch ?? 0);
+  const pools = { mcq: allPools.mcq.filter(inCh("mcq")), short: allPools.short.filter(inCh("short")), long: allPools.long.filter(inCh("long")) };
   // whole long questions only (no part (b) anywhere in this subject)
   const single = useMemo(() => !catalog.items.some((i) => i.type === "long" && i.part === "b"), [catalog]);
   const PARTS: Part[] = single ? ["a"] : ["a", "b"];
@@ -227,6 +232,19 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
         </div>
         <input type="search" className="search" placeholder="Search questions" value={search} onChange={(e) => setSearch(e.target.value)} aria-label="Search questions" />
       </div>
+
+      {chaptersOf(tab).length > 1 && (
+        <div className="typech">
+          <span className="tl">{unit.label} from</span>
+          <div className="chips" role="group" aria-label={`${unit.label} from chapters`}>
+            <button type="button" aria-pressed={chF[tab].length === 0} onClick={() => setChF({ ...chF, [tab]: [] })}>All chapters</button>
+            {chaptersOf(tab).map((c) => (
+              <button key={c} type="button" aria-pressed={chF[tab].includes(c)}
+                onClick={() => setChF({ ...chF, [tab]: chF[tab].includes(c) ? chF[tab].filter((x) => x !== c) : [...chF[tab], c].sort((a, b) => a - b) })}>Ch {c}</button>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="addrow">
         <span>Add</span>

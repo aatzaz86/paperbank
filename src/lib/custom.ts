@@ -104,6 +104,8 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
     sections, totalMarks: total,
     time: { objective_min: opts.objectiveMin, subjective_min: opts.subjectiveMin },
     warnings: [],
+    // whole long questions (no part (b) in the book's bank) print as one question with parts (i), (ii)...
+    longAsOne: (cat.bank.long.length > 0 && !cat.bank.long.some((q) => q.part === "b")) || undefined,
   };
 }
 
@@ -254,9 +256,16 @@ export function topicsOfChapters(cat: Catalog, chapters: number[]): Set<string> 
  * mixing textbook and board questions and skipping near-duplicates. Long questions get (a) and (b)
  * from different chapters when the test has more than one chapter.
  */
-export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number): Picks {
+/** Chapters chosen for one type of question (MCQs from ch 1–3, short from ch 5–6 ...); empty or missing = all the test's chapters. */
+export type TypeChapters = Partial<Record<"mcq" | "short" | "long", number[]>>;
+
+export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number, byType: TypeChapters = {}): Picks {
   const rand = rng(seed);
-  const topics = topicsOfChapters(cat, chapters);
+  const chaptersFor = (t: keyof TypeChapters) => {
+    const own = (byType[t] ?? []).filter((c) => chapters.includes(c));
+    return own.length ? own : chapters;
+  };
+  const topicsFor = (t: keyof TypeChapters) => topicsOfChapters(cat, chaptersFor(t));
   const taken: string[] = [];
   const spread = (pool: QItem[], n: number): QItem[] => {
     const byCh = new Map<number, QItem[]>();
@@ -275,9 +284,9 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
     }
     return out;
   };
-  const mcq = spread(poolFor(cat, topics, "mcq"), size.mcq).map((i) => i.id);
-  const short = spread(poolFor(cat, topics, "short"), size.short).map((i) => i.id);
-  const longPool = poolFor(cat, topics, "long");
+  const mcq = spread(poolFor(cat, topicsFor("mcq"), "mcq"), size.mcq).map((i) => i.id);
+  const short = spread(poolFor(cat, topicsFor("short"), "short"), size.short).map((i) => i.id);
+  const longPool = poolFor(cat, topicsFor("long"), "long");
   const as = spread(longPool.filter((i) => i.part === "a"), size.long);
   const bs = spread(longPool.filter((i) => i.part === "b"), size.long);
   // pair each (a) with a (b) from another chapter where possible

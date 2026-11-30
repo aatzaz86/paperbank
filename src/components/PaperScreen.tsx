@@ -11,6 +11,7 @@ import {
 } from "@/lib/pageSetup";
 import { makeUrdu } from "@/lib/paperLang";
 import { PaperView } from "./PaperView";
+import { measureFit, NO_FIT, type Fit } from "@/lib/fit";
 import { toUrdu } from "@/lib/urdu";
 
 interface Props {
@@ -40,9 +41,19 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [toast, setToast] = useState("");
   const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
   const [setup, setSetup] = useState<PageSetup>(loadSetup);
+  const [fit, setFit] = useState<Fit>(NO_FIT);
 
   useEffect(() => saveSchool(school), [school]);
   useEffect(() => saveSetup(setup), [setup]);
+  // one page for the objective part and one for the subjective part: measure after every change
+  useEffect(() => {
+    let live = true;
+    const t = setTimeout(async () => {
+      const f = setup.fit ? await measureFit(setup) : NO_FIT;
+      if (live) setFit((old) => (old.obj === f.obj && old.subj === f.subj && old.objFits === f.objFits && old.subjFits === f.subjFits ? old : f));
+    }, 200);
+    return () => { live = false; clearTimeout(t); };
+  }, [paper, setup, set, showKey, school, printView]);
   useEffect(() => {
     if (!toast) return;
     const t = setTimeout(() => setToast(""), 3000);
@@ -147,7 +158,14 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           <div className="seg three" role="group" aria-label="Text size">
             {(Object.keys(FONT_LABEL) as FontSize[]).map((v) => <button key={v} type="button" aria-pressed={setup.font === v} onClick={() => pick("font", v)}>{FONT_LABEL[v]}</button>)}
           </div>
-          <p className="hint">Used for Print, PDF and Word. Saved on this device.</p>
+          <label className="check"><input type="checkbox" checked={setup.fit} onChange={(e) => setSetup((s) => ({ ...s, fit: e.target.checked }))} /> <span>Objective on one page, subjective on one page</span></label>
+          {setup.fit && (
+            <p className="hint">
+              {fit.obj === 1 && fit.subj === 1 ? "Both parts fit at the chosen text size." : `Text made smaller to fit: objective ${Math.round(fit.obj * 100)}%, subjective ${Math.round(fit.subj * 100)}%.`}
+              {(!fit.objFits || !fit.subjFits) && <b> The {!fit.objFits ? "objective" : "subjective"} part still needs a second page; try narrow margins or fewer questions.</b>}
+            </p>
+          )}
+          <p className="hint">Used for Print and PDF (Word keeps the chosen size). Saved on this device.</p>
         </fieldset>
       </form>
 
@@ -172,7 +190,8 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         {notes && !printView && <div className="notes no-print">{notes}</div>}
         <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
-          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} lang={setup.lang} ur={ur} teacher={!printView} />
+          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} lang={setup.lang} ur={ur} teacher={!printView}
+          fit={setup.fit ? { obj: fit.obj, subj: fit.subj } : undefined} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>
     </main>

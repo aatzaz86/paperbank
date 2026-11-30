@@ -5,7 +5,7 @@ import type { Paper, PaperSection, QItem } from "./types";
 import { longOrder, optionOrder, slotOrder } from "./generator";
 import { formatMinutes, SET_NAMES, type SchoolDetails } from "./school";
 import { contentHeightPx, contentWidthPx, FONT_PX, MARGIN_MM, PAGE_MM, type PageSetup } from "./pageSetup";
-import { splitLtr, UR, UR_LETTERS, urClass, urLongNote, urMinutes, urShortTitle, urSubject } from "./paperLang";
+import { longAttemptOf, longOneTitle, splitLtr, UR, UR_LETTERS, urClass, urLongNote, urLongOneTitle, urMinutes, urShortTitle, urSubject } from "./paperLang";
 
 // ---------------------------------------------------------------- saving a file
 
@@ -272,7 +272,17 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
         if (q) body.push(...qParas(`(${romanNo(n)}) `, q.q, { indent: 280 }));
       });
     }
-    if (longs.length) {
+    if (longs.length && paper.longAsOne) {
+      // one question with parts (i), (ii)... (Pakistan Studies board pattern)
+      const n = longAttemptOf(longNote, longs.length);
+      const m = longs[0].marksEach;
+      body.push(...heading("Section II", UR.sectionII));
+      body.push(...heading(`${longStartNo}. ${longOneTitle(n)}`, `${longStartNo}. ${urLongOneTitle(n)}`, `(${n} × ${m} = ${n * m})`));
+      longs.forEach((s, k) => {
+        const q = s.slots[0]?.pick ? index.get(s.slots[0].pick) : undefined;
+        if (q) body.push(...qParas(`(${romanNo(k)}) `, q.q, { indent: 280 }));
+      });
+    } else if (longs.length) {
       body.push(...heading("Section II", UR.sectionII, isUr ? urLongNote(longNote) : longNote));
       if (isBoth) body.push(P(urRuns(urLongNote(longNote)), { rtl: true, align: "right" }));
       longs.forEach((s, i) => {

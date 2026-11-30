@@ -16,6 +16,7 @@ interface Props {
 export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: Props) {
   const [open, setOpen] = useState<number | null>(null);
   const live = (ch: number) => (catalog.topics[ch] ?? []).filter((t) => !t.removed);
+  const skippedIn = (ch: number) => (catalog.topics[ch] ?? []).filter((t) => t.removed).length;
   const allKeys = chapters.flatMap((c) => live(c.no).map((t) => topicKey(c.no, t.sec)));
   const wholeBook = allKeys.length > 0 && allKeys.every((k) => selected.has(k));
 
@@ -40,7 +41,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
     <main className="step">
       <div className="stephead">
         <h2>Choose topics</h2>
-        <p>Tick whole chapters, open a chapter to pick single topics, or take the whole book. Topics marked “{NOT_2027}” are left out unless you tick them yourself.</p>
+        <p>Tick whole chapters, open a chapter to pick single topics, or take the whole book. Topics marked “{NOT_2027}” are skipped by the ALP 2026-27 smart syllabus and left out unless you tick them yourself; whole chapters skipped by ALP are listed at the end.</p>
       </div>
       <div className="toolbar">
         <button type="button" className={`btn${wholeBook ? " main" : ""}`} aria-pressed={wholeBook} onClick={() => setMany(allKeys, !wholeBook)}>
@@ -66,6 +67,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
                 </label>
                 <button type="button" className="link" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : c.no)}>
                   {isOpen ? "Hide topics" : `${keys.length} topics`}
+                  {!isOpen && skippedIn(c.no) > 0 && <small className="alpn"> · {skippedIn(c.no)} skipped by ALP</small>}
                 </button>
               </div>
               {isOpen && (
@@ -87,6 +89,14 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
             </li>
           );
         })}
+        {chapters.filter((c) => c.excluded).map((c) => (
+          <li key={c.no} className="chap skip">
+            <div className="chaprow">
+              <span className="check big"><span><b>Chapter {c.no}.</b> {c.name}</span></span>
+              <em className="not27">ALP 2027: whole chapter skipped</em>
+            </div>
+          </li>
+        ))}
       </ul>
 
       <div className="stickybar">

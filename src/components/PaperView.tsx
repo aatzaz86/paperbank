@@ -1,11 +1,12 @@
 "use client";
 // Renders a generated paper in the Punjab Board layout, plus an optional answer key.
+import type { CSSProperties } from "react";
 import type { Paper, PaperSection, QItem, Slot } from "@/lib/types";
 import { longOrder, optionOrder, slotOrder } from "@/lib/generator";
 import { formatMinutes, roman, SET_NAMES, type SchoolDetails } from "@/lib/school";
 import { PAPER_CSS } from "./paperStyles";
 import type { PaperLang } from "@/lib/pageSetup";
-import { splitLtr, UR, UR_LETTERS, urClass, urLongNote, urMinutes, urShortTitle, urSubject } from "@/lib/paperLang";
+import { longAttemptOf, longOneTitle, splitLtr, UR, UR_LETTERS, urClass, urLongNote, urLongOneTitle, urMinutes, urShortTitle, urSubject } from "@/lib/paperLang";
 
 interface Props {
   paper: Paper;
@@ -25,6 +26,8 @@ interface Props {
   ur?: (en: string | undefined) => string | undefined;
   /** Teacher view: mark questions whose Urdu is not ready (never printed). */
   teacher?: boolean;
+  /** Text size of the objective / subjective part for print and PDF (1 = page setup size), so each part fits one page. */
+  fit?: { obj: number; subj: number };
 }
 
 /** Urdu text, with ⟨formulas⟩ kept left-to-right. */
@@ -49,7 +52,7 @@ function SwapButton({ slot, onSwap }: { slot: Slot; onSwap?: (k: string) => void
   );
 }
 
-export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor, showSet = true, lang = "en", ur = () => undefined, teacher = false }: Props) {
+export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor, showSet = true, lang = "en", ur = () => undefined, teacher = false, fit }: Props) {
   const get = (id: string | null) => (id ? index.get(id) : undefined);
   const isUr = lang === "ur", isBoth = lang === "both";
   /** A heading or label in the paper's language; "both" puts English and Urdu side by side. */
@@ -70,6 +73,15 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const tag = (item?: QItem) => {
     const t = item && tagFor ? tagFor(item) : null;
     return t ? <span className="qtag no-print">{t}</span> : null;
+  };
+  // a short question fits in half the width (two per row, like the board paper) when its printed text is short
+  const wide = (q?: QItem) => {
+    if (!q) return true;
+    // up to about two lines in half the width; "both" stacks English and Urdu, so only very short ones pair up
+    const u = lang !== "en" ? ur(q.q) : undefined;
+    if (isUr) return (u ?? q.q).length > 70;
+    if (lang === "both") return q.q.length > 40 || (u ?? "").length > 40;
+    return q.q.length > 80;
   };
   const objective = paper.sections.filter((s) => s.part === "objective");
   const shorts = paper.sections.filter((s) => s.part === "subjective" && s.type === "short");
@@ -141,11 +153,11 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const shortSection = (s: PaperSection) => (
     <section key={s.id}>
       <div className="p-q"><span>{dual(s.title, urShortTitle(s.attempt), `${s.id.replace("Q", "")}. `)}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
-      <ol className="roman">
+      <ol className="roman cols2">
         {slotOrder(s, set, paper.seed).map((sl, n) => {
           const q = get(sl.pick);
           return (
-            <li key={sl.key}>
+            <li key={sl.key} className={wide(q) ? "wide" : undefined}>
               <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
               <div className="row">
                 <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : <Missing slot={sl} />}</div>
@@ -173,6 +185,32 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         );
       })}
     </div>
+  );
+
+  // all long questions as ONE question with parts (i), (ii)... (Pakistan Studies board pattern)
+  const longOneN = longAttemptOf(longAttemptNote, longs.length);
+  const longOne = (
+    <section>
+      <div className="p-q">
+        <span>{dual(longOneTitle(longOneN), urLongOneTitle(longOneN), `${longStartNo}. `)}</span>
+        <span className="mk">({longOneN} × {longs[0]?.marksEach ?? 0} = {longOneN * (longs[0]?.marksEach ?? 0)})</span>
+      </div>
+      <ol className="roman">
+        {longs.map((s, n) => {
+          const sl = s.slots[0];
+          const q = get(sl?.pick);
+          return (
+            <li key={s.id}>
+              <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
+              <div className="row">
+                <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : sl ? <Missing slot={sl} /> : null}</div>
+                {sl && <SwapButton slot={sl} onSwap={onSwap} />}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
   );
 
   // ---- answer key (follows the printed order for this set)
@@ -205,12 +243,12 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
       {longs.length > 0 && <div className="p-q"><span>Long questions</span></div>}
       {longs.map((s, i) => (
         <div className="long" key={s.id}>
-          <div className="lhead"><bdi dir="ltr">{longStartNo + i}.</bdi></div>
+          <div className="lhead"><bdi dir="ltr">{paper.longAsOne ? `${longStartNo}(${roman(i + 1)})` : `${longStartNo + i}.`}</bdi></div>
           {s.slots.map((sl) => {
             const q = get(sl.pick);
             return (
               <div className="lpart" key={sl.key}>
-                <span>({partLabel(sl.part)})</span><span><bdi dir="ltr">{q?.ans ?? "Answer not in our bank yet (board question)."}</bdi></span>
+                <span>{paper.longAsOne ? "" : `(${partLabel(sl.part)})`}</span><span><bdi dir="ltr">{q?.ans ?? "Answer not in our bank yet (board question)."}</bdi></span>
               </div>
             );
           })}
@@ -220,22 +258,23 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   );
 
   return (
-    <article className={`paper lang-${lang}`} id="paper" dir={isUr ? "rtl" : "ltr"} lang={isUr ? "ur" : "en"}>
+    <article className={`paper lang-${lang}`} id="paper" dir={isUr ? "rtl" : "ltr"} lang={isUr ? "ur" : "en"}
+      style={fit ? ({ "--ko": fit.obj, "--ks": fit.subj } as CSSProperties) : undefined}>
       <style dangerouslySetInnerHTML={{ __html: PAPER_CSS }} />
-      {header()}
       {objective.length > 0 && (
-        <>
+        <div className="pobj">
+          {header()}
           <div className="p-part">
             {dual("Part I: Objective", UR.objective)}
             <span>{isUr ? `${UR.time}: ${urMinutes(paper.time.objective_min)} · ${UR.marks}: ${objMarks}` : `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`}</span>
           </div>
           <p className="p-note">{dual("Encircle the correct option. Cutting or overwriting will not be accepted.", UR.note)}</p>
           {objective.map(mcqSection)}
-        </>
+        </div>
       )}
       {(shorts.length > 0 || longs.length > 0) && (
-        <div className={objective.length ? "break" : undefined}>
-          {objective.length > 0 && header("Subjective")}
+        <div className={objective.length ? "break psubj" : "psubj"}>
+          {objective.length > 0 ? header("Subjective") : header()}
           <div className="p-part">
             {dual("Part II: Subjective", UR.subjective)}
             <span>{isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`}</span>
@@ -244,9 +283,18 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           {shorts.map(shortSection)}
           {longs.length > 0 && (
             <>
-              <div className="p-q"><span>{dual("Section II", UR.sectionII)}</span><span className="mk">{isUr ? <Ur s={urLongNote(longAttemptNote)} /> : longAttemptNote}</span></div>
-              {isBoth && <div className="p-q sub"><span /><Ur s={urLongNote(longAttemptNote)} /></div>}
-              {longs.map(longSection)}
+              {paper.longAsOne ? (
+                <>
+                  <div className="p-q"><span>{dual("Section II", UR.sectionII)}</span></div>
+                  {longOne}
+                </>
+              ) : (
+                <>
+                  <div className="p-q"><span>{dual("Section II", UR.sectionII)}</span><span className="mk">{isUr ? <Ur s={urLongNote(longAttemptNote)} /> : longAttemptNote}</span></div>
+                  {isBoth && <div className="p-q sub"><span /><Ur s={urLongNote(longAttemptNote)} /></div>}
+                  {longs.map(longSection)}
+                </>
+              )}
             </>
           )}
         </div>

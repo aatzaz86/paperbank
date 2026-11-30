@@ -46,6 +46,10 @@ export const UR = {
 };
 
 export const urShortTitle = (n: number) => `کوئی سے ${n} سوالات کے مختصر جوابات لکھیں۔`;
+export const urLongOneTitle = (n: number) => `درج ذیل میں سے کوئی سے ${n} سوالات کے تفصیلی جوابات دیں۔`;
+export const longOneTitle = (n: number) => `Write detailed answers to any ${n} questions.`;
+/** Number of long questions to attempt, read from an instruction such as "Attempt any 3 of 5". */
+export const longAttemptOf = (note: string, fallback: number) => Number(/any (\d+)/.exec(note)?.[1] ?? fallback);
 
 /** Urdu for the long-question rule, e.g. "Attempt any 2 of 3". */
 export function urLongNote(en: string): string {

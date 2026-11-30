@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize } from "@/lib/custom";
+import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { Paper, QItem } from "@/lib/types";
@@ -50,6 +50,7 @@ export function App() {
   const [boardSrc, setBoardSrc] = useState<BoardSource>("bank");
   const [testScope, setTestScope] = useState<TestScope>("chapter");
   const [testChs, setTestChs] = useState<number[]>([]);
+  const [typeChs, setTypeChs] = useState<TypeChapters>({}); // test: chapters for each type of question
   const [testSize, setTestSize] = useState<TestSize>(TEST_SIZES.chapter);
   const [testOpts, setTestOpts] = useState<CustomOptions>(TEST_OPTIONS.chapter);
 
@@ -70,7 +71,7 @@ export function App() {
       return generateBoardPaper(pattern, boardBank!, seed, boardSrc === "bank" || !merged ? undefined : { prefer: merged.boardScore, weight: boardSrc === "mix" ? 0.5 : 1 });
     if (view === "custom")
       return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: picks.long }, opts, seed, book.cls, book.subject);
-    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed), testOpts, seed, book.cls, book.subject);
+    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed, typeChs), testOpts, seed, book.cls, book.subject);
     if ((view === "oldpaper" || view === "remix") && oldId) {
       const op = catalog.oldPapers.find((p) => p.id === oldId);
       if (!op) return null;
@@ -78,7 +79,7 @@ export function App() {
     }
     return null;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc, testChs, testSize, testOpts]);
+  }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc, testChs, testSize, testOpts, typeChs]);
   const paper = override && override.base === basePaper ? override.paper : basePaper;
 
   const go = (v: View) => {
@@ -166,6 +167,19 @@ export function App() {
         {header}
         <main className="home">
           <h2 className="steptitle">{book.label} · Class {book.cls}</h2>
+          {(() => {
+            const skipCh = pattern?.chapters.filter((c) => c.excluded) ?? [];
+            const skipTopics = Object.entries(catalog.topics).filter(([c]) => !skipCh.some((x) => x.no === Number(c))).reduce((n, [, ts]) => n + ts.filter((t) => t.removed).length, 0);
+            if (!skipCh.length && !skipTopics) return null;
+            return (
+              <p className="alpnote">
+                <b>ALP 2026-27 (smart syllabus):</b>{" "}
+                {skipCh.length > 0 && <>skipped chapter{skipCh.length > 1 ? "s" : ""} {skipCh.map((c) => `${c.no} (${c.name})`).join(", ")}{skipTopics ? "; " : "."}</>}
+                {skipTopics > 0 && <>{skipTopics} topic{skipTopics > 1 ? "s" : ""} skipped inside other chapters (marked “{NOT_2027}” in Make your own paper).</>}
+                {" "}Papers and tests never use them.
+              </p>
+            );
+          })()}
           <div className="cards big three">
             <button type="button" className="card" onClick={() => { const t = testSetupFor(pattern, "chapter"); setTestScope("chapter"); setTestChs([]); setTestSize(t.size); setTestOpts(t.opts); go("tests"); }}>
               <span className="cname">Make a test</span>
@@ -211,7 +225,7 @@ export function App() {
     return (
       <>
         {header}
-        <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs}
+        <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs} typeChs={typeChs} onTypeChs={setTypeChs}
           size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} shortGroups={testOpts.shortGroups} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
           onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
@@ -317,7 +331,28 @@ export function App() {
               <p className="hint">{SOURCES.find((o) => o.id === boardSrc)!.hint} Same 2027 pattern and chapters either way.</p>
             </fieldset>
           }
-          notes={<p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>}
+          notes={
+            <>
+              <p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>
+              <details className="pairing">
+                <summary>2027 pairing scheme: which chapters each question comes from</summary>
+                <ul>
+                  {pattern.sections.filter((sec) => !(pattern.long_as_one && sec.type === "long")).map((sec) => {
+                    const from = "from_chapters" in sec && sec.from_chapters
+                      ? Object.entries(sec.from_chapters).map(([c, n]) => `ch ${c} (${n})`).join(", ")
+                      : "parts" in sec && sec.parts ? sec.parts.map((pt) => (sec.parts!.length > 1 ? `(${pt.label}) ` : "") + `ch ${pt.chapters.join(" or ")}`).join(", ") : "";
+                    const what = sec.type === "mcq" ? "MCQs" : sec.type === "short" ? "short questions" : sec.type === "long" ? "long question" : "";
+                    return from ? <li key={sec.id}><b>{sec.id}</b> {what}: {from}</li> : null;
+                  })}
+                  {pattern.long_as_one && (() => {
+                    const ls = pattern.sections.filter((x) => x.type === "long");
+                    const n = pattern.sections.length - ls.length + 1;
+                    return <li><b>Q{n}</b> long question, one part from each: {ls.map((x, k) => `(${["i", "ii", "iii", "iv", "v", "vi"][k]}) ch ${"parts" in x && x.parts ? x.parts[0].chapters.join(" or ") : ""}`).join(", ")}</li>;
+                  })()}
+                </ul>
+              </details>
+            </>
+          }
         />
       </>
     );
