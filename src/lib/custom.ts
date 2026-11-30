@@ -2,6 +2,7 @@
 import type { Catalog } from "./catalog";
 import { liveTopicKeys, poolFor, similar } from "./catalog";
 import { rng, shuffle } from "./generator";
+import { getPattern } from "./bank";
 import type { BoardPattern, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
 
 /** One long question as the teacher built it: a part (a) and a part (b), either may be empty. */
@@ -174,7 +175,21 @@ export function oldPaperToPaper(op: OldPaper, cls: number, subject: string): Pap
  * Places whose old question is not in the new book get a question from another chapter of the paper.
  */
 export function remixOldPaper(cat: Catalog, op: OldPaper, seed: number, cls: number, subject: string): Paper {
-  const base = oldPaperToPaper(op, cls, subject);
+  // the remix is a paper for the 2027 exam, so it follows today's rules even when the old paper did not
+  // (2022 smart-syllabus papers asked fewer long questions; a scan may have unreadable MCQs)
+  const pattern = getPattern(subject, cls);
+  const nowLong = Object.values(pattern?.choice_groups ?? {}).reduce((n, g) => n + g.attempt, 0);
+  const like = cat.oldPapers.find((o) => o.longAttempt === nowLong && o.longNote);
+  const rules = nowLong && (op.longAttempt ?? 2) !== nowLong ? { ...op, longAttempt: nowLong, longNote: like?.longNote ?? `Attempt any ${nowLong} questions.` } : op;
+  const base = oldPaperToPaper(rules, cls, subject);
+  const mcqNow = (pattern?.sections.find((x) => x.type === "mcq") as McqOrShortSection | undefined)?.given ?? 0;
+  const q1 = base.sections.find((x) => x.type === "mcq");
+  if (q1 && q1.slots.length < mcqNow) {
+    const extra = mcqNow - q1.slots.length;
+    q1.slots = [...q1.slots, ...Array.from({ length: extra }, (_, k): Slot => ({ key: `Q1-x${k + 1}`, type: "mcq", ch: 0, marks: 1, pick: null }))];
+    q1.given = q1.attempt = q1.slots.length;
+    base.totalMarks += extra;
+  }
   const rand = rng(seed);
   const live = liveTopicKeys(cat);
   const oldKeys = new Set(op.items.map((i) => `${i.type}|${i.key}`));

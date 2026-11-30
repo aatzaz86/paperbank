@@ -111,10 +111,12 @@ for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
 for (const op of cat.oldPapers) {
   const base = oldPaperToPaper(op, cls, subject);
   const rx = remixOldPaper(cat, op, 3, cls, subject);
-  assert.equal(rx.totalMarks, base.totalMarks);
+  // the remix is for the 2027 exam: it carries today's full marks (2022 smart-syllabus papers had fewer)
+  assert.equal(rx.totalMarks, pattern.total, `${op.id} remix total`);
   // a long question printed whole (maths Q9 theorem) is remixed as parts (a) + (b)
   const whole = (s: (typeof base.sections)[number]) => s.type === "long" && s.slots.length === 1;
-  assert.deepEqual(rx.sections.map((s) => s.slots.length), base.sections.map((s) => (whole(s) ? 2 : s.slots.length)));
+  const mcqNow = (pattern.sections.find((x) => x.type === "mcq") as { given: number }).given;
+  assert.deepEqual(rx.sections.map((s) => s.slots.length), base.sections.map((s) => (whole(s) ? 2 : s.type === "mcq" ? Math.max(s.slots.length, mcqNow) : s.slots.length)));
   const oldConcepts = new Set(op.items.map((i) => `${i.type}|${i.key}`));
   const picks = rx.sections.flatMap((s) => s.slots.map((x) => x.pick));
   assert.ok(picks.every(Boolean), `${op.id} remix fills every place`);

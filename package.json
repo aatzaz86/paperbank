@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "tsx tests/engine.test.ts && tsx tests/flow.test.ts"
+    "test": "tsx tests/engine.test.ts && tsx tests/flow.test.ts && tsx tests/marks.test.ts"
   },
   "dependencies": {
     "@fontsource/noto-nastaliq-urdu": "^5.3.0",
