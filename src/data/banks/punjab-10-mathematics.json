@@ -1,0 +1,8645 @@
+{
+ "board": "punjab",
+ "class": 10,
+ "subject": "mathematics",
+ "textbook": "PCTB new curriculum, 2025-26 English medium",
+ "mcq": [
+  {
+   "id": "M10-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "i² + i⁴ =",
+   "o": [
+    "0",
+    "1",
+    "−1",
+    "2"
+   ],
+   "a": 0,
+   "why": "i² = −1, i⁴ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "easy",
+   "q": "Real part of (2 − 3i)(2 + 3i) is:",
+   "o": [
+    "13",
+    "1",
+    "4",
+    "−3"
+   ],
+   "a": 0,
+   "why": "(2)² − (3i)² = 4 + 9 = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "easy",
+   "q": "Imaginary part of (2 − i)(2 + i) is:",
+   "o": [
+    "7",
+    "0",
+    "1",
+    "9"
+   ],
+   "a": 1,
+   "why": "4 − i² = 5, a real number.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "x + iy will be a pure imaginary number when:",
+   "o": [
+    "y = 0",
+    "x = 0, y = 0",
+    "i = 0",
+    "x = 0"
+   ],
+   "a": 3,
+   "why": "Real part zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "easy",
+   "q": "What is the additive inverse of 5 − 2i?",
+   "o": [
+    "−5 + 2i",
+    "−5 − 2i",
+    "5 − 2i",
+    "5 + 2i"
+   ],
+   "a": 0,
+   "why": "−(5 − 2i) = −5 + 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "medium",
+   "q": "What is the multiplicative inverse of z = 1 + i?",
+   "o": [
+    "1 − i",
+    "½ − ½i",
+    "−1/√2 + (1/√2)i",
+    "i"
+   ],
+   "a": 1,
+   "why": "1/(1 + i) = (1 − i)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M07",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 14,
+   "diff": "easy",
+   "q": "If z = 4 − 3i, then z·z̄ =",
+   "o": [
+    "9",
+    "3",
+    "25",
+    "16"
+   ],
+   "a": 2,
+   "why": "16 + 9 = 25.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "easy",
+   "q": "Conjugate of 9 − 4i is:",
+   "o": [
+    "9 + 9i",
+    "9 + 4i",
+    "4 − 9i",
+    "−9 − 4i"
+   ],
+   "a": 1,
+   "why": "Change the sign of the imaginary part.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M09",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "easy",
+   "q": "If z = 4 + 4i, then z + z̄ =",
+   "o": [
+    "8",
+    "8i",
+    "8 + 8i",
+    "0"
+   ],
+   "a": 0,
+   "why": "(4 + 4i) + (4 − 4i) = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M10",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 14,
+   "diff": "easy",
+   "q": "If z = 5 + 4i, then |z| =",
+   "o": [
+    "41",
+    "√41",
+    "9",
+    "25"
+   ],
+   "a": 1,
+   "why": "√(25 + 16).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M11",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "i⁷ is equal to:",
+   "o": [
+    "1",
+    "−1",
+    "i",
+    "−i"
+   ],
+   "a": 3,
+   "why": "i⁶·i = (−1)³i = −i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M12",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "i⁸ is equal to:",
+   "o": [
+    "−1",
+    "i",
+    "−i",
+    "1"
+   ],
+   "a": 3,
+   "why": "(i²)⁴ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M13",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "i⁻¹ is equal to:",
+   "o": [
+    "i",
+    "1",
+    "−i",
+    "−1"
+   ],
+   "a": 2,
+   "why": "1/i = i/i² = −i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M14",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "√−16 can be written as:",
+   "o": [
+    "−4",
+    "4",
+    "16i",
+    "4i"
+   ],
+   "a": 3,
+   "why": "√16·√−1 = 4i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M15",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "Im(5 − 7i) is:",
+   "o": [
+    "5",
+    "−7i",
+    "−7",
+    "7"
+   ],
+   "a": 2,
+   "why": "The imaginary part is the real number −7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M16",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "If α + iβ = −2 + 5i, then β is:",
+   "o": [
+    "5i",
+    "−2",
+    "5",
+    "2"
+   ],
+   "a": 2,
+   "why": "Equal complex numbers have equal imaginary parts.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M17",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "If (2x − 1) + (y + 4)i = 5 + 7i, then x and y are:",
+   "o": [
+    "x = 2, y = 3",
+    "x = 3, y = 11",
+    "x = 6, y = 3",
+    "x = 3, y = 3"
+   ],
+   "a": 3,
+   "why": "2x − 1 = 5, y + 4 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M18",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "q": "(3 + 4i) + (5 − 2i) =",
+   "o": [
+    "8 + 6i",
+    "2 + 6i",
+    "15 − 8i",
+    "8 + 2i"
+   ],
+   "a": 3,
+   "why": "Add real and imaginary parts separately.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M19",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "(3 − 4i)(5 − 6i) =",
+   "o": [
+    "−9 + 38i",
+    "39 − 38i",
+    "15 + 24i",
+    "−9 − 38i"
+   ],
+   "a": 3,
+   "why": "15 − 18i − 20i + 24i² = −9 − 38i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M20",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "easy",
+   "q": "The additive identity in complex numbers is:",
+   "o": [
+    "0 + 0i",
+    "1 + i",
+    "0 + i",
+    "1 + 0i"
+   ],
+   "a": 0,
+   "why": "z + 0 = z.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M21",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 7,
+   "diff": "easy",
+   "q": "The multiplicative identity in complex numbers is:",
+   "o": [
+    "0 + 1i",
+    "1 + 0i",
+    "0 + 0i",
+    "1 + 1i"
+   ],
+   "a": 1,
+   "why": "z × 1 = z.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M22",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 9,
+   "diff": "easy",
+   "q": "The complex number 2 − 5i is represented by the point:",
+   "o": [
+    "(2, 5)",
+    "(−2, 5)",
+    "(2, −5)",
+    "(5, 2)"
+   ],
+   "a": 2,
+   "why": "z = x + iy ↔ (x, y).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M23",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 9,
+   "diff": "easy",
+   "q": "The plane in which complex numbers are represented is called the:",
+   "o": [
+    "Argand plane",
+    "polar plane",
+    "Cartesian plane",
+    "real line"
+   ],
+   "a": 0,
+   "why": "Named after Jean Argand.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M24",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "medium",
+   "q": "Geometrically, the conjugate of z is obtained by reflecting z in the:",
+   "o": [
+    "line y = x",
+    "origin",
+    "imaginary axis",
+    "real axis"
+   ],
+   "a": 3,
+   "why": "x + iy → x − iy.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M25",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 14,
+   "diff": "easy",
+   "q": "The modulus of 3 − 5i is:",
+   "o": [
+    "√34",
+    "√8",
+    "8",
+    "34"
+   ],
+   "a": 0,
+   "why": "√(9 + 25).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M26",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 14,
+   "diff": "easy",
+   "q": "|i| is equal to:",
+   "o": [
+    "−1",
+    "0",
+    "1",
+    "i"
+   ],
+   "a": 2,
+   "why": "√(0 + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M27",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 17,
+   "diff": "medium",
+   "q": "Real part of (4 + 3i)⁻¹ is:",
+   "o": [
+    "3/25",
+    "4/25",
+    "−3/25",
+    "4/5"
+   ],
+   "a": 1,
+   "why": "(4 − 3i)/25.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M28",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 18,
+   "diff": "medium",
+   "q": "If z = ((1 + i)/(1 − i))⁻², then z =",
+   "o": [
+    "1",
+    "i",
+    "−1",
+    "−i"
+   ],
+   "a": 2,
+   "why": "(1 + i)/(1 − i) = i; i⁻² = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M29",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 17,
+   "diff": "medium",
+   "q": "Re(z) is equal to:",
+   "o": [
+    "(z − z̄)/2",
+    "z·z̄",
+    "(z − z̄)/2i",
+    "(z + z̄)/2"
+   ],
+   "a": 3,
+   "why": "z + z̄ = 2x.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-M30",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "The idea of complex numbers first emerged in the 16th century through the Italian mathematician:",
+   "o": [
+    "Argand",
+    "Gauss",
+    "Gerolamo Cardano",
+    "Euler"
+   ],
+   "a": 2,
+   "why": "Cardano (1501–1576).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "The type of the equation 2x² − x + 1 = 0 is:",
+   "o": [
+    "pure quadratic",
+    "third degree",
+    "linear",
+    "quadratic"
+   ],
+   "a": 3,
+   "why": "Highest power of x is 2 and b ≠ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 37,
+   "diff": "easy",
+   "q": "What is the discriminant of x² + 5x − 5 = 0?",
+   "o": [
+    "45",
+    "25",
+    "20",
+    "−20"
+   ],
+   "a": 0,
+   "why": "25 − 4(1)(−5) = 45.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "The solution set of 3x² − 9 = 0 is:",
+   "o": [
+    "{±√3}",
+    "{±3}",
+    "{3}",
+    "{√3}"
+   ],
+   "a": 0,
+   "why": "x² = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 32,
+   "diff": "easy",
+   "q": "Sum of the roots of 3x² + 5x − 12 = 0 is:",
+   "o": [
+    "−5/3",
+    "5/3",
+    "12/3",
+    "3/5"
+   ],
+   "a": 0,
+   "why": "−b/a.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 33,
+   "diff": "easy",
+   "q": "Product of the roots of 3x² + 5x − 12 = 0 is:",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "−4"
+   ],
+   "a": 3,
+   "why": "c/a = −12/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "What are the roots of (x − 3)(x + 3) = 0?",
+   "o": [
+    "3, 3",
+    "−3, −3",
+    "3, −3",
+    "9, 0"
+   ],
+   "a": 2,
+   "why": "Zero product property.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 34,
+   "diff": "easy",
+   "q": "3 and 2 are the roots of:",
+   "o": [
+    "x² − 5x + 6 = 0",
+    "x² + 6x + 5 = 0",
+    "x² + 6x − 5 = 0",
+    "x² + 5x + 6 = 0"
+   ],
+   "a": 0,
+   "why": "x² − (5)x + 6 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M08",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 37,
+   "diff": "easy",
+   "q": "If b² − 4ac > 0 and is a perfect square, then the roots of ax² + bx + c = 0 are:",
+   "o": [
+    "equal",
+    "irrational",
+    "unequal (rational)",
+    "imaginary"
+   ],
+   "a": 2,
+   "why": "Rational and unequal.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M09",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 37,
+   "diff": "easy",
+   "q": "If b² − 4ac = 0, then the roots of ax² + bx + c = 0 are:",
+   "o": [
+    "equal",
+    "unequal",
+    "imaginary",
+    "irrational"
+   ],
+   "a": 0,
+   "why": "Real and equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M10",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 41,
+   "diff": "medium",
+   "q": "Subject 'c' of x − 2c = b is:",
+   "o": [
+    "x + b",
+    "b − x",
+    "(b − x)/2",
+    "(x − b)/2"
+   ],
+   "a": 3,
+   "why": "2c = x − b.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M11",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "If b = 0 in ax² + bx + c = 0, the equation is called a:",
+   "o": [
+    "linear equation",
+    "cubic equation",
+    "fractional equation",
+    "pure quadratic equation"
+   ],
+   "a": 3,
+   "why": "ax² + c = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M12",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 24,
+   "diff": "easy",
+   "q": "Every quadratic equation has at most:",
+   "o": [
+    "three roots",
+    "two roots",
+    "no root",
+    "one root"
+   ],
+   "a": 1,
+   "why": "Degree two.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M13",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 24,
+   "diff": "easy",
+   "q": "An equation in which the variable appears in the denominator is called a:",
+   "o": [
+    "fractional equation",
+    "quadratic equation",
+    "radical equation",
+    "linear equation"
+   ],
+   "a": 0,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M14",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 26,
+   "diff": "medium",
+   "q": "The quadratic formula for ax² + bx + c = 0 is x =",
+   "o": [
+    "(b ± √(b² − 4ac))/2a",
+    "(−b ± √(b² − 4ac))/2a",
+    "(−b ± √(b² − 4ac))/a",
+    "(−b ± √(b² + 4ac))/2a"
+   ],
+   "a": 1,
+   "why": "Derived by completing the square.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M15",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "medium",
+   "q": "To complete the square in x² + 6x, we add:",
+   "o": [
+    "36",
+    "9",
+    "3",
+    "6"
+   ],
+   "a": 1,
+   "why": "(6/2)² = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M16",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 27,
+   "diff": "easy",
+   "q": "The graph of a quadratic function is called a:",
+   "o": [
+    "hyperbola",
+    "parabola",
+    "circle",
+    "line"
+   ],
+   "a": 1,
+   "why": "Book: parabola.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M17",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 27,
+   "diff": "medium",
+   "q": "If the coefficient of x² is negative, the graph of y = ax² + bx + c opens:",
+   "o": [
+    "upwards",
+    "downwards",
+    "to the right",
+    "to the left"
+   ],
+   "a": 1,
+   "why": "∩ shaped.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M18",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 27,
+   "diff": "medium",
+   "q": "In the vertex form y = a(x − h)² + k, the vertex is:",
+   "o": [
+    "(−h, k)",
+    "(h, k)",
+    "(a, k)",
+    "(k, h)"
+   ],
+   "a": 1,
+   "why": "Vertex (h, k).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M19",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 29,
+   "diff": "easy",
+   "q": "The line y = 2x + 4 meets the x-axis at:",
+   "o": [
+    "(4, 0)",
+    "(2, 0)",
+    "(0, 4)",
+    "(−2, 0)"
+   ],
+   "a": 3,
+   "why": "y = 0 gives x = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M20",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 30,
+   "diff": "medium",
+   "q": "The lines x + y = 6 and 3x + y = 12 intersect at:",
+   "o": [
+    "(3, 3)",
+    "(4, 2)",
+    "(0, 6)",
+    "(2, 6)"
+   ],
+   "a": 0,
+   "why": "Subtracting: 2x = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M21",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 34,
+   "diff": "easy",
+   "q": "If the constant term of ax² + bx + c = 0 is zero, the product of its roots is:",
+   "o": [
+    "c/a",
+    "−b/a",
+    "1",
+    "0"
+   ],
+   "a": 3,
+   "why": "c = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M22",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 34,
+   "diff": "easy",
+   "q": "The quadratic equation with sum of roots S and product P is:",
+   "o": [
+    "x² + Sx − P = 0",
+    "x² + Sx + P = 0",
+    "x² − Sx + P = 0",
+    "x² − Sx − P = 0"
+   ],
+   "a": 2,
+   "why": "x² − (α + β)x + αβ = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M23",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "The roots of ax² + bx + c = 0 are equal in magnitude but opposite in sign if:",
+   "o": [
+    "a = 0",
+    "a = c",
+    "c = 0",
+    "b = 0"
+   ],
+   "a": 3,
+   "why": "Sum −b/a = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M24",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 37,
+   "diff": "easy",
+   "q": "The expression b² − 4ac is called the:",
+   "o": [
+    "discriminant",
+    "product of roots",
+    "root",
+    "coefficient"
+   ],
+   "a": 0,
+   "why": "It decides the nature of roots.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M25",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "medium",
+   "q": "The roots of 2x² + 3x + 4 = 0 are:",
+   "o": [
+    "irrational",
+    "real and equal",
+    "rational and unequal",
+    "imaginary"
+   ],
+   "a": 3,
+   "why": "Disc = 9 − 32 = −23 < 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M26",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "medium",
+   "q": "The roots of 4x² + 4x + 1 = 0 are:",
+   "o": [
+    "real and equal",
+    "imaginary",
+    "rational and unequal",
+    "irrational and unequal"
+   ],
+   "a": 0,
+   "why": "Disc = 16 − 16 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M27",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "medium",
+   "q": "If the roots of ax² + bx + c = 0 are rational, then b² − 4ac must be:",
+   "o": [
+    "a perfect square",
+    "negative",
+    "zero only",
+    "irrational"
+   ],
+   "a": 0,
+   "why": "Book note.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M28",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "If A = πr², then r =",
+   "o": [
+    "πA",
+    "A/π",
+    "√(A/π)",
+    "√(πA)"
+   ],
+   "a": 2,
+   "why": "r is positive.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M29",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "easy",
+   "q": "If P = 4ℓ, then ℓ =",
+   "o": [
+    "P − 4",
+    "4P",
+    "4/P",
+    "P/4"
+   ],
+   "a": 3,
+   "why": "Divide by 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-M30",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "Making h the subject of V = πr²h gives:",
+   "o": [
+    "h = πr²/V",
+    "h = Vπr²",
+    "h = V − πr²",
+    "h = V/(πr²)"
+   ],
+   "a": 3,
+   "why": "Divide by πr².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "easy",
+   "q": "If [a + 2; 3] = [7; 3], then a =",
+   "o": [
+    "5",
+    "3",
+    "7",
+    "6"
+   ],
+   "a": 0,
+   "why": "a + 2 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "easy",
+   "q": "A = [3 5 0] is a ______ matrix.",
+   "o": [
+    "null",
+    "square",
+    "row",
+    "column"
+   ],
+   "a": 2,
+   "why": "One row.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "easy",
+   "q": "B = [2; 3] is a ______ matrix.",
+   "o": [
+    "row",
+    "square",
+    "column",
+    "identity"
+   ],
+   "a": 2,
+   "why": "One column.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "M = [1 0 0; 0 1 0; 0 0 1] is a/an ______ matrix.",
+   "o": [
+    "column",
+    "row",
+    "identity",
+    "rectangular"
+   ],
+   "a": 2,
+   "why": "Unit matrix of order 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 52,
+   "diff": "easy",
+   "q": "If Aᵗ = −A, then A is a ______ matrix.",
+   "o": [
+    "skew-symmetric",
+    "symmetric",
+    "row",
+    "rectangular"
+   ],
+   "a": 0,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 54,
+   "diff": "easy",
+   "q": "If A = [3 4], B = [7 8], then A + B =",
+   "o": [
+    "[10 12]",
+    "[21 32]",
+    "[11 11]",
+    "[24 28]"
+   ],
+   "a": 0,
+   "why": "Add corresponding entries.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 54,
+   "diff": "easy",
+   "q": "If A = [3 4], B = [7 8], then B − A =",
+   "o": [
+    "[10 12]",
+    "[11 11]",
+    "[−4 −4]",
+    "[4 4]"
+   ],
+   "a": 3,
+   "why": "7 − 3, 8 − 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 57,
+   "diff": "easy",
+   "q": "What is the additive inverse of [3; 4]?",
+   "o": [
+    "[−3; −4]",
+    "[−3; 4]",
+    "[−1; 1]",
+    "[3; 4]"
+   ],
+   "a": 0,
+   "why": "Negative of each entry.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "If A = [3 1 3; 2 0 2], then the order of Aᵗ is:",
+   "o": [
+    "3-by-2",
+    "2-by-3",
+    "3-by-3",
+    "2-by-2"
+   ],
+   "a": 0,
+   "why": "A is 2-by-3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M10",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 65,
+   "diff": "easy",
+   "q": "|3 1; 0 4| =",
+   "o": [
+    "11",
+    "12",
+    "13",
+    "−11"
+   ],
+   "a": 1,
+   "why": "3 × 4 − 0 × 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M11",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "easy",
+   "q": "A matrix with 3 rows and 4 columns has order:",
+   "o": [
+    "4-by-3",
+    "12",
+    "7",
+    "3-by-4"
+   ],
+   "a": 3,
+   "why": "Rows by columns.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M12",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "easy",
+   "q": "The number of elements in a 3-by-4 matrix is:",
+   "o": [
+    "4",
+    "7",
+    "3",
+    "12"
+   ],
+   "a": 3,
+   "why": "3 × 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M13",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "easy",
+   "q": "A matrix in which the number of rows equals the number of columns is a:",
+   "o": [
+    "column matrix",
+    "row matrix",
+    "rectangular matrix",
+    "square matrix"
+   ],
+   "a": 3,
+   "why": "Order n-by-n.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M14",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "medium",
+   "q": "A diagonal matrix with all diagonal entries equal and non-zero is a:",
+   "o": [
+    "null matrix",
+    "scalar matrix",
+    "unit matrix",
+    "symmetric matrix"
+   ],
+   "a": 1,
+   "why": "e.g. [5 0; 0 5].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M15",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 52,
+   "diff": "medium",
+   "q": "A square matrix A is symmetric if:",
+   "o": [
+    "Aᵗ = −A",
+    "|A| = 0",
+    "A = I",
+    "Aᵗ = A"
+   ],
+   "a": 3,
+   "why": "Equal to its transpose.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M16",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "easy",
+   "q": "A matrix whose all entries are zero is called a:",
+   "o": [
+    "diagonal matrix",
+    "scalar matrix",
+    "null matrix",
+    "unit matrix"
+   ],
+   "a": 2,
+   "why": "Zero matrix, written O.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M17",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 53,
+   "diff": "easy",
+   "q": "If A = [1 −2; 0 3], then 2A =",
+   "o": [
+    "[2 −4; 2 6]",
+    "[2 −4; 0 6]",
+    "[2 −2; 0 3]",
+    "[3 0; 2 5]"
+   ],
+   "a": 1,
+   "why": "Multiply each entry by 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M18",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 53,
+   "diff": "easy",
+   "q": "Matrices can be added only when they have the:",
+   "o": [
+    "same determinant",
+    "same order",
+    "same number of rows only",
+    "same first element"
+   ],
+   "a": 1,
+   "why": "Conformable for addition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M19",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 58,
+   "diff": "medium",
+   "q": "A is 2-by-3 and B is 3-by-4. The order of AB is:",
+   "o": [
+    "not possible",
+    "2-by-4",
+    "4-by-2",
+    "3-by-3"
+   ],
+   "a": 1,
+   "why": "m-by-n times n-by-p gives m-by-p.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M20",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 58,
+   "diff": "medium",
+   "q": "Matrices A and B are conformable for multiplication AB if:",
+   "o": [
+    "both are square",
+    "columns of A = columns of B",
+    "columns of A = rows of B",
+    "rows of A = rows of B"
+   ],
+   "a": 2,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M21",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 60,
+   "diff": "medium",
+   "q": "In general, for matrices A and B:",
+   "o": [
+    "AB ≠ BA",
+    "AB = I",
+    "AB = 0",
+    "AB = BA"
+   ],
+   "a": 0,
+   "why": "Matrix multiplication is not commutative.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M22",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 64,
+   "diff": "easy",
+   "q": "For a square matrix A, AI = IA =",
+   "o": [
+    "O",
+    "Aᵗ",
+    "I",
+    "A"
+   ],
+   "a": 3,
+   "why": "I is the multiplicative identity.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M23",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 65,
+   "diff": "easy",
+   "q": "The determinant of [a b; c d] is:",
+   "o": [
+    "ad + bc",
+    "ab − cd",
+    "ac − bd",
+    "ad − bc"
+   ],
+   "a": 3,
+   "why": "Product of diagonals.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M24",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 66,
+   "diff": "easy",
+   "q": "A square matrix A is singular if:",
+   "o": [
+    "|A| = 1",
+    "|A| ≠ 0",
+    "A = I",
+    "|A| = 0"
+   ],
+   "a": 3,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M25",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 66,
+   "diff": "medium",
+   "q": "The matrix [4 8; 2 4] is:",
+   "o": [
+    "non-singular",
+    "scalar",
+    "singular",
+    "identity"
+   ],
+   "a": 2,
+   "why": "16 − 16 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M26",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 66,
+   "diff": "medium",
+   "q": "If A = [4 2; −6 1], then Adj A =",
+   "o": [
+    "[−1 2; 6 −4]",
+    "[1 2; −6 4]",
+    "[1 −2; 6 4]",
+    "[4 −2; 6 1]"
+   ],
+   "a": 2,
+   "why": "Swap diagonal, change signs of the others.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M27",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 67,
+   "diff": "medium",
+   "q": "For a non-singular matrix A, A⁻¹ =",
+   "o": [
+    "Aᵗ / |A|",
+    "Adj A / |A|",
+    "|A| Adj A",
+    "−A"
+   ],
+   "a": 1,
+   "why": "Adjoint method.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M28",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 67,
+   "diff": "easy",
+   "q": "The inverse of a singular matrix:",
+   "o": [
+    "is the identity",
+    "is its adjoint",
+    "is the null matrix",
+    "does not exist"
+   ],
+   "a": 3,
+   "why": "|A| = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M29",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 69,
+   "diff": "medium",
+   "q": "If [x 8; 5 10] is singular, then x =",
+   "o": [
+    "10",
+    "8",
+    "2",
+    "4"
+   ],
+   "a": 3,
+   "why": "10x − 40 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-M30",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 47,
+   "diff": "easy",
+   "q": "The word 'matrix' was first used in 1850 by:",
+   "o": [
+    "Cullis",
+    "James Joseph Sylvester",
+    "Hamilton",
+    "Arthur Cayley"
+   ],
+   "a": 1,
+   "why": "Book introduction.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "A function f from X to Y is represented by:",
+   "o": [
+    "f: Y → X",
+    "f: X → Y",
+    "f: X/Y",
+    "f: XY"
+   ],
+   "a": 1,
+   "why": "X is the domain, Y the co-domain.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 84,
+   "diff": "easy",
+   "q": "(fog)(x) =",
+   "o": [
+    "f(g(x))",
+    "f(x) ÷ g(x)",
+    "(f + g)(x)",
+    "(f − g)(x)"
+   ],
+   "a": 0,
+   "why": "Composition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 83,
+   "diff": "easy",
+   "q": "If f(x) = 2x + 3, g(x) = x + 1, then f(x) + g(x) =",
+   "o": [
+    "4",
+    "2x² + 3",
+    "3x",
+    "3x + 4"
+   ],
+   "a": 3,
+   "why": "Add like terms.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 83,
+   "diff": "easy",
+   "q": "If f(x) = 5x + 2, h(x) = 2x − 2, then f(x) − h(x) =",
+   "o": [
+    "5x² − 4",
+    "3x",
+    "−3x − 4",
+    "3x + 4"
+   ],
+   "a": 3,
+   "why": "5x + 2 − 2x + 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =",
+   "o": [
+    "6x + 2x",
+    "x + 1",
+    "5x² + 1",
+    "6x² + 2x"
+   ],
+   "a": 3,
+   "why": "2x(3x + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 84,
+   "diff": "medium",
+   "q": "If f(x) = x² − 4, g(x) = x + 2, x ≠ −2, then f(x)/g(x) =",
+   "o": [
+    "x + 2",
+    "1/(x − 2)",
+    "x − 2",
+    "1/(x + 2)"
+   ],
+   "a": 2,
+   "why": "(x + 2)(x − 2)/(x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "What is the shape of the graph of an absolute value function?",
+   "o": [
+    "L-shaped",
+    "M-shaped",
+    "V-shaped",
+    "U-shaped"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M08",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 86,
+   "diff": "easy",
+   "q": "If a graph represents a function, then every vertical line must intersect it at:",
+   "o": [
+    "1 point",
+    "2 points",
+    "3 points",
+    "4 points"
+   ],
+   "a": 0,
+   "why": "Vertical line test (at most one point).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M09",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "If f(x) = x³, then f(−2) =",
+   "o": [
+    "−8",
+    "4",
+    "−6",
+    "8"
+   ],
+   "a": 0,
+   "why": "(−2)³.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M10",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "If f(x) = x² + 3x + 1, then f(0) =",
+   "o": [
+    "0",
+    "4",
+    "1",
+    "3"
+   ],
+   "a": 2,
+   "why": "Book example.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "The range of a function is always a subset of its:",
+   "o": [
+    "graph",
+    "inverse",
+    "domain",
+    "co-domain"
+   ],
+   "a": 3,
+   "why": "Book remember box.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M12",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 82,
+   "diff": "medium",
+   "q": "The range of f(x) = (x + 1)² is:",
+   "o": [
+    "all real numbers",
+    "{0}",
+    "all non-negative real numbers",
+    "all positive integers"
+   ],
+   "a": 2,
+   "why": "A square is never negative.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M13",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 85,
+   "diff": "medium",
+   "q": "If f(x) = 2x + 3 and g(x) = x², then (fog)(x) =",
+   "o": [
+    "2x² + 3",
+    "(2x + 3)²",
+    "x⁴",
+    "4x + 9"
+   ],
+   "a": 0,
+   "why": "f(g(x)) = f(x²).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M14",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 85,
+   "diff": "medium",
+   "q": "If f(x) = 2x + 3, then (fof)(x) =",
+   "o": [
+    "2x + 6",
+    "4x + 6",
+    "4x² + 9",
+    "4x + 9"
+   ],
+   "a": 3,
+   "why": "2(2x + 3) + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M15",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 85,
+   "diff": "easy",
+   "q": "The domain of f is the same as the ______ of f⁻¹.",
+   "o": [
+    "graph",
+    "domain",
+    "co-domain",
+    "range"
+   ],
+   "a": 3,
+   "why": "Domain of f = range of f⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M16",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 86,
+   "diff": "medium",
+   "q": "A function has an inverse if and only if it is:",
+   "o": [
+    "a constant function",
+    "onto only",
+    "one-to-one and onto (bijective)",
+    "one-to-one only"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M17",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 87,
+   "diff": "medium",
+   "q": "If f(x) = 2x + 3, then f⁻¹(x) =",
+   "o": [
+    "(x + 3)/2",
+    "(x − 3)/2",
+    "1/(2x + 3)",
+    "2x − 3"
+   ],
+   "a": 1,
+   "why": "Book example 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M18",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 87,
+   "diff": "medium",
+   "q": "If f(x) = x³, then f⁻¹(x) =",
+   "o": [
+    "3x",
+    "x^(1/3)",
+    "x/3",
+    "x⁻³"
+   ],
+   "a": 1,
+   "why": "Cube root.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M19",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 87,
+   "diff": "medium",
+   "q": "The graph of f(x) = x² fails the horizontal line test, so f is not:",
+   "o": [
+    "a parabola",
+    "one-to-one",
+    "a function",
+    "continuous"
+   ],
+   "a": 1,
+   "why": "Book example.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M20",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "The vertex of the graph of f(x) = |x| is at:",
+   "o": [
+    "(0, 0)",
+    "(0, 1)",
+    "(1, 1)",
+    "(1, 0)"
+   ],
+   "a": 0,
+   "why": "V-shape at origin.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M21",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 89,
+   "diff": "medium",
+   "q": "The vertex of g(x) = a|x − h| + k is:",
+   "o": [
+    "(−h, k)",
+    "(a, k)",
+    "(k, h)",
+    "(h, k)"
+   ],
+   "a": 3,
+   "why": "Vertex form.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M22",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 90,
+   "diff": "medium",
+   "q": "The vertex of f(x) = 2|x + 1| − 3 is:",
+   "o": [
+    "(2, −3)",
+    "(−1, 3)",
+    "(−1, −3)",
+    "(1, −3)"
+   ],
+   "a": 2,
+   "why": "h = −1, k = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M23",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 90,
+   "diff": "medium",
+   "q": "The solution set of 2|x − 3| = 16 is:",
+   "o": [
+    "{11, 5}",
+    "{11, −5}",
+    "{5, −11}",
+    "{8, −8}"
+   ],
+   "a": 1,
+   "why": "x − 3 = ±8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M24",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 91,
+   "diff": "medium",
+   "q": "−a ≤ x ≤ a is equivalent to the interval:",
+   "o": [
+    "[−a, a]",
+    "(−∞, −a] ∪ [a, ∞)",
+    "(−a, a)",
+    "(−∞, a)"
+   ],
+   "a": 0,
+   "why": "Closed interval.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M25",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 91,
+   "diff": "medium",
+   "q": "The solution of |x − 1| ≥ 5 is:",
+   "o": [
+    "(−4, 6)",
+    "(−∞, −4] ∪ [6, ∞)",
+    "[−4, 6]",
+    "(−∞, −4) ∪ (6, ∞)"
+   ],
+   "a": 1,
+   "why": "x ≤ −4 or x ≥ 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-M26",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "The word 'function' was first used in 1673 by:",
+   "o": [
+    "Descartes",
+    "Newton",
+    "Euler",
+    "Leibniz"
+   ],
+   "a": 3,
+   "why": "Book history box.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 97,
+   "diff": "easy",
+   "q": "The expression (2x − 1)/(x² + 4) is:",
+   "o": [
+    "an equation",
+    "a numerical fraction",
+    "an algebraic fraction",
+    "a polynomial"
+   ],
+   "a": 2,
+   "why": "Algebraic expressions in numerator and denominator.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "easy",
+   "q": "Lowest form of 18a²bc²/(12ac) is:",
+   "o": [
+    "18b/12",
+    "3/2",
+    "3abc/2",
+    "9abc/6"
+   ],
+   "a": 2,
+   "why": "Cancel 6ac.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "easy",
+   "q": "Lowest form of 15xyz/10 is:",
+   "o": [
+    "3xyz/2",
+    "xyz/2",
+    "3/2",
+    "xyz"
+   ],
+   "a": 0,
+   "why": "Cancel 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 99,
+   "diff": "easy",
+   "q": "Simplified form of (3x + 1)/5 + (2x + 3)/5 is:",
+   "o": [
+    "5x + 4",
+    "(5x + 4)/5",
+    "(5x + 4)/10",
+    "(5x + 4)/25"
+   ],
+   "a": 1,
+   "why": "Same denominator.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "medium",
+   "q": "Simplified form of ((x² − y²)/(x + y))(x − y) is:",
+   "o": [
+    "(x + y)²",
+    "(x − y)²",
+    "x − y",
+    "x² + y²"
+   ],
+   "a": 1,
+   "why": "(x − y)(x − y).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 102,
+   "diff": "medium",
+   "q": "(x³ − y³) ÷ (x − y) in simplified form is:",
+   "o": [
+    "x² + y²",
+    "x² + xy + y²",
+    "x² − xy + y²",
+    "x² − y²"
+   ],
+   "a": 1,
+   "why": "x³ − y³ = (x − y)(x² + xy + y²).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 104,
+   "diff": "medium",
+   "q": "Roots of y² − 24y + 128 = 0 are:",
+   "o": [
+    "8, −16",
+    "−8, −16",
+    "8, 16",
+    "−8, 16"
+   ],
+   "a": 2,
+   "why": "(y − 8)(y − 16).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 105,
+   "diff": "medium",
+   "q": "Linear factors of 3x² + 10x + 3 are:",
+   "o": [
+    "(x − 3), (3x − 1)",
+    "(x + 3), (3x − 1)",
+    "(x − 3), (3x + 1)",
+    "(x + 3), (3x + 1)"
+   ],
+   "a": 3,
+   "why": "3x² + 9x + x + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M09",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 97,
+   "diff": "easy",
+   "q": "In an algebraic fraction the denominator is never:",
+   "o": [
+    "zero",
+    "negative",
+    "one",
+    "a binomial"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "easy",
+   "q": "A rational expression P(x)/Q(x) requires:",
+   "o": [
+    "Q(x) ≠ 0",
+    "Q(x) = 1",
+    "P(x) ≠ 0",
+    "P(x) = Q(x)"
+   ],
+   "a": 0,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M11",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "medium",
+   "q": "Lowest form of (6x² − 8xy)/(9xy − 12y²) is:",
+   "o": [
+    "2/3",
+    "2x/3y",
+    "x/y",
+    "3x/2y"
+   ],
+   "a": 1,
+   "why": "2x(3x − 4y)/3y(3x − 4y).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M12",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "medium",
+   "q": "Lowest form of (x² − 5x)/(x² − 4x − 5) is:",
+   "o": [
+    "x/(x − 1)",
+    "(x − 5)/(x + 1)",
+    "1/(x + 1)",
+    "x/(x + 1)"
+   ],
+   "a": 3,
+   "why": "x(x − 5)/((x − 5)(x + 1)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M13",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "medium",
+   "q": "Lowest form of (3x² + 6x)/(x² + 4x + 4) is:",
+   "o": [
+    "x/(x + 2)",
+    "3/(x + 2)",
+    "3x/(x − 2)",
+    "3x/(x + 2)"
+   ],
+   "a": 3,
+   "why": "3x(x + 2)/(x + 2)².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M14",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 110,
+   "diff": "medium",
+   "q": "Lowest form of (x² − 7x + 12)/(x² − 6x + 9) is:",
+   "o": [
+    "(x − 3)/(x − 4)",
+    "x − 4",
+    "(x + 4)/(x − 3)",
+    "(x − 4)/(x − 3)"
+   ],
+   "a": 3,
+   "why": "(x − 3)(x − 4)/(x − 3)².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M15",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "easy",
+   "q": "3/(x − y) + 1/(y − x) =",
+   "o": [
+    "2/(x − y)",
+    "4/(x − y)",
+    "2/(y − x)",
+    "4/(y − x)"
+   ],
+   "a": 0,
+   "why": "1/(y − x) = −1/(x − y).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M16",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 99,
+   "diff": "easy",
+   "q": "The first step in adding rational expressions with unlike denominators is to find the:",
+   "o": [
+    "LCM of denominators",
+    "product of numerators",
+    "reciprocal",
+    "HCF of numerators"
+   ],
+   "a": 0,
+   "why": "Book steps.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M17",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "easy",
+   "q": "To divide by a rational expression, we:",
+   "o": [
+    "multiply by its reciprocal",
+    "square it",
+    "subtract it",
+    "add its reciprocal"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M18",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "medium",
+   "q": "(3a² − 6ab)/(6ab) × 10b²/(4ab − 8b²) =",
+   "o": [
+    "4/5",
+    "5/4",
+    "1",
+    "5b/4"
+   ],
+   "a": 1,
+   "why": "Book example 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M19",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 103,
+   "diff": "medium",
+   "q": "To solve 2x⁴ − 11x² + 12 = 0 we put:",
+   "o": [
+    "x⁴ = y",
+    "2x = y",
+    "x = y",
+    "x² = y"
+   ],
+   "a": 3,
+   "why": "Reducible to quadratic.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M20",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 103,
+   "diff": "medium",
+   "q": "The solution set of x⁴ − 5x² + 4 = 0 is:",
+   "o": [
+    "{1, 2}",
+    "{1, 4}",
+    "{±1, ±4}",
+    "{±1, ±2}"
+   ],
+   "a": 3,
+   "why": "(x² − 1)(x² − 4) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M21",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 103,
+   "diff": "medium",
+   "q": "An equation of the form ax²ⁿ + bxⁿ + c = 0 with n = 2 has degree:",
+   "o": [
+    "2",
+    "4",
+    "6",
+    "3"
+   ],
+   "a": 1,
+   "why": "ax⁴ + bx² + c = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-M22",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 103,
+   "diff": "medium",
+   "q": "The solution set of x⁴ − 16 = 0 in real numbers is:",
+   "o": [
+    "{±2, ±4}",
+    "{±2}",
+    "{2}",
+    "{±4}"
+   ],
+   "a": 1,
+   "why": "x² = 4 (x² = −4 has no real root).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 112,
+   "diff": "easy",
+   "q": "The x-axis and y-axis divide a coordinate plane into ______ parts.",
+   "o": [
+    "four",
+    "one",
+    "two",
+    "three"
+   ],
+   "a": 0,
+   "why": "Four quadrants.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 112,
+   "diff": "easy",
+   "q": "P(4, −4) lies in the ______ quadrant.",
+   "o": [
+    "first",
+    "fourth",
+    "third",
+    "second"
+   ],
+   "a": 1,
+   "why": "x > 0, y < 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "easy",
+   "q": "A vector having magnitude 1 is called:",
+   "o": [
+    "unit vector",
+    "equal vector",
+    "zero vector",
+    "parallel vector"
+   ],
+   "a": 0,
+   "why": "Book definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 114,
+   "diff": "easy",
+   "q": "What is the value of |3i + 4j|?",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "a": 2,
+   "why": "√(9 + 16).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "easy",
+   "q": "If a = λb, then a and b are:",
+   "o": [
+    "parallel",
+    "non-parallel",
+    "perpendicular",
+    "equal"
+   ],
+   "a": 0,
+   "why": "Scalar multiples are parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 118,
+   "diff": "medium",
+   "q": "If OA = a and OB = b, then AB is:",
+   "o": [
+    "b − a",
+    "b + a",
+    "a − b",
+    "a + b"
+   ],
+   "a": 0,
+   "why": "AB = OB − OA.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "easy",
+   "q": "The sum of two vectors is:",
+   "o": [
+    "a scalar",
+    "a vector",
+    "a length",
+    "a triangle"
+   ],
+   "a": 1,
+   "why": "Resultant vector.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 114,
+   "diff": "easy",
+   "q": "The position vector of point P(3, −2) with respect to O is:",
+   "o": [
+    "3i + 2j",
+    "−3i + 2j",
+    "3i − 2j",
+    "2i − 3j"
+   ],
+   "a": 2,
+   "why": "xi + yj.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 114,
+   "diff": "medium",
+   "q": "The vector from point P(3, 4) to the origin is:",
+   "o": [
+    "3i + 4j",
+    "−3i + 4j",
+    "−3i − 4j",
+    "3i − 4j"
+   ],
+   "a": 2,
+   "why": "O − P.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M10",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 112,
+   "diff": "easy",
+   "q": "A quantity having magnitude but no direction is called a:",
+   "o": [
+    "vector",
+    "position vector",
+    "unit vector",
+    "scalar"
+   ],
+   "a": 3,
+   "why": "e.g. mass, time.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M11",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "Which of these is a vector quantity?",
+   "o": [
+    "mass",
+    "time",
+    "velocity",
+    "volume"
+   ],
+   "a": 2,
+   "why": "Has direction.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M12",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "In the vector AB, the point A is called the:",
+   "o": [
+    "midpoint",
+    "origin of axes",
+    "terminal point",
+    "initial point"
+   ],
+   "a": 3,
+   "why": "Tail.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M13",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "A vector whose initial and terminal points coincide is a:",
+   "o": [
+    "zero (null) vector",
+    "position vector",
+    "unit vector",
+    "negative vector"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M14",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "A vector with the same magnitude as a but opposite direction is:",
+   "o": [
+    "a/2",
+    "−a",
+    "0",
+    "2a"
+   ],
+   "a": 1,
+   "why": "Negative of a vector.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M15",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 114,
+   "diff": "medium",
+   "q": "If P(2, 4) and Q(−5, 3), then PQ =",
+   "o": [
+    "−7i − j",
+    "−3i + 7j",
+    "7i + j",
+    "3i − j"
+   ],
+   "a": 0,
+   "why": "(−5 − 2)i + (3 − 4)j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M16",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 114,
+   "diff": "medium",
+   "q": "The magnitude of PQ for P(2, 4) and Q(−5, 3) is:",
+   "o": [
+    "5√2",
+    "7",
+    "√48",
+    "50"
+   ],
+   "a": 0,
+   "why": "√50.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M17",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "medium",
+   "q": "If λ < 0, then a and λa are in ______ directions.",
+   "o": [
+    "the same",
+    "perpendicular",
+    "any",
+    "opposite"
+   ],
+   "a": 3,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M18",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "medium",
+   "q": "If a = 9i − kj and b = 3i − 12j and a = 3b, then k =",
+   "o": [
+    "12",
+    "4",
+    "36",
+    "24"
+   ],
+   "a": 2,
+   "why": "Book example 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M19",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "medium",
+   "q": "The unit vector in the direction of a = 6i + 8j is:",
+   "o": [
+    "(3/5)i + (4/5)j",
+    "(1/10)i",
+    "6i + 8j",
+    "(4/5)i + (3/5)j"
+   ],
+   "a": 0,
+   "why": "|a| = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M20",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "medium",
+   "q": "If â is a unit vector, then |â| =",
+   "o": [
+    "1",
+    "−1",
+    "|a|",
+    "0"
+   ],
+   "a": 0,
+   "why": "Unit magnitude.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M21",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "medium",
+   "q": "If a = 2i + 3j and b = 4i − 6j, then a + b =",
+   "o": [
+    "6i − 3j",
+    "8i − 18j",
+    "2i − 9j",
+    "6i + 3j"
+   ],
+   "a": 0,
+   "why": "Add components.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M22",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 118,
+   "diff": "medium",
+   "q": "If a = 6i + 13j and b = −4i + 7j, then a − b =",
+   "o": [
+    "2i + 6j",
+    "10i + 6j",
+    "10i + 20j",
+    "2i + 20j"
+   ],
+   "a": 1,
+   "why": "Book example 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M23",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "easy",
+   "q": "If u and v are represented by AB and BC of a triangle, then u + v is represented by:",
+   "o": [
+    "AC",
+    "CA",
+    "BA",
+    "CB"
+   ],
+   "a": 0,
+   "why": "Triangle law.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M24",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 118,
+   "diff": "medium",
+   "q": "If a = 2i − 3j and b = 3i + 4j, then 3a + 4b =",
+   "o": [
+    "18i + 7j",
+    "6i − 9j",
+    "18i − 25j",
+    "12i + 16j"
+   ],
+   "a": 0,
+   "why": "Book example 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-M25",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 115,
+   "diff": "medium",
+   "q": "Which pair of vectors is parallel?",
+   "o": [
+    "i + j, i − j",
+    "5i − 4j, 6i − 3j",
+    "3i − 7j, 6i − 14j",
+    "2i, 3j"
+   ],
+   "a": 2,
+   "why": "b = 2a.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "What is the value of cot 60°?",
+   "o": [
+    "1/√3",
+    "√3",
+    "0",
+    "1"
+   ],
+   "a": 0,
+   "why": "cot 60° = 1/tan 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "All trigonometric ratios are positive in:",
+   "o": [
+    "IV-quadrant",
+    "I-quadrant",
+    "II-quadrant",
+    "III-quadrant"
+   ],
+   "a": 1,
+   "why": "x > 0, y > 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "medium",
+   "q": "cosec θ is positive in:",
+   "o": [
+    "II & IV quadrants",
+    "I & II quadrants",
+    "I & III quadrants",
+    "I & IV quadrants"
+   ],
+   "a": 1,
+   "why": "Same sign as sin θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "q": "sin(90° + θ) =",
+   "o": [
+    "sin θ",
+    "−cos θ",
+    "cos θ",
+    "−sin θ"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "tan(180° − θ) =",
+   "o": [
+    "−tan θ",
+    "cot θ",
+    "−cot θ",
+    "tan θ"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "easy",
+   "q": "The law of sines is:",
+   "o": [
+    "a/sin α = a/sin β = a/sin γ",
+    "a/sin α = c/sin β = b/sin γ",
+    "b/sin α = a/sin β = c/sin γ",
+    "a/sin α = b/sin β = c/sin γ"
+   ],
+   "a": 3,
+   "why": "Each side over the sine of its opposite angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "q": "The law of cosines is:",
+   "o": [
+    "cos β = (c² + b² − a²)/2cb",
+    "cos γ = (ca² + b² − c²)/2ab",
+    "cos γ = (a² + b² − c²)/2ab",
+    "cos α = (b² + a² − c²)/2ab"
+   ],
+   "a": 2,
+   "why": "Book formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "easy",
+   "q": "Area of ΔABC =",
+   "o": [
+    "½ab sin α",
+    "½ sin γ",
+    "½bc sin β",
+    "½ac sin β"
+   ],
+   "a": 3,
+   "why": "Two sides and the included angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M09",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "In a right triangle, sin θ =",
+   "o": [
+    "opp/adj",
+    "hyp/opp",
+    "opp/hyp",
+    "adj/hyp"
+   ],
+   "a": 2,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "cosec θ is the reciprocal of:",
+   "o": [
+    "sec θ",
+    "cos θ",
+    "sin θ",
+    "tan θ"
+   ],
+   "a": 2,
+   "why": "cosec θ = 1/sin θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M11",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "cos 180° =",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "undefined"
+   ],
+   "a": 0,
+   "why": "Table.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M12",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "tan 90° is:",
+   "o": [
+    "1",
+    "undefined",
+    "√3",
+    "0"
+   ],
+   "a": 1,
+   "why": "Table.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M13",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "sin 30° =",
+   "o": [
+    "1/√2",
+    "√3/2",
+    "1",
+    "1/2"
+   ],
+   "a": 3,
+   "why": "Table.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M14",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "medium",
+   "q": "In the second quadrant, the positive functions are:",
+   "o": [
+    "sin and cosec",
+    "all",
+    "tan and cot",
+    "cos and sec"
+   ],
+   "a": 0,
+   "why": "ASTC rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M15",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "medium",
+   "q": "In the fourth quadrant, the positive functions are:",
+   "o": [
+    "tan and cot",
+    "cos and sec",
+    "sin and cosec",
+    "none"
+   ],
+   "a": 1,
+   "why": "ASTC rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M16",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "The sign of cot 250° is:",
+   "o": [
+    "zero",
+    "positive",
+    "undefined",
+    "negative"
+   ],
+   "a": 1,
+   "why": "Third quadrant: tan and cot positive.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M17",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "sin 120° =",
+   "o": [
+    "−√3/2",
+    "−1/2",
+    "1/2",
+    "√3/2"
+   ],
+   "a": 3,
+   "why": "sin(180° − 60°) = sin 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M18",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "cot 150° =",
+   "o": [
+    "−1/√3",
+    "1/√3",
+    "−√3",
+    "√3"
+   ],
+   "a": 2,
+   "why": "−cot 30°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M19",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "cos 135° =",
+   "o": [
+    "−1/√2",
+    "1/√2",
+    "√3/2",
+    "−1/2"
+   ],
+   "a": 0,
+   "why": "−cos 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M20",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "q": "cos(90° + θ) =",
+   "o": [
+    "−sin θ",
+    "sin θ",
+    "−cos θ",
+    "cos θ"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M21",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 129,
+   "diff": "medium",
+   "q": "cos(−θ) =",
+   "o": [
+    "sin θ",
+    "−cos θ",
+    "cos θ",
+    "−sin θ"
+   ],
+   "a": 2,
+   "why": "Cosine is even.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M22",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "easy",
+   "q": "A triangle that does not contain a right angle is called a/an:",
+   "o": [
+    "equilateral triangle",
+    "oblique triangle",
+    "isosceles triangle",
+    "right triangle"
+   ],
+   "a": 1,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M23",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "medium",
+   "q": "The law of sines is used when we know:",
+   "o": [
+    "three sides",
+    "only angles",
+    "two angles and one side",
+    "two sides and included angle"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M24",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "medium",
+   "q": "In Hero's formula Area = √(s(s − a)(s − b)(s − c)), s =",
+   "o": [
+    "a + b + c",
+    "(a + b + c)/3",
+    "(a + b + c)/2",
+    "abc"
+   ],
+   "a": 2,
+   "why": "Semi-perimeter.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-M25",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "medium",
+   "q": "The area of a triangle with sides 3 cm, 4 cm and 5 cm is:",
+   "o": [
+    "12 cm²",
+    "7.5 cm²",
+    "10 cm²",
+    "6 cm²"
+   ],
+   "a": 3,
+   "why": "Book example 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M01",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 144,
+   "diff": "easy",
+   "q": "The distance of a point on the circumference to the centre of the circle is called:",
+   "o": [
+    "arc",
+    "tangent",
+    "radius",
+    "chord"
+   ],
+   "a": 2,
+   "why": "Radial segment's measure.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M02",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 144,
+   "diff": "easy",
+   "q": "Radii of the same circle are:",
+   "o": [
+    "all unequal",
+    "all equal",
+    "half of each chord",
+    "double of the diameter"
+   ],
+   "a": 1,
+   "why": "Definition of circle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M03",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 144,
+   "diff": "easy",
+   "q": "The boundary of the circle is called:",
+   "o": [
+    "circumference",
+    "chord",
+    "segment",
+    "diameter"
+   ],
+   "a": 0,
+   "why": "C = 2πr.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M04",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 145,
+   "diff": "easy",
+   "q": "Any part of a circumference is called:",
+   "o": [
+    "diameter",
+    "radius",
+    "arc",
+    "chord"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M05",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 144,
+   "diff": "easy",
+   "q": "A chord passing through the centre of the circle is called:",
+   "o": [
+    "circumference",
+    "secant",
+    "radius",
+    "diameter"
+   ],
+   "a": 3,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M06",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 147,
+   "diff": "easy",
+   "q": "______ circle(s) can pass through three non-collinear points.",
+   "o": [
+    "many",
+    "three",
+    "two",
+    "one"
+   ],
+   "a": 3,
+   "why": "Theorem 8.1.1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M07",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 148,
+   "diff": "medium",
+   "q": "The perpendicular bisector of a chord always passes through the ______ of the circle.",
+   "o": [
+    "arc",
+    "centre",
+    "circumference",
+    "radius"
+   ],
+   "a": 1,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M08",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 146,
+   "diff": "easy",
+   "q": "The sum of the measures of the central angles of a circle is:",
+   "o": [
+    "270°",
+    "180°",
+    "90°",
+    "360°"
+   ],
+   "a": 3,
+   "why": "Key concept.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M09",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 144,
+   "diff": "easy",
+   "q": "A line segment joining any two distinct points of a circle is a:",
+   "o": [
+    "radius",
+    "tangent",
+    "chord",
+    "secant"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M10",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 146,
+   "diff": "easy",
+   "q": "A straight line cutting the circumference at two distinct points is called a:",
+   "o": [
+    "chord",
+    "tangent",
+    "radius",
+    "secant"
+   ],
+   "a": 3,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M11",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 145,
+   "diff": "easy",
+   "q": "The region enclosed between two radii and an arc is called a:",
+   "o": [
+    "semi-circle",
+    "chord",
+    "sector",
+    "segment"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M12",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 145,
+   "diff": "easy",
+   "q": "The region enclosed between a chord and the arc it cuts off is called a:",
+   "o": [
+    "segment",
+    "sector",
+    "secant",
+    "circumference"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M13",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 146,
+   "diff": "medium",
+   "q": "A minor arc has a central angle:",
+   "o": [
+    "less than 180°",
+    "greater than 180°",
+    "equal to 360°",
+    "equal to 180°"
+   ],
+   "a": 0,
+   "why": "Key concept.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M14",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 147,
+   "diff": "easy",
+   "q": "Circles having the same centre are called:",
+   "o": [
+    "congruent circles",
+    "equal circles",
+    "point circles",
+    "concentric circles"
+   ],
+   "a": 3,
+   "why": "Do you know?",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M15",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 147,
+   "diff": "easy",
+   "q": "A circle whose radius is zero is called a:",
+   "o": [
+    "point circle",
+    "semi-circle",
+    "null set",
+    "unit circle"
+   ],
+   "a": 0,
+   "why": "Do you know?",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M16",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 147,
+   "diff": "medium",
+   "q": "Two circles cannot intersect in more than:",
+   "o": [
+    "one point",
+    "two points",
+    "three points",
+    "four points"
+   ],
+   "a": 1,
+   "why": "Book note.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M17",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 148,
+   "diff": "medium",
+   "q": "A perpendicular from the centre of a circle on a chord:",
+   "o": [
+    "is a tangent",
+    "bisects the chord",
+    "is equal to the chord",
+    "is a diameter"
+   ],
+   "a": 1,
+   "why": "Theorem 8.1.3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M18",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 148,
+   "diff": "medium",
+   "q": "A chord of 8 cm is bisected by a line from the centre of a circle of radius 5 cm. The distance from the centre is:",
+   "o": [
+    "5 cm",
+    "6 cm",
+    "4 cm",
+    "3 cm"
+   ],
+   "a": 3,
+   "why": "√(25 − 16).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M19",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "medium",
+   "q": "Congruent chords of a circle are ______ from the centre.",
+   "o": [
+    "unequal distance",
+    "equidistant",
+    "perpendicular",
+    "at zero distance"
+   ],
+   "a": 1,
+   "why": "Theorem 8.1.4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M20",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "medium",
+   "q": "Two chords of a circle which are equidistant from the centre are:",
+   "o": [
+    "diameters",
+    "perpendicular",
+    "parallel",
+    "congruent"
+   ],
+   "a": 3,
+   "why": "Theorem 8.1.5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-M21",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "medium",
+   "q": "A chord of 24 m in a circle of radius 13 m is at a distance of ______ from the centre.",
+   "o": [
+    "12 m",
+    "11 m",
+    "13 m",
+    "5 m"
+   ],
+   "a": 3,
+   "why": "√(169 − 144).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 156,
+   "diff": "easy",
+   "q": "A tangent is a line that touches the circumference of the circle at:",
+   "o": [
+    "one point",
+    "many points",
+    "three points",
+    "two points"
+   ],
+   "a": 0,
+   "why": "Point of contact.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 157,
+   "diff": "easy",
+   "q": "______ tangents can be drawn to a circle from a point outside the circle.",
+   "o": [
+    "many",
+    "one",
+    "three",
+    "two"
+   ],
+   "a": 3,
+   "why": "Two equal tangents.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 156,
+   "diff": "medium",
+   "q": "______ tangents can be drawn to a circle from its centre.",
+   "o": [
+    "zero",
+    "two",
+    "three",
+    "one"
+   ],
+   "a": 0,
+   "why": "The centre is inside the circle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 156,
+   "diff": "easy",
+   "q": "In a circle, radius and tangent (at the point of contact) are:",
+   "o": [
+    "perpendicular",
+    "equal",
+    "zero",
+    "parallel"
+   ],
+   "a": 0,
+   "why": "Theorem 9.1.1(b).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 161,
+   "diff": "medium",
+   "q": "An angle in a segment greater than a semicircle is ______ angle.",
+   "o": [
+    "an acute",
+    "a right",
+    "an obtuse",
+    "a straight"
+   ],
+   "a": 0,
+   "why": "Less than 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 159,
+   "diff": "easy",
+   "q": "The angle subtended by an arc at the centre of the circle is called:",
+   "o": [
+    "right angle",
+    "complete angle",
+    "acute angle",
+    "central angle"
+   ],
+   "a": 3,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 161,
+   "diff": "easy",
+   "q": "What is the measure of an angle inscribed in a semi-circle?",
+   "o": [
+    "60°",
+    "120°",
+    "45°",
+    "90°"
+   ],
+   "a": 3,
+   "why": "Theorem 9.1.6(a).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M08",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 161,
+   "diff": "easy",
+   "q": "Any two angles in the same segment of a circle are:",
+   "o": [
+    "zero",
+    "supplementary",
+    "equal",
+    "complementary"
+   ],
+   "a": 2,
+   "why": "Theorem 9.1.5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M09",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 163,
+   "diff": "easy",
+   "q": "Area of a sector of a circle =",
+   "o": [
+    "(3/2)rθ",
+    "½r²θ",
+    "½rθ",
+    "(3/2)r²θ"
+   ],
+   "a": 1,
+   "why": "θ in radians.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 163,
+   "diff": "easy",
+   "q": "If r = 6 cm and θ = 2 radians, then the arc length is:",
+   "o": [
+    "3 cm",
+    "12 cm",
+    "8 cm",
+    "6 cm"
+   ],
+   "a": 1,
+   "why": "ℓ = rθ.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M11",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 156,
+   "diff": "easy",
+   "q": "The point where a tangent touches a circle is called the point of:",
+   "o": [
+    "contact (tangency)",
+    "intersection",
+    "inflection",
+    "bisection"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M12",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 158,
+   "diff": "medium",
+   "q": "If two circles touch externally, the distance between their centres is equal to the:",
+   "o": [
+    "diameter of the bigger circle",
+    "product of radii",
+    "sum of radii",
+    "difference of radii"
+   ],
+   "a": 2,
+   "why": "Theorem 9.1.3(a).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M13",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 158,
+   "diff": "medium",
+   "q": "If two circles of radii 4 cm and 6 cm touch externally, the distance between their centres is:",
+   "o": [
+    "24 cm",
+    "2 cm",
+    "10 cm",
+    "5 cm"
+   ],
+   "a": 2,
+   "why": "4 + 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M14",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 159,
+   "diff": "medium",
+   "q": "Two circles of radii 12 cm and 7.5 cm touch internally. The distance between their centres is:",
+   "o": [
+    "19.5 cm",
+    "9 cm",
+    "6 cm",
+    "4.5 cm"
+   ],
+   "a": 3,
+   "why": "12 − 7.5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M15",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 159,
+   "diff": "medium",
+   "q": "An arc subtends 60° at the centre. The angle it subtends at a point on the remaining circumference is:",
+   "o": [
+    "120°",
+    "30°",
+    "60°",
+    "15°"
+   ],
+   "a": 1,
+   "why": "Half of the central angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M16",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "medium",
+   "q": "If m∠DOF = 130° at the centre, then the angle DEF at the circumference is:",
+   "o": [
+    "260°",
+    "50°",
+    "130°",
+    "65°"
+   ],
+   "a": 3,
+   "why": "Half.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M17",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 162,
+   "diff": "medium",
+   "q": "The opposite angles of a cyclic quadrilateral are:",
+   "o": [
+    "right angles",
+    "equal",
+    "complementary",
+    "supplementary"
+   ],
+   "a": 3,
+   "why": "Theorem 9.1.7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M18",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 162,
+   "diff": "medium",
+   "q": "In a cyclic quadrilateral, one angle is 105°. The opposite angle is:",
+   "o": [
+    "95°",
+    "85°",
+    "75°",
+    "105°"
+   ],
+   "a": 2,
+   "why": "180° − 105°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M19",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 163,
+   "diff": "medium",
+   "q": "60° in radians is approximately:",
+   "o": [
+    "1.047 rad",
+    "0.524 rad",
+    "1.571 rad",
+    "3.142 rad"
+   ],
+   "a": 0,
+   "why": "60π/180.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M20",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 164,
+   "diff": "medium",
+   "q": "If ℓ is the arc length and r the radius, the area of the sector is:",
+   "o": [
+    "ℓ/r",
+    "½ℓr",
+    "2ℓr",
+    "ℓr"
+   ],
+   "a": 1,
+   "why": "A = ½r(rθ) = ½rℓ.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-M21",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "medium",
+   "q": "A ferris wheel of radius 12 m; a passenger travels 18 m along the rim. The angle swept is:",
+   "o": [
+    "216 rad",
+    "0.67 rad",
+    "6 rad",
+    "1.5 rad"
+   ],
+   "a": 3,
+   "why": "θ = ℓ/r.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "easy",
+   "q": "A line touching the circle at only one point B is:",
+   "o": [
+    "an arc",
+    "a secant",
+    "a chord",
+    "a tangent"
+   ],
+   "a": 3,
+   "why": "Book figure.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "easy",
+   "q": "The right bisector of a chord of a circle always passes through the:",
+   "o": [
+    "diameter",
+    "centre",
+    "non-collinear points",
+    "radius"
+   ],
+   "a": 1,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "easy",
+   "q": "A circle has only one:",
+   "o": [
+    "centre",
+    "secant",
+    "chord",
+    "diameter"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 173,
+   "diff": "easy",
+   "q": "The point where two tangents meet outside a circle forms:",
+   "o": [
+    "a diameter",
+    "an angle",
+    "a semicircle",
+    "a radius"
+   ],
+   "a": 1,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 173,
+   "diff": "easy",
+   "q": "Two equal tangents from a point to a circle can be drawn when the point is ______ the circle.",
+   "o": [
+    "on",
+    "outside",
+    "at the centre of",
+    "inside"
+   ],
+   "a": 1,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 175,
+   "diff": "easy",
+   "q": "Tangents drawn from a single external point to a circle are:",
+   "o": [
+    "equal in length",
+    "unequal in length",
+    "perpendicular to each other",
+    "inside the circle"
+   ],
+   "a": 0,
+   "why": "Theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "medium",
+   "q": "At least how many chords are needed to locate the centre of a circle?",
+   "o": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "a": 1,
+   "why": "Intersection of two right bisectors.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M08",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 171,
+   "diff": "medium",
+   "q": "To draw a tangent at the middle point of an arc, the first step is to:",
+   "o": [
+    "draw an angle",
+    "draw a radius",
+    "join the end points of the arc",
+    "draw a line perpendicular to the chord"
+   ],
+   "a": 2,
+   "why": "Book steps.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M09",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 173,
+   "diff": "easy",
+   "q": "The angle between the radius and a tangent at the point of contact is:",
+   "o": [
+    "30°",
+    "90°",
+    "120°",
+    "60°"
+   ],
+   "a": 1,
+   "why": "Radius ⊥ tangent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M10",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "easy",
+   "q": "A circle can be drawn through three points only if they are:",
+   "o": [
+    "non-collinear",
+    "on a line",
+    "collinear",
+    "equidistant from one another"
+   ],
+   "a": 0,
+   "why": "Note.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M11",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "medium",
+   "q": "To draw a circle through A, B, C, we first draw the:",
+   "o": [
+    "angle bisectors of ΔABC",
+    "right bisectors of AB and BC",
+    "altitudes",
+    "medians"
+   ],
+   "a": 1,
+   "why": "Their intersection is the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M12",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 173,
+   "diff": "medium",
+   "q": "To draw a tangent from P on the circumference, we draw a perpendicular to the:",
+   "o": [
+    "radial segment at P",
+    "secant",
+    "chord through P",
+    "diameter"
+   ],
+   "a": 0,
+   "why": "Book 10.2.2(a).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M13",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 173,
+   "diff": "medium",
+   "q": "To draw tangents from an external point P, we take the mid-point M of OP and draw a semi-circle with radius:",
+   "o": [
+    "MP",
+    "2OP",
+    "OP",
+    "the radius of the circle"
+   ],
+   "a": 0,
+   "why": "Book 10.2.2(b).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M14",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 173,
+   "diff": "medium",
+   "q": "In drawing two tangents meeting at 30°, the angle drawn at the centre between the radii OB (diameter) and OC is:",
+   "o": [
+    "30°",
+    "90°",
+    "150°",
+    "60°"
+   ],
+   "a": 0,
+   "why": "Book example: m∠AOC = 30°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-M15",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "easy",
+   "q": "Points that lie on the same line are called:",
+   "o": [
+    "concyclic",
+    "collinear",
+    "coplanar only",
+    "non-collinear"
+   ],
+   "a": 1,
+   "why": "Book note.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 177,
+   "diff": "easy",
+   "q": "______ is used to get the cumulative frequencies.",
+   "o": [
+    "Addition",
+    "division",
+    "multiplication",
+    "square root"
+   ],
+   "a": 0,
+   "why": "Running total.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 178,
+   "diff": "easy",
+   "q": "The second quartile represents the:",
+   "o": [
+    "median",
+    "variance",
+    "mean",
+    "mode"
+   ],
+   "a": 0,
+   "why": "Q₂ = median.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 178,
+   "diff": "easy",
+   "q": "The first quartile divides the data into ______ equal parts.",
+   "o": [
+    "four",
+    "ten",
+    "two",
+    "three"
+   ],
+   "a": 0,
+   "why": "Quartiles split into four parts (25% below Q₁).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 188,
+   "diff": "easy",
+   "q": "The difference between the highest and the lowest values is called:",
+   "o": [
+    "mean",
+    "variance",
+    "standard deviation",
+    "range"
+   ],
+   "a": 3,
+   "why": "Range.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 183,
+   "diff": "easy",
+   "q": "A scatter diagram represents a relationship between ______ variables.",
+   "o": [
+    "five",
+    "two",
+    "four",
+    "three"
+   ],
+   "a": 1,
+   "why": "Two numerical variables.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M06",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 188,
+   "diff": "easy",
+   "q": "______ is a measure of dispersion.",
+   "o": [
+    "median",
+    "mode",
+    "mean",
+    "variance"
+   ],
+   "a": 3,
+   "why": "Spread.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M07",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 189,
+   "diff": "easy",
+   "q": "The positive square root of variance is called:",
+   "o": [
+    "mean",
+    "median",
+    "standard deviation",
+    "range"
+   ],
+   "a": 2,
+   "why": "σ = √σ².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M08",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 188,
+   "diff": "easy",
+   "q": "______ is not a measure of dispersion.",
+   "o": [
+    "range",
+    "standard deviation",
+    "arithmetic mean",
+    "variance"
+   ],
+   "a": 2,
+   "why": "Mean is a measure of central tendency.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M09",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 189,
+   "diff": "easy",
+   "q": "The variance of the data 8, 8, 8, 8, 8, 8 is:",
+   "o": [
+    "0",
+    "8",
+    "48",
+    "16"
+   ],
+   "a": 0,
+   "why": "No spread.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M10",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 188,
+   "diff": "easy",
+   "q": "The range of the first 20 natural numbers is:",
+   "o": [
+    "30",
+    "20",
+    "10",
+    "19"
+   ],
+   "a": 3,
+   "why": "20 − 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M11",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 177,
+   "diff": "easy",
+   "q": "The running total of the frequencies is called:",
+   "o": [
+    "relative frequency",
+    "class mark",
+    "cumulative frequency",
+    "class width"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M12",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 178,
+   "diff": "medium",
+   "q": "Deciles divide an arranged data set into:",
+   "o": [
+    "4 equal parts",
+    "2 equal parts",
+    "10 equal parts",
+    "100 equal parts"
+   ],
+   "a": 2,
+   "why": "D₁ … D₉.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M13",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 178,
+   "diff": "medium",
+   "q": "Percentiles divide an arranged data set into:",
+   "o": [
+    "100 equal parts",
+    "4 equal parts",
+    "10 equal parts",
+    "50 equal parts"
+   ],
+   "a": 0,
+   "why": "P₁ … P₉₉.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M14",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 179,
+   "diff": "medium",
+   "q": "The interquartile range is:",
+   "o": [
+    "Q₃ − Q₁",
+    "Q₂ − Q₁",
+    "(Q₃ − Q₁)/2",
+    "Q₃ + Q₁"
+   ],
+   "a": 0,
+   "why": "IQR.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M15",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 181,
+   "diff": "easy",
+   "q": "A box-and-whisker plot is drawn using:",
+   "o": [
+    "minimum, Q₁, median, Q₃ and maximum",
+    "frequency and class marks",
+    "only quartiles",
+    "mean and mode"
+   ],
+   "a": 0,
+   "why": "Five-number summary.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M16",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "If one variable increases as the other increases, the correlation is:",
+   "o": [
+    "positive",
+    "perfect negative",
+    "zero",
+    "negative"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M17",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "Speed and travel time show:",
+   "o": [
+    "no relation at all",
+    "zero correlation",
+    "negative correlation",
+    "positive correlation"
+   ],
+   "a": 2,
+   "why": "Book example.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M18",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "Shoe size and test scores show:",
+   "o": [
+    "strong positive correlation",
+    "positive correlation",
+    "negative correlation",
+    "zero correlation"
+   ],
+   "a": 3,
+   "why": "Book example.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M19",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 183,
+   "diff": "easy",
+   "q": "A straight line drawn through a scatter diagram showing the overall direction of data is the:",
+   "o": [
+    "whisker",
+    "axis",
+    "line of best fit",
+    "ogive"
+   ],
+   "a": 2,
+   "why": "Trend line.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M20",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 189,
+   "diff": "medium",
+   "q": "The greater the variance, the data is:",
+   "o": [
+    "closer to the mean",
+    "more spread out",
+    "symmetric",
+    "more consistent"
+   ],
+   "a": 1,
+   "why": "Book note.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M21",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 191,
+   "diff": "medium",
+   "q": "If Σx = 63, Σx² = 623 and n = 7, the variance is:",
+   "o": [
+    "89",
+    "8",
+    "81",
+    "9"
+   ],
+   "a": 1,
+   "why": "623/7 − 9² = 89 − 81.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-M22",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 192,
+   "diff": "medium",
+   "q": "When comparing two data sets, consistency is judged by the:",
+   "o": [
+    "mean",
+    "median",
+    "mode",
+    "standard deviation"
+   ],
+   "a": 3,
+   "why": "Smaller σ = more consistent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 201,
+   "diff": "easy",
+   "q": "The probability of an impossible event is:",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "−1"
+   ],
+   "a": 0,
+   "why": "P(E) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 202,
+   "diff": "easy",
+   "q": "What is the probability of getting a head when a fair coin is tossed once?",
+   "o": [
+    "0.5",
+    "1",
+    "0",
+    "0.25"
+   ],
+   "a": 0,
+   "why": "1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 201,
+   "diff": "easy",
+   "q": "The sum of probabilities of all possible outcomes of an experiment is:",
+   "o": [
+    "0.4",
+    "0.5",
+    "1",
+    "0.25"
+   ],
+   "a": 2,
+   "why": "P(S) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 201,
+   "diff": "easy",
+   "q": "The probability of a certain event is:",
+   "o": [
+    "0.5",
+    "−1",
+    "1",
+    "0"
+   ],
+   "a": 2,
+   "why": "P(S) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 201,
+   "diff": "easy",
+   "q": "For any event E, the probability lies in:",
+   "o": [
+    "0 ≤ P(E) ≤ 1",
+    "−1 ≤ P(E) ≤ 1",
+    "1 ≤ P(E) ≤ 2",
+    "0 < P(E) < 1"
+   ],
+   "a": 0,
+   "why": "Remember box.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M06",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 201,
+   "diff": "easy",
+   "q": "If P(E) = 0.07, then the probability of 'not E' is:",
+   "o": [
+    "0.93",
+    "0.95",
+    "0.90",
+    "0.89"
+   ],
+   "a": 0,
+   "why": "1 − 0.07.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M07",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 197,
+   "diff": "easy",
+   "q": "The set of all possible outcomes of a random experiment is called the:",
+   "o": [
+    "sample space",
+    "sample point",
+    "trial",
+    "event"
+   ],
+   "a": 0,
+   "why": "Denoted S.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M08",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 197,
+   "diff": "easy",
+   "q": "Each element of a sample space is called a:",
+   "o": [
+    "trial",
+    "event",
+    "sample point",
+    "outcome set"
+   ],
+   "a": 2,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M09",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 197,
+   "diff": "easy",
+   "q": "Performing an experiment once is called a:",
+   "o": [
+    "trial",
+    "outcome",
+    "event",
+    "sample"
+   ],
+   "a": 0,
+   "why": "Remember box.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M10",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "When we toss two coins, getting three heads is a/an ______ event.",
+   "o": [
+    "equally likely",
+    "impossible",
+    "exhaustive",
+    "certain"
+   ],
+   "a": 1,
+   "why": "Book table.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 198,
+   "diff": "medium",
+   "q": "When we roll a dice, getting odd numbers and getting even numbers are ______ events.",
+   "o": [
+    "mutually exclusive",
+    "dependent",
+    "impossible",
+    "independent"
+   ],
+   "a": 0,
+   "why": "No common sample point.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M12",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 198,
+   "diff": "medium",
+   "q": "Events A and B are mutually exclusive if:",
+   "o": [
+    "A ∩ B = ∅",
+    "A = B",
+    "A ∪ B = S",
+    "P(A) = P(B)"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M13",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 199,
+   "diff": "medium",
+   "q": "Drawing cards from a deck without replacement gives ______ events.",
+   "o": [
+    "independent",
+    "certain",
+    "impossible",
+    "dependent"
+   ],
+   "a": 3,
+   "why": "Outcome of the first affects the second.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M14",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 200,
+   "diff": "easy",
+   "q": "The number of sample points when two coins are tossed is:",
+   "o": [
+    "8",
+    "2",
+    "4",
+    "6"
+   ],
+   "a": 2,
+   "why": "{HH, HT, TH, TT}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M15",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 200,
+   "diff": "easy",
+   "q": "The number of sample points when two dice are rolled is:",
+   "o": [
+    "18",
+    "36",
+    "6",
+    "12"
+   ],
+   "a": 1,
+   "why": "6 × 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M16",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 201,
+   "diff": "easy",
+   "q": "If one coin is tossed and one dice is rolled, the number of sample points is:",
+   "o": [
+    "2",
+    "12",
+    "6",
+    "3"
+   ],
+   "a": 1,
+   "why": "2 × 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M17",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 202,
+   "diff": "medium",
+   "q": "Two dice are rolled. The probability that the sum is 4 is:",
+   "o": [
+    "1/12",
+    "1/9",
+    "1/36",
+    "1/6"
+   ],
+   "a": 0,
+   "why": "3/36.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M18",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 203,
+   "diff": "medium",
+   "q": "Two coins are tossed. The probability of getting different faces is:",
+   "o": [
+    "3/4",
+    "1/2",
+    "1/4",
+    "1"
+   ],
+   "a": 1,
+   "why": "{HT, TH}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M19",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "q": "An arrow can rest on 1, 2, …, 12. The probability that it rests on a prime number is:",
+   "o": [
+    "5/12",
+    "1/2",
+    "7/12",
+    "1/3"
+   ],
+   "a": 0,
+   "why": "{2, 3, 5, 7, 11}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M20",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 205,
+   "diff": "medium",
+   "q": "For mutually exclusive events A and B, P(A ∪ B) =",
+   "o": [
+    "P(A) + P(B)",
+    "P(A) + P(B) − P(A ∩ B)",
+    "P(A) × P(B)",
+    "1 − P(A)"
+   ],
+   "a": 0,
+   "why": "Addition law.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M21",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 205,
+   "diff": "medium",
+   "q": "A dice is rolled. The probability of getting a 2 or a 5 is:",
+   "o": [
+    "2/3",
+    "1/2",
+    "1/6",
+    "1/3"
+   ],
+   "a": 3,
+   "why": "1/6 + 1/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-M22",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Flipping a coin twice and getting at least one head is a:",
+   "o": [
+    "combined event",
+    "simple event",
+    "impossible event",
+    "sample point"
+   ],
+   "a": 0,
+   "why": "Book.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "M10-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "easy",
+   "q": "Simplify: (i) i⁵ (ii) i¹⁶.",
+   "ans": "(i) i⁵ = i⁴·i = i. (ii) i¹⁶ = (i²)⁸ = (−1)⁸ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Simplify: 27i⁻²⁶.",
+   "ans": "i⁻²⁶ = 1/i²⁶ = 1/(i²)¹³ = 1/(−1)¹³ = −1, so 27i⁻²⁶ = −27.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Simplify: (i⁸/i⁵)⁵.",
+   "ans": "i⁸/i⁵ = i³ = −i; (−i)⁵ = −i⁵ = −i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Simplify: (i⁴ + i³ + i² + i)².",
+   "ans": "1 − i − 1 + i = 0, so the value is 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "easy",
+   "q": "Write in terms of i: (i) 2 + √−4 (ii) 3 − √−7.",
+   "ans": "(i) 2 + 2i. (ii) 3 − √7 i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 21,
+   "diff": "medium",
+   "q": "Simplify: (i) i³⁷ (ii) (−i)⁻⁹.",
+   "ans": "(i) i³⁶·i = i. (ii) (−i)⁻⁹ = −1/i⁹ = −1/i = i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S07",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Find the values of x and y: (2x + 5) + (y − 3)i = 1 + 2i.",
+   "ans": "2x + 5 = 1 → x = −2; y − 3 = 2 → y = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S08",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Find the values of x and y: (3x + 2) − (4 − y)i = 5 + 3i.",
+   "ans": "3x + 2 = 5 → x = 1; −(4 − y) = 3 → y = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S09",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "medium",
+   "q": "Find x and y if (3x − 1) + (2y − 3)i = 8 + 7i.",
+   "ans": "3x − 1 = 8 → x = 3; 2y − 3 = 7 → y = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S10",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "easy",
+   "q": "Simplify and write in the form a + bi: (16 − 3i) + (9 + 2i).",
+   "ans": "25 − i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "easy",
+   "q": "Simplify: (11 + 9i) − (9 − 7i).",
+   "ans": "2 + 16i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "medium",
+   "q": "Simplify: (3 + 4i)(2 − 3i).",
+   "ans": "6 − 9i + 8i − 12i² = 18 − i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S13",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "medium",
+   "q": "Simplify: (5 + 2i) ÷ (6 − 3i).",
+   "ans": "(5 + 2i)(6 + 3i)/45 = (30 + 27i − 6)/45 = (24 + 27i)/45 = 8/15 + (3/5)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S14",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 7,
+   "diff": "medium",
+   "q": "Express (3 + 4i)/(5 − 7i) in the form x + iy.",
+   "ans": "(3 + 4i)(5 + 7i)/(25 + 49) = (15 + 41i − 28)/74 = −13/74 + (41/74)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S15",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "easy",
+   "q": "Write the additive inverse of (i) 3 + 2i (ii) −2/3 + (5/4)i.",
+   "ans": "(i) −3 − 2i. (ii) 2/3 − (5/4)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S16",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "medium",
+   "q": "Find the multiplicative inverse of 4 + 5i.",
+   "ans": "1/(4 + 5i) = (4 − 5i)/(16 + 25) = 4/41 − (5/41)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S17",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "medium",
+   "q": "Find the multiplicative inverse of 7 − 3i.",
+   "ans": "(7 + 3i)/58 = 7/58 + (3/58)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S18",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 21,
+   "diff": "medium",
+   "q": "Find the additive and multiplicative inverse of z = 8 + 9i.",
+   "ans": "Additive inverse: −8 − 9i. Multiplicative inverse: (8 − 9i)/145 = 8/145 − (9/145)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S19",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "medium",
+   "q": "If z₁ = 2 + 5i and z₂ = 1 − 3i, verify that z₁ + z₂ = z₂ + z₁.",
+   "ans": "z₁ + z₂ = 3 + 2i; z₂ + z₁ = 3 + 2i; equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S20",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "medium",
+   "q": "If z₁ = 2 + 5i and z₂ = 1 − 3i, verify that z₁z₂ = z₂z₁.",
+   "ans": "z₁z₂ = 2 − 6i + 5i − 15i² = 17 − i; z₂z₁ = 17 − i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S21",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "hard",
+   "q": "Find the values of a and b if (a + bi)(1 + 3i) = −8 + 11i.",
+   "ans": "a + bi = (−8 + 11i)/(1 + 3i) = (−8 + 11i)(1 − 3i)/10 = (−8 + 24i + 11i + 33)/10 = (25 + 35i)/10; a = 5/2, b = 7/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S22",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "hard",
+   "q": "If (2x + iy)(1 − i) = 4 + 2i, find x and y.",
+   "ans": "2x + iy = (4 + 2i)/(1 − i) = (4 + 2i)(1 + i)/2 = (2 + 6i)/2 = 1 + 3i; x = 1/2, y = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S23",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "easy",
+   "q": "What is the result of multiplying a complex number by its conjugate? Give an example.",
+   "ans": "A real number: (x + iy)(x − iy) = x² + y². e.g. (1 + 2i)(1 − 2i) = 1 + 4 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S24",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "Is '0' a complex number? Explain.",
+   "ans": "Yes. 0 = 0 + 0i, with real part 0 and imaginary part 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S25",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "State the condition for two complex numbers to be equal.",
+   "ans": "z₁ = x₁ + iy₁ and z₂ = x₂ + iy₂ are equal iff x₁ = x₂ and y₁ = y₂ (equal real and equal imaginary parts).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S26",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 16,
+   "diff": "easy",
+   "q": "Find the modulus of (i) 4 + 3i (ii) −5 − 4i.",
+   "ans": "(i) √(16 + 9) = 5. (ii) √(25 + 16) = √41.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S27",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 16,
+   "diff": "medium",
+   "q": "Find the modulus of (i) 3/5 − (4/5)i (ii) −√2 − √3 i.",
+   "ans": "(i) √(9/25 + 16/25) = 1. (ii) √(2 + 3) = √5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S28",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 16,
+   "diff": "medium",
+   "q": "If z₁ = 2 + 3i and z₂ = 1 + i, evaluate Re(z₁z₂) and Im(z₁z₂).",
+   "ans": "z₁z₂ = 2 + 2i + 3i + 3i² = −1 + 5i; Re = −1, Im = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S29",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 20,
+   "diff": "medium",
+   "q": "Find the real and imaginary parts of (8 − 3i)².",
+   "ans": "64 − 48i + 9i² = 55 − 48i; Re = 55, Im = −48.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S30",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 20,
+   "diff": "medium",
+   "q": "Find the real and imaginary parts of (5 + 3i)⁻¹.",
+   "ans": "(5 − 3i)/34; Re = 5/34, Im = −3/34.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S31",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 21,
+   "diff": "medium",
+   "q": "Find the real and imaginary parts of z = (2 + 7i)⁻¹.",
+   "ans": "(2 − 7i)/53; Re = 2/53, Im = −7/53.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-S32",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 20,
+   "diff": "hard",
+   "q": "Find the real and imaginary parts of (4 − 3i)⁻².",
+   "ans": "(4 − 3i)² = 7 − 24i; 1/(7 − 24i) = (7 + 24i)/625; Re = 7/625, Im = 24/625.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 28,
+   "diff": "easy",
+   "q": "Write in standard form: (i) 3x − 1 = 2x² (ii) 2x(x + 1) = 4(2x + 3).",
+   "ans": "(i) 2x² − 3x + 1 = 0. (ii) 2x² + 2x = 8x + 12 → 2x² − 6x − 12 = 0, i.e. x² − 3x − 6 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 28,
+   "diff": "medium",
+   "q": "Write in standard form: 2x + 1/x = 5 − 1/x, x ≠ 0.",
+   "ans": "Multiply by x: 2x² + 1 = 5x − 1 → 2x² − 5x + 2 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "easy",
+   "q": "Solve by factorization: x² − x − 6 = 0.",
+   "ans": "(x − 3)(x + 2) = 0; x = 3, −2. Solution set {3, −2}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "easy",
+   "q": "Solve by factorization: x² + 3x − 28 = 0.",
+   "ans": "(x + 7)(x − 4) = 0; solution set {4, −7}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Solve by factorization: 6x² + 13x − 5 = 0.",
+   "ans": "6x² + 15x − 2x − 5 = 3x(2x + 5) − 1(2x + 5) = (3x − 1)(2x + 5) = 0; x = 1/3, −5/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Solve by factorization: x² − (3/2)x = 9/2.",
+   "ans": "2x² − 3x − 9 = 0 → (2x + 3)(x − 3) = 0; x = 3, −3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Solve by completing the square: x² + x = 42.",
+   "ans": "x² + x + 1/4 = 169/4 → (x + 1/2)² = (13/2)²; x = 6 or −7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S08",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Solve by completing the square: 2x² + 5x + 2 = 0.",
+   "ans": "x² + (5/2)x = −1; (x + 5/4)² = 25/16 − 1 = 9/16; x + 5/4 = ±3/4; x = −1/2, −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S09",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Use the quadratic formula to solve 2x² − 5x + 3 = 0.",
+   "ans": "x = [5 ± √(25 − 24)]/4 = (5 ± 1)/4; x = 3/2, 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S10",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Use the quadratic formula to solve x² + 11 = 7x.",
+   "ans": "x² − 7x + 11 = 0; x = [7 ± √(49 − 44)]/2 = (7 ± √5)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S11",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "q": "Use the quadratic formula to solve 2x² + 7x = 15.",
+   "ans": "2x² + 7x − 15 = 0; x = [−7 ± √(49 + 120)]/4 = (−7 ± 13)/4; x = 3/2, −5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S12",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 32,
+   "diff": "easy",
+   "q": "Find the points where x + y = 8 meets the coordinate axes.",
+   "ans": "x = 0 → y = 8: (0, 8). y = 0 → x = 8: (8, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S13",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 32,
+   "diff": "easy",
+   "q": "Find the points of intersection of x − 2y = 1 with the coordinate axes.",
+   "ans": "x = 0 → y = −1/2: (0, −1/2). y = 0 → x = 1: (1, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S14",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 32,
+   "diff": "medium",
+   "q": "Find the point of intersection of x + y = 8 and 3x − y = 4.",
+   "ans": "Adding: 4x = 12, x = 3, y = 5. Point (3, 5).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S15",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 33,
+   "diff": "easy",
+   "q": "Find the sum and product of the roots of 3x² + 5x − 12 = 0 without solving.",
+   "ans": "S = −b/a = −5/3; P = c/a = −12/3 = −4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S16",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "easy",
+   "q": "Form a quadratic equation whose roots are −4 and 9.",
+   "ans": "S = 5, P = −36; x² − 5x − 36 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S17",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "Form a quadratic equation whose roots are 3 + √5 and 3 − √5.",
+   "ans": "S = 6, P = 9 − 5 = 4; x² − 6x + 4 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S18",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "Form a quadratic equation whose roots are −7/5 and −6/5.",
+   "ans": "S = −13/5, P = 42/25; x² + (13/5)x + 42/25 = 0, i.e. 25x² + 65x + 42 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S19",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 46,
+   "diff": "easy",
+   "q": "Form a quadratic equation whose roots are 6 and 3/2.",
+   "ans": "S = 15/2, P = 9; x² − (15/2)x + 9 = 0 → 2x² − 15x + 18 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S20",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "Find the value of k, given that one root of x² − (2k + 4)x + (7k + 1) = 0 is 3.",
+   "ans": "9 − 3(2k + 4) + 7k + 1 = 0 → 9 − 6k − 12 + 7k + 1 = 0 → k = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S21",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "Find the value of m in 2x² + 3x + m = 0 when the sum of its roots is double the product of its roots.",
+   "ans": "S = −3/2, P = m/2. −3/2 = 2(m/2) = m, so m = −3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S22",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "easy",
+   "q": "Examine the nature of the roots of x² + 6x + 9 = 0.",
+   "ans": "Disc = 36 − 36 = 0; roots are real and equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S23",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "easy",
+   "q": "Examine the nature of the roots of 2x² + 4x + 5 = 0.",
+   "ans": "Disc = 16 − 40 = −24 < 0; roots are imaginary (complex conjugates).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S24",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "medium",
+   "q": "Examine the nature of the roots of 3x² − 9x − 2 = 0.",
+   "ans": "Disc = 81 + 24 = 105 > 0, not a perfect square; roots are real, irrational and unequal.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S25",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 46,
+   "diff": "medium",
+   "q": "Examine the nature of the roots of 15x² + 11x + 2 = 0.",
+   "ans": "Disc = 121 − 120 = 1 = 1², positive perfect square; roots are rational and unequal.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S26",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "hard",
+   "q": "If 16x² + 7px + 49 = 0 has equal roots, find the values of p.",
+   "ans": "Disc = 49p² − 4(16)(49) = 0 → p² = 64 → p = ±8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S27",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 46,
+   "diff": "hard",
+   "q": "If x² + 2(1 + k)x + k² = 0 has equal roots, find the value of k.",
+   "ans": "4(1 + k)² − 4k² = 0 → 1 + 2k = 0 → k = −1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S28",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "easy",
+   "q": "Make F the subject of the formula C = (5/9)(F − 32).",
+   "ans": "9C/5 = F − 32 → F = 9C/5 + 32.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S29",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "easy",
+   "q": "The simple interest formula is I = PRT. Make (a) P (b) T the subject.",
+   "ans": "(a) P = I/(RT). (b) T = I/(PR).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S30",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "easy",
+   "q": "Make 'a' the subject of S = 2a + (n − 1)d.",
+   "ans": "2a = S − (n − 1)d → a = [S − (n − 1)d]/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S31",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "The area of a trapezoid is A = ½h(b₁ + b₂). Make h the subject.",
+   "ans": "h = 2A/(b₁ + b₂).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S32",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 46,
+   "diff": "medium",
+   "q": "The maximum height of a ball thrown up with velocity v is h = v²/2g. Make v the subject.",
+   "ans": "v² = 2gh → v = √(2gh).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-S33",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 43,
+   "diff": "easy",
+   "q": "The volume of a cone is V = ⅓πr²h. Make h the subject.",
+   "ans": "h = 3V/(πr²).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "easy",
+   "q": "Write the order of the matrices A = [3 4], B = [3 5; 5 6] and C = [0 3 4; 5 0 9].",
+   "ans": "A: 1-by-2; B: 2-by-2; C: 2-by-3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 49,
+   "diff": "medium",
+   "q": "If [a + 2  c − 3; b − 1  d + 4] = [5 8; 6 4], find a, b, c and d.",
+   "ans": "a + 2 = 5 → a = 3; c − 3 = 8 → c = 11; b − 1 = 6 → b = 7; d + 4 = 4 → d = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 50,
+   "diff": "medium",
+   "q": "If [2x + 1  4; 7  5] = [9 4; 7 y], find x and y.",
+   "ans": "2x + 1 = 9 → x = 4; y = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 50,
+   "diff": "medium",
+   "q": "If [p + q  5; 11  p − 2q] = [6 5; 11 0], find p and q.",
+   "ans": "p + q = 6, p − 2q = 0 → 3q = 6, q = 2, p = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 52,
+   "diff": "easy",
+   "q": "Define a diagonal matrix and give an example.",
+   "ans": "A square matrix whose non-diagonal elements are zero and at least one diagonal element is non-zero, e.g. [2 0; 0 3].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 52,
+   "diff": "easy",
+   "q": "Define a symmetric matrix and give an example.",
+   "ans": "A square matrix A with Aᵗ = A, e.g. A = [2 3; 3 4].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "Find the transpose of A = [2 3; 4 5] and C = [5 −2 4].",
+   "ans": "Aᵗ = [2 4; 3 5]; Cᵗ = [5; −2; 4].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "Find the negative of A = [−3 0; 5 6].",
+   "ans": "−A = [3 0; −5 −6].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 57,
+   "diff": "easy",
+   "q": "If X = [1 −1; −2 2] and Y = [1 2; 3 4], find X + Y.",
+   "ans": "X + Y = [2 1; 1 6].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S10",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 57,
+   "diff": "medium",
+   "q": "If X = [1 −1; −2 2] and Z = [3 0; 0 −2], find 4X − Z.",
+   "ans": "4X = [4 −4; −8 8]; 4X − Z = [1 −4; −8 10].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S11",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 58,
+   "diff": "easy",
+   "q": "Find the additive inverse of R = [2 −1; −2 3].",
+   "ans": "−R = [−2 1; 2 −3].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S12",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 58,
+   "diff": "medium",
+   "q": "If A = [5 6; 7 −2] and B = [−5 −6; −7 2], show that B is the additive inverse of A.",
+   "ans": "A + B = [0 0; 0 0] = O, so B = −A (and A = −B).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S13",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 53,
+   "diff": "easy",
+   "q": "Why is there no division of matrices? Name the basic operations on matrices.",
+   "ans": "Matrices are not divided; instead we multiply by an inverse. Basic operations: multiplication by a scalar, addition/subtraction, multiplication of two matrices.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S14",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 65,
+   "diff": "medium",
+   "q": "Find AB and BA, if possible: A = [1 −2], B = [3; −4].",
+   "ans": "AB = [3 + 8] = [11] (1-by-1). BA = [3 −6; −4 8] (2-by-2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S15",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 65,
+   "diff": "medium",
+   "q": "Find AB if A = [1 2; −1 0] and B = [3 2; 1 −1].",
+   "ans": "AB = [3 + 2  2 − 2; −3 + 0  −2 + 0] = [5 0; −3 −2].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S16",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 65,
+   "diff": "hard",
+   "q": "If [4 a; b 3][6; 6] = [6; 3], find a and b.",
+   "ans": "24 + 6a = 6 → a = −3; 6b + 18 = 3 → b = −5/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S17",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "easy",
+   "q": "Find the value of the determinant |10 5; 4 6|.",
+   "ans": "60 − 20 = 40.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S18",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "easy",
+   "q": "Find the value of |−5 8; −3 −7|.",
+   "ans": "35 + 24 = 59.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S19",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "medium",
+   "q": "Is A = [7 21; 2 6] singular or non-singular?",
+   "ans": "|A| = 42 − 42 = 0, so A is singular.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S20",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "medium",
+   "q": "Find the value of x when A = [x 6; 5 15] is a singular matrix.",
+   "ans": "15x − 30 = 0 → x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S21",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "easy",
+   "q": "Find the adjoint of B = [5 −2; 3 7].",
+   "ans": "Adj B = [7 2; −3 5].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S22",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "medium",
+   "q": "Find the multiplicative inverse of [−4 8; 7 2].",
+   "ans": "|A| = −8 − 56 = −64. A⁻¹ = (1/−64)[2 −8; −7 −4] = [−1/32 1/8; 7/64 1/16].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S23",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "medium",
+   "q": "Find the multiplicative inverse of [3 5; 5 −3].",
+   "ans": "|A| = −9 − 25 = −34. A⁻¹ = (−1/34)[−3 −5; −5 3] = (1/34)[3 5; 5 −3].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S24",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "medium",
+   "q": "Show that [2 −1; −3 2] and [2 1; 3 2] are multiplicative inverses of each other.",
+   "ans": "Product = [4 − 3  2 − 2; −6 + 6  −3 + 4] = [1 0; 0 1] = I.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S25",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 71,
+   "diff": "medium",
+   "q": "Write the system 2x + 3y = 13, 4x − 5y = −7 in the form AX = B.",
+   "ans": "[2 3; 4 −5][x; y] = [13; −7]; A = [2 3; 4 −5], X = [x; y], B = [13; −7].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-S26",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 80,
+   "diff": "medium",
+   "q": "Find |A| for the system 3x + 4y = 7, 5x − y = 2 and say whether it can be solved by Cramer's rule.",
+   "ans": "A = [3 4; 5 −1]; |A| = −3 − 20 = −23 ≠ 0, so it has a unique solution and Cramer's rule applies.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "If f(x) = x² + 3x + 1, find f(−2) and f(x + 1).",
+   "ans": "f(−2) = 4 − 6 + 1 = −1. f(x + 1) = (x + 1)² + 3(x + 1) + 1 = x² + 5x + 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 82,
+   "diff": "easy",
+   "q": "Define domain, co-domain and range of a function f: X → Y.",
+   "ans": "X is the domain, Y is the co-domain, and the range is the subset of Y containing the actual images f(x).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "If f(x) = 2x + 5 and g(x) = 3x − 2, find f(x) + g(x) and f(x) − g(x).",
+   "ans": "f + g = 5x + 3; f − g = −x + 7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "If f(x) = x + 2 and g(x) = 2x + 4, find f(x)·g(x) and g(x)/f(x).",
+   "ans": "f·g = (x + 2)(2x + 4) = 2x² + 8x + 8. g/f = 2(x + 2)/(x + 2) = 2, x ≠ −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 95,
+   "diff": "medium",
+   "q": "If f(x) = 25 − x² and g(x) = 5 + x, find f(x)/g(x).",
+   "ans": "(5 − x)(5 + x)/(5 + x) = 5 − x, x ≠ −5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "If f(x) = 2x + 3 and g(x) = x³, find (fog)(x) and (gof)(x).",
+   "ans": "(fog)(x) = 2x³ + 3; (gof)(x) = (2x + 3)³.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S07",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "If f(x) = 2x − 1 and g(x) = (x + 1)/2, find (fog)(x) and (gof)(x).",
+   "ans": "(fog)(x) = 2((x + 1)/2) − 1 = x; (gof)(x) = (2x − 1 + 1)/2 = x.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S08",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "Find k such that (fog)(x) = (gof)(x), where f(x) = 3x + 2 and g(x) = 6x − k.",
+   "ans": "fog = 3(6x − k) + 2 = 18x − 3k + 2; gof = 6(3x + 2) − k = 18x + 12 − k. −3k + 2 = 12 − k → k = −5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S09",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Given f(x) = 3x + 2 and g(x) = 2x + 3, find g(f(4)) and f(g(−2)).",
+   "ans": "f(4) = 14, g(14) = 31. g(−2) = −1, f(−1) = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S10",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 96,
+   "diff": "medium",
+   "q": "If f(x) = x³ and g(x) = 14 + 2x, find (fog)(x) and (gof)(x).",
+   "ans": "(fog)(x) = (14 + 2x)³; (gof)(x) = 14 + 2x³.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Find f⁻¹(x) if f(x) = 2x − 3.",
+   "ans": "y = 2x − 3 → x = (y + 3)/2; f⁻¹(x) = (x + 3)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S12",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "Find f⁻¹(x) if f(x) = 4x³ − 1.",
+   "ans": "x³ = (y + 1)/4 → f⁻¹(x) = ((x + 1)/4)^(1/3).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S13",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "Find f⁻¹(x) if f(x) = √(x − 1), x ≥ 1.",
+   "ans": "y² = x − 1 → x = y² + 1; f⁻¹(x) = x² + 1, x ≥ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S14",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 96,
+   "diff": "medium",
+   "q": "Find f⁻¹(x) if f(x) = 5/(x − 1), x ≠ 1.",
+   "ans": "x − 1 = 5/y → x = 1 + 5/y; f⁻¹(x) = (x + 5)/x, x ≠ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S15",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "Verify that f(f⁻¹(x)) = f⁻¹(f(x)) = x for f(x) = x − 6.",
+   "ans": "f⁻¹(x) = x + 6. f(x + 6) = x; f⁻¹(x − 6) = x.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S16",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "q": "Without finding f⁻¹(x), find the domain and range of f⁻¹ for f(x) = x/(1 + x), x ≠ −1.",
+   "ans": "Domain of f = ℝ − {−1}, range of f = ℝ − {1}. So domain of f⁻¹ = ℝ − {1}, range of f⁻¹ = ℝ − {−1}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S17",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 89,
+   "diff": "medium",
+   "q": "Given f(x) = x² + 9 and g(x) = x + 21, find a such that f(a) = g(a).",
+   "ans": "a² + 9 = a + 21 → a² − a − 12 = 0 → (a − 4)(a + 3) = 0; a = 4, −3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S18",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 92,
+   "diff": "easy",
+   "q": "Solve |x − 2| = 6 and show the solution on a number line.",
+   "ans": "x − 2 = ±6 → x = 8 or −4. Solution set {8, −4}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S19",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 92,
+   "diff": "easy",
+   "q": "Solve |2x + 1| = 7.",
+   "ans": "2x + 1 = ±7 → x = 3 or −4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S20",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "Solve and express the solution on the number line: |7 − 2x| = 1.",
+   "ans": "7 − 2x = ±1 → x = 3 or 4. Solution set {3, 4}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S21",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 96,
+   "diff": "medium",
+   "q": "Solve |3x − 2| = 1.",
+   "ans": "3x − 2 = ±1 → x = 1 or 1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S22",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 92,
+   "diff": "medium",
+   "q": "Solve |5x + 8| ≤ 3.",
+   "ans": "−3 ≤ 5x + 8 ≤ 3 → −11 ≤ 5x ≤ −5 → −11/5 ≤ x ≤ −1; [−11/5, −1].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S23",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 92,
+   "diff": "medium",
+   "q": "Solve |4x − 12| ≤ 0.",
+   "ans": "An absolute value cannot be negative, so |4x − 12| = 0 → x = 3. Solution {3}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S24",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 92,
+   "diff": "medium",
+   "q": "Solve |1 − 2x| > 5.",
+   "ans": "1 − 2x > 5 → x < −2, or 1 − 2x < −5 → x > 3. Solution (−∞, −2) ∪ (3, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S25",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 96,
+   "diff": "medium",
+   "q": "Solve |7 − 2x| ≤ 1.",
+   "ans": "−1 ≤ 7 − 2x ≤ 1 → −8 ≤ −2x ≤ −6 → 3 ≤ x ≤ 4; [3, 4].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-S26",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 92,
+   "diff": "easy",
+   "q": "Make a table of values for f(x) = |x − 2| for x = −2, 0, 2, 4, 6.",
+   "ans": "f(−2) = 4, f(0) = 2, f(2) = 0, f(4) = 2, f(6) = 4; vertex (2, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "easy",
+   "q": "Reduce to lowest form: (3a² − 6ab)/(2a²b − 4ab²).",
+   "ans": "3a(a − 2b)/(2ab(a − 2b)) = 3/(2b).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "easy",
+   "q": "Reduce to lowest form: (abx + bx²)/(acx + cx²).",
+   "ans": "bx(a + x)/(cx(a + x)) = b/c.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "medium",
+   "q": "Reduce to lowest form: (4x² − 9y²)/(4x² + 6xy).",
+   "ans": "(2x − 3y)(2x + 3y)/(2x(2x + 3y)) = (2x − 3y)/(2x).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "medium",
+   "q": "Reduce to lowest form: (x² − 5x)/(x² − 4x − 5).",
+   "ans": "x(x − 5)/((x − 5)(x + 1)) = x/(x + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 98,
+   "diff": "medium",
+   "q": "Reduce to lowest form: (3x² + 6x)/(x² + 4x + 4).",
+   "ans": "3x(x + 2)/(x + 2)² = 3x/(x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 99,
+   "diff": "hard",
+   "q": "Reduce to lowest form: (2x² + 17x + 21)/(3x² + 26x + 35).",
+   "ans": "(2x + 3)(x + 7)/((3x + 5)(x + 7)) = (2x + 3)/(3x + 5).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 110,
+   "diff": "medium",
+   "q": "Reduce to lowest form: (x² + 3x − 18)/(7x − 21).",
+   "ans": "(x + 6)(x − 3)/(7(x − 3)) = (x + 6)/7.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "easy",
+   "q": "Simplify: 3/(x − y) + 1/(y − x).",
+   "ans": "3/(x − y) − 1/(x − y) = 2/(x − y).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "medium",
+   "q": "Simplify: (x + y)/(12x − 6y) + (x − y)/(18x − 9y).",
+   "ans": "= (x + y)/(6(2x − y)) + (x − y)/(9(2x − y)) = [3(x + y) + 2(x − y)]/(18(2x − y)) = (5x + y)/(18(2x − y)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S10",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "medium",
+   "q": "Simplify: 2/(x + 2y) − (x − 6y)/(x² − 4y²).",
+   "ans": "[2(x − 2y) − (x − 6y)]/(x² − 4y²) = (x + 2y)/((x − 2y)(x + 2y)) = 1/(x − 2y).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "medium",
+   "q": "Simplify: 1/(x + 1) − 2/(x + 2).",
+   "ans": "[(x + 2) − 2(x + 1)]/((x + 1)(x + 2)) = −x/((x + 1)(x + 2)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S12",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "medium",
+   "q": "Simplify: x³/(x − y) + y³/(y − x).",
+   "ans": "(x³ − y³)/(x − y) = x² + xy + y².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S13",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "medium",
+   "q": "Subtract 1/(x² + 2) from (2x³ + x² + 3)/(x² + 2)².",
+   "ans": "[2x³ + x² + 3 − (x² + 2)]/(x² + 2)² = (2x³ + 1)/(x² + 2)².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S14",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 102,
+   "diff": "medium",
+   "q": "Simplify: (x² − 3x + 2)/(x² + 3x − 4) × (2x² + 8x)/(3x + 6).",
+   "ans": "(x − 1)(x − 2)/((x + 4)(x − 1)) × 2x(x + 4)/(3(x + 2)) = 2x(x − 2)/(3(x + 2)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S15",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 102,
+   "diff": "medium",
+   "q": "Simplify: (x³ − 8)/(x² − 4) ÷ (x² + 2x + 4)/(x² + 4x + 4).",
+   "ans": "(x − 2)(x² + 2x + 4)/((x − 2)(x + 2)) × (x + 2)²/(x² + 2x + 4) = x + 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S16",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 102,
+   "diff": "medium",
+   "q": "Simplify: (x² − 2x)/(2x + 6) × (x² + x − 6)/(x² − 5x) × (6x − 30)/(x² − 2x).",
+   "ans": "x(x − 2)/(2(x + 3)) × (x + 3)(x − 2)/(x(x − 5)) × 6(x − 5)/(x(x − 2)) = 3(x − 2)/x.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S17",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "medium",
+   "q": "Simplify: (x³ − 27)/(x² − 9) ÷ (x² + 3x + 9)/(x² + 6x + 9).",
+   "ans": "(x − 3)(x² + 3x + 9)/((x − 3)(x + 3)) × (x + 3)²/(x² + 3x + 9) = x + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S18",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "medium",
+   "q": "Simplify: 5/(x² + x − 6) − 1/(2x² − 7x + 6).",
+   "ans": "= 5/((x + 3)(x − 2)) − 1/((2x − 3)(x − 2)) = [5(2x − 3) − (x + 3)]/((x + 3)(x − 2)(2x − 3)) = (9x − 18)/(...) = 9/((x + 3)(2x − 3)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S19",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 106,
+   "diff": "medium",
+   "q": "Solve: 5x⁴ − 19x² + 12 = 0.",
+   "ans": "Put x² = y: 5y² − 19y + 12 = 0 → (5y − 4)(y − 3) = 0 → y = 4/5, 3. x = ±2/√5, ±√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S20",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 106,
+   "diff": "medium",
+   "q": "Solve: 4x⁴ − 27x² + 18 = 0.",
+   "ans": "4y² − 27y + 18 = 0 → (4y − 3)(y − 6) = 0 → x² = 3/4, 6 → x = ±√3/2, ±√6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S21",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 106,
+   "diff": "medium",
+   "q": "Solve: 5x⁴ − 22x² + 8 = 0.",
+   "ans": "5y² − 22y + 8 = 0 → (5y − 2)(y − 4) = 0 → x² = 2/5, 4 → x = ±√(2/5), ±2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S22",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 110,
+   "diff": "medium",
+   "q": "Solve: x⁴ − 16x² + 63 = 0.",
+   "ans": "(y − 7)(y − 9) = 0 → x² = 7, 9 → x = ±√7, ±3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-S23",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 110,
+   "diff": "medium",
+   "q": "Solve: 4x⁴ − 16x² + 15 = 0.",
+   "ans": "4y² − 16y + 15 = 0 → (2y − 3)(2y − 5) = 0 → x² = 3/2, 5/2 → x = ±√(3/2), ±√(5/2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 116,
+   "diff": "easy",
+   "q": "Name the quadrant in which each point lies: (4, 3), (5, −4), (−6, 2), (−4, −4).",
+   "ans": "I, IV, II, III respectively.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "Define scalar and vector quantities with two examples of each.",
+   "ans": "Scalar: magnitude only (mass, time). Vector: magnitude and direction (displacement, force).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "Define the negative of a vector and equal vectors.",
+   "ans": "Negative of a: same magnitude, opposite direction (−a). Equal vectors: same magnitude and same direction, wherever their initial points are.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "easy",
+   "q": "Write the vector AB in the form xi + yj for A(1, −7) and B(−2, 4).",
+   "ans": "AB = (−2 − 1)i + (4 + 7)j = −3i + 11j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "easy",
+   "q": "Write the vector AB in the form xi + yj for A(8, 9) and B(12, 3).",
+   "ans": "AB = 4i − 6j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "easy",
+   "q": "Find the magnitude of a = −3i + 2j and a = 4i − 3j.",
+   "ans": "√(9 + 4) = √13; √(16 + 9) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "q": "Find the magnitude of a = (1/2)i + (3/2)j.",
+   "ans": "√(1/4 + 9/4) = √10/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 114,
+   "diff": "medium",
+   "q": "If P(4, 7) and Q(5, 10), find the magnitude of PQ.",
+   "ans": "PQ = i + 3j; |PQ| = √10.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 124,
+   "diff": "medium",
+   "q": "Find the magnitude of AB for A(7, 7) and B(−12, 0).",
+   "ans": "AB = −19i − 7j; |AB| = √(361 + 49) = √410.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S10",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "q": "Find a unit vector in the direction of a = 6i + 8j.",
+   "ans": "|a| = 10; â = (3/5)i + (4/5)j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S11",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "q": "Find a unit vector in the direction of a = −4i + 5j.",
+   "ans": "|a| = √41; â = (−4/√41)i + (5/√41)j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S12",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 124,
+   "diff": "medium",
+   "q": "Find a unit vector in the direction of a = (5/3)i + (1/3)j.",
+   "ans": "|a| = √26/3; â = (5/√26)i + (1/√26)j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S13",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "Which of the following vectors are parallel: a = 6i + j, b = 12i + 2j?",
+   "ans": "b = 2a, so a and b are parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S14",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "Are a = −2i + 3j and b = 6i − 9j parallel?",
+   "ans": "b = −3a, so they are parallel (opposite directions).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S15",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "Find a vector thrice in length of 3i − 2j but opposite in direction.",
+   "ans": "−3(3i − 2j) = −9i + 6j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S16",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "Find two vectors that are double in magnitude of 3i − 5j, one in the same direction and the other opposite.",
+   "ans": "6i − 10j and −6i + 10j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S17",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 117,
+   "diff": "easy",
+   "q": "If a = 2i + 3j and b = 4i − 6j, find a + b.",
+   "ans": "6i − 3j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S18",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 118,
+   "diff": "easy",
+   "q": "If a = 6i + 13j and b = −4i + 7j, find a − b.",
+   "ans": "10i + 6j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S19",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 124,
+   "diff": "medium",
+   "q": "If a = 2i − j, b = 3i + j and c = 4i + j, find 5b − a + c.",
+   "ans": "15i + 5j − 2i + j + 4i + j = 17i + 7j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S20",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 124,
+   "diff": "medium",
+   "q": "If a = 2i − j, b = 3i + j and c = 4i + j, find c + b − 4a.",
+   "ans": "4i + j + 3i + j − 8i + 4j = −i + 6j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S21",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 124,
+   "diff": "hard",
+   "q": "Find x and y if (2xi + yj) + (−i + 5j) = (1/4)i − 8j.",
+   "ans": "2x − 1 = 1/4 → x = 5/8; y + 5 = −8 → y = −13.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-S22",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 124,
+   "diff": "easy",
+   "q": "A ball is projected with velocity v = 6i + 8j. What is the magnitude of its velocity?",
+   "ans": "|v| = √(36 + 64) = 10 units.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "easy",
+   "q": "Find the signs of: sin 55°, cos 145°, tan 111°.",
+   "ans": "sin 55° positive (I); cos 145° negative (II); tan 111° negative (II).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "easy",
+   "q": "Find the signs of: sec 179°, cosec 88°, cot 14°.",
+   "ans": "sec 179° negative (II); cosec 88° positive (I); cot 14° positive (I).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "easy",
+   "q": "Fill in the blanks: tan(180° − θ) = … tan θ; sin(180° − θ) = … sin θ; tan(90° + θ) = … cot θ.",
+   "ans": "−tan θ; sin θ; −cot θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "Without using a calculator, find the exact values of sin 150° and tan 150°.",
+   "ans": "sin 150° = sin 30° = 1/2; tan 150° = −tan 30° = −1/√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "Without using a calculator, find the exact values of sec 150° and cosec 120°.",
+   "ans": "sec 150° = −sec 30° = −2/√3; cosec 120° = cosec 60° = 2/√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S06",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "Without using a calculator, find cos 120° and cot 120°.",
+   "ans": "cos 120° = −cos 60° = −1/2; cot 120° = −cot 60° = −1/√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S07",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 130,
+   "diff": "medium",
+   "q": "Without using a calculator, find sin 135°, sec 135° and cot 135°.",
+   "ans": "sin 135° = 1/√2; sec 135° = −√2; cot 135° = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S08",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 128,
+   "diff": "easy",
+   "q": "Write the values of sin, cos and tan of 0°, 90° and 180°.",
+   "ans": "sin: 0, 1, 0; cos: 1, 0, −1; tan: 0, undefined, 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S09",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 127,
+   "diff": "easy",
+   "q": "In which quadrants is (i) cos θ negative (ii) tan θ positive?",
+   "ans": "(i) II and III. (ii) I and III.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S10",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "easy",
+   "q": "What is an oblique triangle? Name its two types.",
+   "ans": "A triangle with no right angle; acute triangle (all angles < 90°) and obtuse triangle (one angle > 90°).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 131,
+   "diff": "easy",
+   "q": "State the law of sines.",
+   "ans": "a/sin α = b/sin β = c/sin γ, where α, β, γ are the angles opposite the sides a, b, c.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S12",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "easy",
+   "q": "State the law of cosines.",
+   "ans": "a² = b² + c² − 2bc cos α; b² = c² + a² − 2ca cos β; c² = a² + b² − 2ab cos γ.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S13",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "q": "In ΔABC, a = 6 cm, α = 55°, γ = 60°. Find β and c.",
+   "ans": "β = 180° − 115° = 65°. c = 6 sin 60°/sin 55° ≈ 6.34 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S14",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "medium",
+   "q": "Calculate the area of ΔABC in which a = 4.2, b = 3.2 and γ = 70°.",
+   "ans": "½(4.2)(3.2) sin 70° ≈ 6.31 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S15",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "q": "Calculate the area of ΔABC in which a = 7 cm, b = 8 cm, γ = 38°.",
+   "ans": "½(7)(8) sin 38° ≈ 17.24 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S16",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "medium",
+   "q": "Find the area of ΔABC with a = 6.1 cm, b = 2.3 cm, γ = 80°.",
+   "ans": "½(6.1)(2.3) sin 80° ≈ 6.91 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S17",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 142,
+   "diff": "medium",
+   "q": "Calculate the area of ΔABC in which b = 2.1 cm, c = 5 cm, α = 45°.",
+   "ans": "½(2.1)(5) sin 45° ≈ 3.71 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S18",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 142,
+   "diff": "medium",
+   "q": "Calculate the area of ΔABC in which a = 4 cm, b = 6 cm, c = 8 cm.",
+   "ans": "s = 9; Area = √(9 × 5 × 3 × 1) = √135 ≈ 11.62 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-S19",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 133,
+   "diff": "medium",
+   "q": "Find the area of ΔABC in which a = 8 cm, b = 9 cm, c = 10 cm.",
+   "ans": "s = 13.5; Area = √(13.5 × 5.5 × 4.5 × 3.5) ≈ 34.20 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S01",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 144,
+   "diff": "easy",
+   "q": "Define a chord and a diameter of a circle.",
+   "ans": "Chord: a line segment joining any two distinct points of a circle. Diameter: a chord passing through the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S02",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 147,
+   "diff": "easy",
+   "q": "What is the difference between a chord and a secant?",
+   "ans": "A chord is a line segment with both end points on the circle; a secant is a whole line cutting the circle at two points.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S03",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 145,
+   "diff": "easy",
+   "q": "Define a sector and a segment of a circle.",
+   "ans": "Sector: region between two radii and an arc. Segment: region between a chord and the arc it cuts off.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S04",
+   "ch": 8,
+   "sec": "8.0",
+   "page": 146,
+   "diff": "easy",
+   "q": "Define minor arc, major arc and semi-circle in terms of central angle.",
+   "ans": "Minor arc: central angle < 180°; major arc: > 180°; semi-circle: exactly 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S05",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "easy",
+   "q": "Three steel rods are fixed at points A, B and C (not in a straight line). How many circular hoops can pass through all three?",
+   "ans": "Only one: one and only one circle passes through three non-collinear points.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S06",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "Calculate the length of a chord at a distance of 5 cm from the centre of a circle of radius 13 cm.",
+   "ans": "Half chord = √(169 − 25) = 12 cm; chord = 24 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S07",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "Lamp posts are 14 m apart on the edge of a circular park of radius 10 m. Find the distance of the chord from the centre.",
+   "ans": "√(10² − 7²) = √51 ≈ 7.14 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S08",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "easy",
+   "q": "Chords AB and CD of a circle both have length 10 cm. If AB is 6 cm from the centre, how far is CD from the centre?",
+   "ans": "Congruent chords are equidistant from the centre: 6 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S09",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "Two holes A and B are drilled 12 cm apart on a circular tabletop of radius 10 cm. Find the perpendicular distance from the centre to AB.",
+   "ans": "√(100 − 36) = 8 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S10",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "A chord 8 cm long is at a distance of 3 cm from the centre. Calculate the radius of the circle.",
+   "ans": "r = √(4² + 3²) = 5 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S11",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "medium",
+   "q": "In a circle with centre O, chords PQ and RS are each 6 cm from the centre. If PQ = 18 cm, find RS.",
+   "ans": "Chords equidistant from the centre are congruent: RS = 18 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S12",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 154,
+   "diff": "medium",
+   "q": "On a circular clock of radius 6 cm, the points 2 and 10 form a chord 10 cm long. Find the perpendicular distance from the centre to the chord.",
+   "ans": "√(36 − 25) = √11 ≈ 3.32 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S13",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 154,
+   "diff": "medium",
+   "q": "A chord 6 cm long is at a distance of 4 cm from the centre. Calculate the radius.",
+   "ans": "r = √(9 + 16) = 5 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S14",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 147,
+   "diff": "medium",
+   "q": "Prove that a unique circle can pass through A(1, 1), B(4, 2) and C(3, 5).",
+   "ans": "Slope AB = 1/3, slope BC = −3. Slopes differ, so the points are non-collinear; hence one and only one circle passes through them.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-S15",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "easy",
+   "q": "Two equal ropes (chords) are tied in a circular playground. One is 8 m from the centre. Where should the second be placed?",
+   "ans": "Congruent chords are equidistant from the centre, so 8 m from the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "medium",
+   "q": "In a monument, a circular fountain of radius 3 m is built. A flagpole is 7 m from the centre. Two ropes from the pole touch the edge of the fountain. Find the length of each rope.",
+   "ans": "Tangent ⊥ radius: rope = √(7² − 3²) = √40 ≈ 6.32 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 156,
+   "diff": "medium",
+   "q": "QR is a tangent at Q to a circle with centre P and radius 4 cm. If PR = 8 cm, find QR.",
+   "ans": "QR = √(8² − 4²) = √48 ≈ 6.93 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 157,
+   "diff": "medium",
+   "q": "A lighting rod is 12 m from the centre of a dome of radius 5 m. Cables from the rod touch the dome. Find the length of each cable.",
+   "ans": "√(144 − 25) = √119 ≈ 10.91 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "medium",
+   "q": "A pole stands 26 m from the centre of a circular plaza of radius 10 m. Two wires from the pole just touch the circle. Find the length of each wire.",
+   "ans": "√(26² − 10²) = √576 = 24 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "easy",
+   "q": "Two circular gears of radii 5 cm and 7 cm touch externally. Find the distance between their centres.",
+   "ans": "5 + 7 = 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "easy",
+   "q": "A sensor of radius 2.5 cm touches a dish of radius 15 cm internally. Find the distance between their centres.",
+   "ans": "15 − 2.5 = 12.5 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "easy",
+   "q": "An inner holder of radius 6 cm touches an outer container of radius 8 cm internally. Find the distance between their centres.",
+   "ans": "8 − 6 = 2 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S08",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "easy",
+   "q": "D, E, F are points on a circle with centre O and m∠DOF = 130°. Find m∠DEF.",
+   "ans": "m∠DEF = ½ × 130° = 65°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S09",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 159,
+   "diff": "easy",
+   "q": "A radar antenna scans an arc subtending 90° at the centre. What angle does the arc subtend at the edge of its circular path?",
+   "ans": "½ × 90° = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S10",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "Two spotlights on a circular arch shine to the same chord PQ. If the angle at one light is 55°, what is the angle at the second light on the same side of PQ?",
+   "ans": "Angles in the same segment are equal: 55°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S11",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "A quadrilateral path is inscribed in a circular garden. If one angle is 87°, find the opposite angle.",
+   "ans": "Opposite angles are supplementary: 180° − 87° = 93°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S12",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 162,
+   "diff": "easy",
+   "q": "PQ is a diameter and R is a point on the circle. If m∠QPR = 46°, find m∠PRQ and m∠PQR.",
+   "ans": "m∠PRQ = 90° (angle in a semi-circle); m∠PQR = 180° − 90° − 46° = 44°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S13",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "easy",
+   "q": "Find θ when ℓ = 3 cm and r = 2.2 cm.",
+   "ans": "θ = ℓ/r = 3/2.2 ≈ 1.36 rad.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S14",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "medium",
+   "q": "Find r when ℓ = 13 cm and θ = 70°.",
+   "ans": "θ = 70π/180 ≈ 1.222 rad; r = 13/1.222 ≈ 10.64 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S15",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "medium",
+   "q": "Find ℓ and the area of the sector when r = 1.7 cm and θ = 0.25 radian.",
+   "ans": "ℓ = 1.7 × 0.25 = 0.425 cm; A = ½(1.7)²(0.25) ≈ 0.36 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S16",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "medium",
+   "q": "A pizza of radius 14 cm is cut into 8 equal slices. Find the area of one slice.",
+   "ans": "θ = 2π/8 = π/4; A = ½(14)²(π/4) = 24.5π ≈ 76.97 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-S17",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 164,
+   "diff": "medium",
+   "q": "If ℓ = 14 m and r = 4 m, find the central angle and the area of the sector.",
+   "ans": "θ = 14/4 = 3.5 rad; A = ½(4)(14) = 28 m².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 171,
+   "diff": "easy",
+   "q": "Construct a circle of radius 1.5 cm and verify its centre by construction (write the steps).",
+   "ans": "Draw the circle; take two chords AB and CD; draw right bisectors of AB and CD; they meet at O, which coincides with the centre used.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 171,
+   "diff": "easy",
+   "q": "Construct a circle with radius r = 1.7 cm.",
+   "ans": "Take any point O; open the compass to 1.7 cm; with O as centre draw the circle. (Verify the centre with two chords and their right bisectors.)",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 171,
+   "diff": "easy",
+   "q": "Take any three non-collinear points P, Q, R and construct a circle passing through these points. Write the steps.",
+   "ans": "Join Q to P and R; draw right bisectors of PQ and QR; they meet at O; with centre O and radius OP draw the circle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 171,
+   "diff": "easy",
+   "q": "Draw an arc ABC and write the steps to complete the circle by finding its centre.",
+   "ans": "Join B to A and C; draw right bisectors of AB and BC meeting at O; with centre O and radius OA complete the circle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 169,
+   "diff": "easy",
+   "q": "Write the steps to locate the centre of a given circle.",
+   "ans": "Take chords AB and CD; draw PQ the right bisector of AB and RS the right bisector of CD; they intersect at O, the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 171,
+   "diff": "medium",
+   "q": "Write the steps to draw a tangent to an arc APB at P when P is the midpoint of the arc.",
+   "ans": "Join A and B; draw right bisector LM of AB (it passes through P); construct right angle MPC at P and produce CP to D; CPD is the tangent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S07",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "easy",
+   "q": "Draw a circle of radius 1.3 cm and draw a tangent at a point P on its circumference (steps).",
+   "ans": "Draw the circle with centre D; join D to P; draw AB ⊥ DP at P; APB is the tangent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S08",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "Draw a circle of radius 1.5 cm and a tangent from P at a distance of 8 cm from its centre (steps).",
+   "ans": "Join O to P (8 cm); find midpoint M of OP; with centre M and radius MP draw a semi-circle cutting the circle at T; join P to T; PT is the tangent (length ≈ √(64 − 2.25) ≈ 7.86 cm).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S09",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "Draw a circle of radius 1.6 cm and draw two tangents meeting at 30° (steps).",
+   "ans": "Draw diameter AOB; draw perpendicular at B (first tangent); make m∠AOC = 30° with C on the circle; draw a perpendicular at C on OC meeting the first tangent at P; BP and CP meet at 30°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S10",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 175,
+   "diff": "easy",
+   "q": "Draw a circle of radius 1.4 cm and a tangent at a point P on its circumference.",
+   "ans": "With centre O draw the circle; join O to P; draw a line perpendicular to OP at P; it is the tangent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-S11",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 175,
+   "diff": "medium",
+   "q": "Draw a circle of radius 1.2 cm and a tangent from P at a distance of 5 cm from the centre.",
+   "ans": "Join O to P (5 cm); bisect OP at M; draw a semi-circle on OP cutting the circle at T; PT is the tangent (≈ 4.85 cm).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 177,
+   "diff": "easy",
+   "q": "Define cumulative frequency.",
+   "ans": "The running total of the frequencies, where each frequency is added to the sum of all frequencies before it.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 178,
+   "diff": "easy",
+   "q": "Define median and quartiles.",
+   "ans": "Median: the middle value of arranged data (divides it into two equal parts). Quartiles divide arranged data into four equal parts: Q₁ (25%), Q₂ = median (50%), Q₃ (75%).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 178,
+   "diff": "easy",
+   "q": "What are deciles and percentiles?",
+   "ans": "Deciles divide arranged data into 10 equal parts (D₁–D₉); percentiles divide it into 100 equal parts (P₁–P₉₉).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S04",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 186,
+   "diff": "medium",
+   "q": "Find Q₁, Q₃, median, range and IQR for: 3, 6, 8, 4, 7, 5, 10, 11, 13, 9, 14, 12, 15, 16, 17.",
+   "ans": "Arranged (n = 15): Q₁ = 4th value = 6, median = 8th = 10, Q₃ = 12th = 14. Range = 17 − 3 = 14. IQR = 14 − 6 = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S05",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 186,
+   "diff": "medium",
+   "q": "Find Q₁, Q₃, median and range for: 102, 98, 95, 100, 93, 110, 108, 104, 97, 96, 92, 101, 99, 105, 107.",
+   "ans": "Arranged: 92 … 110. Q₁ = 4th = 96, median = 8th = 100, Q₃ = 12th = 105. Range = 110 − 92 = 18. IQR = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S06",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 186,
+   "diff": "easy",
+   "q": "What do you need to draw a box-and-whisker plot? Use: min = 12, max = 26, median = 19, Q₁ = 14, Q₃ = 24.",
+   "ans": "The five-number summary. Draw a number line; a box from 14 to 24 with a line at 19; whiskers from 12 to 14 and from 24 to 26.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S07",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "Define positive, negative and zero correlation with one example each.",
+   "ans": "Positive: both increase (height and weight). Negative: one increases as the other decreases (speed and travel time). Zero: no consistent pattern (shoe size and test scores).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S08",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 183,
+   "diff": "easy",
+   "q": "What is a line of best fit?",
+   "ans": "A straight line drawn through a scatter diagram that best represents the overall direction of the data, with about the same number of points above and below it.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S09",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 192,
+   "diff": "easy",
+   "q": "Find the range of the data set: 63, 89, 98, 125, 79, 108, 117, 60.",
+   "ans": "Range = 125 − 60 = 65.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S10",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 192,
+   "diff": "easy",
+   "q": "Find the range of: 43.5, 13.6, 18.9, 38.4, 61.4, 29.4.",
+   "ans": "61.4 − 13.6 = 47.8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S11",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "easy",
+   "q": "If the range and the lowest value of a data set are 46.7 and 13.4, find the highest value.",
+   "ans": "Highest = 46.7 + 13.4 = 60.1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S12",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "medium",
+   "q": "A librarian recorded visitors during 5 days: 120, 135, 130, 125, 140. Calculate the variance and standard deviation.",
+   "ans": "Mean = 130. Deviations 0, 5, 0... squares: 100, 25, 0, 25, 100 → Σ = 250. σ² = 50, σ ≈ 7.07.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S13",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 194,
+   "diff": "medium",
+   "q": "Find the variance and standard deviation if Σx = 45, Σx² = 421, n = 5.",
+   "ans": "σ² = 421/5 − (45/5)² = 84.2 − 81 = 3.2; σ ≈ 1.79.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S14",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 194,
+   "diff": "medium",
+   "q": "Find the variance and standard deviation if x̄ = 18, Σfx² = 1670, Σf = 5.",
+   "ans": "σ² = 1670/5 − 18² = 334 − 324 = 10; σ ≈ 3.16.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S15",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "medium",
+   "q": "A company forecasts monthly sales (millions): 15, 18, 14, 20, 13. Find the variability (variance and standard deviation).",
+   "ans": "Mean = 16. Squares of deviations: 1, 4, 4, 16, 9 → Σ = 34. σ² = 6.8, σ ≈ 2.61.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-S16",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 190,
+   "diff": "medium",
+   "q": "Rods of lengths 50.1, 49.9, 50.0, 50.2, 49.8 cm are produced. Check the consistency using standard deviation.",
+   "ans": "Mean = 50. Σ(x − x̄)² = 0.10. σ² = 0.02, σ ≈ 0.141 cm: very low, so highly consistent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 197,
+   "diff": "easy",
+   "q": "Define a random experiment with an example.",
+   "ans": "An experiment in which the set of all possible outcomes is known but the exact outcome is not known, e.g. tossing a coin or rolling a dice.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 197,
+   "diff": "easy",
+   "q": "Define sample space and write the sample space for rolling a dice.",
+   "ans": "The set of all possible outcomes of a random experiment; S = {1, 2, 3, 4, 5, 6}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "Define mutually exclusive events with an example.",
+   "ans": "Events with no common sample point (A ∩ B = ∅), e.g. getting an odd number and an even number when a dice is rolled.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "Define equally likely and exhaustive events.",
+   "ans": "Equally likely: each event has an equal chance (faces of a dice). Exhaustive: their union is the whole sample space (two heads, exactly one head, no head when a coin is tossed twice).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Differentiate between independent and dependent events.",
+   "ans": "Independent: the outcome of one does not affect the other (flips of a coin). Dependent: the outcome of one affects the other (drawing cards without replacement).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S06",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "easy",
+   "q": "Find the sample space for tossing three coins using a tree diagram.",
+   "ans": "S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}; n(S) = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S07",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "easy",
+   "q": "A teacher selects one boy and one girl from 2 boys (Hamid, Ahmad) and 2 girls (Zainab, Samia). List the sample space.",
+   "ans": "S = {(Hamid, Zainab), (Hamid, Samia), (Ahmad, Zainab), (Ahmad, Samia)}.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S08",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "q": "A coin is tossed thrice. What is the probability of getting two consecutive tails?",
+   "ans": "Outcomes with TT together: HTT, TTH, TTT → 3/8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S09",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 202,
+   "diff": "easy",
+   "q": "A bag has 5 blue and 4 green balls. Find the probability that a ball drawn at random is (i) blue (ii) not blue.",
+   "ans": "(i) 5/9 (ii) 1 − 5/9 = 4/9.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S10",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "q": "If P(A) : P(Ā) = 17 : 15 and n(S) = 640, find P(Ā) and n(A).",
+   "ans": "P(Ā) = 15/32; P(A) = 17/32; n(A) = (17/32)(640) = 340.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "q": "A dice is rolled and a coin is tossed together. What is the probability of getting a tail and an even number?",
+   "ans": "n(S) = 12; favourable (T,2), (T,4), (T,6) → 3/12 = 1/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S12",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 202,
+   "diff": "medium",
+   "q": "Find the probability of getting a sum of 5 or 7 in a throw of two dice.",
+   "ans": "Sum 5: 4 outcomes, sum 7: 6 outcomes; mutually exclusive → 10/36 = 5/18.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S13",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 205,
+   "diff": "medium",
+   "q": "If A and B are mutually exclusive, P(not A) = 0.45 and P(A ∪ B) = 0.65, find P(B).",
+   "ans": "P(A) = 0.55; P(B) = 0.65 − 0.55 = 0.10.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S14",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 205,
+   "diff": "medium",
+   "q": "A card is drawn from a pack of 52 cards. Find the probability that it is a king or a queen.",
+   "ans": "Mutually exclusive: 4/52 + 4/52 = 8/52 = 2/13.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-S15",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 205,
+   "diff": "medium",
+   "q": "A dice is rolled. Find the probability of getting an even number or a 5.",
+   "ans": "3/6 + 1/6 = 4/6 = 2/3.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "M10-C1-LA01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 8,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify and write in the form a + bi: (i) (3 − 5i) ÷ (2 − 4i) (ii) (5 − 2i)(3 − 4i).",
+   "ans": "(i) (3 − 5i)(2 + 4i)/20 = (6 + 12i − 10i + 20)/20 = (26 + 2i)/20 = 13/10 + (1/10)i. (ii) 15 − 20i − 6i + 8i² = 7 − 26i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LA02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If z₁ = 2 + 5i, z₂ = 1 − 3i and z₃ = 2 + i, verify that (z₁ + z₂) + z₃ = z₁ + (z₂ + z₃) and (z₁z₂)z₃ = z₁(z₂z₃).",
+   "ans": "z₁ + z₂ = 3 + 2i; + z₃ = 5 + 3i. z₂ + z₃ = 3 − 2i; z₁ + that = 5 + 3i. z₁z₂ = 17 − i; (17 − i)(2 + i) = 34 + 17i − 2i + 1 = 35 + 15i. z₂z₃ = 2 + i − 6i − 3i² = 5 − 5i; z₁(5 − 5i) = 10 − 10i + 25i + 25 = 35 + 15i. Verified.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LA03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 9,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If (1 + i)²/(2 − i) = x + iy, find the values of x and y.",
+   "ans": "(1 + i)² = 2i. 2i/(2 − i) = 2i(2 + i)/5 = (4i − 2)/5 = −2/5 + (4/5)i; x = −2/5, y = 4/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LA04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 21,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve (3 − 4i)(a + bi) = 1 + 0i and find the values of a and b.",
+   "ans": "a + bi = 1/(3 − 4i) = (3 + 4i)/25; a = 3/25, b = 4/25.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LA05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 21,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve the equation for x and y: (3 − 2i)(x + yi) = 2(x − 2yi) + 2i − 1.",
+   "ans": "LHS = 3x + 2y + (3y − 2x)i. RHS = (2x − 1) + (2 − 4y)i. 3x + 2y = 2x − 1 → x + 2y = −1. 3y − 2x = 2 − 4y → −2x + 7y = 2. From x = −1 − 2y: 2 + 4y + 7y = 2 → y = 0, x = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LA01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the quadratic equation whose roots exceed by 2 those of x² + 9x + 20 = 0.",
+   "ans": "α + β = −9, αβ = 20. New roots α + 2, β + 2: S = −9 + 4 = −5, P = αβ + 2(α + β) + 4 = 20 − 18 + 4 = 6. Equation: x² + 5x + 6 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LA02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the equation whose roots are double the roots of x² − px + q = 0.",
+   "ans": "α + β = p, αβ = q. New roots 2α, 2β: S = 2p, P = 4q. Equation: x² − 2px + 4q = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LA03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the condition that the roots of ax² + bx + c = 0 are reciprocals of each other.",
+   "ans": "Let roots be α and 1/α. Product = α·(1/α) = 1 = c/a, so c = a is the required condition.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 58,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If A = [2 3; −3 2], B = [3 4; 5 6] and C = [1 −2; 0 5], verify that (A + B) + C = A + (B + C).",
+   "ans": "A + B = [5 7; 2 8]; (A + B) + C = [6 5; 2 13]. B + C = [4 2; 5 11]; A + (B + C) = [6 5; 2 13]. Verified.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 58,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If A = [6 −2; 0 3] and B = [8 −1; 3 0], verify that (A + B)ᵗ = Aᵗ + Bᵗ and (A − B)ᵗ = Aᵗ − Bᵗ.",
+   "ans": "A + B = [14 −3; 3 3]; (A + B)ᵗ = [14 3; −3 3]; Aᵗ + Bᵗ = [6 0; −2 3] + [8 3; −1 0] = [14 3; −3 3]. A − B = [−2 −1; −3 3]; (A − B)ᵗ = [−2 −3; −1 3]; Aᵗ − Bᵗ = [−2 −3; −1 3]. Verified.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA03",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 65,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Using A = [5 1; −1 4], B = [2 −1; 0 3], verify that AB ≠ BA.",
+   "ans": "AB = [10  −5 + 3; −2  1 + 12] = [10 −2; −2 13]. BA = [10 + 1  2 − 4; −3  12] = [11 −2; −3 12]. AB ≠ BA.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 65,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If [x 1; y 2][1 0; 3 −1] = [7 −1; 4 −2], find x and y.",
+   "ans": "Row 1: x + 3 = 7 → x = 4 (and −1 = −1). Row 2: y + 6 = 4 → y = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If A = [5 −3; 2 −1], find A⁻¹ and prove that AA⁻¹ = A⁻¹A = I.",
+   "ans": "|A| = −5 + 6 = 1. A⁻¹ = [−1 3; −2 5]. AA⁻¹ = [−5 + 6  15 − 15; −2 + 2  6 − 5] = I; A⁻¹A = [−5 + 6  3 − 3; −10 + 10  6 − 5] = I.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA06",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 70,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Prove that (AB)⁻¹ = B⁻¹A⁻¹ if A = [1 2; 8 0] and B = [0 −1; 5 2].",
+   "ans": "AB = [10 3; 0 −8]; |AB| = −80; (AB)⁻¹ = (−1/80)[−8 −3; 0 10] = [1/10 3/80; 0 −1/8]. |A| = −16, A⁻¹ = (−1/16)[0 −2; −8 1]; |B| = 5, B⁻¹ = (1/5)[2 1; −5 0]. B⁻¹A⁻¹ = (−1/80)[2 1; −5 0][0 −2; −8 1] = (−1/80)[−8 −3; 0 10] = (AB)⁻¹. Proved.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA07",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 72,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve by the matrix inversion method: 2x + 3y = 13, 4x − 5y = −7.",
+   "ans": "|A| = −22; Adj A = [−5 −3; −4 2]. X = (1/−22)[−5 −3; −4 2][13; −7] = (1/−22)[−44; −66] = [2; 3]. x = 2, y = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LA08",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 80,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Use the matrix inversion method to solve 3x + 4y = 7, 5x − y = 2.",
+   "ans": "|A| = −23; Adj A = [−1 −4; −5 3]. X = (1/−23)[−7 − 8; −35 + 6] = (1/−23)[−15; −29]; x = 15/23, y = 29/23.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LA01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Plot the graph of f(x) = 3|x + 3| − 4.",
+   "ans": "Vertex (−3, −4). x = −5, −4, −3, −2, −1 gives f = 2, −1, −4, −1, 2. V-shape symmetric about x = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LA02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 92,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve and express the solution on a number line: 1 − 2|(3/2)x − 5| > −3.",
+   "ans": "−2|(3/2)x − 5| > −4 → |(3/2)x − 5| < 2 → −2 < (3/2)x − 5 < 2 → 3 < (3/2)x < 7 → 2 < x < 14/3. Interval (2, 14/3).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LA03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 96,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve and express on a number line: (i) |6x + 18| ≤ 24 (ii) |3x − 2| ≤ 12.",
+   "ans": "(i) −24 ≤ 6x + 18 ≤ 24 → −7 ≤ x ≤ 1; [−7, 1]. (ii) −12 ≤ 3x − 2 ≤ 12 → −10/3 ≤ x ≤ 14/3; [−10/3, 14/3].",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: 4x/(x² − 3x + 2) − 4/(1 − x) − 5/(x − 2).",
+   "ans": "= 4x/((x − 1)(x − 2)) + 4/(x − 1) − 5/(x − 2) = [4x + 4(x − 2) − 5(x − 1)]/((x − 1)(x − 2)) = (3x − 3)/((x − 1)(x − 2)) = 3/(x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: 1/(x + 1) − 2/(x + 2) − (2x + 3)/(x² + 3x + 2).",
+   "ans": "LCM (x + 1)(x + 2): [(x + 2) − 2(x + 1) − (2x + 3)]/((x + 1)(x + 2)) = (−3x − 3)/((x + 1)(x + 2)) = −3/(x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 100,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: 2x/(x + y) − y/(x − y) − 2y²/(x² − y²).",
+   "ans": "[2x(x − y) − y(x + y) − 2y²]/(x² − y²) = (2x² − 3xy − 3y²)/(x² − y²).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: 1/(x² − 4x + 3) + 1/(x² − 3x + 2) − 1/(x² − 5x + 6).",
+   "ans": "= 1/((x − 1)(x − 3)) + 1/((x − 1)(x − 2)) − 1/((x − 2)(x − 3)) = [(x − 2) + (x − 3) − (x − 1)]/((x − 1)(x − 2)(x − 3)) = (x − 4)/((x − 1)(x − 2)(x − 3)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 101,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: (x + 2)/(x² − x − 12) − x/(x² + 6x + 9).",
+   "ans": "= (x + 2)/((x − 4)(x + 3)) − x/(x + 3)² = [(x + 2)(x + 3) − x(x − 4)]/((x − 4)(x + 3)²) = (9x + 6)/((x − 4)(x + 3)²).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 102,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: (x² − x − 6)/(x² − x − 20) ÷ {(x³ − 3x²)/(x² + 4x) × (x³ − 5x² − 14x)/(x² − 12x + 35)}.",
+   "ans": "Bracket = x²(x − 3)/(x(x + 4)) × x(x − 7)(x + 2)/((x − 5)(x − 7)) = x²(x − 3)(x + 2)/((x + 4)(x − 5)). First = (x − 3)(x + 2)/((x − 5)(x + 4)). Quotient = 1/x².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LA07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 102,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: (2x² − 98)/(x³ − 125) × (x² − 3x − 10)/(3x − 21) ÷ (x² + 5x − 14)/(x² + 5x + 25).",
+   "ans": "= 2(x − 7)(x + 7)/((x − 5)(x² + 5x + 25)) × (x − 5)(x + 2)/(3(x − 7)) × (x² + 5x + 25)/((x + 7)(x − 2)) = 2(x + 2)/(3(x − 2)).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-LA01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If a = 5i − 7j, b = −i − j and c = 2i + 3j, find a unit vector parallel to a + b − 3c.",
+   "ans": "a + b − 3c = (5 − 1 − 6)i + (−7 − 1 − 9)j = −2i − 17j. |…| = √(4 + 289) = √293. Unit vector = (−2i − 17j)/√293.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-LA02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If a = 3i − j, b = −2i + 4j and c = i + 2j, find a unit vector parallel to 3a − 2c + 4b.",
+   "ans": "3a = 9i − 3j; −2c = −2i − 4j; 4b = −8i + 16j. Sum = −i + 9j. |…| = √82. Unit vector = (−i + 9j)/√82.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-LA03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 116,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If P(2, 4) and Q(−5, 3), find (i) PQ in the form xi + yj (ii) |PQ| (iii) a unit vector along PQ.",
+   "ans": "(i) −7i − j. (ii) √50 = 5√2. (iii) (−7i − j)/(5√2).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-LA04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 124,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If a = 2i − j, b = 3i + j and c = 4i + j, find (i) 5b − a + c (ii) 8a + b + 5c (iii) c + b − 4a.",
+   "ans": "(i) 17i + 7j. (ii) 16i − 8j + 3i + j + 20i + 5j = 39i − 2j. (iii) −i + 6j.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LB01",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 20,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the real and imaginary parts of (i) ((3 + 2i)/(4 + 3i))⁻¹ (ii) ((1 − 2i)/(1 + i))².",
+   "ans": "(i) (4 + 3i)/(3 + 2i) = (4 + 3i)(3 − 2i)/13 = (18 + i)/13; Re = 18/13, Im = 1/13. (ii) (1 − 2i)/(1 + i) = (1 − 2i)(1 − i)/2 = (−1 − 3i)/2; squared = (1 + 6i − 9)/4 = −2 + (3/2)i; Re = −2, Im = 3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LB02",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 20,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the real and imaginary parts of ((2 − i)/(2 + i))⁻².",
+   "ans": "(2 − i)/(2 + i) = (2 − i)²/5 = (3 − 4i)/5. Its square = (9 − 24i − 16)/25 = (−7 − 24i)/25. Inverse: 25/(−7 − 24i) = 25(−7 + 24i)/625 = (−7 + 24i)/25; Re = −7/25, Im = 24/25.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C1-LB03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 21,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If z₁ = 5 + 4i and z₂ = 3 + 2i, find (i) z₁z₂ and |z₁z₂| (ii) z₁/z₂ and z̄₁z̄₂.",
+   "ans": "(i) z₁z₂ = 15 + 10i + 12i + 8i² = 7 + 22i; |z₁z₂| = √(49 + 484) = √533. (ii) z₁/z₂ = (5 + 4i)(3 − 2i)/13 = (23 + 2i)/13; z̄₁z̄₂ = (5 − 4i)(3 − 2i) = 7 − 22i.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve by factorization: (3x − 8)/(x − 2) = (5x − 2)/(x + 5), x ≠ 2, −5.",
+   "ans": "(3x − 8)(x + 5) = (5x − 2)(x − 2) → 3x² + 7x − 40 = 5x² − 12x + 4 → 2x² − 19x + 44 = 0 → (2x − 11)(x − 4) = 0; x = 4, 11/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve by factorization: 1/(x − 1) − 1/(x + 3) = 1/35, x ≠ 1, −3.",
+   "ans": "4/((x − 1)(x + 3)) = 1/35 → x² + 2x − 3 = 140 → x² + 2x − 143 = 0 → (x + 13)(x − 11) = 0; x = 11, −13.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve by completing the square: 12x² + 7x = 12.",
+   "ans": "x² + (7/12)x = 1 → (x + 7/24)² = 1 + 49/576 = 625/576 → x + 7/24 = ±25/24; x = 3/4, −4/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve by completing the square: (x + 3)/(2x − 7) = (2x − 1)/(x − 3), x ≠ 7/2, 3.",
+   "ans": "(x + 3)(x − 3) = (2x − 1)(2x − 7) → x² − 9 = 4x² − 16x + 7 → 3x² − 16x + 16 = 0 → x² − (16/3)x = −16/3 → (x − 8/3)² = 64/9 − 48/9 = 16/9 → x − 8/3 = ±4/3; x = 4, 4/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 29,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Use the quadratic formula to solve (x + 4)/(x − 4) + (x − 2)/(x − 3) = 6⅓, x ≠ 4, 3.",
+   "ans": "3[(x + 4)(x − 3) + (x − 2)(x − 4)] = 19(x − 4)(x − 3) → 3(2x² − 5x − 4) = 19x² − 133x + 228 → 13x² − 118x + 240 = 0. x = [118 ± √(13924 − 12480)]/26 = (118 ± 38)/26; x = 6, 40/13.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 46,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve 2x² − x − 10 = 0 by (i) factorization (ii) quadratic formula.",
+   "ans": "(i) 2x² − 5x + 4x − 10 = (2x − 5)(x + 2) = 0; x = 5/2, −2. (ii) x = [1 ± √(1 + 80)]/4 = (1 ± 9)/4 = 5/2, −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C2-LB07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 46,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve 8x² = x + 7 by completing the square.",
+   "ans": "x² − x/8 = 7/8 → (x − 1/16)² = 7/8 + 1/256 = 225/256 → x − 1/16 = ±15/16; x = 1, −7/8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LB01",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 80,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve by Cramer's rule: 2x + y = 5, x + 3y = 3.",
+   "ans": "|A| = 6 − 1 = 5. |Aₓ| = |5 1; 3 3| = 12; |A_y| = |2 5; 1 3| = 1. x = 12/5, y = 1/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LB02",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 80,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "4 knives and 6 forks cost Rs. 136, whereas 6 knives and 5 forks cost Rs. 164. Find the cost of a knife and a fork by using matrices.",
+   "ans": "4x + 6y = 136, 6x + 5y = 164. |A| = 20 − 36 = −16. x = |136 6; 164 5|/−16 = (680 − 984)/−16 = 19; y = |4 136; 6 164|/−16 = (656 − 816)/−16 = 10. Knife Rs. 19, fork Rs. 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C3-LB03",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 80,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find two numbers by using matrices such that twice the first added to the second makes 21 and twice the second added to the first makes 27.",
+   "ans": "2x + y = 21, x + 2y = 27. |A| = 3. x = (42 − 27)/3 = 5, y = (54 − 21)/3 = 11. Numbers 5 and 11.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LB01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "For f(x) = 2/x, x ≠ 0 and g(x) = 2x² − 1, find (i) (fog)(x) (ii) (gof)(x) (iii) (fof)(x) (iv) (gog)(x).",
+   "ans": "(i) 2/(2x² − 1). (ii) 2(2/x)² − 1 = 8/x² − 1. (iii) 2/(2/x) = x. (iv) 2(2x² − 1)² − 1 = 8x⁴ − 8x² + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LB02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The functions f and g are defined by f(x) = 4x + 2 and g(x) = 6x − 18. (i) Find f⁻¹(x) and g⁻¹(x). (ii) Find x if f⁻¹(x) = g⁻¹(x).",
+   "ans": "(i) f⁻¹(x) = (x − 2)/4; g⁻¹(x) = (x + 18)/6. (ii) (x − 2)/4 = (x + 18)/6 → 6x − 12 = 4x + 72 → x = 42.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LB03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find f⁻¹(x) for f(x) = (x + 1)/(3x − 2), x ≠ 2/3, and verify f(f⁻¹(x)) = x.",
+   "ans": "y(3x − 2) = x + 1 → x(3y − 1) = 2y + 1 → f⁻¹(x) = (2x + 1)/(3x − 1), x ≠ 1/3. f(f⁻¹(x)) = [(2x + 1)/(3x − 1) + 1]/[3(2x + 1)/(3x − 1) − 2] = (5x)/(5) = x.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LB04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 88,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Verify that f(f⁻¹(x)) = f⁻¹(f(x)) = x for (i) f(x) = 7x − 4 (ii) f(x) = (x − 3)/4.",
+   "ans": "(i) f⁻¹(x) = (x + 4)/7; f(f⁻¹) = x + 4 − 4 = x; f⁻¹(f) = (7x − 4 + 4)/7 = x. (ii) f⁻¹(x) = 4x + 3; f(4x + 3) = x; f⁻¹((x − 3)/4) = x − 3 + 3 = x.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LB05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 96,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Given f(x) = 3x + 7, find (i) f⁻¹(x) (ii) the value of x for which f(x) = f⁻¹(x).",
+   "ans": "(i) f⁻¹(x) = (x − 7)/3. (ii) 3x + 7 = (x − 7)/3 → 9x + 21 = x − 7 → x = −7/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C4-LB06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 92,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Plot the graph of f(x) = 2|x + 4| − 3.",
+   "ans": "Vertex (−4, −3). Table: x = −7, −6, −5, −4, −3, −2, −1 gives f = 3, 1, −1, −3, −1, 1, 3. V-shaped graph opening upward, symmetric about x = −4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LB01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 110,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Simplify: [a² − (b − c)²]/[(a + b)² − c²] × [a² − (b + c)²]/[(a − b)² − c²].",
+   "ans": "Numerators (a − b + c)(a + b − c)(a − b − c)(a + b + c); denominators (a + b − c)(a + b + c)(a − b − c)(a − b + c). Answer 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LB02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 106,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve: (i) 5x⁴ − 19x² + 12 = 0 (ii) x⁴ − 16x² + 63 = 0.",
+   "ans": "(i) x² = 4/5 or 3 → x = ±2/√5, ±√3. (ii) x² = 7 or 9 → x = ±√7, ±3.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C5-LB03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 106,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve the equation 4x⁴ − 27x² + 18 = 0.",
+   "ans": "Let x² = y: 4y² − 27y + 18 = 0 → 4y² − 24y − 3y + 18 = 4y(y − 6) − 3(y − 6) = (4y − 3)(y − 6) = 0. x² = 3/4 → x = ±√3/2; x² = 6 → x = ±√6.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-LB01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 117,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Which of the following pairs are parallel: (i) a = 5i − 4j, b = 6i − 3j (ii) a = 3i − 7j, b = 6i − 14j? Also find a vector of magnitude 10 parallel to 6i + 8j.",
+   "ans": "(i) 5/6 ≠ −4/−3, not parallel. (ii) b = 2a, parallel. |6i + 8j| = 10, so the vector is 6i + 8j (or −6i − 8j in the opposite direction).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C6-LB02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 124,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find |AB| for (i) A(7, 7), B(−12, 0) (ii) A(9, 3), B(2, 11), and a unit vector along each.",
+   "ans": "(i) AB = −19i − 7j, |AB| = √410, unit (−19i − 7j)/√410. (ii) AB = −7i + 8j, |AB| = √113, unit (−7i + 8j)/√113.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LA01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 142,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Calculate the area of ΔABC in which c = 3.1 cm, γ = 44°, α = 36°.",
+   "ans": "β = 100°. Area = c² sin α sin β/(2 sin γ) = 9.61 sin 36° sin 100°/(2 sin 44°) ≈ 4.00 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LA02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Calculate the area of ΔABC in which a = 5.3 cm, b = 4.7 cm, c = 8.2 cm.",
+   "ans": "s = 9.1. Area = √(9.1 × 3.8 × 4.4 × 0.9) ≈ 11.70 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LA03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In ΔABC, a = 7 cm, b = 8 cm and γ = 38°. Find c and the area of the triangle.",
+   "ans": "c² = 49 + 64 − 112 cos 38° ≈ 24.74 → c ≈ 4.97 cm. Area = ½(7)(8) sin 38° ≈ 17.24 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-LA01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Prove that two chords of a circle which are equidistant from the centre are congruent.",
+   "ans": "Let AB, CD be chords with OM ⊥ AB, ON ⊥ CD, OM = ON. In right ΔOMA and ΔONC: OA = OC (radii), OM = ON (given), so ΔOMA ≅ ΔONC (H.S.) and AM = CN. Since perpendiculars from the centre bisect chords, AB = 2AM = 2CN = CD.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-LA02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Prove that if two chords of a circle are congruent, then they are equidistant from the centre.",
+   "ans": "AB = CD, OM ⊥ AB, ON ⊥ CD. Then AM = AB/2 = CD/2 = CN. In right ΔOAM and ΔOCN: OA = OC, AM = CN, so the triangles are congruent (H.S.) and OM = ON.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-LA01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 157,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Prove that the two tangents drawn to a circle from a point outside it are equal in length.",
+   "ans": "Let PA, PB be tangents from P to a circle with centre O. OA ⊥ PA, OB ⊥ PB (radius ⊥ tangent). In right ΔOAP and ΔOBP: OP common hypotenuse, OA = OB (radii). So ΔOAP ≅ ΔOBP (H.S.) and PA = PB.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-LA02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 160,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "(i) A flagpole is 7 m from the centre of a circular fountain of radius 3 m; find the length of each tangent rope. (ii) Two circles of radii 5 cm and 7 cm touch externally; find the distance between their centres.",
+   "ans": "(i) √(49 − 9) = √40 ≈ 6.32 m. (ii) 5 + 7 = 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-LA01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a circle of radius 1.5 cm and draw a tangent at point P, when P is at a distance of 8 cm from its centre.",
+   "ans": "Construction: draw circle with centre O, radius 1.5 cm; take OP = 8 cm; bisect OP at M; with centre M, radius MP draw a semi-circle cutting the circle at T; join PT and produce; PT is the tangent. Check: PT = √(8² − 1.5²) ≈ 7.86 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-LA02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a circle of radius 1.6 cm. Draw two tangents to it that meet at an angle of 30°.",
+   "ans": "Draw diameter AOB; draw BP ⊥ AB at B; draw ∠AOC = 30° with C on the circle; draw CP ⊥ OC at C meeting BP at P. Tangents BP and CP meet at 30° (∠BOC = 150°, ∠BPC = 30°).",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-LA03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 171,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Take three non-collinear points (locations of lamp posts in a park) P, Q and R and construct a circle passing through all of them. Write the steps of construction.",
+   "ans": "Join Q to P and R; draw DE the right bisector of PQ; draw FG the right bisector of QR; DE and FG meet at O; with centre O and radius OP = OQ = OR draw the circle.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-LA04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a tangent to an arc PQR at point P when P is an end point of the arc. Write the steps.",
+   "ans": "Take a point A on the arc and join P to A; draw right angle PAN so that AN cuts the arc at B; join B to P; construct ∠APR = ∠ABP; produce RP towards P; RPQ is the required tangent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-LA01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 186,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find Q₁, Q₃, median, range and IQR for 3, 6, 8, 4, 7, 5, 10, 11, 13, 9, 14, 12, 15, 16, 17, and draw a box-and-whisker plot.",
+   "ans": "Q₁ = 6, median = 10, Q₃ = 14, range = 14, IQR = 8. Box from 6 to 14 with line at 10; whiskers to 3 and 17.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-LA02",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the range, variance and standard deviation of the first 23 odd numbers.",
+   "ans": "Numbers 1, 3, …, 45. Range = 44. Mean = 23. σ² = (n² − 1)/3 with n = 23 → 528/3 = 176. σ ≈ 13.27.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-LA01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Draw a tree diagram for tossing three coins and find the probability of getting (i) exactly two heads (ii) at least one tail.",
+   "ans": "S has 8 outcomes. (i) {HHT, HTH, THH}: 3/8. (ii) 1 − P(HHH) = 7/8.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-LA02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 205,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two dice are thrown. Find the probability of getting (i) a sum of 5 or 7 (ii) a doublet or a sum of 11.",
+   "ans": "(i) sum 5: 4, sum 7: 6 → 10/36 = 5/18. (ii) doublets 6, sum 11: 2, mutually exclusive → 8/36 = 2/9.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LB01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve the triangle ABC, in which b = 4.8 cm, a = 4 cm, β = 71°.",
+   "ans": "sin α = 4 sin 71°/4.8 ≈ 0.788 → α ≈ 52.0°. γ = 180° − 71° − 52° ≈ 57.0°. c = 4.8 sin 57°/sin 71° ≈ 4.26 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LB02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve the triangle ABC, in which a = 6.1 cm, b = 8.4 cm, α = 42°.",
+   "ans": "sin β = 8.4 sin 42°/6.1 ≈ 0.921 → β ≈ 67.1° or 112.9°. Case 1: γ ≈ 70.9°, c = 6.1 sin 70.9°/sin 42° ≈ 8.61 cm. Case 2: γ ≈ 25.1°, c ≈ 3.87 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LB03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Solve the triangle ABC, in which a = 6 cm, α = 55°, γ = 60°.",
+   "ans": "β = 65°. b = 6 sin 65°/sin 55° ≈ 6.64 cm. c = 6 sin 60°/sin 55° ≈ 6.34 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LB04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In ΔABC, a = 3, b = 5, c = 7. Find α, β and γ.",
+   "ans": "cos α = (25 + 49 − 9)/70 = 13/14 → α ≈ 21.8°. cos β = (9 + 49 − 25)/42 = 11/14 → β ≈ 38.2°. γ = 180° − 60° = 120°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C7-LB05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Calculate the area of ΔABC in which a = 10 cm, α = 62°, β = 69°.",
+   "ans": "γ = 49°. Area = a² sin β sin γ/(2 sin α) = 100 sin 69° sin 49°/(2 sin 62°) ≈ 39.9 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-LB01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 148,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In a circular fountain of radius 8 m, a pipe AB = 12 m spans across it. O is the centre. Find the distance from O to the chord AB, and explain the theorem used.",
+   "ans": "The perpendicular from the centre bisects the chord, so BM = 6 m. OM = √(8² − 6²) = √28 ≈ 5.29 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-LB02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 149,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A chord AB of 24 m is across a circular arch of radius 13 m. Find the height of the chord from the centre. Also find the length of a chord 12 m from the centre.",
+   "ans": "OM = √(13² − 12²) = 5 m. For distance 12 m: half chord = √(169 − 144) = 5 m, chord = 10 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C8-LB03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 150,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "(i) Calculate the length of a chord at distance 5 cm from the centre of a circle of radius 13 cm. (ii) A chord 8 cm long is 3 cm from the centre; find the radius.",
+   "ans": "(i) 2√(169 − 25) = 24 cm. (ii) √(16 + 9) = 5 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-LB01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 163,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find the area of the sector of a circle having central angle 60° and radius 7 cm. Also find the length of the arc.",
+   "ans": "θ = 60π/180 ≈ 1.047 rad. A = ½(49)(1.047) ≈ 25.65 cm². ℓ = 7(1.047) ≈ 7.33 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-LB02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 164,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The length of an arc and the area of a sector of a circle are 5 cm and 25 cm². Find the radius and the central angle.",
+   "ans": "A = ½rℓ → 25 = ½r(5) → r = 10 cm. θ = ℓ/r = 1/2 radian.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-LB03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The perimeter and area of a sector are 14 cm and 10 cm². Find the radius and the central angle.",
+   "ans": "2r + ℓ = 14, ½rℓ = 10 → ℓ = 20/r → 2r + 20/r = 14 → r² − 7r + 10 = 0 → r = 5 or 2. r = 5: ℓ = 4, θ = 0.8 rad. r = 2: ℓ = 10, θ = 5 rad.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C9-LB04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 165,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Find ℓ and the area of the sector when r = 3 cm and θ = 45°. Also find θ when ℓ = 5.6 cm and r = 2 cm.",
+   "ans": "θ = π/4: ℓ = 3π/4 ≈ 2.36 cm; A = ½(9)(π/4) ≈ 3.53 cm². θ = 5.6/2 = 2.8 rad.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-LB01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 174,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a tangent to an arc ABC from a point P outside the arc. Write the steps.",
+   "ans": "Join A to P cutting the arc at Q; find midpoint M of AP; on AP as diameter draw a semi-circle; draw QS ⊥ AP cutting the semi-circle at R; with radius RP draw an arc cutting ABC at D; join PD and produce; PD is the tangent at D.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C10-LB02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 175,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Two decorative fences touch a circular flower bed of radius 2.1 cm and meet outside it at 30°. Draw the two tangents.",
+   "ans": "Draw circle radius 2.1 cm, diameter AOB; tangent at B (⊥ AB); ∠AOC = 30°; tangent at C (⊥ OC) meets the first at P; ∠BPC = 30°.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-LB01",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Machine A output (units): 98, 100, 102, 101, 99. Machine B output: 95, 100, 105, 90, 110. (i) Which machine has better performance? (ii) Which machine is more consistent?",
+   "ans": "Mean A = 100, mean B = 100: equal performance. σ²(A) = 10/5 = 2, σ(A) ≈ 1.41. σ²(B) = 250/5 = 50, σ(B) ≈ 7.07. Machine A is more consistent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-LB02",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 192,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Ali's scores: 72, 68, 74, 70, 76; Rooma's: 72, 65, 80, 68, 75. Who performed better on average and who was more consistent?",
+   "ans": "Both means = 72. σ²(Ali) = 40/5 = 8, σ ≈ 2.83. σ²(Rooma) = 138/5 = 27.6, σ ≈ 5.25. Equal average; Ali more consistent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-LB03",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A group of 7 workers assembled 52, 55, 50, 53, 54, 56, 52 items. Find the variance and standard deviation.",
+   "ans": "Σx = 372, x̄ ≈ 53.14. Σx² = 19794. σ² = 19794/7 − (372/7)² ≈ 2827.71 − 2824.16 ≈ 3.55. σ ≈ 1.88.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C11-LB04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 193,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Monthly sales (lacs) — A: 5.5, 5.7, 5.4, 5.6, 5.8, 5.6; B: 5.5, 6.5, 4.5, 6.0, 5.0, 6.0. Compare their performance and consistency.",
+   "ans": "Mean A = 5.6, mean B ≈ 5.58: A slightly better. σ(A) ≈ 0.129, σ(B) ≈ 0.672. A is far more consistent.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-LB01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A dice is rolled and a coin is tossed together. (i) Find the sample space by drawing a possibility diagram. (ii) Find the sample space by sketching a tree diagram. (iii) What is the probability of getting a tail and an even number?",
+   "ans": "(i)/(ii) S = {(H,1), …, (H,6), (T,1), …, (T,6)}; n(S) = 12 (table 2 × 6; tree with branches H, T each splitting into 1–6). (iii) {(T,2), (T,4), (T,6)}: 3/12 = 1/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-LB02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 202,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two dice are rolled. Find the probability that the sum of outcomes is (i) equal to 4 (ii) greater than 10 (iii) less than 13.",
+   "ans": "n(S) = 36. (i) {(1,3), (2,2), (3,1)}: 3/36 = 1/12. (ii) {(5,6), (6,5), (6,6)}: 1/12. (iii) all 36: probability 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M10-C12-LB03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 204,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A game consists of spinning an arrow that rests on one of 1, 2, …, 12. Find the probability that it points to (i) 7 (ii) a prime number (iii) a composite number.",
+   "ans": "(i) 1/12. (ii) {2, 3, 5, 7, 11}: 5/12. (iii) {4, 6, 8, 9, 10, 12}: 6/12 = 1/2.",
+   "status": "draft"
+  }
+ ]
+}

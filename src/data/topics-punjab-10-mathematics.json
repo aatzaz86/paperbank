@@ -1,0 +1,426 @@
+{
+ "book": "Mathematics 10 (PCTB new curriculum; 2025-26 English medium edition)",
+ "note": "No chapter is removed for 2027; ALP 2026-27 (1266) removes the topics marked removed, and some exercises inside live topics.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "name": "Imaginary unit, powers of i, complex numbers and equality",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "name": "Operations on complex numbers and their properties",
+    "page": 5,
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "name": "Argand diagram and conjugate of a complex number",
+    "page": 9,
+    "removed": false
+   },
+   {
+    "sec": "1.3.3",
+    "name": "Properties of complex conjugate (with proofs)",
+    "page": 11,
+    "removed": true
+   },
+   {
+    "sec": "1.4",
+    "name": "Modulus of a complex number",
+    "page": 14,
+    "removed": false
+   },
+   {
+    "sec": "1.4.1",
+    "name": "Properties of modulus (with proofs)",
+    "page": 14,
+    "removed": true
+   },
+   {
+    "sec": "1.5",
+    "name": "Real and imaginary parts of complex expressions",
+    "page": 17,
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "name": "Simultaneous linear equations with complex coefficients",
+    "page": 19,
+    "removed": true
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "name": "Quadratic equations: factorization, completing the square, quadratic formula",
+    "page": 23,
+    "removed": false
+   },
+   {
+    "sec": "2.1.1d",
+    "name": "Solution of quadratic equations by graphs",
+    "page": 27,
+    "removed": true
+   },
+   {
+    "sec": "2.2",
+    "name": "Points of intersection of lines with the axes and with each other",
+    "page": 29,
+    "removed": false
+   },
+   {
+    "sec": "2.2.3",
+    "name": "Intersection of a linear and a quadratic function graphically",
+    "page": 31,
+    "removed": true
+   },
+   {
+    "sec": "2.3",
+    "name": "Roots and coefficients; forming quadratic equations",
+    "page": 32,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "name": "Discriminant and nature of roots",
+    "page": 37,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "name": "Quadratic inequalities in one unknown",
+    "page": 39,
+    "removed": true
+   },
+   {
+    "sec": "2.6",
+    "name": "Changing the subject of a formula",
+    "page": 41,
+    "removed": false
+   },
+   {
+    "sec": "2.7",
+    "name": "Applications of quadratic equations",
+    "page": 43,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "name": "Matrices: notation, order, equal matrices",
+    "page": 47,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "name": "Types of matrices and transpose",
+    "page": 50,
+    "removed": false
+   },
+   {
+    "sec": "3.3",
+    "name": "Addition, subtraction and scalar multiplication",
+    "page": 53,
+    "removed": false
+   },
+   {
+    "sec": "3.4",
+    "name": "Multiplication of matrices",
+    "page": 58,
+    "removed": false
+   },
+   {
+    "sec": "3.4.2",
+    "name": "Associative and distributive laws of multiplication",
+    "page": 62,
+    "removed": true
+   },
+   {
+    "sec": "3.5",
+    "name": "Determinant, singular matrices, adjoint and inverse",
+    "page": 65,
+    "removed": false
+   },
+   {
+    "sec": "3.6",
+    "name": "Solving linear equations by matrices and Cramer's rule",
+    "page": 71,
+    "removed": false
+   },
+   {
+    "sec": "3.7",
+    "name": "Applications of matrices in real-world problems",
+    "page": 75,
+    "removed": true
+   },
+   {
+    "sec": "3.8",
+    "name": "Role of mathematics in science and technology",
+    "page": 77,
+    "removed": true
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "name": "Functions: domain, range, operations, composition, inverse",
+    "page": 81,
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "name": "Absolute value functions and their graphs",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "name": "Absolute value equations",
+    "page": 90,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "name": "Absolute value inequalities",
+    "page": 91,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "name": "Real-life problems involving functions",
+    "page": 92,
+    "removed": true
+   },
+   {
+    "sec": "4.6",
+    "name": "Real-life problems on absolute value functions",
+    "page": 93,
+    "removed": true
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "name": "Algebraic fractions and lowest form",
+    "page": 97,
+    "removed": false
+   },
+   {
+    "sec": "5.2",
+    "name": "Operations on algebraic fractions",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "name": "Equations reducible to quadratic form",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "5.3.2",
+    "name": "Exponential, reciprocal and (x+a)(x+b)(x+c)(x+d) = k equations",
+    "page": 103,
+    "removed": true
+   },
+   {
+    "sec": "5.4",
+    "name": "Real-world problems on fractions and equations",
+    "page": 107,
+    "removed": true
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "name": "Plane and quadrants",
+    "page": 112,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "name": "Vectors: types, magnitude, unit vectors, parallel vectors",
+    "page": 112,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "name": "Addition of vectors",
+    "page": 117,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "name": "Subtraction of vectors",
+    "page": 118,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "name": "Multiplication of a vector by a scalar",
+    "page": 118,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "name": "Translation by a vector",
+    "page": 119,
+    "removed": true
+   },
+   {
+    "sec": "6.7",
+    "name": "Geometric problems involving vectors",
+    "page": 120,
+    "removed": true
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "name": "Trigonometric ratios of any angle, signs and allied angles",
+    "page": 126,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "name": "Oblique triangles: law of sines, law of cosines, area",
+    "page": 131,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "name": "Trigonometric problems in three dimensions",
+    "page": 134,
+    "removed": true
+   },
+   {
+    "sec": "7.5",
+    "name": "Three-figure bearings",
+    "page": 138,
+    "removed": true
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.0",
+    "name": "Circle: basic terms (chord, arc, sector, segment)",
+    "page": 144,
+    "removed": false
+   },
+   {
+    "sec": "8.1",
+    "name": "Theorems on chords of a circle",
+    "page": 147,
+    "removed": false
+   },
+   {
+    "sec": "8.1.6",
+    "name": "Theorems on congruent arcs, chords and central angles",
+    "page": 151,
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "name": "Tangents and angle theorems of a circle",
+    "page": 156,
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "name": "Arc length and area of a sector",
+    "page": 163,
+    "removed": false
+   }
+  ],
+  "10": [
+   {
+    "sec": "10.1",
+    "name": "Construction of a circle (centre, three points, completing with centre)",
+    "page": 169,
+    "removed": false
+   },
+   {
+    "sec": "10.1.4",
+    "name": "Complete a circle without finding its centre",
+    "page": 170,
+    "removed": true
+   },
+   {
+    "sec": "10.2",
+    "name": "Tangents to arcs and circles",
+    "page": 171,
+    "removed": false
+   }
+  ],
+  "11": [
+   {
+    "sec": "11.1",
+    "name": "Cumulative frequency table",
+    "page": 177,
+    "removed": false
+   },
+   {
+    "sec": "11.1.1",
+    "name": "Ogive and its construction",
+    "page": 178,
+    "removed": true
+   },
+   {
+    "sec": "11.2",
+    "name": "Quartiles, deciles, percentiles; box-and-whisker plots",
+    "page": 179,
+    "removed": false
+   },
+   {
+    "sec": "11.3",
+    "name": "Scatter diagram, correlation and line of best fit",
+    "page": 183,
+    "removed": false
+   },
+   {
+    "sec": "11.4",
+    "name": "Range, variance and standard deviation (ungrouped data)",
+    "page": 188,
+    "removed": false
+   },
+   {
+    "sec": "11.4.4",
+    "name": "Variance and standard deviation for grouped data",
+    "page": 191,
+    "removed": true
+   }
+  ],
+  "12": [
+   {
+    "sec": "12.1",
+    "name": "Probability: sample space, events, diagrams",
+    "page": 197,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "name": "Addition law for mutually exclusive events",
+    "page": 205,
+    "removed": false
+   },
+   {
+    "sec": "12.2.2",
+    "name": "Addition law for non-mutually exclusive events",
+    "page": 205,
+    "removed": true
+   },
+   {
+    "sec": "12.3",
+    "name": "Multiplication law (independent and dependent events)",
+    "page": 208,
+    "removed": true
+   }
+  ]
+ }
+}
