@@ -6,7 +6,7 @@ import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLa
 import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
-import type { Paper, QItem } from "@/lib/types";
+import type { BoardPattern, Paper, QItem } from "@/lib/types";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
@@ -34,6 +34,12 @@ function pickTag(i: QItem): string | null {
   if (i.source !== "board") return null;
   if (i.st === "rem") return NOT_2027;
   return (i.asked ?? 0) >= 2 ? `Board · asked ${i.asked}×` : `Board ${paperLabel(i.papers![0])}`;
+}
+
+/** "15 MCQs, 27 short and 5 long questions" — what a full paper of the subject has. */
+function fullPaperText(p: BoardPattern): string {
+  const n = (t: string) => p.sections.filter((x) => x.type === t).reduce((k, x) => k + ("given" in x ? (x as { given: number }).given : 0), 0);
+  return `${n("mcq")} MCQs, ${n("short")} short and ${p.sections.filter((x) => x.type === "long").length} long questions`;
 }
 
 export function App() {
@@ -271,7 +277,11 @@ export function App() {
               <p className="hint">Short questions print in groups of {opts.shortGroupSize}, like the board paper. Long questions keep the parts (a) and (b) you chose.</p>
             </fieldset>
           }
-          notes={<p className="draft">Textbook-based questions are drafts awaiting teacher review. Board-paper questions are tagged on screen (tags don’t print).</p>}
+          fullMarks={pattern.total}
+          notes={<>
+            {paper.totalMarks !== pattern.total && <p className="warn">This paper is {paper.totalMarks} marks. A full {book.label} paper is {pattern.total} marks ({fullPaperText(pattern)}); add questions on the previous screen to reach it.</p>}
+            <p className="draft">Textbook-based questions are drafts awaiting teacher review. Board-paper questions are tagged on screen (tags don’t print).</p>
+          </>}
         />
       </>
     );
@@ -303,7 +313,13 @@ export function App() {
               {testSize.mcq + testSize.short + testSize.long === 0 && <p className="hint">Add at least one type of question.</p>}
             </fieldset>
           }
-          notes={<p className="draft">Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print).</p>}
+          fullMarks={testScope === "chapter" ? undefined : pattern.total}
+          notes={<>
+            {paper.totalMarks < pattern.total && (testScope === "chapter"
+              ? <p className="hint">A chapter test is a short class test ({paper.totalMarks} marks). For a full {pattern.total}-mark paper choose “Half book test” or “Full book test”.</p>
+              : <p className="warn">This test is {paper.totalMarks} marks, not the full {pattern.total}: the chosen chapters{Object.values(typeChs).some((l) => l?.length) ? " (for each type of question)" : ""} do not have enough questions. Choose “All” chapters for each type, or more questions, to fill it.</p>)}
+            <p className="draft">Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print).</p>
+          </>}
         />
       </>
     );

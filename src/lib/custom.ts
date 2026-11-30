@@ -241,16 +241,16 @@ export interface TestSize {
   long: number; // long questions, each with a part (a) and a part (b)
 }
 
-/** Default sizes: chapter test ≈ 27 marks, half book ≈ 50 marks, full book = 60 marks like the board paper. */
+/** Default sizes (science): chapter test ≈ 27 marks; half book and full book = the full 60 marks like the board paper. */
 export const TEST_SIZES: Record<TestScope, TestSize> = {
   chapter: { mcq: 8, short: 8, long: 2 },
-  half: { mcq: 12, short: 16, long: 3 },
+  half: { mcq: 12, short: 24, long: 3 },
   full: { mcq: 12, short: 24, long: 3 },
 };
 
 export const TEST_OPTIONS: Record<TestScope, CustomOptions> = {
   chapter: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 1, objectiveMin: 10, subjectiveMin: 50 },
-  half: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 2, objectiveMin: 15, subjectiveMin: 90 },
+  half: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 2, objectiveMin: 15, subjectiveMin: 105 },
   full: { shortGroupSize: 8, shortAttemptPerGroup: 5, longAttempt: 2, objectiveMin: 15, subjectiveMin: 105 },
 };
 
@@ -353,13 +353,13 @@ export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: T
   const uneven = shorts.some((x) => x.given !== r.group || x.attempt !== r.attempt);
   const size: TestSize =
     scope === "chapter" ? { mcq: 8, short: r.group, long: 2 } :
-    scope === "half" ? { mcq: 12, short: 2 * r.group, long: 3 } :
+    // half book and full book are both full papers (the subject's full marks), like the board paper
     { mcq: mcqGiven, short: uneven ? shorts.reduce((n, x) => n + x.given, 0) : 3 * r.group, long: longs };
-  const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "full" ? longAttempt : TEST_OPTIONS[scope].longAttempt });
-  if (uneven && scope === "full") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt }));
+  const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "chapter" ? TEST_OPTIONS.chapter.longAttempt : longAttempt });
+  if (uneven && scope !== "chapter") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt }));
   // smaller tests of such a subject use plain groups of 8 (attempt 5): one chapter may have only 10 exercise questions
-  if (uneven && scope !== "full") {
-    size.short = scope === "chapter" ? 8 : 16;
+  if (uneven && scope === "chapter") {
+    size.short = 8;
     Object.assign(opts, { shortGroupSize: 8, shortAttemptPerGroup: 5 });
   }
   return { size, opts };

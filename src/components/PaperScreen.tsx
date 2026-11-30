@@ -30,9 +30,11 @@ interface Props {
   extra?: ReactNode;
   /** Extra buttons in the top bar, next to Print. */
   actions?: ReactNode;
+  /** The subject's full marks (board paper); the bar says so when this paper has fewer. */
+  fullMarks?: number;
 }
 
-export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onNew, newLabel = "New questions", tagFor, notes, extra, actions }: Props) {
+export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onNew, newLabel = "New questions", tagFor, notes, extra, actions, fullMarks }: Props) {
   // This screen only appears after a click, never during the static build, so reading saved details here is safe.
   const [school, setSchool] = useState<SchoolDetails>(loadSchool);
   const [set, setSet] = useState(0);
@@ -171,7 +173,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
 
       <section className="desk" aria-label="Paper preview">
         <div className="bar no-print">
-          <div className="total">{paper.totalMarks} marks<span> · Paper {SET_NAMES[set]}</span></div>
+          <div className="total">{paper.totalMarks} marks{fullMarks && paper.totalMarks !== fullMarks ? <em className="short-of"> (full paper: {fullMarks})</em> : null}<span> · Paper {SET_NAMES[set]}</span></div>
           <div className="actions">
             {actions}
             {onNew && <button type="button" className="btn" onClick={() => { onNew(); setToast("Done: new questions picked."); }}>{newLabel}</button>}

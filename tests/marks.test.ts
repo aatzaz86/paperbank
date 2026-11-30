@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { getBank, getPattern } from "../src/lib/bank";
 import { getCatalog } from "../src/lib/catalog";
 import { generateBoardPaper } from "../src/lib/generator";
-import { buildCustomPaper, pickTest, remixOldPaper, testSetupFor } from "../src/lib/custom";
+import { bookHalves, buildCustomPaper, pickTest, remixOldPaper, testSetupFor } from "../src/lib/custom";
 
 // Punjab board totals: science 60, maths/English/Urdu 75, Pak Studies/Islamiat 100, Tarjuma-tul-Quran and Computer 50
 const TOTAL: Record<string, number> = { physics: 60, chemistry: 60, biology: 60, mathematics: 75, english: 75, urdu: 75, pakstudies: 100, islamiat: 100, tarjuma: 50, computer: 50 };
@@ -18,6 +18,13 @@ for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-
   const { size, opts } = testSetupFor(pattern, "full");
   const full = buildCustomPaper(cat, pickTest(cat, pattern.chapters.filter((c) => !c.excluded).map((c) => c.no), size, 5), opts, 5, cls, subject);
   assert.equal(full.totalMarks, want, `${key} full-book test`);
+  // half book tests are full papers too (both halves)
+  const live = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);
+  for (const half of bookHalves(live)) {
+    const h = testSetupFor(pattern, "half");
+    const hp = buildCustomPaper(cat, pickTest(cat, half, h.size, 5), h.opts, 5, cls, subject);
+    assert.equal(hp.totalMarks, want, `${key} half-book test ch ${half.join(",")}`);
+  }
   for (const op of cat.oldPapers) assert.equal(remixOldPaper(cat, op, 5, cls, subject).totalMarks, want, `${key} remix of ${op.id}`);
   n++;
 }
