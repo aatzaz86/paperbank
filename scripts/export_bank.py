@@ -55,6 +55,10 @@ SUBJECTS = {
                           drafts=["scripts/drafts/math10_ch1_6.py", "scripts/drafts/math10_ch7_12.py"],
                           long_marks={"a": 4, "b": 4}, long_kind={"a": "numerical", "b": "numerical"},
                           oldpapers="scripts/drafts/oldpapers_math10.py", roman_subparts=True, short_rule={}),
+    "biology10": dict(subject="biology", cls=10, prefix="B10", textbook="PCTB new curriculum, 2025-26 English medium",
+                      drafts=["scripts/drafts/bio10_ch1_5.py", "scripts/drafts/bio10_ch6_10.py"],
+                      long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
+                      oldpapers="scripts/drafts/oldpapers_bio10.py", short_rule={}),
     # whole 10-mark long questions (exercise questions), stored as part "a"; no part "b"
     "pakstudies10": dict(subject="pakstudies", cls=10, prefix="PS10", textbook="PCTB Mutalia-e-Pakistan 10, Urdu medium (questions in English, Urdu wording in the Urdu file)",
                          drafts=["scripts/drafts/pakstudies10_ch1_3.py", "scripts/drafts/pakstudies10_ch5_8.py"],
