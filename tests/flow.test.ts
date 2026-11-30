@@ -8,7 +8,7 @@ import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
 let total = 0;
-for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10]] as const) {
+for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10], ["chemistry", 16, "16.7", 10]] as const) {
 const cat = getCatalog(`punjab-${cls}-${subject}`)!;
 assert.ok(cat, "catalog loads");
 

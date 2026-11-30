@@ -8,6 +8,7 @@ import biology9 from "@/data/banks/punjab-9-biology.json";
 import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
 import computer9 from "@/data/banks/punjab-9-computer.json";
 import physics10 from "@/data/banks/punjab-10-physics.json";
+import chemistry10 from "@/data/banks/punjab-10-chemistry.json";
 import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./types";
 
 const BANKS: Record<string, QuestionBank> = {
@@ -17,6 +18,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-9-mathematics": mathematics9 as unknown as QuestionBank,
   "punjab-9-computer": computer9 as unknown as QuestionBank,
   "punjab-10-physics": physics10 as unknown as QuestionBank,
+  "punjab-10-chemistry": chemistry10 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

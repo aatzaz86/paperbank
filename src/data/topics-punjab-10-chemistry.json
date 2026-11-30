@@ -1,0 +1,704 @@
+{
+ "book": "Chemistry 10 (PECTAA 2026-27 English medium)",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1266); some exercise questions in live topics are excluded too.",
+ "chapters": {
+  "14": [
+   {
+    "sec": "14.1",
+    "label": "14.1",
+    "name": "Kinetic particle theory and internal energy",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "14.2",
+    "label": "14.2",
+    "name": "Interconversion of physical states",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "14.3",
+    "label": "14.3",
+    "name": "Heating and cooling curves",
+    "page": 4,
+    "removed": true
+   },
+   {
+    "sec": "14.4",
+    "label": "14.4",
+    "name": "Evaporation and boiling",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "14.5",
+    "label": "14.5",
+    "name": "Sublimation and deposition",
+    "page": 7,
+    "removed": false
+   },
+   {
+    "sec": "14.6",
+    "label": "14.6",
+    "name": "Applications of sublimation",
+    "page": 8,
+    "removed": false
+   },
+   {
+    "sec": "14.7",
+    "label": "14.7",
+    "name": "Kinetic theory and the gas laws",
+    "page": 9,
+    "removed": false
+   },
+   {
+    "sec": "14.8",
+    "label": "14.8",
+    "name": "Diffusion",
+    "page": 11,
+    "removed": false
+   },
+   {
+    "sec": "14.9",
+    "label": "14.9",
+    "name": "Diffusion of medicines in the human body",
+    "page": 12,
+    "removed": true
+   }
+  ],
+  "15": [
+   {
+    "sec": "15.1",
+    "label": "15.1",
+    "name": "Molar volume of gases",
+    "page": 16,
+    "removed": false
+   },
+   {
+    "sec": "15.2",
+    "label": "15.2",
+    "name": "Concentration of a solution",
+    "page": 17,
+    "removed": false
+   },
+   {
+    "sec": "15.3",
+    "label": "15.3",
+    "name": "Concentration from titration data",
+    "page": 19,
+    "removed": false
+   },
+   {
+    "sec": "15.4",
+    "label": "15.4",
+    "name": "Percentage composition by mass",
+    "page": 20,
+    "removed": false
+   },
+   {
+    "sec": "15.5",
+    "label": "15.5",
+    "name": "Empirical and molecular formula; calculations from equations",
+    "page": 22,
+    "removed": false
+   },
+   {
+    "sec": "15.6",
+    "label": "15.6",
+    "name": "Limiting reactant",
+    "page": 25,
+    "removed": true
+   },
+   {
+    "sec": "15.7",
+    "label": "15.7",
+    "name": "Yield and percentage purity",
+    "page": 27,
+    "removed": true
+   }
+  ],
+  "16": [
+   {
+    "sec": "16.1",
+    "label": "16.1",
+    "name": "Oxidation numbers",
+    "page": 32,
+    "removed": false
+   },
+   {
+    "sec": "16.2",
+    "label": "16.2",
+    "name": "Formulas using oxidation numbers",
+    "page": 34,
+    "removed": false
+   },
+   {
+    "sec": "16.3",
+    "label": "16.3",
+    "name": "Formulas using ionic charges",
+    "page": 34,
+    "removed": false
+   },
+   {
+    "sec": "16.4",
+    "label": "16.4",
+    "name": "Oxidation and reduction",
+    "page": 36,
+    "removed": false
+   },
+   {
+    "sec": "16.5",
+    "label": "16.5",
+    "name": "Oxidation-reduction reactions",
+    "page": 38,
+    "removed": true
+   },
+   {
+    "sec": "16.6",
+    "label": "16.6",
+    "name": "Electrolysis",
+    "page": 39,
+    "removed": false
+   },
+   {
+    "sec": "16.7",
+    "label": "16.7",
+    "name": "Electrolysis of brine",
+    "page": 40,
+    "removed": false
+   },
+   {
+    "sec": "16.8",
+    "label": "16.8",
+    "name": "Electrolysis of dilute and concentrated metal halides",
+    "page": 41,
+    "removed": true
+   },
+   {
+    "sec": "16.9",
+    "label": "16.9",
+    "name": "Electrolysis of concentrated metal halides",
+    "page": 43,
+    "removed": true
+   },
+   {
+    "sec": "16.10",
+    "label": "16.10",
+    "name": "Electrolysis of molten lead(II) chloride",
+    "page": 44,
+    "removed": true
+   },
+   {
+    "sec": "16.11",
+    "label": "16.11",
+    "name": "Electrolysis of dilute sulphuric acid",
+    "page": 44,
+    "removed": true
+   },
+   {
+    "sec": "16.12",
+    "label": "16.12",
+    "name": "Electrolysis of copper sulphate",
+    "page": 45,
+    "removed": true
+   },
+   {
+    "sec": "16.13",
+    "label": "16.13",
+    "name": "Fuel cells",
+    "page": 45,
+    "removed": false
+   },
+   {
+    "sec": "16.14",
+    "label": "16.14",
+    "name": "Corrosion",
+    "page": 47,
+    "removed": true
+   },
+   {
+    "sec": "16.15",
+    "label": "16.15",
+    "name": "Electroplating",
+    "page": 48,
+    "removed": false
+   },
+   {
+    "sec": "16.16",
+    "label": "16.16",
+    "name": "Galvanic cells (Daniell cell)",
+    "page": 50,
+    "removed": false
+   },
+   {
+    "sec": "16.17",
+    "label": "16.17",
+    "name": "Order of reactivity from voltage data",
+    "page": 52,
+    "removed": true
+   }
+  ],
+  "17": [
+   {
+    "sec": "17.1",
+    "label": "17.1",
+    "name": "Collision theory of reaction rate",
+    "page": 55,
+    "removed": false
+   },
+   {
+    "sec": "17.2",
+    "label": "17.2",
+    "name": "Change in mass during a reaction",
+    "page": 57,
+    "removed": true
+   },
+   {
+    "sec": "17.3",
+    "label": "17.3",
+    "name": "Change in temperature during a reaction",
+    "page": 58,
+    "removed": true
+   },
+   {
+    "sec": "17.4",
+    "label": "17.4",
+    "name": "Factors affecting the rate of reaction",
+    "page": 59,
+    "removed": true
+   },
+   {
+    "sec": "17.5",
+    "label": "17.5",
+    "name": "Chemical kinetics in the food industry",
+    "page": 63,
+    "removed": true
+   }
+  ],
+  "18": [
+   {
+    "sec": "18.1",
+    "label": "18.1",
+    "name": "Arrangement of ions in salts",
+    "page": 68,
+    "removed": false
+   },
+   {
+    "sec": "18.2",
+    "label": "18.2",
+    "name": "Melting points of ionic compounds",
+    "page": 68,
+    "removed": false
+   },
+   {
+    "sec": "18.3",
+    "label": "18.3",
+    "name": "Conduction of electricity by ionic compounds",
+    "page": 69,
+    "removed": false
+   },
+   {
+    "sec": "18.4",
+    "label": "18.4",
+    "name": "Soluble and insoluble salts",
+    "page": 69,
+    "removed": false
+   },
+   {
+    "sec": "18.5",
+    "label": "18.5",
+    "name": "Preparation of soluble salts (titration)",
+    "page": 70,
+    "removed": false
+   },
+   {
+    "sec": "18.5R",
+    "label": "18.5",
+    "name": "Acids with insoluble bases",
+    "page": 71,
+    "removed": true
+   }
+  ],
+  "19": [
+   {
+    "sec": "19.1",
+    "label": "19.1",
+    "name": "Ammonia (Haber process)",
+    "page": 75,
+    "removed": false
+   },
+   {
+    "sec": "19.2",
+    "label": "19.2",
+    "name": "Sulphuric acid (Contact process)",
+    "page": 76,
+    "removed": true
+   },
+   {
+    "sec": "19.3",
+    "label": "19.3",
+    "name": "Oxides",
+    "page": 78,
+    "removed": false
+   },
+   {
+    "sec": "19.4",
+    "label": "19.4",
+    "name": "Metals",
+    "page": 80,
+    "removed": false
+   },
+   {
+    "sec": "19.5",
+    "label": "19.5",
+    "name": "Reactivity series of metals",
+    "page": 82,
+    "removed": true
+   },
+   {
+    "sec": "19.6",
+    "label": "19.6",
+    "name": "Oxides of nitrogen and air pollution",
+    "page": 82,
+    "removed": true
+   }
+  ],
+  "20": [
+   {
+    "sec": "20.1",
+    "label": "20.1",
+    "name": "Test for water",
+    "page": 88,
+    "removed": false
+   },
+   {
+    "sec": "20.2",
+    "label": "20.2",
+    "name": "Purity of water",
+    "page": 88,
+    "removed": false
+   },
+   {
+    "sec": "20.3",
+    "label": "20.3",
+    "name": "Distilled water and tap water",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "20.4",
+    "label": "20.4",
+    "name": "Substances in water from natural sources",
+    "page": 90,
+    "removed": false
+   },
+   {
+    "sec": "20.5",
+    "label": "20.5",
+    "name": "Treatment of domestic water supply",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "20.6",
+    "label": "20.6",
+    "name": "Effects of water pollutants and water-borne diseases",
+    "page": 92,
+    "removed": false
+   },
+   {
+    "sec": "20.7",
+    "label": "20.7",
+    "name": "Water scarcity in Pakistan",
+    "page": 94,
+    "removed": true
+   },
+   {
+    "sec": "20.8",
+    "label": "20.8",
+    "name": "Elements essential for plant growth",
+    "page": 94,
+    "removed": true
+   },
+   {
+    "sec": "20.9",
+    "label": "20.9",
+    "name": "Fertilizers",
+    "page": 95,
+    "removed": false
+   }
+  ],
+  "21": [
+   {
+    "sec": "21.1",
+    "label": "21.1",
+    "name": "Classification of organic compounds",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "21.2",
+    "label": "21.2",
+    "name": "Structural formula",
+    "page": 102,
+    "removed": false
+   },
+   {
+    "sec": "21.3",
+    "label": "21.3",
+    "name": "Homologous series",
+    "page": 104,
+    "removed": false
+   },
+   {
+    "sec": "21.4",
+    "label": "21.4",
+    "name": "Isomerism",
+    "page": 105,
+    "removed": true
+   },
+   {
+    "sec": "21.5",
+    "label": "21.5",
+    "name": "Functional groups",
+    "page": 106,
+    "removed": true
+   },
+   {
+    "sec": "21.6",
+    "label": "21.6",
+    "name": "Naming alkanes, alkyl groups and alkenes",
+    "page": 108,
+    "removed": false
+   },
+   {
+    "sec": "21.6R",
+    "label": "21.6",
+    "name": "Naming alcohols, carboxylic acids and esters",
+    "page": 111,
+    "removed": true
+   }
+  ],
+  "22": [
+   {
+    "sec": "22.1",
+    "label": "22.1",
+    "name": "Alkenes and their preparation",
+    "page": 117,
+    "removed": false
+   },
+   {
+    "sec": "22.2",
+    "label": "22.2",
+    "name": "Reactions of alkenes",
+    "page": 118,
+    "removed": false
+   },
+   {
+    "sec": "22.3",
+    "label": "22.3",
+    "name": "Alkynes",
+    "page": 120,
+    "removed": false
+   },
+   {
+    "sec": "22.4",
+    "label": "22.4",
+    "name": "Sources of organic compounds",
+    "page": 120,
+    "removed": true
+   },
+   {
+    "sec": "22.5",
+    "label": "22.5",
+    "name": "Refining of petroleum",
+    "page": 121,
+    "removed": true
+   }
+  ],
+  "23": [
+   {
+    "sec": "23.1",
+    "label": "23.1",
+    "name": "Manufacture of ethanol",
+    "page": 127,
+    "removed": false
+   },
+   {
+    "sec": "23.2",
+    "label": "23.2",
+    "name": "Combustion of alcohols",
+    "page": 129,
+    "removed": false
+   },
+   {
+    "sec": "23.3",
+    "label": "23.3",
+    "name": "Alcohols as fuels",
+    "page": 129,
+    "removed": true
+   },
+   {
+    "sec": "23.4",
+    "label": "23.4",
+    "name": "Ethanol in industries",
+    "page": 130,
+    "removed": true
+   },
+   {
+    "sec": "23.5",
+    "label": "23.5",
+    "name": "Alcohols in daily life",
+    "page": 131,
+    "removed": true
+   }
+  ],
+  "24": [
+   {
+    "sec": "24.0",
+    "label": "24.0",
+    "name": "Carboxylic acids (introduction)",
+    "page": 134,
+    "removed": false
+   },
+   {
+    "sec": "24.1",
+    "label": "24.1",
+    "name": "Preparation of ethanoic acid",
+    "page": 135,
+    "removed": false
+   },
+   {
+    "sec": "24.2",
+    "label": "24.2",
+    "name": "Reactions of carboxylic acids as acids",
+    "page": 136,
+    "removed": false
+   },
+   {
+    "sec": "24.3",
+    "label": "24.3",
+    "name": "Esterification",
+    "page": 137,
+    "removed": false
+   },
+   {
+    "sec": "24.4",
+    "label": "24.4",
+    "name": "Industrial applications of acids and esters",
+    "page": 137,
+    "removed": true
+   },
+   {
+    "sec": "24.5",
+    "label": "24.5",
+    "name": "Carboxylic acids and esters in daily life",
+    "page": 138,
+    "removed": true
+   }
+  ],
+  "25": [
+   {
+    "sec": "25.0",
+    "label": "25.0",
+    "name": "Biochemistry (introduction)",
+    "page": 143,
+    "removed": false
+   },
+   {
+    "sec": "25.1",
+    "label": "25.1",
+    "name": "Importance of nutrition",
+    "page": 143,
+    "removed": false
+   },
+   {
+    "sec": "25.2",
+    "label": "25.2",
+    "name": "Carbohydrates",
+    "page": 144,
+    "removed": false
+   },
+   {
+    "sec": "25.3",
+    "label": "25.3",
+    "name": "Proteins",
+    "page": 146,
+    "removed": false
+   },
+   {
+    "sec": "25.4",
+    "label": "25.4",
+    "name": "Lipids",
+    "page": 147,
+    "removed": false
+   },
+   {
+    "sec": "25.5",
+    "label": "25.5",
+    "name": "Vitamins",
+    "page": 148,
+    "removed": true
+   },
+   {
+    "sec": "25.6",
+    "label": "25.6",
+    "name": "Nucleic acids",
+    "page": 149,
+    "removed": false
+   },
+   {
+    "sec": "25.7",
+    "label": "25.7",
+    "name": "Applications of biochemistry",
+    "page": 149,
+    "removed": true
+   }
+  ],
+  "26": [
+   {
+    "sec": "26.0",
+    "label": "26.0",
+    "name": "Polymers (introduction)",
+    "page": 153,
+    "removed": false
+   },
+   {
+    "sec": "26.1",
+    "label": "26.1",
+    "name": "Addition and condensation polymers",
+    "page": 154,
+    "removed": false
+   },
+   {
+    "sec": "26.2",
+    "label": "26.2",
+    "name": "Monomer from polymer",
+    "page": 157,
+    "removed": false
+   },
+   {
+    "sec": "26.3",
+    "label": "26.3",
+    "name": "Plastics",
+    "page": 158,
+    "removed": true
+   },
+   {
+    "sec": "26.4",
+    "label": "26.4",
+    "name": "Polymers in the textile industry",
+    "page": 158,
+    "removed": true
+   },
+   {
+    "sec": "26.5",
+    "label": "26.5",
+    "name": "Adverse effects of plastics",
+    "page": 159,
+    "removed": true
+   }
+  ]
+ }
+}

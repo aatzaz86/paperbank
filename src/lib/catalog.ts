@@ -18,6 +18,9 @@ import urB9 from "@/data/urdu/punjab-9-biology.json";
 import urM9 from "@/data/urdu/punjab-9-mathematics.json";
 import urCS9 from "@/data/urdu/punjab-9-computer.json";
 import urP10 from "@/data/urdu/punjab-10-physics.json";
+import topicsC10 from "@/data/topics-punjab-10-chemistry.json";
+import oldC10 from "@/data/oldpapers-punjab-10-chemistry.json";
+import urC10 from "@/data/urdu/punjab-10-chemistry.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -57,6 +60,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsP10 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldP10 as unknown as { papers: OldPaper[] }).papers,
     urdu: urP10 as Record<string, string>,
+  },
+  "punjab-10-chemistry": {
+    topics: (topicsC10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldC10 as unknown as { papers: OldPaper[] }).papers,
+    urdu: urC10 as Record<string, string>,
   },
 };
 

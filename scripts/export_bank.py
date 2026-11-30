@@ -47,6 +47,10 @@ SUBJECTS = {
                       drafts=["scripts/drafts/physics10_ch10_15.py", "scripts/drafts/physics10_ch16_21.py"],
                       long_marks={"a": 4, "b": 5}, long_kind={"a": "descriptive", "b": "numerical"},
                       oldpapers="scripts/drafts/oldpapers_p10.py", short_rule={}),
+    "chemistry10": dict(subject="chemistry", cls=10, prefix="C10", textbook="PECTAA 2026-27, English medium",
+                        drafts=["scripts/drafts/chemistry10_ch14_19.py", "scripts/drafts/chemistry10_ch20_26.py"],
+                        long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
+                        oldpapers="scripts/drafts/oldpapers_c10.py", short_rule={}),
 }
 
 def load(path):
