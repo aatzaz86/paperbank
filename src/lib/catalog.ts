@@ -21,6 +21,9 @@ import urP10 from "@/data/urdu/punjab-10-physics.json";
 import topicsC10 from "@/data/topics-punjab-10-chemistry.json";
 import oldC10 from "@/data/oldpapers-punjab-10-chemistry.json";
 import urC10 from "@/data/urdu/punjab-10-chemistry.json";
+import topicsPS10 from "@/data/topics-punjab-10-pakstudies.json";
+import oldPS10 from "@/data/oldpapers-punjab-10-pakstudies.json";
+import urPS10 from "@/data/urdu/punjab-10-pakstudies.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -66,6 +69,11 @@ const SOURCES: Record<string, Sources> = {
     oldPapers: (oldC10 as unknown as { papers: OldPaper[] }).papers,
     urdu: urC10 as Record<string, string>,
   },
+  "punjab-10-pakstudies": {
+    topics: (topicsPS10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldPS10 as unknown as { papers: OldPaper[] }).papers,
+    urdu: urPS10 as Record<string, string>,
+  },
 };
 
 export interface Catalog {
@@ -103,6 +111,9 @@ export function getCatalog(key: string): Catalog | null {
   // the old paper itself still prints its own marks (see oldPaperToPaper)
   const partMarks: Record<string, number> = {};
   for (const q of bank.long) partMarks[q.part] ??= q.marks;
+  // a subject with whole long questions only (Pakistan Studies) has no part (b): old long questions are part (a) too
+  const single = bank.long.length > 0 && !bank.long.some((q) => q.part === "b");
+  const partOf = (p?: string) => (single || p === "a" ? "a" : "b");
   for (const p of src.oldPapers)
     for (const it of p.items)
       items.push({
@@ -118,8 +129,8 @@ export function getCatalog(key: string): Catalog | null {
         key: it.key,
         asked: it.asked,
         papers: it.papers,
-        marks: it.type === "short" ? 2 : it.type === "long" ? partMarks[it.part === "a" ? "a" : "b"] ?? it.marks : it.marks,
-        part: it.type === "long" ? (it.part === "a" ? "a" : "b") : undefined,
+        marks: it.type === "short" ? 2 : it.type === "long" ? partMarks[partOf(it.part)] ?? it.marks : it.marks,
+        part: it.type === "long" ? partOf(it.part) : undefined,
       });
   const topics: Record<number, Topic[]> = {};
   for (const [c, t] of Object.entries(src.topics)) topics[Number(c)] = t;

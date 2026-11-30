@@ -8,9 +8,12 @@ import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
 let total = 0;
-for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10], ["chemistry", 16, "16.7", 10]] as const) {
+for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10], ["chemistry", 16, "16.7", 10], ["pakstudies", 3, "3.1", 10]] as const) {
 const cat = getCatalog(`punjab-${cls}-${subject}`)!;
 assert.ok(cat, "catalog loads");
+// Pakistan Studies: whole 10-mark long questions (no part (b)) and no typed board papers yet
+const single = !cat.bank.long.some((q) => q.part === "b");
+const hasBoard = cat.oldPapers.length > 0;
 
 // every bank question and every current-syllabus board question sits in a live (not removed) topic
 const live = new Set(Object.entries(cat.topics).flatMap(([c, ts]) => ts.filter((t) => !t.removed).map((t) => topicKey(Number(c), t.sec))));
@@ -31,9 +34,11 @@ for (const t of ["mcq", "short", "long"] as const) {
 }
 
 // a removed topic ticked by the teacher gives its past board questions (marked rem), never old-book ones
-const remTopic = cat.items.find((i) => i.source === "board" && i.st === "rem")!;
-const remPool = poolFor(cat, new Set([topicKey(remTopic.ch!, remTopic.sec!)]), remTopic.type);
-assert.ok(remPool.length > 0 && remPool.every((i) => i.st === "rem"));
+const remTopic = cat.items.find((i) => i.source === "board" && i.st === "rem");
+if (hasBoard) {
+  const remPool = poolFor(cat, new Set([topicKey(remTopic!.ch!, remTopic!.sec!)]), remTopic!.type);
+  assert.ok(remPool.length > 0 && remPool.every((i) => i.st === "rem"));
+}
 
 // misprinted board MCQs (no correct option) are never offered for new papers
 assert.ok(poolFor(cat, all, "mcq").every((i) => i.source === "bank" || i.a !== undefined));
@@ -45,7 +50,7 @@ assert.ok(poolFor(cat, one, "long").every((i) => i.ch === oneCh && i.sec === one
 
 // most repeated is sorted and counts distinct papers
 const rep = mostRepeated(cat, "short", true);
-assert.ok(rep.length > 5);
+assert.ok(rep.length > 5 || !hasBoard);
 for (let k = 1; k < rep.length; k++) assert.ok((rep[k - 1].asked ?? 0) >= (rep[k].asked ?? 0));
 assert.ok(rep.every((i) => new Set(i.papers).size === i.asked));
 
@@ -58,18 +63,25 @@ const bs = longPool.filter((i) => i.part === "b").slice(0, 3).map((i) => i.id);
 // teacher builds long questions part by part: b's fill the questions that have only an a
 let long = as.reduce((l, id) => addLongPart(l, id, "a"), [] as ReturnType<typeof addLongPart>);
 long = bs.reduce((l, id) => addLongPart(l, id, "b"), long);
-assert.deepEqual(long.map((p) => [p.a, p.b]), as.map((a, k) => [a, bs[k]]));
-// teacher's chosen (b) goes into the question they pointed at
-const chosenB = longPool.filter((i) => i.part === "b")[5].id;
-const moved = addLongPart(long.map((p, k) => (k === 1 ? { ...p, b: null } : p)), chosenB, "b", 1);
-assert.equal(moved[1].b, chosenB);
-assert.equal(removeLongPart(removeLongPart(long, as[0]), bs[0]).length, 2, "an empty question disappears");
+if (single) {
+  assert.equal(bs.length, 0);
+  assert.equal(longPool.length, cat.bank.long.length, "every long question is a whole part (a)");
+  assert.equal(removeLongPart(long, as[0]).length, 2, "a removed question disappears");
+} else {
+  assert.deepEqual(long.map((p) => [p.a, p.b]), as.map((a, k) => [a, bs[k]]));
+  // teacher's chosen (b) goes into the question they pointed at
+  const chosenB = longPool.filter((i) => i.part === "b")[5].id;
+  const moved = addLongPart(long.map((p, k) => (k === 1 ? { ...p, b: null } : p)), chosenB, "b", 1);
+  assert.equal(moved[1].b, chosenB);
+  assert.equal(removeLongPart(removeLongPart(long, as[0]), bs[0]).length, 2, "an empty question disappears");
+}
 const paper = buildCustomPaper(cat, { mcq, short, long }, DEFAULT_CUSTOM, 5, cls, subject);
 assert.equal(paper.sections.filter((s) => s.type === "short").length, 2, "16 shorts print as two groups of 8");
 const longMarks = paper.sections.filter((s) => s.type === "long").map((s) => s.marksEach);
 assert.equal(paper.totalMarks, 12 + 2 * 5 * 2 + 2 * longMarks[0]);
 // swap keeps type and part, never duplicates
-const ls = paper.sections.find((s) => s.type === "long")!.slots[1];
+const lslots = paper.sections.find((s) => s.type === "long")!.slots;
+const ls = lslots[lslots.length - 1];
 const { paper: p2, swapped } = swapCustom(paper, cat, all, ls.key, rng(1));
 assert.ok(swapped);
 const after = p2.sections.flatMap((s) => s.slots).find((s) => s.key === ls.key)!;
@@ -78,8 +90,8 @@ const ids = p2.sections.flatMap((s) => s.slots.map((x) => x.pick));
 assert.equal(new Set(ids).size, ids.length);
 
 // a question with only part (a) still prints
-const single = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, cls, subject);
-assert.equal(single.sections[0].slots.length, 1);
+const onlyA = buildCustomPaper(cat, { mcq: [], short: [], long: [{ a: as[0], b: null }] }, DEFAULT_CUSTOM, 5, cls, subject);
+assert.equal(onlyA.sections[0].slots.length, 1);
 
 // board paper from past questions: same pattern, no gaps, past questions used
 const pattern = getPattern(subject, cls)!;
@@ -91,7 +103,7 @@ for (const [w, min] of [[1, 15], [0.5, 5]] as const) {
   const picks = bp.sections.flatMap((s) => s.slots.map((x) => x.pick!));
   assert.equal(new Set(picks).size, picks.length);
   const fromBoard = picks.filter((id) => boardScore.has(id)).length;
-  assert.ok(fromBoard >= min, `weight ${w}: ${fromBoard} board questions`);
+  assert.ok(fromBoard >= (hasBoard ? min : 0), `weight ${w}: ${fromBoard} board questions`);
   for (const id of picks) assert.ok(!boardScore.has(id) || cat.byId.get(id)!.st === "cur");
 }
 
@@ -132,14 +144,16 @@ for (const op of cat.oldPapers) {
       const { size, opts } = testSetupFor(pat, scope);
       const picks = pickTest(cat, list, size, seed);
       const tp = buildCustomPaper(cat, picks, opts, seed, cls, subject);
-      const marks = size.mcq + Math.ceil(size.short / opts.shortGroupSize) * opts.shortAttemptPerGroup * 2 + Math.min(size.long, opts.longAttempt) * lm;
+      const shortMarks = opts.shortGroups ? opts.shortGroups.reduce((n, g) => n + g.attempt * 2, 0) : Math.ceil(size.short / opts.shortGroupSize) * opts.shortAttemptPerGroup * 2;
+      const marks = size.mcq + shortMarks + Math.min(size.long, opts.longAttempt) * lm;
       assert.equal(tp.totalMarks, marks, `${subject} ${name} marks`);
       if (scope === "full") assert.equal(tp.totalMarks, pat.total, `${subject} full-book test has the board paper's total`);
       const ids = tp.sections.flatMap((x) => x.slots.map((y) => y.pick!));
-      assert.equal(ids.length, size.mcq + size.short + 2 * size.long, `${subject} ${name} full`);
+      assert.equal(ids.length, size.mcq + size.short + (single ? 1 : 2) * size.long, `${subject} ${name} full`);
       assert.equal(new Set(ids).size, ids.length);
       for (const id of ids) assert.ok(list.includes(cat.byId.get(id)!.ch!), `${subject} ${name}: ${id} outside chapters`);
-      if (list.length > 1) for (const p of picks.long) assert.notEqual(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch);
+      if (list.length > 1 && !single) for (const p of picks.long) assert.notEqual(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch);
+      if (single) assert.ok(picks.long.every((p) => p.a && !p.b), "whole long questions");
       if (list.length > 2) assert.ok(new Set(picks.mcq.map((id) => cat.byId.get(id)!.ch)).size >= Math.min(list.length, 6), "spread over chapters");
     }
 }

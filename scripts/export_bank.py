@@ -51,6 +51,11 @@ SUBJECTS = {
                         drafts=["scripts/drafts/chemistry10_ch14_19.py", "scripts/drafts/chemistry10_ch20_26.py"],
                         long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                         oldpapers="scripts/drafts/oldpapers_c10.py", short_rule={}),
+    # whole 10-mark long questions (exercise questions), stored as part "a"; no part "b"
+    "pakstudies10": dict(subject="pakstudies", cls=10, prefix="PS10", textbook="PCTB Mutalia-e-Pakistan 10, Urdu medium (questions in English, Urdu wording in the Urdu file)",
+                         drafts=["scripts/drafts/pakstudies10_ch1_3.py", "scripts/drafts/pakstudies10_ch5_8.py"],
+                         long_marks={"a": 10, "b": 10}, long_kind={"a": "descriptive", "b": "descriptive"},
+                         oldpapers="scripts/drafts/oldpapers_ps10.py", short_rule={}),
 }
 
 def load(path):

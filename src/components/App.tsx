@@ -179,10 +179,12 @@ export function App() {
               <span className="cname">Board paper 2027</span>
               <span className="cmeta">A full {pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.</span>
             </button>
-            <button type="button" className="card" onClick={() => go("oldpapers")}>
-              <span className="cname">Old papers</span>
-              <span className="cmeta">{oldCount} board papers ({yearsLabel(catalog.oldPapers)}), the most repeated questions, and remix any paper into a new one.</span>
-            </button>
+            {oldCount > 0 && (
+              <button type="button" className="card" onClick={() => go("oldpapers")}>
+                <span className="cname">Old papers</span>
+                <span className="cmeta">{oldCount} board papers ({yearsLabel(catalog.oldPapers)}), the most repeated questions, and remix any paper into a new one.</span>
+              </button>
+            )}
           </div>
         </main>
       </>
@@ -210,7 +212,7 @@ export function App() {
       <>
         {header}
         <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs}
-          size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
+          size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} shortGroups={testOpts.shortGroups} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
           onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
@@ -305,7 +307,7 @@ export function App() {
           onSwap={(k) => { const r = swapSlot(paper, boardBank!, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           tagFor={pickTag}
           extra={
-            <fieldset>
+            catalog.oldPapers.length === 0 ? undefined : <fieldset>
               <legend>Questions from</legend>
               <div className="seg three" role="group" aria-label="Questions from">
                 {SOURCES.map((o) => (

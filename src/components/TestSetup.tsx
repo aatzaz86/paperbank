@@ -13,6 +13,7 @@ interface Props {
   onSize: (s: TestSize) => void;
   defaults: TestSize; // sizes for the current test type, used when a skipped type is switched back on
   shortRule: { group: number; attempt: number };
+  shortGroups?: { given: number; attempt: number }[]; // board-sized short sections (full-book test of Pakistan Studies)
   longMarks: number;
   longAttempt: number;
   onMake: () => void;
@@ -25,9 +26,13 @@ const PARTS: { key: keyof TestSize; label: string }[] = [
 ];
 
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, defaults, shortRule, longMarks, longAttempt, onMake }: Props) {
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake }: Props) {
+  const shortMarks = (n: number) =>
+    shortGroups && n === shortGroups.reduce((k, g) => k + g.given, 0)
+      ? shortGroups.reduce((k, g) => k + g.attempt * 2, 0)
+      : Math.ceil(n / shortRule.group) * shortRule.attempt * 2;
   const marks = (s: TestScope, z: TestSize = s === scope ? size : TEST_SIZES[s]) =>
-    z.mcq + Math.ceil(z.short / shortRule.group) * shortRule.attempt * 2 + Math.min(z.long, s === "chapter" ? 1 : longAttempt) * longMarks;
+    z.mcq + shortMarks(z.short) + Math.min(z.long, s === "chapter" ? 1 : longAttempt) * longMarks;
   const live = chapters.filter((c) => !c.excluded);
   const nos = live.map((c) => c.no);
   const [first, second] = bookHalves(nos);

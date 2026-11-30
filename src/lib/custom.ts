@@ -35,6 +35,8 @@ export function removeLongPart(long: LongPick[], id: string): LongPick[] {
 export interface CustomOptions {
   shortGroupSize: number; // short questions per section, like the board's groups of 8
   shortAttemptPerGroup: number;
+  /** Board short sections of different sizes (Pakistan Studies: 12/8, 12/8, 13/9); used first, then shortGroupSize. */
+  shortGroups?: { given: number; attempt: number }[];
   longAttempt: number;
   objectiveMin: number;
   subjectiveMin: number;
@@ -62,14 +64,16 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
     });
   }
   const size = Math.max(1, opts.shortGroupSize);
-  for (let g = 0; g < picks.short.length; g += size) {
-    const ids = picks.short.slice(g, g + size);
-    const attempt = Math.min(ids.length, Math.max(1, opts.shortAttemptPerGroup));
+  for (let g = 0, k = 0; g < picks.short.length; k++) {
+    const grp = opts.shortGroups?.[k];
+    const ids = picks.short.slice(g, g + Math.max(1, grp?.given ?? size));
+    const attempt = Math.min(ids.length, Math.max(1, grp?.attempt ?? opts.shortAttemptPerGroup));
     sections.push({
       id: `Q${qn++}`, part: "subjective", type: "short", title: `Write short answers to any ${attempt} questions.`, instruction: "",
       given: ids.length, attempt, marksEach: 2,
       slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks: 2, pick: id })),
     });
+    g += ids.length;
   }
   const longs = picks.long.filter((p) => p.a || p.b);
   const longAttempt = Math.min(longs.length, Math.max(1, opts.longAttempt));
@@ -178,8 +182,9 @@ export function remixOldPaper(cat: Catalog, op: OldPaper, seed: number, cls: num
   const missing: string[] = [];
   // a long question printed as one whole question (a maths theorem, a computer 8-mark question) becomes parts (a) and (b)
   // of half the marks each; both parts keep the old question as their guide, so both come from its chapter
+  const hasB = pools.long.some((i) => i.part === "b"); // whole-question subjects (Pakistan Studies) are not split
   const split = base.sections.map((s) =>
-    s.type === "long" && s.slots.length === 1
+    s.type === "long" && s.slots.length === 1 && hasB
       ? { ...s, slots: (["a", "b"] as const).map((part) => ({ ...s.slots[0], key: `${s.slots[0].key}${part}`, part, marks: s.marksEach / 2, pick: s.slots[0].pick })) }
       : s,
   );
@@ -319,10 +324,19 @@ export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: T
   const mcqGiven = (pattern.sections.find((x) => x.type === "mcq") as McqOrShortSection | undefined)?.given ?? 12;
   const longs = pattern.sections.filter((x) => x.type === "long").length || 3;
   const longAttempt = Object.values(pattern.choice_groups ?? {}).reduce((n, g) => n + g.attempt, 0) || 2;
+  const shorts = pattern.sections.filter((x) => x.type === "short") as McqOrShortSection[];
+  // the full-book test copies the board's short sections when they differ in size (Pakistan Studies 12/8, 12/8, 13/9)
+  const uneven = shorts.some((x) => x.given !== r.group || x.attempt !== r.attempt);
   const size: TestSize =
     scope === "chapter" ? { mcq: 8, short: r.group, long: 2 } :
     scope === "half" ? { mcq: 12, short: 2 * r.group, long: 3 } :
-    { mcq: mcqGiven, short: 3 * r.group, long: longs };
+    { mcq: mcqGiven, short: uneven ? shorts.reduce((n, x) => n + x.given, 0) : 3 * r.group, long: longs };
   const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "full" ? longAttempt : TEST_OPTIONS[scope].longAttempt });
+  if (uneven && scope === "full") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt }));
+  // smaller tests of such a subject use plain groups of 8 (attempt 5): one chapter may have only 10 exercise questions
+  if (uneven && scope !== "full") {
+    size.short = scope === "chapter" ? 8 : 16;
+    Object.assign(opts, { shortGroupSize: 8, shortAttemptPerGroup: 5 });
+  }
   return { size, opts };
 }
