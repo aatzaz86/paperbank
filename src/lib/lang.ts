@@ -1,6 +1,6 @@
 // Language papers (English): the paper is a list of tasks (verb forms, spellings, paragraphs, a letter ...),
 // each filled with questions of one kind from given textbook units (unit 0 = the grammar book).
-import type { BoardPattern, Paper, PaperSection, QItem, Slot, TaskSection } from "./types";
+import type { BoardPattern, OldPaper, Paper, PaperSection, QItem, Slot, TaskSection } from "./types";
 import type { Catalog } from "./catalog";
 import { similar } from "./catalog";
 import { rng, shuffle } from "./generator";
@@ -14,7 +14,7 @@ export function liveUnits(p: BoardPattern): number[] {
 
 /** Questions of one kind from the given units. */
 function poolOf(cat: Catalog, base: "mcq" | "short", kind: string, units: number[]): QItem[] {
-  return cat.items.filter((i) => i.type === base && i.kind === kind && i.ch !== null && units.includes(i.ch));
+  return cat.items.filter((i) => i.type === base && i.kind === kind && i.ch !== null && units.includes(i.ch) && (!i.st || i.st === "cur"));
 }
 
 /**
@@ -228,4 +228,57 @@ export function buildLangCustom(pattern: BoardPattern, cat: Catalog, picks: { mc
     sections, totalMarks: sections.reduce((k, s) => k + s.attempt * s.marksEach, 0), time: pattern.time, warnings: [], layout: "lang",
     ...(pattern.print_lang ? { printLang: pattern.print_lang } : {}),
   };
+}
+
+// ---------- old board papers of task subjects
+
+/** An old paper printed as it was set, in the task layout of its pattern. */
+export function langOldPaper(pattern: BoardPattern, op: OldPaper): Paper {
+  const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
+  const sections: PaperSection[] = [];
+  let mcqNo = 0;
+  for (const t of tasks) {
+    const its = op.items.filter((i) => i.task === t.id);
+    if (!its.length) continue;
+    const slots: Slot[] = its.map((i) => ({ key: i.id, type: t.base, ch: i.ch ?? 0, kind: i.kind, units: t.pick.flatMap((g) => (g.kind === i.kind ? g.units : [])), marks: t.marks_each, pick: i.id }));
+    const altIt = op.items.find((i) => i.task === `${t.id}alt`);
+    sections.push({
+      id: t.id, label: t.label, part: t.part, type: t.base, style: t.style, title: t.title, instruction: "",
+      given: slots.length, attempt: Math.min(t.attempt, slots.length), marksEach: t.marks_each, slots,
+      num0: t.base === "mcq" ? mcqNo : undefined, head: t.head,
+      alt: t.alt && altIt ? { title: t.alt.title, slot: { key: altIt.id, type: t.base, ch: 0, kind: altIt.kind, units: t.alt.units, marks: 0, pick: altIt.id } } : undefined,
+    });
+    if (t.base === "mcq") mcqNo += slots.length;
+  }
+  return {
+    seed: 1, mode: "board", subject: pattern.subject, cls: pattern.class, chapters: [], sections,
+    totalMarks: sections.reduce((n, s) => n + s.attempt * s.marksEach, 0), time: pattern.time, warnings: [], layout: "lang",
+    ...(pattern.print_lang ? { printLang: pattern.print_lang } : {}),
+  };
+}
+
+/** Remix an old paper: same tasks, same unit in each place, every question replaced by another of the same kind (2027 syllabus). */
+export function langRemix(pattern: BoardPattern, cat: Catalog, op: OldPaper, seed: number): Paper {
+  const base = langOldPaper(pattern, op);
+  const rand = rng(seed);
+  const live = liveUnits(pattern);
+  const used = new Set<string>(op.items.map((i) => i.id));
+  const taken: string[] = [];
+  const pick = (sl: Slot): Slot => {
+    const old = cat.byId.get(sl.pick ?? "");
+    const fresh = (q: QItem) => !used.has(q.id) && !taken.some((t) => similar(t, q.q)) && !(old && similar(old.q, q.q));
+    const tries = [[sl.ch], sl.units?.length ? sl.units : [], live].map((u) => u.filter((x) => live.includes(x)));
+    for (const units of tries) {
+      const pool = shuffle(poolOf(cat, sl.type as "mcq" | "short", sl.kind ?? "", units).filter(fresh), rand);
+      if (pool.length) {
+        used.add(pool[0].id);
+        taken.push(pool[0].q);
+        return { ...sl, key: `R-${sl.key}`, ch: pool[0].ch ?? sl.ch, units: units, pick: pool[0].id };
+      }
+    }
+    return { ...sl, key: `R-${sl.key}`, units: live };
+  };
+  const sections = base.sections.map((s) => ({ ...s, slots: s.slots.map(pick), alt: s.alt ? { ...s.alt, slot: pick(s.alt.slot) } : undefined }));
+  const warnings = sections.some((s) => s.slots.some((x) => x.pick && cat.byId.get(x.pick)?.source === "board" && op.items.some((i) => i.id === x.pick))) ? ["Some places kept the old question: nothing else of that kind in the bank."] : [];
+  return { ...base, seed, sections, totalMarks: sections.reduce((n, s) => n + s.attempt * s.marksEach, 0), warnings };
 }

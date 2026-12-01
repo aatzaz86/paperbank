@@ -7,7 +7,7 @@ import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, Paper, QItem } from "@/lib/types";
-import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, swapLang } from "@/lib/lang";
+import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, langRemix, swapLang } from "@/lib/lang";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
@@ -86,6 +86,7 @@ export function App() {
     if ((view === "oldpaper" || view === "remix") && oldId) {
       const op = catalog.oldPapers.find((p) => p.id === oldId);
       if (!op) return null;
+      if (isTaskPattern(pattern)) return view === "remix" ? langRemix(pattern, catalog, op, seed) : langOldPaper(pattern, op);
       return view === "remix" ? remixOldPaper(catalog, op, seed, book.cls, book.subject) : oldPaperToPaper(op, book.cls, book.subject);
     }
     return null;
@@ -391,7 +392,7 @@ export function App() {
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("oldpaper")} backLabel={`Board paper ${paperLabel(op.id)}`}
           onNew={() => setSeed(newSeed())} newLabel="Remix again"
-          onSwap={(k) => { const r = swapCustom(paper, catalog, liveTopicKeys(catalog), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, liveTopicKeys(catalog), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           tagFor={pickTag}
           notes={<p className="draft">Each question was swapped for another one from the same chapter and topic. Questions that are not in the 2027 syllabus were replaced with ones that are.{paper.warnings.length ? ` ${paper.warnings.join(" ")}` : ""}</p>}
         />
@@ -409,7 +410,7 @@ export function App() {
         onBack={() => go("oldpapers")} backLabel="Old papers"
         tagFor={boardTag}
         actions={<button type="button" className="btn" onClick={() => { setSeed(newSeed()); go("remix"); }}>Remix into a new paper</button>}
-        notes={<p className="warn">{outCount} of {op.items.length} questions are not in the 2027 syllabus; they are tagged on screen (tags don’t print). Answers for board short and long questions are not in our bank yet.{op.note ? ` Note: ${op.note}` : ""}</p>}
+        notes={<p className="warn">{outCount ? `${outCount} of ${op.items.length} questions are not in the 2027 syllabus; they are tagged on screen (tags don’t print). ` : "Every question of this paper is in the 2027 syllabus. "}Answers for board short and long questions are not in our bank yet.{op.note ? ` Note: ${op.note}` : ""}</p>}
       />
     </>
   );

@@ -26,7 +26,7 @@ def build():
     pages = {0: 1, 1: 1, 2: 7, 3: 12, 4: 20, 5: 28, 6: 38, 7: 46, 8: 58, 9: 69, 10: 76, 11: 86, 12: 95, 13: 103, 14: 107, 15: 111, 16: 119, 17: 122, 18: 128, 19: 132}
     topics = topics_json("urdu", names, pages, mcq + short, REMOVED)
     json.dump(dict(book="اردو 9 (PCTB 2025-26) and اردو قواعد و انشا", chapters=topics), open("src/data/topics-punjab-9-urdu.json", "w"), indent=1, ensure_ascii=False)
-    json.dump(dict(papers=[]), open("src/data/oldpapers-punjab-9-urdu.json", "w"))
+    pass  # old papers: scripts/build_oldpapers_lang9.py
     kinds = {}
     for q in mcq + short: kinds[q["kind"]] = kinds.get(q["kind"], 0) + 1
     print(len(mcq), "MCQs,", len(short), "other items:", kinds)

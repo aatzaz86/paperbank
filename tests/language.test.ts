@@ -72,3 +72,25 @@ for (const [subject, cls] of [["english", 9], ["urdu", 9], ["islamiat", 9], ["ta
     for (const t of cat.topics[c.no] ?? []) if (!t.removed) assert.ok(cat.items.some((i) => i.ch === c.no && i.sec === t.sec), `${subject} ch ${c.no} topic ${t.sec} empty`);
   console.log(`${subject} ${cls}: own paper ${p.totalMarks} marks in ${p.sections.length} questions.`);
 }
+
+// Old papers of task subjects: printed as set (full marks), remixed into the same tasks with 2027 questions
+import { langOldPaper, langRemix } from "../src/lib/lang";
+for (const subject of ["english", "urdu", "islamiat"] as const) {
+  const pattern = getPattern(subject, 9)!;
+  const cat = getCatalog(`punjab-9-${subject}`)!;
+  assert.ok(cat.oldPapers.length >= 1, `${subject} old papers`);
+  for (const op of cat.oldPapers) {
+    const p = langOldPaper(pattern, op);
+    assert.equal(p.totalMarks, pattern.total, `${subject} ${op.id} as printed`);
+    assert.equal(p.sections.reduce((n, s) => n + s.slots.length + (s.alt ? 1 : 0), 0), op.items.length, `${subject} ${op.id} every item placed`);
+    for (let seed = 1; seed <= 10; seed++) {
+      const r = langRemix(pattern, cat, op, seed);
+      assert.equal(r.totalMarks, pattern.total);
+      const ids = r.sections.flatMap((s) => s.slots.map((x) => x.pick));
+      assert.ok(ids.every(Boolean), `${subject} ${op.id} remix has empty places`);
+      assert.equal(new Set(ids).size, ids.length);
+      for (const s of r.sections) for (const x of s.slots) assert.equal(cat.byId.get(x.pick!)!.kind, x.kind);
+    }
+  }
+  console.log(`${subject} 9: ${cat.oldPapers.length} old papers print at full marks and remix.`);
+}

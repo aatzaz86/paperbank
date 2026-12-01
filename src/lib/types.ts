@@ -241,6 +241,11 @@ export interface OldPaperItem {
   a?: number;
   marks?: number;
   part?: string;
+  // task subjects (English, Urdu ...): the pattern question it answers ("Q2a"; "Q8alt" = the English-medium alternative) and its kind
+  task?: string;
+  kind?: string;
+  title?: string;
+  qs?: string[];
 }
 
 export interface OldPaper {

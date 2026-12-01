@@ -178,6 +178,9 @@ export function getCatalog(key: string): Catalog | null {
         papers: it.papers,
         marks: it.type === "short" ? 2 : it.type === "long" ? partMarks[partOf(it.part)] ?? it.marks : it.marks,
         part: it.type === "long" ? partOf(it.part) : undefined,
+        kind: it.kind,
+        title: it.title,
+        qs: it.qs,
       });
   const topics: Record<number, Topic[]> = {};
   for (const [c, t] of Object.entries(src.topics)) topics[Number(c)] = t;

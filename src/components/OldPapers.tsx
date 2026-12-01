@@ -70,7 +70,7 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix }: Props) {
         <>
           <div className="toolbar">
             <div className="chips" role="group" aria-label="Question type">
-              {TYPES.map((t) => (
+              {TYPES.filter((t) => catalog.items.some((i) => i.source === "board" && i.type === t.type)).map((t) => (
                 <button key={t.type} type="button" aria-pressed={type === t.type} onClick={() => setType(t.type)}>{t.label}</button>
               ))}
             </div>
@@ -84,9 +84,9 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix }: Props) {
                 <li key={i.id}>
                   <span className="times">{i.asked}×</span>
                   <span className="qbody">
-                    <span className="qtext">{i.q}</span>
+                    <span className="qtext" dir="auto">{i.q || i.o?.join(" / ")}</span>
                     <span className="qmeta">
-                      {i.ch ? <span>Ch {i.ch} · {(() => { const t = catalog.topics[i.ch!]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span> : <span>Old book only</span>}
+                      {i.ch != null && (i.ch > 0 || catalog.topics[0]) ? <span>{i.ch ? `Ch ${i.ch} · ` : ""}{(() => { const t = catalog.topics[i.ch!]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span> : <span>Old book only</span>}
                       {i.st !== "cur" && <span className="not27">{NOT_2027}</span>}
                       <span>{i.papers!.map(paperLabel).join(", ")}</span>
                     </span>

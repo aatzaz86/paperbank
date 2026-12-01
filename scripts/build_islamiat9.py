@@ -32,7 +32,7 @@ def build():
     json.dump(bank, open("src/data/banks/punjab-9-islamiat.json", "w"), indent=1, ensure_ascii=False)
     topics = topics_json("islamiat", NAMES, PAGES, mcq + short, (7,))
     json.dump(dict(book="اسلامیات (لازمی) 9، PCTB 2025-26", chapters=topics), open("src/data/topics-punjab-9-islamiat.json", "w"), indent=1, ensure_ascii=False)
-    json.dump(dict(papers=[]), open("src/data/oldpapers-punjab-9-islamiat.json", "w"))
+    pass  # old papers: scripts/build_oldpapers_lang9.py
     kinds = {}
     for q in mcq + short: kinds[q["kind"]] = kinds.get(q["kind"], 0) + 1
     by = {}
