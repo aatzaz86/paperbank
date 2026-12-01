@@ -103,6 +103,7 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     seed, mode: only ? "chapter" : "board", subject: pattern.subject, cls: pattern.class,
     chapters: only ?? live.filter((u) => u > 0),
     sections, totalMarks, time: pattern.time, warnings: [...new Set(warnings)], layout: "lang",
+    ...(pattern.print_lang ? { printLang: pattern.print_lang } : {}),
   };
 }
 

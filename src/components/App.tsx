@@ -322,7 +322,7 @@ export function App() {
             {paper.totalMarks < pattern.total && (testScope === "chapter"
               ? <p className="hint">A chapter test is a short class test ({paper.totalMarks} marks). For a full {pattern.total}-mark paper choose “Half book test” or “Full book test”.</p>
               : <p className="warn">This test is {paper.totalMarks} marks, not the full {pattern.total}: the chosen chapters{Object.values(typeChs).some((l) => l?.length) ? " (for each type of question)" : ""} do not have enough questions. Choose more chapters to fill it.</p>)}
-            <p className="draft">{paper.layout === "lang" ? "Textbook tasks come from the chosen units; grammar, letters, stories, comprehension, translation and voice come from the grammar book. Questions are drafts awaiting teacher review." : "Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print)."}</p>
+            <p className="draft">{paper.layout === "lang" ? `Textbook tasks come from the chosen units; ${paper.printLang === "ur" ? "grammar, applications, letters, stories, dialogues, corrections and proverbs" : "grammar, letters, stories, comprehension, translation and voice"} come from the grammar book. Questions are drafts awaiting teacher review.` : "Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print)."}</p>
           </>}
         />
       </>

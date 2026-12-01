@@ -102,7 +102,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
 
       {scope === "full" && <p className="hint testpick">All chapters in the 2027 syllabus: {live.map((c) => c.no).join(", ")}.{chapters.some((c) => c.excluded) && ` Skipped by ALP 2026-27: chapter ${chapters.filter((c) => c.excluded).map((c) => c.no).join(", ")}.`}</p>}
 
-      {lang ? <p className="hint testpick">Every test is a full {lang}-mark paper in the 2027 pattern. Questions on the textbook come from the chosen units; grammar, letters, stories, comprehension, translation and voice come from the grammar book.</p> : <section className="testpick">
+      {lang ? <p className="hint testpick">Every test is a full {lang}-mark paper in the 2027 pattern. Questions on the textbook come from the chosen units; grammar and composition tasks (letters, stories and the like) come from the grammar book.</p> : <section className="testpick">
         <h3>What should the test have?</h3>
         <div className="chips" role="group" aria-label="Question types">
           {PARTS.map((p) => (

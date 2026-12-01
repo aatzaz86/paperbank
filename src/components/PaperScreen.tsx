@@ -43,8 +43,9 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [toast, setToast] = useState("");
   const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
   const [stored, setSetup] = useState<PageSetup>(loadSetup);
-  // language papers (English) print in English only
-  const setup = useMemo<PageSetup>(() => (paper.layout === "lang" && stored.lang !== "en" ? { ...stored, lang: "en" } : stored), [stored, paper.layout]);
+  // language papers print in their own language only (English, or Urdu for the Urdu paper)
+  const fixedLang = paper.layout === "lang" ? paper.printLang ?? "en" : undefined;
+  const setup = useMemo<PageSetup>(() => (fixedLang && stored.lang !== fixedLang ? { ...stored, lang: fixedLang } : stored), [stored, fixedLang]);
   const [fit, setFit] = useState<Fit>(NO_FIT);
 
   useEffect(() => saveSchool(school), [school]);
@@ -74,7 +75,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
     : undefined;
 
   const ur = makeUrdu(catalog.urdu);
-  const baseName = `${subjectLabel}-class${paper.cls}-${(school.testName.trim() || "paper").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-set-${SET_NAMES[set].toLowerCase()}${setup.lang === "en" ? "" : `-${setup.lang === "ur" ? "urdu" : "english-urdu"}`}`;
+  const baseName = `${subjectLabel}-class${paper.cls}-${(school.testName.trim() || "paper").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-set-${SET_NAMES[set].toLowerCase()}${fixedLang || setup.lang === "en" ? "" : `-${setup.lang === "ur" ? "urdu" : "english-urdu"}`}`;
   const print = () => {
     const msg = printPaper();
     if (msg) setToast(msg);

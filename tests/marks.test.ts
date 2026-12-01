@@ -32,5 +32,5 @@ for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-
   assert.equal(fb.totalMarks, want, `${key} full-book test with chapters chosen per type`);
   n++;
 }
-for (const p of [getPattern("english", 9)!, getPattern("english", 10)!]) assert.equal(p.total, 75, `english ${p.class} pattern total`);
+for (const p of [getPattern("english", 9)!, getPattern("english", 10)!, getPattern("urdu", 9)!]) assert.equal(p.total, 75, `${p.subject} ${p.class} pattern total`);
 console.log(`Marks checks passed (${n} subjects).`);

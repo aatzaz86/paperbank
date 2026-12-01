@@ -13,6 +13,7 @@ import pakstudies10 from "@/data/banks/punjab-10-pakstudies.json";
 import mathematics10 from "@/data/banks/punjab-10-mathematics.json";
 import biology10 from "@/data/banks/punjab-10-biology.json";
 import english9 from "@/data/banks/punjab-9-english.json";
+import urdu9 from "@/data/banks/punjab-9-urdu.json";
 import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./types";
 
 const BANKS: Record<string, QuestionBank> = {
@@ -27,6 +28,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-10-mathematics": mathematics10 as unknown as QuestionBank,
   "punjab-10-biology": biology10 as unknown as QuestionBank,
   "punjab-9-english": english9 as unknown as QuestionBank,
+  "punjab-9-urdu": urdu9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {
@@ -46,6 +48,7 @@ const LABELS: Record<string, string> = {
   mathematics: "Mathematics",
   computer: "Computer Science & Entrepreneurship",
   english: "English",
+  urdu: "Urdu",
   pakstudies: "Pakistan Studies",
 };
 

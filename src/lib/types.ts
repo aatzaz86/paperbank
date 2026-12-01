@@ -131,6 +131,8 @@ export interface BoardPattern {
   notes?: string;
   /** Print all long questions as ONE question with parts (i), (ii)... (Pakistan Studies: Q5, attempt any 3 of 5). */
   long_as_one?: boolean;
+  /** Language paper written in Urdu: prints in Urdu, right to left. */
+  print_lang?: "ur";
 }
 
 // ---- Generated paper
@@ -179,6 +181,8 @@ export interface Paper {
   longAsOne?: boolean;
   /** Language paper (English): sections are tasks, printed in English only. */
   layout?: "lang";
+  /** The language a language paper prints in (Urdu paper: "ur"); English otherwise. */
+  printLang?: "ur";
 }
 
 export interface ChapterTestOptions {

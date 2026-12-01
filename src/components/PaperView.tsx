@@ -221,12 +221,12 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const taskHead = (s: PaperSection) => (
     <>
       {s.head && <div className="p-q center"><span>{s.head}</span></div>}
-      <div className="p-q"><span>{s.label} {s.title}</span><span className="mk">{taskMarks(s)}</span></div>
+      <div className="p-q"><span>{s.label} {s.title}</span><span className="mk"><bdi dir="ltr">{taskMarks(s)}</bdi></span></div>
     </>
   );
   const langMcq = (s: PaperSection) => (
     <section key={s.id}>
-      <div className="p-q"><span>{s.label} {s.title}</span><span className="mk">({s.attempt * s.marksEach})</span></div>
+      <div className="p-q"><span>{s.label} {s.title}</span><span className="mk"><bdi dir="ltr">({s.attempt * s.marksEach})</bdi></span></div>
       <ol>
         {slotOrder(s, set, paper.seed).map((sl, n) => {
           const q = get(sl.pick);
@@ -239,7 +239,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                     <>
                       {q.q && <>{marked(q.q)} {tag(q)}</>}
                       <div className="opts">
-                        {optionOrder(q.id, set, paper.seed).map((o, k) => <span key={k}>({LETTERS[k]}) {q.o?.[o]}</span>)}
+                        {optionOrder(q.id, set, paper.seed).map((o, k) => <span key={k}>({letter(k)}) {q.o?.[o]}</span>)}
                       </div>
                     </>
                   ) : <Missing slot={sl} />}
@@ -258,7 +258,8 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <b>Paraphrase the following lines into simple English with reference to the context:</b>
         <div className="stanza">{q.q}</div>
       </>
-    ) : q.kind === "urdu" ? <Ur s={q.q} /> : <>{marked(q.q)}</>;
+    ) : q.kind === "sher" ? <div className="stanza sher">{q.q}</div>
+      : q.kind === "urdu" ? <Ur s={q.q} /> : <>{marked(q.q)}</>;
   const langTask = (s: PaperSection) => {
     const order = slotOrder(s, set, paper.seed);
     const altQ = s.alt ? get(s.alt.slot.pick) : undefined;
@@ -268,7 +269,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         const q = get(sl.pick);
         return (
           <div key={sl.key}>
-            {n > 0 && <p className="or">(OR)</p>}
+            {n > 0 && <p className="or">{isUr ? "(یا)" : "(OR)"}</p>}
             <div className="row">
               <div className="txt">
                 {q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}
@@ -303,7 +304,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           {order.map((sl, n) => {
             const q = get(sl.pick);
             return (
-              <li key={sl.key} className={s.style === "list" && wide(q) ? "wide" : undefined}>
+              <li key={sl.key} className={s.style === "list" && q?.kind !== "sher" && wide(q) ? "wide" : undefined}>
                 <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
                 <div className="row">
                   <div className="txt">{q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}</div>
@@ -354,7 +355,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           <ol className="roman">
             {slotOrder(s, set, paper.seed).map((sl, n) => {
               const q = get(sl.pick);
-              return <li key={sl.key}><span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span><bdi dir="ltr">{q?.ans ?? "Answer not in our bank yet (board question)."}</bdi></li>;
+              return <li key={sl.key}><span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span><bdi dir={isUr && isLang ? "rtl" : "ltr"}>{q?.ans ?? "Answer not in our bank yet (board question)."}</bdi></li>;
             })}
           </ol>
         </div>
@@ -387,7 +388,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             {dual("Part I: Objective", UR.objective)}
             <span>{isUr ? `${UR.time}: ${urMinutes(paper.time.objective_min)} · ${UR.marks}: ${objMarks}` : `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`}</span>
           </div>
-          <p className="p-note">{isLang ? "Encircle the correct option. Cutting or overwriting will not be accepted." : dual("Encircle the correct option. Cutting or overwriting will not be accepted.", UR.note)}</p>
+          <p className="p-note">{isLang ? (isUr ? <Ur s={UR.note} /> : "Encircle the correct option. Cutting or overwriting will not be accepted.") : dual("Encircle the correct option. Cutting or overwriting will not be accepted.", UR.note)}</p>
           {objective.map(isLang ? langMcq : mcqSection)}
         </div>
       )}

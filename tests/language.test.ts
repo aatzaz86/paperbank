@@ -1,13 +1,13 @@
-// English (language paper): every paper is the full 2027 pattern, every task is filled from the right units.
+// Language papers (English, Urdu): every paper is the full 2027 pattern, every task is filled from the right units.
 import assert from "node:assert/strict";
 import { getPattern } from "../src/lib/bank";
 import { getCatalog } from "../src/lib/catalog";
 import { generateLangPaper, swapLang } from "../src/lib/lang";
 import type { TaskSection } from "../src/lib/types";
 
-for (const cls of [9]) {
-  const pattern = getPattern("english", cls)!;
-  const cat = getCatalog(`punjab-${cls}-english`)!;
+for (const [subject, cls] of [["english", 9], ["urdu", 9]] as const) {
+  const pattern = getPattern(subject, cls)!;
+  const cat = getCatalog(`punjab-${cls}-${subject}`)!;
   const removed = pattern.chapters.filter((c) => c.excluded).map((c) => c.no);
   for (const i of cat.items) assert.ok(i.ch !== null && !removed.includes(i.ch), `${i.id} from a removed unit`);
   const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
@@ -17,7 +17,7 @@ for (const cls of [9]) {
   for (let seed = 1; seed <= 40; seed++) {
     for (const units of [undefined, ...halves]) {
       const p = generateLangPaper(pattern, cat, seed, { units });
-      const where = `english ${cls} seed ${seed} units ${units ?? "all"}`;
+      const where = `${subject} ${cls} seed ${seed} units ${units ?? "all"}`;
       assert.equal(p.totalMarks, pattern.total, where);
       assert.deepEqual(p.warnings, [], where);
       const ids = p.sections.flatMap((s) => s.slots.map((sl) => sl.pick));
@@ -32,12 +32,17 @@ for (const cls of [9]) {
           // the whole book: each group keeps to its own units, like the board pattern
           if (!units) assert.ok(t.pick.some((g) => g.kind === q.kind && g.units.includes(q.ch!)), `${where}: ${q.id} unit ${q.ch} not allowed in ${s.id}`);
         }
-        if (s.id === "Q4") {
+        if (subject === "urdu" && ["Q2a", "Q2b"].includes(s.id)) {
+          const us = s.slots.map((sl) => cat.byId.get(sl.pick!)!.ch);
+          if (!units) assert.equal(new Set(us).size, us.length, `${where}: two shers from one poem in ${s.id}`);
+        }
+        if (subject === "english" && s.id === "Q4") {
           const [a, b] = s.slots.map((sl) => cat.byId.get(sl.pick!)!);
           assert.notEqual(a.title, b.title, `${where}: summary and stanza from the same poem`);
         }
         if (s.alt) assert.ok(s.alt.slot.pick, where);
       }
+      assert.equal(p.printLang, subject === "urdu" ? "ur" : undefined, where);
       // swapping keeps the kind and never repeats a question
       const key = p.sections[4].slots[0].key;
       const r = swapLang(p, cat, pattern, key, () => 0.3);
@@ -47,5 +52,5 @@ for (const cls of [9]) {
       assert.equal(cat.byId.get(r.paper.sections[4].slots[0].pick!)!.kind, p.sections[4].slots[0].kind);
     }
   }
-  console.log(`English ${cls}: ${cat.items.length} items, papers and tests OK.`);
+  console.log(`${subject} ${cls}: ${cat.items.length} items, papers and tests OK.`);
 }
