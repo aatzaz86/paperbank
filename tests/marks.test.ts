@@ -26,6 +26,10 @@ for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-
     assert.equal(hp.totalMarks, want, `${key} half-book test ch ${half.join(",")}`);
   }
   for (const op of cat.oldPapers) assert.equal(remixOldPaper(cat, op, 5, cls, subject).totalMarks, want, `${key} remix of ${op.id}`);
+  // chapters chosen for each type (only the first chapter for every type) still give the full marks
+  const one = { mcq: [live[0]], short: [live[0]], long: [live[0]] };
+  const fb = buildCustomPaper(cat, pickTest(cat, live, size, 5, one), opts, 5, cls, subject);
+  assert.equal(fb.totalMarks, want, `${key} full-book test with chapters chosen per type`);
   n++;
 }
 for (const p of [getPattern("english", 9)!, getPattern("english", 10)!]) assert.equal(p.total, 75, `english ${p.class} pattern total`);

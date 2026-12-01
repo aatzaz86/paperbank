@@ -187,7 +187,7 @@ export function App() {
             );
           })()}
           <div className="cards big three">
-            <button type="button" className="card" onClick={() => { const t = testSetupFor(pattern, "chapter"); setTestScope("chapter"); setTestChs([]); setTestSize(t.size); setTestOpts(t.opts); go("tests"); }}>
+            <button type="button" className="card" onClick={() => { const t = testSetupFor(pattern, "chapter"); setTestScope("chapter"); setTestChs([]); setTypeChs({}); setTestSize(t.size); setTestOpts(t.opts); go("tests"); }}>
               <span className="cname">Make a test</span>
               <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
             </button>
@@ -233,7 +233,7 @@ export function App() {
         {header}
         <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs} typeChs={typeChs} onTypeChs={setTypeChs}
           size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} shortGroups={testOpts.shortGroups} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
-          onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
+          onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTypeChs({}); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
     );
@@ -317,7 +317,7 @@ export function App() {
           notes={<>
             {paper.totalMarks < pattern.total && (testScope === "chapter"
               ? <p className="hint">A chapter test is a short class test ({paper.totalMarks} marks). For a full {pattern.total}-mark paper choose “Half book test” or “Full book test”.</p>
-              : <p className="warn">This test is {paper.totalMarks} marks, not the full {pattern.total}: the chosen chapters{Object.values(typeChs).some((l) => l?.length) ? " (for each type of question)" : ""} do not have enough questions. Choose “All” chapters for each type, or more questions, to fill it.</p>)}
+              : <p className="warn">This test is {paper.totalMarks} marks, not the full {pattern.total}: the chosen chapters{Object.values(typeChs).some((l) => l?.length) ? " (for each type of question)" : ""} do not have enough questions. Choose more chapters to fill it.</p>)}
             <p className="draft">Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print).</p>
           </>}
         />

@@ -299,11 +299,20 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
     }
     return out;
   };
-  const mcq = spread(poolFor(cat, topicsFor("mcq"), "mcq"), size.mcq).map((i) => i.id);
-  const short = spread(poolFor(cat, topicsFor("short"), "short"), size.short).map((i) => i.id);
-  const longPool = poolFor(cat, topicsFor("long"), "long");
-  const as = spread(longPool.filter((i) => i.part === "a"), size.long);
-  const bs = spread(longPool.filter((i) => i.part === "b"), size.long);
+  // questions come from the chapters chosen for each type; when those run short, the rest come from the
+  // test's other chapters so the test keeps its full marks
+  const all = topicsOfChapters(cat, chapters);
+  const fill = (t: keyof TypeChapters, kind: "mcq" | "short" | "long", n: number, keep: (i: QItem) => boolean = () => true): QItem[] => {
+    const got = spread(poolFor(cat, topicsFor(t), kind).filter(keep), n);
+    if (got.length >= n) return got;
+    const ids = new Set(got.map((i) => i.id));
+    return [...got, ...spread(poolFor(cat, all, kind).filter((i) => keep(i) && !ids.has(i.id)), n - got.length)];
+  };
+  const mcq = fill("mcq", "mcq", size.mcq).map((i) => i.id);
+  const short = fill("short", "short", size.short).map((i) => i.id);
+  const longPool = poolFor(cat, all, "long");
+  const as = fill("long", "long", size.long, (i) => i.part === "a");
+  const bs = fill("long", "long", size.long, (i) => i.part === "b");
   // pair each (a) with a (b) from another chapter where possible
   const long: LongPick[] = as.map((a) => {
     const k = bs.findIndex((b) => b.ch !== a.ch);
