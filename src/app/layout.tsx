@@ -7,6 +7,7 @@ import "@fontsource/tinos/latin-ext-400.css";
 import "@fontsource/tinos/greek-400.css";
 import "@fontsource/tinos/greek-700.css";
 import "@fontsource/noto-nastaliq-urdu/arabic-400.css";
+import "@fontsource/amiri/arabic-400.css";
 import "@fontsource/noto-nastaliq-urdu/arabic-700.css";
 import "@fontsource/noto-nastaliq-urdu/latin-400.css";
 import "./globals.css";

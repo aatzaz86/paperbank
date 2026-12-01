@@ -252,6 +252,15 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
       </ol>
     </section>
   );
+  /** Quranic / hadith Arabic (words carrying harakat) prints in a naskh font; Urdu stays nastaliq. */
+  const arabic = (t: string) => {
+    const parts: { ar: boolean; s: string }[] = [];
+    for (const w of t.split(/(\s+)/)) {
+      const ar = /\s/.test(w) ? parts.at(-1)?.ar ?? false : /[\u064B-\u0652\u0670\uFD3E\uFD3F]/.test(w) && !/[\u06C1\u06CC\u06D2\u0679\u0688\u0691\u06BA\u06BE]/.test(w);
+      if (parts.length && parts[parts.length - 1].ar === ar) parts[parts.length - 1].s += w; else parts.push({ ar, s: w });
+    }
+    return parts.map((p, i) => (p.ar ? <span key={i} className="arb" lang="ar">{p.s}</span> : <span key={i}>{p.s}</span>));
+  };
   const itemText = (q: QItem) =>
     q.kind === "stanza" ? (
       <>
@@ -259,6 +268,8 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <div className="stanza">{q.q}</div>
       </>
     ) : q.kind === "sher" ? <div className="stanza sher">{q.q}</div>
+      : q.kind === "ayat" || q.kind === "word" ? <span className="arb" lang="ar">{q.q}</span>
+      : q.kind === "phrase" || q.kind === "hadith" ? <>{arabic(q.q)}</>
       : q.kind === "urdu" ? <Ur s={q.q} /> : <>{marked(q.q)}</>;
   const langTask = (s: PaperSection) => {
     const order = slotOrder(s, set, paper.seed);

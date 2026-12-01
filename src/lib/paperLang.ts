@@ -13,6 +13,7 @@ const UR_SUBJECT: Record<string, string> = {
   English: "انگریزی",
   Urdu: "اردو",
   Islamiat: "اسلامیات (لازمی)",
+  "Tarjuma-tul-Quran": "ترجمۃ القرآن المجید",
   "Pakistan Studies": "مطالعۂ پاکستان",
 };
 const UR_CLASS: Record<number, string> = { 9: "نہم", 10: "دہم", 11: "گیارہویں", 12: "بارہویں" };

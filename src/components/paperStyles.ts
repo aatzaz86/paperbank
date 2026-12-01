@@ -41,6 +41,7 @@ export const PAPER_CSS = `
 .paper ol.rtl .txt{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}
 .paper .stanza{white-space:pre-line;text-align:center;margin:4px 0}
 .paper .stanza.sher{line-height:2.3;margin:0}
+.paper .arb{font-family:Amiri,"Traditional Arabic",serif;font-size:1.15em;line-height:1.9}
 .paper .or,.paper .center{text-align:center;font-weight:700;margin:4px 0}
 .paper .p-q.center{justify-content:center}
 .paper .alt{margin-top:8px}
