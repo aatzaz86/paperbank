@@ -54,3 +54,21 @@ for (const [subject, cls] of [["english", 9], ["urdu", 9], ["islamiat", 9], ["ta
   }
   console.log(`${subject} ${cls}: ${cat.items.length} items, papers and tests OK.`);
 }
+
+// Make your own paper: picks grouped into one task per kind, marks from the pattern
+import { buildLangCustom } from "../src/lib/lang";
+for (const [subject, cls] of [["english", 9], ["urdu", 9], ["islamiat", 9], ["tarjuma", 9]] as const) {
+  const pattern = getPattern(subject, cls)!;
+  const cat = getCatalog(`punjab-${cls}-${subject}`)!;
+  const board = generateLangPaper(pattern, cat, 3);
+  const ids = (t: string) => board.sections.filter((s) => s.type === t).flatMap((s) => s.slots.map((x) => x.pick!));
+  const p = buildLangCustom(pattern, cat, { mcq: ids("mcq"), short: ids("short") }, 3);
+  assert.equal(p.layout, "lang");
+  assert.equal(p.sections.reduce((n, s) => n + s.slots.length, 0), ids("mcq").length + ids("short").length, subject);
+  for (const s of p.sections) for (const sl of s.slots) assert.equal(cat.byId.get(sl.pick!)!.kind?.startsWith("shakhs") ? "shakhs" : cat.byId.get(sl.pick!)!.kind, sl.kind?.startsWith("shakhs") ? "shakhs" : sl.kind);
+  assert.ok(Math.abs(p.totalMarks - pattern.total) <= 15, `${subject} custom ${p.totalMarks}`);
+  // every topic of every live chapter has questions
+  for (const c of pattern.chapters.filter((x) => !x.excluded))
+    for (const t of cat.topics[c.no] ?? []) if (!t.removed) assert.ok(cat.items.some((i) => i.ch === c.no && i.sec === t.sec), `${subject} ch ${c.no} topic ${t.sec} empty`);
+  console.log(`${subject} ${cls}: own paper ${p.totalMarks} marks in ${p.sections.length} questions.`);
+}

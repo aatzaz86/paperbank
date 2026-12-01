@@ -2,6 +2,7 @@
 Chapter 7 is removed for 2027 (ALP), and so are some lessons of chapters 1, 4, 5 and 6 (they are simply not in the bank)."""
 import json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from lang_topics import SEC, topics_json
 import isl9_ch1 as c1, isl9_ch2 as c2, isl9_ch3 as c3, isl9_ch4 as c4, isl9_ch5 as c5, isl9_ch6 as c6
 
 NAMES = {1: "قرآن مجید و حدیثِ نبوی ﷺ", 2: "ایمانیات و عبادات", 3: "سیرتِ نبوی ﷺ", 4: "اخلاق و آداب",
@@ -25,10 +26,11 @@ def build():
         short.append(dict(id=f"I9-S{i:03d}", diff="medium", status="draft", **q))
     for q in mcq + short:
         assert q["ch"] != 7, q
+    for q in mcq + short:
+        q["sec"] = SEC["islamiat"](q)
     bank = dict(board="punjab", **{"class": 9}, subject="islamiat", textbook="PCTB Islamiat (Lazmi) 9 (2025-26)", mcq=mcq, short=short, long=[])
     json.dump(bank, open("src/data/banks/punjab-9-islamiat.json", "w"), indent=1, ensure_ascii=False)
-    topics = {str(c): [dict(sec=str(c), name=nm, page=PAGES[c], removed=c == 7)] + ([dict(sec=f"{c}r", name=f"حذف: {REMOVED[c]}", page=PAGES[c], removed=True)] if c in REMOVED else [])
-              for c, nm in NAMES.items()}
+    topics = topics_json("islamiat", NAMES, PAGES, mcq + short, (7,))
     json.dump(dict(book="اسلامیات (لازمی) 9، PCTB 2025-26", chapters=topics), open("src/data/topics-punjab-9-islamiat.json", "w"), indent=1, ensure_ascii=False)
     json.dump(dict(papers=[]), open("src/data/oldpapers-punjab-9-islamiat.json", "w"))
     kinds = {}

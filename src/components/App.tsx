@@ -7,7 +7,7 @@ import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, Paper, QItem } from "@/lib/types";
-import { generateLangPaper, isTaskPattern, swapLang } from "@/lib/lang";
+import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, swapLang } from "@/lib/lang";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
@@ -78,6 +78,8 @@ export function App() {
       return generateLangPaper(pattern, catalog, seed, view === "test" && testScope !== "full" ? { units: testChs } : {});
     if (view === "board")
       return generateBoardPaper(pattern, boardBank!, seed, boardSrc === "bank" || !merged ? undefined : { prefer: merged.boardScore, weight: boardSrc === "mix" ? 0.5 : 1 });
+    if (view === "custom" && isTaskPattern(pattern))
+      return buildLangCustom(pattern, catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short) }, seed);
     if (view === "custom")
       return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: picks.long }, opts, seed, book.cls, book.subject);
     if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed, typeChs), testOpts, seed, book.cls, book.subject);
@@ -194,10 +196,10 @@ export function App() {
               <span className="cname">Make a test</span>
               <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
             </button>
-            {!isTaskPattern(pattern) && <button type="button" className="card" onClick={() => go("topics")}>
+            <button type="button" className="card" onClick={() => go("topics")}>
               <span className="cname">Make your own paper</span>
-              <span className="cmeta">Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones.</span>
-            </button>}
+              <span className="cmeta">{isTaskPattern(pattern) ? "Choose lessons and their parts, then pick the questions yourself. Each kind prints as its own question, like the board paper." : "Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones."}</span>
+            </button>
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>
               <span className="cname">Board paper 2027</span>
               <span className="cmeta">A full {pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.</span>
@@ -218,7 +220,7 @@ export function App() {
     return (
       <>
         {header}
-        <TopicPicker catalog={catalog} chapters={pattern.chapters} selected={topics} onChange={setTopics} onNext={() => go("questions")} />
+        <TopicPicker catalog={catalog} chapters={isTaskPattern(pattern) && catalog.topics[0]?.length ? [{ no: 0, name: pattern.print_lang === "ur" ? "اردو قواعد و انشا" : "English Grammar and Composition 9-10", excluded: false }, ...pattern.chapters] : pattern.chapters} selected={topics} onChange={setTopics} onNext={() => go("questions")} />
       </>
     );
 
@@ -226,7 +228,7 @@ export function App() {
     return (
       <>
         {header}
-        <QuestionPicker catalog={catalog} topicKeys={topics} picks={picks} onPicks={setPicks} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
+        <QuestionPicker catalog={catalog} topicKeys={topics} kindLabel={isTaskPattern(pattern) ? (k) => kindLabel(pattern, k) : undefined} picks={picks} onPicks={setPicks} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
       </>
     );
 
@@ -269,9 +271,9 @@ export function App() {
           subtitle={`${picks.mcq.length} MCQs · ${picks.short.length} short · ${picks.long.length} long questions from ${topics.size} topics`}
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("questions")} backLabel="Edit questions"
-          onSwap={(k) => { const r = swapCustom(paper, catalog, topics, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topics, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           tagFor={pickTag}
-          extra={
+          extra={paper.layout === "lang" ? undefined :
             <fieldset>
               <legend>Paper rules</legend>
               {num(opts.shortAttemptPerGroup, (n) => setOpts({ ...opts, shortAttemptPerGroup: n }), opts.shortGroupSize, "sa", `Short: attempt how many of each ${opts.shortGroupSize}`)}
@@ -283,7 +285,8 @@ export function App() {
           }
           fullMarks={pattern.total}
           notes={<>
-            {paper.totalMarks !== pattern.total && <p className="warn">This paper is {paper.totalMarks} marks. A full {book.label} paper is {pattern.total} marks ({fullPaperText(pattern)}); add questions on the previous screen to reach it.</p>}
+            {paper.totalMarks !== pattern.total && <p className="warn">This paper is {paper.totalMarks} marks. A full {book.label} paper is {pattern.total} marks{paper.layout === "lang" ? "" : ` (${fullPaperText(pattern)})`}; add questions on the previous screen to reach it.</p>}
+            {paper.layout === "lang" && <p className="hint">Each kind of question you picked prints as one question with its own marks; letters, stories, summaries and notes print as choices (attempt any one).</p>}
             <p className="draft">Textbook-based questions are drafts awaiting teacher review. Board-paper questions are tagged on screen (tags don’t print).</p>
           </>}
         />

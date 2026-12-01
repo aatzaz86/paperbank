@@ -3,96 +3,374 @@
  "chapters": {
   "0": [
    {
-    "sec": "0",
-    "name": "Grammar and Composition 9-10",
+    "sec": "verb",
+    "label": "1.",
+    "name": "Verb forms",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "grammar",
+    "label": "2.",
+    "name": "Grammar (parts of speech, tenses, usage)",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "voice",
+    "label": "3.",
+    "name": "Active and passive voice",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "urdu",
+    "label": "4.",
+    "name": "Translation into English",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "letter",
+    "label": "5.",
+    "name": "Letters",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "story",
+    "label": "6.",
+    "name": "Stories",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "dialogue",
+    "label": "7.",
+    "name": "Dialogues",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "essay10",
+    "label": "8.",
+    "name": "Ten sentences on a topic",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "passage",
+    "label": "9.",
+    "name": "Comprehension passages",
     "page": 1,
     "removed": false
    }
   ],
   "1": [
    {
-    "sec": "1",
-    "name": "The Saviour of Mankind",
+    "sec": "v",
+    "label": "1.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "g",
+    "label": "1.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "1.3",
+    "name": "Comprehension questions",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "p",
+    "label": "1.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 1,
     "removed": false
    }
   ],
   "2": [
    {
-    "sec": "2",
-    "name": "Patriotism",
+    "sec": "v",
+    "label": "2.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 16,
+    "removed": false
+   },
+   {
+    "sec": "g",
+    "label": "2.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 16,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "2.3",
+    "name": "Comprehension questions",
+    "page": 16,
+    "removed": false
+   },
+   {
+    "sec": "p",
+    "label": "2.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 16,
     "removed": false
    }
   ],
   "3": [
    {
-    "sec": "3",
-    "name": "Daffodils (poem)",
+    "sec": "v",
+    "label": "3.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 31,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "3.2",
+    "name": "Comprehension questions",
+    "page": 31,
+    "removed": false
+   },
+   {
+    "sec": "po",
+    "label": "3.3",
+    "name": "Poem: summary and stanzas",
     "page": 31,
     "removed": false
    }
   ],
   "4": [
    {
-    "sec": "4",
-    "name": "Hazrat Asma (R.A.)",
+    "sec": "v",
+    "label": "4.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 49,
+    "removed": false
+   },
+   {
+    "sec": "g",
+    "label": "4.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 49,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "4.3",
+    "name": "Comprehension questions",
+    "page": 49,
+    "removed": false
+   },
+   {
+    "sec": "p",
+    "label": "4.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 49,
     "removed": false
    }
   ],
   "5": [
    {
-    "sec": "5",
-    "name": "Women Empowerment through Entrepreneurship",
+    "sec": "v",
+    "label": "5.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 58,
+    "removed": true
+   },
+   {
+    "sec": "g",
+    "label": "5.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 58,
+    "removed": true
+   },
+   {
+    "sec": "q",
+    "label": "5.3",
+    "name": "Comprehension questions",
+    "page": 58,
+    "removed": true
+   },
+   {
+    "sec": "p",
+    "label": "5.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 58,
     "removed": true
    }
   ],
   "6": [
    {
-    "sec": "6",
-    "name": "The Value of Time",
+    "sec": "v",
+    "label": "6.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 72,
+    "removed": false
+   },
+   {
+    "sec": "g",
+    "label": "6.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 72,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "6.3",
+    "name": "Comprehension questions",
+    "page": 72,
+    "removed": false
+   },
+   {
+    "sec": "p",
+    "label": "6.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 72,
     "removed": false
    }
   ],
   "7": [
    {
-    "sec": "7",
-    "name": "If (poem)",
+    "sec": "v",
+    "label": "7.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 86,
+    "removed": false
+   },
+   {
+    "sec": "g",
+    "label": "7.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 86,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "7.3",
+    "name": "Comprehension questions",
+    "page": 86,
+    "removed": false
+   },
+   {
+    "sec": "po",
+    "label": "7.4",
+    "name": "Poem: summary and stanzas",
     "page": 86,
     "removed": false
    }
   ],
   "8": [
    {
-    "sec": "8",
-    "name": "The Impact of Globalisation on Culture and Economy",
+    "sec": "v",
+    "label": "8.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 93,
+    "removed": true
+   },
+   {
+    "sec": "g",
+    "label": "8.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 93,
+    "removed": true
+   },
+   {
+    "sec": "q",
+    "label": "8.3",
+    "name": "Comprehension questions",
+    "page": 93,
+    "removed": true
+   },
+   {
+    "sec": "p",
+    "label": "8.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 93,
     "removed": true
    }
   ],
   "9": [
    {
-    "sec": "9",
-    "name": "Quality Education: A Key to Success",
+    "sec": "v",
+    "label": "9.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 106,
+    "removed": false
+   },
+   {
+    "sec": "g",
+    "label": "9.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 106,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "9.3",
+    "name": "Comprehension questions",
+    "page": 106,
+    "removed": false
+   },
+   {
+    "sec": "p",
+    "label": "9.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 106,
     "removed": false
    }
   ],
   "10": [
    {
-    "sec": "10",
-    "name": "The Silent Predator and the Majestic Prey",
+    "sec": "v",
+    "label": "10.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 120,
+    "removed": true
+   },
+   {
+    "sec": "g",
+    "label": "10.2",
+    "name": "Grammar (textbook exercises)",
+    "page": 120,
+    "removed": true
+   },
+   {
+    "sec": "q",
+    "label": "10.3",
+    "name": "Comprehension questions",
+    "page": 120,
+    "removed": true
+   },
+   {
+    "sec": "p",
+    "label": "10.4",
+    "name": "Paragraphs (translation / simple English)",
     "page": 120,
     "removed": true
    }
   ],
   "11": [
    {
-    "sec": "11",
-    "name": "The Dear Departed (one-act play)",
+    "sec": "v",
+    "label": "11.1",
+    "name": "Vocabulary: spellings, meanings, words",
+    "page": 132,
+    "removed": false
+   },
+   {
+    "sec": "q",
+    "label": "11.2",
+    "name": "Comprehension questions",
     "page": 132,
     "removed": false
    }

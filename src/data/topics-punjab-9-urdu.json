@@ -3,162 +3,756 @@
  "chapters": {
   "0": [
    {
-    "sec": "0",
-    "name": "اردو قواعد و انشا",
+    "sec": "gender",
+    "label": "1.",
+    "name": "مذکر مؤنث",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "number",
+    "label": "2.",
+    "name": "واحد جمع",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "synonym",
+    "label": "3.",
+    "name": "مترادف الفاظ",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "antonym",
+    "label": "4.",
+    "name": "متضاد الفاظ",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "idiom",
+    "label": "5.",
+    "name": "محاورات",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "app",
+    "label": "6.",
+    "name": "درخواست نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "khat",
+    "label": "7.",
+    "name": "خط نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "kahani",
+    "label": "8.",
+    "name": "کہانی نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "mukalma",
+    "label": "9.",
+    "name": "مکالمہ نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "durusti",
+    "label": "10.",
+    "name": "جملوں کی درستی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "misal",
+    "label": "11.",
+    "name": "ضرب الامثال",
     "page": 1,
     "removed": false
    }
   ],
   "1": [
    {
-    "sec": "1",
-    "name": "حمد",
+    "sec": "m",
+    "label": "1.1",
+    "name": "معروضی سوالات",
     "page": 1,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "1.2",
+    "name": "اشعار کی تشریح",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "1.3",
+    "name": "مختصر سوالات",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "1.4",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "1.5",
+    "name": "شاعر کا تعارف",
+    "page": 1,
+    "removed": true
    }
   ],
   "2": [
    {
-    "sec": "2",
-    "name": "نعت",
+    "sec": "m",
+    "label": "2.1",
+    "name": "معروضی سوالات",
     "page": 7,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "2.2",
+    "name": "اشعار کی تشریح",
+    "page": 7,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "2.3",
+    "name": "مختصر سوالات",
+    "page": 7,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "2.4",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 7,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "2.5",
+    "name": "شاعر کا تعارف",
+    "page": 7,
+    "removed": true
    }
   ],
   "3": [
    {
-    "sec": "3",
-    "name": "اخلاقِ حسنہ",
+    "sec": "m",
+    "label": "3.1",
+    "name": "معروضی سوالات",
     "page": 12,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "3.2",
+    "name": "اقتباس کی تشریح",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "3.3",
+    "name": "مختصر سوالات",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "3.4",
+    "name": "سبق کا خلاصہ",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "3.5",
+    "name": "مصنف کا تعارف",
+    "page": 12,
+    "removed": true
    }
   ],
   "4": [
    {
-    "sec": "4",
-    "name": "اپنی مدد آپ",
+    "sec": "m",
+    "label": "4.1",
+    "name": "معروضی سوالات",
     "page": 20,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "4.2",
+    "name": "اقتباس کی تشریح",
+    "page": 20,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "4.3",
+    "name": "مختصر سوالات",
+    "page": 20,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "4.4",
+    "name": "سبق کا خلاصہ",
+    "page": 20,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "4.5",
+    "name": "مصنف کا تعارف",
+    "page": 20,
+    "removed": true
    }
   ],
   "5": [
    {
-    "sec": "5",
-    "name": "کلیم اور مرزا ظاہر دار بیگ",
+    "sec": "m",
+    "label": "5.1",
+    "name": "معروضی سوالات",
     "page": 28,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "5.2",
+    "name": "اقتباس کی تشریح",
+    "page": 28,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "5.3",
+    "name": "مختصر سوالات",
+    "page": 28,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "5.4",
+    "name": "سبق کا خلاصہ",
+    "page": 28,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "5.5",
+    "name": "مصنف کا تعارف",
+    "page": 28,
+    "removed": true
    }
   ],
   "6": [
    {
-    "sec": "6",
-    "name": "نام دیو۔ مالی",
+    "sec": "m",
+    "label": "6.1",
+    "name": "معروضی سوالات",
     "page": 38,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "6.2",
+    "name": "اقتباس کی تشریح",
+    "page": 38,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "6.3",
+    "name": "مختصر سوالات",
+    "page": 38,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "6.4",
+    "name": "سبق کا خلاصہ",
+    "page": 38,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "6.5",
+    "name": "مصنف کا تعارف",
+    "page": 38,
+    "removed": true
    }
   ],
   "7": [
    {
-    "sec": "7",
-    "name": "آرام و سکون",
+    "sec": "m",
+    "label": "7.1",
+    "name": "معروضی سوالات",
     "page": 46,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "7.2",
+    "name": "اقتباس کی تشریح",
+    "page": 46,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "7.3",
+    "name": "مختصر سوالات",
+    "page": 46,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "7.4",
+    "name": "سبق کا خلاصہ",
+    "page": 46,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "7.5",
+    "name": "مصنف کا تعارف",
+    "page": 46,
+    "removed": true
    }
   ],
   "8": [
    {
-    "sec": "8",
-    "name": "کتبہ",
+    "sec": "m",
+    "label": "8.1",
+    "name": "معروضی سوالات",
     "page": 58,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "8.2",
+    "name": "اقتباس کی تشریح",
+    "page": 58,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "8.3",
+    "name": "مختصر سوالات",
+    "page": 58,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "8.4",
+    "name": "سبق کا خلاصہ",
+    "page": 58,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "8.5",
+    "name": "مصنف کا تعارف",
+    "page": 58,
+    "removed": true
    }
   ],
   "9": [
    {
-    "sec": "9",
-    "name": "ابتدائی حساب",
+    "sec": "m",
+    "label": "9.1",
+    "name": "معروضی سوالات",
+    "page": 69,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "9.2",
+    "name": "اقتباس کی تشریح",
+    "page": 69,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "9.3",
+    "name": "مختصر سوالات",
+    "page": 69,
+    "removed": true
+   },
+   {
+    "sec": "k",
+    "label": "9.4",
+    "name": "سبق کا خلاصہ",
+    "page": 69,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "9.5",
+    "name": "مصنف کا تعارف",
     "page": 69,
     "removed": true
    }
   ],
   "10": [
    {
-    "sec": "10",
-    "name": "لڑی میں پروئے ہوئے منظر",
+    "sec": "m",
+    "label": "10.1",
+    "name": "معروضی سوالات",
     "page": 76,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "10.2",
+    "name": "اقتباس کی تشریح",
+    "page": 76,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "10.3",
+    "name": "مختصر سوالات",
+    "page": 76,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "10.4",
+    "name": "سبق کا خلاصہ",
+    "page": 76,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "10.5",
+    "name": "مصنف کا تعارف",
+    "page": 76,
+    "removed": true
    }
   ],
   "11": [
    {
-    "sec": "11",
-    "name": "بھیڑیا",
+    "sec": "m",
+    "label": "11.1",
+    "name": "معروضی سوالات",
+    "page": 86,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "11.2",
+    "name": "اقتباس کی تشریح",
+    "page": 86,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "11.3",
+    "name": "مختصر سوالات",
+    "page": 86,
+    "removed": true
+   },
+   {
+    "sec": "k",
+    "label": "11.4",
+    "name": "سبق کا خلاصہ",
+    "page": 86,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "11.5",
+    "name": "مصنف کا تعارف",
     "page": 86,
     "removed": true
    }
   ],
   "12": [
    {
-    "sec": "12",
-    "name": "محنت کی برکات",
+    "sec": "m",
+    "label": "12.1",
+    "name": "معروضی سوالات",
     "page": 95,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "12.2",
+    "name": "اشعار کی تشریح",
+    "page": 95,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "12.3",
+    "name": "مختصر سوالات",
+    "page": 95,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "12.4",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 95,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "12.5",
+    "name": "شاعر کا تعارف",
+    "page": 95,
+    "removed": true
    }
   ],
   "13": [
    {
-    "sec": "13",
-    "name": "جاوید کے نام",
+    "sec": "m",
+    "label": "13.1",
+    "name": "معروضی سوالات",
     "page": 103,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "13.2",
+    "name": "اشعار کی تشریح",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "13.3",
+    "name": "مختصر سوالات",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "13.4",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "13.5",
+    "name": "شاعر کا تعارف",
+    "page": 103,
+    "removed": true
    }
   ],
   "14": [
    {
-    "sec": "14",
-    "name": "پیامِ لطیف",
+    "sec": "m",
+    "label": "14.1",
+    "name": "معروضی سوالات",
     "page": 107,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "14.2",
+    "name": "اشعار کی تشریح",
+    "page": 107,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "14.3",
+    "name": "مختصر سوالات",
+    "page": 107,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "14.4",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 107,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "14.5",
+    "name": "شاعر کا تعارف",
+    "page": 107,
+    "removed": true
    }
   ],
   "15": [
    {
-    "sec": "15",
-    "name": "کرکٹ اور مشاعرہ",
+    "sec": "m",
+    "label": "15.1",
+    "name": "معروضی سوالات",
+    "page": 111,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "15.2",
+    "name": "اقتباس کی تشریح",
+    "page": 111,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "15.3",
+    "name": "مختصر سوالات",
+    "page": 111,
+    "removed": true
+   },
+   {
+    "sec": "k",
+    "label": "15.4",
+    "name": "سبق کا خلاصہ",
+    "page": 111,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "15.5",
+    "name": "مصنف کا تعارف",
     "page": 111,
     "removed": true
    }
   ],
   "16": [
    {
-    "sec": "16",
-    "name": "غزل (میر)",
+    "sec": "m",
+    "label": "16.1",
+    "name": "معروضی سوالات",
     "page": 119,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "16.2",
+    "name": "اشعار کی تشریح",
+    "page": 119,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "16.3",
+    "name": "مختصر سوالات",
+    "page": 119,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "16.4",
+    "name": "شاعر کا تعارف",
+    "page": 119,
+    "removed": true
    }
   ],
   "17": [
    {
-    "sec": "17",
-    "name": "غزل (آتش)",
+    "sec": "m",
+    "label": "17.1",
+    "name": "معروضی سوالات",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "17.2",
+    "name": "اشعار کی تشریح",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "17.3",
+    "name": "مختصر سوالات",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "17.4",
+    "name": "شاعر کا تعارف",
     "page": 122,
     "removed": true
    }
   ],
   "18": [
    {
-    "sec": "18",
-    "name": "غزل (ناصر کاظمی)",
+    "sec": "m",
+    "label": "18.1",
+    "name": "معروضی سوالات",
     "page": 128,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "18.2",
+    "name": "اشعار کی تشریح",
+    "page": 128,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "18.3",
+    "name": "مختصر سوالات",
+    "page": 128,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "18.4",
+    "name": "شاعر کا تعارف",
+    "page": 128,
+    "removed": true
    }
   ],
   "19": [
    {
-    "sec": "19",
-    "name": "غزل (پروین فنا سیّد)",
+    "sec": "m",
+    "label": "19.1",
+    "name": "معروضی سوالات",
     "page": 132,
     "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "19.2",
+    "name": "اشعار کی تشریح",
+    "page": 132,
+    "removed": false
+   },
+   {
+    "sec": "s",
+    "label": "19.3",
+    "name": "مختصر سوالات",
+    "page": 132,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "19.4",
+    "name": "شاعر کا تعارف",
+    "page": 132,
+    "removed": true
    }
   ]
  }

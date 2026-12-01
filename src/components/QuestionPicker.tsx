@@ -20,6 +20,8 @@ interface Props {
   onPicks: (p: Picks) => void;
   onBack: () => void;
   onMake: () => void;
+  /** Task subjects (English, Urdu, Islamiat, Tarjuma): which paper question a kind of question belongs to. */
+  kindLabel?: (kind?: string) => string | undefined;
 }
 
 const TABS: { type: QuestionType; label: string; unit: string }[] = [
@@ -43,7 +45,7 @@ function autoOrder(pool: QItem[], seed: number): QItem[] {
 
 const short = (t: string, n = 90) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
 
-export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake }: Props) {
+export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel }: Props) {
   const [tab, setTab] = useState<QuestionType>("mcq");
   const [part, setPart] = useState<Part>("a");
   const [target, setTarget] = useState<number | null>(null); // long question waiting for a part
@@ -153,6 +155,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
 
   const meta = (i: QItem) => (
     <span className="qmeta">
+      {kindLabel && <span className="kind">{kindLabel(i.kind)}</span>}
       <span>Ch {i.ch} · {(() => { const t = catalog.topics[i.ch ?? 0]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span>
       {i.type === "long" && <span>{i.marks} marks</span>}
       {i.st === "rem" && <span className="not27">{NOT_2027}</span>}
@@ -171,7 +174,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       </div>
 
       <div className="tabs" role="tablist">
-        {TABS.map((t) => (
+        {TABS.filter((t) => t.type !== "long" || catalog.items.some((i) => i.type === "long")).map((t) => (
           <button key={t.type} type="button" role="tab" aria-selected={tab === t.type} onClick={() => { setTab(t.type); setTarget(null); if (filter === "selected") setFilter("all"); }}>
             {t.label} <span className="pill">{count(t.type)}</span>
           </button>
@@ -264,8 +267,8 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
               <label>
                 <input type="checkbox" checked={chosen.has(i.id)} onChange={() => toggle(i)} />
                 <span className="qbody">
-                  <span className="qtext">{i.type === "long" && !single && <b>({i.part}) </b>}{i.q}</span>
-                  {i.type === "mcq" && i.o && <span className="qopts">{i.o.map((o, k) => <span key={k} className={k === i.a ? "right" : ""}>({"abcd"[k]}) {o}</span>)}</span>}
+                  <span className="qtext" dir="auto">{i.type === "long" && !single && <b>({i.part}) </b>}{i.q}</span>
+                  {i.type === "mcq" && i.o && <span className="qopts" dir="auto">{i.o.map((o, k) => <span key={k} className={k === i.a ? "right" : ""}>({"abcd"[k]}) {o}</span>)}</span>}
                   {meta(i)}
                 </span>
               </label>

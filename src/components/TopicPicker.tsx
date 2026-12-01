@@ -63,7 +63,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
                 <label className="check big">
                   <input type="checkbox" checked={all} ref={(el) => { if (el) el.indeterminate = on > 0 && !all; }}
                     onChange={() => setMany(keys, !all)} />
-                  <span><b>Chapter {c.no}.</b> {c.name}</span>
+                  <span>{c.no > 0 && <b>Chapter {c.no}. </b>}<bdi>{c.name}</bdi></span>
                 </label>
                 <button type="button" className="link" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : c.no)}>
                   {isOpen ? "Hide topics" : `${keys.length} topics`}
@@ -78,7 +78,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
                       <li key={k} className={t.removed ? "out" : undefined}>
                         <label className="check">
                           <input type="checkbox" checked={selected.has(k)} onChange={() => setMany([k], !selected.has(k))} />
-                          <span>{t.label ?? t.sec} {t.name}{t.removed && <em className="not27">{NOT_2027}</em>}</span>
+                          <span>{t.label ?? t.sec} <bdi>{t.name}</bdi>{t.removed && <em className="not27">{NOT_2027}</em>}</span>
                         </label>
                         <span className="n">{countIn(c.no, t.sec)} question{countIn(c.no, t.sec) === 1 ? "" : "s"}</span>
                       </li>
@@ -92,7 +92,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
         {chapters.filter((c) => c.excluded).map((c) => (
           <li key={c.no} className="chap skip">
             <div className="chaprow">
-              <span className="check big"><span><b>Chapter {c.no}.</b> {c.name}</span></span>
+              <span className="check big"><span><b>Chapter {c.no}.</b> <bdi>{c.name}</bdi></span></span>
               <em className="not27">ALP 2027: whole chapter skipped</em>
             </div>
           </li>

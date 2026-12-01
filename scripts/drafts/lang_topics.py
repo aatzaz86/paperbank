@@ -1,0 +1,105 @@
+# Sub-topics (the "topics" of Make your own paper) for the language/Urdu-medium task subjects of class 9:
+# English, Urdu, Islamiat, Tarjuma-tul-Quran. Each item gets a `sec`; each chapter gets its list of topics,
+# with the parts the ALP 2026-27 leaves out marked removed (shown "Not in 2027").
+
+# ---------------- English
+EN_UNIT = [("v", "Vocabulary: spellings, meanings, words", {"spelling", "meaning", "word"}),
+           ("g", "Grammar (textbook exercises)", {"grammar"}),
+           ("q", "Comprehension questions", {"qa", "play"}),
+           ("p", "Paragraphs (translation / simple English)", {"para"}),
+           ("po", "Poem: summary and stanzas", {"poem", "stanza"})]
+EN_GRAMMAR = [("verb", "Verb forms"), ("grammar", "Grammar (parts of speech, tenses, usage)"), ("voice", "Active and passive voice"),
+              ("urdu", "Translation into English"), ("letter", "Letters"), ("story", "Stories"), ("dialogue", "Dialogues"),
+              ("essay10", "Ten sentences on a topic"), ("passage", "Comprehension passages")]
+
+# ---------------- Urdu
+UR_PROSE, UR_POEM, UR_GHAZAL = (3, 4, 5, 6, 7, 8, 9, 10, 11, 15), (1, 2, 12, 13, 14), (16, 17, 18, 19)
+UR_GRAMMAR = [("gender", "مذکر مؤنث"), ("number", "واحد جمع"), ("synonym", "مترادف الفاظ"), ("antonym", "متضاد الفاظ"), ("idiom", "محاورات"),
+              ("app", "درخواست نویسی"), ("khat", "خط نویسی"), ("kahani", "کہانی نویسی"), ("mukalma", "مکالمہ نویسی"),
+              ("durusti", "جملوں کی درستی"), ("misal", "ضرب الامثال")]
+
+def ur_topics(ch):
+    if ch == 0:
+        return [(k, n, False) for k, n in UR_GRAMMAR]
+    if ch in UR_PROSE:
+        return [("m", "معروضی سوالات", False), ("t", "اقتباس کی تشریح", False), ("s", "مختصر سوالات", False), ("k", "سبق کا خلاصہ", False), ("a", "مصنف کا تعارف", True)]
+    if ch in UR_POEM:
+        return [("m", "معروضی سوالات", False), ("t", "اشعار کی تشریح", False), ("s", "مختصر سوالات", False), ("k", "نظم کا خلاصہ / مرکزی خیال", False), ("a", "شاعر کا تعارف", True)]
+    return [("m", "معروضی سوالات", False), ("t", "اشعار کی تشریح", False), ("s", "مختصر سوالات", False), ("a", "شاعر کا تعارف", True)]
+
+def ur_sec(q):
+    k = q["kind"]
+    if q["ch"] == 0: return k
+    return {"sher": "t", "para": "t", "sq": "s", "khulasa": "k", "markazi": "k", "khulasa_nazm": "k"}.get(k, "m")
+
+# ---------------- Islamiat: the book's lessons (book pages), removed lessons marked
+IS_LESSONS = {
+ 1: [("q", "قرآن مجید: تعارف، جمع و تدوین", 1, 3, False), ("d", "حدیث: مفہوم، جمع و تدوین", 4, 7, False), ("h", "منتخب احادیث", 8, 10, False),
+     ("hr", "احادیث نمبر 3، 6، 7، 12، 14", 0, -1, True), ("n", "اسمائے حسنیٰ", 10, 11, False)],
+ 2: [("1", "توحید", 12, 15, False), ("2", "رسالت و ختمِ نبوت", 16, 18, False), ("3", "ملائکہ", 19, 20, False), ("4", "کتبِ سماویہ", 21, 24, False),
+     ("5", "آخرت", 25, 28, False), ("6", "نماز", 29, 31, False), ("7", "روزہ", 32, 34, False), ("8", "زکوٰۃ و عشر", 35, 37, False), ("9", "حج و قربانی", 38, 40, False)],
+ 3: [("1", "فتحِ مکہ", 41, 43, False), ("2", "غزوۂ حنین", 44, 46, False), ("3", "عام الوفود", 47, 49, False), ("4", "غزوۂ تبوک", 50, 53, False),
+     ("5", "حجۃ الوداع", 54, 56, False), ("6", "وصالِ نبوی ﷺ", 57, 59, False), ("7", "خدمتِ خلق، شجاعت اور حسنِ معاملات", 60, 63, False),
+     ("8", "ذوقِ عبادت اور میانہ روی", 64, 66, False), ("9", "سخاوت", 67, 69, False), ("10", "صلہ رحمی", 70, 72, False),
+     ("11", "خواتین کے ساتھ حسنِ سلوک", 73, 75, False), ("12", "اندازِ تربیت", 76, 78, False)],
+ 4: [("1", "شکر و قناعت", 79, 79, False), ("2", "امانت و دیانت", 80, 81, False), ("3", "اخلاص و تقویٰ", 0, -1, True), ("4", "پردہ پوشی", 0, -1, True),
+     ("5", "تکبر", 85, 85, False), ("6", "حسد", 86, 86, False), ("7", "جھوٹ", 0, -1, True), ("8", "غیبت اور بہتان", 0, -1, True), ("9", "جادو، فال اور توہم پرستی", 0, -1, True)],
+ 5: [("1", "گواہی (شہادت)", 94, 99, False), ("2", "قسم کے احکام و مسائل", 0, -1, True), ("3", "ہمسایوں کے حقوق", 100, 102, False),
+     ("4", "سود کی حرمت", 103, 105, False), ("5", "اسلامی ریاست", 0, -1, True), ("6", "جہاد", 106, 111, False)],
+ 6: [("1", "اہلِ بیتِ اطہار: امام زین العابدینؒ، امام زید بن علیؒ", 112, 118, False), ("2", "صحابہ کرامؓ: ابوموسیٰ اشعریؓ، عمرو بن العاصؓ، انس بن مالکؓ", 119, 134, False),
+     ("2r", "حضرت عمرو بن اُمیہؓ، حضرت عبداللہ بن عمرو بن العاصؓ، حضرت جابر بن عبداللہؓ", 0, -1, True),
+     ("3", "صحابیاتؓ: اُمِّ ایمنؓ، اُمِّ عمارہؓ، اسماء بنت ابی بکرؓ", 135, 140, False), ("3r", "حضرت شفاؓ، حضرت اُمِّ سلیمؓ، حضرت اُمِّ عطیہؓ", 0, -1, True),
+     ("4", "صوفیائے کرام: نظام الدین اولیاؒ، شاہ عبداللطیفؒ، لعل شہباز قلندرؒ", 141, 146, False), ("4r", "امام قشیریؒ، شیخ فرید الدین عطارؒ، مولانا جامیؒ", 0, -1, True),
+     ("5", "علما و مفکرین: ابن خلدونؒ، ابن عربیؒ، شاہ عبدالعزیزؒ", 147, 151, False), ("5r", "امام شاطبیؒ، امام سیوطیؒ، ابن رشدؒ", 0, -1, True)],
+ 7: [("1", "اسلامی تعلیمات اور عصرِ حاضر کے تقاضے", 152, 170, True)],
+}
+
+def is_sec(q):
+    ch, k, p = q["ch"], q["kind"], q.get("page", 0)
+    if ch == 1:
+        if k == "hadith": return "h"
+        if k == "husna": return "n"
+        if k == "mcq" and q["q"].startswith("اَل"): return "n"
+    if ch == 4:
+        t = q["q"] + q.get("ans", "")
+        for kw, s in (("شکر", "1"), ("قناعت", "1"), ("امانت", "2"), ("دیانت", "2"), ("حسد", "6"), ("رشک", "6"), ("قابیل", "6"), ("یہود", "6"), ("معوذتین", "6"),
+                      ("تکبر", "5"), ("ابلیس", "5"), ("مستکبر", "5")):
+            if kw in t: return s
+    for s, _n, a, b, removed in IS_LESSONS[ch]:
+        if not removed and a <= p <= b: return s
+    return next(s for s, *_r, removed in IS_LESSONS[ch] if not removed)
+
+# ---------------- Tarjuma-tul-Quran
+TQ_SELECTED = {1: "30–36", 2: "25–37", 3: "30–35", 4: "65–69", 5: "63–77", 18: "13–15"}
+
+def tq_topics(ch):
+    t = [("t", "تعارف، مرکزی مضامین اور خلاصہ", False)]
+    if ch in TQ_SELECTED:
+        t += [("a", f"منتخب آیات ({TQ_SELECTED[ch]}) کا بامحاورہ ترجمہ", False), ("w", "ذخیرۂ الفاظ", False)]
+    return t
+
+def tq_sec(q):
+    return {"ayat": "a", "phrase": "a", "word": "w"}.get(q["kind"], "t")
+
+def topics_json(subject, names, pages, items, removed_chapters=()):
+    have = {(q["ch"], q["sec"]) for q in items}
+    out = {}
+    for c, nm in names.items():
+        if subject == "english":
+            rows = [(k, n, False) for k, n in EN_GRAMMAR] if c == 0 else [(s, n, False) for s, n, ks in EN_UNIT if not (ks & {"poem", "stanza"}) or c in (3, 7)]
+        elif subject == "urdu":
+            rows = ur_topics(c)
+        elif subject == "islamiat":
+            rows = [(s, n, r) for s, n, _a, _b, r in IS_LESSONS[c]]
+        else:
+            rows = tq_topics(c)
+        keep = [(s, n, r) for s, n, r in rows if r or c in removed_chapters or (c, s) in have]
+        out[str(c)] = [dict(sec=s, label=f"{c}.{i}" if c else f"{i}.", name=n, page=pages[c], removed=bool(r or c in removed_chapters))
+                       for i, (s, n, r) in enumerate(keep, 1)]
+    return out
+
+def en_sec(q):
+    if q["ch"] == 0: return q["kind"]
+    return next(s for s, _n, ks in EN_UNIT if q["kind"] in ks)
+
+SEC = {"english": en_sec, "urdu": ur_sec, "islamiat": is_sec, "tarjuma": tq_sec}

@@ -76,3 +76,4 @@ The owner is building a BRAND: every screen should look finished and trustworthy
 2. Teacher review flow: only `approved` questions in real papers.
 3. Logins and saved papers (Supabase), then paid plans.
 4. Android app (wrap the web app), Urdu-medium questions, OMR checking.
+- Task subjects (English, Urdu, Islamiat, Tarjuma 9) have Make your own paper too: topics are parts of each lesson from `scripts/drafts/lang_topics.py` (Islamiat: the book's lessons by page; Urdu/English/Tarjuma: parts by kind of question; removed parts such as "مصنف کا تعارف" or ALP-dropped Islamiat lessons are marked Not in 2027; unit 0 = grammar book shows as its own "chapter"). `buildLangCustom` (lang.ts) prints one question per kind (kinds the board offers as alternatives stay one choice question), attempt as in the board share.

@@ -128,3 +128,104 @@ export function swapLang(paper: Paper, cat: Catalog, pattern: BoardPattern, slot
   const sections = paper.sections.map((s) => ({ ...s, slots: s.slots.map(next), alt: s.alt ? { ...s.alt, slot: next(s.alt.slot) } : undefined }));
   return { paper: { ...paper, sections }, swapped };
 }
+
+// ---------- Make your own paper (task subjects): the teacher's picks, grouped by kind of question
+
+/** Heading of a group of one kind of question in a paper the teacher builds; "choice" = attempt one of them. */
+const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
+  // English
+  verb: { t: "Choose the correct form of verb." }, spelling: { t: "Choose the word with correct spelling." },
+  meaning: { t: "Choose the correct meaning of the underlined word." }, grammar: { t: "Choose the correct option according to grammar." },
+  qa: { t: "Answer the following questions." }, play: { t: "Answer the following questions from the play." },
+  para: { t: "Translate the following paragraph(s) into Urdu, or rewrite them in simple English." },
+  poem: { t: "Write the summary of the poem.", choice: true }, stanza: { t: "Paraphrase the following lines with reference to the context.", choice: true },
+  word: { t: "Use the following words / phrases / idioms in your sentences." },
+  letter: { t: "Write a letter.", choice: true }, story: { t: "Write a story.", choice: true }, dialogue: { t: "Write a dialogue.", choice: true },
+  passage: { t: "Read the following passage carefully and answer the questions given at the end." },
+  urdu: { t: "Translate the following sentences into English." }, essay10: { t: "Write TEN sentences about:", choice: true },
+  voice: { t: "Change the voice of the following." },
+  // Urdu
+  mcq_n: { t: "درست جواب کا انتخاب کیجیے۔" }, mcq_p: { t: "درست جواب کا انتخاب کیجیے۔" }, mcq_g: { t: "درست جواب کا انتخاب کیجیے۔" },
+  gender: { t: "درست جواب کا انتخاب کیجیے۔" }, number: { t: "درست جواب کا انتخاب کیجیے۔" }, synonym: { t: "درست جواب کا انتخاب کیجیے۔" },
+  antonym: { t: "درست جواب کا انتخاب کیجیے۔" }, idiom: { t: "درست جواب کا انتخاب کیجیے۔" },
+  sher: { t: "درج ذیل اشعار کی تشریح کیجیے۔ نظم / غزل کا عنوان اور شاعر کا نام بھی لکھیے۔" },
+  sq: { t: "درج ذیل سوالات کے مختصر جوابات تحریر کیجیے۔" },
+  khulasa: { t: "سبق کا خلاصہ تحریر کیجیے۔", choice: true }, markazi: { t: "نظم کا مرکزی خیال تحریر کیجیے۔", choice: true },
+  khulasa_nazm: { t: "نظم کا خلاصہ تحریر کیجیے۔", choice: true },
+  app: { t: "درخواست لکھیے۔", choice: true }, khat: { t: "خط لکھیے۔", choice: true }, kahani: { t: "کہانی لکھیے۔", choice: true }, mukalma: { t: "مکالمہ لکھیے۔", choice: true },
+  durusti: { t: "درج ذیل جملوں کی درستی کیجیے۔" }, misal: { t: "درج ذیل ضرب الامثال مکمل کیجیے۔" },
+  // Islamiat
+  mcq: { t: "درست جواب کا انتخاب کیجیے۔" }, husna: { t: "درج ذیل اسمائے حسنیٰ کا ترجمہ کیجیے۔" },
+  hadith: { t: "درج ذیل احادیثِ مبارکہ کا اردو ترجمہ کیجیے۔" },
+  shakhs_a: { t: "درج ذیل شخصیات پر مختصر نوٹ لکھیں۔" }, shakhs_b: { t: "درج ذیل شخصیات پر مختصر نوٹ لکھیں۔" },
+  shakhs_c: { t: "درج ذیل شخصیات پر مختصر نوٹ لکھیں۔" }, shakhs_d: { t: "درج ذیل شخصیات پر مختصر نوٹ لکھیں۔" },
+  long: { t: "درج ذیل سوالات کے تفصیلی جواب دیجیے۔" },
+  // Tarjuma-tul-Quran
+  phrase: { t: "درج ذیل کا بامحاورہ ترجمہ لکھیے۔" }, ayat: { t: "درج ذیل آیات کا بامحاورہ ترجمہ لکھیے۔" },
+  note: { t: "درج ذیل موضوع پر نوٹ لکھیں۔", choice: true },
+};
+const PERSON = new Set(["shakhs_a", "shakhs_b", "shakhs_c", "shakhs_d"]);
+
+/** Short name of a kind of question, for the question picker. */
+export function kindLabel(pattern: BoardPattern, kind?: string): string | undefined {
+  if (!kind) return undefined;
+  const t = KIND_TITLE[kind]?.t;
+  const sec = pattern.sections.find((s) => s.type === "task" && (s as TaskSection).pick.some((g) => g.kind === kind)) as TaskSection | undefined;
+  return sec ? `${sec.label.replace(/\s+/g, " ").trim()} ${(sec.title || t || "").slice(0, 60)}` : t;
+}
+
+const UR_DIGITS = "۰۱۲۳۴۵۶۷۸۹";
+const urNum = (n: number) => String(n).replace(/\d/g, (d) => UR_DIGITS[Number(d)]);
+
+/** A paper of the teacher's picks: one task per kind of question, in the order the board pattern uses them. */
+export function buildLangCustom(pattern: BoardPattern, cat: Catalog, picks: { mcq: string[]; short: string[] }, seed: number): Paper {
+  const ur = pattern.print_lang === "ur";
+  const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
+  const order = new Map<string, number>();
+  tasks.forEach((t, i) => t.pick.forEach((g) => { if (!order.has(g.kind)) order.set(g.kind, i); }));
+  const info = (kind: string) => tasks.find((t) => t.pick.some((g) => g.kind === kind));
+  const group = (base: "mcq" | "short", ids: string[]) => {
+    const by = new Map<string, QItem[]>();
+    for (const id of ids) {
+      const q = cat.byId.get(id);
+      if (!q) continue;
+      // kinds the board offers as choices of one question (letter OR story OR dialogue) stay together
+      const kd = PERSON.has(q.kind ?? "") ? "shakhs_a" : q.kind ?? base;
+      const ts = info(kd);
+      const k = ts && (ts.style === "or" || ts.style === "passage") && ts.pick.length > 1 ? `@${ts.id}` : kd;
+      by.set(k, [...(by.get(k) ?? []), q]);
+    }
+    const rank = (k: string) => (k.startsWith("@") ? tasks.findIndex((t) => t.id === k.slice(1)) : order.get(k) ?? 99);
+    return [...by.entries()].sort((a, b) => rank(a[0]) - rank(b[0]));
+  };
+  const sections: PaperSection[] = [];
+  let n = 1, mcqNo = 0;
+  for (const [base, ids] of [["mcq", picks.mcq], ["short", picks.short]] as const) {
+    for (const [key, qs] of group(base, ids)) {
+      const kinds = [...new Set(qs.map((q) => q.kind ?? base))];
+      const kind = kinds[0];
+      const t = key.startsWith("@") ? tasks.find((x) => x.id === key.slice(1)) : info(kind);
+      const kt = kinds.length > 1 ? { t: ur ? "درج ذیل میں سے لکھیے۔" : "Attempt the following.", choice: true } : KIND_TITLE[kind] ?? { t: t?.title ?? "" };
+      const choice = !!kt.choice && qs.length > 1;
+      const style = base === "mcq" ? "mcq" : t?.style === "or" || t?.style === "passage" ? (choice ? "or" : "list") : (t?.style ?? "list");
+      const marksEach = t?.marks_each ?? (base === "mcq" ? 1 : 2);
+      // attempt as many as the board's share for this question (English Q2: 3 of 5), at least one
+      const attempt = choice ? 1 : t && t.attempt < t.given ? Math.max(1, Math.min(qs.length, Math.round((qs.length * t.attempt) / t.given))) : qs.length;
+      const label = base === "mcq" && sections.some((s) => s.type === "mcq") ? "" : ur ? `سوال نمبر ${urNum(n++)}:` : `${n++}.`;
+      const title = choice ? (ur ? `${kt.t} (کوئی ایک)\u200F` : `${kt.t} (Any ONE)`)
+        : attempt < qs.length ? (ur ? `${kt.t} (کوئی سے ${urNum(attempt)})\u200F` : `${kt.t} (Attempt any ${attempt})`) : kt.t;
+      sections.push({
+        id: `C${sections.length + 1}`, label, part: base === "mcq" ? "objective" : "subjective", type: base, style, title, instruction: "",
+        given: qs.length, attempt, marksEach,
+        slots: qs.map((q, i) => ({ key: `C${sections.length + 1}-${i + 1}`, type: base, ch: q.ch ?? 0, kind: q.kind, units: [q.ch ?? 0], marks: marksEach, pick: q.id })),
+        num0: base === "mcq" ? mcqNo : undefined,
+      });
+      if (base === "mcq") mcqNo += qs.length;
+    }
+  }
+  return {
+    seed, mode: "chapter", subject: pattern.subject, cls: pattern.class, chapters: [...new Set(sections.flatMap((s) => s.slots.map((x) => x.ch)))].sort((a, b) => a - b),
+    sections, totalMarks: sections.reduce((k, s) => k + s.attempt * s.marksEach, 0), time: pattern.time, warnings: [], layout: "lang",
+    ...(pattern.print_lang ? { printLang: pattern.print_lang } : {}),
+  };
+}
