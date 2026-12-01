@@ -34,6 +34,8 @@ import topicsE9 from "@/data/topics-punjab-9-english.json";
 import oldE9 from "@/data/oldpapers-punjab-9-english.json";
 import topicsU9 from "@/data/topics-punjab-9-urdu.json";
 import oldU9 from "@/data/oldpapers-punjab-9-urdu.json";
+import topicsI9 from "@/data/topics-punjab-9-islamiat.json";
+import oldI9 from "@/data/oldpapers-punjab-9-islamiat.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -104,6 +106,12 @@ const SOURCES: Record<string, Sources> = {
   "punjab-9-urdu": {
     topics: (topicsU9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldU9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: {},
+  },
+  // Islamiat is written in Urdu too (task paper, printed right to left)
+  "punjab-9-islamiat": {
+    topics: (topicsI9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldI9 as unknown as { papers: OldPaper[] }).papers,
     urdu: {},
   },
 };

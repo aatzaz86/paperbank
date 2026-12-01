@@ -5,7 +5,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateLangPaper, swapLang } from "../src/lib/lang";
 import type { TaskSection } from "../src/lib/types";
 
-for (const [subject, cls] of [["english", 9], ["urdu", 9]] as const) {
+for (const [subject, cls] of [["english", 9], ["urdu", 9], ["islamiat", 9]] as const) {
   const pattern = getPattern(subject, cls)!;
   const cat = getCatalog(`punjab-${cls}-${subject}`)!;
   const removed = pattern.chapters.filter((c) => c.excluded).map((c) => c.no);
@@ -42,7 +42,7 @@ for (const [subject, cls] of [["english", 9], ["urdu", 9]] as const) {
         }
         if (s.alt) assert.ok(s.alt.slot.pick, where);
       }
-      assert.equal(p.printLang, subject === "urdu" ? "ur" : undefined, where);
+      assert.equal(p.printLang, pattern.print_lang, where);
       // swapping keeps the kind and never repeats a question
       const key = p.sections[4].slots[0].key;
       const r = swapLang(p, cat, pattern, key, () => 0.3);
