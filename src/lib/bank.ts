@@ -12,6 +12,7 @@ import chemistry10 from "@/data/banks/punjab-10-chemistry.json";
 import pakstudies10 from "@/data/banks/punjab-10-pakstudies.json";
 import mathematics10 from "@/data/banks/punjab-10-mathematics.json";
 import biology10 from "@/data/banks/punjab-10-biology.json";
+import computer10 from "@/data/banks/punjab-10-computer.json";
 import english9 from "@/data/banks/punjab-9-english.json";
 import urdu9 from "@/data/banks/punjab-9-urdu.json";
 import islamiat9 from "@/data/banks/punjab-9-islamiat.json";
@@ -29,6 +30,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-10-pakstudies": pakstudies10 as unknown as QuestionBank,
   "punjab-10-mathematics": mathematics10 as unknown as QuestionBank,
   "punjab-10-biology": biology10 as unknown as QuestionBank,
+  "punjab-10-computer": computer10 as unknown as QuestionBank,
   "punjab-9-english": english9 as unknown as QuestionBank,
   "punjab-9-urdu": urdu9 as unknown as QuestionBank,
   "punjab-9-islamiat": islamiat9 as unknown as QuestionBank,

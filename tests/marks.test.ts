@@ -8,7 +8,7 @@ import { bookHalves, buildCustomPaper, pickTest, remixOldPaper, testSetupFor } f
 // Punjab board totals: science 60, maths/English/Urdu 75, Pak Studies/Islamiat 100, Tarjuma-tul-Quran and Computer 50
 const TOTAL: Record<string, number> = { physics: 60, chemistry: 60, biology: 60, mathematics: 75, english: 75, urdu: 75, pakstudies: 100, islamiat: 100, tarjuma: 50, computer: 50 };
 let n = 0;
-for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-biology", "10-biology", "9-mathematics", "10-mathematics", "9-computer", "10-pakstudies"]) {
+for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-biology", "10-biology", "9-mathematics", "10-mathematics", "9-computer", "10-computer", "10-pakstudies"]) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
   const want = TOTAL[subject];
   const pattern = getPattern(subject, cls)!;

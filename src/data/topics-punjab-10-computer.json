@@ -1,0 +1,298 @@
+{
+ "book": "Computer Science & Entrepreneurship 10 (PECTAA 2026-27 edition)",
+ "note": "Unit 2 (System Recovery and Advanced Maintenance) is removed completely for 2027. Some exercise questions in live units are also excluded.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "name": "Introduction to operating system (central controller, user accounts)",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "name": "Architecture: kernel, shell, layers, libraries and drivers",
+    "page": 3,
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "name": "Process management: life cycle, multitasking and concurrency",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "1.3.3",
+    "name": "Process scheduling (FCFS)",
+    "page": 7,
+    "removed": true
+   },
+   {
+    "sec": "1.4",
+    "name": "Memory: RAM and virtual memory",
+    "page": 9,
+    "removed": false
+   },
+   {
+    "sec": "1.5",
+    "name": "Processes vs threads, multithreading",
+    "page": 10,
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "name": "System calls",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "1.7",
+    "name": "File system structure and management",
+    "page": 13,
+    "removed": false
+   },
+   {
+    "sec": "1.8",
+    "name": "Types of operating systems",
+    "page": 14,
+    "removed": false
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "name": "Introduction to post-troubleshooting",
+    "page": 20,
+    "removed": true
+   },
+   {
+    "sec": "2.2",
+    "name": "Using built-in diagnostic tools",
+    "page": 21,
+    "removed": true
+   },
+   {
+    "sec": "2.3",
+    "name": "System recovery options",
+    "page": 25,
+    "removed": true
+   },
+   {
+    "sec": "2.4",
+    "name": "BIOS/UEFI and boot process awareness",
+    "page": 29,
+    "removed": true
+   },
+   {
+    "sec": "2.5",
+    "name": "Data recovery techniques",
+    "page": 31,
+    "removed": true
+   },
+   {
+    "sec": "2.6",
+    "name": "Best practices for preventive maintenance",
+    "page": 33,
+    "removed": true
+   },
+   {
+    "sec": "2.7",
+    "name": "System documentation and logs",
+    "page": 35,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "name": "Introduction to Python and setting up the environment",
+    "page": 38,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "name": "Basic syntax: comments, variables, data types, input/output",
+    "page": 41,
+    "removed": false
+   },
+   {
+    "sec": "3.3",
+    "name": "Operators, expressions and precedence",
+    "page": 44,
+    "removed": false
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "name": "Decision making (if, if-else, nested)",
+    "page": 52,
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "name": "Loops (while, for, range, nested loops)",
+    "page": 54,
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "name": "Libraries in Python",
+    "page": 58,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "name": "Lists in Python",
+    "page": 59,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "name": "Testing and debugging",
+    "page": 61,
+    "removed": false
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "name": "Introduction to data science and its applications",
+    "page": 67,
+    "removed": false
+   },
+   {
+    "sec": "5.2",
+    "name": "Data Science Life Cycle (problem, collection, cleaning, analysis, interpretation, visualization)",
+    "page": 67,
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "name": "Tools for visualization (spreadsheets, dashboards)",
+    "page": 78,
+    "removed": true
+   },
+   {
+    "sec": "5.4",
+    "name": "Databases, DBMS and SQL",
+    "page": 80,
+    "removed": false
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "name": "AI, ML and their differences",
+    "page": 85,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "name": "Supervised and unsupervised learning",
+    "page": 86,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "name": "Practical applications, bias, privacy and responsibility",
+    "page": 88,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "name": "Data science algorithms (decision trees, K-Means)",
+    "page": 91,
+    "removed": false
+   },
+   {
+    "sec": "6.4.1",
+    "name": "Linear regression",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "6.5",
+    "name": "Evaluating model performance (confusion matrix, accuracy)",
+    "page": 93,
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "name": "Introduction to AI and its impact on jobs",
+    "page": 98,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "name": "Data and AI (automatic collection, quality and quantity)",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "name": "Real-world applications: NLP, robotics, speech, recommendations, self-driving vehicles",
+    "page": 101,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "name": "Benefits and challenges of AI applications",
+    "page": 104,
+    "removed": false
+   },
+   {
+    "sec": "7.5",
+    "name": "Ethics, fairness and social impact of AI",
+    "page": 105,
+    "removed": false
+   },
+   {
+    "sec": "7.6",
+    "name": "Responsibility of AI designers",
+    "page": 106,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "name": "From basics to advanced entrepreneurship",
+    "page": 112,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "name": "Problem-solving and adaptability (root cause, SWOT, resilience)",
+    "page": 112,
+    "removed": false
+   },
+   {
+    "sec": "8.3",
+    "name": "Ethical business practices and digital ethics, data privacy laws",
+    "page": 114,
+    "removed": true
+   },
+   {
+    "sec": "8.4",
+    "name": "Legal framework: business registration and contracts",
+    "page": 117,
+    "removed": true
+   },
+   {
+    "sec": "8.4.3",
+    "name": "Intellectual property rights and trade secrets",
+    "page": 120,
+    "removed": false
+   },
+   {
+    "sec": "8.5",
+    "name": "Strategic marketing: data-driven marketing, CRM, automation",
+    "page": 122,
+    "removed": false
+   }
+  ]
+ }
+}

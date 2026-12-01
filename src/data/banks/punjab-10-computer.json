@@ -1,0 +1,4703 @@
+{
+ "board": "punjab",
+ "class": 10,
+ "subject": "computer",
+ "textbook": "PECTAA 2026-27 (Computer Science & Entrepreneurship), English medium",
+ "mcq": [
+  {
+   "id": "CS10-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 16,
+   "diff": "easy",
+   "q": "Which is NOT an example of an operating system?",
+   "o": [
+    "Windows",
+    "Photoshop",
+    "Linux",
+    "macOS"
+   ],
+   "a": 1,
+   "why": "Photoshop is application software.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 16,
+   "diff": "easy",
+   "q": "In multi-user environments, the OS ensures:",
+   "o": [
+    "Internet speed is increased",
+    "All users share the same files",
+    "Hardware is never used",
+    "Equal access and data privacy"
+   ],
+   "a": 3,
+   "why": "Separate accounts, privacy and fair sharing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 16,
+   "diff": "easy",
+   "q": "In Windows, user accounts can be created via:",
+   "o": [
+    "Disk Management",
+    "Task Manager",
+    "Control Panel or Settings",
+    "BIOS settings"
+   ],
+   "a": 2,
+   "why": "Settings or Control Panel > User Accounts.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 16,
+   "diff": "easy",
+   "q": "The core part of the OS that interacts directly with hardware is the:",
+   "o": [
+    "Shell",
+    "System Library",
+    "Device Driver",
+    "Kernel"
+   ],
+   "a": 3,
+   "why": "Kernel.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 16,
+   "diff": "easy",
+   "q": "A graphical shell allows the user to:",
+   "o": [
+    "Access only the BIOS",
+    "Click icons and use menus",
+    "Interact only via code",
+    "Type commands only"
+   ],
+   "a": 1,
+   "why": "Like the Windows desktop.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M06",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 16,
+   "diff": "medium",
+   "q": "Threads in the same process:",
+   "o": [
+    "Have separate memory spaces",
+    "Run on different OS",
+    "Cannot run simultaneously",
+    "Share the same memory and resources"
+   ],
+   "a": 3,
+   "why": "Threads share the process's memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M07",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 17,
+   "diff": "medium",
+   "q": "Which system call is used to create a new process?",
+   "o": [
+    "read",
+    "open",
+    "fork",
+    "write"
+   ],
+   "a": 2,
+   "why": "fork duplicates a process.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M08",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "The OS works like a ______ for the computer, deciding which task runs first.",
+   "o": [
+    "translator only",
+    "librarian",
+    "guard",
+    "traffic controller"
+   ],
+   "a": 3,
+   "why": "Central system controller.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M09",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "When you press the letter A, the OS converts it into the binary code:",
+   "o": [
+    "01000001",
+    "01100001",
+    "10000001",
+    "11111111"
+   ],
+   "a": 0,
+   "why": "A = 01000001.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M10",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "Which is NOT an account type when adding a new user in Windows?",
+   "o": [
+    "Guest",
+    "Kernel",
+    "Standard",
+    "Administrative"
+   ],
+   "a": 1,
+   "why": "Standard, Administrative, Guest.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "The Command Prompt or Terminal is an example of a:",
+   "o": [
+    "kernel",
+    "device driver",
+    "graphical shell",
+    "command-line shell"
+   ],
+   "a": 3,
+   "why": "You type instructions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "q": "In a layered OS design, the layer that works directly with the CPU, RAM and storage is the:",
+   "o": [
+    "middle layer",
+    "lower layer",
+    "user layer",
+    "upper layer"
+   ],
+   "a": 1,
+   "why": "Lower layers work with hardware.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M13",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "medium",
+   "q": "Collections of ready-made instructions that programs use for common tasks are called:",
+   "o": [
+    "device drivers",
+    "shells",
+    "system libraries",
+    "kernels"
+   ],
+   "a": 2,
+   "why": "System libraries.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M14",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "q": "Programs that let the OS communicate with printers and keyboards are:",
+   "o": [
+    "device drivers",
+    "system libraries",
+    "threads",
+    "applications"
+   ],
+   "a": 0,
+   "why": "Device drivers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M15",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "easy",
+   "q": "A program that is running on a computer is called a:",
+   "o": [
+    "file",
+    "driver",
+    "folder",
+    "process"
+   ],
+   "a": 3,
+   "why": "Running programs are processes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M16",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "easy",
+   "q": "The stages of the process life cycle are:",
+   "o": [
+    "open, read, write",
+    "creation, execution, termination",
+    "fetch, decode, execute",
+    "input, process, output"
+   ],
+   "a": 1,
+   "why": "Book's three stages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M17",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "More than one process is active but the CPU processes them one by one in very fast cycles. This is:",
+   "o": [
+    "concurrency",
+    "multithreading",
+    "virtual memory",
+    "multitasking"
+   ],
+   "a": 0,
+   "why": "Concurrency (chef analogy).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M18",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 9,
+   "diff": "easy",
+   "q": "RAM is also called:",
+   "o": [
+    "primary memory",
+    "virtual memory",
+    "cache",
+    "secondary memory"
+   ],
+   "a": 0,
+   "why": "Primary memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M19",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 10,
+   "diff": "medium",
+   "q": "When RAM is full, the OS uses part of the storage drive as:",
+   "o": [
+    "registers",
+    "virtual memory",
+    "ROM",
+    "cache"
+   ],
+   "a": 1,
+   "why": "Virtual memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M20",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 10,
+   "diff": "medium",
+   "q": "The first personal computer, IBM 5150 (1981), had only:",
+   "o": [
+    "64 KB of RAM",
+    "16 MB of RAM",
+    "1 MB of RAM",
+    "16 KB of RAM"
+   ],
+   "a": 3,
+   "why": "Book's Do You Know.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M21",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 11,
+   "diff": "easy",
+   "q": "The smallest unit of execution within a process is a:",
+   "o": [
+    "file",
+    "thread",
+    "program",
+    "kernel"
+   ],
+   "a": 1,
+   "why": "Thread.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M22",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 11,
+   "diff": "medium",
+   "q": "A word processor checks spelling while you keep typing. This benefit of multithreading is:",
+   "o": [
+    "improved responsiveness",
+    "less memory",
+    "virtual memory",
+    "file sharing"
+   ],
+   "a": 0,
+   "why": "Improved responsiveness.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M23",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 12,
+   "diff": "medium",
+   "q": "A request made by a program to the OS to perform a task it cannot do directly is a:",
+   "o": [
+    "thread",
+    "metadata",
+    "system call",
+    "shell"
+   ],
+   "a": 2,
+   "why": "System call.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M24",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 12,
+   "diff": "easy",
+   "q": "Which system call sends data to a file or output device?",
+   "o": [
+    "fork",
+    "write",
+    "open",
+    "read"
+   ],
+   "a": 1,
+   "why": "write.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M25",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 12,
+   "diff": "medium",
+   "q": "Windows uses nearly ______ system calls.",
+   "o": [
+    "200",
+    "2,000",
+    "20,000",
+    "500"
+   ],
+   "a": 1,
+   "why": "Book's Do You Know.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M26",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 13,
+   "diff": "easy",
+   "q": "Details about a file such as name, size and date of creation are called:",
+   "o": [
+    "file system",
+    "metadata",
+    "folder",
+    "kernel"
+   ],
+   "a": 1,
+   "why": "Metadata.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M27",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 13,
+   "diff": "easy",
+   "q": "A folder is also called a:",
+   "o": [
+    "record",
+    "directory",
+    "driver",
+    "thread"
+   ],
+   "a": 1,
+   "why": "Directory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M28",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 13,
+   "diff": "medium",
+   "q": "The file system used by Windows is:",
+   "o": [
+    "FAT32",
+    "APFS",
+    "NTFS",
+    "EXT4"
+   ],
+   "a": 2,
+   "why": "NTFS; FAT32 USB, APFS macOS, EXT4 Linux.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M29",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 13,
+   "diff": "medium",
+   "q": "EXT4 is commonly used by:",
+   "o": [
+    "macOS",
+    "USB flash drives",
+    "Linux",
+    "Windows"
+   ],
+   "a": 2,
+   "why": "Linux.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M30",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 14,
+   "diff": "medium",
+   "q": "An OS used in air traffic control and heart-monitoring devices is a/an:",
+   "o": [
+    "Network OS",
+    "Real-Time OS",
+    "Embedded OS",
+    "Mobile OS"
+   ],
+   "a": 1,
+   "why": "Strict deadlines.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M31",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 15,
+   "diff": "medium",
+   "q": "The OS built into microwaves, washing machines and ATMs is a/an:",
+   "o": [
+    "Real-Time OS",
+    "Mobile OS",
+    "Embedded OS",
+    "Network OS"
+   ],
+   "a": 2,
+   "why": "Embedded OS.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M32",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 15,
+   "diff": "easy",
+   "q": "Symbian, used in early Nokia phones, was a:",
+   "o": [
+    "file system",
+    "real-time OS",
+    "mobile OS",
+    "network OS"
+   ],
+   "a": 2,
+   "why": "Mobile OS.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-M33",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 15,
+   "diff": "medium",
+   "q": "Students in a lab save files to one server and print from one printer thanks to a:",
+   "o": [
+    "Embedded OS",
+    "Network OS",
+    "Mobile OS",
+    "Real-Time OS"
+   ],
+   "a": 1,
+   "why": "Network OS.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 50,
+   "diff": "easy",
+   "q": "Which of the following steps is NOT part of the basic programming process?",
+   "o": [
+    "Compile/Interpret",
+    "Write code",
+    "Execute",
+    "Ignore errors"
+   ],
+   "a": 3,
+   "why": "Errors must be fixed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 50,
+   "diff": "easy",
+   "q": "What should you do when installing Python to run it from the command line more easily?",
+   "o": [
+    "Choose a different IDE",
+    "Check \"Add Python to PATH\"",
+    "Install only the IDE",
+    "Uncheck \"Add Python to PATH\""
+   ],
+   "a": 1,
+   "why": "Add Python to PATH.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "What will be the output of: print(10 // 3)?",
+   "o": [
+    "3",
+    "1",
+    "3.333",
+    "4"
+   ],
+   "a": 0,
+   "why": "Floor division.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "medium",
+   "q": "What does the input() function return?",
+   "o": [
+    "String",
+    "Float",
+    "Boolean",
+    "Integer"
+   ],
+   "a": 0,
+   "why": "Input is text.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "Which operator has the highest precedence in Python?",
+   "o": [
+    "Addition (+)",
+    "Parentheses ()",
+    "Multiplication (*)",
+    "Exponentiation (**)"
+   ],
+   "a": 1,
+   "why": "Parentheses first.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "medium",
+   "q": "What is the result of 5 > 3 and 2 < 1?",
+   "o": [
+    "None",
+    "True",
+    "Error",
+    "False"
+   ],
+   "a": 3,
+   "why": "True and False = False.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 50,
+   "diff": "easy",
+   "q": "What does the += operator do?",
+   "o": [
+    "Adds two numbers",
+    "Compares values",
+    "Multiplies values",
+    "Adds and assigns"
+   ],
+   "a": 3,
+   "why": "Compound assignment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 50,
+   "diff": "easy",
+   "q": "Which function converts a string to an integer?",
+   "o": [
+    "str()",
+    "float()",
+    "input()",
+    "int()"
+   ],
+   "a": 3,
+   "why": "int().",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "What is the output of: age = 25; print(\"Age:\", age)?",
+   "o": [
+    "Age",
+    "25",
+    "age",
+    "Age: 25"
+   ],
+   "a": 3,
+   "why": "Text then value.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "Which symbol is used for comments in Python?",
+   "o": [
+    "#",
+    "//",
+    "--",
+    "/*"
+   ],
+   "a": 0,
+   "why": "# starts a comment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M11",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 38,
+   "diff": "easy",
+   "q": "Python is a:",
+   "o": [
+    "high-level language",
+    "low-level language",
+    "assembly language",
+    "machine language"
+   ],
+   "a": 0,
+   "why": "High-level, simple and readable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M12",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 40,
+   "diff": "easy",
+   "q": "Which of these is NOT an IDE for Python?",
+   "o": [
+    "MS Paint",
+    "IDLE",
+    "PyCharm",
+    "VS Code"
+   ],
+   "a": 0,
+   "why": "Book lists PyCharm, VS Code, IDLE.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M13",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 41,
+   "diff": "medium",
+   "q": "A free cloud-based Jupyter notebook for Python with no installation is:",
+   "o": [
+    "Notepad",
+    "IDLE",
+    "PyCharm",
+    "Google Colab"
+   ],
+   "a": 3,
+   "why": "colab.research.google.com.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M14",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 42,
+   "diff": "easy",
+   "q": "Lines that are not executed by the Python interpreter are called:",
+   "o": [
+    "variables",
+    "comments",
+    "operators",
+    "functions"
+   ],
+   "a": 1,
+   "why": "Comments.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M15",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "q": "Which is a valid variable name in Python?",
+   "o": [
+    "_name",
+    "my-name",
+    "2name",
+    "for"
+   ],
+   "a": 0,
+   "why": "Must start with a letter or underscore; no keywords.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M16",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "easy",
+   "q": "Variable names in Python are:",
+   "o": [
+    "numbers only",
+    "always capital",
+    "case-sensitive",
+    "not case-sensitive"
+   ],
+   "a": 2,
+   "why": "age and Age differ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M17",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "easy",
+   "q": "price = 19.99 stores a value of type:",
+   "o": [
+    "int",
+    "bool",
+    "str",
+    "float"
+   ],
+   "a": 3,
+   "why": "Decimal number.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M18",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "easy",
+   "q": "is_student = True stores a value of type:",
+   "o": [
+    "bool",
+    "int",
+    "float",
+    "str"
+   ],
+   "a": 0,
+   "why": "Boolean.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M19",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 45,
+   "diff": "medium",
+   "q": "The output of print(10 % 3) is:",
+   "o": [
+    "0",
+    "3",
+    "1",
+    "3.33"
+   ],
+   "a": 2,
+   "why": "Remainder.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M20",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 45,
+   "diff": "medium",
+   "q": "The output of print(10 ** 3) is:",
+   "o": [
+    "30",
+    "103",
+    "1000",
+    "13"
+   ],
+   "a": 2,
+   "why": "Power.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M21",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 46,
+   "diff": "easy",
+   "q": "Which is a comparison operator?",
+   "o": [
+    "+=",
+    "and",
+    "!=",
+    "="
+   ],
+   "a": 2,
+   "why": "Not equal to.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M22",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 47,
+   "diff": "easy",
+   "q": "The logical operators in Python are:",
+   "o": [
+    "==, !=, >",
+    "and, or, not",
+    "+, -, *",
+    "=, +=, -="
+   ],
+   "a": 1,
+   "why": "Three logical operators.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M23",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 48,
+   "diff": "medium",
+   "q": "The value of (3 + 2) * 4 is:",
+   "o": [
+    "11",
+    "14",
+    "24",
+    "20"
+   ],
+   "a": 3,
+   "why": "Parentheses first.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M24",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 49,
+   "diff": "medium",
+   "q": "Exponentiation (**) in Python is evaluated:",
+   "o": [
+    "last of all",
+    "left to right",
+    "right to left",
+    "randomly"
+   ],
+   "a": 2,
+   "why": "Right associative.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M25",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 49,
+   "diff": "hard",
+   "q": "The value of 3 + 2 * 5 in Python is:",
+   "o": [
+    "15",
+    "25",
+    "13",
+    "10"
+   ],
+   "a": 2,
+   "why": "Multiplication before addition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-M26",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 46,
+   "diff": "medium",
+   "q": "After a = 10 and b = 5, the statement a //= b makes a equal to:",
+   "o": [
+    "5",
+    "2",
+    "15",
+    "50"
+   ],
+   "a": 1,
+   "why": "10 // 5 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "What does the range() function do in Python?",
+   "o": [
+    "Calculates the sum of numbers",
+    "Generates a list of numbers",
+    "Prints a range of numbers",
+    "Creates a sequence of numbers"
+   ],
+   "a": 3,
+   "why": "A sequence of numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 63,
+   "diff": "medium",
+   "q": "count = 0; for i in range(2): for j in range(3): count += 1; print(count) gives:",
+   "o": [
+    "5",
+    "4",
+    "7",
+    "6"
+   ],
+   "a": 3,
+   "why": "2 x 3 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 63,
+   "diff": "easy",
+   "q": "Which method is used to add an item at the end of the list in Python?",
+   "o": [
+    "extend()",
+    "append()",
+    "insert()",
+    "add()"
+   ],
+   "a": 1,
+   "why": "append().",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "What is the purpose of control structures in programming?",
+   "o": [
+    "To create variables",
+    "To manage decision-making and repetition of tasks",
+    "To import libraries",
+    "Only to make code longer"
+   ],
+   "a": 1,
+   "why": "Decision making and looping.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Which statement is used to execute code when a condition is false?",
+   "o": [
+    "else",
+    "while",
+    "elif",
+    "if"
+   ],
+   "a": 0,
+   "why": "else block.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 63,
+   "diff": "medium",
+   "q": "How do you prevent print() from adding a newline?",
+   "o": [
+    "Use continue",
+    "Use end=\"\"",
+    "Use newline=False",
+    "Use break"
+   ],
+   "a": 1,
+   "why": "end parameter.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 64,
+   "diff": "easy",
+   "q": "Which library is used to generate random numbers?",
+   "o": [
+    "random",
+    "datetime",
+    "math",
+    "statistics"
+   ],
+   "a": 0,
+   "why": "random.randint().",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 64,
+   "diff": "easy",
+   "q": "What does list.append() do?",
+   "o": [
+    "Removes the first item",
+    "Adds an item to the end",
+    "Reverses the list",
+    "Sorts the list"
+   ],
+   "a": 1,
+   "why": "Adds at the end.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M09",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 64,
+   "diff": "medium",
+   "q": "Which debugging technique involves adding output statements?",
+   "o": [
+    "Print statements",
+    "Unit testing",
+    "Integration testing",
+    "Error messages"
+   ],
+   "a": 0,
+   "why": "Print statements.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M10",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 52,
+   "diff": "medium",
+   "q": "Incorrect indentation in Python causes:",
+   "o": [
+    "a logical answer",
+    "an IndentationError",
+    "a faster program",
+    "nothing"
+   ],
+   "a": 1,
+   "why": "Indentation is mandatory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 53,
+   "diff": "easy",
+   "q": "An if statement inside another if statement is called a:",
+   "o": [
+    "loop",
+    "nested condition",
+    "list",
+    "module"
+   ],
+   "a": 1,
+   "why": "Nesting.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M12",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "easy",
+   "q": "A loop that runs as long as its condition is true is the:",
+   "o": [
+    "for loop",
+    "range loop",
+    "nested if",
+    "while loop"
+   ],
+   "a": 3,
+   "why": "while loop.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M13",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "easy",
+   "q": "for i in range(5): print(i) prints:",
+   "o": [
+    "1 to 4",
+    "1 to 5",
+    "0 to 5",
+    "0 to 4"
+   ],
+   "a": 3,
+   "why": "Stop value not included.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M14",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "q": "range(start, stop, step) has how many parameters?",
+   "o": [
+    "four",
+    "three",
+    "one",
+    "two"
+   ],
+   "a": 1,
+   "why": "start, stop, step.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M15",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 56,
+   "diff": "medium",
+   "q": "print(\"Ayyan\", end=\"***\"); print(\"Naveed\") gives:",
+   "o": [
+    "Ayyan\\nNaveed",
+    "Ayyan***Naveed",
+    "Ayyan Naveed",
+    "***Naveed"
+   ],
+   "a": 1,
+   "why": "end replaces the newline.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M16",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 56,
+   "diff": "medium",
+   "q": "In nested loops, for each iteration of the outer loop the inner loop:",
+   "o": [
+    "runs once",
+    "is skipped",
+    "stops the program",
+    "runs completely"
+   ],
+   "a": 3,
+   "why": "Inner loop runs fully.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M17",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 58,
+   "diff": "medium",
+   "q": "statistics.mean([23, 45, 67, 89, 12, 44, 56]) gives:",
+   "o": [
+    "56",
+    "89",
+    "45",
+    "48"
+   ],
+   "a": 3,
+   "why": "Book example: 48.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M18",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 59,
+   "diff": "easy",
+   "q": "Lists in Python are created with:",
+   "o": [
+    "< >",
+    "( )",
+    "{ }",
+    "[ ]"
+   ],
+   "a": 3,
+   "why": "Square brackets.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M19",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 59,
+   "diff": "medium",
+   "q": "fruits = [\"Mango\", \"Apple\", \"Banana\"]; print(fruits[1]) prints:",
+   "o": [
+    "Mango",
+    "Apple",
+    "Banana",
+    "Error"
+   ],
+   "a": 1,
+   "why": "Index starts at 0.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M20",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 60,
+   "diff": "easy",
+   "q": "Which list method arranges items in ascending order?",
+   "o": [
+    "append()",
+    "sort()",
+    "remove()",
+    "reverse()"
+   ],
+   "a": 1,
+   "why": "sort().",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M21",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 60,
+   "diff": "medium",
+   "q": "students.remove(\"Sara\") removes:",
+   "o": [
+    "the whole list",
+    "the last Sara",
+    "the first Sara",
+    "all Saras"
+   ],
+   "a": 2,
+   "why": "First occurrence only.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M22",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 61,
+   "diff": "medium",
+   "q": "Testing individual parts of the code such as functions in isolation is:",
+   "o": [
+    "unit testing",
+    "functional testing",
+    "regression testing",
+    "integration testing"
+   ],
+   "a": 0,
+   "why": "Unit testing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M23",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 61,
+   "diff": "medium",
+   "q": "Testing that new changes do not affect existing functionality is:",
+   "o": [
+    "functional testing",
+    "integration testing",
+    "unit testing",
+    "regression testing"
+   ],
+   "a": 3,
+   "why": "Regression testing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M24",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 62,
+   "diff": "easy",
+   "q": "pdb in Python is a:",
+   "o": [
+    "loop",
+    "library for random numbers",
+    "list method",
+    "debugger"
+   ],
+   "a": 3,
+   "why": "Python Debugger.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-M25",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 62,
+   "diff": "easy",
+   "q": "Finding and fixing errors in code is called:",
+   "o": [
+    "testing",
+    "compiling",
+    "looping",
+    "debugging"
+   ],
+   "a": 3,
+   "why": "Debugging.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 82,
+   "diff": "easy",
+   "q": "What is the first step in the Data Science Life Cycle (DSLC)?",
+   "o": [
+    "Collecting Data",
+    "Analyzing the Data",
+    "Visualizing Data",
+    "Understanding the Problem"
+   ],
+   "a": 3,
+   "why": "Step 1.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 82,
+   "diff": "easy",
+   "q": "Which method is best for collecting opinions from many students?",
+   "o": [
+    "Database",
+    "Survey",
+    "IoT Devices",
+    "Web Scraping"
+   ],
+   "a": 1,
+   "why": "Surveys ask people questions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 82,
+   "diff": "easy",
+   "q": "What is \"bias\" in data?",
+   "o": [
+    "Well-cleaned data",
+    "Unfair or one-sided data",
+    "Very large data size",
+    "High-speed data"
+   ],
+   "a": 1,
+   "why": "Shows only part of the truth.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M04",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 82,
+   "diff": "easy",
+   "q": "A relational database stores information in the form of:",
+   "o": [
+    "Slides",
+    "Tables",
+    "Layers",
+    "Blocks"
+   ],
+   "a": 1,
+   "why": "Tables.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "What is the main goal of analyzing data?",
+   "o": [
+    "Upload to the internet",
+    "Find patterns and make decisions",
+    "Delete old data",
+    "Decorate data"
+   ],
+   "a": 1,
+   "why": "Patterns and decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "What should be done before storing data?",
+   "o": [
+    "Encrypt it",
+    "Clean and validate it",
+    "Translate it",
+    "Add animations"
+   ],
+   "a": 1,
+   "why": "Clean data first.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "Which one is an example of a data source?",
+   "o": [
+    "Survey form",
+    "Whiteboard",
+    "Slide show",
+    "YouTube"
+   ],
+   "a": 0,
+   "why": "Survey form.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 67,
+   "diff": "easy",
+   "q": "The Data Science Life Cycle usually has how many steps?",
+   "o": [
+    "six",
+    "eight",
+    "four",
+    "five"
+   ],
+   "a": 0,
+   "why": "Six steps.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 68,
+   "diff": "medium",
+   "q": "The most important step of DSLC is:",
+   "o": [
+    "storing data",
+    "web scraping",
+    "understanding the problem",
+    "visualizing results"
+   ],
+   "a": 2,
+   "why": "Wrong problem gives wrong data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M10",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 70,
+   "diff": "medium",
+   "q": "Software that lets programs collect data from websites or apps automatically is a/an:",
+   "o": [
+    "IoT",
+    "API",
+    "chart",
+    "DBMS"
+   ],
+   "a": 1,
+   "why": "Application Programming Interface.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 70,
+   "diff": "easy",
+   "q": "Smart water meters near fountains are an example of:",
+   "o": [
+    "web scraping",
+    "surveys",
+    "IoT and sensor data",
+    "SQL"
+   ],
+   "a": 2,
+   "why": "IoT devices collect data automatically.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M12",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "q": "Programmatically collecting public data from websites is called:",
+   "o": [
+    "validation",
+    "web scraping",
+    "clustering",
+    "data cleaning"
+   ],
+   "a": 1,
+   "why": "Web scraping.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M13",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "q": "Good-quality data is complete, correct and:",
+   "o": [
+    "large",
+    "old",
+    "relevant",
+    "colourful"
+   ],
+   "a": 2,
+   "why": "Matches the problem.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M14",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 72,
+   "diff": "easy",
+   "q": "The original data collected before checking or cleaning is:",
+   "o": [
+    "a record",
+    "metadata",
+    "clean data",
+    "raw data"
+   ],
+   "a": 3,
+   "why": "Raw data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M15",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 74,
+   "diff": "medium",
+   "q": "Changing \"CRICKET\" to \"Cricket\" is an example of:",
+   "o": [
+    "removing duplicates",
+    "handling missing values",
+    "web scraping",
+    "standardizing formats"
+   ],
+   "a": 3,
+   "why": "Standardize formats.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M16",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 73,
+   "diff": "medium",
+   "q": "Allowing only Football, Cricket, Badminton or Hockey for \"Favorite Sport\" is a:",
+   "o": [
+    "validation rule",
+    "chart",
+    "duplicate",
+    "query"
+   ],
+   "a": 0,
+   "why": "Data validation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M17",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 76,
+   "diff": "medium",
+   "q": "Finding meaning from data by identifying trends and patterns is the step:",
+   "o": [
+    "storing data",
+    "cleaning data",
+    "collecting data",
+    "interpreting data"
+   ],
+   "a": 3,
+   "why": "Step 5.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M18",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 80,
+   "diff": "easy",
+   "q": "A single entry (row) in a database table is a:",
+   "o": [
+    "field",
+    "query",
+    "record",
+    "table"
+   ],
+   "a": 2,
+   "why": "Record.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M19",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 80,
+   "diff": "easy",
+   "q": "A specific piece of information (column) in a table is a:",
+   "o": [
+    "record",
+    "field",
+    "DBMS",
+    "database"
+   ],
+   "a": 1,
+   "why": "Field.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M20",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 81,
+   "diff": "easy",
+   "q": "MySQL, SQLite and Microsoft Access are examples of:",
+   "o": [
+    "IoT devices",
+    "spreadsheets",
+    "charts",
+    "DBMS"
+   ],
+   "a": 3,
+   "why": "Database management systems.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M21",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 81,
+   "diff": "easy",
+   "q": "SQL stands for:",
+   "o": [
+    "Standard Quick Language",
+    "Simple Query Language",
+    "Sequential Question List",
+    "Structured Query Language"
+   ],
+   "a": 3,
+   "why": "Structured Query Language.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M22",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 81,
+   "diff": "medium",
+   "q": "Which SQL command adds a new entry to a table?",
+   "o": [
+    "WHERE",
+    "SELECT",
+    "FROM",
+    "INSERT"
+   ],
+   "a": 3,
+   "why": "INSERT INTO ... VALUES.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-M23",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 81,
+   "diff": "medium",
+   "q": "SELECT * FROM Sports shows:",
+   "o": [
+    "only names",
+    "all the data of table Sports",
+    "the first row",
+    "nothing"
+   ],
+   "a": 1,
+   "why": "* means all columns.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 94,
+   "diff": "easy",
+   "q": "What is Artificial Intelligence (AI)?",
+   "o": [
+    "Sending emails using a computer",
+    "Machines performing tasks like humans",
+    "Watching videos online",
+    "Solving math problems by hand"
+   ],
+   "a": 1,
+   "why": "Tasks needing human intelligence.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 94,
+   "diff": "easy",
+   "q": "Which of the following is an example of AI?",
+   "o": [
+    "Typing on a keyboard",
+    "Using a whiteboard",
+    "A chatbot replying to your questions",
+    "A TV remote"
+   ],
+   "a": 2,
+   "why": "Chatbot.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 95,
+   "diff": "easy",
+   "q": "What is Machine Learning (ML)?",
+   "o": [
+    "Teaching machines to learn from data like humans",
+    "Learning computer hardware basics",
+    "Teaching humans to use machines",
+    "A machine without internet"
+   ],
+   "a": 0,
+   "why": "Learning from data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 95,
+   "diff": "easy",
+   "q": "Which app recommends videos using ML?",
+   "o": [
+    "Microsoft Paint",
+    "YouTube",
+    "Windows Media Player",
+    "Google Maps"
+   ],
+   "a": 1,
+   "why": "YouTube.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 95,
+   "diff": "easy",
+   "q": "In supervised learning, the data is:",
+   "o": [
+    "Only text-based",
+    "Labeled with correct answers",
+    "Without any answers",
+    "Unorganized"
+   ],
+   "a": 1,
+   "why": "Labeled data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 95,
+   "diff": "medium",
+   "q": "Which of the following is an example of unsupervised learning?",
+   "o": [
+    "Marking quizzes",
+    "Predicting student marks",
+    "Grouping students by interest without labels",
+    "Identifying spam emails"
+   ],
+   "a": 2,
+   "why": "Grouping without labels.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 95,
+   "diff": "easy",
+   "q": "Google Assistant is an example of:",
+   "o": [
+    "A word processor",
+    "A smart assistant using AI",
+    "A game app",
+    "A calculator"
+   ],
+   "a": 1,
+   "why": "Smart assistant.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M08",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 95,
+   "diff": "medium",
+   "q": "What skill is essential for a data analyst?",
+   "o": [
+    "Interpreting and visualizing data",
+    "Basic drawing",
+    "Painting",
+    "Flying drones"
+   ],
+   "a": 0,
+   "why": "Interpreting data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M09",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 95,
+   "diff": "easy",
+   "q": "AI is mostly used for:",
+   "o": [
+    "Smart decision making and automation",
+    "Handwriting notes",
+    "Charging phones",
+    "Making phone calls"
+   ],
+   "a": 0,
+   "why": "Smart decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 96,
+   "diff": "easy",
+   "q": "A chatbot on JazzCash is an example of:",
+   "o": [
+    "Unsupervised learning",
+    "AI in business",
+    "Data visualization",
+    "Cloud computing"
+   ],
+   "a": 1,
+   "why": "AI in business.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M11",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 86,
+   "diff": "medium",
+   "q": "Which statement is correct?",
+   "o": [
+    "AI and ML are unrelated",
+    "ML never needs data",
+    "AI is a part of ML",
+    "ML is a part of AI"
+   ],
+   "a": 3,
+   "why": "ML is a subset of AI.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M12",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 86,
+   "diff": "medium",
+   "q": "Which always needs data?",
+   "o": [
+    "AI",
+    "a keyboard",
+    "ML",
+    "a calculator"
+   ],
+   "a": 2,
+   "why": "ML always needs data to learn.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M13",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 91,
+   "diff": "medium",
+   "q": "An algorithm that uses yes/no questions in a tree-like model is:",
+   "o": [
+    "Confusion Matrix",
+    "Decision Tree",
+    "K-Means",
+    "Linear Regression"
+   ],
+   "a": 1,
+   "why": "Decision trees.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M14",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 91,
+   "diff": "medium",
+   "q": "K-Means is used for:",
+   "o": [
+    "clustering similar items",
+    "accuracy",
+    "sorting a list",
+    "predicting a straight line"
+   ],
+   "a": 0,
+   "why": "Groups similar items.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M15",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 93,
+   "diff": "medium",
+   "q": "A table showing how many predictions were correct or incorrect is a:",
+   "o": [
+    "dashboard",
+    "database",
+    "confusion matrix",
+    "decision tree"
+   ],
+   "a": 2,
+   "why": "Confusion matrix.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M16",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 93,
+   "diff": "medium",
+   "q": "Accuracy is calculated as:",
+   "o": [
+    "(TP + TN) / total",
+    "TN / TP",
+    "TP / FP",
+    "(FP + FN) / total"
+   ],
+   "a": 0,
+   "why": "Correct predictions over all.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M17",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 93,
+   "diff": "hard",
+   "q": "Model predicted pass but the student actually failed. This is a:",
+   "o": [
+    "False Negative",
+    "True Negative",
+    "False Positive",
+    "True Positive"
+   ],
+   "a": 2,
+   "why": "Wrongly predicted pass.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M18",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 94,
+   "diff": "hard",
+   "q": "TP = 7, TN = 5, FP = 2, FN = 1. Accuracy is:",
+   "o": [
+    "75%",
+    "80%",
+    "70%",
+    "85%"
+   ],
+   "a": 1,
+   "why": "12/15 = 0.80.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-M19",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 90,
+   "diff": "medium",
+   "q": "If an AI system is trained only on male voices, it may not work well for female voices. This is:",
+   "o": [
+    "privacy",
+    "clustering",
+    "bias",
+    "accuracy"
+   ],
+   "a": 2,
+   "why": "Bias in AI.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 109,
+   "diff": "easy",
+   "q": "What does AI stand for?",
+   "o": [
+    "Applied Information",
+    "Automatic Intelligence",
+    "Active Interface",
+    "Artificial Intelligence"
+   ],
+   "a": 3,
+   "why": "Artificial Intelligence.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 109,
+   "diff": "easy",
+   "q": "Which of the following is an example of Natural Language Processing (NLP)?",
+   "o": [
+    "Voice typing",
+    "File copying",
+    "Image editing",
+    "Online calculator"
+   ],
+   "a": 0,
+   "why": "Voice typing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 109,
+   "diff": "easy",
+   "q": "What type of data helps AI make better decisions?",
+   "o": [
+    "Data without labels",
+    "Only images",
+    "Large and good quality data",
+    "Short and weak data"
+   ],
+   "a": 2,
+   "why": "Quantity and quality.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "easy",
+   "q": "Which tool uses AI to understand human voice?",
+   "o": [
+    "Speech recognition",
+    "Mouse",
+    "Translator",
+    "Video player"
+   ],
+   "a": 0,
+   "why": "Speech recognition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is the role of robots in factories?",
+   "o": [
+    "Making websites",
+    "Watching videos",
+    "Doing repeated or dangerous tasks",
+    "Writing stories"
+   ],
+   "a": 2,
+   "why": "Repeated or dangerous tasks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M06",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is a challenge of using AI?",
+   "o": [
+    "It cannot be turned off",
+    "It may replace human jobs",
+    "It cannot store data",
+    "It works slowly"
+   ],
+   "a": 1,
+   "why": "Job loss.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M07",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is bias in AI?",
+   "o": [
+    "Equal results for everyone",
+    "Fast performance",
+    "Unfair results due to bad data",
+    "A computer error"
+   ],
+   "a": 2,
+   "why": "Unfair results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M08",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "easy",
+   "q": "Why is fairness important in AI?",
+   "o": [
+    "To avoid slow speed",
+    "So the system looks good",
+    "To use more memory",
+    "To give equal treatment to all users"
+   ],
+   "a": 3,
+   "why": "Equal treatment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M09",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "easy",
+   "q": "Which of these is NOT an AI tool?",
+   "o": [
+    "Spell checker",
+    "Paper notebook",
+    "Chatbot",
+    "Face detection"
+   ],
+   "a": 1,
+   "why": "Paper notebook.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 99,
+   "diff": "medium",
+   "q": "Jobs growing fast because of AI include:",
+   "o": [
+    "none",
+    "typist only",
+    "postman only",
+    "data scientist and AI developer"
+   ],
+   "a": 3,
+   "why": "New jobs created.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 100,
+   "diff": "medium",
+   "q": "Gathering information without a person entering it by hand is:",
+   "o": [
+    "automatic data collection",
+    "manual entry",
+    "encryption",
+    "web design"
+   ],
+   "a": 0,
+   "why": "E.g. phones collect location.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M12",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 100,
+   "diff": "medium",
+   "q": "\"How much data is available\" refers to data:",
+   "o": [
+    "privacy",
+    "quality",
+    "bias",
+    "quantity"
+   ],
+   "a": 3,
+   "why": "Quantity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M13",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 101,
+   "diff": "easy",
+   "q": "Chatbots on websites can answer questions 24/7 thanks to:",
+   "o": [
+    "Robotics",
+    "NLP",
+    "GPS",
+    "SQL"
+   ],
+   "a": 1,
+   "why": "Natural Language Processing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M14",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 103,
+   "diff": "medium",
+   "q": "Self-driving cars detect traffic lights and people using sensors, cameras, radars and:",
+   "o": [
+    "GPS",
+    "NTN",
+    "CRM",
+    "SQL"
+   ],
+   "a": 0,
+   "why": "Global Positioning System.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M15",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 102,
+   "diff": "easy",
+   "q": "\"Videos you may like\" on YouTube come from a:",
+   "o": [
+    "speech engine",
+    "recommendation system",
+    "database only",
+    "robot"
+   ],
+   "a": 1,
+   "why": "Recommendation system.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M16",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 105,
+   "diff": "medium",
+   "q": "People's right to understand how an AI made a decision is:",
+   "o": [
+    "fairness",
+    "transparency",
+    "surveillance",
+    "quantity"
+   ],
+   "a": 1,
+   "why": "Transparency.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M17",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 106,
+   "diff": "medium",
+   "q": "Systems or cameras watching people's actions is called:",
+   "o": [
+    "privacy",
+    "robotics",
+    "equity",
+    "surveillance"
+   ],
+   "a": 3,
+   "why": "Surveillance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M18",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 106,
+   "diff": "medium",
+   "q": "AI helping everyone equally, including poor and remote people, relates to:",
+   "o": [
+    "social equity",
+    "quantity",
+    "data security",
+    "speech technology"
+   ],
+   "a": 0,
+   "why": "Fairness in society.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-M19",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 106,
+   "diff": "easy",
+   "q": "If an AI makes an unfair decision, the mistake often comes from:",
+   "o": [
+    "the user's phone",
+    "the weather",
+    "the internet speed",
+    "the way it was designed"
+   ],
+   "a": 3,
+   "why": "Designers are responsible.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M01",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 126,
+   "diff": "easy",
+   "q": "Which is an example of intellectual property?",
+   "o": [
+    "Shop furniture",
+    "Raw materials",
+    "Brand logo",
+    "Office rent"
+   ],
+   "a": 2,
+   "why": "Logos are protected by trademark.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M02",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 126,
+   "diff": "medium",
+   "q": "Which document is required to register a trademark?",
+   "o": [
+    "A bank statement",
+    "Proof of product purchase",
+    "A copy of the logo and business name",
+    "Social media profile link"
+   ],
+   "a": 2,
+   "why": "Name or logo, description and fee.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M03",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 126,
+   "diff": "medium",
+   "q": "Which of the following is a risk of poor data privacy?",
+   "o": [
+    "Increased customer trust",
+    "Lower ad costs",
+    "Identity theft",
+    "Cyberbullying"
+   ],
+   "a": 2,
+   "why": "Identity theft.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M04",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 126,
+   "diff": "medium",
+   "q": "Which of the following is an example of personal data?",
+   "o": [
+    "Office address",
+    "Employee ID card number",
+    "Store opening hours",
+    "Website theme color"
+   ],
+   "a": 1,
+   "why": "Identifies a person.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M05",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 126,
+   "diff": "easy",
+   "q": "Which of the following is a CRM tool?",
+   "o": [
+    "Google Maps",
+    "Canva",
+    "Photoshop",
+    "Zoho"
+   ],
+   "a": 3,
+   "why": "Zoho CRM.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M06",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 126,
+   "diff": "easy",
+   "q": "In marketing, ROI means:",
+   "o": [
+    "Rate of Information",
+    "Revenue on Ideas",
+    "Return on Investment",
+    "Reach of Internet"
+   ],
+   "a": 2,
+   "why": "Return on Investment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "The main reason behind a problem is called the:",
+   "o": [
+    "threat",
+    "KPI",
+    "trademark",
+    "root cause"
+   ],
+   "a": 3,
+   "why": "Root cause.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M08",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "In SWOT, the letter O stands for:",
+   "o": [
+    "Objectives",
+    "Operations",
+    "Opportunities",
+    "Outcomes"
+   ],
+   "a": 2,
+   "why": "Strengths, Weaknesses, Opportunities, Threats.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M09",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "medium",
+   "q": "New competitors entering the market are a SWOT:",
+   "o": [
+    "strength",
+    "opportunity",
+    "weakness",
+    "threat"
+   ],
+   "a": 3,
+   "why": "Outside factor that can harm.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M10",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "medium",
+   "q": "Slow customer service is a SWOT:",
+   "o": [
+    "strength",
+    "opportunity",
+    "threat",
+    "weakness"
+   ],
+   "a": 3,
+   "why": "Area needing improvement.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M11",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "medium",
+   "q": "A business recovering quickly after a setback shows:",
+   "o": [
+    "resilience",
+    "ROI",
+    "a patent",
+    "a conflict of interest"
+   ],
+   "a": 0,
+   "why": "Resilience.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M12",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 114,
+   "diff": "medium",
+   "q": "Netflix first started by:",
+   "o": [
+    "renting DVDs by mail",
+    "selling books",
+    "making phones",
+    "video dating"
+   ],
+   "a": 0,
+   "why": "Book's Do You Know.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M13",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "Brand names, logos and symbols are protected by a:",
+   "o": [
+    "trademark",
+    "copyright",
+    "trade secret",
+    "patent"
+   ],
+   "a": 0,
+   "why": "Trademark.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M14",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "Original books, songs and computer programs are protected by:",
+   "o": [
+    "copyright",
+    "NDA",
+    "trademark",
+    "patent"
+   ],
+   "a": 0,
+   "why": "Copyright.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M15",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "Trademarks in Pakistan are registered with:",
+   "o": [
+    "PTA",
+    "IPO Pakistan",
+    "FBR",
+    "SECP"
+   ],
+   "a": 1,
+   "why": "Intellectual Property Organization.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M16",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "A new invention is protected by a:",
+   "o": [
+    "trademark",
+    "patent",
+    "copyright",
+    "CRM"
+   ],
+   "a": 1,
+   "why": "Patent.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M17",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "A secret recipe or customer list that gives a business an advantage is a:",
+   "o": [
+    "trade secret",
+    "patent",
+    "KPI",
+    "copyright"
+   ],
+   "a": 0,
+   "why": "Trade secret.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M18",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Employees sign an NDA to:",
+   "o": [
+    "register a trademark",
+    "not share secret information",
+    "get a salary",
+    "pay tax"
+   ],
+   "a": 1,
+   "why": "Non-Disclosure Agreement.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M19",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 122,
+   "diff": "medium",
+   "q": "KPI stands for:",
+   "o": [
+    "Keep Prices Increasing",
+    "Key Product Item",
+    "Key Performance Indicator",
+    "Known Price Index"
+   ],
+   "a": 2,
+   "why": "Key Performance Indicator.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M20",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 123,
+   "diff": "medium",
+   "q": "A bookstore spends Rs. 10,000 on ads and earns Rs. 25,000 in sales. This comparison measures:",
+   "o": [
+    "CRM",
+    "ROI",
+    "SWOT",
+    "NDA"
+   ],
+   "a": 1,
+   "why": "Return on Investment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M21",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 124,
+   "diff": "easy",
+   "q": "Mailchimp and HubSpot are used for:",
+   "o": [
+    "trademark registration",
+    "tax filing",
+    "marketing automation",
+    "photo editing"
+   ],
+   "a": 2,
+   "why": "Marketing automation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-M22",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 123,
+   "diff": "medium",
+   "q": "A coffee shop giving a free drink after every 10 purchases is a:",
+   "o": [
+    "loyalty program",
+    "threat",
+    "trade secret",
+    "patent"
+   ],
+   "a": 0,
+   "why": "Retaining customers (CRM).",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "CS10-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 17,
+   "diff": "easy",
+   "q": "Why is the operating system referred to as the \"central controller\"?",
+   "ans": "Like a traffic controller it decides which task runs first, how memory is used and which devices are active, so the computer works smoothly even with many tasks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 17,
+   "diff": "easy",
+   "q": "How does the OS act as a translator between the user and hardware?",
+   "ans": "Hardware understands only binary. When we click an icon or type, the OS changes these actions into instructions the hardware understands, e.g. key A becomes 01000001.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 17,
+   "diff": "easy",
+   "q": "Define one way to create a new user account in Windows.",
+   "ans": "Open Settings or Control Panel > User Accounts > Add New User, then enter the username, password and account type (Standard, Administrative or Guest).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 17,
+   "diff": "medium",
+   "q": "How is kernel different from shell?",
+   "ans": "The kernel is the core of the OS that directly controls the CPU, memory and devices. The shell is the outer part that takes user commands (graphical or command line) and passes them to the kernel.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 17,
+   "diff": "easy",
+   "q": "Give one example of a system library and its purpose.",
+   "ans": "A file-reading library: a photo app uses the OS library to open an image file, so it does not need its own method to read files.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 17,
+   "diff": "medium",
+   "q": "Why is virtual memory slower than RAM?",
+   "ans": "Virtual memory is part of the storage drive (HDD/SSD). Drives have lower transfer speeds and higher access times than RAM, so using it reduces performance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S07",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 17,
+   "diff": "easy",
+   "q": "Define a system call.",
+   "ans": "A request made by a program to the OS to do a task it cannot do directly, such as reading or writing a file. It is a bridge between programs and the kernel.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S08",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 17,
+   "diff": "easy",
+   "q": "What is the role of a file system?",
+   "ans": "It decides how and where files are stored on a storage device and remembers their location so they can be found later, keeping data organized and secure.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S09",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 17,
+   "diff": "easy",
+   "q": "Define multitasking in computer system.",
+   "ans": "The OS lets one user keep more than one program open and usable at the same time and switch between them, e.g. music, a document and a browser.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S10",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "Write two responsibilities of an OS in a multi-user environment.",
+   "ans": "It creates and manages separate user accounts; keeps each user's files private; shares resources fairly; protects shared resources from unauthorized access.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S11",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "q": "Write the stages of the process life cycle.",
+   "ans": "Creation (program loaded into memory and given resources), execution (process runs its tasks), termination (process closes and the OS frees its resources).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S12",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "Differentiate between multitasking and concurrency.",
+   "ans": "Multitasking: several programs are open and usable by one user at once. Concurrency: several processes are active but the CPU works on them one by one in very fast turns.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S13",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 11,
+   "diff": "easy",
+   "q": "Define thread.",
+   "ans": "A thread is the smallest unit of execution within a process. Threads of a process share its memory and resources but run independently.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S14",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "q": "Differentiate between a process and a thread.",
+   "ans": "A process is an independent running program with its own memory and resources. A thread is a smaller unit inside a process that shares the process's memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S15",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 11,
+   "diff": "medium",
+   "q": "Write two benefits of multithreading.",
+   "ans": "Enhanced performance (tasks run in parallel), improved responsiveness (typing while spell check runs), concurrent operations, efficient use of resources.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S16",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 13,
+   "diff": "easy",
+   "q": "What is metadata?",
+   "ans": "Details about a file or folder such as its name, type, size, date of creation and last modification; it helps identify files without opening them.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S17",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 14,
+   "diff": "medium",
+   "q": "What is a real-time operating system? Give one use.",
+   "ans": "An OS that must respond within a strict time limit (deadline). Used in air traffic control, heart monitors and industrial robots.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-S18",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 15,
+   "diff": "medium",
+   "q": "What is an embedded operating system?",
+   "ans": "A small, efficient OS built into one device to control only its functions, using little memory and power, e.g. in microwaves, washing machines, ATMs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "Why are comments important in programming?",
+   "ans": "Comments explain the code for programmers; they are not executed. They make code easier to read, understand and maintain.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "Discuss three basic data types in python.",
+   "ans": "int stores whole numbers (age = 17); float stores decimals (price = 19.99); str stores text (name = \"Ali\"); bool stores True/False.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "Describe the difference between integer and float data types in Python.",
+   "ans": "int stores whole numbers without decimals, e.g. 17. float stores numbers with a decimal point, e.g. 19.99.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 51,
+   "diff": "easy",
+   "q": "What are logical operators and name all three?",
+   "ans": "Operators that combine conditions and return True or False: and, or, not.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "How do you get user input in Python?",
+   "ans": "With input(): name = input(\"Enter your name: \"). It shows a message, waits for typing and returns the text; int() or float() convert it to a number.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "What is the purpose of print() statement in Python?",
+   "ans": "print() displays information on the screen; it can take one or more values, e.g. print(\"Hello,\", name).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 51,
+   "diff": "medium",
+   "q": "What is operator precedence? Give an example.",
+   "ans": "The order in which operators are evaluated: parentheses, then **, then * / // %, then + -. Example: 3 + 2 * 5 = 13 but (3 + 2) * 5 = 25.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "q": "Write any three main rules for naming variables in Python.",
+   "ans": "Must start with a letter or underscore; may contain letters, digits and underscores; case-sensitive; reserved keywords like for, if cannot be used.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S09",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 39,
+   "diff": "medium",
+   "q": "Why is it important to set up Python Development Environment?",
+   "ans": "It installs and configures Python, an IDE and libraries so that code can be written, run and debugged smoothly and efficiently.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S10",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 39,
+   "diff": "easy",
+   "q": "Why should you check \"Add Python to PATH\" during installation?",
+   "ans": "It makes it easy to run Python from the command line from any folder.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S11",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 41,
+   "diff": "easy",
+   "q": "What is Google Colab?",
+   "ans": "A free cloud-based Jupyter notebook with Python and libraries like NumPy, Pandas and Matplotlib already installed; no local installation is needed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S12",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 42,
+   "diff": "easy",
+   "q": "What is a variable?",
+   "ans": "A named storage location in memory that holds data; its value can change while the program runs, e.g. age = 71.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S13",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "easy",
+   "q": "What is an expression?",
+   "ans": "A combination of operators and values that produces a result, e.g. a + b * 2.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S14",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 45,
+   "diff": "medium",
+   "q": "Differentiate between arithmetic and logical operations in Python.",
+   "ans": "Arithmetic operators (+, -, *, /, //, %, **) do calculations and give numbers. Logical operators (and, or, not) combine conditions and give True or False.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S15",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 45,
+   "diff": "medium",
+   "q": "What is the difference between / and // in Python?",
+   "ans": "/ is normal division with a decimal result (10 / 3 = 3.33...); // is floor division that drops the fraction (10 // 3 = 3).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S16",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 46,
+   "diff": "easy",
+   "q": "Name four comparison operators.",
+   "ans": ">, <, ==, !=, >=, <=. They compare two values and return True or False.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-S17",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 46,
+   "diff": "medium",
+   "q": "What are compound assignment operators? Give two examples.",
+   "ans": "Operators that combine arithmetic with assignment: a += b means a = a + b; a *= b means a = a * b; also -=, /=, //=, %=, **=.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 64,
+   "diff": "easy",
+   "q": "Explain the use of the range() function in for loop?",
+   "ans": "range() generates a sequence of numbers that a for loop goes through, e.g. for i in range(5) runs for 0 to 4.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 64,
+   "diff": "medium",
+   "q": "What is the difference between the append and remove methods in Python lists?",
+   "ans": "append(item) adds an item to the end of the list; remove(item) deletes the first occurrence of that item.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S03",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 64,
+   "diff": "easy",
+   "q": "Define debugging.",
+   "ans": "Debugging is finding and fixing errors (bugs) in code by identifying the root cause and making the needed changes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 64,
+   "diff": "easy",
+   "q": "What are the three parameters of the range() function?",
+   "ans": "start (first number, default 0), stop (end, not included) and step (gap between numbers, default 1).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 64,
+   "diff": "easy",
+   "q": "Name three list methods and their purposes.",
+   "ans": "append() adds at the end; remove() deletes the first matching item; sort() arranges in ascending order; reverse() reverses the order.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 64,
+   "diff": "easy",
+   "q": "How do you import a library in Python?",
+   "ans": "With the import keyword, e.g. import random, then use its functions: random.randint(1, 10).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S07",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 64,
+   "diff": "medium",
+   "q": "What is unit testing and why is it important?",
+   "ans": "Testing individual parts of code (functions, classes) separately, e.g. with the unittest module. It finds errors early and makes sure each part works correctly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 64,
+   "diff": "easy",
+   "q": "How do you access the third element in a list?",
+   "ans": "By index 2, because indexing starts at 0: fruits[2].",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 64,
+   "diff": "easy",
+   "q": "What is the purpose of the end parameter in print()?",
+   "ans": "It sets what is printed at the end instead of a newline, so several outputs can appear on the same line, e.g. print(i, end=\" \").",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S10",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 64,
+   "diff": "easy",
+   "q": "How do you modify an existing item in a list?",
+   "ans": "Assign a new value to its index: fruits[0] = \"Orange\".",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 53,
+   "diff": "medium",
+   "q": "How does the if statement differ from the if-else statement?",
+   "ans": "if runs a block only when the condition is true. if-else runs one block when it is true and another block when it is false.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S12",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 53,
+   "diff": "medium",
+   "q": "What are nested conditions?",
+   "ans": "Conditions checked inside another condition, e.g. if it is rainy, then check if the temperature is below 15.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S13",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "medium",
+   "q": "Compare a while loop and a for loop.",
+   "ans": "A while loop runs as long as its condition is true (unknown number of times). A for loop repeats a specific number of times over a sequence like a list or range().",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S14",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 56,
+   "diff": "medium",
+   "q": "What are nested loops?",
+   "ans": "A loop inside another loop; for each pass of the outer loop the inner loop runs completely, e.g. printing patterns or tables.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S15",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 60,
+   "diff": "medium",
+   "q": "What is the purpose of append operation in Python lists?",
+   "ans": "append() adds a new item at the end of an existing list, e.g. students.append(\"Hina\").",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S16",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 58,
+   "diff": "easy",
+   "q": "Why do we use libraries in Python?",
+   "ans": "Libraries are ready toolkits of functions; they save time because we do not write everything from scratch, e.g. random and statistics.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S17",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 61,
+   "diff": "medium",
+   "q": "Name any two types of testing.",
+   "ans": "Unit testing, integration testing, functional testing, regression testing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-S18",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 62,
+   "diff": "medium",
+   "q": "Write two common debugging techniques.",
+   "ans": "Adding print statements to check variable values; using debugging tools like pdb to step through code; reading error messages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "What is the importance of understanding a problem before collecting data?",
+   "ans": "If the problem is not understood properly we may collect the wrong data and get useless or wrong results; it tells us what data and questions we need.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "Name any two methods of collecting data and give one example of each.",
+   "ans": "Surveys (Google Form asking favourite sport); APIs (attendance API); IoT/sensors (smart water meters); web scraping (snack prices from online stores).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "What do we mean by \"cleaning\" data?",
+   "ans": "Finding and fixing or removing mistakes in raw data: spelling errors, inconsistent formats, duplicates, missing and invalid values.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "medium",
+   "q": "Why is it important to validate data before using it?",
+   "ans": "Validation checks that data follows the correct rules, has the right type of values and is not fake, so the analysis is trustworthy and decisions are correct.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "medium",
+   "q": "How does bias in data affect results?",
+   "ans": "Biased data shows only part of the truth, so results become unfair, e.g. surveying only boys about sports misses the opinions of girls.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "easy",
+   "q": "Write two steps you will follow to clean a messy survey.",
+   "ans": "Fix spelling errors; standardize formats (CRICKET to Cricket); remove duplicates; handle missing values; fix invalid data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "easy",
+   "q": "Define data science.",
+   "ans": "The field where data is collected, organized, analyzed and visualized to find patterns, answer questions and help make better decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S08",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "easy",
+   "q": "Give two real-life applications of data science.",
+   "ans": "Social media recommends posts; online shopping suggests products; hospitals predict diseases; Google Maps suggests fastest routes; schools track progress.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 67,
+   "diff": "easy",
+   "q": "Name the six steps of the Data Science Life Cycle.",
+   "ans": "Understanding the problem, collecting data, cleaning and validating data, analyzing data, interpreting data, visualizing and communicating results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S10",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 68,
+   "diff": "medium",
+   "q": "Why should we set clear objectives?",
+   "ans": "Objectives state what data we need, what questions we will ask and what results we want; they keep the project focused.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "q": "What is meant by data quality?",
+   "ans": "Data is complete (no missing values), correct (no mistakes) and relevant (matches the problem).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S12",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "q": "Write two ways to avoid bias in data.",
+   "ans": "Ask a diverse group of people; keep questions neutral and not leading; review answers for strange patterns.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S13",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 72,
+   "diff": "easy",
+   "q": "What is raw data?",
+   "ans": "The original data collected from people, sensors, websites or apps that has not yet been checked or cleaned.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S14",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 75,
+   "diff": "medium",
+   "q": "What does it mean to analyze data?",
+   "ans": "Carefully examining data to summarize it, compare groups and find patterns using counts, averages and frequency.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S15",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 80,
+   "diff": "medium",
+   "q": "Differentiate between a spreadsheet and a database.",
+   "ans": "Spreadsheet: a grid of rows and columns for small datasets (Excel, Google Sheets). Database: a structured system storing large data in tables (MySQL, SQLite).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S16",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 80,
+   "diff": "easy",
+   "q": "What is a database?",
+   "ans": "An organized collection of data stored in tables of rows and columns for efficient storing, retrieving and updating.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S17",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 80,
+   "diff": "easy",
+   "q": "Define record and field.",
+   "ans": "A record is a single entry (row) of a table, e.g. Ali's full row. A field is a specific piece of information (column), e.g. Name.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S18",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 81,
+   "diff": "easy",
+   "q": "What is a DBMS? Give two examples.",
+   "ans": "Software used to create, manage and interact with databases, e.g. MySQL, SQLite, Microsoft Access.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-S19",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 81,
+   "diff": "medium",
+   "q": "Write an SQL query to show all the data of table Sports.",
+   "ans": "SELECT * FROM Sports;",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 96,
+   "diff": "easy",
+   "q": "What is the difference between AI and ML?",
+   "ans": "AI makes machines smart enough to act like humans; ML is a part of AI where machines learn from data to make predictions. AI sometimes needs data; ML always does.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 96,
+   "diff": "easy",
+   "q": "Give one real-life example of AI used in Pakistan.",
+   "ans": "Chatbots of HBL and JazzCash; Urdu speech-to-text apps; Safe City Authority traffic control in Lahore.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 96,
+   "diff": "medium",
+   "q": "How does supervised learning work?",
+   "ans": "The machine is trained with labeled data (inputs with correct answers), compares its guesses with the answers and improves, e.g. labeled pictures of apples and mangoes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 96,
+   "diff": "medium",
+   "q": "Define confusion matrix.",
+   "ans": "A table showing how many predictions were correct or incorrect (TP, TN, FP, FN); it is used to calculate accuracy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 96,
+   "diff": "easy",
+   "q": "How can businesses use AI?",
+   "ans": "Customer analysis to find best products and predict demand (Cheetay); chatbots answering customers without human agents.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 96,
+   "diff": "easy",
+   "q": "Give one example each of a smart assistant and a recommendation system.",
+   "ans": "Smart assistant: Google Assistant or Siri. Recommendation system: YouTube suggesting videos, Daraz suggesting clothes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 96,
+   "diff": "easy",
+   "q": "What kind of data is used in unsupervised learning?",
+   "ans": "Unlabeled data; the machine finds patterns or groups by itself.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S08",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 85,
+   "diff": "easy",
+   "q": "Define Artificial Intelligence.",
+   "ans": "The ability of a machine or computer program to perform tasks that normally require human thinking, like understanding speech or recognizing images.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S09",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 85,
+   "diff": "easy",
+   "q": "Define Machine Learning with an example.",
+   "ans": "A method where computers learn from past data to predict or decide, e.g. a weather app predicting tomorrow from past temperatures.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S10",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 91,
+   "diff": "medium",
+   "q": "Name three common data science algorithms.",
+   "ans": "Linear regression (predict values), decision trees (yes/no decisions), K-Means (clustering similar items).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S11",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 93,
+   "diff": "medium",
+   "q": "What is accuracy? Write its formula.",
+   "ans": "How many predictions were correct out of all predictions: Accuracy = (TP + TN) / (TP + TN + FP + FN).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S12",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 90,
+   "diff": "medium",
+   "q": "What is bias in AI? Give an example.",
+   "ans": "Machines learning unfair patterns from training data, e.g. a system trained only on English or male voices may not work for Urdu or female voices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-S13",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 90,
+   "diff": "medium",
+   "q": "Write two best practices for privacy in AI systems.",
+   "ans": "Ask for user permission; protect data using encryption; do not collect more data than needed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is Artificial Intelligence (AI)?",
+   "ans": "A field of computer science that teaches machines to think and act like humans, solve problems, learn from data and make decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 110,
+   "diff": "easy",
+   "q": "How is AI used in daily life?",
+   "ans": "Voice assistants, chatbots on websites, maps for drivers, online shopping suggestions, helping doctors find diseases.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 110,
+   "diff": "medium",
+   "q": "Why does AI need large and good-quality data?",
+   "ans": "AI learns from data; a large quantity shows many situations and good quality (no mistakes or missing values) stops it learning wrong things.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is the role of Natural Language Processing (NLP)?",
+   "ans": "Helps computers understand human language: read text, listen to speech and reply, e.g. chatbots, translation and search.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "easy",
+   "q": "Give one example of robotics in everyday life.",
+   "ans": "Robots serving food and cleaning tables in restaurants; cleaning floors; helping in surgeries; helping old or disabled people.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is the purpose of speech recognition technology?",
+   "ans": "To let computers listen to and understand spoken words, turn voice into text and respond, e.g. voice assistants and voice typing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "medium",
+   "q": "How do recommendation systems work?",
+   "ans": "They study what a person has viewed, searched or selected before and suggest similar options, e.g. related bags on a shopping site.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S08",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "q": "What is meant by bias in AI systems?",
+   "ans": "Unfair results because the training data represents only one group, e.g. face recognition failing for some skin colours.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S09",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "q": "Why should AI systems be transparent and fair?",
+   "ans": "So all users are treated equally and people know why a decision was made (loan, admission); this avoids mistakes and builds trust.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 99,
+   "diff": "medium",
+   "q": "How is AI affecting jobs?",
+   "ans": "Robots do some factory jobs faster with fewer mistakes, but new jobs are created: data scientist, AI developer, ML engineer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S11",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 100,
+   "diff": "easy",
+   "q": "What is automatic data collection?",
+   "ans": "Gathering information without manual entry, e.g. phones collecting location and search history, websites recording clicks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S12",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 103,
+   "diff": "medium",
+   "q": "What are autonomous vehicles?",
+   "ans": "Self-driving vehicles that use AI with sensors, cameras, GPS and radars to detect signals, signs and people and drive without a human driver.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S13",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 104,
+   "diff": "medium",
+   "q": "Write two limitations of AI applications.",
+   "ans": "Wrong results from low-quality or biased data; small mistakes in law or health cause big problems; may replace human jobs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S14",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 106,
+   "diff": "easy",
+   "q": "Define data security.",
+   "ans": "Protecting information from hackers, viruses or other attacks using strong security methods.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-S15",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 106,
+   "diff": "medium",
+   "q": "Why do AI designers have a big responsibility?",
+   "ans": "AI follows instructions made by humans; unfair or wrong decisions come from design, so designers must make systems fair, safe and helpful.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S01",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 127,
+   "diff": "medium",
+   "q": "How does copyright protect creators in the digital world?",
+   "ans": "It protects original works like books, songs, programs and drawings so no one can copy or use them without permission; registration with IPO Pakistan gives stronger protection.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S02",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 127,
+   "diff": "medium",
+   "q": "Differentiate between a patent and a trademark.",
+   "ans": "Patent: protects a new invention, design or method so only the inventor can make or sell it for a set time. Trademark: protects brand names, logos or symbols.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S03",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 127,
+   "diff": "medium",
+   "q": "Explain the purpose of data-driven marketing.",
+   "ans": "To make marketing decisions on facts, numbers and analysis instead of guesswork, using customer, website and sales data to plan campaigns.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 127,
+   "diff": "easy",
+   "q": "What does SWOT analysis help identify?",
+   "ans": "Strengths, Weaknesses, Opportunities and Threats of a business, to understand its situation and plan for the future.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S05",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 127,
+   "diff": "medium",
+   "q": "Explain the purpose of setting KPIs in marketing.",
+   "ans": "Key Performance Indicators measure progress towards goals, e.g. T-shirts sold each week, website visits and reviews.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "What is root cause analysis?",
+   "ans": "Finding the main reason behind a problem and fixing it so the problem does not return, e.g. complaints caused by late delivery.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 113,
+   "diff": "easy",
+   "q": "Define adaptability and resilience.",
+   "ans": "Adaptability: willing and able to change when needed. Resilience: recovering quickly after a setback.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S08",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 112,
+   "diff": "easy",
+   "q": "What is structured problem-solving?",
+   "ans": "A step-by-step approach to identify a problem, understand its cause and choose the best solution, avoiding guesswork.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S09",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 120,
+   "diff": "easy",
+   "q": "What are Intellectual Property Rights?",
+   "ans": "Legal rights protecting creations such as inventions, books, songs, artwork, brand names or logos from being used without permission.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S10",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "easy",
+   "q": "Define trade secret.",
+   "ans": "Private business information giving an advantage, like a recipe, formula or customer list; protected by passwords, encryption and NDAs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S11",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "How is a trademark registered in Pakistan?",
+   "ans": "Apply at IPO Pakistan with the name or logo, a description of goods or services and the fee; once approved others cannot use a similar name or logo.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S12",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 123,
+   "diff": "easy",
+   "q": "What is ROI? Give an example.",
+   "ans": "Return on Investment compares cost with earnings: Rs. 10,000 on ads giving Rs. 25,000 sales shows the campaign succeeded.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S13",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 123,
+   "diff": "easy",
+   "q": "What is CRM?",
+   "ans": "Customer Relationship Management: handling all interactions with customers to build trust and long-term relationships, e.g. Zoho CRM.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S14",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 124,
+   "diff": "easy",
+   "q": "What is marketing automation?",
+   "ans": "Using software like Mailchimp or HubSpot to do marketing tasks automatically, saving time and staying connected with customers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-S15",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 122,
+   "diff": "easy",
+   "q": "What is strategic marketing?",
+   "ans": "Planning and carrying out activities to promote a business, attract customers and keep them loyal using data and technology.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "CS10-C1-LA01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 17,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the architecture of an operating system, explaining kernel and shell with examples.",
+   "ans": "Architecture = how OS parts are organized. Kernel: core part controlling CPU, memory and devices (reading a file from disk and showing it); like a car's engine. Shell: outer part taking user commands - graphical (Windows desktop) or command line (Command Prompt) - and passing them to the kernel; like a car's steering and dashboard.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LA02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 17,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process lifecycle in detail with examples.",
+   "ans": "Creation: program started (MS Word), OS loads it into memory and gives CPU time and memory. Execution: process runs its tasks. Termination: task finished/closed, OS frees resources. Example: Chrome - click icon (creation), loads pages and media (execution), close browser (termination).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LA03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 17,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between RAM and virtual memory.",
+   "ans": "RAM: primary memory, fast working area, temporary (erased when power off), e.g. Word document loaded into RAM. Virtual memory: part of HDD/SSD/NVMe used when RAM is full; lets more programs run but is slower because drives are slower; data of less active programs moved there.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LA04",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 17,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe system calls and their purpose. Give examples of at least three types.",
+   "ans": "A system call is a request by a program to the OS for a task it cannot do itself; bridge to the kernel for safe hardware access (saving a file). Types: open (open music file), read (read text), write (save image), fork (new process, e.g. new browser tab).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LA05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the role of the OS as the central system controller and in user-hardware interaction.",
+   "ans": "Central controller: decides task order, memory use and active devices (traffic controller). User-hardware interaction: hardware understands only binary; OS converts clicks and keystrokes into hardware instructions (A = 01000001 shown on screen instantly).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LA01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are the basic data types in Python? Explain integers, floats, strings and Booleans with examples.",
+   "ans": "int: whole numbers (age = 17); float: decimals (price = 19.99); str: text in quotes (name = \"Ali\"); bool: True or False (is_student = True).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LA02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 51,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are arithmetic operators in Python? Give examples of each.",
+   "ans": "+ (10 + 3 = 13), - , * (10 * 3 = 30), / (10 / 3 = 3.33), // floor division (10 // 3 = 3), % modulus (10 % 3 = 1), ** power (10 ** 3 = 1000); used for calculations such as totals and averages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LA03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the input() and print() functions with examples.",
+   "ans": "input() shows a prompt and returns typed text: name = input(\"Enter your name: \"); int()/float() convert numbers. print() shows output: print(\"Hello, \" + name + \"!\").",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LA04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 39,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write the steps to set up a Python development environment.",
+   "ans": "Download from python.org; run the installer and check Add Python to PATH; install an IDE (PyCharm, VS Code, IDLE); configure the interpreter; test with print(\"Hello, Python!\"). Online option: Google Colab.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LA05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a program in Python that takes a name from the user and displays a greeting message.",
+   "ans": "name = input(\"Enter your name: \")\nprint(\"Hello, \" + name + \"! Welcome.\")",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LA01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 64,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the different types of decision-making statements in Python with an example of each.",
+   "ans": "if (temperature > 30: print hot day); if-else (hot or not hot); nested if (rainy and below 15: raincoat, else umbrella, else enjoy). Indentation defines the blocks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LA02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 64,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Compare while loops and for loops with examples.",
+   "ans": "while: repeats while a condition is true (number = 1; while number < 10: print and add 1). for: repeats over a sequence a known number of times (for friend in friends; for i in range(5)). Use while when the count is unknown.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LA03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 64,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe how to work with Python lists, including creation and modification, with code examples.",
+   "ans": "Create: fruits = [\"Mango\", \"Apple\", \"Banana\"]; access fruits[1]; modify fruits[0] = \"Orange\"; append(\"Pineapple\"); remove(\"Sara\"); sort(); reverse().",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LA04",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 65,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the importance of testing and debugging in programming. Discuss different debugging techniques.",
+   "ans": "Testing checks code with various inputs (unit, integration, functional, regression) before real use. Debugging finds and fixes bugs: print statements, debugging tools like pdb, reading error messages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LA05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 65,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python program using a loop that prints all the odd numbers between 1 and 20.",
+   "ans": "for i in range(1, 20, 2):\n    print(i, end=\" \")\n# 1 3 5 7 9 11 13 15 17 19",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LA06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 65,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a code to print stars in a rectangular pattern using nested loops with three rows and five columns.",
+   "ans": "for i in range(3):\n    for j in range(5):\n        print(\"*\", end=\" \")\n    print()",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LB01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the layered design of an operating system with an example.",
+   "ans": "Lower layer works with hardware (CPU, RAM, storage); middle layer manages resources for programs; upper layer runs applications and the user interface. Each layer depends on the one below; easy to manage, repair and improve. School example: support staff, administration, teachers and students.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LB02",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 17,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how multithreading improves performance.",
+   "ans": "Multithreading divides a process into threads that run independently but share memory. Benefits: enhanced performance (parallel work), improved responsiveness (typing while spell check), concurrent operations (games, video editing), efficient use of resources. Browser example: one thread loads page, one plays video, one downloads.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LB03",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 14,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types of operating systems.",
+   "ans": "RTOS: strict deadlines, air traffic control, heart monitors. Embedded OS: small, in one device (microwave, ATM). Network OS: shares files/printers among networked computers (school lab, offices). Mobile OS: touch, battery saving, apps (Android, iOS).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LB04",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 13,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain files, folders, metadata and file systems.",
+   "ans": "File: collection of related data (text, image, audio). Folder/directory: container organizing files. Metadata: name, type, size, dates. File system: how OS stores and finds files - FAT32 (USB), NTFS (Windows), APFS/HFS+ (macOS), EXT4 (Linux); librarian example.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C1-LB05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are system libraries and device drivers? Explain with examples.",
+   "ans": "System libraries: ready-made instructions for common tasks (photo app uses library to open an image). Device drivers: programs letting the OS talk to hardware such as printers, keyboards, graphics cards.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LB01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 51,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how comparison and logical operators work together in conditional statements. Give an example.",
+   "ans": "Comparison operators (>, <, ==, !=, >=, <=) give True/False; logical operators (and, or, not) combine them. Example: if marks >= 33 and attendance >= 75: print(\"Pass\").",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LB02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a program in Python that takes two numbers from the user and displays their sum.",
+   "ans": "a = int(input(\"First number: \"))\nb = int(input(\"Second number: \"))\nprint(\"Sum =\", a + b)",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LB03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 51,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a program in Python that takes five numbers from the user and displays their average.",
+   "ans": "total = 0\nfor i in range(5):\n    total += float(input(\"Enter a number: \"))\nprint(\"Average =\", total / 5)",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LB04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 51,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Solve: (i) 8 + 3 * 4 - 2 ** 2 (ii) 20 % 7 * 3 + 10 // 3 (iii) 2 * 3 ** 2 % 4 + 10 - 6 / 2",
+   "ans": "(i) 8 + 12 - 4 = 16 (ii) 6 * 3 + 3 = 21 (iii) 2 * 9 = 18, 18 % 4 = 2, 2 + 10 - 3.0 = 9.0",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C3-LB05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 48,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain operator precedence in Python with an example.",
+   "ans": "Order: parentheses, exponentiation, * / // %, + -. Example 4 * 3 + 10 / 2 - 11 % 3 = 12 + 5.0 - 2 = 15.0; (3 + 2) * 4 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LB01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 65,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How do Python libraries enhance programming efficiency? Give an example.",
+   "ans": "Libraries are pre-built toolkits, so we do not reinvent the wheel; they save time and effort. Example: import random; number = random.randint(1, 10); import statistics; statistics.mean(data).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LB02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 65,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python program that generates a list of 5 random numbers between 1 and 20 and prints their mean.",
+   "ans": "import random, statistics\nnums = [random.randint(1, 20) for i in range(5)]\nprint(nums)\nprint(\"Mean =\", statistics.mean(nums))",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LB03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 65,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a program: create a list [\"Biryani\", \"Nihari\", \"Karahi\", \"Seekh Kebab\"], add \"Qorma\", change \"Karahi\" to \"Chicken Karahi\" and remove \"Nihari\".",
+   "ans": "dishes = [\"Biryani\", \"Nihari\", \"Karahi\", \"Seekh Kebab\"]\ndishes.append(\"Qorma\")\ndishes[2] = \"Chicken Karahi\"\ndishes.remove(\"Nihari\")\nprint(dishes)",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LB04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 65,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write the output: for i in range(2, 4): for j in range(1, 11): print(f\"{i} x {j} = {i*j}\", end=\" \"); print()",
+   "ans": "Two lines: the tables of 2 (2 x 1 = 2 ... 2 x 10 = 20) and of 3 (3 x 1 = 3 ... 3 x 10 = 30).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LB05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the range() function and the end parameter of print() with examples.",
+   "ans": "range(stop), range(start, stop), range(start, stop, step): for i in range(5) prints 0-4. end changes the line ending: for i in range(1, 6): print(i, end=\" \") prints 1 2 3 4 5 on one line.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C4-LB06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are nested loops? Write a program to print a right-angled triangle of stars.",
+   "ans": "A loop inside another loop. n = 5\nfor i in range(1, n + 1):\n    for j in range(i):\n        print(\"*\", end=\" \")\n    print()",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-LA01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 83,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the six steps of the Data Science Life Cycle (DSLC) with one line each.",
+   "ans": "1 Understanding the problem - define it and set objectives. 2 Collecting data - surveys, APIs, IoT, scraping. 3 Cleaning and validating - fix errors, missing values. 4 Analyzing - summarize, compare, find patterns. 5 Interpreting - find meaning and trends. 6 Visualizing and communicating - charts and short summaries.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-LA02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 70,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the methods of data collection with examples.",
+   "ans": "Surveys (Google Forms or paper, favourite sport); APIs (attendance API pulls data into a report); IoT and sensors (smart water meters, smart watches); web scraping (prices of snacks from online stores, only where allowed).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-LA03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 73,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is data cleaning? Explain common data errors and cleaning methods.",
+   "ans": "Raw data has errors: missing values, duplicates, outliers, spelling and capitalization mistakes. Cleaning: fix spellings, standardize formats, remove duplicates, handle missing values (ask again or remove row), fix invalid data. Clean data gives correct results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-LA01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 96,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain supervised and unsupervised learning with suitable examples.",
+   "ans": "Supervised: trained with labeled data (input + correct answer) to predict or classify - apples vs mangoes, predicting who may fail from marks and attendance. Unsupervised: unlabeled data; machine finds groups by itself - grouping customers by shopping or students into study groups.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-LA02",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 96,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "A model predicts if students will pass (1) or fail (0). Out of 20 students: TP = 8, TN = 6, FP = 4, FN = 2. (i) fill the confusion matrix (ii) calculate accuracy.",
+   "ans": "Matrix: actual pass - predicted pass 8 (TP), predicted fail 2 (FN); actual fail - predicted pass 4 (FP), predicted fail 6 (TN). Accuracy = (8 + 6) / 20 = 14/20 = 0.70 = 70%.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-LA03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 85,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define AI and ML. Give differences between them with examples.",
+   "ans": "AI: machine doing tasks needing human thinking (JazzCash chatbot). ML: part of AI learning from past data to predict (app predicting electricity use). AI goal smart tasks, ML goal predictions; AI sometimes uses data, ML always needs data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-LA01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 110,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is the importance of data in AI? Explain why good and large data is needed.",
+   "ans": "AI learns from data like a student from books. Automatic data collection. Quantity: many examples make AI familiar with situations. Quality: data without mistakes or missing labels stops AI learning wrong things; poor data gives wrong or unfair decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-LA02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 110,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write in detail about any three real-world applications of AI.",
+   "ans": "NLP: understands language (chatbots, translation, search). Robotics: robots lift items, help surgeries, serve food. Speech technology: voice to text, voice assistants, smart homes, doctors' notes. Also recommendation systems and self-driving cars.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-LA01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 127,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process of problem solving and adaptability.",
+   "ans": "Structured problem-solving: root cause analysis (find main reason, e.g. late delivery) and SWOT (strengths, weaknesses, opportunities, threats). Adaptability: respond to market or technology change (shop starts home delivery). Resilience: recover from setbacks (bakery improves recipe).",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-LA02",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are Intellectual Property Rights? Explain the registration of trademarks, copyrights and patents in Pakistan.",
+   "ans": "IPR protect creations from copying. Trademark: brand name/logo, apply at IPO Pakistan with logo, description and fee. Copyright: creative works, Copyright Office with details, proof and a copy. Patent: inventions, Patent Office with drawings and descriptions; only inventor may make or sell for a set period.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-LB01",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 83,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between DBMS and SQL.",
+   "ans": "DBMS: software to create, manage and interact with databases (MySQL, SQLite, MS Access). SQL: Structured Query Language used inside a DBMS to add, update, delete or retrieve data, e.g. SELECT * FROM Sports; INSERT INTO Sports (Name, Favorite Sport) VALUES ('Ali', 'Football');",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-LB02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 83,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a query in SQL to get all data of a student whose roll_number is 15 from student table.",
+   "ans": "SELECT * FROM student WHERE roll_number = 15;",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C5-LB03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain data quality and bias. How can bias be avoided?",
+   "ans": "Quality: complete, correct, relevant; choose trusted, recent, related sources. Bias: data shows only part of the truth (surveying only boys). Avoid: diverse group, neutral questions, review strange patterns.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-LB01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 88,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain practical applications of AI/ML: smart assistants, recommendations and business uses.",
+   "ans": "Smart assistants (Google Assistant sets an alarm from Urdu speech). Recommendations (YouTube, Daraz, Instagram). Business: customer analysis (Cheetay) and chatbots in banks and telecoms.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-LB02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 90,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain bias, privacy and responsibility in the use of AI.",
+   "ans": "Bias: unfair patterns from training data; use diverse data. Privacy: personal data like location; ask permission, encrypt, collect only needed. Responsibility: humans who build or use AI are responsible for wrong decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C6-LB03",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 93,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a confusion matrix? Explain TP, TN, FP, FN and accuracy with an example.",
+   "ans": "Table of correct and incorrect predictions. TP predicted pass and passed; TN predicted fail and failed; FP predicted pass but failed; FN predicted fail but passed. Accuracy = (TP + TN)/total: 7, 5, 2, 1 gives 12/15 = 80%.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-LB01",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the ethical issues in AI. Why are fairness, privacy and transparency important?",
+   "ans": "Ethics: AI fair, honest and safe. Bias from one-sided data. Fairness: equal treatment in admissions, jobs. Transparency: know why a decision was made. Privacy and data security against misuse; careful surveillance. Social equity: AI for everyone.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-LB02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 103,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are autonomous vehicles? Write their benefits and challenges.",
+   "ans": "Self-driving vehicles using AI, sensors, cameras, GPS and radars. Benefits: fewer accidents from distraction or tiredness, help elderly and disabled. Challenges: much testing, job loss for drivers, laws, responsibility for accidents.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C7-LB03",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 104,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the benefits and limitations of AI applications.",
+   "ans": "Benefits: faster work, smart learning apps, sales prediction, fewer human errors in agriculture, banking, transport. Limitations: wrong results from biased data, misunderstanding, big risk in law/health, job loss, unfair decisions if badly designed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-LB01",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 127,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "(i) Discuss how CRM tools and loyalty programmes help in retaining customers. (ii) Explain marketing automation and its benefits for small businesses.",
+   "ans": "(i) CRM stores customer data (Zoho: sizes, purchase history) to send personal offers; loyalty programmes (free drink after 10 purchases) bring customers back. (b) Software like Mailchimp, HubSpot does tasks automatically; saves time, reduces costs, timely updates, wider reach, tracks results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-LB02",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 122,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain data-driven marketing: measurable goals and KPIs, analytics tools and ROI.",
+   "ans": "Decisions on facts not guesses. Goals and KPIs: increase T-shirt sales 20% in 3 months, track weekly sales and visits. Analytics: Google Analytics shows birthday-cake ads work best. ROI: Rs. 10,000 ads give Rs. 25,000 sales.",
+   "status": "draft"
+  },
+  {
+   "id": "CS10-C8-LB03",
+   "ch": 8,
+   "sec": "8.4.3",
+   "page": 121,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a trade secret? How can it be protected in the digital age?",
+   "ans": "Private information giving an advantage (recipe, formula, customer list). Protect with secure storage, passwords, encryption, limited access and NDAs for employees and partners.",
+   "status": "draft"
+  }
+ ]
+}

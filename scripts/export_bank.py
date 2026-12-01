@@ -64,6 +64,10 @@ SUBJECTS = {
                          drafts=["scripts/drafts/pakstudies10_ch1_3.py", "scripts/drafts/pakstudies10_ch5_8.py"],
                          long_marks={"a": 10, "b": 10}, long_kind={"a": "descriptive", "b": "descriptive"},
                          oldpapers="scripts/drafts/oldpapers_ps10.py", short_rule={}),
+    # new book in 2026-27: no board papers yet
+    "computer10": dict(subject="computer", cls=10, prefix="CS10", textbook="PECTAA 2026-27 (Computer Science & Entrepreneurship), English medium",
+                       drafts=["scripts/drafts/computer10_ch1_4.py", "scripts/drafts/computer10_ch5_8.py"],
+                       long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
 }
 
 def load(path):
@@ -103,6 +107,8 @@ def export(name, cfg):
     json.dump(bank, open(f"src/data/banks/punjab-{cls}-{subject}.json", "w"), ensure_ascii=False, indent=1)
     print(name, "bank:", {k: len(v) for k, v in bank.items() if isinstance(v, list)}, "answers:", dict(collections.Counter(q["a"] for q in bank["mcq"])))
 
+    if not cfg.get("oldpapers"):
+        return  # new book with no board papers yet
     op = load(cfg["oldpapers"])["PAPERS"]
     seen = collections.defaultdict(set)
     for p in op:

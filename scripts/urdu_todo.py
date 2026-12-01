@@ -18,7 +18,10 @@ def split(name):
 def strings(name):
     subject, cls = split(name)
     b = json.load(open(f"src/data/banks/punjab-{cls}-{subject}.json"))
-    o = json.load(open(f"src/data/oldpapers-punjab-{cls}-{subject}.json"))
+    try:
+        o = json.load(open(f"src/data/oldpapers-punjab-{cls}-{subject}.json"))
+    except FileNotFoundError:  # new book with no board papers yet
+        o = {"papers": []}
     out, seen = [], set()
     def add(t):
         if t and t not in seen and needs(t):
