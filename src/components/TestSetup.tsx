@@ -19,6 +19,8 @@ interface Props {
   longMarks: number;
   longAttempt: number;
   onMake: () => void;
+  /** Language paper (English): every test is a full paper of this many marks from the chosen units; no question-type choices. */
+  lang?: number;
 }
 
 const PARTS: { key: keyof TestSize; label: string }[] = [
@@ -28,7 +30,7 @@ const PARTS: { key: keyof TestSize; label: string }[] = [
 ];
 
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake }: Props) {
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake, lang }: Props) {
   const shortMarks = (n: number) =>
     shortGroups && n === shortGroups.reduce((k, g) => k + g.given, 0)
       ? shortGroups.reduce((k, g) => k + g.attempt * 2, 0)
@@ -41,7 +43,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
   const range = (l: number[]) => (l.length ? `Ch ${l[0]}–${l[l.length - 1]}` : "");
   const toggle = (no: number) => onSelected(selected.includes(no) ? selected.filter((x) => x !== no) : [...selected, no].sort((a, b) => a - b));
   const halfPicked = selected.join() === first.join() ? 0 : selected.join() === second.join() ? 1 : -1;
-  const anyPart = size.mcq + size.short + size.long > 0;
+  const anyPart = lang ? true : size.mcq + size.short + size.long > 0;
   const inTest = scope === "full" ? nos : selected;
   const ready = (scope === "full" || selected.length > 0) && anyPart;
   const togglePart = (k: keyof TestSize) => onSize({ ...size, [k]: size[k] > 0 ? 0 : defaults[k] });
@@ -71,14 +73,14 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
 
       {scope === "chapter" && (
         <section className="testpick">
-          <h3>Which chapters?</h3>
+          <h3>Which {lang ? "units" : "chapters"}?</h3>
           <ul className="chapters">
             {live.map((c) => (
               <li key={c.no} className={`chap${selected.includes(c.no) ? " has" : ""}`}>
                 <div className="chaprow">
                   <label className="check big">
                     <input type="checkbox" checked={selected.includes(c.no)} onChange={() => toggle(c.no)} />
-                    <span><b>Chapter {c.no}.</b> {c.name}</span>
+                    <span><b>{lang ? "Unit" : "Chapter"} {c.no}.</b> {c.name}</span>
                   </label>
                 </div>
               </li>
@@ -100,7 +102,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
 
       {scope === "full" && <p className="hint testpick">All chapters in the 2027 syllabus: {live.map((c) => c.no).join(", ")}.{chapters.some((c) => c.excluded) && ` Skipped by ALP 2026-27: chapter ${chapters.filter((c) => c.excluded).map((c) => c.no).join(", ")}.`}</p>}
 
-      <section className="testpick">
+      {lang ? <p className="hint testpick">Every test is a full {lang}-mark paper in the 2027 pattern. Questions on the textbook come from the chosen units; grammar, letters, stories, comprehension, translation and voice come from the grammar book.</p> : <section className="testpick">
         <h3>What should the test have?</h3>
         <div className="chips" role="group" aria-label="Question types">
           {PARTS.map((p) => (
@@ -110,9 +112,9 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
           ))}
         </div>
         <p className="hint">{anyPart ? `Tap to skip a type. About ${marks(scope, size)} marks.` : "Choose at least one type of question."}</p>
-      </section>
+      </section>}
 
-      {inTest.length > 1 && anyPart && (
+      {!lang && inTest.length > 1 && anyPart && (
         <section className="testpick">
           <h3>Which chapters for each type? <small>(optional)</small></h3>
           {PARTS.filter((p) => size[p.key] > 0).map((p) => {

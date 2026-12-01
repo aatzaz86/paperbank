@@ -30,6 +30,8 @@ import urM10 from "@/data/urdu/punjab-10-mathematics.json";
 import topicsB10 from "@/data/topics-punjab-10-biology.json";
 import oldB10 from "@/data/oldpapers-punjab-10-biology.json";
 import urB10 from "@/data/urdu/punjab-10-biology.json";
+import topicsE9 from "@/data/topics-punjab-9-english.json";
+import oldE9 from "@/data/oldpapers-punjab-9-english.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -89,6 +91,12 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsB10 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldB10 as unknown as { papers: OldPaper[] }).papers,
     urdu: urB10 as Record<string, string>,
+  },
+  // English papers print in English only, so they need no Urdu
+  "punjab-9-english": {
+    topics: (topicsE9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: (oldE9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: {},
   },
 };
 

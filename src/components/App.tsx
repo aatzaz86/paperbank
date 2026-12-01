@@ -7,6 +7,7 @@ import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, Paper, QItem } from "@/lib/types";
+import { generateLangPaper, isTaskPattern, swapLang } from "@/lib/lang";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
@@ -73,6 +74,8 @@ export function App() {
 
   const basePaper = useMemo<Paper | null>(() => {
     if (!catalog || !book || !pattern) return null;
+    if (isTaskPattern(pattern) && (view === "board" || view === "test"))
+      return generateLangPaper(pattern, catalog, seed, view === "test" && testScope !== "full" ? { units: testChs } : {});
     if (view === "board")
       return generateBoardPaper(pattern, boardBank!, seed, boardSrc === "bank" || !merged ? undefined : { prefer: merged.boardScore, weight: boardSrc === "mix" ? 0.5 : 1 });
     if (view === "custom")
@@ -191,10 +194,10 @@ export function App() {
               <span className="cname">Make a test</span>
               <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
             </button>
-            <button type="button" className="card" onClick={() => go("topics")}>
+            {!isTaskPattern(pattern) && <button type="button" className="card" onClick={() => go("topics")}>
               <span className="cname">Make your own paper</span>
               <span className="cmeta">Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones.</span>
-            </button>
+            </button>}
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>
               <span className="cname">Board paper 2027</span>
               <span className="cmeta">A full {pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.</span>
@@ -234,6 +237,7 @@ export function App() {
         <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs} typeChs={typeChs} onTypeChs={setTypeChs}
           size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} shortGroups={testOpts.shortGroups} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
           onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTypeChs({}); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
+          lang={isTaskPattern(pattern) ? pattern.total : undefined}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
     );
@@ -298,9 +302,9 @@ export function App() {
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("tests")} backLabel="Change test"
           onNew={() => setSeed(newSeed())}
-          onSwap={(k) => { const r = swapCustom(paper, catalog, topicsOfChapters(catalog, testChs), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topicsOfChapters(catalog, testChs), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           tagFor={pickTag}
-          extra={
+          extra={paper.layout === "lang" ? undefined :
             <fieldset>
               <legend>Test size and rules</legend>
               {num(testSize.mcq, (n) => setTestSize({ ...testSize, mcq: n }), 40, "tm", "MCQs (0 = skip)", 0)}
@@ -318,7 +322,7 @@ export function App() {
             {paper.totalMarks < pattern.total && (testScope === "chapter"
               ? <p className="hint">A chapter test is a short class test ({paper.totalMarks} marks). For a full {pattern.total}-mark paper choose “Half book test” or “Full book test”.</p>
               : <p className="warn">This test is {paper.totalMarks} marks, not the full {pattern.total}: the chosen chapters{Object.values(typeChs).some((l) => l?.length) ? " (for each type of question)" : ""} do not have enough questions. Choose more chapters to fill it.</p>)}
-            <p className="draft">Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print).</p>
+            <p className="draft">{paper.layout === "lang" ? "Textbook tasks come from the chosen units; grammar, letters, stories, comprehension, translation and voice come from the grammar book. Questions are drafts awaiting teacher review." : "Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print)."}</p>
           </>}
         />
       </>
@@ -334,7 +338,7 @@ export function App() {
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("home")} backLabel={book.label}
           onNew={() => setSeed(newSeed())}
-          onSwap={(k) => { const r = swapSlot(paper, boardBank!, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapSlot(paper, boardBank!, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           tagFor={pickTag}
           extra={
             catalog.oldPapers.length === 0 ? undefined : <fieldset>

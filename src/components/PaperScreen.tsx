@@ -1,6 +1,6 @@
 "use client";
 // Shared paper screen: settings on the left (school, set, answer key, extras), the live paper on the right.
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { Paper, QItem } from "@/lib/types";
 import type { Catalog } from "@/lib/catalog";
 import { loadSchool, saveSchool, SET_NAMES, type SchoolDetails } from "@/lib/school";
@@ -42,11 +42,13 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [printView, setPrintView] = useState(false); // hide teacher-only labels and buttons, exactly as it prints
   const [toast, setToast] = useState("");
   const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
-  const [setup, setSetup] = useState<PageSetup>(loadSetup);
+  const [stored, setSetup] = useState<PageSetup>(loadSetup);
+  // language papers (English) print in English only
+  const setup = useMemo<PageSetup>(() => (paper.layout === "lang" && stored.lang !== "en" ? { ...stored, lang: "en" } : stored), [stored, paper.layout]);
   const [fit, setFit] = useState<Fit>(NO_FIT);
 
   useEffect(() => saveSchool(school), [school]);
-  useEffect(() => saveSetup(setup), [setup]);
+  useEffect(() => saveSetup(stored), [stored]);
   // one page for the objective part and one for the subjective part: measure after every change
   useEffect(() => {
     let live = true;
@@ -102,7 +104,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         <h2>{title}</h2>
         <p className="sub">{subtitle}</p>
         {extra}
-        <fieldset>
+        {paper.layout !== "lang" && <fieldset>
           <legend>Paper language</legend>
           <div className="seg three" role="group" aria-label="Paper language">
             {(Object.keys(LANG_LABEL) as PaperLang[]).map((l) => (
@@ -113,7 +115,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
             {setup.lang === "en" ? "Questions in English." : setup.lang === "ur" ? "Whole paper in Urdu (Urdu medium)." : "Each question in English with Urdu under it, like the board paper."}
             {setup.lang !== "en" && <> Urdu ready for <b>{urReady} of {texts.length}</b> questions{urReady < texts.length ? "; the rest print in English for now." : "."}</>}
           </p>
-        </fieldset>
+        </fieldset>}
         <fieldset>
           <legend>Paper heading</legend>
           <label htmlFor="school">School name (English)</label>

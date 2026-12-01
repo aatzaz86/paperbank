@@ -13,13 +13,20 @@ interface BaseQuestion {
   status: ReviewStatus;
 }
 
-export interface McqQuestion extends BaseQuestion {
+/** Language papers (English): which task a question belongs to, e.g. "verb", "spelling", "para", "letter". */
+interface TaskFields {
+  kind?: string;
+  title?: string; // poem or play the item comes from
+  qs?: string[]; // questions on a comprehension passage
+}
+
+export interface McqQuestion extends BaseQuestion, TaskFields {
   o: string[]; // four options
   a: number; // index of the correct option
   why: string;
 }
 
-export interface ShortQuestion extends BaseQuestion {
+export interface ShortQuestion extends BaseQuestion, TaskFields {
   ans: string;
 }
 
@@ -88,7 +95,29 @@ export interface EnglishTaskSection {
   marks: number;
 }
 
-export type PatternSection = McqOrShortSection | LongSection | EnglishTaskSection;
+/** How a language-paper task prints. */
+export type TaskStyle = "mcq" | "list" | "grid" | "paras" | "or" | "passage" | "rtl";
+
+/** One task of a language paper (English): questions of one kind picked from given units (0 = grammar book). */
+export interface TaskSection {
+  id: string; // "Q1a", "Q2b" ...
+  label: string; // printed number, e.g. "1. (a)" or "2. (b)"
+  part: "objective" | "subjective";
+  type: "task";
+  base: "mcq" | "short";
+  style: TaskStyle;
+  title: string;
+  marks_each: number;
+  given: number;
+  attempt: number;
+  /** Where the questions come from: n questions of this kind from these units (0 = grammar book). */
+  pick: { kind: string; units: number[]; n: number }[];
+  /** Printed in place of the task for English-medium candidates (Q8: ten sentences on a topic). */
+  alt?: { kind: string; units: number[]; title: string };
+  head?: string; // heading printed before this task, e.g. "Section II"
+}
+
+export type PatternSection = McqOrShortSection | LongSection | EnglishTaskSection | TaskSection;
 
 export interface BoardPattern {
   subject: string;
@@ -112,7 +141,8 @@ export interface Slot {
   type: QuestionType;
   ch: number; // chapter this slot must come from
   part?: "a" | "b";
-  kind?: "descriptive" | "numerical";
+  kind?: string; // long: "descriptive" | "numerical"; language task: the task kind
+  units?: number[]; // language task: the units this slot may come from
   marks: number;
   pick: string | null; // question id, or null when the bank has none left
 }
@@ -127,6 +157,12 @@ export interface PaperSection {
   attempt: number;
   marksEach: number;
   slots: Slot[]; // for long sections: the (a) and (b) parts of one question
+  // language papers only
+  label?: string; // printed number, e.g. "1. (a)"
+  style?: TaskStyle;
+  num0?: number; // MCQ numbering starts after this many (Q1 (a)-(d) count 1-19)
+  alt?: { title: string; slot: Slot }; // English-medium alternative task
+  head?: string; // heading printed before this task, e.g. "Section II"
 }
 
 export interface Paper {
@@ -141,6 +177,8 @@ export interface Paper {
   warnings: string[];
   /** Long questions print as one question with parts (i), (ii)... (see BoardPattern.long_as_one). */
   longAsOne?: boolean;
+  /** Language paper (English): sections are tasks, printed in English only. */
+  layout?: "lang";
 }
 
 export interface ChapterTestOptions {
@@ -173,6 +211,8 @@ export interface QItem {
   part?: "a" | "b";
   marks?: number;
   kind?: string;
+  title?: string;
+  qs?: string[];
   diff?: string;
   page?: number;
   // board-paper fields

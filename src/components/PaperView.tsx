@@ -213,6 +213,125 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     </section>
   );
 
+  // ---- language papers (English): tasks
+  const isLang = paper.layout === "lang";
+  /** **word** in a question prints bold and underlined (the word to explain). */
+  const marked = (t: string) => t.split(/(\*\*[^*]+\*\*)/).map((p, i) => (p.startsWith("**") ? <b key={i}><u>{p.slice(2, -2)}</u></b> : <span key={i}>{p}</span>));
+  const taskMarks = (s: PaperSection) => (s.style === "or" || s.style === "passage" || s.attempt === 1 && s.slots.length <= 1 ? `(${s.attempt * s.marksEach})` : `(${s.marksEach} × ${s.attempt} = ${s.attempt * s.marksEach})`);
+  const taskHead = (s: PaperSection) => (
+    <>
+      {s.head && <div className="p-q center"><span>{s.head}</span></div>}
+      <div className="p-q"><span>{s.label} {s.title}</span><span className="mk">{taskMarks(s)}</span></div>
+    </>
+  );
+  const langMcq = (s: PaperSection) => (
+    <section key={s.id}>
+      <div className="p-q"><span>{s.label} {s.title}</span><span className="mk">({s.attempt * s.marksEach})</span></div>
+      <ol>
+        {slotOrder(s, set, paper.seed).map((sl, n) => {
+          const q = get(sl.pick);
+          return (
+            <li key={sl.key}>
+              <span className="qn">{(s.num0 ?? 0) + n + 1}.</span>
+              <div className="row">
+                <div className="txt">
+                  {q ? (
+                    <>
+                      {q.q && <>{marked(q.q)} {tag(q)}</>}
+                      <div className="opts">
+                        {optionOrder(q.id, set, paper.seed).map((o, k) => <span key={k}>({LETTERS[k]}) {q.o?.[o]}</span>)}
+                      </div>
+                    </>
+                  ) : <Missing slot={sl} />}
+                </div>
+                <SwapButton slot={sl} onSwap={onSwap} />
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+  const itemText = (q: QItem) =>
+    q.kind === "stanza" ? (
+      <>
+        <b>Paraphrase the following lines into simple English with reference to the context:</b>
+        <div className="stanza">{q.q}</div>
+      </>
+    ) : q.kind === "urdu" ? <Ur s={q.q} /> : <>{marked(q.q)}</>;
+  const langTask = (s: PaperSection) => {
+    const order = slotOrder(s, set, paper.seed);
+    const altQ = s.alt ? get(s.alt.slot.pick) : undefined;
+    let body;
+    if (s.style === "or" || s.style === "passage") {
+      body = order.map((sl, n) => {
+        const q = get(sl.pick);
+        return (
+          <div key={sl.key}>
+            {n > 0 && <p className="or">(OR)</p>}
+            <div className="row">
+              <div className="txt">
+                {q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}
+                {q?.qs && (
+                  <>
+                    <p><b>Questions:</b></p>
+                    <ol className="roman">{q.qs.map((x, k) => <li key={k}><span className="qn">({roman(k + 1)})</span><div className="txt">{x}</div></li>)}</ol>
+                  </>
+                )}
+              </div>
+              <SwapButton slot={sl} onSwap={onSwap} />
+            </div>
+          </div>
+        );
+      });
+    } else if (s.style === "paras") {
+      body = order.map((sl, n) => {
+        const q = get(sl.pick);
+        return (
+          <div className="lpart" key={sl.key}>
+            <span>({"abcdefgh"[n]})</span>
+            <span>{q ? <>{q.q} {tag(q)}</> : <Missing slot={sl} />}</span>
+            <span />
+            <SwapButton slot={sl} onSwap={onSwap} />
+          </div>
+        );
+      });
+    } else {
+      const cls = s.style === "grid" ? "roman grid4" : s.style === "rtl" ? "roman cols2 rtl" : "roman cols2";
+      body = (
+        <ol className={cls} dir={s.style === "rtl" ? "rtl" : undefined}>
+          {order.map((sl, n) => {
+            const q = get(sl.pick);
+            return (
+              <li key={sl.key} className={s.style === "list" && wide(q) ? "wide" : undefined}>
+                <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
+                <div className="row">
+                  <div className="txt">{q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}</div>
+                  <SwapButton slot={sl} onSwap={onSwap} />
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      );
+    }
+    return (
+      <section key={s.id}>
+        {taskHead(s)}
+        {body}
+        {s.alt && (
+          <div className="alt">
+            <p className="center"><u><b>Alternate question for Foreign / English-medium candidates</b></u></p>
+            <div className="row">
+              <div className="txt"><b>{s.label} {s.alt.title}</b> {altQ ? <>“{altQ.q}” {tag(altQ)}</> : <Missing slot={s.alt.slot} />}</div>
+              <SwapButton slot={s.alt.slot} onSwap={onSwap} />
+            </div>
+          </div>
+        )}
+      </section>
+    );
+  };
+
   // ---- answer key (follows the printed order for this set)
   const key = (
     <div className="ans break">
@@ -220,18 +339,18 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
       <p className="p-test">{[school.testName.trim(), subjectLabel, `Class ${paper.cls}th`].filter(Boolean).join(" · ")}</p>
       {objective.map((s) => (
         <div key={s.id}>
-          <div className="p-q"><span>{s.id.replace("Q", "")}. MCQs</span></div>
+          <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : `${s.id.replace("Q", "")}. MCQs`}</span></div>
           <div className="ans-mcq">
             {slotOrder(s, set, paper.seed).map((sl, n) => {
               const q = get(sl.pick);
-              return <span key={sl.key}>{n + 1}. {q && q.a !== undefined ? letter(optionOrder(q.id, set, paper.seed).indexOf(q.a)) : "–"}</span>;
+              return <span key={sl.key}>{(s.num0 ?? 0) + n + 1}. {q && q.a !== undefined ? letter(optionOrder(q.id, set, paper.seed).indexOf(q.a)) : "–"}</span>;
             })}
           </div>
         </div>
       ))}
       {shorts.map((s) => (
         <div key={s.id}>
-          <div className="p-q"><span>{s.id.replace("Q", "")}. Short questions</span></div>
+          <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : `${s.id.replace("Q", "")}. Short questions`}</span></div>
           <ol className="roman">
             {slotOrder(s, set, paper.seed).map((sl, n) => {
               const q = get(sl.pick);
@@ -268,8 +387,8 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             {dual("Part I: Objective", UR.objective)}
             <span>{isUr ? `${UR.time}: ${urMinutes(paper.time.objective_min)} · ${UR.marks}: ${objMarks}` : `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`}</span>
           </div>
-          <p className="p-note">{dual("Encircle the correct option. Cutting or overwriting will not be accepted.", UR.note)}</p>
-          {objective.map(mcqSection)}
+          <p className="p-note">{isLang ? "Encircle the correct option. Cutting or overwriting will not be accepted." : dual("Encircle the correct option. Cutting or overwriting will not be accepted.", UR.note)}</p>
+          {objective.map(isLang ? langMcq : mcqSection)}
         </div>
       )}
       {(shorts.length > 0 || longs.length > 0) && (
@@ -279,8 +398,12 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             {dual("Part II: Subjective", UR.subjective)}
             <span>{isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`}</span>
           </div>
-          {shorts.length > 0 && <div className="p-q"><span>{dual("Section I", UR.sectionI)}</span></div>}
-          {shorts.map(shortSection)}
+          {isLang ? shorts.map(langTask) : (
+            <>
+              {shorts.length > 0 && <div className="p-q"><span>{dual("Section I", UR.sectionI)}</span></div>}
+              {shorts.map(shortSection)}
+            </>
+          )}
           {longs.length > 0 && (
             <>
               {paper.longAsOne ? (

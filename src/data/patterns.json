@@ -2286,206 +2286,438 @@
    "chapters": [
     {
      "no": 1,
-     "name": "Unit 1",
+     "name": "The Saviour of Mankind",
      "excluded": false
     },
     {
      "no": 2,
-     "name": "Unit 2",
+     "name": "Patriotism",
      "excluded": false
     },
     {
      "no": 3,
-     "name": "Unit 3",
+     "name": "Daffodils (poem)",
      "excluded": false
     },
     {
      "no": 4,
-     "name": "Unit 4",
+     "name": "Hazrat Asma (R.A.)",
      "excluded": false
     },
     {
      "no": 5,
-     "name": "Unit 5",
+     "name": "Women Empowerment through Entrepreneurship",
      "excluded": true
     },
     {
      "no": 6,
-     "name": "Unit 6",
+     "name": "The Value of Time",
      "excluded": false
     },
     {
      "no": 7,
-     "name": "Unit 7",
+     "name": "If (poem)",
      "excluded": false
     },
     {
      "no": 8,
-     "name": "Unit 8",
+     "name": "The Impact of Globalisation on Culture and Economy",
      "excluded": true
     },
     {
      "no": 9,
-     "name": "Unit 9",
+     "name": "Quality Education: A Key to Success",
      "excluded": false
     },
     {
      "no": 10,
-     "name": "Unit 10",
+     "name": "The Silent Predator and the Majestic Prey",
      "excluded": true
     },
     {
      "no": 11,
-     "name": "Unit 11",
+     "name": "The Dear Departed (one-act play)",
      "excluded": false
     }
    ],
    "sections": [
     {
      "id": "Q1a",
+     "label": "1. (a)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Correct form of verb",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct form of verb.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "verb",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
     },
     {
      "id": "Q1b",
+     "label": "(b)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Correct spelling",
-     "source": "Units 1,2,3,4,6+Review-I: 2; Units 7,9,11+Review-II: 2",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the word with correct spelling.",
+     "marks_each": 1,
      "given": 4,
      "attempt": 4,
-     "marks": 4,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "spelling",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        6
+       ],
+       "n": 2
+      },
+      {
+       "kind": "spelling",
+       "units": [
+        7,
+        9,
+        11
+       ],
+       "n": 2
+      }
+     ]
     },
     {
      "id": "Q1c",
+     "label": "(c)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Meaning of underlined word",
-     "source": "Units 1,2,3,4,6+Review-I: 2; Units 7,9,11+Review-II: 3",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct meaning of the underlined word.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        6
+       ],
+       "n": 2
+      },
+      {
+       "kind": "meaning",
+       "units": [
+        7,
+        9,
+        11
+       ],
+       "n": 3
+      }
+     ]
     },
     {
      "id": "Q1d",
+     "label": "(d)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Correct option by grammar",
-     "source": "Textbook (excl. Units 5,8,10) + Grammar 9-10",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option according to grammar.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "grammar",
+       "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        11
+       ],
+       "n": 5
+      }
+     ]
     },
     {
-     "id": "Q2A",
+     "id": "Q2a",
+     "label": "2. (a)",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Short answers",
-     "source": "Units 1,2,3,4,6+Review-I: 3; Units 7,9+Review-II (excl. play): 2",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Answer any THREE of the following questions:",
+     "marks_each": 2,
      "given": 5,
      "attempt": 3,
-     "marks": 6,
-     "notes": "2 marks each"
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        6
+       ],
+       "n": 3
+      },
+      {
+       "kind": "qa",
+       "units": [
+        7,
+        9
+       ],
+       "n": 2
+      }
+     ],
+     "head": "Section I"
     },
     {
-     "id": "Q2B",
+     "id": "Q2b",
+     "label": "(b)",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Short answer from the play",
-     "source": "Unit 11 'The Dear Departed' + Review-II play portion",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Answer any ONE of the following questions:",
+     "marks_each": 4,
      "given": 2,
      "attempt": 1,
-     "marks": 4,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "play",
+       "units": [
+        11
+       ],
+       "n": 2
+      }
+     ]
     },
     {
      "id": "Q3",
+     "label": "3.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Translate paragraph into Urdu / rewrite in simple English",
-     "source": "Units 1,2,4,6: 2 paragraphs; Unit 9: 1",
+     "type": "task",
+     "base": "short",
+     "style": "paras",
+     "title": "Translate any TWO of the following paragraphs into Urdu. (OR) Rewrite any TWO paragraphs into simple English.",
+     "marks_each": 4,
      "given": 3,
      "attempt": 2,
-     "marks": 8,
-     "notes": "4 marks each"
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        1,
+        2,
+        4,
+        6
+       ],
+       "n": 2
+      },
+      {
+       "kind": "para",
+       "units": [
+        9
+       ],
+       "n": 1
+      }
+     ],
+     "head": "Section II"
     },
     {
      "id": "Q4",
+     "label": "4.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Poem summary OR stanza explanation with reference to context",
-     "source": "Poems in textbook (summary from one, stanza from the other)",
-     "given": 1,
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
      "attempt": 1,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "poem",
+       "units": [
+        3,
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "stanza",
+       "units": [
+        3,
+        7
+       ],
+       "n": 1
+      }
+     ]
     },
     {
      "id": "Q5",
+     "label": "5.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Use words/phrases/idioms in sentences",
-     "source": "Units 1,2,3,4,6+Review-I: 3; Units 7,9,11+Review-II: 5",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Use any FIVE of the following words / phrases / idioms in your sentences:",
+     "marks_each": 1,
      "given": 8,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "word",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        6
+       ],
+       "n": 3
+      },
+      {
+       "kind": "word",
+       "units": [
+        7,
+        9,
+        11
+       ],
+       "n": 5
+      }
+     ]
     },
     {
      "id": "Q6",
+     "label": "6.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Letter or story or dialogue",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 8,
      "given": 3,
      "attempt": 1,
-     "marks": 8,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "letter",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "story",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "dialogue",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
     },
     {
      "id": "Q7",
+     "label": "7.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Comprehension passage, 5 questions x 2",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer the questions given at the end.",
+     "marks_each": 10,
      "given": 1,
      "attempt": 1,
-     "marks": 10,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "passage",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
     },
     {
      "id": "Q8",
+     "label": "8.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Translate 5 sentences into English OR (English-medium exam only) paragraph of 10 sentences",
-     "source": "Grammar 9-10",
-     "given": 5,
+     "type": "task",
+     "base": "short",
+     "style": "rtl",
+     "title": "Translate any FIVE of the following sentences into English.",
+     "marks_each": 1,
+     "given": 8,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "urdu",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ],
+     "alt": {
+      "kind": "essay10",
+      "units": [
+       0
+      ],
+      "title": "Write TEN sentences about"
+     }
     },
     {
      "id": "Q9",
+     "label": "9.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Change the voice",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Change the voice of the following.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "voice",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
     }
    ],
-   "topic_exclusions": "Units 5, 8, 10 excluded (ALP 2026-27)."
+   "topic_exclusions": "Units 5, 8, 10 excluded (ALP 2026-27).",
+   "notes": "Official ALP model paper 2027 (PECTAA). Unit 0 = English Grammar & Composition 9-10. Review-I belongs with units 1-6, Review-II with units 7-11."
   },
   {
    "subject": "english",

@@ -37,6 +37,12 @@ export const PAPER_CSS = `
 .paper li>.row,.paper li>bdi{flex:1;min-width:0}
 .paper ol.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}
 .paper ol.cols2>li.wide{grid-column:1/-1}
+.paper ol.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:14px}
+.paper ol.rtl .txt{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}
+.paper .stanza{white-space:pre-line;text-align:center;margin:4px 0}
+.paper .or,.paper .center{text-align:center;font-weight:700;margin:4px 0}
+.paper .p-q.center{justify-content:center}
+.paper .alt{margin-top:8px}
 .paper .opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 12px;margin-top:2px}
 .paper .row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .paper .row>.txt{flex:1}
@@ -62,7 +68,7 @@ export const PAPER_CSS = `
 .paper.lang-ur .p-note{font-style:normal}
 .paper.lang-ur li>.qn{font-family:Tinos,"Times New Roman",serif}
 .paper.lang-both .opts>span .ur{display:block;text-align:left}
-@media (max-width:640px){.paper .p-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.paper .p-fill{grid-template-columns:1fr 1fr}.paper .opts{grid-template-columns:repeat(2,minmax(0,1fr))}.paper ol.cols2{grid-template-columns:1fr}.paper .lpart{grid-template-columns:2.4em 1fr auto}}
+@media (max-width:640px){.paper .p-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.paper .p-fill{grid-template-columns:1fr 1fr}.paper .opts{grid-template-columns:repeat(2,minmax(0,1fr))}.paper ol.cols2{grid-template-columns:1fr}.paper ol.grid4{grid-template-columns:1fr 1fr}.paper .lpart{grid-template-columns:2.4em 1fr auto}}
 @media print{${PRINT_RULES(".paper.paper")}.paper .long{break-inside:avoid;page-break-inside:avoid}.no-print{display:none!important}}
 ${PRINT_RULES(".paper.pdfmode")}
 .paper.pdfmode .no-print{display:none!important}

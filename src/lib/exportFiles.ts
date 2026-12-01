@@ -236,6 +236,70 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   const body: (InstanceType<typeof Paragraph> | InstanceType<typeof Table>)[] = [...header()];
   const marksOf = (s: PaperSection) => `(${s.attempt} × ${s.marksEach} = ${s.attempt * s.marksEach})`;
 
+  // language paper (English): tasks, printed in English (Urdu sentences right to left)
+  if (paper.layout === "lang") {
+    const rn = (n: number) => ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"][n] ?? String(n + 1);
+    const plain = (t: string) => t.replace(/\*\*/g, "");
+    const mk = (s: PaperSection) => (s.style === "or" || s.style === "passage" || (s.attempt === 1 && s.slots.length <= 1) ? `(${s.attempt * s.marksEach})` : `(${s.marksEach} × ${s.attempt} = ${s.attempt * s.marksEach})`);
+    body.push(...heading("Part I: Objective", "", `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`));
+    body.push(P([enRun("Encircle the correct option. Cutting or overwriting will not be accepted.", { italics: true, size: hp(0.9) })]));
+    for (const s of objective) {
+      body.push(...heading(`${s.label} ${s.title}`, "", `(${s.attempt * s.marksEach})`));
+      slotOrder(s, set, paper.seed).forEach((sl, n) => {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        if (!q) return;
+        if (q.q) body.push(P([enRun(`${(s.num0 ?? 0) + n + 1}. ${plain(q.q)}`)], { indent: 280 }));
+        const order = optionOrder(q.id, set, paper.seed);
+        const cells = order.map((o, k) => cellP([enRun(`${q.q ? "" : k === 0 ? `${(s.num0 ?? 0) + n + 1}. ` : ""}(${LETTERS[k]}) ${q.o?.[o] ?? ""}`)]));
+        body.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, borders: noBorders, indent: { size: 400, type: WidthType.DXA }, rows: [new TableRow({ children: cells })] }));
+      });
+    }
+    body.push(...header(true));
+    body.push(...heading("Part II: Subjective", "", `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`));
+    for (const s of shorts) {
+      if (s.head) body.push(P([enRun(s.head, { bold: true })], { align: "center", before: 120 }));
+      body.push(...heading(`${s.label} ${s.title}`, "", mk(s)));
+      slotOrder(s, set, paper.seed).forEach((sl, n) => {
+        const q = sl.pick ? index.get(sl.pick) : undefined;
+        if (!q) return;
+        if (s.style === "or" || s.style === "passage") {
+          if (n > 0) body.push(P([enRun("(OR)", { bold: true })], { align: "center" }));
+          if (q.kind === "stanza") {
+            body.push(P([enRun("Paraphrase the following lines into simple English with reference to the context:", { bold: true })]));
+            for (const line of q.q.split("\n")) body.push(P([enRun(line)], { align: "center", after: 0 }));
+          } else body.push(P([enRun(plain(q.q))], { align: s.style === "passage" ? "both" : undefined }));
+          if (q.qs) {
+            body.push(P([enRun("Questions:", { bold: true })]));
+            q.qs.forEach((x, k) => body.push(P([enRun(`(${rn(k)}) ${x}`)], { indent: 280 })));
+          }
+        } else if (s.style === "paras") body.push(P([enRun(`(${"abcdefgh"[n]}) ${q.q}`)], { indent: 280, align: "both" }));
+        else if (s.style === "rtl") body.push(P(urRuns(`(${rn(n)}) ${q.q}`), { rtl: true, align: "right" }));
+        else body.push(P([enRun(`(${rn(n)}) ${plain(q.q)}`)], { indent: 280 }));
+      });
+      if (s.alt) {
+        const q = s.alt.slot.pick ? index.get(s.alt.slot.pick) : undefined;
+        body.push(P([enRun("Alternate question for Foreign / English-medium candidates", { bold: true })], { align: "center", before: 80 }));
+        if (q) body.push(P([enRun(`${s.label} ${s.alt.title} \u201c${q.q}\u201d`, { bold: true })]));
+      }
+    }
+    if (inp.showKey) {
+      body.push(P([enRun(`Answer key · Paper ${sname}`, { bold: true, size: hp(1.3) })], { align: "center", pageBreak: true }));
+      for (const s of objective) {
+        const keys = slotOrder(s, set, paper.seed).map((sl, n) => {
+          const q = sl.pick ? index.get(sl.pick) : undefined;
+          return `${(s.num0 ?? 0) + n + 1}. ${q && q.a !== undefined ? LETTERS[optionOrder(q.id, set, paper.seed).indexOf(q.a)] : "–"}`;
+        });
+        body.push(P([enRun(`${s.label} `, { bold: true }), enRun(keys.join("   "))]));
+      }
+      for (const s of shorts) {
+        body.push(P([enRun(`${s.label} ${s.title}`, { bold: true })], { before: 100 }));
+        slotOrder(s, set, paper.seed).forEach((sl, n) => {
+          const q = sl.pick ? index.get(sl.pick) : undefined;
+          body.push(P([enRun(`(${rn(n)}) ${q?.ans ?? ""}`)], { indent: 280 }));
+        });
+      }
+    }
+  } else {
   if (objective.length) {
     body.push(...heading("Part I: Objective", UR.objective, isUr ? `${UR.time}: ${urMinutes(paper.time.objective_min)} · ${UR.marks}: ${objMarks}` : `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`));
     body.push(...(isUr ? [P(urRuns(UR.note, { size: hp(0.9) }), { rtl: true, align: "right" })] : [P([enRun("Encircle the correct option. Cutting or overwriting will not be accepted.", { italics: true, size: hp(0.9) })])]));
@@ -320,6 +384,8 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
         body.push(P([enRun(`${longStartNo + i}(${sl.part}) ${q?.ans ?? "Answer not in our bank yet (board question)."}`)], { indent: 280 }));
       }
     });
+  }
+
   }
 
   const [pw, ph] = PAGE_MM[setup.size];
