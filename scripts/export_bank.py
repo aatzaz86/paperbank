@@ -75,6 +75,9 @@ SUBJECTS = {
     "mathematics11": dict(subject="mathematics", cls=11, prefix="M11", textbook="PECTAA 1st edition 2025, English medium",
                           drafts=["scripts/drafts/math11_ch1_7.py", "scripts/drafts/math11_ch9_14.py"],
                           long_marks={"a": 5, "b": 5}, long_kind={"a": "numerical", "b": "numerical"}, oldpapers=None, roman_subparts=True, short_rule={}),
+    "biology11": dict(subject="biology", cls=11, prefix="B11", textbook="PECTAA 1st edition 2025, English medium",
+                      drafts=["scripts/drafts/bio11_ch1_6.py", "scripts/drafts/bio11_ch8_12.py"],
+                      long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
 }
 
 def load(path):
