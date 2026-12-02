@@ -1,0 +1,538 @@
+{
+ "book": "Mathematics 11 (PECTAA 1st edition 2025, English medium)",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1239); unit 8 is wholly excluded; some exercise questions in live topics are excluded too.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Complex numbers, operations and Argand diagram",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "Square root of a complex number",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Complex polynomials as a product of linear factors; quadratic equations",
+    "page": 8,
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "label": "1.4",
+    "name": "Cube roots and fourth roots of unity",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "1.4P",
+    "label": "1.4",
+    "name": "Polar form of a complex number and operations in polar form",
+    "page": 14,
+    "removed": true
+   },
+   {
+    "sec": "1.5",
+    "label": "1.5",
+    "name": "Complex numbers in the real world",
+    "page": 19,
+    "removed": true
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Concept and types of function",
+    "page": 22,
+    "removed": false
+   },
+   {
+    "sec": "2.2",
+    "label": "2.2",
+    "name": "Finding intersecting points graphically",
+    "page": 27,
+    "removed": false
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Graph of the square root function",
+    "page": 30,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Real life applications",
+    "page": 31,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "Quadratic function, maximum and minimum values",
+    "page": 34,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "label": "3.2",
+    "name": "Inverse of a quadratic function",
+    "page": 36,
+    "removed": false
+   },
+   {
+    "sec": "3.3",
+    "label": "3.3",
+    "name": "Quadratic and absolute value inequalities",
+    "page": 37,
+    "removed": false
+   },
+   {
+    "sec": "3.4",
+    "label": "3.4",
+    "name": "Equations reducible to quadratic form",
+    "page": 40,
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "label": "3.5",
+    "name": "Real world problems of quadratic equations and inequalities",
+    "page": 41,
+    "removed": true
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "Matrices and their types",
+    "page": 44,
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Operations on matrices",
+    "page": 49,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Determinants, minors and cofactors",
+    "page": 53,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "label": "4.5",
+    "name": "Adjoint and inverse of a square matrix",
+    "page": 57,
+    "removed": false
+   },
+   {
+    "sec": "4.6",
+    "label": "4.6",
+    "name": "Elementary row operations",
+    "page": 61,
+    "removed": true
+   },
+   {
+    "sec": "4.7",
+    "label": "4.7",
+    "name": "Echelon and reduced echelon forms",
+    "page": 62,
+    "removed": true
+   },
+   {
+    "sec": "4.8R",
+    "label": "4.8",
+    "name": "Non-homogeneous systems by reduced echelon form",
+    "page": 64,
+    "removed": true
+   },
+   {
+    "sec": "4.8",
+    "label": "4.8",
+    "name": "Matrix inversion method and Cramer's rule",
+    "page": 67,
+    "removed": false
+   },
+   {
+    "sec": "4.9",
+    "label": "4.9",
+    "name": "Homogeneous linear equations",
+    "page": 71,
+    "removed": true
+   },
+   {
+    "sec": "4.10",
+    "label": "4.10",
+    "name": "Applications of matrices in real world",
+    "page": 74,
+    "removed": true
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Rational fractions and partial fractions",
+    "page": 79,
+    "removed": false
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "Sequences",
+    "page": 88,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Arithmetic progression",
+    "page": 90,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "Arithmetic mean",
+    "page": 94,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Arithmetic series",
+    "page": 96,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Geometric progression",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "label": "6.6",
+    "name": "Geometric mean",
+    "page": 102,
+    "removed": false
+   },
+   {
+    "sec": "6.7",
+    "label": "6.7",
+    "name": "Geometric series",
+    "page": 104,
+    "removed": false
+   },
+   {
+    "sec": "6.8",
+    "label": "6.8",
+    "name": "Arithmetico-geometric progression",
+    "page": 106,
+    "removed": true
+   },
+   {
+    "sec": "6.9",
+    "label": "6.9",
+    "name": "Harmonic progression and harmonic mean",
+    "page": 110,
+    "removed": false
+   },
+   {
+    "sec": "6.10",
+    "label": "6.10",
+    "name": "Miscellaneous series (sums of powers of natural numbers)",
+    "page": 114,
+    "removed": false
+   },
+   {
+    "sec": "6.11",
+    "label": "6.11",
+    "name": "Real life problems involving sequences and series",
+    "page": 117,
+    "removed": true
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "Fundamental principle of counting and factorial",
+    "page": 123,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "label": "7.2",
+    "name": "Permutations",
+    "page": 126,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Permutations of objects not all different",
+    "page": 130,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Combinations and their applications",
+    "page": 133,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Mathematical induction",
+    "page": 141,
+    "removed": true
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
+    "name": "Binomial theorem and its applications",
+    "page": 151,
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "label": "9.1",
+    "name": "Remainder theorem, factor theorem and synthetic division",
+    "page": 169,
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "label": "9.2",
+    "name": "Real life applications of remainder and factor theorems",
+    "page": 174,
+    "removed": false
+   }
+  ],
+  "10": [
+   {
+    "sec": "10.1",
+    "label": "10.1",
+    "name": "Fundamental law of trigonometry and its deductions",
+    "page": 177,
+    "removed": false
+   },
+   {
+    "sec": "10.2",
+    "label": "10.2",
+    "name": "Trigonometric ratios of allied angles",
+    "page": 182,
+    "removed": false
+   },
+   {
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Further applications of basic identities",
+    "page": 186,
+    "removed": false
+   },
+   {
+    "sec": "10.4",
+    "label": "10.4",
+    "name": "Double angle identities",
+    "page": 191,
+    "removed": false
+   },
+   {
+    "sec": "10.5",
+    "label": "10.5",
+    "name": "Half angle identities",
+    "page": 192,
+    "removed": false
+   },
+   {
+    "sec": "10.6",
+    "label": "10.6",
+    "name": "Triple angle identities",
+    "page": 192,
+    "removed": true
+   },
+   {
+    "sec": "10.7",
+    "label": "10.7",
+    "name": "Product to sum and sum to product",
+    "page": 195,
+    "removed": false
+   }
+  ],
+  "11": [
+   {
+    "sec": "11.1",
+    "label": "11.1",
+    "name": "Domains and ranges of trigonometric functions",
+    "page": 200,
+    "removed": false
+   },
+   {
+    "sec": "11.2",
+    "label": "11.2",
+    "name": "Even and odd functions",
+    "page": 202,
+    "removed": false
+   },
+   {
+    "sec": "11.3",
+    "label": "11.3",
+    "name": "Period of trigonometric functions",
+    "page": 203,
+    "removed": false
+   },
+   {
+    "sec": "11.4",
+    "label": "11.4",
+    "name": "Graphs of trigonometric functions",
+    "page": 205,
+    "removed": true
+   },
+   {
+    "sec": "11.5",
+    "label": "11.5",
+    "name": "Maximum and minimum values of trigonometric functions",
+    "page": 211,
+    "removed": false
+   }
+  ],
+  "12": [
+   {
+    "sec": "12.1",
+    "label": "12.1",
+    "name": "Limit of a function and theorems on limits",
+    "page": 218,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "label": "12.2",
+    "name": "Limits of important functions",
+    "page": 222,
+    "removed": false
+   },
+   {
+    "sec": "12.3",
+    "label": "12.3",
+    "name": "Continuity and discontinuity of functions",
+    "page": 231,
+    "removed": false
+   },
+   {
+    "sec": "12.4",
+    "label": "12.4",
+    "name": "Application of transcendental functions to limits and continuity",
+    "page": 234,
+    "removed": true
+   }
+  ],
+  "13": [
+   {
+    "sec": "13.1",
+    "label": "13.1",
+    "name": "Tangent to a curve",
+    "page": 237,
+    "removed": false
+   },
+   {
+    "sec": "13.2",
+    "label": "13.2",
+    "name": "Derivative as the limit of a difference quotient",
+    "page": 238,
+    "removed": false
+   },
+   {
+    "sec": "13.3",
+    "label": "13.3",
+    "name": "Finding derivative by definition",
+    "page": 241,
+    "removed": false
+   },
+   {
+    "sec": "13.4",
+    "label": "13.4",
+    "name": "Derivative of xⁿ",
+    "page": 245,
+    "removed": false
+   },
+   {
+    "sec": "13.5",
+    "label": "13.5",
+    "name": "Derivatives and continuity",
+    "page": 247,
+    "removed": false
+   },
+   {
+    "sec": "13.6",
+    "label": "13.6",
+    "name": "Theorems on differentiation",
+    "page": 248,
+    "removed": false
+   },
+   {
+    "sec": "13.7",
+    "label": "13.7",
+    "name": "Applications of differentiation",
+    "page": 255,
+    "removed": true
+   }
+  ],
+  "14": [
+   {
+    "sec": "14.1",
+    "label": "14.1",
+    "name": "Vectors in space, magnitude and direction cosines",
+    "page": 258,
+    "removed": false
+   },
+   {
+    "sec": "14.2",
+    "label": "14.2",
+    "name": "Dot or scalar product",
+    "page": 266,
+    "removed": false
+   },
+   {
+    "sec": "14.3",
+    "label": "14.3",
+    "name": "Cross or vector product",
+    "page": 274,
+    "removed": false
+   },
+   {
+    "sec": "14.4",
+    "label": "14.4",
+    "name": "Scalar triple product",
+    "page": 283,
+    "removed": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,5993 @@
+{
+ "board": "punjab",
+ "class": 11,
+ "subject": "mathematics",
+ "textbook": "PECTAA 1st edition 2025, English medium",
+ "mcq": [
+  {
+   "id": "M11-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "The multiplicative identity in complex numbers is:",
+   "o": [
+    "(1, 0)",
+    "(0, 1)",
+    "(0, 0)",
+    "(1, 1)"
+   ],
+   "a": 0,
+   "why": "(a, b)(1, 0) = (a, b).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "The additive identity in complex numbers is:",
+   "o": [
+    "(1, 1)",
+    "(1, 0)",
+    "(0, 1)",
+    "(0, 0)"
+   ],
+   "a": 3,
+   "why": "(a, b) + (0, 0) = (a, b).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "i¹⁰¹ is equal to:",
+   "o": [
+    "i",
+    "1",
+    "−1",
+    "−i"
+   ],
+   "a": 0,
+   "why": "101 = 4(25) + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "The value of i⁴ⁿ for n ∈ N is:",
+   "o": [
+    "i",
+    "−i",
+    "1",
+    "−1"
+   ],
+   "a": 2,
+   "why": "(i⁴)ⁿ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "The conjugate of −3 + 4i is:",
+   "o": [
+    "4 − 3i",
+    "−3 − 4i",
+    "3 − 4i",
+    "3 + 4i"
+   ],
+   "a": 1,
+   "why": "Change sign of imaginary part.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "The multiplicative inverse of (3, 4) is:",
+   "o": [
+    "(3/25, −4/25)",
+    "(3/5, 4/5)",
+    "(4, 3)",
+    "(−3, −4)"
+   ],
+   "a": 0,
+   "why": "(a, −b)/(a² + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M07",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "|3 + 4i| is equal to:",
+   "o": [
+    "5",
+    "7",
+    "1",
+    "25"
+   ],
+   "a": 0,
+   "why": "√(9 + 16).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M08",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "easy",
+   "q": "In an Argand diagram, the complex number 2 − 3i lies in the:",
+   "o": [
+    "third quadrant",
+    "second quadrant",
+    "fourth quadrant",
+    "first quadrant"
+   ],
+   "a": 2,
+   "why": "x > 0, y < 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M09",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "easy",
+   "q": "The real numbers lie on the ____ of the Argand diagram:",
+   "o": [
+    "y-axis",
+    "line y = x",
+    "x-axis",
+    "origin only"
+   ],
+   "a": 2,
+   "why": "Real axis.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M10",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "For any complex number z, z·z̄ is equal to:",
+   "o": [
+    "2 Re(z)",
+    "z²",
+    "|z|",
+    "|z|²"
+   ],
+   "a": 3,
+   "why": "(a + bi)(a − bi) = a² + b².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "The square roots of −9 are:",
+   "o": [
+    "3i only",
+    "±9i",
+    "±3",
+    "±3i"
+   ],
+   "a": 3,
+   "why": "√9 · i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "The square roots of 2i are:",
+   "o": [
+    "±(1 − i)",
+    "±√2 i",
+    "±2",
+    "±(1 + i)"
+   ],
+   "a": 3,
+   "why": "(1 + i)² = 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M13",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 8,
+   "diff": "medium",
+   "q": "If 2 + 3i is a root of a polynomial with real coefficients, then another root is:",
+   "o": [
+    "−2 + 3i",
+    "−2 − 3i",
+    "2 − 3i",
+    "3 + 2i"
+   ],
+   "a": 2,
+   "why": "Complex roots occur in conjugate pairs.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M14",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 8,
+   "diff": "medium",
+   "q": "z² + 9 can be factorized as:",
+   "o": [
+    "(z + 3i)(z − 3i)",
+    "(z + 3)(z − 3)",
+    "(z − 3i)²",
+    "(z + 9i)(z − i)"
+   ],
+   "a": 0,
+   "why": "z² − (3i)².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M15",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "medium",
+   "q": "The roots of z² + 2z + 5 = 0 are:",
+   "o": [
+    "−1 ± 2i",
+    "−1 ± 4i",
+    "−2 ± i",
+    "1 ± 2i"
+   ],
+   "a": 0,
+   "why": "(−2 ± √(4 − 20))/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M16",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "easy",
+   "q": "The sum of the three cube roots of unity is:",
+   "o": [
+    "0",
+    "1",
+    "−1",
+    "3"
+   ],
+   "a": 0,
+   "why": "1 + ω + ω² = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M17",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "easy",
+   "q": "The product of the three cube roots of unity is:",
+   "o": [
+    "1",
+    "−1",
+    "ω",
+    "0"
+   ],
+   "a": 0,
+   "why": "ω³ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M18",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "q": "ω²⁸ is equal to:",
+   "o": [
+    "ω",
+    "ω²",
+    "−1",
+    "1"
+   ],
+   "a": 0,
+   "why": "28 = 3(9) + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M19",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "q": "(1 + ω − ω²)³ is equal to:",
+   "o": [
+    "0",
+    "−8",
+    "1",
+    "8"
+   ],
+   "a": 1,
+   "why": "1 + ω = −ω², so (−2ω²)³ = −8.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M20",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 13,
+   "diff": "medium",
+   "q": "The sum of the four fourth roots of unity is:",
+   "o": [
+    "0",
+    "4",
+    "−1",
+    "1"
+   ],
+   "a": 0,
+   "why": "1 + (−1) + i + (−i).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M21",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 13,
+   "diff": "medium",
+   "q": "The product of the four fourth roots of unity is:",
+   "o": [
+    "i",
+    "−1",
+    "1",
+    "0"
+   ],
+   "a": 1,
+   "why": "1·(−1)·i·(−i) = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-M22",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "q": "The complex cube roots of unity are:",
+   "o": [
+    "(−1 ± √3 i)/2",
+    "(1 ± √3 i)/2",
+    "±i",
+    "(−1 ± i)/2"
+   ],
+   "a": 0,
+   "why": "Roots of x² + x + 1 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "If every element of the domain has a unique image, the relation is called a:",
+   "o": [
+    "function",
+    "sequence",
+    "set",
+    "matrix"
+   ],
+   "a": 0,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "q": "The domain of f(x) = √(4 − x²) is:",
+   "o": [
+    "[2, ∞)",
+    "(−∞, 2]",
+    "(−2, 2)",
+    "[−2, 2]"
+   ],
+   "a": 3,
+   "why": "4 − x² ≥ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "q": "The domain of f(x) = 1/(x − 3) is:",
+   "o": [
+    "R",
+    "R − {0}",
+    "[3, ∞)",
+    "R − {3}"
+   ],
+   "a": 3,
+   "why": "Denominator ≠ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "q": "The range of f(x) = x² is:",
+   "o": [
+    "(0, ∞)",
+    "R",
+    "[0, ∞)",
+    "(−∞, 0]"
+   ],
+   "a": 2,
+   "why": "Squares are non-negative.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 24,
+   "diff": "easy",
+   "q": "A curve is the graph of a function if every vertical line cuts it at:",
+   "o": [
+    "infinitely many points",
+    "two points",
+    "at most one point",
+    "no point"
+   ],
+   "a": 2,
+   "why": "Vertical line test.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "easy",
+   "q": "A function f(x) = ax + b, a ≠ 0, is called a:",
+   "o": [
+    "quadratic function",
+    "constant function",
+    "linear function",
+    "identity function"
+   ],
+   "a": 2,
+   "why": "Degree 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "easy",
+   "q": "The function f(x) = x for all x is the:",
+   "o": [
+    "identity function",
+    "absolute function",
+    "zero function",
+    "constant function"
+   ],
+   "a": 0,
+   "why": "Maps x to itself.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M08",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "medium",
+   "q": "A function is one-one if:",
+   "o": [
+    "f(x) = x",
+    "f(x₁) = f(x₂) ⇒ x₁ = x₂",
+    "every y has a pre-image",
+    "f(−x) = f(x)"
+   ],
+   "a": 1,
+   "why": "Injective.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M09",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 26,
+   "diff": "medium",
+   "q": "If f(x) = x² + 1, then f(−2) is:",
+   "o": [
+    "−5",
+    "3",
+    "5",
+    "−3"
+   ],
+   "a": 2,
+   "why": "4 + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M10",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 27,
+   "diff": "easy",
+   "q": "The line y = 2x − 4 meets the x-axis at:",
+   "o": [
+    "(4, 0)",
+    "(−2, 0)",
+    "(2, 0)",
+    "(0, −4)"
+   ],
+   "a": 2,
+   "why": "y = 0 ⇒ x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M11",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 27,
+   "diff": "easy",
+   "q": "The line 3x + 2y = 6 cuts the y-axis at:",
+   "o": [
+    "(0, 2)",
+    "(2, 0)",
+    "(0, 3)",
+    "(3, 0)"
+   ],
+   "a": 2,
+   "why": "x = 0 ⇒ y = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M12",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 28,
+   "diff": "medium",
+   "q": "A line and a parabola can intersect in at most:",
+   "o": [
+    "two points",
+    "one point",
+    "three points",
+    "four points"
+   ],
+   "a": 0,
+   "why": "Resulting quadratic has at most 2 roots.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-M13",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 30,
+   "diff": "medium",
+   "q": "The graph of y = √x lies in the:",
+   "o": [
+    "second quadrant",
+    "third quadrant",
+    "all quadrants",
+    "first quadrant only"
+   ],
+   "a": 3,
+   "why": "x ≥ 0, y ≥ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 34,
+   "diff": "easy",
+   "q": "The graph of a quadratic function is a:",
+   "o": [
+    "circle",
+    "parabola",
+    "straight line",
+    "hyperbola"
+   ],
+   "a": 1,
+   "why": "Parabola.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 34,
+   "diff": "easy",
+   "q": "The parabola y = ax² + bx + c opens downward when:",
+   "o": [
+    "b < 0",
+    "a < 0",
+    "c < 0",
+    "a > 0"
+   ],
+   "a": 1,
+   "why": "Leading coefficient negative.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "q": "The x-coordinate of the vertex of y = ax² + bx + c is:",
+   "o": [
+    "b/2a",
+    "c/a",
+    "−b/2a",
+    "−b/a"
+   ],
+   "a": 2,
+   "why": "Axis of symmetry.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "q": "The maximum value of f(x) = −2x² + 4x + 3 is:",
+   "o": [
+    "7",
+    "1",
+    "5",
+    "3"
+   ],
+   "a": 2,
+   "why": "Vertex x = 1, f(1) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M05",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "q": "The minimum value of f(x) = x² − 6x + 10 is:",
+   "o": [
+    "1",
+    "3",
+    "−6",
+    "10"
+   ],
+   "a": 0,
+   "why": "f(3) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M06",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "q": "The axis of symmetry of y = x² − 4x + 1 is:",
+   "o": [
+    "x = 4",
+    "x = −2",
+    "y = 2",
+    "x = 2"
+   ],
+   "a": 3,
+   "why": "x = −b/2a = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 36,
+   "diff": "medium",
+   "q": "A quadratic function has an inverse only when its domain is:",
+   "o": [
+    "negative numbers only",
+    "restricted to one side of the vertex",
+    "the integers",
+    "all real numbers"
+   ],
+   "a": 1,
+   "why": "Must be one-one.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 37,
+   "diff": "medium",
+   "q": "The solution set of x² − 4 < 0 is:",
+   "o": [
+    "[−2, 2]",
+    "(−2, 2)",
+    "{−2, 2}",
+    "(−∞, −2) ∪ (2, ∞)"
+   ],
+   "a": 1,
+   "why": "Between the roots.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 37,
+   "diff": "medium",
+   "q": "The solution set of x² − 5x + 6 > 0 is:",
+   "o": [
+    "(−∞, 2) ∪ (3, ∞)",
+    "(2, 3)",
+    "R",
+    "[2, 3]"
+   ],
+   "a": 0,
+   "why": "Outside the roots 2 and 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M10",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 38,
+   "diff": "medium",
+   "q": "The solution of |x| < 3 is:",
+   "o": [
+    "x ≥ 3",
+    "x < −3",
+    "x > 3",
+    "−3 < x < 3"
+   ],
+   "a": 3,
+   "why": "Absolute value inequality.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M11",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 40,
+   "diff": "medium",
+   "q": "The equation x⁴ − 5x² + 4 = 0 reduces to a quadratic by putting:",
+   "o": [
+    "y = 1/x",
+    "y = x⁴",
+    "y = x²",
+    "y = x"
+   ],
+   "a": 2,
+   "why": "y² − 5y + 4 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-M12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 41,
+   "diff": "medium",
+   "q": "In solving radical equations, extraneous roots arise from:",
+   "o": [
+    "dividing both sides",
+    "squaring both sides",
+    "factorizing",
+    "adding both sides"
+   ],
+   "a": 1,
+   "why": "Squaring may add roots.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 44,
+   "diff": "easy",
+   "q": "If A is of order m × n and B of order n × p, then AB is of order:",
+   "o": [
+    "m × p",
+    "m × n",
+    "n × p",
+    "p × n"
+   ],
+   "a": 0,
+   "why": "Rows of A, columns of B.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 44,
+   "diff": "easy",
+   "q": "A matrix having only one row is called a:",
+   "o": [
+    "null matrix",
+    "square matrix",
+    "column matrix",
+    "row matrix"
+   ],
+   "a": 3,
+   "why": "Order 1 × n.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 45,
+   "diff": "easy",
+   "q": "A square matrix A is symmetric if:",
+   "o": [
+    "Aᵗ = −A",
+    "|A| = 0",
+    "A² = A",
+    "Aᵗ = A"
+   ],
+   "a": 3,
+   "why": "Transpose equals itself.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 45,
+   "diff": "medium",
+   "q": "A square matrix A is skew-symmetric if:",
+   "o": [
+    "A = I",
+    "Aᵗ = A",
+    "A² = I",
+    "Aᵗ = −A"
+   ],
+   "a": 3,
+   "why": "Diagonal entries are zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 46,
+   "diff": "medium",
+   "q": "The diagonal elements of a skew-symmetric matrix are:",
+   "o": [
+    "negative",
+    "1",
+    "0",
+    "equal"
+   ],
+   "a": 2,
+   "why": "aᵢᵢ = −aᵢᵢ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 49,
+   "diff": "medium",
+   "q": "Matrix multiplication is generally:",
+   "o": [
+    "commutative",
+    "undefined",
+    "not associative",
+    "not commutative"
+   ],
+   "a": 3,
+   "why": "AB ≠ BA.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 50,
+   "diff": "medium",
+   "q": "(AB)ᵗ is equal to:",
+   "o": [
+    "BᵗAᵗ",
+    "BA",
+    "AB",
+    "AᵗBᵗ"
+   ],
+   "a": 0,
+   "why": "Reversal law.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 53,
+   "diff": "medium",
+   "q": "If C is a 3 × 3 matrix and k is a scalar, then |kC| is equal to:",
+   "o": [
+    "k³|C|",
+    "k|C|",
+    "k²|C|",
+    "3k|C|"
+   ],
+   "a": 0,
+   "why": "Each of 3 rows gets k.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M09",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 53,
+   "diff": "easy",
+   "q": "A square matrix A is singular if:",
+   "o": [
+    "|A| = 1",
+    "|A| = 0",
+    "A = I",
+    "|A| ≠ 0"
+   ],
+   "a": 1,
+   "why": "Zero determinant.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M10",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 55,
+   "diff": "medium",
+   "q": "If two rows of a determinant are identical, its value is:",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "doubled"
+   ],
+   "a": 2,
+   "why": "Property of determinants.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M11",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 55,
+   "diff": "medium",
+   "q": "Interchanging two rows of a determinant:",
+   "o": [
+    "doubles it",
+    "leaves its value unchanged",
+    "changes its sign",
+    "makes it zero"
+   ],
+   "a": 2,
+   "why": "Property.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M12",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 54,
+   "diff": "medium",
+   "q": "The cofactor Aᵢⱼ of an element aᵢⱼ is:",
+   "o": [
+    "−Mᵢⱼ",
+    "Mᵢⱼ",
+    "aᵢⱼMᵢⱼ",
+    "(−1)ⁱ⁺ʲ Mᵢⱼ"
+   ],
+   "a": 3,
+   "why": "Signed minor.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M13",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 57,
+   "diff": "medium",
+   "q": "The inverse of a non-singular matrix A is:",
+   "o": [
+    "|A| adj A",
+    "adj A",
+    "Aᵗ/|A|",
+    "adj A / |A|"
+   ],
+   "a": 3,
+   "why": "A⁻¹ = adj A/|A|.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M14",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 58,
+   "diff": "medium",
+   "q": "(AB)⁻¹ is equal to:",
+   "o": [
+    "B⁻¹A⁻¹",
+    "A⁻¹B⁻¹",
+    "(BA)⁻¹ᵗ",
+    "AB"
+   ],
+   "a": 0,
+   "why": "Reversal law.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M15",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 57,
+   "diff": "medium",
+   "q": "The adjoint of [a b; c d] is:",
+   "o": [
+    "[−d b; c −a]",
+    "[a −b; −c d]",
+    "[d −b; −c a]",
+    "[d b; c a]"
+   ],
+   "a": 2,
+   "why": "Swap diagonal, change sign of others.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-M16",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 69,
+   "diff": "medium",
+   "q": "Cramer's rule can be used when the coefficient matrix is:",
+   "o": [
+    "a zero matrix",
+    "non-singular",
+    "not square",
+    "singular"
+   ],
+   "a": 1,
+   "why": "|A| ≠ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "An expression of the form P(x)/Q(x), Q(x) ≠ 0, where P and Q are polynomials is called a:",
+   "o": [
+    "irrational fraction",
+    "polynomial",
+    "rational fraction",
+    "partial fraction"
+   ],
+   "a": 2,
+   "why": "Rational fraction.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "A rational fraction P(x)/Q(x) is proper if:",
+   "o": [
+    "Q is constant",
+    "degree P ≥ degree Q",
+    "degree P < degree Q",
+    "P = Q"
+   ],
+   "a": 2,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "(x² + 1)/(x² − 1) is a/an:",
+   "o": [
+    "identity",
+    "proper fraction",
+    "polynomial",
+    "improper fraction"
+   ],
+   "a": 3,
+   "why": "Degrees equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "q": "The partial fractions of 1/(x(x + 1)) are:",
+   "o": [
+    "1/x + 1/(x + 1)",
+    "1/x − 1/(x + 1)",
+    "2/x − 1/(x + 1)",
+    "1/(x + 1) − 1/x"
+   ],
+   "a": 1,
+   "why": "Cover-up method.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "q": "For a repeated linear factor (x − a)², the partial fractions take the form:",
+   "o": [
+    "A/(x − a) + B/(x − a)²",
+    "A/(x − a)",
+    "A/(x − a)³",
+    "(Ax + B)/(x − a)²"
+   ],
+   "a": 0,
+   "why": "One term for each power.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "q": "For a non-repeated irreducible quadratic factor (x² + 1), the partial fraction is:",
+   "o": [
+    "A/(x² + 1)",
+    "(Ax + B)/(x² + 1)",
+    "A/(x + 1)",
+    "Ax/(x² + 1)²"
+   ],
+   "a": 1,
+   "why": "Linear numerator.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "medium",
+   "q": "An equation which is true for all values of the variable is called a/an:",
+   "o": [
+    "conditional equation",
+    "identity",
+    "inequality",
+    "polynomial"
+   ],
+   "a": 1,
+   "why": "Identity.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M08",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "q": "If 1/((x − 1)(x + 1)) = A/(x − 1) + B/(x + 1), then A is:",
+   "o": [
+    "1",
+    "−½",
+    "2",
+    "½"
+   ],
+   "a": 3,
+   "why": "Cover-up: 1/(1 + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M09",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 82,
+   "diff": "medium",
+   "q": "The partial fractions of x/((x + 1)(x + 2)) are:",
+   "o": [
+    "2/(x + 1) − 1/(x + 2)",
+    "−1/(x + 1) + 2/(x + 2)",
+    "1/(x + 1) + 1/(x + 2)",
+    "1/(x + 1) − 2/(x + 2)"
+   ],
+   "a": 1,
+   "why": "A = −1, B = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 84,
+   "diff": "medium",
+   "q": "An improper fraction is first changed into a polynomial plus a proper fraction by:",
+   "o": [
+    "completing the square",
+    "cross multiplication",
+    "factorization",
+    "long division"
+   ],
+   "a": 3,
+   "why": "Divide first.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M11",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "The number of partial fractions of 1/((x − 1)(x + 2)²) is:",
+   "o": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "a": 1,
+   "why": "A/(x − 1) + B/(x + 2) + C/(x + 2)².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-M12",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "x² + 3x + 2 ≡ (x + 1)(x + 2) is a/an:",
+   "o": [
+    "conditional equation",
+    "inequality",
+    "improper fraction",
+    "identity"
+   ],
+   "a": 3,
+   "why": "True for all x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "The next term of the sequence 1, 3, 9, 27, … is:",
+   "o": [
+    "81",
+    "99",
+    "60",
+    "30"
+   ],
+   "a": 0,
+   "why": "G.P. with r = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "easy",
+   "q": "The nth term of an A.P. is:",
+   "o": [
+    "a/(1 − r)",
+    "a + nd",
+    "a + (n − 1)d",
+    "arⁿ⁻¹"
+   ],
+   "a": 2,
+   "why": "General term.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "q": "Which term of the A.P. 3, 8, 13, … is 123?",
+   "o": [
+    "23rd",
+    "24th",
+    "25th",
+    "26th"
+   ],
+   "a": 2,
+   "why": "3 + 5(n − 1) = 123.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 94,
+   "diff": "easy",
+   "q": "The arithmetic mean between 4 and 10 is:",
+   "o": [
+    "40",
+    "7",
+    "14",
+    "6"
+   ],
+   "a": 1,
+   "why": "(4 + 10)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 94,
+   "diff": "medium",
+   "q": "The A.M. between √3 and 3√3 is:",
+   "o": [
+    "3",
+    "4√3",
+    "√3",
+    "2√3"
+   ],
+   "a": 3,
+   "why": "(√3 + 3√3)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 96,
+   "diff": "medium",
+   "q": "The sum of the first n natural numbers is:",
+   "o": [
+    "n(n + 1)/2",
+    "n(n − 1)/2",
+    "n²",
+    "n(n + 1)"
+   ],
+   "a": 0,
+   "why": "Arithmetic series.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M07",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 96,
+   "diff": "medium",
+   "q": "The sum of the first 100 positive integers is:",
+   "o": [
+    "10100",
+    "4950",
+    "5000",
+    "5050"
+   ],
+   "a": 3,
+   "why": "100 × 101/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M08",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 99,
+   "diff": "easy",
+   "q": "The nth term of a G.P. is:",
+   "o": [
+    "a/(1 − r)",
+    "a + (n − 1)d",
+    "arⁿ",
+    "arⁿ⁻¹"
+   ],
+   "a": 3,
+   "why": "General term of G.P.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M09",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 102,
+   "diff": "easy",
+   "q": "The geometric mean between 4 and 16 is:",
+   "o": [
+    "10",
+    "±8",
+    "12",
+    "8"
+   ],
+   "a": 1,
+   "why": "±√64; positive G.M. is 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M10",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 102,
+   "diff": "medium",
+   "q": "If A, G, H are the A.M., G.M. and H.M. between two positive numbers, then:",
+   "o": [
+    "A < G < H",
+    "H > A",
+    "A ≥ G ≥ H",
+    "G > A"
+   ],
+   "a": 2,
+   "why": "A ≥ G ≥ H.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M11",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 104,
+   "diff": "medium",
+   "q": "The sum of an infinite geometric series exists when:",
+   "o": [
+    "r = −1",
+    "|r| < 1",
+    "|r| > 1",
+    "r = 1"
+   ],
+   "a": 1,
+   "why": "Convergent.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M12",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 104,
+   "diff": "medium",
+   "q": "The sum of the infinite series 1 + ½ + ¼ + … is:",
+   "o": [
+    "3/2",
+    "2",
+    "1",
+    "∞"
+   ],
+   "a": 1,
+   "why": "a/(1 − r) = 1/(½).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M13",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 110,
+   "diff": "medium",
+   "q": "If a, b, c are in H.P., then 1/a, 1/b, 1/c are in:",
+   "o": [
+    "G.P.",
+    "A.P.",
+    "A.G.P.",
+    "H.P."
+   ],
+   "a": 1,
+   "why": "Definition of H.P.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M14",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 112,
+   "diff": "medium",
+   "q": "The harmonic mean between a and b is:",
+   "o": [
+    "ab/(a + b)",
+    "2ab/(a + b)",
+    "(a + b)/2",
+    "√(ab)"
+   ],
+   "a": 1,
+   "why": "H.M.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M15",
+   "ch": 6,
+   "sec": "6.10",
+   "page": 114,
+   "diff": "medium",
+   "q": "Σ k² from k = 1 to n is:",
+   "o": [
+    "[n(n + 1)/2]²",
+    "n(n + 1)(2n + 1)/6",
+    "n²(n + 1)/2",
+    "n(n + 1)/2"
+   ],
+   "a": 1,
+   "why": "Sum of squares.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-M16",
+   "ch": 6,
+   "sec": "6.10",
+   "page": 114,
+   "diff": "medium",
+   "q": "Σ k³ from k = 1 to n is:",
+   "o": [
+    "n(n + 1)(2n + 1)/6",
+    "n³",
+    "n(n + 1)/2",
+    "[n(n + 1)/2]²"
+   ],
+   "a": 3,
+   "why": "Sum of cubes.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 123,
+   "diff": "easy",
+   "q": "0! is equal to:",
+   "o": [
+    "2",
+    "undefined",
+    "0",
+    "1"
+   ],
+   "a": 3,
+   "why": "By definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 123,
+   "diff": "easy",
+   "q": "5! is equal to:",
+   "o": [
+    "120",
+    "720",
+    "24",
+    "60"
+   ],
+   "a": 0,
+   "why": "5 × 4 × 3 × 2 × 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 126,
+   "diff": "medium",
+   "q": "ⁿPᵣ is equal to:",
+   "o": [
+    "n!/(n − r)!",
+    "n!/r!",
+    "r!/n!",
+    "n!/(r!(n − r)!)"
+   ],
+   "a": 0,
+   "why": "Permutations formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 126,
+   "diff": "medium",
+   "q": "The value of ⁶P₂ is:",
+   "o": [
+    "12",
+    "30",
+    "15",
+    "36"
+   ],
+   "a": 1,
+   "why": "6 × 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 128,
+   "diff": "medium",
+   "q": "The number of ways n different objects can be arranged in a circle is:",
+   "o": [
+    "(n + 1)!",
+    "n!",
+    "n!/2",
+    "(n − 1)!"
+   ],
+   "a": 3,
+   "why": "Circular permutation.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 130,
+   "diff": "medium",
+   "q": "The number of arrangements of the letters of the word BOOK is:",
+   "o": [
+    "6",
+    "4",
+    "12",
+    "24"
+   ],
+   "a": 2,
+   "why": "4!/2!.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M07",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "ⁿCᵣ is equal to:",
+   "o": [
+    "r!(n − r)!",
+    "n!/r!",
+    "n!/(r!(n − r)!)",
+    "n!/(n − r)!"
+   ],
+   "a": 2,
+   "why": "Combinations formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M08",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "ⁿCᵣ is equal to:",
+   "o": [
+    "ⁿCₙ₋ᵣ",
+    "ⁿCᵣ₊₁",
+    "ⁿ⁻¹Cᵣ",
+    "ⁿPᵣ"
+   ],
+   "a": 0,
+   "why": "Complementary combinations.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M09",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "q": "The number of diagonals of a 6-sided figure is:",
+   "o": [
+    "9",
+    "20",
+    "15",
+    "18"
+   ],
+   "a": 0,
+   "why": "⁶C₂ − 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M10",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "q": "The number of triangles formed by joining the vertices of a hexagon is:",
+   "o": [
+    "120",
+    "20",
+    "6",
+    "15"
+   ],
+   "a": 1,
+   "why": "⁶C₃.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-M11",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "ⁿC₀ is equal to:",
+   "o": [
+    "0",
+    "n!",
+    "1",
+    "n"
+   ],
+   "a": 2,
+   "why": "One way to choose nothing.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "easy",
+   "q": "The remainder when f(x) = x³ + x² + x + 1 is divided by x + 1 is:",
+   "o": [
+    "0",
+    "1",
+    "4",
+    "2"
+   ],
+   "a": 0,
+   "why": "f(−1) = −1 + 1 − 1 + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "easy",
+   "q": "When a polynomial f(x) is divided by x − a, the remainder is:",
+   "o": [
+    "f(−a)",
+    "f(0)",
+    "a",
+    "f(a)"
+   ],
+   "a": 3,
+   "why": "Remainder theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "easy",
+   "q": "x − a is a factor of f(x) if and only if:",
+   "o": [
+    "f(0) = a",
+    "f(a) = 1",
+    "f(−a) = 0",
+    "f(a) = 0"
+   ],
+   "a": 3,
+   "why": "Factor theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "medium",
+   "q": "The remainder when x² + 3x + 5 is divided by x − 2 is:",
+   "o": [
+    "3",
+    "15",
+    "7",
+    "5"
+   ],
+   "a": 1,
+   "why": "4 + 6 + 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "q": "If x + 2 is a factor of x² + kx + 6, then k is:",
+   "o": [
+    "5",
+    "−5",
+    "1",
+    "3"
+   ],
+   "a": 0,
+   "why": "4 − 2k + 6 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 172,
+   "diff": "easy",
+   "q": "A shortcut method of dividing a polynomial by x − a is called:",
+   "o": [
+    "factor theorem",
+    "synthetic division",
+    "Cramer's rule",
+    "long division"
+   ],
+   "a": 1,
+   "why": "Synthetic division.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "medium",
+   "q": "The remainder when f(x) is divided by 2x − 1 is:",
+   "o": [
+    "f(2)",
+    "f(½)",
+    "f(1)",
+    "f(−½)"
+   ],
+   "a": 1,
+   "why": "2x − 1 = 0 ⇒ x = ½.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M08",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "q": "If f(x) = x³ − 6x² + 11x − 6, then f(2) is:",
+   "o": [
+    "2",
+    "−2",
+    "0",
+    "6"
+   ],
+   "a": 2,
+   "why": "8 − 24 + 22 − 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M09",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 169,
+   "diff": "easy",
+   "q": "The degree of the polynomial 4x⁵ − 3x² + 7 is:",
+   "o": [
+    "5",
+    "7",
+    "4",
+    "2"
+   ],
+   "a": 0,
+   "why": "Highest power.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M10",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 172,
+   "diff": "medium",
+   "q": "In synthetic division of x³ + 2x² − 5x − 6 by x − 2, the remainder is:",
+   "o": [
+    "2",
+    "−6",
+    "4",
+    "0"
+   ],
+   "a": 3,
+   "why": "x = 2 is a root.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M11",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "q": "If x − 1 is a factor of x³ + kx² − 2, then k is:",
+   "o": [
+    "2",
+    "1",
+    "3",
+    "−1"
+   ],
+   "a": 1,
+   "why": "1 + k − 2 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-M12",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "The remainder theorem helps to find the value of a polynomial model at a given point:",
+   "o": [
+    "only by graphing",
+    "only for linear polynomials",
+    "without long division",
+    "never"
+   ],
+   "a": 2,
+   "why": "f(a) directly.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 177,
+   "diff": "easy",
+   "q": "cos(α − β) is equal to:",
+   "o": [
+    "sin α cos β − cos α sin β",
+    "cos α cos β + sin α sin β",
+    "cos α cos β − sin α sin β",
+    "sin α sin β − cos α cos β"
+   ],
+   "a": 1,
+   "why": "Fundamental law of trigonometry.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 179,
+   "diff": "easy",
+   "q": "sin(α + β) is equal to:",
+   "o": [
+    "sin α sin β + cos α cos β",
+    "sin α cos β + cos α sin β",
+    "cos α cos β − sin α sin β",
+    "sin α cos β − cos α sin β"
+   ],
+   "a": 1,
+   "why": "Deduction.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 179,
+   "diff": "medium",
+   "q": "tan(α + β) is equal to:",
+   "o": [
+    "tan α tan β",
+    "(tan α + tan β)/(1 + tan α tan β)",
+    "(tan α − tan β)/(1 + tan α tan β)",
+    "(tan α + tan β)/(1 − tan α tan β)"
+   ],
+   "a": 3,
+   "why": "Deduction.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 182,
+   "diff": "easy",
+   "q": "cosec(π/2 − α) is equal to:",
+   "o": [
+    "sec α",
+    "cosec α",
+    "sin α",
+    "cos α"
+   ],
+   "a": 0,
+   "why": "Co-function.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 182,
+   "diff": "easy",
+   "q": "sin(180° + θ) is equal to:",
+   "o": [
+    "sin θ",
+    "−cos θ",
+    "−sin θ",
+    "cos θ"
+   ],
+   "a": 2,
+   "why": "Third quadrant.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 183,
+   "diff": "medium",
+   "q": "cos(270° − θ) is equal to:",
+   "o": [
+    "−cos θ",
+    "−sin θ",
+    "sin θ",
+    "cos θ"
+   ],
+   "a": 1,
+   "why": "Allied angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M07",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 183,
+   "diff": "medium",
+   "q": "The value of cos 315° is:",
+   "o": [
+    "1/√2",
+    "−√3/2",
+    "√3/2",
+    "−1/√2"
+   ],
+   "a": 0,
+   "why": "Fourth quadrant, cos positive.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M08",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 180,
+   "diff": "medium",
+   "q": "The value of cos 75° is:",
+   "o": [
+    "√3/4",
+    "(√6 − √2)/4",
+    "(√6 + √2)/4",
+    "(√3 + 1)/2"
+   ],
+   "a": 1,
+   "why": "cos(45° + 30°).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M09",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 180,
+   "diff": "medium",
+   "q": "sin 15° is equal to:",
+   "o": [
+    "(√6 − √2)/4",
+    "1/4",
+    "(√6 + √2)/4",
+    "(√3 − 1)/2"
+   ],
+   "a": 0,
+   "why": "sin(45° − 30°).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M10",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 186,
+   "diff": "medium",
+   "q": "(cos 11° + sin 11°)/(cos 11° − sin 11°) is equal to:",
+   "o": [
+    "tan 11°",
+    "tan 34°",
+    "cot 56°",
+    "tan 56°"
+   ],
+   "a": 3,
+   "why": "Divide by cos 11°: tan(45° + 11°).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M11",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 187,
+   "diff": "medium",
+   "q": "cos(α + β) cos(α − β) is equal to:",
+   "o": [
+    "sin²α − sin²β",
+    "cos²α + sin²β",
+    "cos²α − sin²β",
+    "cos 2α"
+   ],
+   "a": 2,
+   "why": "Product of the two expansions.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M12",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "easy",
+   "q": "sin 2θ is equal to:",
+   "o": [
+    "2 sin θ cos θ",
+    "1 − 2 sin²θ",
+    "2 sin θ",
+    "sin²θ − cos²θ"
+   ],
+   "a": 0,
+   "why": "Double angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M13",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "medium",
+   "q": "cos 2θ is NOT equal to:",
+   "o": [
+    "2 sin θ cos θ",
+    "cos²θ − sin²θ",
+    "2 cos²θ − 1",
+    "1 − 2 sin²θ"
+   ],
+   "a": 0,
+   "why": "That is sin 2θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M14",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "medium",
+   "q": "tan 2θ is equal to:",
+   "o": [
+    "2 tan θ/(1 + tan²θ)",
+    "(1 − tan²θ)/2 tan θ",
+    "tan²θ",
+    "2 tan θ/(1 − tan²θ)"
+   ],
+   "a": 3,
+   "why": "Double angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M15",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 192,
+   "diff": "medium",
+   "q": "sin²(θ/2) is equal to:",
+   "o": [
+    "cos θ/2",
+    "(1 − cos θ)/2",
+    "(1 − sin θ)/2",
+    "(1 + cos θ)/2"
+   ],
+   "a": 1,
+   "why": "Half angle.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M16",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 195,
+   "diff": "medium",
+   "q": "2 sin α cos β is equal to:",
+   "o": [
+    "sin(α + β) − sin(α − β)",
+    "cos(α − β) − cos(α + β)",
+    "cos(α + β) + cos(α − β)",
+    "sin(α + β) + sin(α − β)"
+   ],
+   "a": 3,
+   "why": "Product to sum.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M17",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 196,
+   "diff": "medium",
+   "q": "sin P + sin Q is equal to:",
+   "o": [
+    "2 cos((P + Q)/2) sin((P − Q)/2)",
+    "2 sin((P + Q)/2) cos((P − Q)/2)",
+    "2 cos((P + Q)/2) cos((P − Q)/2)",
+    "−2 sin((P + Q)/2) sin((P − Q)/2)"
+   ],
+   "a": 1,
+   "why": "Sum to product.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-M18",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 196,
+   "diff": "medium",
+   "q": "cos P − cos Q is equal to:",
+   "o": [
+    "−2 sin((P + Q)/2) sin((P − Q)/2)",
+    "2 cos((P + Q)/2) cos((P − Q)/2)",
+    "2 sin((P + Q)/2) cos((P − Q)/2)",
+    "2 sin((P + Q)/2) sin((P − Q)/2)"
+   ],
+   "a": 0,
+   "why": "Sum to product.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 200,
+   "diff": "easy",
+   "q": "The range of y = sin x is:",
+   "o": [
+    "[−1, 1]",
+    "[0, 1]",
+    "(−1, 1)",
+    "R"
+   ],
+   "a": 0,
+   "why": "Bounded.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 200,
+   "diff": "medium",
+   "q": "The range of y = tan x is:",
+   "o": [
+    "R",
+    "[−1, 1]",
+    "(−∞, −1] ∪ [1, ∞)",
+    "[0, ∞)"
+   ],
+   "a": 0,
+   "why": "Takes all real values.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M03",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 201,
+   "diff": "medium",
+   "q": "The domain of y = sec x is:",
+   "o": [
+    "R − {nπ}",
+    "[−1, 1]",
+    "R",
+    "R − {(2n + 1)π/2}"
+   ],
+   "a": 3,
+   "why": "cos x ≠ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 201,
+   "diff": "medium",
+   "q": "The range of y = cosec x is:",
+   "o": [
+    "(−1, 1)",
+    "R",
+    "(−∞, −1] ∪ [1, ∞)",
+    "[−1, 1]"
+   ],
+   "a": 2,
+   "why": "|cosec x| ≥ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M05",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 202,
+   "diff": "easy",
+   "q": "Which of these is an even function?",
+   "o": [
+    "sin x",
+    "cos x",
+    "cosec x",
+    "tan x"
+   ],
+   "a": 1,
+   "why": "cos(−x) = cos x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M06",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 202,
+   "diff": "medium",
+   "q": "sin(−x) is equal to:",
+   "o": [
+    "−cos x",
+    "sin x",
+    "cos x",
+    "−sin x"
+   ],
+   "a": 3,
+   "why": "Odd function.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M07",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 203,
+   "diff": "easy",
+   "q": "The period of sin x is:",
+   "o": [
+    "4π",
+    "π",
+    "2π",
+    "π/2"
+   ],
+   "a": 2,
+   "why": "Smallest repeat.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M08",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 203,
+   "diff": "easy",
+   "q": "The period of tan x is:",
+   "o": [
+    "π",
+    "3π",
+    "π/2",
+    "2π"
+   ],
+   "a": 0,
+   "why": "Repeats every π.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M09",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 204,
+   "diff": "medium",
+   "q": "The period of sin 3x is:",
+   "o": [
+    "π/3",
+    "3π",
+    "6π",
+    "2π/3"
+   ],
+   "a": 3,
+   "why": "2π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M10",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 204,
+   "diff": "medium",
+   "q": "The period of cos(x/2) is:",
+   "o": [
+    "π",
+    "2π",
+    "4π",
+    "π/2"
+   ],
+   "a": 2,
+   "why": "2π/(1/2).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M11",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 211,
+   "diff": "medium",
+   "q": "The maximum value of 3 sin x is:",
+   "o": [
+    "3",
+    "0",
+    "−3",
+    "1"
+   ],
+   "a": 0,
+   "why": "sin x ≤ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-M12",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 211,
+   "diff": "medium",
+   "q": "The minimum value of 5 + 2 cos x is:",
+   "o": [
+    "3",
+    "2",
+    "5",
+    "7"
+   ],
+   "a": 0,
+   "why": "cos x = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 220,
+   "diff": "easy",
+   "q": "lim (x → a) xⁿ is equal to:",
+   "o": [
+    "aⁿ",
+    "a",
+    "nᵃ",
+    "n"
+   ],
+   "a": 0,
+   "why": "Limit of a power.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 220,
+   "diff": "easy",
+   "q": "lim (x → 2) (3x + 1) is equal to:",
+   "o": [
+    "6",
+    "5",
+    "7",
+    "3"
+   ],
+   "a": 2,
+   "why": "Substitute.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M03",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 222,
+   "diff": "medium",
+   "q": "lim (x → a) (xⁿ − aⁿ)/(x − a) is equal to:",
+   "o": [
+    "naⁿ",
+    "naⁿ⁻¹",
+    "aⁿ⁻¹",
+    "n"
+   ],
+   "a": 1,
+   "why": "Important limit.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "q": "lim (θ → 0) sin θ/θ is equal to (θ in radians):",
+   "o": [
+    "0",
+    "π/180",
+    "∞",
+    "1"
+   ],
+   "a": 3,
+   "why": "Important limit.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "medium",
+   "q": "lim (n → ∞) (1 + 1/n)ⁿ is equal to:",
+   "o": [
+    "1",
+    "e",
+    "∞",
+    "0"
+   ],
+   "a": 1,
+   "why": "Definition of e.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "medium",
+   "q": "lim (x → 0) (1 + x)^(1/x) is equal to:",
+   "o": [
+    "e",
+    "∞",
+    "1",
+    "0"
+   ],
+   "a": 0,
+   "why": "Same limit.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M07",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 225,
+   "diff": "medium",
+   "q": "lim (x → ∞) (3x + 2)/(x − 1) is equal to:",
+   "o": [
+    "3",
+    "−2",
+    "0",
+    "∞"
+   ],
+   "a": 0,
+   "why": "Divide by x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "medium",
+   "q": "A sequence whose terms do not approach a finite limit is called:",
+   "o": [
+    "divergent",
+    "bounded",
+    "constant",
+    "convergent"
+   ],
+   "a": 0,
+   "why": "Divergent sequence.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M09",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 231,
+   "diff": "medium",
+   "q": "lim (x → a) f(x) exists if:",
+   "o": [
+    "the left-hand limit exists only",
+    "f(a) is defined",
+    "the left- and right-hand limits exist and are equal",
+    "f is a polynomial"
+   ],
+   "a": 2,
+   "why": "Criterion.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M10",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 232,
+   "diff": "medium",
+   "q": "A function f is continuous at x = a if:",
+   "o": [
+    "f(a) is defined only",
+    "lim exists only",
+    "lim (x → a) f(x) = f(a)",
+    "f(a) = 0"
+   ],
+   "a": 2,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-M11",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "q": "lim (x → 0) (sin 3x)/x is equal to:",
+   "o": [
+    "1",
+    "1/3",
+    "0",
+    "3"
+   ],
+   "a": 3,
+   "why": "3 · sin 3x/3x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 238,
+   "diff": "easy",
+   "q": "The derivative of f(x) at x = a is the limit of:",
+   "o": [
+    "(f(x) − f(a))/(x − a) as x → a",
+    "f(a)/a",
+    "(f(x) + f(a))/(x + a)",
+    "f(x)·f(a)"
+   ],
+   "a": 0,
+   "why": "Difference quotient.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M02",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 241,
+   "diff": "easy",
+   "q": "The notation used by Newton to denote the derivative of y = f(x) is:",
+   "o": [
+    "dy/dx",
+    "f′(x)",
+    "ẏ (dot notation)",
+    "Df(x)"
+   ],
+   "a": 2,
+   "why": "Newton's dot notation.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 241,
+   "diff": "easy",
+   "q": "The notation f′(x) for derivative was introduced by:",
+   "o": [
+    "Leibniz",
+    "Lagrange",
+    "Cauchy",
+    "Newton"
+   ],
+   "a": 1,
+   "why": "Lagrange.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M04",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 241,
+   "diff": "easy",
+   "q": "The notation dy/dx was introduced by:",
+   "o": [
+    "Newton",
+    "Euler",
+    "Lagrange",
+    "Leibniz"
+   ],
+   "a": 3,
+   "why": "Leibniz.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M05",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 245,
+   "diff": "easy",
+   "q": "The derivative of xⁿ is:",
+   "o": [
+    "(n − 1)xⁿ",
+    "nxⁿ⁻¹",
+    "xⁿ⁻¹",
+    "nxⁿ"
+   ],
+   "a": 1,
+   "why": "Power rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M06",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 245,
+   "diff": "easy",
+   "q": "The derivative of f(x) = x² − 3 at x = 2 is:",
+   "o": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "a": 1,
+   "why": "2x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M07",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 248,
+   "diff": "easy",
+   "q": "The derivative of a constant function is:",
+   "o": [
+    "1",
+    "0",
+    "the constant",
+    "undefined"
+   ],
+   "a": 1,
+   "why": "Constant rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M08",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 249,
+   "diff": "medium",
+   "q": "d/dx [f(x)g(x)] is equal to:",
+   "o": [
+    "f′g − fg′",
+    "f′g′",
+    "f′g + fg′",
+    "f′/g′"
+   ],
+   "a": 2,
+   "why": "Product rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M09",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 250,
+   "diff": "medium",
+   "q": "d/dx [f(x)/g(x)] is equal to:",
+   "o": [
+    "(f′g + fg′)/g²",
+    "f′/g′",
+    "(f′g − fg′)/g²",
+    "(fg′ − f′g)/g²"
+   ],
+   "a": 2,
+   "why": "Quotient rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M10",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 251,
+   "diff": "medium",
+   "q": "The derivative of (2x + 1)³ is:",
+   "o": [
+    "2(2x + 1)³",
+    "3(2x + 1)²",
+    "6(2x + 1)²",
+    "(2x + 1)²"
+   ],
+   "a": 2,
+   "why": "Chain rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M11",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 248,
+   "diff": "medium",
+   "q": "The derivative of √x is:",
+   "o": [
+    "1/(2√x)",
+    "√x/2",
+    "2√x",
+    "1/√x"
+   ],
+   "a": 0,
+   "why": "x^½.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M12",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 247,
+   "diff": "medium",
+   "q": "If a function is differentiable at a point, then it is:",
+   "o": [
+    "discontinuous there",
+    "a constant",
+    "zero there",
+    "continuous there"
+   ],
+   "a": 3,
+   "why": "Differentiability implies continuity.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-M13",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 239,
+   "diff": "medium",
+   "q": "The derivative of displacement with respect to time gives:",
+   "o": [
+    "force",
+    "velocity",
+    "distance",
+    "acceleration"
+   ],
+   "a": 1,
+   "why": "Rate of change.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M01",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 261,
+   "diff": "easy",
+   "q": "The magnitude of v = 2î − ĵ + 2k̂ is:",
+   "o": [
+    "√5",
+    "5",
+    "3",
+    "9"
+   ],
+   "a": 2,
+   "why": "√(4 + 1 + 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 264,
+   "diff": "medium",
+   "q": "If α, β, γ are the direction angles of a vector, then cos²α + cos²β + cos²γ is:",
+   "o": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "a": 0,
+   "why": "Direction cosines.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M03",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 263,
+   "diff": "medium",
+   "q": "The distance between P(1, 2, 3) and Q(4, 6, 3) is:",
+   "o": [
+    "5",
+    "25",
+    "7",
+    "√7"
+   ],
+   "a": 0,
+   "why": "√(9 + 16 + 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M04",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 266,
+   "diff": "easy",
+   "q": "î · î is equal to:",
+   "o": [
+    "k̂",
+    "−1",
+    "1",
+    "0"
+   ],
+   "a": 2,
+   "why": "Unit vector.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M05",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 266,
+   "diff": "easy",
+   "q": "î · ĵ is equal to:",
+   "o": [
+    "−1",
+    "0",
+    "1",
+    "k̂"
+   ],
+   "a": 1,
+   "why": "Perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M06",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 267,
+   "diff": "medium",
+   "q": "Two non-zero vectors are perpendicular if their:",
+   "o": [
+    "magnitudes are equal",
+    "dot product is zero",
+    "cross product is zero",
+    "sum is zero"
+   ],
+   "a": 1,
+   "why": "cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M07",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 268,
+   "diff": "medium",
+   "q": "The projection of a along b is:",
+   "o": [
+    "a·b/|b|",
+    "a × b",
+    "|a||b|",
+    "a·b/|a|"
+   ],
+   "a": 0,
+   "why": "Scalar projection.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M08",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 274,
+   "diff": "easy",
+   "q": "î × ĵ is equal to:",
+   "o": [
+    "0",
+    "−k̂",
+    "1",
+    "k̂"
+   ],
+   "a": 3,
+   "why": "Cyclic order.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M09",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 274,
+   "diff": "medium",
+   "q": "k̂ × ĵ is equal to:",
+   "o": [
+    "î",
+    "1",
+    "0",
+    "−î"
+   ],
+   "a": 3,
+   "why": "Anti-cyclic order.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M10",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 275,
+   "diff": "medium",
+   "q": "If a × b = 0 (non-zero vectors), then a and b are:",
+   "o": [
+    "unit vectors",
+    "parallel",
+    "perpendicular",
+    "at 45°"
+   ],
+   "a": 1,
+   "why": "sin θ = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M11",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 276,
+   "diff": "medium",
+   "q": "The area of a parallelogram with adjacent sides a and b is:",
+   "o": [
+    "½|a × b|",
+    "a·b",
+    "|a||b|",
+    "|a × b|"
+   ],
+   "a": 3,
+   "why": "Magnitude of cross product.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M12",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 277,
+   "diff": "medium",
+   "q": "If a·b = 3/2 and |a × b| = √3/2, the angle between a and b is:",
+   "o": [
+    "90°",
+    "45°",
+    "30°",
+    "60°"
+   ],
+   "a": 2,
+   "why": "tan θ = (√3/2)/(3/2) = 1/√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-M13",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 273,
+   "diff": "medium",
+   "q": "The work done by a constant force F in displacement d is:",
+   "o": [
+    "|F × d|",
+    "|F|/|d|",
+    "F·d",
+    "F × d"
+   ],
+   "a": 2,
+   "why": "W = F·d.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "M11-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "Show that i⁴ⁿ⁺¹ + i⁴ⁿ⁺² + i⁴ⁿ⁺³ + i⁴ⁿ⁺⁴ = 0 for all n ∈ N.",
+   "ans": "= i + i² + i³ + i⁴ (since i⁴ⁿ = 1) = i − 1 − i + 1 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "If z₁ = (4, 2) and z₂ = (3, −1), find z₁/z₂.",
+   "ans": "(4 + 2i)/(3 − i) = (4 + 2i)(3 + i)/10 = (10 + 10i)/10 = 1 + i, i.e. (1, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "Simplify (2 + 3i)(4 − 5i).",
+   "ans": "8 − 10i + 12i − 15i² = 23 + 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "Find the multiplicative inverse of 3 − 4i.",
+   "ans": "(3 + 4i)/25 = 3/25 + (4/25)i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "Show that z·z̄ = |z|² for z = a + bi.",
+   "ans": "(a + bi)(a − bi) = a² − b²i² = a² + b² = |z|².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "q": "Show that the conjugate of z₁ + z₂ equals z̄₁ + z̄₂.",
+   "ans": "(a + c) − (b + d)i = (a − bi) + (c − di).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S07",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 4,
+   "diff": "easy",
+   "q": "Represent 3 + 2i and −2 − i on an Argand diagram.",
+   "ans": "Points (3, 2) in the first quadrant and (−2, −1) in the third quadrant.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S08",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "medium",
+   "q": "Find real x and y if (x + 2y) + (2x − y)i = 4 + 3i.",
+   "ans": "x + 2y = 4, 2x − y = 3 ⇒ x = 2, y = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S09",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "Find the square roots of 5 + 12i.",
+   "ans": "Let (x + iy)² = 5 + 12i: x² − y² = 5, xy = 6 ⇒ x = ±3, y = ±2: ±(3 + 2i).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S10",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "Find the square roots of −8 − 6i.",
+   "ans": "x² − y² = −8, 2xy = −6 ⇒ x = ±1, y = ∓3: ±(1 − 3i).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S11",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 8,
+   "diff": "medium",
+   "q": "Factorize z² + 16 into linear factors.",
+   "ans": "(z + 4i)(z − 4i).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S12",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "medium",
+   "q": "Solve z² + 4z + 13 = 0 by completing the square.",
+   "ans": "(z + 2)² = −9 ⇒ z = −2 ± 3i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S13",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 9,
+   "diff": "medium",
+   "q": "Factorize z³ + 8 into linear factors.",
+   "ans": "(z + 2)(z² − 2z + 4) = (z + 2)(z − 1 − √3 i)(z − 1 + √3 i).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S14",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "easy",
+   "q": "Find the three cube roots of unity.",
+   "ans": "x³ − 1 = 0 ⇒ (x − 1)(x² + x + 1) = 0 ⇒ 1, (−1 + √3 i)/2, (−1 − √3 i)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S15",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "q": "If ω is a complex cube root of unity, prove that (a + bω + cω²)/(aω + bω² + c) = ω².",
+   "ans": "Multiply denominator by ω²: ω²(aω + bω² + c) = a + bω + cω² (using ω³ = 1), so the ratio is ω².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S16",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "q": "Evaluate (1 + ω − ω²)⁸.",
+   "ans": "1 + ω = −ω² ⇒ (−2ω²)⁸ = 256ω¹⁶ = 256ω.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S17",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "q": "Show that (1 − ω)(1 − ω²) = 3.",
+   "ans": "= 1 − ω − ω² + ω³ = 2 − (ω + ω²) = 2 + 1 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-S18",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 13,
+   "diff": "medium",
+   "q": "Find the four fourth roots of 16.",
+   "ans": "x⁴ = 16 ⇒ (x² − 4)(x² + 4) = 0 ⇒ ±2, ±2i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "Define function, domain and range.",
+   "ans": "A rule assigning to each element of set X (domain) exactly one element of set Y; the set of all images is the range.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "q": "Find the domain and range of f(x) = √(x − 9).",
+   "ans": "x − 9 ≥ 0 ⇒ domain [9, ∞); range [0, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "q": "Find the domain of f(x) = (x + 1)/(x² − 4).",
+   "ans": "x² − 4 ≠ 0 ⇒ R − {−2, 2}.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "medium",
+   "q": "Given f(x) = x³ − ax² + bx + 1. If f(2) = −3 and f(−1) = 0, find a and b.",
+   "ans": "8 − 4a + 2b + 1 = −3 ⇒ 2a − b = 6; −1 − a − b + 1 = 0 ⇒ a + b = 0 ⇒ a = 2, b = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "medium",
+   "q": "If f(x) = 2x + 3, find (f(x + h) − f(x))/h.",
+   "ans": "(2x + 2h + 3 − 2x − 3)/h = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 24,
+   "diff": "easy",
+   "q": "State the vertical line test.",
+   "ans": "A curve is the graph of a function if and only if no vertical line meets it in more than one point.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "medium",
+   "q": "Differentiate between a one-one and an onto function.",
+   "ans": "One-one: different inputs give different outputs. Onto: every element of the codomain is the image of some element (range = codomain).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S08",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "medium",
+   "q": "Show that f(x) = 3x − 5 is one-one.",
+   "ans": "f(x₁) = f(x₂) ⇒ 3x₁ − 5 = 3x₂ − 5 ⇒ x₁ = x₂.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S09",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 26,
+   "diff": "medium",
+   "q": "Determine whether f(x) = x³ + x is even or odd.",
+   "ans": "f(−x) = −x³ − x = −f(x): odd.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S10",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 27,
+   "diff": "easy",
+   "q": "Find where the line 2x + 3y = 12 meets the coordinate axes.",
+   "ans": "x-axis: (6, 0); y-axis: (0, 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S11",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 28,
+   "diff": "medium",
+   "q": "Find the point of intersection of y = 2x + 1 and y = −x + 4.",
+   "ans": "2x + 1 = −x + 4 ⇒ x = 1, y = 3: (1, 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S12",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 28,
+   "diff": "medium",
+   "q": "Find the points where y = x + 2 meets y = x².",
+   "ans": "x² − x − 2 = 0 ⇒ x = 2 or −1: (2, 4), (−1, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-S13",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 30,
+   "diff": "medium",
+   "q": "Write the domain and range of y = √(x + 4).",
+   "ans": "Domain [−4, ∞), range [0, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "q": "Find the vertex and axis of symmetry of y = x² − 4x + 3.",
+   "ans": "x = 2, y = −1; vertex (2, −1), axis x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "q": "Find the maximum value of f(x) = −2x² + 4x + 3.",
+   "ans": "Vertex x = 1; f(1) = 5 (maximum).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 34,
+   "diff": "easy",
+   "q": "How does the sign of a decide the shape of y = ax² + bx + c?",
+   "ans": "a > 0: opens upward (minimum point); a < 0: opens downward (maximum point).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 36,
+   "diff": "medium",
+   "q": "Find the inverse of f(x) = 3x² − 2x + 6, x ≥ 1/3.",
+   "ans": "y = 3(x − 1/3)² + 17/3 ⇒ x = 1/3 + √((y − 17/3)/3); f⁻¹(x) = 1/3 + √((3x − 17)/9).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 36,
+   "diff": "medium",
+   "q": "Find the inverse of f(x) = x² + 2, x ≥ 0.",
+   "ans": "y = x² + 2 ⇒ x = √(y − 2); f⁻¹(x) = √(x − 2), x ≥ 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 37,
+   "diff": "medium",
+   "q": "Solve x² − 3x − 10 ≤ 0.",
+   "ans": "(x − 5)(x + 2) ≤ 0 ⇒ −2 ≤ x ≤ 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 38,
+   "diff": "medium",
+   "q": "Solve |x + 1| = 5.",
+   "ans": "x + 1 = ±5 ⇒ x = 4 or −6.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 38,
+   "diff": "medium",
+   "q": "Solve |2x − 3| < 5.",
+   "ans": "−5 < 2x − 3 < 5 ⇒ −1 < x < 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 40,
+   "diff": "medium",
+   "q": "Solve x⁴ − 13x² + 36 = 0.",
+   "ans": "Put y = x²: y² − 13y + 36 = 0 ⇒ y = 4, 9 ⇒ x = ±2, ±3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S10",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 40,
+   "diff": "medium",
+   "q": "Solve 1/x + 1/(x + 2) = 4/3.",
+   "ans": "3(2x + 2) = 4x(x + 2) ⇒ 4x² + 2x − 6 = 0 ⇒ x = 1 or −3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-S11",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 41,
+   "diff": "medium",
+   "q": "Solve √(x + 7) = x + 1.",
+   "ans": "x + 7 = x² + 2x + 1 ⇒ x² + x − 6 = 0 ⇒ x = 2 or −3; check: x = 2 only.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 45,
+   "diff": "easy",
+   "q": "Define symmetric and skew-symmetric matrices with examples.",
+   "ans": "Aᵗ = A (e.g. [1 2; 2 3]); Aᵗ = −A (e.g. [0 2; −2 0]).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 46,
+   "diff": "medium",
+   "q": "Show that A + Aᵗ is symmetric for a square matrix A.",
+   "ans": "(A + Aᵗ)ᵗ = Aᵗ + A = A + Aᵗ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 50,
+   "diff": "medium",
+   "q": "If A and B are square matrices of the same order, explain why in general (A + B)² ≠ A² + 2AB + B².",
+   "ans": "(A + B)² = A² + AB + BA + B², and AB ≠ BA in general.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 49,
+   "diff": "medium",
+   "q": "If A = [1 2; 3 4] and B = [0 1; 1 0], find AB and BA.",
+   "ans": "AB = [2 1; 4 3]; BA = [3 4; 1 2]; AB ≠ BA.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 53,
+   "diff": "medium",
+   "q": "If A is a square matrix of order 3, show that |kA| = k³|A|.",
+   "ans": "Every element is multiplied by k; taking k common from each of the 3 rows gives k³|A|.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 53,
+   "diff": "medium",
+   "q": "Find x if |x 2; 3 x| = 10.",
+   "ans": "x² − 6 = 10 ⇒ x = ±4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S07",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 54,
+   "diff": "medium",
+   "q": "Find the minor and cofactor of a₁₂ in [1 2 3; 4 5 6; 7 8 9].",
+   "ans": "M₁₂ = 4·9 − 6·7 = −6; A₁₂ = (−1)³(−6) = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 55,
+   "diff": "medium",
+   "q": "Without expansion, show that |1 2 3; 2 4 6; 5 7 9| = 0.",
+   "ans": "R₂ = 2R₁, so two rows are proportional and the determinant is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S09",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 57,
+   "diff": "medium",
+   "q": "Find the inverse of A = [2 1; 5 3].",
+   "ans": "|A| = 1; A⁻¹ = [3 −1; −5 2].",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S10",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 57,
+   "diff": "medium",
+   "q": "For what value of k is [k 4; 3 6] singular?",
+   "ans": "6k − 12 = 0 ⇒ k = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S11",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 69,
+   "diff": "medium",
+   "q": "Solve by Cramer's rule: 2x + y = 5, x − y = 1.",
+   "ans": "|A| = −3; x = |5 1; 1 −1|/(−3) = 2; y = |2 5; 1 1|/(−3) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-S12",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 67,
+   "diff": "medium",
+   "q": "Solve by matrix inversion: x + 2y = 4, 3x + 4y = 10.",
+   "ans": "A⁻¹ = (1/−2)[4 −2; −3 1]; X = A⁻¹B = (2, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "Differentiate between proper and improper rational fractions.",
+   "ans": "Proper: degree of numerator < degree of denominator; improper: degree of numerator ≥ degree of denominator.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "What is the difference between an identity and a conditional equation?",
+   "ans": "An identity holds for all values of the variable (e.g. (x + 1)² = x² + 2x + 1); a conditional equation holds only for some values.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "q": "Resolve 1/(x² − 1) into partial fractions.",
+   "ans": "1/((x − 1)(x + 1)) = 1/(2(x − 1)) − 1/(2(x + 1)).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "q": "Resolve (x + 5)/((x + 1)(x + 3)) into partial fractions.",
+   "ans": "A = 2, B = −1: 2/(x + 1) − 1/(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Resolve x/((x − 1)(x − 2)) into partial fractions.",
+   "ans": "−1/(x − 1) + 2/(x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 82,
+   "diff": "medium",
+   "q": "Resolve 1/(x(x + 1)²) into partial fractions.",
+   "ans": "1/x − 1/(x + 1) − 1/(x + 1)².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 84,
+   "diff": "medium",
+   "q": "Write the form of partial fractions of (x + 2)/((x − 1)(x² + 4)).",
+   "ans": "A/(x − 1) + (Bx + C)/(x² + 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S08",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "q": "Resolve (x + 3)/(x² − x) into partial fractions.",
+   "ans": "x(x − 1): −3/x + 4/(x − 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S09",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 84,
+   "diff": "medium",
+   "q": "Resolve (x² + 1)/(x² − 1) into partial fractions.",
+   "ans": "1 + 2/(x² − 1) = 1 + 1/(x − 1) − 1/(x + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-S10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 85,
+   "diff": "medium",
+   "q": "Resolve (2x)/((x² + 1)(x − 1)) into partial fractions.",
+   "ans": "A = 1; then (−x + 1)/(x² + 1): 1/(x − 1) + (1 − x)/(x² + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 88,
+   "diff": "easy",
+   "q": "Define sequence. Write the first four terms of aₙ = (−1)ⁿ n².",
+   "ans": "A function whose domain is the natural numbers; −1, 4, −9, 16.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "easy",
+   "q": "Which term of the A.P. 3, 8, 13, … is 123?",
+   "ans": "3 + 5(n − 1) = 123 ⇒ n = 25.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "q": "Find the 15th term of the A.P. 7, 4, 1, …",
+   "ans": "a₁₅ = 7 + 14(−3) = −35.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 91,
+   "diff": "medium",
+   "q": "If the 5th term of an A.P. is 16 and the 20th term is 46, find the 12th term.",
+   "ans": "a + 4d = 16, a + 19d = 46 ⇒ d = 2, a = 8; a₁₂ = 30.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 94,
+   "diff": "medium",
+   "q": "Insert three arithmetic means between 3 and 19.",
+   "ans": "d = (19 − 3)/4 = 4: 7, 11, 15.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 96,
+   "diff": "easy",
+   "q": "Find the sum of the first 100 positive integers.",
+   "ans": "S = 100(101)/2 = 5050.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S07",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 96,
+   "diff": "medium",
+   "q": "Find the sum of the series 3 + 5 + 7 + … to 20 terms.",
+   "ans": "S = 20/2 (6 + 19·2) = 440.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S08",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 99,
+   "diff": "medium",
+   "q": "Find the 12th term of 1 + i, 2i, −2 + 2i, …",
+   "ans": "r = 2i/(1 + i) = 1 + i; a₁₂ = (1 + i)¹² = ((1 + i)²)⁶ = (2i)⁶ = −64.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S09",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 99,
+   "diff": "medium",
+   "q": "Find the 8th term of the G.P. 2, 6, 18, …",
+   "ans": "a₈ = 2·3⁷ = 4374.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S10",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 102,
+   "diff": "medium",
+   "q": "Insert two geometric means between 2 and 54.",
+   "ans": "r³ = 27 ⇒ r = 3: 6, 18.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S11",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 104,
+   "diff": "medium",
+   "q": "Find the sum of the infinite series 2 + 1 + ½ + …",
+   "ans": "S = 2/(1 − ½) = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S12",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 105,
+   "diff": "medium",
+   "q": "Write 0.777… as a rational number using a geometric series.",
+   "ans": "0.7 + 0.07 + … = 0.7/(1 − 0.1) = 7/9.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S13",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 112,
+   "diff": "medium",
+   "q": "If 5 is the harmonic mean between 2 and b, find b.",
+   "ans": "2·2b/(2 + b) = 5 ⇒ 4b = 10 + 5b ⇒ b = −10.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S14",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 112,
+   "diff": "medium",
+   "q": "Find the harmonic mean between 3 and 6.",
+   "ans": "H = 2·3·6/9 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S15",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 110,
+   "diff": "medium",
+   "q": "Find the 9th term of the H.P. 1/3, 1/5, 1/7, …",
+   "ans": "A.P. 3, 5, 7: a₉ = 19 ⇒ H.P. term 1/19.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-S16",
+   "ch": 6,
+   "sec": "6.10",
+   "page": 114,
+   "diff": "medium",
+   "q": "Find the sum Σ k² from k = 1 to 10.",
+   "ans": "10·11·21/6 = 385.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 123,
+   "diff": "easy",
+   "q": "Evaluate 8!/(6! 2!).",
+   "ans": "8·7/2 = 28.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 123,
+   "diff": "medium",
+   "q": "State the fundamental principle of counting.",
+   "ans": "If one event can occur in m ways and another in n ways, both can occur in m × n ways.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 126,
+   "diff": "medium",
+   "q": "How many signals can be given by 6 flags of different colours using 3 flags at a time?",
+   "ans": "⁶P₃ = 120.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 126,
+   "diff": "medium",
+   "q": "Find n if ⁿP₂ = 30.",
+   "ans": "n(n − 1) = 30 ⇒ n = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 127,
+   "diff": "medium",
+   "q": "How many 3-digit numbers can be formed from 1, 2, 3, 4, 5 without repetition?",
+   "ans": "⁵P₃ = 60.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 128,
+   "diff": "medium",
+   "q": "In how many ways can 6 persons sit at a round table?",
+   "ans": "(6 − 1)! = 120.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 130,
+   "diff": "medium",
+   "q": "How many arrangements of the letters of the word MISSISSIPPI are possible?",
+   "ans": "11!/(4! 4! 2!) = 34650.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S08",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "Find n if ⁿC₂ = 45.",
+   "ans": "n(n − 1)/2 = 45 ⇒ n = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S09",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "q": "How many diagonals and triangles can be formed by joining the vertices of a polygon having 15 sides?",
+   "ans": "Diagonals ¹⁵C₂ − 15 = 90; triangles ¹⁵C₃ = 455.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S10",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "q": "In how many ways can a committee of 3 be chosen from 8 persons?",
+   "ans": "⁸C₃ = 56.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-S11",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "Show that ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ for n = 5, r = 2.",
+   "ans": "⁵C₂ + ⁵C₁ = 10 + 5 = 15 = ⁶C₂.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "easy",
+   "q": "State the remainder theorem.",
+   "ans": "If a polynomial f(x) is divided by x − a, the remainder is f(a).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "easy",
+   "q": "State the factor theorem.",
+   "ans": "x − a is a factor of f(x) if and only if f(a) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "medium",
+   "q": "Find the remainder when x³ − 2x² + 3x − 4 is divided by x − 2.",
+   "ans": "f(2) = 8 − 8 + 6 − 4 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "medium",
+   "q": "When 4x³ + 2x² + kx + 13 is divided by x + 1, the remainder is 16. Find k.",
+   "ans": "f(−1) = −4 + 2 − k + 13 = 16 ⇒ k = −5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "q": "Factorize x³ − 7x + 6 using the factor theorem.",
+   "ans": "f(1) = 0 ⇒ x − 1 is a factor (f(3) = 12 ≠ 0); x³ − 7x + 6 = (x − 1)(x − 2)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "q": "Find k if x + 2 is a factor of x³ + kx² − 3x − 6.",
+   "ans": "−8 + 4k + 6 − 6 = 0 ⇒ k = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 172,
+   "diff": "medium",
+   "q": "Use synthetic division to divide x³ + 2x² − 5x − 6 by x − 2.",
+   "ans": "Coefficients 1, 2, −5, −6 with 2: 1, 4, 3, 0 ⇒ quotient x² + 4x + 3, remainder 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "A polynomial regression model is P(x) = 3x³ − 4x² + 2x − 5. If the data point at x = −1 is missing, what should be its predicted value?",
+   "ans": "P(−1) = −3 − 4 − 2 − 5 = −14.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-S09",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "medium",
+   "q": "Find the remainder when x⁴ + x³ + x² + 1 is divided by x + 1.",
+   "ans": "f(−1) = 1 − 1 + 1 + 1 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 177,
+   "diff": "easy",
+   "q": "State the fundamental law of trigonometry.",
+   "ans": "cos(α − β) = cos α cos β + sin α sin β for all angles α, β.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 180,
+   "diff": "medium",
+   "q": "Find the value of cos 15° without using tables.",
+   "ans": "cos(45° − 30°) = (1/√2)(√3/2) + (1/√2)(½) = (√3 + 1)/(2√2) = (√6 + √2)/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 180,
+   "diff": "medium",
+   "q": "Prove that cos(α + 45°) = (1/√2)(cos α − sin α).",
+   "ans": "cos α cos 45° − sin α sin 45° = (1/√2)(cos α − sin α).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 180,
+   "diff": "medium",
+   "q": "Prove that sin(α + β) sin(α − β) = sin²α − sin²β.",
+   "ans": "(sin α cos β)² − (cos α sin β)² = sin²α(1 − sin²β) − (1 − sin²α)sin²β = sin²α − sin²β.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 181,
+   "diff": "medium",
+   "q": "Prove that tan(45° + θ) = (1 + tan θ)/(1 − tan θ).",
+   "ans": "(tan 45° + tan θ)/(1 − tan 45° tan θ) with tan 45° = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 183,
+   "diff": "medium",
+   "q": "Prove that sin 210° + cos 240° + tan 225° + cot 225° = 1.",
+   "ans": "−½ − ½ + 1 + 1 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S07",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 183,
+   "diff": "medium",
+   "q": "Find the value of sin 300° and cos 330°.",
+   "ans": "sin 300° = −√3/2; cos 330° = √3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S08",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 184,
+   "diff": "medium",
+   "q": "Simplify sin(180° + θ) cos(90° + θ).",
+   "ans": "(−sin θ)(−sin θ) = sin²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S09",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 186,
+   "diff": "medium",
+   "q": "Prove that (cos 11° + sin 11°)/(cos 11° − sin 11°) = tan 56°.",
+   "ans": "Divide by cos 11°: (1 + tan 11°)/(1 − tan 11°) = tan(45° + 11°) = tan 56°.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S10",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 187,
+   "diff": "medium",
+   "q": "Prove that cos(α + β) cos(α − β) = cos²α − sin²β.",
+   "ans": "(cos α cos β)² − (sin α sin β)² = cos²α(1 − sin²β) − (1 − cos²α)sin²β = cos²α − sin²β.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S11",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 187,
+   "diff": "medium",
+   "q": "Prove that tan α + tan β = sin(α + β)/(cos α cos β).",
+   "ans": "(sin α cos β + cos α sin β)/(cos α cos β) = sin(α + β)/(cos α cos β).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S12",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "medium",
+   "q": "Prove that (sin 2θ)/(1 + cos 2θ) = tan θ.",
+   "ans": "2 sin θ cos θ/(2 cos²θ) = tan θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S13",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "medium",
+   "q": "If sin θ = 3/5 and θ is acute, find sin 2θ and cos 2θ.",
+   "ans": "cos θ = 4/5; sin 2θ = 24/25; cos 2θ = 1 − 2(9/25) = 7/25.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S14",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 192,
+   "diff": "medium",
+   "q": "Find the value of sin 22.5° using the half angle formula.",
+   "ans": "sin²22.5° = (1 − cos 45°)/2 = (2 − √2)/4 ⇒ sin 22.5° = √(2 − √2)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S15",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 195,
+   "diff": "medium",
+   "q": "Express 2 sin 3θ cos θ as a sum.",
+   "ans": "sin 4θ + sin 2θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S16",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 196,
+   "diff": "medium",
+   "q": "Express sin 5x + sin 7x as a product.",
+   "ans": "2 sin 6x cos x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-S17",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 196,
+   "diff": "medium",
+   "q": "Express cos 4θ − cos 2θ as a product.",
+   "ans": "−2 sin 3θ sin θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 200,
+   "diff": "easy",
+   "q": "Write the domain and range of y = sin x and y = cos x.",
+   "ans": "Domain R for both; range [−1, 1] for both.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 201,
+   "diff": "medium",
+   "q": "Write the domain and range of y = tan x.",
+   "ans": "Domain R − {(2n + 1)π/2 : n ∈ Z}; range R.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 202,
+   "diff": "medium",
+   "q": "Check whether f(x) = x sin x is even or odd.",
+   "ans": "f(−x) = (−x)(−sin x) = x sin x: even.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S04",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 202,
+   "diff": "medium",
+   "q": "Show that tan x is an odd function.",
+   "ans": "tan(−x) = sin(−x)/cos(−x) = −sin x/cos x = −tan x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 203,
+   "diff": "easy",
+   "q": "Define a periodic function. Give the period of cos x.",
+   "ans": "f(x + p) = f(x) for all x, p the smallest positive such number; cos x has period 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S06",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 204,
+   "diff": "medium",
+   "q": "Find the period of sin(2x − π/2).",
+   "ans": "2π/2 = π.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S07",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 204,
+   "diff": "medium",
+   "q": "Find the period of 3 tan(x/3).",
+   "ans": "π/(1/3) = 3π.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S08",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 211,
+   "diff": "medium",
+   "q": "Find the maximum and minimum values of 7 + 3 cos(x − π/4).",
+   "ans": "cos ranges −1 to 1: max 10, min 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S09",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 212,
+   "diff": "medium",
+   "q": "Find the maximum and minimum values of 1/(3 − 2 sin x).",
+   "ans": "Denominator ranges 1 to 5: max 1, min 1/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-S10",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 212,
+   "diff": "medium",
+   "q": "Find the maximum value of 2 sin x cos x.",
+   "ans": "sin 2x ≤ 1: maximum 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 219,
+   "diff": "easy",
+   "q": "What is meant by the limit of a function?",
+   "ans": "lim (x → a) f(x) = L means f(x) can be made as close to L as we like by taking x close enough to a (x ≠ a).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 220,
+   "diff": "medium",
+   "q": "Evaluate lim (x → 3) (x² − 9)/(x − 3).",
+   "ans": "(x + 3) → 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 220,
+   "diff": "medium",
+   "q": "Evaluate lim (x → 2) (x³ − 8)/(x² − 4).",
+   "ans": "(x² + 2x + 4)/(x + 2) → 12/4 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 223,
+   "diff": "medium",
+   "q": "Evaluate lim (x → 0) (√(x + 4) − 2)/x.",
+   "ans": "Rationalize: 1/(√(x + 4) + 2) → 1/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "medium",
+   "q": "Evaluate lim (n → ∞) (1 + 4/n)ⁿ.",
+   "ans": "[(1 + 4/n)^(n/4)]⁴ → e⁴.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "easy",
+   "q": "Define convergent and divergent sequences.",
+   "ans": "A sequence is convergent if its terms approach a finite limit as n → ∞; otherwise it is divergent (e.g. aₙ = n).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S07",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 225,
+   "diff": "medium",
+   "q": "Evaluate lim (x → ∞) (2x² + 3x)/(5x² − 1).",
+   "ans": "Divide by x²: 2/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "q": "Evaluate lim (θ → 0) (1 − cos θ)/θ.",
+   "ans": "2 sin²(θ/2)/θ = sin(θ/2)·(sin(θ/2)/(θ/2)) → 0·1 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S09",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "q": "Evaluate lim (x → 0) sin 7x / sin 3x.",
+   "ans": "(7/3)·(sin 7x/7x)/(sin 3x/3x) → 7/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S10",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 231,
+   "diff": "medium",
+   "q": "Find the left- and right-hand limits of f(x) = |x|/x at x = 0. Does the limit exist?",
+   "ans": "LHL = −1, RHL = 1; not equal, so the limit does not exist.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S11",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 232,
+   "diff": "medium",
+   "q": "State the conditions for a function to be continuous at x = a.",
+   "ans": "f(a) is defined, lim (x → a) f(x) exists, and lim (x → a) f(x) = f(a).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-S12",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 232,
+   "diff": "medium",
+   "q": "Find c so that f(x) = cx + 1 for x ≤ 3 and 3x − 2 for x > 3 is continuous at x = 3.",
+   "ans": "3c + 1 = 7 ⇒ c = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 237,
+   "diff": "easy",
+   "q": "What is a tangent to a curve at a point?",
+   "ans": "The limiting position of a secant through that point as the second point approaches it; its slope is the derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 239,
+   "diff": "medium",
+   "q": "A particle's position is s(t) = 4t² + 2t + 1 (miles). Find the average velocity over [2, 5].",
+   "ans": "s(5) = 111, s(2) = 21; average velocity = 90/3 = 30 miles per hour.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 241,
+   "diff": "medium",
+   "q": "Find the derivative of f(x) = x² by definition.",
+   "ans": "lim (h → 0) ((x + h)² − x²)/h = lim (2x + h) = 2x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S04",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 242,
+   "diff": "medium",
+   "q": "Find the derivative of f(x) = 1/x by definition.",
+   "ans": "lim (1/(x + h) − 1/x)/h = lim −1/(x(x + h)) = −1/x².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S05",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 242,
+   "diff": "medium",
+   "q": "Find the gradient of the curve f(x) = 3x² + 2x at x = 1.",
+   "ans": "f′(x) = 6x + 2 ⇒ f′(1) = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S06",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 245,
+   "diff": "medium",
+   "q": "Differentiate y = x⁵ − 3x³ + 2x + 5 with respect to x.",
+   "ans": "5x⁴ − 9x² + 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S07",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 245,
+   "diff": "medium",
+   "q": "Differentiate y = 1/x³ + 1/x² + 3x + 5 with respect to x.",
+   "ans": "−3/x⁴ − 2/x³ + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S08",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 249,
+   "diff": "medium",
+   "q": "Differentiate (x² + 1)(x³ − 2x) with respect to x.",
+   "ans": "2x(x³ − 2x) + (x² + 1)(3x² − 2) = 5x⁴ − 3x² − 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S09",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 250,
+   "diff": "medium",
+   "q": "Differentiate (2x − 3)/(2x + 1) with respect to x.",
+   "ans": "[2(2x + 1) − 2(2x − 3)]/(2x + 1)² = 8/(2x + 1)².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S10",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 251,
+   "diff": "medium",
+   "q": "Differentiate √(x² + 1) with respect to x.",
+   "ans": "½(x² + 1)^(−½)·2x = x/√(x² + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S11",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 251,
+   "diff": "medium",
+   "q": "Differentiate (3x² − 2)⁵ with respect to x.",
+   "ans": "5(3x² − 2)⁴·6x = 30x(3x² − 2)⁴.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-S12",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 247,
+   "diff": "medium",
+   "q": "Is every continuous function differentiable? Give an example.",
+   "ans": "No; f(x) = |x| is continuous at 0 but not differentiable there (left and right derivatives −1 and 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S01",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 261,
+   "diff": "easy",
+   "q": "Find the magnitude and unit vector of v = 2î + 3ĵ − 6k̂.",
+   "ans": "|v| = 7; v̂ = (2î + 3ĵ − 6k̂)/7.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 262,
+   "diff": "medium",
+   "q": "If u = 2î + 3ĵ + k̂, v = 4î + 6ĵ + 2k̂ and w = −6î − 9ĵ − 3k̂, show that u, v and w are parallel.",
+   "ans": "v = 2u and w = −3u, so all are scalar multiples of u.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S03",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 263,
+   "diff": "medium",
+   "q": "Find c so that |cî + (c + 1)ĵ + 2k̂| = 3.",
+   "ans": "c² + (c + 1)² + 4 = 9 ⇒ 2c² + 2c − 4 = 0 ⇒ c = 1 or −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S04",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 264,
+   "diff": "medium",
+   "q": "Find the direction cosines of v = 2î − ĵ + 2k̂.",
+   "ans": "|v| = 3: 2/3, −1/3, 2/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S05",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 266,
+   "diff": "medium",
+   "q": "Find the angle between a = î + ĵ and b = ĵ + k̂.",
+   "ans": "cos θ = 1/(√2·√2) = ½ ⇒ θ = 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S06",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 267,
+   "diff": "medium",
+   "q": "Find α so that 2î + αĵ + 5k̂ and 3î + ĵ + αk̂ are perpendicular.",
+   "ans": "6 + α + 5α = 0 ⇒ α = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S07",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 268,
+   "diff": "medium",
+   "q": "Find the projection of a = 2î + 3ĵ + k̂ along b = î + 2ĵ + 2k̂.",
+   "ans": "a·b/|b| = (2 + 6 + 2)/3 = 10/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S08",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 273,
+   "diff": "medium",
+   "q": "Find the work done when a constant force F = 2î + 5ĵ + 3k̂ moves an object from P₁(2, −3, 1) to P₂(7, 5, 3).",
+   "ans": "d = 5î + 8ĵ + 2k̂; W = 10 + 40 + 6 = 56 units.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S09",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 274,
+   "diff": "medium",
+   "q": "Find a × b if a = î + 2ĵ − k̂ and b = 2î − ĵ + k̂.",
+   "ans": "a × b = (2 − 1)î − (1 + 2)ĵ + (−1 − 4)k̂ = î − 3ĵ − 5k̂.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S10",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 276,
+   "diff": "medium",
+   "q": "Find the area of the parallelogram with adjacent sides a = î + ĵ and b = ĵ + k̂.",
+   "ans": "a × b = î − ĵ + k̂; area √3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S11",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 277,
+   "diff": "medium",
+   "q": "Show that |a × b|² = |a|²|b|² − (a·b)².",
+   "ans": "|a × b|² = |a|²|b|² sin²θ = |a|²|b|²(1 − cos²θ) = |a|²|b|² − (a·b)².",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-S12",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 275,
+   "diff": "medium",
+   "q": "Show that a × b = −(b × a) for a = î + ĵ and b = ĵ.",
+   "ans": "a × b = k̂; b × a = −k̂.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "M11-C1-LA01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If z₁ = x + yi and z₂ = a + bi, find x, y, a and b such that z₁ + z₂ = 10 + 4i and z₁ − z₂ = 6 + 2i.",
+   "ans": "Adding: 2z₁ = 16 + 6i ⇒ z₁ = 8 + 3i; subtracting: 2z₂ = 4 + 2i ⇒ z₂ = 2 + i. x = 8, y = 3, a = 2, b = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the square roots of 3 − 4i and verify your answer.",
+   "ans": "x² − y² = 3, 2xy = −4 ⇒ x² = 4 ⇒ ±(2 − i). Check: (2 − i)² = 4 − 4i − 1 = 3 − 4i.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 9,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Factorize z⁴ + 81 into linear factors.",
+   "ans": "z⁴ + 81 = (z² + 9)² − 18z² = (z² − 3√2 z + 9)(z² + 3√2 z + 9); roots (3/√2)(±1 ± i): linear factors (z − 3(1 + i)/√2)(z − 3(1 − i)/√2)(z + 3(1 + i)/√2)(z + 3(1 − i)/√2).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 10,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve 2z² − 3z + 5 = 0 by completing the square.",
+   "ans": "z² − (3/2)z = −5/2 ⇒ (z − 3/4)² = −31/16 ⇒ z = (3 ± √31 i)/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 8,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If 1 + i is a root of z³ − 4z² + 6z − 4 = 0, find the other roots.",
+   "ans": "1 − i is also a root; (z − 1 − i)(z − 1 + i) = z² − 2z + 2; dividing gives z − 2. Roots: 1 ± i, 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that the complex cube roots of unity are ω and ω², and that 1 + ω + ω² = 0 and ω³ = 1.",
+   "ans": "x³ = 1 ⇒ x = 1, (−1 ± √3 i)/2. Squaring (−1 + √3 i)/2 gives (−1 − √3 i)/2 = ω². Sum = 1 − 1 = 0; product ω·ω² = (1 + 3)/4 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA07",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If ω is a complex cube root of unity, show that (1 − ω)(1 − ω²)(1 − ω⁴)(1 − ω⁸) = 9.",
+   "ans": "ω⁴ = ω, ω⁸ = ω²: [(1 − ω)(1 − ω²)]² = 3² = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LA08",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 13,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the four fourth roots of 81 and verify that their sum is zero and product is −81.",
+   "ans": "x⁴ − 81 = (x² − 9)(x² + 9): ±3, ±3i. Sum 0; product 3(−3)(3i)(−3i) = −81.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LA01",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 55,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that |a−b−c  2a  2a; 2b  b−c−a  2b; 2c  2c  c−a−b| = (a + b + c)³.",
+   "ans": "R₁ + R₂ + R₃: first row becomes (a + b + c)(1, 1, 1); take common. C₂ − C₁, C₃ − C₁ give lower triangular with diagonal 1, −(a + b + c), −(a + b + c); value (a + b + c)³.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LA02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 55,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Without expansion, show that |1 a a²; 1 b b²; 1 c c²| = (a − b)(b − c)(c − a).",
+   "ans": "R₂ − R₁, R₃ − R₁; take (b − a), (c − a) common; expand: (b − a)(c − a)(c − b) = (a − b)(b − c)(c − a).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LA03",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 57,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the inverse of A = [1 2 3; 0 1 4; 5 6 0] using the adjoint method.",
+   "ans": "|A| = 1; adj A = [−24 18 5; 20 −15 −4; −5 4 1]; A⁻¹ = adj A.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LA04",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 58,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If A = [1 2; 3 4] and B = [2 0; 1 1], verify (AB)⁻¹ = B⁻¹A⁻¹.",
+   "ans": "AB = [4 2; 10 4], |AB| = −4, (AB)⁻¹ = [−1 ½; 5/2 −1]; B⁻¹A⁻¹ = (½[1 0; −1 2])(−½[4 −2; −3 1]) gives the same.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LA05",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 69,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve by Cramer's rule: x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2.",
+   "ans": "|A| = 7; Dx = 7, Dy = 14, Dz = 21 ⇒ x = 1, y = 2, z = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LA06",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 67,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve by matrix inversion method: 2x + y = 7, x + 3y = 11.",
+   "ans": "|A| = 5; A⁻¹ = (1/5)[3 −1; −1 2]; X = (1/5)(21 − 11, −7 + 22) = (2, 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA01",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 102,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "For what value of n is (aⁿ⁺¹ + bⁿ⁺¹)/(aⁿ + bⁿ) the positive geometric mean between a and b?",
+   "ans": "Set equal to √(ab) = a^½ b^½: aⁿ⁺¹ + bⁿ⁺¹ = a^(n+½)b^½ + a^½b^(n+½) ⇒ a^(n+½)(a^½ − b^½) = b^(n+½)(a^½ − b^½) ⇒ (a/b)^(n+½) = 1 ⇒ n = −½.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 91,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find three numbers in A.P. whose sum is 24 and product is 440.",
+   "ans": "a − d, a, a + d: 3a = 24 ⇒ a = 8; 8(64 − d²) = 440 ⇒ d = ±3: 5, 8, 11.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA03",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 96,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the sum of all integers between 100 and 1000 that are divisible by 9.",
+   "ans": "108, 117, …, 999: n = 100; S = 50(108 + 999) = 55350.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 100,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find four numbers in G.P. whose sum is 15 and the sum of whose squares is 85.",
+   "ans": "a(1 + r + r² + r³) = 15, a²(1 + r² + r⁴ + r⁶) = 85 ⇒ r = 2, a = 1: 1, 2, 4, 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA05",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 105,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If y = x/2 + x²/4 + x³/8 + …, |x| < 2, show that x = 2y/(1 + y).",
+   "ans": "y = (x/2)/(1 − x/2) = x/(2 − x) ⇒ 2y − xy = x ⇒ x = 2y/(1 + y).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA06",
+   "ch": 6,
+   "sec": "6.9",
+   "page": 112,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If A, G and H are the A.M., G.M. and H.M. between two positive numbers a and b, show that G² = AH and A ≥ G ≥ H.",
+   "ans": "AH = ((a + b)/2)(2ab/(a + b)) = ab = G². A − G = (√a − √b)²/2 ≥ 0; G ≥ H since G/H = A/G ≥ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LA07",
+   "ch": 6,
+   "sec": "6.10",
+   "page": 114,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Sum the series 1·2 + 2·3 + 3·4 + … to n terms.",
+   "ans": "Σ k(k + 1) = Σk² + Σk = n(n + 1)(2n + 1)/6 + n(n + 1)/2 = n(n + 1)(n + 2)/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LA01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 28,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find graphically and algebraically the points of intersection of y = x² − 4 and y = 2x − 1.",
+   "ans": "x² − 2x − 3 = 0 ⇒ x = 3, −1: (3, 5) and (−1, −3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LA01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 36,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the inverse of f(x) = x² − 4x + 5, x ≥ 2, and verify that f(f⁻¹(x)) = x.",
+   "ans": "y = (x − 2)² + 1 ⇒ x = 2 + √(y − 1); f⁻¹(x) = 2 + √(x − 1), x ≥ 1. f(f⁻¹(x)) = (√(x − 1))² + 1 = x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LA01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 82,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve (x² + 1)/(x³ + 1) into partial fractions.",
+   "ans": "x³ + 1 = (x + 1)(x² − x + 1); x = −1 gives A = 2/3; x²: A + B = 1 ⇒ B = 1/3; constant: A + C = 1 ⇒ C = 1/3. Answer: 2/(3(x + 1)) + (x + 1)/(3(x² − x + 1)).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LA02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 23,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If f(x) = (x − 1)/(x + 1), x ≠ −1, show that f(f(x)) = −1/x.",
+   "ans": "f(f(x)) = ((x − 1)/(x + 1) − 1)/((x − 1)/(x + 1) + 1) = (−2)/(2x) = −1/x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LA02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the vertex, axis of symmetry and maximum value of f(x) = −x² + 6x − 5 and sketch its graph.",
+   "ans": "x = 3, f(3) = 4: vertex (3, 4), axis x = 3, maximum 4; x-intercepts 1 and 5, y-intercept −5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LA02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 80,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve (2x + 1)/((x − 1)(x + 2)(x + 3)) into partial fractions.",
+   "ans": "A = 3/(3·4) = 1/4; B = −3/((−3)(1)) = 1; C = −5/((−4)(−1)) = −5/4. Answer 1/(4(x − 1)) + 1/(x + 2) − 5/(4(x + 3)).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LA01",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "How many committees of 4 can be formed from 7 boys and 5 girls if each committee has exactly 2 girls?",
+   "ans": "⁵C₂·⁷C₂ = 10 × 21 = 210.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LA02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 127,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "How many numbers between 100 and 1000 can be formed using the digits 0, 1, 2, 3, 4, 5 without repetition? How many of them are divisible by 5?",
+   "ans": "Hundreds digit non-zero: 5 × 5 × 4 = 100. Ending in 0: 5 × 4 = 20; ending in 5: 4 × 4 = 16; divisible by 5: 36.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LB01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 22,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the domain and range of f(x) = √(4 − x²) and draw its graph.",
+   "ans": "4 − x² ≥ 0 ⇒ domain [−2, 2]; y = √(4 − x²) is the upper semicircle of radius 2; range [0, 2].",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LB02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 25,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that f(x) = 2x + 3 is one-one and onto from R to R. Find f⁻¹(x).",
+   "ans": "f(x₁) = f(x₂) ⇒ x₁ = x₂; for any y, x = (y − 3)/2 gives f(x) = y. f⁻¹(x) = (x − 3)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LB03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If f(x) = x² − 1 and g(x) = 2x + 3, find f∘g(x), g∘f(x) and show that f∘g ≠ g∘f.",
+   "ans": "f(g(x)) = (2x + 3)² − 1 = 4x² + 12x + 8; g(f(x)) = 2x² + 1; not equal.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LB04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 28,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the points of intersection of the line y = x + 1 and the parabola y = x² − 1 graphically and algebraically.",
+   "ans": "x² − x − 2 = 0 ⇒ x = 2, −1: points (2, 3) and (−1, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C2-LB05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 30,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Draw the graph of y = √x and y = √(x − 2) and write their domains and ranges.",
+   "ans": "y = √x: domain [0, ∞), range [0, ∞). y = √(x − 2): same curve shifted 2 units right; domain [2, ∞), range [0, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LB01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 35,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Sketch the graph of f(x) = x² − 2x − 3, showing the vertex, axis of symmetry and intercepts.",
+   "ans": "Vertex (1, −4), axis x = 1, x-intercepts −1 and 3, y-intercept −3; opens upward; minimum value −4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LB02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 38,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve |x² − 3x + 2| > 4 graphically or algebraically.",
+   "ans": "x² − 3x − 2 > 0 ⇒ x < (3 − √17)/2 or x > (3 + √17)/2 (the other case has no solution).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LB03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 37,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve x² − 2x − 8 ≥ 0 and represent the solution on a number line.",
+   "ans": "(x − 4)(x + 2) ≥ 0 ⇒ x ≤ −2 or x ≥ 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LB04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 40,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve (x² + 3x)² − 2(x² + 3x) − 8 = 0.",
+   "ans": "Put y = x² + 3x: y² − 2y − 8 = 0 ⇒ y = 4 or −2. x² + 3x − 4 = 0 ⇒ x = 1, −4; x² + 3x + 2 = 0 ⇒ x = −1, −2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C3-LB05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 41,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve √(x + 5) + √(x + 21) = √(6x + 40).",
+   "ans": "Square: 2x + 26 + 2√((x + 5)(x + 21)) = 6x + 40 ⇒ √(x² + 26x + 105) = 2x + 7 ⇒ 3x² + 2x − 56 = 0 ⇒ x = 4 or −14/3; check: x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LB01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 81,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve (x² − 10x + 13)/((x − 1)(x² − 5x + 6)) into partial fractions.",
+   "ans": "Denominator (x − 1)(x − 2)(x − 3): A = 4/2 = 2, B = (4 − 20 + 13)/(1·(−1)) = 3, C = (9 − 30 + 13)/(2·1) = −4. Answer: 2/(x − 1) + 3/(x − 2) − 4/(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LB02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 82,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve (4x² + 8x)/((x + 1)²(x − 1)) into partial fractions.",
+   "ans": "C/(x − 1): C = 12/4 = 3; B/(x + 1)²: B = (4 − 8)/(−2) = 2; A from x²: 4 = A + C ⇒ A = 1. Answer 1/(x + 1) + 2/(x + 1)² + 3/(x − 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LB03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 83,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve (3x + 7)/((x² + 1)(x + 3)) into partial fractions.",
+   "ans": "3x + 7 = A(x² + 1) + (Bx + C)(x + 3). x = −3: 10A = −2 ⇒ A = −1/5; x²: A + B = 0 ⇒ B = 1/5; constant: A + 3C = 7 ⇒ C = 12/5. Answer −1/(5(x + 3)) + (x + 12)/(5(x² + 1)).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LB04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 84,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve x³/((x − 1)(x − 2)) into partial fractions.",
+   "ans": "Improper: x³ = (x + 3)(x² − 3x + 2) + (7x − 6); (7x − 6)/((x − 1)(x − 2)) = −1/(x − 1) + 8/(x − 2). Answer x + 3 − 1/(x − 1) + 8/(x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C5-LB05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 85,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Resolve 1/((x² + 1)(x² + 4)) into partial fractions.",
+   "ans": "Put y = x²: 1/((y + 1)(y + 4)) = (1/3)/(y + 1) − (1/3)/(y + 4): 1/(3(x² + 1)) − 1/(3(x² + 4)).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LB01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 127,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "How many numbers between 100 and 1000 can be formed using the digits 0, 1, 2, 3, 4, 5 without repetition? How many of them are divisible by 5?",
+   "ans": "Total 5 × 5 × 4 = 100; divisible by 5: ending 0 → 20, ending 5 → 16; 36.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LB02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 128,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "In how many ways can 5 boys and 4 girls sit in a row so that the girls sit together? Also find the number of ways they sit at a round table.",
+   "ans": "Treat girls as one unit: 6!·4! = 17280. Round table (all 9): 8! = 40320.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LB03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 130,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "How many words can be formed from the letters of the word ARTICLE so that the vowels occupy the even places?",
+   "ans": "Vowels A, I, E in 3 even places: 3!; consonants R, T, C, L in 4 odd places: 4!; 6 × 24 = 144.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LB04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A committee of 5 is to be formed from 6 men and 4 women. In how many ways can it be formed so that it has at least 2 women?",
+   "ans": "²: ⁴C₂·⁶C₃ = 120; 3: ⁴C₃·⁶C₂ = 60; 4: ⁴C₄·⁶C₁ = 6; total 186.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LB05",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 133,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ.",
+   "ans": "n!/(r!(n − r)!) + n!/((r − 1)!(n − r + 1)!) = n!(n − r + 1 + r)/(r!(n − r + 1)!) = (n + 1)!/(r!(n + 1 − r)!).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C7-LB06",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 134,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the number of diagonals of a 12-sided polygon. How many triangles can be formed by joining its vertices?",
+   "ans": "¹²C₂ − 12 = 54; ¹²C₃ = 220.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LB01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that |z₁z₂| = |z₁||z₂| for z₁ = 3 + 4i and z₂ = 1 − i.",
+   "ans": "z₁z₂ = 7 + i, |z₁z₂| = √50 = 5√2; |z₁||z₂| = 5·√2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LB01",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 53,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find x if |x 1 1; 1 x 1; 1 1 x| = 0.",
+   "ans": "(x + 2)(x − 1)² = 0 ⇒ x = −2 or 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C1-LB02",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 12,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If ω is a complex cube root of unity, evaluate (1 + ω)(1 + ω²)(1 + ω⁴)(1 + ω⁸).",
+   "ans": "1 + ω = −ω², 1 + ω² = −ω: [(−ω²)(−ω)]² = (ω³)² = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C4-LB02",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 57,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If A = [3 2; 1 1], show that A² − 4A + I = 0 and hence find A⁻¹.",
+   "ans": "A² = [11 8; 4 3]; A² − 4A + I = 0 ⇒ A⁻¹ = 4I − A = [1 −2; −1 3].",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LB01",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 100,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The sum of three numbers in G.P. is 26 and their product is 216. Find the numbers.",
+   "ans": "a/r · a · ar = 216 ⇒ a = 6; 6/r + 6 + 6r = 26 ⇒ 3r² − 10r + 3 = 0 ⇒ r = 3 or ⅓: 2, 6, 18.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C6-LB02",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 97,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "How many terms of the series −7 − 5 − 3 − … amount to 65?",
+   "ans": "(n/2)(−14 + 2(n − 1)) = 65 ⇒ n² − 8n − 65 = 0 ⇒ n = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 178,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State and prove the fundamental law of trigonometry: cos(α − β) = cos α cos β + sin α sin β.",
+   "ans": "Points A(cos α, sin α), B(cos β, sin β) on the unit circle; rotate so B goes to (1, 0) and A to (cos(α − β), sin(α − β)). Equal chord lengths by distance formula: 2 − 2(cos α cos β + sin α sin β) = 2 − 2cos(α − β).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 183,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Simplify sin(180° + θ) cos(270° + θ) + cos(180° + θ) sin(270° + θ) and evaluate it for θ = 30°.",
+   "ans": "(−sin θ)(sin θ) + (−cos θ)(−cos θ) = cos²θ − sin²θ = cos 2θ; for θ = 30°: ½.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA03",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that (1 + sin 2θ − cos 2θ)/(1 + sin 2θ + cos 2θ) = tan θ.",
+   "ans": "Numerator 2 sin²θ + 2 sin θ cos θ = 2 sin θ(sin θ + cos θ); denominator 2 cos²θ + 2 sin θ cos θ = 2 cos θ(cos θ + sin θ); ratio tan θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA04",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 193,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If cos θ = −4/5 and θ lies in the third quadrant, find sin(θ/2), cos(θ/2) and tan(θ/2).",
+   "ans": "θ/2 in the second quadrant: sin(θ/2) = √((1 + 4/5)/2) = 3/√10; cos(θ/2) = −√((1 − 4/5)/2) = −1/√10; tan(θ/2) = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA05",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 196,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that (sin θ + sin 3θ + sin 5θ + sin 7θ)/(cos θ + cos 3θ + cos 5θ + cos 7θ) = tan 4θ.",
+   "ans": "Pair: sin 7θ + sin θ = 2 sin 4θ cos 3θ, sin 5θ + sin 3θ = 2 sin 4θ cos θ; cosines give 2 cos 4θ(cos 3θ + cos θ); ratio tan 4θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA06",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 197,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that cos 20° cos 40° cos 60° cos 80° = 1/16.",
+   "ans": "cos 60° = ½. Multiply and divide cos 20° cos 40° cos 80° by 2 sin 20° and use 2 sin A cos A = sin 2A three times: sin 160°/(8 sin 20°) = 1/8. Product = ½ × 1/8 = 1/16.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LA07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 180,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If sin α = 4/5 and cos β = 40/41, where 0 < α < π/2 and 0 < β < π/2, find sin(α − β) and cos(α + β).",
+   "ans": "cos α = 3/5, sin β = 9/41. sin(α − β) = (4/5)(40/41) − (3/5)(9/41) = 133/205. cos(α + β) = (3/5)(40/41) − (4/5)(9/41) = 84/205.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LA01",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 242,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the derivative of f(x) = √x from first principles.",
+   "ans": "lim (√(x + h) − √x)/h = lim 1/(√(x + h) + √x) = 1/(2√x).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LA02",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 242,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the derivative of f(x) = x³ + 2x by definition.",
+   "ans": "[(x + h)³ + 2(x + h) − x³ − 2x]/h = 3x² + 3xh + h² + 2 → 3x² + 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LA03",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 245,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Prove that d/dx (xⁿ) = nxⁿ⁻¹ for n ∈ N using the definition of derivative.",
+   "ans": "((x + h)ⁿ − xⁿ)/h = [nxⁿ⁻¹h + ⁿC₂xⁿ⁻²h² + … + hⁿ]/h → nxⁿ⁻¹ as h → 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LA04",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 251,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Differentiate y = (x² + 1)(x³ − 1)/x² with respect to x.",
+   "ans": "y = (x⁵ + x³ − x² − 1)/x² = x³ + x − 1 − x⁻²; dy/dx = 3x² + 1 + 2/x³.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LA05",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 250,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Differentiate y = (1 + x²)/(1 − x²) and find dy/dx at x = 2.",
+   "ans": "dy/dx = [2x(1 − x²) + 2x(1 + x²)]/(1 − x²)² = 4x/(1 − x²)²; at x = 2: 8/9.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LA06",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 251,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If y = √x − 1/√x, show that 2x dy/dx + y = 2√x.",
+   "ans": "dy/dx = 1/(2√x) + 1/(2x√x); 2x dy/dx = √x + 1/√x; adding y gives 2√x.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-LA01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 172,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use synthetic division to find the quotient and remainder when 2x⁴ − 3x³ + x − 7 is divided by x − 2. Hence find f(2).",
+   "ans": "Coefficients 2, −3, 0, 1, −7 with 2: 2, 1, 2, 5, 3. Quotient 2x³ + x² + 2x + 5, remainder 3 = f(2).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LA01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 232,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find a and b so that f(x) = ax + 1 for x < 1, 3 for x = 1, x² + b for x > 1 is continuous at x = 1.",
+   "ans": "a + 1 = 3 ⇒ a = 2; 1 + b = 3 ⇒ b = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-LA01",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 204,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the periods of (i) sin(3x/2) (ii) 2 cos(4x − π/3) (iii) tan(x/4) and state which of sin x, cos x, x sin x and tan x are even or odd.",
+   "ans": "(i) 4π/3 (ii) π/2 (iii) 4π. cos x and x sin x are even; sin x and tan x are odd.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-LA02",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 212,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the maximum and minimum values of (i) 3 − 2 sin x (ii) 1/(2 + cos x), and the values of x in [0, 2π] where they occur.",
+   "ans": "(i) max 5 at x = 3π/2, min 1 at x = π/2. (ii) max 1 at x = π, min 1/3 at x = 0, 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-LA02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find k if x − 2 is a factor of x³ − kx² + 3x − 2, and then factorize the polynomial.",
+   "ans": "8 − 4k + 6 − 2 = 0 ⇒ k = 3; x³ − 3x² + 3x − 2 = (x − 2)(x² − x + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LA02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 223,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate lim (x → 1) (x³ − 1)/(x − 1) and lim (x → 0) (sin 5x)/(sin 2x).",
+   "ans": "x² + x + 1 → 3; (5/2)(sin 5x/5x)/(sin 2x/2x) → 5/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LA01",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 263,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the distance between P(2, −1, 3) and Q(−1, 3, 3) and the unit vector along PQ.",
+   "ans": "PQ = −3î + 4ĵ; |PQ| = 5; unit vector (−3î + 4ĵ)/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LA02",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 267,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the angle between the vectors u = 2î − ĵ + k̂ and v = −î + ĵ.",
+   "ans": "u·v = −3; |u| = √6, |v| = √2; cos θ = −3/√12 = −√3/2 ⇒ θ = 150°.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-LB01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the factor theorem to factorize x³ − 6x² + 11x − 6 completely.",
+   "ans": "f(1) = 0, f(2) = 0, f(3) = 0 ⇒ (x − 1)(x − 2)(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-LB02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 171,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find a and b if x² − 1 is a factor of x³ + ax² + bx − 2.",
+   "ans": "f(1) = 1 + a + b − 2 = 0, f(−1) = −1 + a − b − 2 = 0 ⇒ a = 2, b = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-LB03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 170,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "When x³ + ax² + bx + 6 is divided by x − 1 and x + 2, the remainders are 4 and −14 respectively. Find a and b.",
+   "ans": "1 + a + b + 6 = 4 ⇒ a + b = −3; −8 + 4a − 2b + 6 = −14 ⇒ 2a − b = −6 ⇒ a = −3, b = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C9-LB04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 174,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The profit of a shop is modelled by P(x) = x³ − 6x² + 11x − 6 (thousand rupees) for x units. Using the factor theorem, find the sales levels at which the profit is zero.",
+   "ans": "P(1) = P(2) = P(3) = 0 ⇒ x = 1, 2, 3 units.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LB01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 232,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Given f(x) = 2x + 3 for x < 1 and f(x) = x² + 4 for x ≥ 1, discuss the limit and continuity of f at x = 1.",
+   "ans": "LHL = 5, RHL = 5, f(1) = 5: limit exists and f is continuous at x = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LB02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 233,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Discuss the continuity of f(x) = (x² − 4)/(x − 2) for x ≠ 2 and f(2) = 3 at x = 2.",
+   "ans": "lim (x → 2) = 4 ≠ f(2) = 3: discontinuous at x = 2 (removable).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LB03",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 223,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate (i) lim (x → 0) (√(x + a) − √a)/x (ii) lim (x → −1) (x³ − x)/(x + 1).",
+   "ans": "(i) 1/(2√a); (ii) x(x − 1) → (−1)(−2) = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LB04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 228,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate (i) lim (θ → 0) (1 − cos θ)/sin²θ (ii) lim (x → 0) tan x / x.",
+   "ans": "(i) (1 − cos θ)/((1 − cos θ)(1 + cos θ)) → ½; (ii) (sin x/x)(1/cos x) → 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LB05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 224,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate (i) lim (n → ∞) (1 + 1/(2n))ⁿ (ii) lim (x → 0) (1 + 3x)^(2/x).",
+   "ans": "(i) e^½; (ii) e⁶.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C12-LB06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 225,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate lim (x → +∞) (√(x² + x) − x).",
+   "ans": "Rationalize: x/(√(x² + x) + x) = 1/(√(1 + 1/x) + 1) → ½.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LB01",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 267,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If |a| = 3, |b| = 4 and |a + b| = 5, find the angle between a and b.",
+   "ans": "25 = 9 + 16 + 2a·b ⇒ a·b = 0 ⇒ θ = 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LB02",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 268,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that the angle in a semicircle is a right angle using vectors.",
+   "ans": "Centre O, radius vectors a and −a to ends of the diameter, r to point P: (r − a)·(r + a) = |r|² − |a|² = 0, so the chords are perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LB03",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 276,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the area of the triangle with vertices A(1, −1, 1), B(2, 1, −1) and C(−1, 1, 2).",
+   "ans": "AB = î + 2ĵ − 2k̂, AC = −2î + 2ĵ + k̂; AB × AC = 6î + 3ĵ + 6k̂; area = ½·9 = 9/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LB04",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 277,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find a unit vector perpendicular to both a = 2î − 3ĵ + k̂ and b = î + 4ĵ − 2k̂, and the sine of the angle between them.",
+   "ans": "a × b = 2î + 5ĵ + 11k̂, |a × b| = √150 = 5√6; unit vector (2î + 5ĵ + 11k̂)/(5√6); sin θ = 5√6/(√14·√21) = 5/7.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C14-LB05",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 264,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the direction cosines of the vector from P(2, 1, 5) to Q(1, 3, 1) and verify that l² + m² + n² = 1.",
+   "ans": "PQ = −î + 2ĵ − 4k̂, |PQ| = √21; l, m, n = −1/√21, 2/√21, −4/√21; sum of squares = 21/21 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-LB01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 201,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Write the domain and range of all six trigonometric functions.",
+   "ans": "sin, cos: R, [−1, 1]; tan: R − {(2n + 1)π/2}, R; cot: R − {nπ}, R; sec: R − {(2n + 1)π/2}, (−∞, −1] ∪ [1, ∞); cosec: R − {nπ}, (−∞, −1] ∪ [1, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C11-LB02",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 212,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the maximum and minimum values of 5 + 3 sin(2x − π/4) and its period.",
+   "ans": "max 8, min 2; period π.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LB01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 183,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Simplify cos(90° + θ) sec(−θ) tan(180° − θ) / (sec(360° − θ) sin(180° + θ) cot(90° − θ)).",
+   "ans": "= (−sin θ)(sec θ)(−tan θ)/(sec θ (−sin θ)(tan θ)) = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C10-LB02",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 191,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that (cos θ − cos 3θ)/(sin 3θ − sin θ) = tan 2θ.",
+   "ans": "cos θ − cos 3θ = 2 sin 2θ sin θ; sin 3θ − sin θ = 2 cos 2θ sin θ; ratio tan 2θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LB01",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 242,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the derivative of f(x) = 1/x² from first principles.",
+   "ans": "[1/(x + h)² − 1/x²]/h = −(2x + h)/(x²(x + h)²) → −2/x³.",
+   "status": "draft"
+  },
+  {
+   "id": "M11-C13-LB02",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 250,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Differentiate (√x + 2)(1 − 1/√x) with respect to x.",
+   "ans": "y = √x − 1 + 2 − 2/√x = √x + 1 − 2x^(−½); dy/dx = 1/(2√x) + x^(−3/2).",
+   "status": "draft"
+  }
+ ]
+}
