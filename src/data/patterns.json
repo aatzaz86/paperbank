@@ -6493,6 +6493,266 @@
      "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
     }
    ]
+  },
+  {
+   "subject": "islamiat",
+   "class": 11,
+   "total": 50,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 100
+   },
+   "source": "PECTAA ALP Notification 1239 (06 Nov 2026), Grade 11 Islamiat (Lazmi), annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "قرآن مجید و حدیثِ نبوی ﷺ",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "ایمانیات و عبادات",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "سیرتِ نبوی ﷺ",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "اخلاق و آداب",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "حسنِ معاملات و معاشرت",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "ہدایت کے سرچشمے اور مشاہیرِ اسلام",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "اسلامی تعلیمات اور عصرِ حاضر کے تقاضے",
+     "excluded": false
+    }
+   ],
+   "topic_exclusions": "ALP 1239: ahadith 3, 5, 8, 12; ch. 4 (ج) معاشرتی تعلقات کے اخلاق و آداب؛ ch. 5 (ب) وراثت؛ ch. 6 (ج) صوفیہ کرامؒ؛ ch. 7 (ب) نظامِ اسلام کی نشاۃِ ثانیہ",
+   "notes": "Official ALP model paper 2027 (PECTAA): 2 hours in all (objective time assumed 20 min). Short and long questions from the book's exercises; hadith translation only from the 11 selected ahadith of chapter 1. Long questions: (i) ch. 1 or 3, (ii) ch. 2, (iii) ch. 4 or 5, (iv) ch. 6 or 7. Paper prints in Urdu.",
+   "print_lang": "ur",
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "سوال نمبر ۱:",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "mcq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        2
+       ],
+       "n": 3
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        3
+       ],
+       "n": 2
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "سوال نمبر ۲:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے پانچ سوالوں کے مختصر جواب دیجیے۔",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        1
+       ],
+       "n": 2
+      },
+      {
+       "kind": "sq",
+       "units": [
+        2
+       ],
+       "n": 3
+      },
+      {
+       "kind": "sq",
+       "units": [
+        3
+       ],
+       "n": 3
+      }
+     ],
+     "head": "حصہ دوم"
+    },
+    {
+     "id": "Q3",
+     "label": "سوال نمبر ۳:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے پانچ سوالوں کے مختصر جواب دیجیے۔",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        4
+       ],
+       "n": 2
+      },
+      {
+       "kind": "sq",
+       "units": [
+        5
+       ],
+       "n": 2
+      },
+      {
+       "kind": "sq",
+       "units": [
+        6
+       ],
+       "n": 2
+      },
+      {
+       "kind": "sq",
+       "units": [
+        7
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "سوال نمبر ۴:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سی دو احادیثِ مبارکہ کا اردو ترجمہ کیجیے۔",
+     "marks_each": 2,
+     "given": 4,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "hadith",
+       "units": [
+        1
+       ],
+       "n": 4
+      }
+     ],
+     "head": "حصہ سوم"
+    },
+    {
+     "id": "Q5",
+     "label": "سوال نمبر ۵:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے دو سوالات کے تفصیلی جواب دیجیے۔",
+     "marks_each": 8,
+     "given": 4,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "long",
+       "units": [
+        1,
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "long",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "long",
+       "units": [
+        4,
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "long",
+       "units": [
+        6,
+        7
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
   }
  ]
 }
