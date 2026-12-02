@@ -49,7 +49,7 @@ export const PAPER_CSS = `
 .paper .row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .paper .row>.txt{flex:1}
 .paper .long{margin:12px 0 4px}
-.paper .long .lhead{font-weight:700}
+.paper .long .lhead{font-weight:700;display:flex;justify-content:space-between;gap:8px}
 .paper .lpart{display:grid;grid-template-columns:2.4em 1fr auto auto;gap:8px;align-items:start;margin-block:6px;margin-inline:1.2em 0}
 .paper .lpart .mk{white-space:nowrap;font-weight:700}
 .paper .qtag{display:inline-block;font:600 11.5px/1.4 "Hanken Grotesk",sans-serif;color:#7a4a00;background:#fff3d6;border:1px solid #f0d9a6;border-radius:6px;padding:0 6px;margin-inline-start:4px;vertical-align:1px;direction:ltr}

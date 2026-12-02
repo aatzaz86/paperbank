@@ -172,7 +172,10 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
 
   const longSection = (s: PaperSection, i: number) => (
     <div className="long" key={s.id}>
-      <div className="lhead"><bdi dir="ltr">{longStartNo + i}.</bdi></div>
+      <div className="lhead">
+        <bdi dir="ltr">{longStartNo + i}.</bdi>
+        {s.slots.length > 1 && <span className="mk"><bdi dir="ltr">({s.slots.map((sl) => sl.marks).join(" + ")} = {s.slots.reduce((n, sl) => n + sl.marks, 0)})</bdi></span>}
+      </div>
       {s.slots.map((sl) => {
         const q = get(sl.pick);
         return (
