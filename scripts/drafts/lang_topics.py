@@ -70,18 +70,19 @@ def is_sec(q):
     return next(s for s, *_r, removed in IS_LESSONS[ch] if not removed)
 
 # ---------------- Tarjuma-tul-Quran
-TQ_SELECTED = {1: "30–36", 2: "25–37", 3: "30–35", 4: "65–69", 5: "63–77", 18: "13–15"}
+TQ_SELECTED = {1: "30–36", 2: "25–37", 3: "30–35", 4: "65–69", 5: "63–77", 18: "13–15"}  # class 9
+TQ10_SELECTED = {1: "151–153", 2: "157–158", 8: "89–90", 9: "23–40", 10: "1–12، 110", 11: "1–11", 12: "7–14، 53", 15: "23، 37–38"}
 
-def tq_topics(ch):
+def tq_topics(ch, selected=TQ_SELECTED):
     t = [("t", "تعارف، مرکزی مضامین اور خلاصہ", False)]
-    if ch in TQ_SELECTED:
-        t += [("a", f"منتخب آیات ({TQ_SELECTED[ch]}) کا بامحاورہ ترجمہ", False), ("w", "ذخیرۂ الفاظ", False)]
+    if ch in selected:
+        t += [("a", f"منتخب آیات ({selected[ch]}) کا بامحاورہ ترجمہ", False), ("w", "ذخیرۂ الفاظ", False)]
     return t
 
 def tq_sec(q):
     return {"ayat": "a", "phrase": "a", "word": "w"}.get(q["kind"], "t")
 
-def topics_json(subject, names, pages, items, removed_chapters=()):
+def topics_json(subject, names, pages, items, removed_chapters=(), tq_selected=TQ_SELECTED):
     have = {(q["ch"], q["sec"]) for q in items}
     out = {}
     for c, nm in names.items():
@@ -92,7 +93,7 @@ def topics_json(subject, names, pages, items, removed_chapters=()):
         elif subject == "islamiat":
             rows = [(s, n, r) for s, n, _a, _b, r in IS_LESSONS[c]]
         else:
-            rows = tq_topics(c)
+            rows = tq_topics(c, tq_selected)
         keep = [(s, n, r) for s, n, r in rows if r or c in removed_chapters or (c, s) in have]
         out[str(c)] = [dict(sec=s, label=f"{c}.{i}" if c else f"{i}.", name=n, page=pages[c], removed=bool(r or c in removed_chapters))
                        for i, (s, n, r) in enumerate(keep, 1)]

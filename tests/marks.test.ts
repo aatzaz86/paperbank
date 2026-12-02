@@ -34,5 +34,5 @@ for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-
 }
 for (const p of [getPattern("english", 9)!, getPattern("english", 10)!, getPattern("urdu", 9)!]) assert.equal(p.total, 75, `${p.subject} ${p.class} pattern total`);
 assert.equal(getPattern("islamiat", 9)!.total, TOTAL.islamiat, "islamiat 9 pattern total");
-assert.equal(getPattern("tarjuma", 9)!.total, TOTAL.tarjuma, "tarjuma 9 pattern total");
+for (const c of [9, 10]) assert.equal(getPattern("tarjuma", c)!.total, TOTAL.tarjuma, `tarjuma ${c} pattern total`);
 console.log(`Marks checks passed (${n} subjects).`);

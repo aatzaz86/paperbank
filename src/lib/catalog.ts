@@ -40,6 +40,7 @@ import topicsI9 from "@/data/topics-punjab-9-islamiat.json";
 import oldI9 from "@/data/oldpapers-punjab-9-islamiat.json";
 import topicsT9 from "@/data/topics-punjab-9-tarjuma.json";
 import oldT9 from "@/data/oldpapers-punjab-9-tarjuma.json";
+import topicsT10 from "@/data/topics-punjab-10-tarjuma.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -127,6 +128,12 @@ const SOURCES: Record<string, Sources> = {
   "punjab-9-tarjuma": {
     topics: (topicsT9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldT9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: {},
+  },
+  // no old papers collected yet
+  "punjab-10-tarjuma": {
+    topics: (topicsT10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
     urdu: {},
   },
 };
