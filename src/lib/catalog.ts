@@ -15,6 +15,7 @@ import topicsP11 from "@/data/topics-punjab-11-physics.json";
 import topicsM11 from "@/data/topics-punjab-11-mathematics.json";
 import topicsB11 from "@/data/topics-punjab-11-biology.json";
 import topicsC11 from "@/data/topics-punjab-11-chemistry.json";
+import topicsCS11 from "@/data/topics-punjab-11-computer.json";
 import oldP10 from "@/data/oldpapers-punjab-10-physics.json";
 import urP9 from "@/data/urdu/punjab-9-physics.json";
 import urC9 from "@/data/urdu/punjab-9-chemistry.json";
@@ -160,6 +161,11 @@ const SOURCES: Record<string, Sources> = {
   },
   "punjab-11-chemistry": {
     topics: (topicsC11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "punjab-11-computer": {
+    topics: (topicsCS11 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },

@@ -81,6 +81,9 @@ SUBJECTS = {
     "chemistry11": dict(subject="chemistry", cls=11, prefix="C11", textbook="PECTAA 1st edition 2025, English medium",
                         drafts=["scripts/drafts/chem11_ch1_7.py", "scripts/drafts/chem11_ch8_14.py"],
                         long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
+    "computer11": dict(subject="computer", cls=11, prefix="CS11", textbook="PECTAA 2025 (Computer Science & Entrepreneurship), English medium",
+                       drafts=["scripts/drafts/cs11_ch1_5.py", "scripts/drafts/cs11_ch6_9.py"],
+                       long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
 }
 
 def load(path):

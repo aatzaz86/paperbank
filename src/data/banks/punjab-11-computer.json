@@ -1,0 +1,4935 @@
+{
+ "board": "punjab",
+ "class": 11,
+ "subject": "computer",
+ "textbook": "PECTAA 2025 (Computer Science & Entrepreneurship), English medium",
+ "mcq": [
+  {
+   "id": "CS11-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "The process of designing, coding, testing and maintaining software is called:",
+   "o": [
+    "hardware design",
+    "networking",
+    "software development",
+    "data entry"
+   ],
+   "a": 2,
+   "why": "Software development.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 2,
+   "diff": "easy",
+   "q": "The first stage of the Software Development Life Cycle is:",
+   "o": [
+    "deployment",
+    "requirement gathering",
+    "testing",
+    "design"
+   ],
+   "a": 1,
+   "why": "Find out what the software must do.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 2,
+   "diff": "easy",
+   "q": "Non-functional requirements are mainly concerned with:",
+   "o": [
+    "data input and validation",
+    "system usability and performance",
+    "business rules",
+    "core logic of the application"
+   ],
+   "a": 1,
+   "why": "How well the system works.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 2,
+   "diff": "easy",
+   "q": "'The user can log in with email and password' is a:",
+   "o": [
+    "non-functional requirement",
+    "risk",
+    "design pattern",
+    "functional requirement"
+   ],
+   "a": 3,
+   "why": "What the system does.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "easy",
+   "q": "Fixing bugs and updating software after release is done in the:",
+   "o": [
+    "requirement phase",
+    "coding phase",
+    "maintenance phase",
+    "design phase"
+   ],
+   "a": 2,
+   "why": "Last SDLC stage.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "q": "Releasing the software for users to use is called:",
+   "o": [
+    "testing",
+    "design",
+    "maintenance",
+    "deployment"
+   ],
+   "a": 3,
+   "why": "Deployment stage.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 5,
+   "diff": "easy",
+   "q": "In the Waterfall model:",
+   "o": [
+    "each phase is completed before the next begins",
+    "phases overlap freely",
+    "testing is done first",
+    "work is done in sprints"
+   ],
+   "a": 0,
+   "why": "Linear and sequential.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 5,
+   "diff": "medium",
+   "q": "The Waterfall model is most suitable for projects with:",
+   "o": [
+    "very large teams only",
+    "clear and fixed requirements",
+    "no testing",
+    "changing requirements"
+   ],
+   "a": 1,
+   "why": "Changes are costly later.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M09",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "easy",
+   "q": "A software development model involving short cycles or sprints is:",
+   "o": [
+    "Waterfall model",
+    "Lean software development",
+    "Agile methodology",
+    "Spiral model"
+   ],
+   "a": 2,
+   "why": "Model paper/book MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M10",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "Two developers working at one workstation, one writing code and the other reviewing it, is called:",
+   "o": [
+    "pair programming",
+    "deployment",
+    "continuous integration",
+    "test-driven development"
+   ],
+   "a": 0,
+   "why": "Agile practice.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M11",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "Writing tests before writing the code is called:",
+   "o": [
+    "debugging",
+    "integration testing",
+    "pair programming",
+    "test-driven development"
+   ],
+   "a": 3,
+   "why": "TDD.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M12",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "Regularly merging code changes into a central repository to detect problems early is:",
+   "o": [
+    "pair programming",
+    "maintenance",
+    "waterfall",
+    "continuous integration"
+   ],
+   "a": 3,
+   "why": "Agile practice.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M13",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 8,
+   "diff": "easy",
+   "q": "A crucial aspect of comprehensive project planning is:",
+   "o": [
+    "understanding the project scope and tasks",
+    "hiring a large team",
+    "deciding the colour scheme",
+    "ignoring risks"
+   ],
+   "a": 0,
+   "why": "Book MCQ 5.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M14",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 8,
+   "diff": "medium",
+   "q": "Which factor does not influence the cost estimation of a software project?",
+   "o": [
+    "technology stack",
+    "scope of the project",
+    "project duration",
+    "number of meetings held"
+   ],
+   "a": 3,
+   "why": "Book MCQ 6.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M15",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 9,
+   "diff": "medium",
+   "q": "The first step in risk assessment and management is to:",
+   "o": [
+    "develop mitigation strategies",
+    "deploy the software",
+    "monitor and review",
+    "identify risks"
+   ],
+   "a": 3,
+   "why": "Identify, analyze, mitigate, monitor.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M16",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 13,
+   "diff": "easy",
+   "q": "The design pattern that makes sure only one object of a class is created is:",
+   "o": [
+    "Observer",
+    "Factory",
+    "Singleton",
+    "Strategy"
+   ],
+   "a": 2,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M17",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 14,
+   "diff": "medium",
+   "q": "The design pattern in which objects are created through a common method without specifying the exact class is:",
+   "o": [
+    "Factory",
+    "Observer",
+    "Strategy",
+    "Singleton"
+   ],
+   "a": 0,
+   "why": "Factory pattern.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M18",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 14,
+   "diff": "medium",
+   "q": "A pattern in which many objects are notified automatically when one object changes is:",
+   "o": [
+    "Strategy",
+    "Singleton",
+    "Factory",
+    "Observer"
+   ],
+   "a": 3,
+   "why": "E.g. news subscribers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M19",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 14,
+   "diff": "medium",
+   "q": "A pattern that lets a program choose among different algorithms at run time is:",
+   "o": [
+    "Observer",
+    "Strategy",
+    "Singleton",
+    "Factory"
+   ],
+   "a": 1,
+   "why": "E.g. payment methods.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M20",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 15,
+   "diff": "easy",
+   "q": "Testing individual parts (functions or modules) of a program separately is:",
+   "o": [
+    "system testing",
+    "integration testing",
+    "acceptance testing",
+    "unit testing"
+   ],
+   "a": 3,
+   "why": "Smallest testable parts.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M21",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 15,
+   "diff": "medium",
+   "q": "Testing whether different modules work together correctly is:",
+   "o": [
+    "acceptance testing",
+    "integration testing",
+    "unit testing",
+    "debugging"
+   ],
+   "a": 1,
+   "why": "Combined modules.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M22",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 16,
+   "diff": "medium",
+   "q": "Testing done by the users to check if the software meets their needs is:",
+   "o": [
+    "unit testing",
+    "system testing",
+    "acceptance testing",
+    "integration testing"
+   ],
+   "a": 2,
+   "why": "Final testing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M23",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 16,
+   "diff": "easy",
+   "q": "A program that converts source code into machine code is a:",
+   "o": [
+    "translator",
+    "repository",
+    "debugger",
+    "editor"
+   ],
+   "a": 0,
+   "why": "Compiler or interpreter.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M24",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 17,
+   "diff": "easy",
+   "q": "PyCharm is an example of a(n):",
+   "o": [
+    "translator only",
+    "online platform",
+    "IDE",
+    "source code repository"
+   ],
+   "a": 2,
+   "why": "Integrated development environment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M25",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 17,
+   "diff": "easy",
+   "q": "GitHub is an example of a:",
+   "o": [
+    "language editor",
+    "debugger",
+    "compiler",
+    "source code repository"
+   ],
+   "a": 3,
+   "why": "Version control platform.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 20,
+   "diff": "easy",
+   "q": "Python is a:",
+   "o": [
+    "machine language",
+    "low-level language",
+    "high-level, easy-to-learn language",
+    "assembly language"
+   ],
+   "a": 2,
+   "why": "Simple syntax.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 22,
+   "diff": "easy",
+   "q": "Which is a valid variable name in Python?",
+   "o": [
+    "class",
+    "2total",
+    "total_marks",
+    "total-marks"
+   ],
+   "a": 2,
+   "why": "Cannot start with digit, no hyphen, no keyword.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 22,
+   "diff": "easy",
+   "q": "The function used to take input from the user in Python is:",
+   "o": [
+    "print()",
+    "get()",
+    "input()",
+    "scan()"
+   ],
+   "a": 2,
+   "why": "input() returns a string.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "medium",
+   "q": "To read a whole number from the user, we write:",
+   "o": [
+    "x = int(input())",
+    "x = str(input())",
+    "x = float(input())",
+    "x = input()"
+   ],
+   "a": 0,
+   "why": "Convert string to int.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 22,
+   "diff": "easy",
+   "q": "The data type of 3.14 in Python is:",
+   "o": [
+    "str",
+    "int",
+    "float",
+    "bool"
+   ],
+   "a": 2,
+   "why": "Decimal number.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 21,
+   "diff": "easy",
+   "q": "A comment in Python starts with:",
+   "o": [
+    "--",
+    "/*",
+    "#",
+    "//"
+   ],
+   "a": 2,
+   "why": "Ignored by the interpreter.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 23,
+   "diff": "easy",
+   "q": "The operator used for exponentiation in Python is:",
+   "o": [
+    "%",
+    "//",
+    "**",
+    "^"
+   ],
+   "a": 2,
+   "why": "2 ** 3 = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 23,
+   "diff": "medium",
+   "q": "The result of 17 // 5 in Python is:",
+   "o": [
+    "2",
+    "3",
+    "3.4",
+    "4"
+   ],
+   "a": 1,
+   "why": "Floor division.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 23,
+   "diff": "medium",
+   "q": "The result of 17 % 5 in Python is:",
+   "o": [
+    "2",
+    "3",
+    "3.4",
+    "5"
+   ],
+   "a": 0,
+   "why": "Remainder.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M10",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "The comparison operator for 'not equal to' is:",
+   "o": [
+    "!=",
+    "=!",
+    "==",
+    "<>"
+   ],
+   "a": 0,
+   "why": "!=",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M11",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "q": "The value of 2 + 3 * 4 ** 2 is:",
+   "o": [
+    "400",
+    "196",
+    "50",
+    "56"
+   ],
+   "a": 2,
+   "why": "** first, then *, then +: 2 + 48.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M12",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 24,
+   "diff": "medium",
+   "q": "The expression (5 > 3) and (2 > 4) gives:",
+   "o": [
+    "None",
+    "False",
+    "Error",
+    "True"
+   ],
+   "a": 1,
+   "why": "Both must be True for and.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M13",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 26,
+   "diff": "easy",
+   "q": "The keyword used for 'else if' in Python is:",
+   "o": [
+    "elseif",
+    "ifelse",
+    "elif",
+    "else if"
+   ],
+   "a": 2,
+   "why": "elif",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M14",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 28,
+   "diff": "easy",
+   "q": "A loop that repeats while a condition is True is a:",
+   "o": [
+    "function",
+    "for loop",
+    "if statement",
+    "while loop"
+   ],
+   "a": 3,
+   "why": "while",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M15",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 28,
+   "diff": "medium",
+   "q": "The statement used to exit a loop immediately is:",
+   "o": [
+    "continue",
+    "break",
+    "exit",
+    "pass"
+   ],
+   "a": 1,
+   "why": "break",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M16",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 29,
+   "diff": "easy",
+   "q": "A function in Python is defined with the keyword:",
+   "o": [
+    "function",
+    "fun",
+    "define",
+    "def"
+   ],
+   "a": 3,
+   "why": "def name():",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M17",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 29,
+   "diff": "medium",
+   "q": "A value sent back from a function to the caller uses:",
+   "o": [
+    "yield only",
+    "return",
+    "send",
+    "print"
+   ],
+   "a": 1,
+   "why": "return statement.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M18",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 30,
+   "diff": "easy",
+   "q": "A module is included in a program with the keyword:",
+   "o": [
+    "using",
+    "include",
+    "require",
+    "import"
+   ],
+   "a": 3,
+   "why": "import math",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M19",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 31,
+   "diff": "easy",
+   "q": "The function used to add an item at the end of a list is:",
+   "o": [
+    "append()",
+    "insert()",
+    "pop()",
+    "remove()"
+   ],
+   "a": 0,
+   "why": "append adds at the end.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M20",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 33,
+   "diff": "medium",
+   "q": "If L = [10, 20, 30, 40], then L[-1] is:",
+   "o": [
+    "error",
+    "30",
+    "10",
+    "40"
+   ],
+   "a": 3,
+   "why": "Negative index from the end.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M21",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 33,
+   "diff": "medium",
+   "q": "If L = [10, 20, 30, 40, 50], then L[1:3] is:",
+   "o": [
+    "[10, 20]",
+    "[20, 30, 40]",
+    "[20, 30]",
+    "[10, 20, 30]"
+   ],
+   "a": 2,
+   "why": "Stop index excluded.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M22",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 33,
+   "diff": "easy",
+   "q": "A tuple differs from a list because a tuple is:",
+   "o": [
+    "mutable",
+    "immutable",
+    "unordered",
+    "always empty"
+   ],
+   "a": 1,
+   "why": "Cannot be changed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-M23",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 34,
+   "diff": "medium",
+   "q": "Dividing a program into separate, reusable modules or functions is called:",
+   "o": [
+    "compiling",
+    "debugging",
+    "modular programming",
+    "looping"
+   ],
+   "a": 2,
+   "why": "Easier to maintain.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 42,
+   "diff": "easy",
+   "q": "A problem with clear inputs, outputs and steps is:",
+   "o": [
+    "intractable",
+    "unsolvable",
+    "ill-defined",
+    "well-defined"
+   ],
+   "a": 3,
+   "why": "E.g. sorting numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "easy",
+   "q": "Producing possible solutions and checking each one until a correct one is found is the:",
+   "o": [
+    "greedy method",
+    "backtracking only",
+    "divide and conquer",
+    "generate-and-test method"
+   ],
+   "a": 3,
+   "why": "Trial and check.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "medium",
+   "q": "The Halting Problem is an example of a(n):",
+   "o": [
+    "tractable problem",
+    "solvable problem",
+    "sorting problem",
+    "unsolvable problem"
+   ],
+   "a": 3,
+   "why": "Proved by Alan Turing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "medium",
+   "q": "A problem that can be solved in polynomial time is:",
+   "o": [
+    "ill-defined",
+    "intractable",
+    "tractable",
+    "unsolvable"
+   ],
+   "a": 2,
+   "why": "Efficiently solvable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 45,
+   "diff": "medium",
+   "q": "The Travelling Salesman Problem is an example of a(n):",
+   "o": [
+    "tractable problem",
+    "unsolvable problem",
+    "searching problem only",
+    "intractable problem"
+   ],
+   "a": 3,
+   "why": "Routes grow factorially.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 47,
+   "diff": "easy",
+   "q": "Big O notation describes an algorithm's:",
+   "o": [
+    "growth of running time with input size",
+    "memory address",
+    "programming language",
+    "output"
+   ],
+   "a": 0,
+   "why": "Worst-case growth.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 47,
+   "diff": "medium",
+   "q": "The time complexity of linear search is:",
+   "o": [
+    "O(n)",
+    "O(1)",
+    "O(log n)",
+    "O(n²)"
+   ],
+   "a": 0,
+   "why": "Checks each item.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 48,
+   "diff": "medium",
+   "q": "The amount of memory an algorithm needs as input grows is its:",
+   "o": [
+    "time complexity",
+    "space complexity",
+    "speed",
+    "accuracy"
+   ],
+   "a": 1,
+   "why": "Space complexity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M09",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 48,
+   "diff": "easy",
+   "q": "Breaking a problem into smaller sub-problems, solving them and combining the results is:",
+   "o": [
+    "backtracking",
+    "greedy",
+    "divide and conquer",
+    "brute force"
+   ],
+   "a": 2,
+   "why": "E.g. merge sort.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M10",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 49,
+   "diff": "medium",
+   "q": "An algorithm that picks the best option at each step hoping to get the best overall result is:",
+   "o": [
+    "linear search",
+    "greedy algorithm",
+    "dynamic programming",
+    "backtracking"
+   ],
+   "a": 1,
+   "why": "Locally optimal choices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M11",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 49,
+   "diff": "medium",
+   "q": "Storing the results of sub-problems to avoid solving them again is used in:",
+   "o": [
+    "bubble sort",
+    "greedy algorithms",
+    "linear search",
+    "dynamic programming"
+   ],
+   "a": 3,
+   "why": "Memoization.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M12",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 50,
+   "diff": "medium",
+   "q": "Trying a path and going back when it fails is called:",
+   "o": [
+    "hashing",
+    "backtracking",
+    "greedy method",
+    "divide and conquer"
+   ],
+   "a": 1,
+   "why": "E.g. maze, Sudoku.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M13",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 50,
+   "diff": "medium",
+   "q": "The worst-case time complexity of bubble sort is:",
+   "o": [
+    "O(n log n)",
+    "O(n)",
+    "O(log n)",
+    "O(n²)"
+   ],
+   "a": 3,
+   "why": "Nested passes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M14",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 51,
+   "diff": "medium",
+   "q": "Binary search works only on:",
+   "o": [
+    "graphs",
+    "sorted lists",
+    "unsorted lists",
+    "linked lists only"
+   ],
+   "a": 1,
+   "why": "Halves the search space.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M15",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 51,
+   "diff": "medium",
+   "q": "The time complexity of binary search is:",
+   "o": [
+    "O(n²)",
+    "O(log n)",
+    "O(1)",
+    "O(n)"
+   ],
+   "a": 1,
+   "why": "Halving.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M16",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 53,
+   "diff": "medium",
+   "q": "The time complexity of Depth First Search (DFS) in a graph is:",
+   "o": [
+    "O(V + E)",
+    "O(n)",
+    "O(V)",
+    "O(n log n)"
+   ],
+   "a": 0,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-M17",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 52,
+   "diff": "medium",
+   "q": "Breadth-First Search (BFS) uses a:",
+   "o": [
+    "heap",
+    "stack",
+    "queue",
+    "tree only"
+   ],
+   "a": 2,
+   "why": "Level by level.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M01",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 56,
+   "diff": "easy",
+   "q": "The purpose of the 'in' keyword used with a Python list is to:",
+   "o": [
+    "check if an item exists",
+    "add an item",
+    "return the length",
+    "remove an item"
+   ],
+   "a": 0,
+   "why": "Book MCQ 2.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M02",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 57,
+   "diff": "medium",
+   "q": "L.insert(1, 'x') places 'x' at:",
+   "o": [
+    "the end of the list",
+    "index 1",
+    "replaces index 1 and deletes it",
+    "index 0"
+   ],
+   "a": 1,
+   "why": "Other items shift right.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M03",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 57,
+   "diff": "easy",
+   "q": "Lists in Python can grow or shrink because they have:",
+   "o": [
+    "dynamic size",
+    "fixed size",
+    "only numbers",
+    "no index"
+   ],
+   "a": 0,
+   "why": "Dynamic size property.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M04",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 58,
+   "diff": "easy",
+   "q": "A stack follows the principle:",
+   "o": [
+    "FIFO",
+    "LIFO",
+    "random access",
+    "priority"
+   ],
+   "a": 1,
+   "why": "Last in, first out.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M05",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 58,
+   "diff": "easy",
+   "q": "An operation that removes an item from the top of the stack is:",
+   "o": [
+    "push",
+    "pop",
+    "peek",
+    "add"
+   ],
+   "a": 1,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M06",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 58,
+   "diff": "medium",
+   "q": "Seeing the top item of a stack without removing it is called:",
+   "o": [
+    "push",
+    "peek",
+    "enqueue",
+    "pop"
+   ],
+   "a": 1,
+   "why": "Peek/top.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M07",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 59,
+   "diff": "easy",
+   "q": "A queue follows the principle:",
+   "o": [
+    "random",
+    "LIFO",
+    "LILO only",
+    "FIFO"
+   ],
+   "a": 3,
+   "why": "First in, first out.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M08",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 60,
+   "diff": "easy",
+   "q": "The operation used to add an item to a queue is:",
+   "o": [
+    "pop",
+    "enqueue",
+    "dequeue",
+    "peek"
+   ],
+   "a": 1,
+   "why": "Book MCQ 4.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M09",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 60,
+   "diff": "medium",
+   "q": "A line of customers at a bank counter is an example of a:",
+   "o": [
+    "tree",
+    "queue",
+    "stack",
+    "graph"
+   ],
+   "a": 1,
+   "why": "First come, first served.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M10",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 60,
+   "diff": "easy",
+   "q": "The topmost node of a tree is called the:",
+   "o": [
+    "leaf",
+    "child",
+    "edge",
+    "root"
+   ],
+   "a": 3,
+   "why": "Has no parent.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M11",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 61,
+   "diff": "easy",
+   "q": "A node with no children is a:",
+   "o": [
+    "parent",
+    "branch",
+    "leaf",
+    "root"
+   ],
+   "a": 2,
+   "why": "Leaf node.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M12",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 61,
+   "diff": "medium",
+   "q": "The height of a tree is the:",
+   "o": [
+    "number of leaves",
+    "number of edges from root to the deepest node",
+    "number of nodes in the tree",
+    "number of children of the root"
+   ],
+   "a": 1,
+   "why": "Book MCQ 5.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M13",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 62,
+   "diff": "medium",
+   "q": "A folder structure of a computer file system is best represented by a:",
+   "o": [
+    "queue",
+    "tree",
+    "stack",
+    "list"
+   ],
+   "a": 1,
+   "why": "Hierarchical data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M14",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 62,
+   "diff": "easy",
+   "q": "A graph is made of:",
+   "o": [
+    "keys and values",
+    "vertices (nodes) and edges",
+    "rows and columns",
+    "roots and leaves"
+   ],
+   "a": 1,
+   "why": "G = (V, E).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M15",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 63,
+   "diff": "medium",
+   "q": "A graph data structure is most suitable for:",
+   "o": [
+    "undo operations",
+    "connections in a social network",
+    "a line of customers",
+    "a to-do list"
+   ],
+   "a": 1,
+   "why": "Book MCQ 6.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M16",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 63,
+   "diff": "medium",
+   "q": "In a directed graph, edges:",
+   "o": [
+    "have a direction from one vertex to another",
+    "have no vertices",
+    "always form a tree",
+    "have no direction"
+   ],
+   "a": 0,
+   "why": "One-way roads.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M17",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 64,
+   "diff": "medium",
+   "q": "A graph whose edges carry values such as distance or cost is a:",
+   "o": [
+    "directed graph only",
+    "queue",
+    "weighted graph",
+    "tree"
+   ],
+   "a": 2,
+   "why": "E.g. road maps.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-M18",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 59,
+   "diff": "medium",
+   "q": "The 'undo' feature in a text editor uses a:",
+   "o": [
+    "tree",
+    "queue",
+    "graph",
+    "stack"
+   ],
+   "a": 3,
+   "why": "Last action undone first.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "easy",
+   "q": "The middle value of data arranged in order is the:",
+   "o": [
+    "mean",
+    "mode",
+    "range",
+    "median"
+   ],
+   "a": 3,
+   "why": "Median.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "easy",
+   "q": "The value that occurs most often in data is the:",
+   "o": [
+    "mean",
+    "variance",
+    "median",
+    "mode"
+   ],
+   "a": 3,
+   "why": "Mode.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "medium",
+   "q": "The mean of 4, 8, 6, 10 and 12 is:",
+   "o": [
+    "40",
+    "8",
+    "6",
+    "10"
+   ],
+   "a": 1,
+   "why": "40/5.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 68,
+   "diff": "medium",
+   "q": "The square of the standard deviation is known as:",
+   "o": [
+    "median",
+    "variance",
+    "mean",
+    "range"
+   ],
+   "a": 1,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 68,
+   "diff": "medium",
+   "q": "A small standard deviation shows that data values are:",
+   "o": [
+    "widely spread",
+    "close to the mean",
+    "skewed",
+    "all zero"
+   ],
+   "a": 1,
+   "why": "Low dispersion.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 70,
+   "diff": "easy",
+   "q": "The probability of getting a head on tossing a fair coin is:",
+   "o": [
+    "2",
+    "1",
+    "0",
+    "0.5"
+   ],
+   "a": 3,
+   "why": "1 of 2 outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "The probability of an impossible event is:",
+   "o": [
+    "1",
+    "0.5",
+    "−1",
+    "0"
+   ],
+   "a": 3,
+   "why": "Range 0 to 1.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "easy",
+   "q": "Asking people a set of questions to collect data is called a:",
+   "o": [
+    "experiment",
+    "observation",
+    "visualization",
+    "survey"
+   ],
+   "a": 3,
+   "why": "Questionnaires, online forms.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 72,
+   "diff": "medium",
+   "q": "Collecting data by watching and recording behaviour without interfering is:",
+   "o": [
+    "experiment",
+    "cleaning",
+    "survey",
+    "observation"
+   ],
+   "a": 3,
+   "why": "Observation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M10",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 73,
+   "diff": "medium",
+   "q": "Removing duplicate and incorrect entries from data is called:",
+   "o": [
+    "data visualization",
+    "data modeling",
+    "data transformation",
+    "data cleaning"
+   ],
+   "a": 3,
+   "why": "Improves quality.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 74,
+   "diff": "medium",
+   "q": "Filling a missing value with the mean of the column is a way of:",
+   "o": [
+    "visualizing data",
+    "handling missing data",
+    "deleting data",
+    "collecting data"
+   ],
+   "a": 1,
+   "why": "Imputation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M12",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 76,
+   "diff": "easy",
+   "q": "A line graph is most useful for:",
+   "o": [
+    "comparing categories",
+    "displaying proportions",
+    "showing trends over time",
+    "frequency of single values"
+   ],
+   "a": 2,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M13",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 76,
+   "diff": "easy",
+   "q": "Comparing quantities of different categories is best done with a:",
+   "o": [
+    "line graph",
+    "bar chart",
+    "histogram",
+    "scatter plot"
+   ],
+   "a": 1,
+   "why": "Bars for categories.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M14",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 77,
+   "diff": "medium",
+   "q": "A histogram shows the:",
+   "o": [
+    "trend over time",
+    "parts of a whole",
+    "frequency distribution of continuous data",
+    "relationship between two variables"
+   ],
+   "a": 2,
+   "why": "Bins of ranges.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M15",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 78,
+   "diff": "medium",
+   "q": "A scatter plot is used to show the:",
+   "o": [
+    "percentages",
+    "time only",
+    "categories",
+    "relationship between two numeric variables"
+   ],
+   "a": 3,
+   "why": "Correlation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-M16",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 79,
+   "diff": "easy",
+   "q": "A common tool for making charts from data in a spreadsheet is:",
+   "o": [
+    "Excel / Google Sheets",
+    "Paint",
+    "Python IDLE only",
+    "Notepad"
+   ],
+   "a": 0,
+   "why": "Insert chart.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 87,
+   "diff": "easy",
+   "q": "New technologies that are developing and expected to change how we live and work are called:",
+   "o": [
+    "legacy technologies",
+    "manual systems",
+    "emerging technologies",
+    "obsolete technologies"
+   ],
+   "a": 2,
+   "why": "E.g. cloud, AI, edge computing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "easy",
+   "q": "Delivering computing services such as storage and servers over the internet is:",
+   "o": [
+    "batch processing",
+    "parallel computing",
+    "cloud computing",
+    "edge computing"
+   ],
+   "a": 2,
+   "why": "Pay as you use.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "medium",
+   "q": "Creating several virtual machines on one physical server is called:",
+   "o": [
+    "virtualization",
+    "encryption",
+    "elasticity",
+    "deployment"
+   ],
+   "a": 0,
+   "why": "Basis of cloud.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "medium",
+   "q": "Automatically adding or removing resources as demand changes is:",
+   "o": [
+    "virtualization",
+    "elasticity",
+    "multi-cloud",
+    "on-demand access"
+   ],
+   "a": 1,
+   "why": "Elasticity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 89,
+   "diff": "medium",
+   "q": "Renting virtual servers, storage and networks from a provider is:",
+   "o": [
+    "IaaS",
+    "SaaS",
+    "FaaS",
+    "PaaS"
+   ],
+   "a": 0,
+   "why": "Infrastructure as a Service.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 89,
+   "diff": "medium",
+   "q": "Google App Engine, which gives developers a platform to build and run apps, is an example of:",
+   "o": [
+    "private cloud",
+    "IaaS",
+    "SaaS",
+    "PaaS"
+   ],
+   "a": 3,
+   "why": "Platform as a Service.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "Gmail and Google Docs used through a browser are examples of:",
+   "o": [
+    "hybrid cloud",
+    "IaaS",
+    "SaaS",
+    "PaaS"
+   ],
+   "a": 2,
+   "why": "Software as a Service.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "easy",
+   "q": "A cloud deployment model combining public and private cloud features is:",
+   "o": [
+    "public cloud",
+    "hybrid cloud",
+    "multi-cloud",
+    "community cloud"
+   ],
+   "a": 1,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "q": "Using services of more than one cloud provider is called:",
+   "o": [
+    "private cloud",
+    "multi-cloud",
+    "edge cloud",
+    "hybrid cloud"
+   ],
+   "a": 1,
+   "why": "Avoids depending on one vendor.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M10",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "q": "A cloud used by only one organization is a:",
+   "o": [
+    "community cloud",
+    "private cloud",
+    "public cloud",
+    "multi-cloud"
+   ],
+   "a": 1,
+   "why": "More control and security.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M11",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 91,
+   "diff": "easy",
+   "q": "Saving photos on Google Drive is an application of cloud computing in:",
+   "o": [
+    "web hosting",
+    "edge computing",
+    "data storage",
+    "robotics"
+   ],
+   "a": 2,
+   "why": "Cloud storage.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M12",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "Laws about where and how data must be stored relate to which implication of cloud computing?",
+   "o": [
+    "compliance and regulatory issues",
+    "scalability",
+    "virtualization",
+    "cost"
+   ],
+   "a": 0,
+   "why": "Data protection laws.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M13",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "Processing data close to where it is produced, instead of in a distant cloud, is:",
+   "o": [
+    "SaaS",
+    "virtualization",
+    "serverless computing",
+    "edge computing"
+   ],
+   "a": 3,
+   "why": "Reduces delay.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M14",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "In serverless architecture, developers:",
+   "o": [
+    "do not need the internet",
+    "buy and manage servers",
+    "use only private clouds",
+    "write code while the provider manages servers"
+   ],
+   "a": 3,
+   "why": "Pay per execution.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-M15",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "Edge computing is very useful for autonomous vehicles because it:",
+   "o": [
+    "gives fast real-time decisions",
+    "needs more cables",
+    "increases delay",
+    "stores data only in cloud"
+   ],
+   "a": 0,
+   "why": "Low latency.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 101,
+   "diff": "easy",
+   "q": "Legal agreements that explain how a service may be used are called:",
+   "o": [
+    "cookies",
+    "privacy virus",
+    "terms of use",
+    "patents"
+   ],
+   "a": 2,
+   "why": "Also terms of service.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 102,
+   "diff": "medium",
+   "q": "A clause that limits the provider's responsibility if the service goes down is:",
+   "o": [
+    "privacy",
+    "user obligations",
+    "termination",
+    "limitation of liability"
+   ],
+   "a": 3,
+   "why": "Limitation of liability.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 103,
+   "diff": "medium",
+   "q": "A clause allowing Facebook to suspend accounts that violate rules is:",
+   "o": [
+    "limitation of liability",
+    "intellectual property",
+    "privacy and data use",
+    "termination of service"
+   ],
+   "a": 3,
+   "why": "Termination clause.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 103,
+   "diff": "medium",
+   "q": "Using software without a licence may result in legal action for:",
+   "o": [
+    "spam",
+    "pharming",
+    "software piracy",
+    "phishing"
+   ],
+   "a": 2,
+   "why": "Legal ramifications.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "easy",
+   "q": "Unwanted messages received on email or phone are called:",
+   "o": [
+    "spyware",
+    "pharming",
+    "spam",
+    "cookies"
+   ],
+   "a": 2,
+   "why": "Spam.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "easy",
+   "q": "The type of harmful software that secretly monitors user activity is:",
+   "o": [
+    "pharming",
+    "cookies",
+    "spam",
+    "spyware"
+   ],
+   "a": 3,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "easy",
+   "q": "Small files that websites store on your device to remember login details are:",
+   "o": [
+    "cookies",
+    "spam",
+    "patents",
+    "viruses"
+   ],
+   "a": 0,
+   "why": "Cookies.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "medium",
+   "q": "An email pretending to be from your bank asking for your account details is:",
+   "o": [
+    "cookie",
+    "phishing",
+    "pharming",
+    "spam filter"
+   ],
+   "a": 1,
+   "why": "Phishing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M09",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 105,
+   "diff": "medium",
+   "q": "A threat that redirects users to fake websites without their knowledge is:",
+   "o": [
+    "phishing",
+    "pharming",
+    "spam",
+    "spyware"
+   ],
+   "a": 1,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M10",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 105,
+   "diff": "easy",
+   "q": "Software that protects a computer from harmful programs is:",
+   "o": [
+    "browser",
+    "antivirus software",
+    "cookie manager",
+    "spam filter"
+   ],
+   "a": 1,
+   "why": "Antivirus.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M11",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 109,
+   "diff": "medium",
+   "q": "Which is a negative impact of computing on individuals?",
+   "o": [
+    "screen addiction and health problems",
+    "e-banking",
+    "online learning",
+    "telemedicine"
+   ],
+   "a": 0,
+   "why": "Negative impacts.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M12",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "easy",
+   "q": "Using technology safely, respectfully and responsibly is called:",
+   "o": [
+    "pharming",
+    "piracy",
+    "digital citizenship",
+    "cloud computing"
+   ],
+   "a": 2,
+   "why": "Digital citizenship.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M13",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 112,
+   "diff": "medium",
+   "q": "Adding alt text to images on a website helps:",
+   "o": [
+    "spam filters",
+    "hackers",
+    "cookies",
+    "visually impaired users using screen readers"
+   ],
+   "a": 3,
+   "why": "Accessible digital content.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-M14",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 111,
+   "diff": "medium",
+   "q": "Humans and AI systems working together to solve problems is:",
+   "o": [
+    "phishing",
+    "piracy",
+    "spamming",
+    "human-machine collaboration"
+   ],
+   "a": 3,
+   "why": "Collaborative problem solving.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 115,
+   "diff": "easy",
+   "q": "Finding information on the internet about a topic is called:",
+   "o": [
+    "pharming",
+    "data cleaning",
+    "programming",
+    "online research"
+   ],
+   "a": 3,
+   "why": "Online research.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "medium",
+   "q": "Research done by businesses to understand customers and competitors is:",
+   "o": [
+    "fact-checking",
+    "health research",
+    "market research",
+    "academic research"
+   ],
+   "a": 2,
+   "why": "Types of online research.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "medium",
+   "q": "Checking several reliable sources to confirm whether information is correct is:",
+   "o": [
+    "market research",
+    "fact-checking research",
+    "general research",
+    "plagiarism"
+   ],
+   "a": 1,
+   "why": "Verification.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M04",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "easy",
+   "q": "The ability to use digital tools to find, understand, create and share information is:",
+   "o": [
+    "digital divide",
+    "piracy",
+    "e-commerce",
+    "digital literacy"
+   ],
+   "a": 3,
+   "why": "Digital literacy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 118,
+   "diff": "easy",
+   "q": "The Boolean operator used to exclude a term from search results is:",
+   "o": [
+    "AND",
+    "NEITHER",
+    "NOT",
+    "OR"
+   ],
+   "a": 2,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 118,
+   "diff": "medium",
+   "q": "The Boolean operator that finds pages containing either of two words is:",
+   "o": [
+    "OR",
+    "AND",
+    "NEAR",
+    "NOT"
+   ],
+   "a": 0,
+   "why": "Broadens search.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "Articles checked by other experts before publication are called:",
+   "o": [
+    "advertisements",
+    "social posts",
+    "blogs",
+    "peer-reviewed articles"
+   ],
+   "a": 3,
+   "why": "Trustworthy sources.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 119,
+   "diff": "easy",
+   "q": "Taking permission from participants before involving them in research is:",
+   "o": [
+    "plagiarism",
+    "informed consent",
+    "integrity",
+    "confidentiality"
+   ],
+   "a": 1,
+   "why": "Research ethics principle.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 119,
+   "diff": "medium",
+   "q": "Copying someone's work and presenting it as your own violates the principle of:",
+   "o": [
+    "confidentiality",
+    "consent",
+    "respect",
+    "integrity"
+   ],
+   "a": 3,
+   "why": "Plagiarism breaks integrity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M10",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 119,
+   "diff": "easy",
+   "q": "Which of the following does not fall under intellectual property?",
+   "o": [
+    "physical property",
+    "copyright",
+    "patent",
+    "trademark"
+   ],
+   "a": 0,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M11",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 120,
+   "diff": "easy",
+   "q": "The logo of a company that distinguishes its products is protected as a:",
+   "o": [
+    "trade secret",
+    "patent",
+    "trademark",
+    "copyright"
+   ],
+   "a": 2,
+   "why": "Trademark.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M12",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 120,
+   "diff": "medium",
+   "q": "An exclusive right granted for a new invention is a:",
+   "o": [
+    "copyright",
+    "design",
+    "trademark",
+    "patent"
+   ],
+   "a": 3,
+   "why": "Patent.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M13",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 120,
+   "diff": "medium",
+   "q": "Books, songs, films and software are protected by:",
+   "o": [
+    "trademarks",
+    "patents",
+    "industrial designs",
+    "copyrights"
+   ],
+   "a": 3,
+   "why": "Copyright.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-M14",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 121,
+   "diff": "medium",
+   "q": "The secret recipe of a soft drink company is protected as a:",
+   "o": [
+    "trade secret",
+    "patent",
+    "copyright",
+    "trademark"
+   ],
+   "a": 0,
+   "why": "Confidential business information.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "The first step of design thinking is:",
+   "o": [
+    "empathize",
+    "ideate",
+    "test",
+    "prototype"
+   ],
+   "a": 0,
+   "why": "Empathize, define, ideate, prototype, test.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "medium",
+   "q": "A technique commonly used in the ideate stage of design thinking is:",
+   "o": [
+    "SWOT analysis",
+    "data mining",
+    "brainstorming",
+    "lean manufacturing"
+   ],
+   "a": 2,
+   "why": "Generate many ideas.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "medium",
+   "q": "A simple early model of an idea made to test it is a:",
+   "o": [
+    "pitch",
+    "business plan",
+    "patent",
+    "prototype"
+   ],
+   "a": 3,
+   "why": "Prototype.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 127,
+   "diff": "easy",
+   "q": "A brief overview of the business idea at the start of a business plan is the:",
+   "o": [
+    "market analysis",
+    "financial plan",
+    "executive summary",
+    "pitch"
+   ],
+   "a": 2,
+   "why": "Executive summary.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 127,
+   "diff": "medium",
+   "q": "The part of a business plan that studies customers and competitors is the:",
+   "o": [
+    "executive summary",
+    "market analysis",
+    "products section",
+    "financial plan"
+   ],
+   "a": 1,
+   "why": "Market analysis.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 129,
+   "diff": "medium",
+   "q": "Research that collects numerical data such as sales figures is:",
+   "o": [
+    "qualitative research",
+    "pitching",
+    "design thinking",
+    "quantitative research"
+   ],
+   "a": 3,
+   "why": "Numbers and statistics.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M07",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 129,
+   "diff": "medium",
+   "q": "A small group of customers discussing a product with a moderator is a:",
+   "o": [
+    "survey",
+    "focus group",
+    "prototype",
+    "pitch"
+   ],
+   "a": 1,
+   "why": "Focus group.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M08",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 131,
+   "diff": "easy",
+   "q": "A short presentation to convince investors about a business idea is a:",
+   "o": [
+    "prototype",
+    "survey",
+    "business pitch",
+    "business plan"
+   ],
+   "a": 2,
+   "why": "Pitch.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M09",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 132,
+   "diff": "medium",
+   "q": "A plan describing how a business will promote and sell its products is a:",
+   "o": [
+    "loan plan",
+    "prototype",
+    "marketing plan",
+    "terms of use"
+   ],
+   "a": 2,
+   "why": "Marketing and sales strategy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M10",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 138,
+   "diff": "easy",
+   "q": "The primary goal of entrepreneurship is:",
+   "o": [
+    "to manage finances",
+    "to solve problems and create value",
+    "to compete with large corporations",
+    "to create new technologies only"
+   ],
+   "a": 1,
+   "why": "Model paper MCQ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M11",
+   "ch": 9,
+   "sec": "9.7",
+   "page": 137,
+   "diff": "medium",
+   "q": "Repeatedly improving a product based on feedback is called:",
+   "o": [
+    "iteration",
+    "pitching",
+    "collaboration",
+    "storytelling"
+   ],
+   "a": 0,
+   "why": "Iteration.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-M12",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 135,
+   "diff": "medium",
+   "q": "Using a story to connect a brand with customers' feelings is:",
+   "o": [
+    "storytelling",
+    "prototyping",
+    "budgeting",
+    "iteration"
+   ],
+   "a": 0,
+   "why": "Storytelling.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "CS11-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "What is software development?",
+   "ans": "The process of planning, designing, coding, testing, deploying and maintaining software to meet users' needs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 2,
+   "diff": "easy",
+   "q": "Differentiate between functional and non-functional requirements.",
+   "ans": "Functional requirements state what the system must do (login, add to cart, print report). Non-functional requirements state how well it must work (speed, security, usability, reliability).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 3,
+   "diff": "medium",
+   "q": "Why is the testing phase important in SDLC? Give two reasons.",
+   "ans": "It finds and fixes bugs before users get the software, and confirms that the software meets the requirements and works reliably, saving cost of later fixes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "Illustrate continuous integration in Agile methodology and its importance.",
+   "ans": "Developers merge their code changes into a shared repository several times a day, where automated builds and tests run; errors are found early and the software is always in working condition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 9,
+   "diff": "medium",
+   "q": "Write the main steps of risk assessment and management.",
+   "ans": "Identify risks, analyze their likelihood and impact, develop mitigation strategies, and monitor and review risks during the project.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S06",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 14,
+   "diff": "medium",
+   "q": "Describe the Factory pattern with an example.",
+   "ans": "A factory method creates objects for the program without the program naming the exact class, e.g. a shape factory returns a Circle or Square object depending on the input; adding new types is easy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 6,
+   "diff": "medium",
+   "q": "Write two benefits and two limitations of the Waterfall model.",
+   "ans": "Benefits: simple and easy to understand; clear phases easy to manage. Limitations: inflexible, going back is costly; not suitable for complex projects with changing requirements.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "q": "Describe the role of sprints in Agile.",
+   "ans": "Sprints are short fixed periods (one to four weeks) in which a small working part of the software is built, reviewed with the customer and improved in the next sprint.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S09",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 13,
+   "diff": "easy",
+   "q": "What is a design pattern? Name four common design patterns.",
+   "ans": "A reusable, tested solution to a common software design problem. Singleton, Factory, Observer and Strategy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S10",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 14,
+   "diff": "medium",
+   "q": "Explain the Singleton pattern with an example.",
+   "ans": "It ensures that a class has only one object and gives a global way to access it, e.g. a single database connection or printer spooler in an application.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S11",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 15,
+   "diff": "easy",
+   "q": "Differentiate between debugging and testing.",
+   "ans": "Testing checks the software to find errors or failures; debugging locates the cause of an error in the code and fixes it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S12",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 15,
+   "diff": "medium",
+   "q": "Differentiate between unit testing and integration testing.",
+   "ans": "Unit testing checks single functions or modules separately; integration testing checks that combined modules work together correctly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S13",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 17,
+   "diff": "easy",
+   "q": "What is an IDE? Give two examples.",
+   "ans": "An Integrated Development Environment provides editor, compiler/interpreter, debugger and other tools in one place, e.g. PyCharm, Visual Studio.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S14",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 17,
+   "diff": "easy",
+   "q": "What are source code repositories? Give two examples.",
+   "ans": "Platforms that store and manage code and track its changes (version control) so many developers can work together, e.g. GitHub, Bitbucket.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S15",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 8,
+   "diff": "medium",
+   "q": "Name four key factors in estimating the cost of a software project.",
+   "ans": "Development team (size, expertise, rates), technology stack, project duration, risk management (contingency) and quality assurance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S16",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 17,
+   "diff": "easy",
+   "q": "Differentiate between online and offline computing platforms.",
+   "ans": "Online platforms are cloud-based and used through the internet (Repl.it, Gitpod); offline platforms are installed on the local computer (a local IDE).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 21,
+   "diff": "easy",
+   "q": "Explain the purpose of comments in Python code.",
+   "ans": "Comments (starting with #) explain the code to readers and help in maintenance; the interpreter ignores them.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 22,
+   "diff": "easy",
+   "q": "Differentiate between integer and float data types with examples.",
+   "ans": "int stores whole numbers without decimal point, e.g. age = 17; float stores numbers with a decimal point, e.g. price = 99.5.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "q": "Define operator precedence with an example.",
+   "ans": "The order in which operators are evaluated. In 2 + 3 * 4, multiplication is done first, so the result is 14 not 20.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 27,
+   "diff": "medium",
+   "q": "How does the short-hand if-else differ from the regular if-else?",
+   "ans": "Short-hand puts the whole decision on one line: result = 'Pass' if marks >= 33 else 'Fail'; the regular form uses separate indented if and else blocks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 29,
+   "diff": "medium",
+   "q": "Explain how default parameters work in Python functions.",
+   "ans": "A parameter given a value in the definition is used when the caller does not pass it: def greet(name='Student'): greet() prints for 'Student', greet('Ali') uses 'Ali'.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S06",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 34,
+   "diff": "medium",
+   "q": "Why is modular programming useful in Python?",
+   "ans": "Code is divided into small modules/functions that can be reused, tested and maintained separately; teams can work on different modules.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S07",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 26,
+   "diff": "easy",
+   "q": "Write the syntax of a simple if-else statement in Python.",
+   "ans": "if condition:  statements (indented)  else:  statements (indented). Example: if x > 0: print('Positive') else: print('Not positive').",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S08",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 22,
+   "diff": "medium",
+   "q": "Write any four rules for naming variables in Python.",
+   "ans": "Must start with a letter or underscore; can contain letters, digits and underscore only; cannot be a keyword; names are case-sensitive (Total and total differ).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "Name the logical operators of Python with an example.",
+   "ans": "and, or, not. Example: (age > 18) and (city == 'Lahore').",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S10",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 28,
+   "diff": "medium",
+   "q": "Differentiate between break and continue statements.",
+   "ans": "break ends the loop at once; continue skips the rest of the current iteration and moves to the next one.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S11",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 33,
+   "diff": "medium",
+   "q": "What is slicing? Give an example.",
+   "ans": "Taking a part of a list or string using [start:stop]; stop is excluded. nums = [1, 2, 3, 4, 5]; nums[1:4] gives [2, 3, 4].",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S12",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 33,
+   "diff": "easy",
+   "q": "Differentiate between a list and a tuple.",
+   "ans": "A list uses [ ] and is mutable (items can change); a tuple uses ( ) and is immutable.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S13",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 30,
+   "diff": "easy",
+   "q": "How is a module imported in Python? Give an example.",
+   "ans": "Using import: import math; print(math.sqrt(16)) gives 4.0. Or from math import pi.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-S14",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 23,
+   "diff": "medium",
+   "q": "How are integer and float inputs taken in Python?",
+   "ans": "input() returns a string, so it is converted: age = int(input('Age: ')); price = float(input('Price: ')).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 42,
+   "diff": "easy",
+   "q": "Differentiate between well-defined and ill-defined problems.",
+   "ans": "Well-defined problems have clear goals, inputs and steps (sorting marks). Ill-defined problems have unclear goals or many possible answers (designing the best city transport).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "q": "Outline the main steps of the generate-and-test method.",
+   "ans": "Generate a possible solution, test whether it meets the requirements, accept it if it does or else generate the next candidate, and repeat until a solution is found.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "medium",
+   "q": "Compare tractable and intractable problems.",
+   "ans": "Tractable problems are solved in polynomial time and stay manageable for large inputs (sorting). Intractable problems need exponential time and become impractical for large inputs (Travelling Salesman).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S04",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 49,
+   "diff": "easy",
+   "q": "Summarize the key idea behind greedy algorithms.",
+   "ans": "At every step choose the option that looks best at that moment, hoping it leads to the best overall solution, e.g. giving change with the largest coins first.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 49,
+   "diff": "medium",
+   "q": "Discuss the advantages of dynamic programming.",
+   "ans": "It stores results of overlapping sub-problems so they are not solved again, greatly reducing time (Fibonacci), and gives optimal solutions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S06",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 52,
+   "diff": "medium",
+   "q": "Compare BFS with DFS.",
+   "ans": "BFS explores level by level using a queue and finds the shortest path in unweighted graphs; DFS goes deep along one path using a stack/recursion and uses less memory.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S07",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 42,
+   "diff": "medium",
+   "q": "Why is breaking down a problem into smaller components important?",
+   "ans": "Smaller parts are easier to understand, solve, test and reuse; teams can work on parts in parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 47,
+   "diff": "easy",
+   "q": "Identify key factors used to evaluate the performance of an algorithm.",
+   "ans": "Time complexity (speed), space complexity (memory), correctness and scalability.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "medium",
+   "q": "Differentiate between solvable and unsolvable problems.",
+   "ans": "A solvable problem has an algorithm that gives an answer in finite time (GCD by Euclid's algorithm). An unsolvable problem has no algorithm for all inputs (Halting Problem).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S10",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 47,
+   "diff": "easy",
+   "q": "What is Big O notation?",
+   "ans": "A notation that shows how the running time (or memory) of an algorithm grows with input size n, e.g. O(n), O(n²), O(log n).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S11",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 51,
+   "diff": "medium",
+   "q": "Differentiate between linear search and binary search.",
+   "ans": "Linear search checks items one by one, works on any list, O(n). Binary search halves a sorted list each time, O(log n).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S12",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 50,
+   "diff": "medium",
+   "q": "How does selection sort work?",
+   "ans": "It finds the smallest element in the unsorted part and swaps it with the first unsorted position, repeating until the list is sorted; O(n²).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-S13",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 50,
+   "diff": "easy",
+   "q": "What is backtracking? Give an example.",
+   "ans": "Building a solution step by step and undoing (going back) when a step leads to a dead end, e.g. solving a maze or Sudoku.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S01",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 57,
+   "diff": "medium",
+   "q": "Explain how the insert() function works in Python lists with an example.",
+   "ans": "insert(index, item) places the item at the given index and shifts others right: L = [1, 2, 4]; L.insert(2, 3) gives [1, 2, 3, 4].",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S02",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 57,
+   "diff": "medium",
+   "q": "What issues arise when two variables reference the same list? Give an example.",
+   "ans": "Both names point to one list, so a change through one appears in the other: a = [1, 2]; b = a; b.append(3) makes a = [1, 2, 3]. Use b = a.copy() to avoid this.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S03",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 58,
+   "diff": "easy",
+   "q": "Define a stack and explain the LIFO principle.",
+   "ans": "A stack is a linear structure where items are added and removed from one end (top). Last In, First Out: the item added last is removed first, like a pile of plates.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S04",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 60,
+   "diff": "easy",
+   "q": "Differentiate between enqueue and dequeue operations of a queue.",
+   "ans": "Enqueue adds an item at the rear of the queue; dequeue removes the item from the front.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S05",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 58,
+   "diff": "easy",
+   "q": "Name two basic operations performed on a stack.",
+   "ans": "Push (add an item on top) and pop (remove the top item); also peek to see the top.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S06",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 61,
+   "diff": "medium",
+   "q": "Discuss the role of root node and leaf node in a tree.",
+   "ans": "The root is the topmost node from which all others descend and the tree is accessed; leaf nodes have no children and form the ends of branches.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S07",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 63,
+   "diff": "medium",
+   "q": "Differentiate between directed and undirected graphs.",
+   "ans": "In a directed graph edges have direction (A → B, like one-way roads or Twitter follows); in an undirected graph edges go both ways (A — B, like Facebook friends).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S08",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 57,
+   "diff": "easy",
+   "q": "Write two properties of Python lists.",
+   "ans": "Ordered (items have index), mutable (can change), dynamic size, can hold mixed data types and duplicates.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S09",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 62,
+   "diff": "easy",
+   "q": "Write two applications of trees.",
+   "ans": "File systems (folders), organization charts, family trees, decision trees and searching (binary search trees).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S10",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 60,
+   "diff": "easy",
+   "q": "Write two real-life applications of queues.",
+   "ans": "Printer job queue, ticket counter lines, call centre waiting calls, CPU task scheduling.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S11",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 62,
+   "diff": "easy",
+   "q": "Define vertex and edge in a graph.",
+   "ans": "A vertex (node) is a point representing an object; an edge is a link connecting two vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S12",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 61,
+   "diff": "medium",
+   "q": "Define height and depth in a tree.",
+   "ans": "Height of a tree is the number of edges from the root to the deepest leaf; depth of a node is the number of edges from the root to that node.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-S13",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 59,
+   "diff": "medium",
+   "q": "Write two applications of a stack.",
+   "ans": "Undo in editors, back button of a browser, function calls in programs, checking balanced brackets.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S01",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 76,
+   "diff": "easy",
+   "q": "Briefly describe two types of data visualization.",
+   "ans": "Bar chart: compares values of categories (marks of subjects). Line graph: shows trends over time (temperature over a week).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 76,
+   "diff": "medium",
+   "q": "How does visualizing data help in understanding descriptive statistics?",
+   "ans": "Charts show the centre, spread and pattern of data at a glance, revealing trends, outliers and comparisons that are hard to see in tables.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 70,
+   "diff": "easy",
+   "q": "Define probability with an example.",
+   "ans": "The chance of an event happening, from 0 to 1: P = favourable outcomes / total outcomes. Getting 6 on a die: 1/6.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "medium",
+   "q": "Find the median of 40, 50, 60, 70, 80 and 90.",
+   "ans": "Six values (even), so median = (60 + 70)/2 = 65.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "easy",
+   "q": "Define mean, median and mode.",
+   "ans": "Mean: sum of values divided by their number. Median: middle value of ordered data. Mode: most frequent value.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 68,
+   "diff": "medium",
+   "q": "What is variance? How is it related to standard deviation?",
+   "ans": "Variance is the average of squared differences from the mean; standard deviation is its square root and shows spread in the same units as the data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "easy",
+   "q": "Name three methods of data collection.",
+   "ans": "Surveys (questionnaires), observations and experiments.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 73,
+   "diff": "medium",
+   "q": "What is data cleaning? Why is it needed?",
+   "ans": "Correcting or removing wrong, duplicate, incomplete or badly formatted data so that analysis gives accurate results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 73,
+   "diff": "medium",
+   "q": "What is data transformation? Give an example.",
+   "ans": "Changing data into a suitable format or scale for analysis, e.g. converting dates to one format or marks to percentages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S10",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 74,
+   "diff": "medium",
+   "q": "How can missing data be handled?",
+   "ans": "Remove rows with missing values, or fill them with mean/median/mode, or estimate them from other data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S11",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "medium",
+   "q": "Find the mean and mode of 5, 7, 7, 9, 12.",
+   "ans": "Mean = 40/5 = 8; mode = 7 (occurs twice).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S12",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 78,
+   "diff": "easy",
+   "q": "What is a scatter plot used for?",
+   "ans": "To show the relationship (correlation) between two numerical variables, e.g. study hours and marks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S13",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 79,
+   "diff": "easy",
+   "q": "How can Excel or Google Sheets be used for visualization?",
+   "ans": "Enter data in columns, select it and insert a chart (bar, line, pie); then add titles and labels and interpret it.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-S14",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 70,
+   "diff": "medium",
+   "q": "A bag has 3 red and 5 blue balls. Find the probability of drawing a red ball.",
+   "ans": "P(red) = 3/8 = 0.375.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S01",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "What is edge computing and how does it benefit data processing?",
+   "ans": "Processing data near its source (devices, local servers) instead of a far cloud data centre; it reduces delay (latency) and bandwidth and allows real-time decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S02",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "Describe the concept of serverless architecture.",
+   "ans": "Developers write and deploy functions while the cloud provider runs and manages servers automatically; code runs only when triggered and is billed per use (AWS Lambda).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S03",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "What advantages do serverless architectures offer to developers?",
+   "ans": "No server management, automatic scaling, pay only for execution time, faster development and deployment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S04",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "q": "How does edge computing improve the efficiency of autonomous vehicles?",
+   "ans": "Sensor data is processed inside or near the vehicle, so it can brake or turn in milliseconds without waiting for a distant cloud.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "medium",
+   "q": "Differentiate between elasticity and on-demand access in cloud computing.",
+   "ans": "Elasticity: resources automatically increase or decrease with workload. On-demand access: users get resources whenever they need them, self-service, without waiting for the provider.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "What do you mean by PaaS? Give an example.",
+   "ans": "Platform as a Service provides a ready platform (OS, runtime, database, tools) to build and run apps without managing hardware, e.g. Google App Engine, Heroku.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 89,
+   "diff": "easy",
+   "q": "Differentiate between IaaS and SaaS.",
+   "ans": "IaaS rents basic infrastructure (virtual machines, storage) that users manage, e.g. AWS EC2. SaaS gives complete software used through a browser, e.g. Gmail, Office 365.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "easy",
+   "q": "What is virtualization?",
+   "ans": "Creating several virtual computers (VMs) on one physical machine using software (hypervisor), so hardware is shared efficiently.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "q": "Differentiate between public and private cloud.",
+   "ans": "Public cloud is owned by a provider and shared by many users over the internet (AWS, Azure). Private cloud is used by one organization, with more control and security (a bank's own cloud).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 91,
+   "diff": "easy",
+   "q": "Write two applications of cloud computing.",
+   "ans": "Data storage and backup (Google Drive), web hosting and content delivery, machine learning and AI services, online collaboration.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S11",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 91,
+   "diff": "medium",
+   "q": "Write two implications of cloud computing.",
+   "ans": "Data security and privacy concerns, cost savings vs hidden costs, easy scalability, compliance with data laws, dependence on internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S12",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 87,
+   "diff": "easy",
+   "q": "What are emerging technologies? Give two examples.",
+   "ans": "New and fast-developing technologies that are changing society, e.g. cloud computing, artificial intelligence, edge computing, Internet of Things.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-S13",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "easy",
+   "q": "What is scalability in cloud computing?",
+   "ans": "The ability to increase or decrease computing resources (storage, servers) to handle more or fewer users.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 101,
+   "diff": "medium",
+   "q": "Why is it important for users to understand the Terms of Use?",
+   "ans": "They tell users their rights and obligations, how their data will be used, fees and limits, and the consequences of misuse, so users can make informed decisions and avoid legal problems.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 105,
+   "diff": "medium",
+   "q": "Differentiate between phishing and pharming.",
+   "ans": "Phishing tricks users through fake emails or messages to give personal details. Pharming secretly redirects users from a real website to a fake one, even if they type the correct address.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S03",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "q": "What are the key steps in evaluating information sources?",
+   "ans": "Check the author and publisher, accuracy (compare with other sources), date (currency), purpose or bias, and evidence or references.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S04",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "q": "How does responsible data sharing contribute to ethical use of information?",
+   "ans": "Sharing only with permission, protecting private data and sharing accurate information builds trust, protects privacy and prevents misuse and misinformation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 102,
+   "diff": "easy",
+   "q": "Name four common clauses of Terms of Use.",
+   "ans": "User obligations, limitation of liability, privacy and data use, intellectual property rights, termination of service.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "easy",
+   "q": "What is spyware? Give an example.",
+   "ans": "Harmful software that secretly monitors a user's activities and steals information, e.g. hidden in a free app from an unreliable source.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "medium",
+   "q": "What are cookies? How can they affect privacy?",
+   "ans": "Small files stored by websites to remember logins and preferences; they can also track browsing to show targeted adverts, so they should be managed.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 105,
+   "diff": "easy",
+   "q": "How do spam filters help users?",
+   "ans": "They automatically detect unwanted emails and move them to a spam folder or delete them.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S09",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 106,
+   "diff": "medium",
+   "q": "How can we guard against pharming?",
+   "ans": "Check the website address and HTTPS padlock, use trusted DNS and security software, keep systems updated and avoid entering data on suspicious-looking pages.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 103,
+   "diff": "medium",
+   "q": "What are the legal ramifications of violating Terms of Use?",
+   "ans": "Users may be fined, sued, have accounts suspended or banned; e.g. using unlicensed software can lead to legal action for piracy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S11",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 109,
+   "diff": "easy",
+   "q": "Write two positive impacts of computing on society.",
+   "ans": "Online education and e-learning, e-banking and e-commerce, telemedicine, faster communication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S12",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "easy",
+   "q": "What is digital citizenship?",
+   "ans": "Responsible, safe, ethical and respectful use of technology and the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-S13",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 112,
+   "diff": "medium",
+   "q": "How can digital content be made accessible?",
+   "ans": "Use alt text for images, captions for videos, readable fonts and contrast, keyboard navigation and screen-reader friendly design, and get user feedback.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "medium",
+   "q": "How can one ensure the reliability of information found in online research?",
+   "ans": "Use trusted sources (government, educational, peer-reviewed), check the author and date, compare with other sources and look for evidence.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "easy",
+   "q": "Why is it important to evaluate the reliability of online sources?",
+   "ans": "Much online information is false, outdated or biased; evaluation ensures we use correct information and avoid spreading misinformation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 118,
+   "diff": "medium",
+   "q": "Why should specific keywords be used when searching online?",
+   "ans": "Specific keywords give relevant, focused results and save time, e.g. 'modern irrigation techniques for wheat' instead of 'farming'.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 120,
+   "diff": "easy",
+   "q": "Describe the purpose of a trademark.",
+   "ans": "A trademark (logo, name, sign) identifies a company's goods or services, distinguishes them from others and builds brand recognition.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S05",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 120,
+   "diff": "medium",
+   "q": "How does copyright differ from patent protection?",
+   "ans": "Copyright protects creative works (books, music, software) automatically and for a long time. A patent protects a new invention, must be applied for and lasts for a limited period.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S06",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "easy",
+   "q": "Name four types of online research.",
+   "ans": "General information, academic, market, fact-checking and health research.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S07",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "medium",
+   "q": "Name the key components of digital literacy.",
+   "ans": "Using technology, searching for information, evaluating sources, creating digital content and online safety and privacy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 118,
+   "diff": "easy",
+   "q": "What are research ethics?",
+   "ans": "Principles that make research honest, respectful and fair, protecting participants and the integrity of results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 119,
+   "diff": "medium",
+   "q": "Write four key principles of research ethics.",
+   "ans": "Informed consent, confidentiality, integrity (no falsifying or plagiarism) and respect for participants.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S10",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 121,
+   "diff": "easy",
+   "q": "What is a trade secret? Give an example.",
+   "ans": "Confidential business information that gives a competitive advantage, e.g. a secret food recipe or formula.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S11",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "How do online libraries and research databases help students?",
+   "ans": "They give access to reliable academic journals, books and peer-reviewed articles, with search filters by date, author or subject.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-S12",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 121,
+   "diff": "medium",
+   "q": "How can you protect your intellectual property?",
+   "ans": "Register patents, trademarks and copyrights, use non-disclosure agreements, keep trade secrets confidential and take legal action against infringement.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S01",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 138,
+   "diff": "easy",
+   "q": "Briefly define entrepreneurship.",
+   "ans": "Identifying a problem or opportunity and starting a business that offers a new or better solution, taking risks to create value.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "What is the main focus of design thinking?",
+   "ans": "Understanding users' needs deeply (empathy) and creating, testing and improving solutions centred on the user.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 127,
+   "diff": "medium",
+   "q": "List the key steps (parts) involved in creating a business plan.",
+   "ans": "Executive summary, business description, market analysis, products or services, marketing and sales strategy, and financial plan.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 129,
+   "diff": "medium",
+   "q": "Why is market research important for a new business?",
+   "ans": "It shows customers' needs, market size, prices and competitors, so the business can make informed decisions and reduce risk.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 132,
+   "diff": "medium",
+   "q": "Explain the importance of a business pitch.",
+   "ans": "A pitch briefly and convincingly presents the idea to investors or partners to get funding, support and feedback.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S06",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 135,
+   "diff": "medium",
+   "q": "How can storytelling benefit a business?",
+   "ans": "Stories make a brand memorable, build emotional connection and trust with customers and explain products clearly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S07",
+   "ch": 9,
+   "sec": "9.7",
+   "page": 136,
+   "diff": "medium",
+   "q": "Why is collaboration important in the entrepreneurial process?",
+   "ans": "Teams combine different skills and ideas, share work, solve problems faster and create better products.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S08",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "easy",
+   "q": "Write the five stages of design thinking.",
+   "ans": "Empathize, define, ideate, prototype and test.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S09",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 129,
+   "diff": "medium",
+   "q": "Differentiate between qualitative and quantitative research.",
+   "ans": "Qualitative research collects opinions and reasons (interviews, focus groups). Quantitative research collects numerical data (surveys with ratings, sales figures).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 128,
+   "diff": "easy",
+   "q": "Name two digital tools used for creating a business plan or for teamwork.",
+   "ans": "Word processors/Google Docs, spreadsheets, LivePlan; collaboration tools like Google Drive, Trello, Slack, Zoom.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S11",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 138,
+   "diff": "medium",
+   "q": "Differentiate between innovation and creativity.",
+   "ans": "Creativity is producing new ideas; innovation is turning those ideas into useful products, services or processes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-S12",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 133,
+   "diff": "medium",
+   "q": "Why is understanding customer needs important for marketing?",
+   "ans": "Products and messages that match needs attract and keep customers, increasing sales and loyalty.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "CS11-C1-LA01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 7,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "You are managing a project to develop a simple mobile application. Describe how you would use Agile methodology.",
+   "ans": "Make a product backlog of features with the client; plan short sprints (2 weeks) building a few features each (login, profile, notifications); daily stand-up meetings; continuous integration and test-driven development; demo working app to the client at end of each sprint and take feedback; adapt the plan for the next sprint; release improved versions frequently.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LA02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 2,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the stages of the Software Development Life Cycle.",
+   "ans": "Requirement gathering (what users need, functional and non-functional), design (architecture, interface, database), coding/development, testing (find and fix bugs), deployment (install/release for users), maintenance (updates, fixes, improvements).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LA03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 8,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain project planning and management in software development.",
+   "ans": "Comprehensive planning (scope, tasks, people), setting timelines, estimating costs (team, technology, duration, risks, QA), risk assessment (identify, analyze, mitigate, monitor), execution (development work with coordination), quality assurance (testing, code reviews, feedback).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LA04",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 16,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the role of language editors, translators and debuggers in creating and maintaining software, with examples.",
+   "ans": "Editors (Notepad++, VS Code) are used to write and edit code with syntax highlighting. Translators (compilers like GCC, interpreters like Python) convert code into machine code. Debuggers (pdb, built-in IDE debuggers) run code step by step, set breakpoints and inspect variables to find errors. Together they make development faster and more accurate.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LA05",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 13,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are design patterns? Explain Singleton, Factory, Observer and Strategy patterns.",
+   "ans": "Reusable solutions to common design problems. Singleton: only one object of a class (database connection). Factory: creates objects without naming exact class (shape factory). Observer: objects subscribe and are notified on change (news app notifications). Strategy: choose algorithm at run time (payment by card or cash).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LA01",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 28,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python program using a while loop that prints all odd numbers between 1 and 100. Also count and print the total number of odd numbers.",
+   "ans": "n = 1; count = 0; while n <= 100: (if n % 2 != 0: print(n); count += 1); n += 1; then print('Total odd numbers:', count). Output: 1, 3, 5, ... 99 and Total odd numbers: 50.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LA02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 27,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python program that takes a number as input and checks whether it is positive, negative or zero using if-elif-else.",
+   "ans": "num = float(input('Enter a number: ')); if num > 0: print('Positive') elif num < 0: print('Negative') else: print('Zero').",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LA03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 21,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the concept of variables in Python with naming rules and examples.",
+   "ans": "A variable is a name that stores a value in memory; created by assignment (marks = 85); type is decided automatically (dynamic typing): int, float, str, bool. Rules: start with letter or _, only letters/digits/_, no keywords, case-sensitive. Values can change: marks = 90.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LA04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 23,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain arithmetic, comparison, assignment and logical operators in Python with examples.",
+   "ans": "Arithmetic: + - * / // % ** (7 // 2 = 3, 2 ** 3 = 8). Comparison: == != > < >= <= give True/False. Assignment: = += -= *= (x += 5). Logical: and, or, not ((a > 0) and (b > 0)).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LA05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 29,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how functions are defined and called in Python. Describe parameters, return values and default parameters.",
+   "ans": "def area(length, width=1): return length * width. Called as area(5, 3) → 15 or area(5) → 5 (default width). Parameters receive values; return sends result back; functions avoid repetition and organize code.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LA06",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 31,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain creating, accessing and modifying lists in Python with list methods.",
+   "ans": "fruits = ['apple', 'mango']; fruits[0] → 'apple'; fruits[1] = 'banana' changes item; append('grape'), insert(1, 'kiwi'), remove('apple'), pop(), sort(), len(fruits); operations + (join) and * (repeat), in (membership).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LA01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the nature of optimization problems and give real-world examples.",
+   "ans": "Optimization problems find the best solution (minimum or maximum) among many possible ones under constraints. Examples: shortest route in Google Maps, timetable scheduling, minimum cost delivery routes (TSP), maximum profit from limited resources, best packing of a bag (knapsack).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LA02",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 52,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain Breadth-First Search and Depth-First Search graph algorithms.",
+   "ans": "BFS: start at a vertex, visit all neighbours first, then their neighbours, using a queue; finds shortest path in unweighted graphs; O(V + E). DFS: go as deep as possible along a path then backtrack, using a stack/recursion; used in maze solving and cycle detection; O(V + E).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LA03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 41,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain computational problems and how they are classified. Differentiate well-defined and ill-defined problems.",
+   "ans": "A computational problem can be solved by a step-by-step algorithm. Types: search, sorting, optimization and decision problems. Well-defined: clear inputs, outputs, goal (find largest number). Ill-defined: unclear goal or many answers (make the best website); must be refined first.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LA04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 44,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain solvable vs unsolvable and tractable vs intractable problems with examples.",
+   "ans": "Solvable: algorithm gives answer in finite time (GCD). Unsolvable: no general algorithm (Halting Problem, Turing). Tractable: polynomial time, practical (sorting O(n log n)). Intractable: exponential time, impractical for large input (Travelling Salesman).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LA05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 43,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the generate-and-test method with an example.",
+   "ans": "Generate candidate solutions systematically, test each against the goal, stop when one passes. Example: finding a 3-digit lock code by trying 000 to 999; or finding two numbers that sum to 10. Simple but slow for large search spaces.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LA01",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 56,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the dynamic size property of lists in Python. How does it make lists flexible?",
+   "ans": "Python lists can grow or shrink at run time; no size is fixed in advance. append(), insert(), extend() add; remove(), pop(), del delete. Memory is managed automatically. So lists can store unknown amounts of data, e.g. adding students as they enrol.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LA02",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 58,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the operations on a stack with a real-life example and Python code.",
+   "ans": "Stack = LIFO. Push: add on top; pop: remove top; peek: view top; isEmpty. Example: pile of plates, undo. Code: stack = []; stack.append(10); stack.append(20); stack.pop() → 20; stack[-1] → 10.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LA03",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 59,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a simple program to implement a queue (insertion and deletion).",
+   "ans": "queue = []; queue.append('A'); queue.append('B'); queue.append('C')  # enqueue at rear; first = queue.pop(0)  # dequeue from front → 'A'; print(queue) → ['B', 'C']. FIFO order.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LA04",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 60,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define a tree and explain its properties.",
+   "ans": "Non-linear hierarchical structure of nodes connected by edges. Properties: one root; each node except root has exactly one parent; leaves have no children; no cycles; n nodes have n − 1 edges; height = edges from root to deepest leaf; subtrees.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LA05",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 62,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a graph? Explain the differences between directed and undirected graphs.",
+   "ans": "A graph G = (V, E) is a set of vertices connected by edges. Directed: edges have direction (A → B), e.g. web links, Twitter follows. Undirected: edges both ways, e.g. Facebook friends, road between cities. Also weighted/unweighted, cyclic/acyclic.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LA01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 70,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain probability with examples. A die is thrown once; find the probability of getting an even number and a number greater than 4.",
+   "ans": "Probability = favourable outcomes / total outcomes, between 0 (impossible) and 1 (certain); used in weather forecasts, games, risk. Die: even {2, 4, 6} → 3/6 = 0.5; greater than 4 {5, 6} → 2/6 = 1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LA02",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 79,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how to create and interpret visualizations using Excel or Google Sheets.",
+   "ans": "Enter data in rows/columns; select range; Insert → Chart; choose bar/line/pie/scatter; add title, axis labels, legend; format colours. Interpret: look for highest/lowest values, trends, patterns and outliers and draw conclusions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LA03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 77,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between bar chart and histogram, and between line graph and scatter plot.",
+   "ans": "Bar chart: separate bars for categories with gaps; histogram: joined bars for ranges of continuous data. Line graph: points joined to show change over time; scatter plot: separate points showing relation of two variables.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LA04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Find the mean, median and mode of 12, 15, 11, 15, 20, 17, 15, 9.",
+   "ans": "Sum = 114, mean = 114/8 = 14.25. Ordered: 9, 11, 12, 15, 15, 15, 17, 20; median = (15 + 15)/2 = 15; mode = 15.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LA05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Compare surveys, observations and experiments as data collection methods.",
+   "ans": "Surveys: fast, many people, cheap online; may get biased answers. Observations: real behaviour, no questions; time-consuming, observer bias. Experiments: show cause and effect under control; costly and need careful design.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LB01",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 15,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types of software testing.",
+   "ans": "Unit testing (individual functions), integration testing (modules working together), system testing (complete system against requirements), acceptance testing (by users before release). Testing finds errors early and ensures quality.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LB02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 5,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Compare the Waterfall model and Agile methodology.",
+   "ans": "Waterfall: linear phases one after another, requirements fixed at start, documentation heavy, changes costly, suitable for small clear projects. Agile: iterative sprints, flexible to changes, regular customer feedback, continuous integration, suitable for evolving projects but harder to predict and scale.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LB03",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 17,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain IDEs, online/offline computing platforms and source code repositories.",
+   "ans": "IDE: one interface with editor, compiler, debugger, version control (PyCharm, Visual Studio). Online platforms: run code in the cloud through browser (Repl.it, Gitpod); offline: local installations. Repositories: store code and track versions, allow teamwork without conflicts (GitHub, Bitbucket).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LB04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 2,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between functional and non-functional requirements with examples.",
+   "ans": "Functional: what the system should do - user registration, search products, generate bills. Non-functional: quality attributes - response time under 2 seconds, security of passwords, easy interface, 99% availability, scalability.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LB05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 9,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Evaluate the main steps of risk assessment and management and their importance.",
+   "ans": "Identify risks (technical, operational, external), analyze likelihood and impact, develop mitigation (buffers, backups, extra testing), monitor and review continuously. It avoids delays, cost overruns and failure.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LB01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Evaluate the Python expressions: (a) (30 + 3 * 2 ** 3) / (4 * 3 - 6) - 5  (b) 45 / (2 ** 2 + 3 * 4) + 8 * (7 - 3).",
+   "ans": "(a) 2 ** 3 = 8; 3 * 8 = 24; 30 + 24 = 54; 4 * 3 - 6 = 6; 54 / 6 = 9.0; 9.0 − 5 = 4.0. (b) 2 ** 2 = 4; 3 * 4 = 12; 4 + 12 = 16; 45 / 16 = 2.8125; 8 * 4 = 32; total 34.8125.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LB02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 25,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Translate into Python: (a) 5x(3 + 2y) / (6 − 2z) (b) 7 + 2x² and explain operator precedence.",
+   "ans": "(a) 5 * x * (3 + 2 * y) / (6 - 2 * z) (b) 7 + 2 * x ** 2. Precedence: ( ) first, then **, then * / // %, then + -; same level left to right (except **).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LB03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 28,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain for and while loops with examples.",
+   "ans": "for repeats over a sequence: for i in [1, 2, 3]: print(i); while repeats while a condition is True: i = 1; while i <= 5: print(i); i += 1. break stops loop, continue skips to next round.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LB04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain decision making in Python using if, if-else, if-elif-else and short-hand if-else.",
+   "ans": "if x > 0: print('positive'); if-else gives two choices; if-elif-else checks many conditions (grades A, B, C); short-hand: print('Pass') if marks >= 33 else print('Fail'). Indentation marks blocks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LB05",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 33,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain indexing and slicing with positive and negative indices.",
+   "ans": "Index starts at 0: s = [10, 20, 30, 40, 50]; s[0] = 10, s[-1] = 50 (from end). Slicing [start:stop:step]: s[1:4] = [20, 30, 40]; s[:2] = [10, 20]; s[-3:] = [30, 40, 50]; s[::2] = [10, 30, 50].",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C2-LB06",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 34,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is modular programming? Explain how modules and packages are used in Python.",
+   "ans": "Dividing a program into independent modules (files of functions); import math, from random import randint; packages are folders of modules with __init__.py; benefits: reuse, easy testing, teamwork, maintenance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LB01",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 47,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the difference between time complexity and space complexity. How do they impact the choice of an algorithm?",
+   "ans": "Time complexity: how running time grows with input (O(n), O(n²)). Space complexity: how much memory grows. Choice depends on the limit: large data needs low time complexity (binary search O(log n) over linear O(n)); memory-limited devices need low space; often a trade-off (dynamic programming uses more memory for speed).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LB02",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 51,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the characteristics of search problems and compare linear search and binary search.",
+   "ans": "Search: find a target in a collection; input data and key, output position or not found. Linear: checks each element in turn, works on unsorted data, O(n). Binary: sorted data, compare with middle and discard half, O(log n) - much faster for large lists (1,000,000 items: about 20 steps).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LB03",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 50,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process and time complexity of bubble sort. Compare it with selection sort.",
+   "ans": "Bubble sort compares adjacent pairs and swaps if out of order; largest bubbles to the end each pass; n−1 passes; O(n²) (best O(n) if already sorted with a flag). Selection sort finds the minimum and swaps it into place; also O(n²) but fewer swaps (n−1).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C3-LB04",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 48,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the algorithm design techniques: divide and conquer, greedy, dynamic programming and backtracking.",
+   "ans": "Divide and conquer: split, solve, combine (merge sort, binary search). Greedy: best local choice (coin change). Dynamic programming: store sub-problem results (Fibonacci). Backtracking: try and undo on failure (maze, N-Queens).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LB01",
+   "ch": 4,
+   "sec": "4.1.2",
+   "page": 59,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Compare stack and queue with operations and applications.",
+   "ans": "Stack: LIFO, push/pop at top, used in undo, browser back, function calls. Queue: FIFO, enqueue at rear and dequeue at front, used in printer jobs, ticket lines, CPU scheduling.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LB02",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 57,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain list operations in Python with examples.",
+   "ans": "Creation L = [3, 1, 2]; access L[0]; change L[1] = 5; append, insert, remove, pop; len(L); sort(); L + [4]; L * 2; 'x' in L; slicing L[0:2].",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LB03",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 62,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the applications of trees.",
+   "ans": "File systems (folders and sub-folders), organization charts, family trees, HTML DOM, decision trees in AI, binary search trees for fast searching, routing in networks.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LB04",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 63,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the characteristics, properties and types of graphs.",
+   "ans": "Characteristics: vertices and edges, can model networks. Properties: degree of vertex, path, cycle, connectivity. Types: directed, undirected, weighted, unweighted, cyclic, acyclic. Applications: maps, social networks, internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C4-LB05",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 60,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain queue operations with real-life examples.",
+   "ans": "Enqueue (add at rear), dequeue (remove from front), peek/front, isEmpty. Examples: students at canteen counter, print queue, call-centre waiting calls - first come first served.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LB01",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 76,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the types of data visualizations and their uses.",
+   "ans": "Bar chart: compare categories (sales of products). Line graph: trends over time (monthly temperature). Histogram: distribution of continuous data (marks ranges). Scatter plot: relationship between two variables (study hours vs marks). Pie chart: parts of a whole.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LB02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 71,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the data collection methods.",
+   "ans": "Surveys: questionnaires/online forms to many people (student opinions). Observations: watching and recording behaviour (traffic count). Experiments: changing one factor and measuring effect under control (fertilizer on plant growth). Choice depends on purpose, cost and accuracy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LB03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 67,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss measures of central tendency with examples.",
+   "ans": "Mean = sum/number (marks 40, 50, 60 → 50). Median = middle of ordered data (even count: average of two middle values). Mode = most frequent (shoe sizes). Mean is affected by extreme values; median is better for skewed data such as incomes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LB04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 68,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain measures of dispersion. Find the variance and standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.",
+   "ans": "Dispersion shows spread: range, variance, standard deviation. Mean = 40/8 = 5. Squared deviations: 9, 1, 1, 1, 0, 0, 4, 16 = 32. Variance = 32/8 = 4. SD = √4 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C5-LB05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 72,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain data preparation: data cleaning, transformation and handling missing data.",
+   "ans": "Cleaning: remove duplicates, correct errors and inconsistent formats. Transformation: normalize/scale, change formats, encode categories, create new columns. Missing data: delete records, or fill with mean/median/mode, or estimate. Good preparation gives reliable analysis.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LA01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define cloud deployment models and assess the differences among them.",
+   "ans": "Public cloud: shared by many users, owned by provider, low cost, less control (AWS, Azure). Private cloud: one organization, more security and control, costly. Hybrid cloud: mix of public and private, flexible (bank keeps sensitive data private, uses public for apps). Multi-cloud: services from several providers to avoid vendor lock-in.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LA02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 89,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Classify the types of cloud services and compare them.",
+   "ans": "IaaS: virtual machines, storage, networks; user manages OS and apps (AWS EC2). PaaS: platform with runtime, database, tools; user manages only apps (Google App Engine). SaaS: complete software over internet; user just uses it (Gmail, Office 365). Control decreases and convenience increases from IaaS to SaaS.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LA03",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 98,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the advancements and benefits of edge computing in modern technology.",
+   "ans": "Processing at or near the data source (IoT devices, local servers, 5G towers). Benefits: low latency for real-time apps (self-driving cars, smart traffic, health monitors), less bandwidth and cloud cost, works with poor connectivity, better privacy as data stays local.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LA01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 102,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the common clauses found in Terms of Use and how they protect both the service provider and the user.",
+   "ans": "User obligations (rules users must follow, e.g. Careem valid phone number) protect provider from misuse. Limitation of liability (bank app downtime) protects provider. Privacy and data use (how WhatsApp stores messages) protects users. Intellectual property (news website content) protects provider's content. Termination of service (Facebook suspends violators) protects community and provider; users know the rules clearly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LA02",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how critical thinking skills contribute to responsible information utilization. Give real-life examples.",
+   "ans": "Critical thinking means questioning and evaluating information: checking source, evidence, bias and date before believing or sharing. Examples: verifying a viral health remedy with WHO/doctor sites before forwarding; checking a news story on several reliable channels; comparing product reviews before buying. It prevents misinformation and leads to better decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LA03",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 111,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance of collaborative problem solving in a digital environment. How can human-machine collaboration enhance it?",
+   "ans": "Teams use online tools (Google Docs, Teams) to share knowledge, work across places and solve problems faster. Human-machine collaboration: AI analyses large data, suggests solutions, automates routine tasks while humans give judgement and creativity, e.g. doctors with AI diagnosis tools, engineers with simulation software.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LA04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types of privacy and security threats and techniques to prevent them.",
+   "ans": "Threats: spam, spyware, cookies (tracking), phishing, pharming. Prevention: spam filters, antivirus/anti-spyware software, cookie management, recognizing phishing (check sender, links, never share passwords), guarding against pharming (check URL/HTTPS, secure DNS, updates).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LA05",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 108,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the positive and negative impacts of computing on individuals and society.",
+   "ans": "Positive: online education, e-commerce, e-banking, telemedicine, communication, jobs in IT, efficiency. Negative: cyber crime, privacy loss, screen addiction, health problems, misinformation, job loss by automation, social isolation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LA01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 118,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain effective navigation and management of digital information during online research.",
+   "ans": "Use specific keywords, advanced search, Boolean operators (AND, OR, NOT) and filters (date, author, subject); choose reliable databases; save and organize copies in folders, take notes on key points, keep track of sources with reference managers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LA01",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 131,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a business pitch? Explain the steps to pitch an idea and its importance.",
+   "ans": "A short persuasive presentation of a business idea. Steps: introduce yourself, state the problem, present the solution, explain market and competition, business model, team, and the ask (funding). Importance: attracts investors, partners and customers; gets feedback.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LA02",
+   "ch": 9,
+   "sec": "9.7",
+   "page": 136,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain collaboration and iteration and their importance in entrepreneurship.",
+   "ans": "Collaboration: working together and sharing skills (developers, designers, marketers) using tools like Google Drive and Trello. Iteration: repeating build-test-improve cycles based on feedback. Together they give better products faster with less risk.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LA03",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 137,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain innovation and creativity. How can they be fostered in a business?",
+   "ans": "Creativity: generating new ideas; innovation: implementing them into products or processes (e.g. mobile banking). Fostering: brainstorming, encourage risk-taking and learning from failure, diverse teams, time for experiments, rewards for ideas, customer feedback.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LA04",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 97,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain future trends in cloud computing: edge computing and serverless architectures.",
+   "ans": "Edge computing processes data near its source for low latency (autonomous vehicles, IoT). Serverless: developers deploy functions, the provider manages servers, automatic scaling, pay per execution (AWS Lambda). Both make applications faster, cheaper and easier to build.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LA02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the different types of online research and their purposes with examples.",
+   "ans": "General information (Google search on a topic), academic (journals and books for assignments), market (trends, customers, competitors for a new product), fact-checking (verify news from several sources), health (symptoms, treatments from trusted medical sites).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LA03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 116,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain digital literacy and its key components. How does it help in effective use of digital tools?",
+   "ans": "Ability to use digital tools to find, understand, create and share information. Components: using technology, searching for information, evaluating sources, creating digital content, online safety and privacy. Helps students and professionals work efficiently, avoid false information and stay safe.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LA04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance of design thinking in developing business solutions.",
+   "ans": "User-centred method: empathize (understand users), define (state problem), ideate (brainstorm), prototype (simple model), test (feedback and improve). Helps businesses create products people really need, reduces risk, encourages creativity, e.g. a food ordering app designed around user experience.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LA05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 127,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process of creating a business plan and why each step is important.",
+   "ans": "Executive summary (quick overview for investors), business description (what and for whom), market analysis (customers, competitors), products/services (features and benefits), marketing and sales strategy (attract and keep customers), financial plan (budget, funding, revenue). Each step guides decisions and convinces investors.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LB01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 88,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the basic concepts of cloud computing: virtualization, scalability, elasticity and on-demand access.",
+   "ans": "Virtualization: many virtual machines on one physical server. Scalability: add resources to handle growth. Elasticity: resources grow and shrink automatically with demand. On-demand access: self-service resources whenever needed, pay as you go.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LB02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 91,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the applications and implications of cloud computing.",
+   "ans": "Applications: data storage and backup, web hosting and content delivery, machine learning and AI in the cloud. Implications: data security and privacy, scalability and resource management, cost considerations, compliance and regulatory issues, internet dependence.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C6-LB03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 90,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe cloud deployment models with examples.",
+   "ans": "Public (Google Cloud for a startup website), private (a bank's own data centre cloud), hybrid (university keeps student records private and uses public cloud for its website), multi-cloud (company uses AWS for storage and Azure for AI).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LB01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 102,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the importance of Terms of Use with examples.",
+   "ans": "Protection of rights (Foodpanda: what happens if order is wrong), clarity and transparency (mobile payment limits and fees), legal safeguards for business (education platform forbids sharing course content). Also ethical considerations and personal rights (privacy, to be informed, withdraw consent).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LB02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 104,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Differentiate between spam, spyware, cookies, phishing and pharming with examples.",
+   "ans": "Spam: unwanted messages (promotional SMS). Spyware: secretly monitors activity (free app from unreliable site). Cookies: small files storing preferences that may track browsing. Phishing: fake email from 'bank' asking for details. Pharming: redirect to fake bank site.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LB03",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 110,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain digital citizenship and the ethical use of information.",
+   "ans": "Responsible digital behaviour (respect, no cyberbullying, protect privacy), ethical use of information (responsible data sharing, avoiding plagiarism and misinformation), cybersecurity awareness (strong passwords, updates), collaboration and creating accessible content.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LB04",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 112,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How can accessible digital content be created?",
+   "ans": "Design for accessibility: alt text for images, captions/transcripts for videos, clear fonts and colour contrast, simple language, keyboard navigation, screen-reader support; collect user feedback and improve.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C7-LB05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 103,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain legal ramifications, ethical considerations and personal rights in Terms of Use.",
+   "ans": "Legal: violations can lead to fines, lawsuits, bans (software piracy). Ethical: terms should be fair, clear, not deceptive (online course stating certificates and fees). Personal rights: privacy, to be informed, to withdraw consent, access and correct personal data (Pakistan's Personal Data Protection Bill).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LB01",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 119,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is intellectual property? Explain its types with examples.",
+   "ans": "Legal rights over creations of the mind. Patents (new solar panel), trademarks (National Foods logo), copyrights (novel, software), industrial designs (unique bottle shape), trade secrets (secret recipe).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LB02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 118,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain research ethics, their importance and key principles.",
+   "ans": "Principles making research honest and fair. Importance: trustworthy findings, protects participants, credibility. Principles: informed consent, confidentiality, integrity (no falsification or plagiarism), respect for participants.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LB03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 117,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain how to utilize digital resources: online libraries, research databases and managing digital information.",
+   "ans": "Access academic journals (peer-reviewed) through school/university portals and open-access sites; use specific keywords, Boolean operators and filters (date, author, subject); save and organize articles in folders, take notes, use reference managers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C8-LB04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 121,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the importance of intellectual property and how to protect it.",
+   "ans": "Rewards creators, encourages innovation, builds brands, helps economy. Protection: register patents, trademarks, copyrights and designs; use contracts and NDAs; keep secrets confidential; monitor and act against infringement.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LB01",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 129,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How does market insight influence business decisions? Give examples.",
+   "ans": "Market research (surveys, focus groups, qualitative and quantitative data) shows needs, trends and competition. Businesses decide products, prices, locations and advertising, e.g. a café adds healthy menu after survey; a clothing brand stocks trending designs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LB02",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are the essential components of a marketing and sales strategy? How can they be tailored for different markets?",
+   "ans": "Understanding the market (target customers), marketing plan (product, price, place, promotion), sales tactics, understanding customer needs and feedback. Tailoring: social media for youth, local fairs/radio in rural areas, language and price adjusted to the market.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LB03",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 135,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the role of communication and storytelling in building a brand and connecting with customers.",
+   "ans": "Clear communication explains value and builds trust; storytelling gives the brand a human face and emotional connection, making it memorable (founder's journey, customer success stories). Developed through practice, listening and feedback.",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LB04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 126,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the five stages of design thinking with an example.",
+   "ans": "School bag example: empathize (ask students about heavy bags), define (need light, durable, spacious bag), ideate (padding, compartments), prototype (cardboard/fabric model), test (students try it, give feedback, improve).",
+   "status": "draft"
+  },
+  {
+   "id": "CS11-C9-LB05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 129,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain market research techniques.",
+   "ans": "Qualitative (interviews, focus groups - opinions and reasons) and quantitative (surveys, sales data - numbers); customer surveys and focus groups; analysing market data with digital tools to find trends and make decisions.",
+   "status": "draft"
+  }
+ ]
+}

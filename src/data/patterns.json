@@ -6242,6 +6242,257 @@
      "marks_each": 8
     }
    ]
+  },
+  {
+   "subject": "computer",
+   "class": 11,
+   "total": 75,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 130
+   },
+   "source": "PECTAA ALP Notification 1239 (06 Nov 2026), Grade 11 Computer Science & Entrepreneurship, annual exam 2027",
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "notes": "New book, no board papers yet. The board asks one 8-mark question per unit; we print it as parts (a) and (b) of 4 marks from the same unit. Q5 unit 2, Q6 unit 3, Q7 unit 4, Q8 unit 5, Q9 unit 7.",
+   "topic_exclusions": "ALP 1239: see topics-punjab-11-computer.json",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Introduction to Software Systems Development",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Python Programming",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Algorithms and Problem Solving",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Computational Structures",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Data Analytics",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Emerging Technologies",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Legal and Ethical Aspects of Computing System",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Online Research and Digital Literacy",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Entrepreneurship in Digital Age",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "from_chapters": {
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1,
+      "7": 2,
+      "8": 2,
+      "9": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "1": 4,
+      "2": 3,
+      "8": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "3": 3,
+      "6": 4,
+      "7": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "4": 3,
+      "5": 3,
+      "9": 3
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        2
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        4
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        5
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
+    }
+   ]
   }
  ]
 }
