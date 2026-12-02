@@ -56,6 +56,7 @@ const WORDS: Record<string, string> = {
   zubair: "زبیر", khalid: "خالد", farooq: "فاروق", rashid: "راشد", nasir: "ناصر", shaheen: "شاہین", ittefaq: "اتفاق",
   hamdard: "ہمدرد", minar: "مینار", ideal: "آئیڈیل", concept: "کانسیپٹ", skills: "اسکلز", hamd: "حمد", rahmat: "رحمت",
   ummah: "امہ", furqan: "فرقان", hidayat: "ہدایت", taleem: "تعلیم", talimi: "تعلیمی", idara: "ادارہ", madrasa: "مدرسہ",
+  danish: "دانش", daud: "داؤد", dawood: "داؤد", dua: "دعا", deen: "دین", din: "دین",
   e: "",
 };
 
@@ -66,11 +67,12 @@ const LETTERS: Record<string, string> = {
 };
 
 const PAIRS: [string, string][] = [
-  ["sh", "ش"], ["ch", "چ"], ["kh", "خ"], ["gh", "غ"], ["th", "تھ"], ["ph", "ف"], ["bh", "بھ"], ["dh", "ڈھ"], ["jh", "جھ"],
+  ["sh", "ش"], ["ch", "چ"], ["kh", "خ"], ["gh", "غ"], ["th", "تھ"], ["ph", "ف"], ["bh", "بھ"], ["dh", "دھ"], ["jh", "جھ"],
   ["ck", "ک"], ["qu", "کو"], ["ee", "ی"], ["oo", "و"], ["ou", "و"], ["aa", "ا"], ["ai", "ای"], ["ay", "ے"], ["ey", "ے"],
 ];
 const ONE: Record<string, string> = {
-  b: "ب", c: "ک", d: "ڈ", f: "ف", g: "گ", h: "ہ", j: "ج", k: "ک", l: "ل", m: "م", n: "ن", p: "پ", q: "ق", r: "ر",
+  b: "ب", c: "ک", d: "د", // names not in the list are mostly Urdu/Arabic (Danish, Dua), so d is د
+  f: "ف", g: "گ", h: "ہ", j: "ج", k: "ک", l: "ل", m: "م", n: "ن", p: "پ", q: "ق", r: "ر",
   s: "س", t: "ٹ", v: "و", w: "و", x: "کس", y: "ی", z: "ز",
 };
 
