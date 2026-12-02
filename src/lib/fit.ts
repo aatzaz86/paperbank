@@ -9,8 +9,8 @@ export interface Fit {
 }
 
 export const NO_FIT: Fit = { obj: 1, subj: 1, objFits: true, subjFits: true };
-/** Smallest factor we allow: normal 12.5px text goes down to about 8.6px (6.5 pt). */
-export const MIN_FIT = 0.69;
+/** Smallest factor we allow, so the print stays easy to read: normal 12.5px text goes down to 10px (7.5 pt, Noto Serif). */
+export const MIN_FIT = 0.8;
 
 /** Measure a copy of #paper at the printed width and find the largest factor (≤ 1) at which each part fits one page. */
 export async function measureFit(setup: PageSetup): Promise<Fit> {
@@ -31,6 +31,8 @@ export async function measureFit(setup: PageSetup): Promise<Fit> {
     await Promise.all([
       document.fonts.load('400 16px "Noto Nastaliq Urdu"', "اردو"),
       document.fonts.load('700 16px "Noto Nastaliq Urdu"', "اردو"),
+      document.fonts.load('500 16px "Noto Serif"', "Aa"),
+      document.fonts.load('700 16px "Noto Serif"', "Aa"),
       document.fonts.load("400 16px Tinos", "Aa"),
       document.fonts.load("700 16px Tinos", "Aa"),
     ]).catch(() => undefined);

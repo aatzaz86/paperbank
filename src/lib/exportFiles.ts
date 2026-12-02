@@ -147,7 +147,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   const isUr = lang === "ur", isBoth = lang === "both";
   const pt = FONT_PX[setup.font] * 0.75; // px -> pt
   const hp = (k = 1) => Math.round(pt * k * 2); // half-points
-  const EN_FONT = "Times New Roman", UR_FONT = "Jameel Noori Nastaleeq";
+  const EN_FONT = "Cambria", UR_FONT = "Jameel Noori Nastaleeq";
   const none = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
   const noBorders = { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none };
 

@@ -65,8 +65,11 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     if (lang === "en") return en;
     const u = ur(en);
     if (isUr) return u ? <Ur s={u} /> : <><bdi dir="ltr">{en}</bdi>{!opt && notReady}</>;
-    // both: English first, Urdu under it (skipped when the text has no words, e.g. a formula)
-    return <>{en}{u && !/^⟨[^⟩]*⟩$/.test(u) ? <Ur s={u} block /> : !u && !opt ? notReady : null}</>;
+    // both: options keep English with Urdu under it; questions put English on the left and Urdu on the right of the
+    // same line, as on the board's bilingual papers (the Urdu is skipped when the text has no words, e.g. a formula)
+    const hasUr = !!u && !/^⟨[^⟩]*⟩$/.test(u);
+    if (opt) return <>{en}{hasUr ? <Ur s={u!} block /> : null}</>;
+    return hasUr ? <span className="bi"><span className="en">{en}</span><Ur s={u!} /></span> : <>{en}{!u && notReady}</>;
   };
   const letter = (k: number) => (isUr ? UR_LETTERS[k] : LETTERS[k]);
   const partLabel = (p?: string) => (isUr ? (p === "b" ? "ب" : "الف") : p);
@@ -80,7 +83,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     // up to about two lines in half the width; "both" stacks English and Urdu, so only very short ones pair up
     const u = lang !== "en" ? ur(q.q) : undefined;
     if (isUr) return (u ?? q.q).length > 70;
-    if (lang === "both") return q.q.length > 40 || (u ?? "").length > 40;
+    if (lang === "both") return true; // English and Urdu share the row
     return q.q.length > 80;
   };
   const objective = paper.sections.filter((s) => s.part === "objective");

@@ -1,6 +1,12 @@
 import type { Metadata, Viewport } from "next";
 // Paper fonts are bundled with the app so printing and PDFs never depend on an outside font server.
 // (only the character sets papers use: Latin, Greek for θ π Δ, Arabic script for Urdu)
+// Noto Serif medium (500) is the paper text: darker than Times on black-and-white school printers
+import "@fontsource/noto-serif/latin-500.css";
+import "@fontsource/noto-serif/latin-700.css";
+import "@fontsource/noto-serif/latin-ext-500.css";
+import "@fontsource/noto-serif/greek-500.css";
+import "@fontsource/noto-serif/greek-700.css";
 import "@fontsource/tinos/latin-400.css";
 import "@fontsource/tinos/latin-700.css";
 import "@fontsource/tinos/latin-ext-400.css";

@@ -2,14 +2,14 @@
 // the PDF and the downloaded file all look the same. (".paper.paper" in print gives the same weight as ".paper.pdfmode",
 // so print and PDF lay out the same, e.g. the Urdu line height.) Print and PDF sizes follow --fs (page setup).
 const PRINT_RULES = (root: string) => `
-${root}{padding:0;max-width:none;font-size:var(--fs,12.5px);line-height:1.35}
+${root}{padding:0;max-width:none;font-size:var(--fs,12.5px);line-height:1.3}
 ${root} .p-school{font-size:1.52em}
 ${root} .p-ur{font-size:1.28em;line-height:1.9}
-${root} .p-test{font-size:1.12em;margin-bottom:6px}
+${root} .p-test{font-size:1.12em;margin-bottom:4px}
 ${root} .p-meta,${root} .p-fill{font-size:1em;padding-block:4px}
 ${root} .p-part{margin:10px 0 2px;padding:3px 8px;font-size:1.04em}
-${root} .p-q{margin:8px 0 4px}
-${root} li{margin-bottom:4px}
+${root} .p-q{margin:6px 0 3px}
+${root} li{margin-bottom:2px}
 ${root} .lpart{margin:3px 0 3px 1.2em}
 ${root} .ans-mcq{margin:4px 0 8px}
 ${root} .ur{line-height:2}
@@ -18,14 +18,14 @@ ${root} .psubj{font-size:calc(1em * var(--ks,1))}
 `;
 
 export const PAPER_CSS = `
-.paper{background:#fff;color:#111;font:15.5px/1.5 Tinos,"Times New Roman","Noto Nastaliq Urdu",serif;padding:clamp(18px,4vw,44px);max-width:860px;width:100%;margin:0 auto}
+.paper{background:#fff;color:#000;font:500 15.5px/1.5 "Noto Serif",Tinos,"Times New Roman","Noto Nastaliq Urdu",serif;padding:clamp(18px,4vw,44px);max-width:860px;width:100%;margin:0 auto}
 .paper *{box-sizing:border-box}
 .paper .p-school{text-align:center;font-size:1.48em;font-weight:700;margin:0}
 .paper .p-ur{text-align:center;font-family:"Noto Nastaliq Urdu",serif;direction:rtl;font-size:1.23em;line-height:2.1;margin:0}
 .paper .p-test{text-align:center;margin:2px 0 10px;font-size:1.1em}
 .paper .p-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px;border-top:2px solid #111;border-bottom:1px solid #111;padding:7px 0;font-size:.94em}
 .paper .p-fill{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px 14px;padding:10px 0 2px;font-size:.94em}
-.paper .p-part{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;margin:18px 0 4px;padding:5px 10px;background:#f1f1ee;border:1px solid #bbb;font-weight:700;font-size:.97em}
+.paper .p-part{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;margin:18px 0 4px;padding:5px 10px;background:#fff;border:1.5px solid #000;font-weight:700;font-size:.97em}
 .paper .p-part>span:last-child{font-weight:400}
 .paper .p-q{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700;margin:14px 0 6px}
 .paper .p-q>span:first-child{flex:1}
@@ -61,15 +61,18 @@ export const PAPER_CSS = `
 .paper .ans li{margin-bottom:6px}
 .paper .ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2.15;font-size:1em;font-style:normal}
 .paper div.ur{text-align:right;display:block}
-.paper .ur bdi.m,.paper bdi.m{font-family:Tinos,"Times New Roman",serif;unicode-bidi:isolate}
+.paper .ur bdi.m,.paper bdi.m{font-family:"Noto Serif",Tinos,"Times New Roman",serif;unicode-bidi:isolate}
 .paper .dual{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 16px}
-.paper.lang-ur{font-family:"Noto Nastaliq Urdu",Tinos,serif;line-height:2.1}
-.paper.lang-ur bdi[dir=ltr],.paper.lang-ur .mk,.paper.lang-ur .p-school{font-family:Tinos,"Times New Roman",serif}
+.paper.lang-ur{font-family:"Noto Nastaliq Urdu","Noto Serif",Tinos,serif;line-height:2.1}
+.paper.lang-ur bdi[dir=ltr],.paper.lang-ur .mk,.paper.lang-ur .p-school{font-family:"Noto Serif",Tinos,"Times New Roman",serif}
 .paper .p-meta .ur,.paper .p-fill .ur{line-height:1.5}
 .paper.lang-ur .p-q,.paper.lang-ur .p-part{font-weight:700}
 .paper.lang-ur .p-note{font-style:normal}
-.paper.lang-ur li>.qn{font-family:Tinos,"Times New Roman",serif}
+.paper.lang-ur li>.qn{font-family:"Noto Serif",Tinos,"Times New Roman",serif}
 .paper.lang-both .opts>span .ur{display:block;text-align:left}
+.paper .bi{display:inline-flex;width:100%;justify-content:space-between;align-items:baseline;gap:4px 18px;vertical-align:baseline}
+.paper .bi>.en{flex:1 1 50%}
+.paper .bi>.ur{flex:1 1 46%;text-align:right;line-height:1.85}
 @media (max-width:640px){.paper .p-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.paper .p-fill{grid-template-columns:1fr 1fr}.paper .opts{grid-template-columns:repeat(2,minmax(0,1fr))}.paper ol.cols2{grid-template-columns:1fr}.paper ol.grid4{grid-template-columns:1fr 1fr}.paper .lpart{grid-template-columns:2.4em 1fr auto}}
 @media print{${PRINT_RULES(".paper.paper")}.paper .long{break-inside:avoid;page-break-inside:avoid}.no-print{display:none!important}}
 ${PRINT_RULES(".paper.pdfmode")}
