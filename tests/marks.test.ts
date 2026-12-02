@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { getBank, getPattern } from "../src/lib/bank";
 import { getCatalog } from "../src/lib/catalog";
 import { generateBoardPaper } from "../src/lib/generator";
-import { bookHalves, buildCustomPaper, pickTest, remixOldPaper, testSetupFor } from "../src/lib/custom";
+import { bookHalves, buildCustomPaper, longSameChapter, pickTest, remixOldPaper, testSetupFor } from "../src/lib/custom";
 
 // Punjab board totals: science 60, maths/English/Urdu 75, Pak Studies/Islamiat 100, Tarjuma-tul-Quran and Computer 50
 const TOTAL: Record<string, number> = { physics: 60, chemistry: 60, biology: 60, mathematics: 75, english: 75, urdu: 75, pakstudies: 100, islamiat: 100, tarjuma: 50, computer: 50 };
@@ -35,4 +35,24 @@ for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-
 for (const p of [getPattern("english", 9)!, getPattern("english", 10)!, getPattern("urdu", 9)!, getPattern("urdu", 10)!]) assert.equal(p.total, 75, `${p.subject} ${p.class} pattern total`);
 assert.equal(getPattern("islamiat", 9)!.total, TOTAL.islamiat, "islamiat 9 pattern total");
 for (const c of [9, 10]) assert.equal(getPattern("tarjuma", c)!.total, TOTAL.tarjuma, `tarjuma ${c} pattern total`);
+// Computer: every test is the board layout (10 MCQs, 3 groups of 6 short attempt 4, long 2 of 3), long (a) and (b) from one chapter
+for (const cls of [9, 10]) {
+  const pattern = getPattern("computer", cls)!;
+  const cat = getCatalog(`punjab-${cls}-computer`)!;
+  const live = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);
+  assert.ok(longSameChapter(pattern));
+  for (const [scope, chs] of [["full", live], ["half", bookHalves(live)[0]], ["chapter", [live[1], live[2]]]] as const) {
+    const { size, opts } = testSetupFor(pattern, scope);
+    const p = buildCustomPaper(cat, pickTest(cat, [...chs], size, 7, {}, true), opts, 7, cls, "computer");
+    const where = `computer ${cls} ${scope} test`;
+    assert.equal(p.totalMarks, 50, where);
+    const secs = p.sections.filter((s) => s.type === "short");
+    assert.deepEqual(secs.map((s) => [s.given, s.attempt]), [[6, 4], [6, 4], [6, 4]], where);
+    assert.equal(p.sections.find((s) => s.type === "mcq")!.given, 10, where);
+    for (const s of p.sections.filter((x) => x.type === "long")) {
+      const chs2 = s.slots.map((sl) => cat.byId.get(sl.pick!)!.ch);
+      assert.equal(new Set(chs2).size, 1, `${where}: ${s.id} parts from two chapters`);
+    }
+  }
+}
 console.log(`Marks checks passed (${n} subjects).`);

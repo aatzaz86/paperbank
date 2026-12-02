@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
+import { buildCustomPaper, DEFAULT_CUSTOM, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, Paper, QItem } from "@/lib/types";
@@ -82,7 +82,7 @@ export function App() {
       return buildLangCustom(pattern, catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short) }, seed);
     if (view === "custom")
       return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: picks.long }, opts, seed, book.cls, book.subject);
-    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed, typeChs), testOpts, seed, book.cls, book.subject);
+    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed, typeChs, longSameChapter(pattern)), testOpts, seed, book.cls, book.subject);
     if ((view === "oldpaper" || view === "remix") && oldId) {
       const op = catalog.oldPapers.find((p) => p.id === oldId);
       if (!op) return null;

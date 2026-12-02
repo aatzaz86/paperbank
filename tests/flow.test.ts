@@ -2,7 +2,7 @@
 import { makeUrdu, urLongNote } from "../src/lib/paperLang";
 import assert from "node:assert/strict";
 import { bankWithBoard, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
-import { addLongPart, bookHalves, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
+import { addLongPart, bookHalves, longSameChapter, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
 import { generateBoardPaper, rng } from "../src/lib/generator";
 import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
@@ -144,8 +144,16 @@ for (const op of cat.oldPapers) {
   for (const [name, list, scope] of cases)
     for (let seed = 1; seed <= 20; seed++) {
       const { size, opts } = testSetupFor(pat, scope);
-      const picks = pickTest(cat, list, size, seed);
+      const same = longSameChapter(pat);
+      const picks = pickTest(cat, list, size, seed, {}, same);
       const tp = buildCustomPaper(cat, picks, opts, seed, cls, subject);
+      if (same && scope === "chapter") {
+        // computer: a one-chapter test is the board layout; a small chapter gives what it has, all from that chapter
+        const ids = tp.sections.flatMap((x) => x.slots.map((y) => y.pick!));
+        for (const id of ids) assert.ok(list.includes(cat.byId.get(id)!.ch!), `${subject} ${name}: ${id} outside chapters`);
+        assert.ok(tp.totalMarks <= pat.total && tp.totalMarks >= 30, `${subject} ${name} marks ${tp.totalMarks}`);
+        continue;
+      }
       const shortMarks = opts.shortGroups ? opts.shortGroups.reduce((n, g) => n + g.attempt * 2, 0) : Math.ceil(size.short / opts.shortGroupSize) * opts.shortAttemptPerGroup * 2;
       const marks = size.mcq + shortMarks + Math.min(size.long, opts.longAttempt) * lm;
       assert.equal(tp.totalMarks, marks, `${subject} ${name} marks`);
@@ -154,7 +162,8 @@ for (const op of cat.oldPapers) {
       assert.equal(ids.length, size.mcq + size.short + (single ? 1 : 2) * size.long, `${subject} ${name} full`);
       assert.equal(new Set(ids).size, ids.length);
       for (const id of ids) assert.ok(list.includes(cat.byId.get(id)!.ch!), `${subject} ${name}: ${id} outside chapters`);
-      if (list.length > 1 && !single) for (const p of picks.long) assert.notEqual(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch);
+      if (same) for (const p of picks.long) assert.equal(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch, `${subject} ${name}: one long question from one chapter`);
+      else if (list.length > 1 && !single) for (const p of picks.long) assert.notEqual(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch);
       if (single) assert.ok(picks.long.every((p) => p.a && !p.b), "whole long questions");
       if (list.length > 2) assert.ok(new Set(picks.mcq.map((id) => cat.byId.get(id)!.ch)).size >= Math.min(list.length, 6), "spread over chapters");
     }

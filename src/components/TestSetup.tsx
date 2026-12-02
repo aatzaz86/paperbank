@@ -36,7 +36,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
       ? shortGroups.reduce((k, g) => k + g.attempt * 2, 0)
       : Math.ceil(n / shortRule.group) * shortRule.attempt * 2;
   const marks = (s: TestScope, z: TestSize = s === scope ? size : TEST_SIZES[s]) =>
-    z.mcq + shortMarks(z.short) + Math.min(z.long, s === "chapter" ? 1 : longAttempt) * longMarks;
+    z.mcq + shortMarks(z.short) + Math.min(z.long, s === scope || s !== "chapter" ? longAttempt : 1) * longMarks;
   const live = chapters.filter((c) => !c.excluded);
   const nos = live.map((c) => c.no);
   const [first, second] = bookHalves(nos);

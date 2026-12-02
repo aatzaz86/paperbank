@@ -274,7 +274,11 @@ export function topicsOfChapters(cat: Catalog, chapters: number[]): Set<string> 
 /** Chapters chosen for one type of question (MCQs from ch 1–3, short from ch 5–6 ...); empty or missing = all the test's chapters. */
 export type TypeChapters = Partial<Record<"mcq" | "short" | "long", number[]>>;
 
-export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number, byType: TypeChapters = {}): Picks {
+/** Long questions whose parts (a) and (b) come from one chapter (computer: one 8-mark question per unit). */
+export const longSameChapter = (pattern?: BoardPattern) =>
+  !!pattern?.sections.some((s) => s.type === "long" && /same chapter/.test((s as { rule?: string }).rule ?? ""));
+
+export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number, byType: TypeChapters = {}, sameChapter = false): Picks {
   const rand = rng(seed);
   const chaptersFor = (t: keyof TypeChapters) => {
     const own = (byType[t] ?? []).filter((c) => chapters.includes(c));
@@ -313,6 +317,17 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
   const longPool = poolFor(cat, all, "long");
   const as = fill("long", "long", size.long, (i) => i.part === "a");
   const bs = fill("long", "long", size.long, (i) => i.part === "b");
+  if (sameChapter) {
+    // one question from one chapter: each (a) gets a (b) of its own chapter (any unused one when the chapter has none left)
+    const used = new Set(as.map((a) => a.id));
+    const long: LongPick[] = as.map((a) => {
+      const b = longPool.find((x) => x.part === "b" && x.ch === a.ch && !used.has(x.id)) ?? longPool.find((x) => x.part === "b" && !used.has(x.id));
+      if (b) used.add(b.id);
+      return { a: a.id, b: b?.id ?? null };
+    });
+    const byChapter = (ids: string[]) => [...ids].sort((x, y) => (cat.byId.get(x)!.ch ?? 0) - (cat.byId.get(y)!.ch ?? 0));
+    return { mcq: byChapter(mcq), short: byChapter(short), long };
+  }
   // pair each (a) with a (b) from another chapter where possible
   const long: LongPick[] = as.map((a) => {
     const k = bs.findIndex((b) => b.ch !== a.ch);
@@ -366,6 +381,11 @@ export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: T
     { mcq: mcqGiven, short: uneven ? shorts.reduce((n, x) => n + x.given, 0) : 3 * r.group, long: longs };
   const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "chapter" ? TEST_OPTIONS.chapter.longAttempt : longAttempt });
   if (uneven && scope !== "chapter") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt }));
+  // computer: every test is laid out like the board paper (10 MCQs, three groups of 6 short attempt 4, long 2 of 3 = 50 marks)
+  if (longSameChapter(pattern) && scope === "chapter") {
+    Object.assign(size, { mcq: mcqGiven, short: 3 * r.group, long: longs });
+    Object.assign(opts, { longAttempt, objectiveMin: pattern.time?.objective_min ?? opts.objectiveMin, subjectiveMin: pattern.time?.subjective_min ?? opts.subjectiveMin });
+  }
   // smaller tests of such a subject use plain groups of 8 (attempt 5): one chapter may have only 10 exercise questions
   if (uneven && scope === "chapter") {
     size.short = 8;
