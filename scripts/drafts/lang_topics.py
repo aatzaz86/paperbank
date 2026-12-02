@@ -20,12 +20,19 @@ UR_GRAMMAR = [("gender", "مذکر مؤنث"), ("number", "واحد جمع"), ("
               ("app", "درخواست نویسی"), ("khat", "خط نویسی"), ("kahani", "کہانی نویسی"), ("mukalma", "مکالمہ نویسی"),
               ("durusti", "جملوں کی درستی"), ("misal", "ضرب الامثال")]
 
-def ur_topics(ch):
+# class 10: lessons 3-12 and 16 are prose, 1, 2, 13-15 poems, 17-20 ghazals
+UR10_PROSE, UR10_POEM = (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16), (1, 2, 13, 14, 15)
+UR10_GRAMMAR = [("zu_mani", "ذو معنی، مماثل و متشابہ الفاظ"), ("talaffuz", "تلفظ / اعراب"), ("tashbih", "تشبیہ و استعارہ"),
+                ("sarf", "صرف و نحو: اسم، فعل، حرف اور ان کی اقسام"), ("mazmoon", "مضمون نویسی"), ("tafheem", "تفہیمِ عبارت")]
+
+def ur_topics(ch, cls=9):
+    prose, grammar = (UR10_PROSE, UR10_GRAMMAR) if cls == 10 else (UR_PROSE, UR_GRAMMAR)
+    poem = UR10_POEM if cls == 10 else UR_POEM
     if ch == 0:
-        return [(k, n, False) for k, n in UR_GRAMMAR]
-    if ch in UR_PROSE:
+        return [(k, n, False) for k, n in grammar]
+    if ch in prose:
         return [("m", "معروضی سوالات", False), ("t", "اقتباس کی تشریح", False), ("s", "مختصر سوالات", False), ("k", "سبق کا خلاصہ", False), ("a", "مصنف کا تعارف", True)]
-    if ch in UR_POEM:
+    if ch in poem:
         return [("m", "معروضی سوالات", False), ("t", "اشعار کی تشریح", False), ("s", "مختصر سوالات", False), ("k", "نظم کا خلاصہ / مرکزی خیال", False), ("a", "شاعر کا تعارف", True)]
     return [("m", "معروضی سوالات", False), ("t", "اشعار کی تشریح", False), ("s", "مختصر سوالات", False), ("a", "شاعر کا تعارف", True)]
 
@@ -84,14 +91,14 @@ def tq_topics(ch, selected=TQ_SELECTED):
 def tq_sec(q):
     return {"ayat": "a", "phrase": "a", "word": "w"}.get(q["kind"], "t")
 
-def topics_json(subject, names, pages, items, removed_chapters=(), tq_selected=TQ_SELECTED, en_poems=(3, 7)):
+def topics_json(subject, names, pages, items, removed_chapters=(), tq_selected=TQ_SELECTED, en_poems=(3, 7), cls=9):
     have = {(q["ch"], q["sec"]) for q in items}
     out = {}
     for c, nm in names.items():
         if subject == "english":
             rows = [(k, n, False) for k, n in EN_GRAMMAR] if c == 0 else [(s, n, False) for s, n, ks in EN_UNIT if not (ks & {"poem", "stanza"}) or c in en_poems]
         elif subject == "urdu":
-            rows = ur_topics(c)
+            rows = ur_topics(c, cls)
         elif subject == "islamiat":
             rows = [(s, n, r) for s, n, _a, _b, r in IS_LESSONS[c]]
         else:

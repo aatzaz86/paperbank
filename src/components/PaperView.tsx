@@ -286,7 +286,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                 {q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}
                 {q?.qs && (
                   <>
-                    <p><b>Questions:</b></p>
+                    <p><b>{isUr ? "سوالات:" : "Questions:"}</b></p>
                     <ol className="roman">{q.qs.map((x, k) => <li key={k}><span className="qn">({roman(k + 1)})</span><div className="txt">{x}</div></li>)}</ol>
                   </>
                 )}

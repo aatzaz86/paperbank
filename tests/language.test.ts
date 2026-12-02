@@ -5,7 +5,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateLangPaper, swapLang } from "../src/lib/lang";
 import type { TaskSection } from "../src/lib/types";
 
-for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["islamiat", 9], ["tarjuma", 9], ["tarjuma", 10]] as const) {
+for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["tarjuma", 9], ["tarjuma", 10]] as const) {
   const pattern = getPattern(subject, cls)!;
   const cat = getCatalog(`punjab-${cls}-${subject}`)!;
   const removed = pattern.chapters.filter((c) => c.excluded).map((c) => c.no);
@@ -57,7 +57,7 @@ for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["is
 
 // Make your own paper: picks grouped into one task per kind, marks from the pattern
 import { buildLangCustom } from "../src/lib/lang";
-for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["islamiat", 9], ["tarjuma", 9], ["tarjuma", 10]] as const) {
+for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["tarjuma", 9], ["tarjuma", 10]] as const) {
   const pattern = getPattern(subject, cls)!;
   const cat = getCatalog(`punjab-${cls}-${subject}`)!;
   const board = generateLangPaper(pattern, cat, 3);
