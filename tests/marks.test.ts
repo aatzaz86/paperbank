@@ -7,10 +7,12 @@ import { bookHalves, buildCustomPaper, longSameChapter, pickTest, remixOldPaper,
 
 // Punjab board totals: science 60, maths/English/Urdu 75, Pak Studies/Islamiat 100, Tarjuma-tul-Quran and Computer 50
 const TOTAL: Record<string, number> = { physics: 60, chemistry: 60, biology: 60, mathematics: 75, english: 75, urdu: 75, pakstudies: 100, islamiat: 100, tarjuma: 50, computer: 50 };
+// Class 11 (1st year): physics/chemistry/biology 85, maths/English/Urdu 100, computer 75, Islamiat and Tarjuma 50
+const TOTAL11: Record<string, number> = { physics: 85, chemistry: 85, biology: 85, mathematics: 100, english: 100, urdu: 100, computer: 75, islamiat: 50, tarjuma: 50 };
 let n = 0;
-for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-biology", "10-biology", "9-mathematics", "10-mathematics", "9-computer", "10-computer", "10-pakstudies"]) {
+for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-biology", "10-biology", "9-mathematics", "10-mathematics", "9-computer", "10-computer", "10-pakstudies", "11-physics"]) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
-  const want = TOTAL[subject];
+  const want = cls === 11 ? TOTAL11[subject] : TOTAL[subject];
   const pattern = getPattern(subject, cls)!;
   assert.equal(pattern.total, want, `${key} pattern total`);
   assert.equal(generateBoardPaper(pattern, getBank(`punjab-${key}`)!, 5).totalMarks, want, `${key} board paper`);

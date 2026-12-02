@@ -11,6 +11,7 @@ import oldM9 from "@/data/oldpapers-punjab-9-mathematics.json";
 import topicsCS9 from "@/data/topics-punjab-9-computer.json";
 import oldCS9 from "@/data/oldpapers-punjab-9-computer.json";
 import topicsP10 from "@/data/topics-punjab-10-physics.json";
+import topicsP11 from "@/data/topics-punjab-11-physics.json";
 import oldP10 from "@/data/oldpapers-punjab-10-physics.json";
 import urP9 from "@/data/urdu/punjab-9-physics.json";
 import urC9 from "@/data/urdu/punjab-9-chemistry.json";
@@ -135,6 +136,12 @@ const SOURCES: Record<string, Sources> = {
   // new book in 2026-27: no board papers yet
   "punjab-10-english": {
     topics: (topicsE10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  // Class 11 (1st year): new PECTAA book 2025, English medium; old papers not collected yet
+  "punjab-11-physics": {
+    topics: (topicsP11 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },

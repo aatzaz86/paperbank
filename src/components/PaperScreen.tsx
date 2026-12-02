@@ -44,7 +44,9 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
   const [stored, setSetup] = useState<PageSetup>(loadSetup);
   // language papers print in their own language only (English, or Urdu for the Urdu paper)
-  const fixedLang = paper.layout === "lang" ? paper.printLang ?? "en" : undefined;
+  // a book with no Urdu translations yet (class 11) prints in English only
+  const noUrdu = !Object.keys(catalog.urdu ?? {}).length;
+  const fixedLang = paper.layout === "lang" ? paper.printLang ?? "en" : noUrdu ? "en" : undefined;
   const setup = useMemo<PageSetup>(() => (fixedLang && stored.lang !== fixedLang ? { ...stored, lang: fixedLang } : stored), [stored, fixedLang]);
   const [fit, setFit] = useState<Fit>(NO_FIT);
 
@@ -105,7 +107,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         <h2>{title}</h2>
         <p className="sub">{subtitle}</p>
         {extra}
-        {paper.layout !== "lang" && <fieldset>
+        {paper.layout !== "lang" && !noUrdu && <fieldset>
           <legend>Paper language</legend>
           <div className="seg three" role="group" aria-label="Paper language">
             {(Object.keys(LANG_LABEL) as PaperLang[]).map((l) => (

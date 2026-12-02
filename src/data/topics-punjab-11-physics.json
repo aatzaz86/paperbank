@@ -1,0 +1,961 @@
+{
+ "book": "Physics 11 (PECTAA 1st edition 2025, English medium)",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1239); some exercise questions in live topics are excluded too.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Physical quantities and their units",
+    "page": 2,
+    "removed": true
+   },
+   {
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "International system of units",
+    "page": 2,
+    "removed": true
+   },
+   {
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Uncertainty in measurement",
+    "page": 5,
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "label": "1.4",
+    "name": "Use of significant figures",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "1.5",
+    "label": "1.5",
+    "name": "Precision and accuracy",
+    "page": 8,
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "label": "1.6",
+    "name": "Assessment of total uncertainty",
+    "page": 9,
+    "removed": false
+   },
+   {
+    "sec": "1.7",
+    "label": "1.7",
+    "name": "Dimensions of physical quantities",
+    "page": 12,
+    "removed": false
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Scalars",
+    "page": 20,
+    "removed": true
+   },
+   {
+    "sec": "2.2",
+    "label": "2.2",
+    "name": "Vectors",
+    "page": 20,
+    "removed": true
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Product of two vectors",
+    "page": 22,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "Equations of motion (graphical derivation removed)",
+    "page": 25,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Motion under gravity",
+    "page": 30,
+    "removed": false
+   },
+   {
+    "sec": "2.6",
+    "label": "2.6",
+    "name": "Projectile motion",
+    "page": 31,
+    "removed": false
+   },
+   {
+    "sec": "2.7",
+    "label": "2.7",
+    "name": "Momentum and impulse",
+    "page": 35,
+    "removed": false
+   },
+   {
+    "sec": "2.8",
+    "label": "2.8",
+    "name": "Elastic collision in one dimension",
+    "page": 38,
+    "removed": false
+   },
+   {
+    "sec": "2.9",
+    "label": "2.9",
+    "name": "Inelastic collision in one dimension",
+    "page": 40,
+    "removed": false
+   },
+   {
+    "sec": "2.10",
+    "label": "2.10",
+    "name": "Elastic collision in two dimensions",
+    "page": 41,
+    "removed": true
+   },
+   {
+    "sec": "2.11",
+    "label": "2.11",
+    "name": "Inelastic collision in two dimensions",
+    "page": 42,
+    "removed": true
+   },
+   {
+    "sec": "2.12",
+    "label": "2.12",
+    "name": "Rocket propulsion",
+    "page": 44,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "Angular measurements",
+    "page": 49,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "label": "3.2",
+    "name": "Centripetal force",
+    "page": 53,
+    "removed": false
+   },
+   {
+    "sec": "3.2R",
+    "label": "3.2",
+    "name": "Applications of centripetal force",
+    "page": 55,
+    "removed": true
+   },
+   {
+    "sec": "3.3",
+    "label": "3.3",
+    "name": "Artificial satellites, weightlessness and artificial gravity",
+    "page": 56,
+    "removed": false
+   },
+   {
+    "sec": "3.4",
+    "label": "3.4",
+    "name": "Moment of inertia",
+    "page": 59,
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "label": "3.5",
+    "name": "Angular momentum",
+    "page": 61,
+    "removed": false
+   },
+   {
+    "sec": "3.6",
+    "label": "3.6",
+    "name": "Conservation of angular momentum",
+    "page": 62,
+    "removed": false
+   },
+   {
+    "sec": "3.6R",
+    "label": "3.6",
+    "name": "Flywheel and gyroscope",
+    "page": 64,
+    "removed": true
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "Work done by a constant force",
+    "page": 69,
+    "removed": true
+   },
+   {
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Work done by a variable force",
+    "page": 70,
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "label": "4.3",
+    "name": "Conservative and non-conservative forces",
+    "page": 72,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Power",
+    "page": 73,
+    "removed": false
+   },
+   {
+    "sec": "4.5K",
+    "label": "4.5",
+    "name": "Kinetic energy",
+    "page": 74,
+    "removed": true
+   },
+   {
+    "sec": "4.5",
+    "label": "4.5",
+    "name": "Potential energy (gravitational, absolute, elastic)",
+    "page": 75,
+    "removed": false
+   },
+   {
+    "sec": "4.6",
+    "label": "4.6",
+    "name": "Escape velocity",
+    "page": 79,
+    "removed": false
+   },
+   {
+    "sec": "4.7",
+    "label": "4.7",
+    "name": "Work-energy theorem",
+    "page": 79,
+    "removed": false
+   },
+   {
+    "sec": "4.8",
+    "label": "4.8",
+    "name": "Interconversion of potential and kinetic energy",
+    "page": 81,
+    "removed": false
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Classification of solids",
+    "page": 88,
+    "removed": true
+   },
+   {
+    "sec": "5.2",
+    "label": "5.2",
+    "name": "Mechanical properties of solids",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "label": "5.3",
+    "name": "Stress, strain and Young's modulus",
+    "page": 90,
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "label": "5.4",
+    "name": "Determination of Young's modulus of a wire",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "5.5",
+    "label": "5.5",
+    "name": "Elastic and plastic deformation",
+    "page": 92,
+    "removed": false
+   },
+   {
+    "sec": "5.6",
+    "label": "5.6",
+    "name": "Strain energy in deformed materials",
+    "page": 93,
+    "removed": false
+   },
+   {
+    "sec": "5.7",
+    "label": "5.7",
+    "name": "Archimedes' principle and floatation",
+    "page": 94,
+    "removed": false
+   },
+   {
+    "sec": "5.8",
+    "label": "5.8",
+    "name": "Steady, non-viscous and ideal fluid",
+    "page": 97,
+    "removed": false
+   },
+   {
+    "sec": "5.9",
+    "label": "5.9",
+    "name": "Equation of continuity",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "5.10",
+    "label": "5.10",
+    "name": "Increase in flow velocity",
+    "page": 101,
+    "removed": true
+   },
+   {
+    "sec": "5.11",
+    "label": "5.11",
+    "name": "Bernoulli's equation",
+    "page": 101,
+    "removed": false
+   },
+   {
+    "sec": "5.12",
+    "label": "5.12",
+    "name": "Uses of Bernoulli's equation",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "5.13",
+    "label": "5.13",
+    "name": "Viscous drag and Stokes' law",
+    "page": 106,
+    "removed": false
+   },
+   {
+    "sec": "5.14",
+    "label": "5.14",
+    "name": "Terminal velocity",
+    "page": 106,
+    "removed": false
+   },
+   {
+    "sec": "5.15",
+    "label": "5.15",
+    "name": "Real fluids are viscous fluids",
+    "page": 107,
+    "removed": true
+   },
+   {
+    "sec": "5.16",
+    "label": "5.16",
+    "name": "Superfluids",
+    "page": 108,
+    "removed": true
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "Assumptions of the kinetic theory of gases",
+    "page": 113,
+    "removed": true
+   },
+   {
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Internal energy",
+    "page": 117,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "Heat and work",
+    "page": 118,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "First law of thermodynamics",
+    "page": 119,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Reversible and irreversible processes",
+    "page": 121,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "label": "6.6",
+    "name": "Heat engine",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "6.7",
+    "label": "6.7",
+    "name": "Second law of thermodynamics",
+    "page": 122,
+    "removed": false
+   },
+   {
+    "sec": "6.8",
+    "label": "6.8",
+    "name": "Carnot engine and Carnot's theorem",
+    "page": 123,
+    "removed": false
+   },
+   {
+    "sec": "6.9",
+    "label": "6.9",
+    "name": "Refrigerator and coefficient of performance",
+    "page": 125,
+    "removed": false
+   },
+   {
+    "sec": "6.10",
+    "label": "6.10",
+    "name": "Entropy",
+    "page": 126,
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "Waves",
+    "page": 132,
+    "removed": true
+   },
+   {
+    "sec": "7.2",
+    "label": "7.2",
+    "name": "Principle of superposition of waves",
+    "page": 134,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Interference and its types",
+    "page": 136,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Stationary waves and their formation",
+    "page": 139,
+    "removed": true
+   },
+   {
+    "sec": "7.5",
+    "label": "7.5",
+    "name": "Stationary waves on a stretched string",
+    "page": 140,
+    "removed": false
+   },
+   {
+    "sec": "7.6",
+    "label": "7.6",
+    "name": "Stationary waves in air columns",
+    "page": 143,
+    "removed": false
+   },
+   {
+    "sec": "7.7",
+    "label": "7.7",
+    "name": "Experiments demonstrating stationary waves",
+    "page": 149,
+    "removed": false
+   },
+   {
+    "sec": "7.8",
+    "label": "7.8",
+    "name": "Diffraction of waves",
+    "page": 150,
+    "removed": false
+   },
+   {
+    "sec": "7.9",
+    "label": "7.9",
+    "name": "Beats",
+    "page": 151,
+    "removed": false
+   },
+   {
+    "sec": "7.9R",
+    "label": "7.9",
+    "name": "Tuning musical instruments",
+    "page": 153,
+    "removed": true
+   },
+   {
+    "sec": "7.10",
+    "label": "7.10",
+    "name": "Intensity of a wave",
+    "page": 154,
+    "removed": false
+   },
+   {
+    "sec": "7.11",
+    "label": "7.11",
+    "name": "Doppler effect",
+    "page": 156,
+    "removed": false
+   },
+   {
+    "sec": "7.12",
+    "label": "7.12",
+    "name": "Applications of Doppler effect",
+    "page": 160,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Polarization of light",
+    "page": 167,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
+    "name": "Types of polarization",
+    "page": 169,
+    "removed": true
+   },
+   {
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Production and detection of plane polarized light",
+    "page": 169,
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "label": "8.4",
+    "name": "Polarization by reflection (Brewster's law)",
+    "page": 170,
+    "removed": false
+   },
+   {
+    "sec": "8.5",
+    "label": "8.5",
+    "name": "Malus's law and uses of polarizers",
+    "page": 172,
+    "removed": false
+   },
+   {
+    "sec": "8.5R",
+    "label": "8.5",
+    "name": "Optical activity",
+    "page": 173,
+    "removed": true
+   },
+   {
+    "sec": "8.6",
+    "label": "8.6",
+    "name": "Gravitational waves",
+    "page": 176,
+    "removed": false
+   },
+   {
+    "sec": "8.6R",
+    "label": "8.6",
+    "name": "Space-time distortion / tidal forces",
+    "page": 179,
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "label": "9.1",
+    "name": "Coulomb's law",
+    "page": 186,
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "label": "9.2",
+    "name": "Electric field strength",
+    "page": 188,
+    "removed": false
+   },
+   {
+    "sec": "9.2R",
+    "label": "9.2",
+    "name": "Electric field lines",
+    "page": 189,
+    "removed": true
+   },
+   {
+    "sec": "9.3",
+    "label": "9.3",
+    "name": "Electric flux",
+    "page": 191,
+    "removed": false
+   },
+   {
+    "sec": "9.4",
+    "label": "9.4",
+    "name": "Gauss's law",
+    "page": 193,
+    "removed": false
+   },
+   {
+    "sec": "9.4R",
+    "label": "9.4",
+    "name": "Applications of Gauss's law",
+    "page": 194,
+    "removed": true
+   },
+   {
+    "sec": "9.5",
+    "label": "9.5",
+    "name": "Electric potential",
+    "page": 195,
+    "removed": false
+   },
+   {
+    "sec": "9.6",
+    "label": "9.6",
+    "name": "Electron volt",
+    "page": 197,
+    "removed": false
+   },
+   {
+    "sec": "9.7",
+    "label": "9.7",
+    "name": "Motion of charged particles in a uniform electric field",
+    "page": 198,
+    "removed": true
+   },
+   {
+    "sec": "9.8",
+    "label": "9.8",
+    "name": "Path of a charged particle",
+    "page": 199,
+    "removed": true
+   },
+   {
+    "sec": "9.9",
+    "label": "9.9",
+    "name": "Shielding from external electric field",
+    "page": 200,
+    "removed": true
+   },
+   {
+    "sec": "9.10",
+    "label": "9.10",
+    "name": "Electric current",
+    "page": 201,
+    "removed": false
+   },
+   {
+    "sec": "9.11",
+    "label": "9.11",
+    "name": "Current through a conductor",
+    "page": 202,
+    "removed": false
+   },
+   {
+    "sec": "9.12",
+    "label": "9.12",
+    "name": "Ohm's law",
+    "page": 203,
+    "removed": false
+   },
+   {
+    "sec": "9.13",
+    "label": "9.13",
+    "name": "Resistivity and its dependence upon temperature",
+    "page": 203,
+    "removed": false
+   },
+   {
+    "sec": "9.14",
+    "label": "9.14",
+    "name": "Electrical power",
+    "page": 206,
+    "removed": false
+   },
+   {
+    "sec": "9.15",
+    "label": "9.15",
+    "name": "EMF and potential difference",
+    "page": 206,
+    "removed": false
+   },
+   {
+    "sec": "9.16",
+    "label": "9.16",
+    "name": "Kirchhoff's rules",
+    "page": 208,
+    "removed": false
+   },
+   {
+    "sec": "9.17",
+    "label": "9.17",
+    "name": "Wheatstone bridge",
+    "page": 212,
+    "removed": false
+   },
+   {
+    "sec": "9.18",
+    "label": "9.18",
+    "name": "Potentiometer",
+    "page": 213,
+    "removed": false
+   },
+   {
+    "sec": "9.19",
+    "label": "9.19",
+    "name": "Use of a galvanometer",
+    "page": 214,
+    "removed": true
+   },
+   {
+    "sec": "9.20",
+    "label": "9.20",
+    "name": "Thermistors",
+    "page": 215,
+    "removed": false
+   },
+   {
+    "sec": "9.21",
+    "label": "9.21",
+    "name": "Light dependent resistor",
+    "page": 216,
+    "removed": false
+   }
+  ],
+  "10": [
+   {
+    "sec": "10.1",
+    "label": "10.1",
+    "name": "Force on a current-carrying conductor in a magnetic field",
+    "page": 223,
+    "removed": false
+   },
+   {
+    "sec": "10.2",
+    "label": "10.2",
+    "name": "Magnetic flux and flux density",
+    "page": 225,
+    "removed": false
+   },
+   {
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Magnetic flux linkage",
+    "page": 227,
+    "removed": true
+   },
+   {
+    "sec": "10.4",
+    "label": "10.4",
+    "name": "Motion of a charged particle in a magnetic field",
+    "page": 227,
+    "removed": false
+   },
+   {
+    "sec": "10.5",
+    "label": "10.5",
+    "name": "Velocity selector",
+    "page": 229,
+    "removed": true
+   },
+   {
+    "sec": "10.6",
+    "label": "10.6",
+    "name": "Induced emf and Faraday's law",
+    "page": 231,
+    "removed": false
+   },
+   {
+    "sec": "10.7",
+    "label": "10.7",
+    "name": "Lenz's law and direction of induced emf",
+    "page": 233,
+    "removed": true
+   },
+   {
+    "sec": "10.8",
+    "label": "10.8",
+    "name": "Factors affecting emf",
+    "page": 236,
+    "removed": false
+   },
+   {
+    "sec": "10.9",
+    "label": "10.9",
+    "name": "Ferrofluids",
+    "page": 236,
+    "removed": false
+   },
+   {
+    "sec": "10.10",
+    "label": "10.10",
+    "name": "Seismometer",
+    "page": 238,
+    "removed": false
+   }
+  ],
+  "11": [
+   {
+    "sec": "11.1",
+    "label": "11.1",
+    "name": "Relative motion",
+    "page": 244,
+    "removed": false
+   },
+   {
+    "sec": "11.2",
+    "label": "11.2",
+    "name": "Frames of reference",
+    "page": 245,
+    "removed": false
+   },
+   {
+    "sec": "11.3",
+    "label": "11.3",
+    "name": "Special theory of relativity",
+    "page": 246,
+    "removed": false
+   },
+   {
+    "sec": "11.4",
+    "label": "11.4",
+    "name": "Equivalence between mass and energy",
+    "page": 249,
+    "removed": false
+   },
+   {
+    "sec": "11.5",
+    "label": "11.5",
+    "name": "Space-time in relativity",
+    "page": 249,
+    "removed": true
+   }
+  ],
+  "12": [
+   {
+    "sec": "12.1",
+    "label": "12.1",
+    "name": "Structure and properties of the nucleus",
+    "page": 255,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "label": "12.2",
+    "name": "Fundamental forces of nature",
+    "page": 256,
+    "removed": false
+   },
+   {
+    "sec": "12.3",
+    "label": "12.3",
+    "name": "Matter and anti-matter",
+    "page": 257,
+    "removed": false
+   },
+   {
+    "sec": "12.4",
+    "label": "12.4",
+    "name": "Radioactivity",
+    "page": 259,
+    "removed": false
+   },
+   {
+    "sec": "12.5",
+    "label": "12.5",
+    "name": "Fundamental particles",
+    "page": 262,
+    "removed": false
+   },
+   {
+    "sec": "12.6",
+    "label": "12.6",
+    "name": "Quarks",
+    "page": 264,
+    "removed": false
+   },
+   {
+    "sec": "12.7",
+    "label": "12.7",
+    "name": "Higgs boson",
+    "page": 266,
+    "removed": false
+   },
+   {
+    "sec": "12.8",
+    "label": "12.8",
+    "name": "Conservation laws",
+    "page": 267,
+    "removed": true
+   },
+   {
+    "sec": "12.9",
+    "label": "12.9",
+    "name": "Asymmetry of matter and anti-matter",
+    "page": 267,
+    "removed": false
+   },
+   {
+    "sec": "12.10",
+    "label": "12.10",
+    "name": "Most of the matter in the universe is plasma",
+    "page": 267,
+    "removed": true
+   },
+   {
+    "sec": "12.11",
+    "label": "12.11",
+    "name": "Theories about the forces between particles",
+    "page": 268,
+    "removed": true
+   },
+   {
+    "sec": "12.12",
+    "label": "12.12",
+    "name": "The standard model",
+    "page": 269,
+    "removed": true
+   }
+  ]
+ }
+}

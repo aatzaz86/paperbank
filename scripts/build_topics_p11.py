@@ -1,0 +1,52 @@
+"""Topics of the Class 11 Physics book (PECTAA 1st edition 2025, English medium), with ALP 2026-27 (Notification 1239) removals marked.
+Page = printed page number (PDF page - 3)."""
+import json
+X = "removed"
+T = {
+ 1: [("1.1","Physical quantities and their units",2,X),("1.2","International system of units",2,X),("1.3","Uncertainty in measurement",5),
+     ("1.4","Use of significant figures",6),("1.5","Precision and accuracy",8),("1.6","Assessment of total uncertainty",9),("1.7","Dimensions of physical quantities",12)],
+ 2: [("2.1","Scalars",20,X),("2.2","Vectors",20,X),("2.3","Product of two vectors",22),("2.4","Equations of motion (graphical derivation removed)",25),
+     ("2.5","Motion under gravity",30),("2.6","Projectile motion",31),("2.7","Momentum and impulse",35),("2.8","Elastic collision in one dimension",38),
+     ("2.9","Inelastic collision in one dimension",40),("2.10","Elastic collision in two dimensions",41,X),("2.11","Inelastic collision in two dimensions",42,X),
+     ("2.12","Rocket propulsion",44,X)],
+ 3: [("3.1","Angular measurements",49),("3.2","Centripetal force",53),("3.2R","Applications of centripetal force",55,X),("3.3","Artificial satellites, weightlessness and artificial gravity",56),
+     ("3.4","Moment of inertia",59),("3.5","Angular momentum",61),("3.6","Conservation of angular momentum",62),("3.6R","Flywheel and gyroscope",64,X)],
+ 4: [("4.1","Work done by a constant force",69,X),("4.2","Work done by a variable force",70),("4.3","Conservative and non-conservative forces",72),("4.4","Power",73),
+     ("4.5K","Kinetic energy",74,X),("4.5","Potential energy (gravitational, absolute, elastic)",75),("4.6","Escape velocity",79),("4.7","Work-energy theorem",79),
+     ("4.8","Interconversion of potential and kinetic energy",81)],
+ 5: [("5.1","Classification of solids",88,X),("5.2","Mechanical properties of solids",89),("5.3","Stress, strain and Young's modulus",90),
+     ("5.4","Determination of Young's modulus of a wire",91,X),("5.5","Elastic and plastic deformation",92),("5.6","Strain energy in deformed materials",93),
+     ("5.7","Archimedes' principle and floatation",94),("5.8","Steady, non-viscous and ideal fluid",97),("5.9","Equation of continuity",99),
+     ("5.10","Increase in flow velocity",101,X),("5.11","Bernoulli's equation",101),("5.12","Uses of Bernoulli's equation",103),("5.13","Viscous drag and Stokes' law",106),
+     ("5.14","Terminal velocity",106),("5.15","Real fluids are viscous fluids",107,X),("5.16","Superfluids",108,X)],
+ 6: [("6.1","Assumptions of the kinetic theory of gases",113,X),("6.2","Internal energy",117),("6.3","Heat and work",118),("6.4","First law of thermodynamics",119),
+     ("6.5","Reversible and irreversible processes",121),("6.6","Heat engine",122,X),("6.7","Second law of thermodynamics",122),("6.8","Carnot engine and Carnot's theorem",123),
+     ("6.9","Refrigerator and coefficient of performance",125),("6.10","Entropy",126)],
+ 7: [("7.1","Waves",132,X),("7.2","Principle of superposition of waves",134),("7.3","Interference and its types",136),("7.4","Stationary waves and their formation",139,X),
+     ("7.5","Stationary waves on a stretched string",140),("7.6","Stationary waves in air columns",143),("7.7","Experiments demonstrating stationary waves",149),
+     ("7.8","Diffraction of waves",150),("7.9","Beats",151),("7.9R","Tuning musical instruments",153,X),("7.10","Intensity of a wave",154),("7.11","Doppler effect",156),
+     ("7.12","Applications of Doppler effect",160)],
+ 8: [("8.1","Polarization of light",167),("8.2","Types of polarization",169,X),("8.3","Production and detection of plane polarized light",169),
+     ("8.4","Polarization by reflection (Brewster's law)",170),("8.5","Malus's law and uses of polarizers",172),("8.5R","Optical activity",173,X),
+     ("8.6","Gravitational waves",176),("8.6R","Space-time distortion / tidal forces",179,X)],
+ 9: [("9.1","Coulomb's law",186),("9.2","Electric field strength",188),("9.2R","Electric field lines",189,X),("9.3","Electric flux",191),("9.4","Gauss's law",193),
+     ("9.4R","Applications of Gauss's law",194,X),("9.5","Electric potential",195),("9.6","Electron volt",197),("9.7","Motion of charged particles in a uniform electric field",198,X),
+     ("9.8","Path of a charged particle",199,X),("9.9","Shielding from external electric field",200,X),("9.10","Electric current",201),("9.11","Current through a conductor",202),
+     ("9.12","Ohm's law",203),("9.13","Resistivity and its dependence upon temperature",203),("9.14","Electrical power",206),("9.15","EMF and potential difference",206),
+     ("9.16","Kirchhoff's rules",208),("9.17","Wheatstone bridge",212),("9.18","Potentiometer",213),("9.19","Use of a galvanometer",214,X),("9.20","Thermistors",215),
+     ("9.21","Light dependent resistor",216)],
+ 10: [("10.1","Force on a current-carrying conductor in a magnetic field",223),("10.2","Magnetic flux and flux density",225),("10.3","Magnetic flux linkage",227,X),
+      ("10.4","Motion of a charged particle in a magnetic field",227),("10.5","Velocity selector",229,X),("10.6","Induced emf and Faraday's law",231),
+      ("10.7","Lenz's law and direction of induced emf",233,X),("10.8","Factors affecting emf",236),("10.9","Ferrofluids",236),("10.10","Seismometer",238)],
+ 11: [("11.1","Relative motion",244),("11.2","Frames of reference",245),("11.3","Special theory of relativity",246),("11.4","Equivalence between mass and energy",249),
+      ("11.5","Space-time in relativity",249,X)],
+ 12: [("12.1","Structure and properties of the nucleus",255),("12.2","Fundamental forces of nature",256),("12.3","Matter and anti-matter",257),("12.4","Radioactivity",259),
+      ("12.5","Fundamental particles",262),("12.6","Quarks",264),("12.7","Higgs boson",266),("12.8","Conservation laws",267,X),
+      ("12.9","Asymmetry of matter and anti-matter",267),("12.10","Most of the matter in the universe is plasma",267,X),
+      ("12.11","Theories about the forces between particles",268,X),("12.12","The standard model",269,X)],
+}
+out = {"book": "Physics 11 (PECTAA 1st edition 2025, English medium)",
+       "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1239); some exercise questions in live topics are excluded too.",
+       "chapters": {str(c): [{"sec": t[0], "label": t[0].rstrip("RK"), "name": t[1], "page": t[2], "removed": len(t) > 3} for t in v] for c, v in T.items()}}
+json.dump(out, open("src/data/topics-punjab-11-physics.json", "w"), indent=1)
+print(sum(len(v) for v in T.values()), "topics,", sum(1 for v in T.values() for t in v if len(t) > 3), "removed")
