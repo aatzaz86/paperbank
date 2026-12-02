@@ -4310,179 +4310,370 @@
    "chapters": [
     {
      "no": 1,
-     "name": "Unit 1",
+     "name": "Hazrat Muhammad's (PBUH) Social Reforms for the Rights of Women, Orphans and Slaves",
      "excluded": false
     },
     {
      "no": 2,
-     "name": "Unit 2",
+     "name": "My Beloved Pakistan (poem)",
      "excluded": false
     },
     {
      "no": 3,
-     "name": "Unit 3",
+     "name": "Digital Globalisation Transforming the English Language",
      "excluded": false
     },
     {
      "no": 4,
-     "name": "Unit 4",
+     "name": "The Earth: Act Now for Tomorrow",
      "excluded": true
     },
     {
      "no": 5,
-     "name": "Unit 5",
+     "name": "The Happy Prince",
      "excluded": false
     },
     {
      "no": 6,
-     "name": "Unit 6",
+     "name": "Drug Abuse",
      "excluded": false
     },
     {
      "no": 7,
-     "name": "Unit 7",
+     "name": "Time (poem)",
      "excluded": true
     },
     {
      "no": 8,
-     "name": "Unit 8",
+     "name": "Pollution-Free Pakistan with Greenery All Around",
      "excluded": false
     },
     {
      "no": 9,
-     "name": "Unit 9",
+     "name": "The Road Not Taken (poem)",
      "excluded": false
     },
     {
      "no": 10,
-     "name": "Unit 10",
+     "name": "The Three Questions",
      "excluded": true
     }
    ],
+   "topic_exclusions": "Units 4, 7 (poem 'Time') and 10 excluded (ALP 2026-27).",
+   "notes": "Official ALP model paper 2027 (PECTAA). Unit 0 = English Grammar & Composition 9-10. Review-I belongs with units 1-5, Review-II with units 6-10. Q4: summary of one poem OR a stanza of the other.",
    "sections": [
     {
      "id": "Q1a",
+     "label": "1. (a)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Correct form of verb",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct forms of verbs.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "verb",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
     },
     {
      "id": "Q1b",
+     "label": "(b)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Correct spelling",
-     "source": "Units 1,2,3,5+Review-I: 2; Units 6,8,9+Review-II: 2",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the words with the correct spellings.",
+     "marks_each": 1,
      "given": 4,
      "attempt": 4,
-     "marks": 4,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "spelling",
+       "units": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "n": 2
+      },
+      {
+       "kind": "spelling",
+       "units": [
+        6,
+        8,
+        9
+       ],
+       "n": 2
+      }
+     ]
     },
     {
      "id": "Q1c",
+     "label": "(c)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Meaning of underlined word",
-     "source": "Units 1,2,3,5+Review-I: 2; Units 6,8,9+Review-II: 3",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct meanings of the underlined words.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "n": 2
+      },
+      {
+       "kind": "meaning",
+       "units": [
+        6,
+        8,
+        9
+       ],
+       "n": 3
+      }
+     ]
     },
     {
      "id": "Q1d",
+     "label": "(d)",
      "part": "objective",
-     "type": "english_task",
-     "task": "Correct option by grammar",
-     "source": "Units 1,2,3,5,6,8,9 + Grammar 9-10",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option according to grammar.",
+     "marks_each": 1,
      "given": 5,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "grammar",
+       "units": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+       ],
+       "n": 5
+      }
+     ]
     },
     {
      "id": "Q2",
+     "label": "2.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Short answers",
-     "source": "Units 1,2,3,5+Review-I: 4; Units 6,8,9+Review-II: 4",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Answer any FIVE of the following questions:",
+     "marks_each": 2,
      "given": 8,
      "attempt": 5,
-     "marks": 10,
-     "notes": "2 marks each"
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "n": 4
+      },
+      {
+       "kind": "qa",
+       "units": [
+        6,
+        8,
+        9
+       ],
+       "n": 4
+      }
+     ],
+     "head": "Section I"
     },
     {
      "id": "Q3",
+     "label": "3.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Translate paragraph into Urdu / rewrite in simple English",
-     "source": "Units 1,2,3,5+Review-I: 1; Units 6,8,9+Review-II: 1",
+     "type": "task",
+     "base": "short",
+     "style": "paras",
+     "title": "Translate any ONE of the following paragraphs into Urdu (OR) Rewrite any ONE of the following paragraphs in simple English:",
+     "marks_each": 8,
      "given": 2,
      "attempt": 1,
-     "marks": 8,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "para",
+       "units": [
+        6,
+        8,
+        9
+       ],
+       "n": 1
+      }
+     ],
+     "head": "Section II"
     },
     {
      "id": "Q4",
+     "label": "4.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Poem summary OR stanza explanation with reference to context",
-     "source": "Poems (Unit 7 'Time' excluded)",
-     "given": 1,
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
      "attempt": 1,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "poem",
+       "units": [
+        2,
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "stanza",
+       "units": [
+        2,
+        9
+       ],
+       "n": 1
+      }
+     ]
     },
     {
      "id": "Q5",
+     "label": "5.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Essay 150-200 words (1 of 3) OR paragraph 100-150 words (1 of 3)",
-     "source": "Grammar 9-10",
-     "given": 3,
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 15,
+     "given": 2,
      "attempt": 1,
-     "marks": 15,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "essay",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "paragraph",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
     },
     {
      "id": "Q6",
+     "label": "6.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Change into indirect narration",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Change any FIVE of the following sentences into indirect forms.",
+     "marks_each": 1,
      "given": 8,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "narration",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
     },
     {
      "id": "Q7",
+     "label": "7.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Use pairs of words in sentences",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Use any FIVE of the following pairs of words in your own sentences:",
+     "marks_each": 1,
      "given": 8,
      "attempt": 5,
-     "marks": 5,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "pair",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
     },
     {
      "id": "Q8",
+     "label": "8.",
      "part": "subjective",
-     "type": "english_task",
-     "task": "Translate Urdu paragraph into English OR (English-medium exam only) paragraph of 10 sentences",
-     "source": "Grammar 9-10",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Translate the following paragraph into English.",
+     "marks_each": 8,
      "given": 1,
      "attempt": 1,
-     "marks": 8,
-     "notes": ""
+     "pick": [
+      {
+       "kind": "urdu_para",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "alt": {
+      "kind": "essay10",
+      "units": [
+       0
+      ],
+      "title": "Write a paragraph of TEN sentences about"
+     }
     }
-   ],
-   "topic_exclusions": "Units 4, 7, 10 excluded (ALP 2026-27)."
+   ]
   }
  ]
 }

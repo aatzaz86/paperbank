@@ -34,6 +34,7 @@ import topicsCS10 from "@/data/topics-punjab-10-computer.json";
 import urCS10 from "@/data/urdu/punjab-10-computer.json";
 import topicsE9 from "@/data/topics-punjab-9-english.json";
 import oldE9 from "@/data/oldpapers-punjab-9-english.json";
+import topicsE10 from "@/data/topics-punjab-10-english.json";
 import topicsU9 from "@/data/topics-punjab-9-urdu.json";
 import oldU9 from "@/data/oldpapers-punjab-9-urdu.json";
 import topicsI9 from "@/data/topics-punjab-9-islamiat.json";
@@ -128,6 +129,12 @@ const SOURCES: Record<string, Sources> = {
   "punjab-9-tarjuma": {
     topics: (topicsT9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldT9 as unknown as { papers: OldPaper[] }).papers,
+    urdu: {},
+  },
+  // new book in 2026-27: no board papers yet
+  "punjab-10-english": {
+    topics: (topicsE10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
     urdu: {},
   },
   // no old papers collected yet

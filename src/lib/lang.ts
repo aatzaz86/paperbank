@@ -144,6 +144,9 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   passage: { t: "Read the following passage carefully and answer the questions given at the end." },
   urdu: { t: "Translate the following sentences into English." }, essay10: { t: "Write TEN sentences about:", choice: true },
   voice: { t: "Change the voice of the following." },
+  narration: { t: "Change the following sentences into indirect form." }, pair: { t: "Use the following pairs of words in your own sentences." },
+  essay: { t: "Write an essay.", choice: true }, paragraph: { t: "Write a paragraph.", choice: true },
+  urdu_para: { t: "Translate the following paragraph into English." },
   // Urdu
   mcq_n: { t: "درست جواب کا انتخاب کیجیے۔" }, mcq_p: { t: "درست جواب کا انتخاب کیجیے۔" }, mcq_g: { t: "درست جواب کا انتخاب کیجیے۔" },
   gender: { t: "درست جواب کا انتخاب کیجیے۔" }, number: { t: "درست جواب کا انتخاب کیجیے۔" }, synonym: { t: "درست جواب کا انتخاب کیجیے۔" },

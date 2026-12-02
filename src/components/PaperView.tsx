@@ -270,7 +270,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     ) : q.kind === "sher" ? <div className="stanza sher">{q.q}</div>
       : q.kind === "ayat" || q.kind === "word" ? <span className="arb" lang="ar">{q.q}</span>
       : q.kind === "phrase" || q.kind === "hadith" ? <>{arabic(q.q)}</>
-      : q.kind === "urdu" ? <Ur s={q.q} /> : <>{marked(q.q)}</>;
+      : q.kind === "urdu" ? <Ur s={q.q} /> : q.kind === "urdu_para" ? <Ur s={q.q} block /> : <>{marked(q.q)}</>;
   const langTask = (s: PaperSection) => {
     const order = slotOrder(s, set, paper.seed);
     const altQ = s.alt ? get(s.alt.slot.pick) : undefined;

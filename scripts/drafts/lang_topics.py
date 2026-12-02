@@ -10,7 +10,9 @@ EN_UNIT = [("v", "Vocabulary: spellings, meanings, words", {"spelling", "meaning
            ("po", "Poem: summary and stanzas", {"poem", "stanza"})]
 EN_GRAMMAR = [("verb", "Verb forms"), ("grammar", "Grammar (parts of speech, tenses, usage)"), ("voice", "Active and passive voice"),
               ("urdu", "Translation into English"), ("letter", "Letters"), ("story", "Stories"), ("dialogue", "Dialogues"),
-              ("essay10", "Ten sentences on a topic"), ("passage", "Comprehension passages")]
+              ("essay10", "Ten sentences on a topic"), ("passage", "Comprehension passages"),
+              ("narration", "Direct and indirect narration"), ("pair", "Pairs of words"), ("essay", "Essays"), ("paragraph", "Paragraphs on topics"),
+              ("urdu_para", "Urdu paragraph into English")]
 
 # ---------------- Urdu
 UR_PROSE, UR_POEM, UR_GHAZAL = (3, 4, 5, 6, 7, 8, 9, 10, 11, 15), (1, 2, 12, 13, 14), (16, 17, 18, 19)
@@ -82,12 +84,12 @@ def tq_topics(ch, selected=TQ_SELECTED):
 def tq_sec(q):
     return {"ayat": "a", "phrase": "a", "word": "w"}.get(q["kind"], "t")
 
-def topics_json(subject, names, pages, items, removed_chapters=(), tq_selected=TQ_SELECTED):
+def topics_json(subject, names, pages, items, removed_chapters=(), tq_selected=TQ_SELECTED, en_poems=(3, 7)):
     have = {(q["ch"], q["sec"]) for q in items}
     out = {}
     for c, nm in names.items():
         if subject == "english":
-            rows = [(k, n, False) for k, n in EN_GRAMMAR] if c == 0 else [(s, n, False) for s, n, ks in EN_UNIT if not (ks & {"poem", "stanza"}) or c in (3, 7)]
+            rows = [(k, n, False) for k, n in EN_GRAMMAR] if c == 0 else [(s, n, False) for s, n, ks in EN_UNIT if not (ks & {"poem", "stanza"}) or c in en_poems]
         elif subject == "urdu":
             rows = ur_topics(c)
         elif subject == "islamiat":
