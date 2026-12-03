@@ -38,6 +38,7 @@ for (const p of [getPattern("english", 9)!, getPattern("english", 10)!, getPatte
 assert.equal(getPattern("islamiat", 9)!.total, TOTAL.islamiat, "islamiat 9 pattern total");
 assert.equal(getPattern("islamiat", 11)!.total, TOTAL11.islamiat, "islamiat 11 pattern total");
 assert.equal(getPattern("tarjuma", 11)!.total, TOTAL11.tarjuma, "tarjuma 11 pattern total");
+assert.equal(getPattern("tarjuma", 12)!.total, TOTAL11.tarjuma, "tarjuma 12 pattern total");
 assert.equal(getPattern("english", 11)!.total, TOTAL11.english, "english 11 pattern total");
 assert.equal(getPattern("urdu", 11)!.total, TOTAL11.urdu, "urdu 11 pattern total");
 for (const c of [9, 10]) assert.equal(getPattern("tarjuma", c)!.total, TOTAL.tarjuma, `tarjuma ${c} pattern total`);
