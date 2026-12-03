@@ -8616,6 +8616,278 @@
      "excluded": false
     }
    ]
+  },
+  {
+   "subject": "biology",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "PECTAA ALP Notification 1258 (14 Nov 2026), Grade 12, annual exam 2027",
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "17": 1,
+      "18": 2,
+      "19": 2,
+      "20": 2,
+      "21": 1,
+      "23": 1,
+      "24": 1,
+      "25": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "13": 3,
+      "14": 3,
+      "19": 3,
+      "20": 3
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 4,
+      "24": 2
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "21": 3,
+      "23": 3,
+      "25": 3
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        25
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        24
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        21
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        16
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        20
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        19
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "notes": "Chapter 22 (Biostatistics) is wholly excluded. Each long question has part (a) 4 marks and part (b) 4 marks from two different chapters.",
+   "topic_exclusions": "ALP 1258: see topics-punjab-12-biology.json",
+   "chapters": [
+    {
+     "no": 13,
+     "name": "Thermoregulation and Osmoregulation",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Human Urinary System",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Human Nervous System",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Human Endocrine System",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Human Reproductive System",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Inheritance",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Chromosomes and DNA",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Biotechnology",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Immunity",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Biostatistics",
+     "excluded": true
+    },
+    {
+     "no": 23,
+     "name": "Pharmacology",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Evolution",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "Ecology",
+     "excluded": false
+    }
+   ]
   }
  ]
 }
