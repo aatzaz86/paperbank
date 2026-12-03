@@ -5,7 +5,7 @@ import type { LongSection } from "../src/lib/types";
 import { generateBoardPaper, generateChapterTest, swapSlot, slotOrder, optionOrder, rng } from "../src/lib/generator";
 
 let checks = 0;
-for (const [subject, prefix, cls] of [["physics", "P9", 9], ["chemistry", "C9", 9], ["biology", "B9", 9], ["mathematics", "M9", 9], ["computer", "CS9", 9], ["physics", "P10", 10], ["chemistry", "C10", 10], ["computer", "CS10", 10], ["physics", "P11", 11], ["mathematics", "M11", 11], ["biology", "B11", 11], ["chemistry", "C11", 11], ["computer", "CS11", 11], ["physics", "P12", 12], ["mathematics", "M12", 12]] as const) {
+for (const [subject, prefix, cls] of [["physics", "P9", 9], ["chemistry", "C9", 9], ["biology", "B9", 9], ["mathematics", "M9", 9], ["computer", "CS9", 9], ["physics", "P10", 10], ["chemistry", "C10", 10], ["computer", "CS10", 10], ["physics", "P11", 11], ["mathematics", "M11", 11], ["biology", "B11", 11], ["chemistry", "C11", 11], ["computer", "CS11", 11], ["physics", "P12", 12], ["mathematics", "M12", 12], ["chemistry", "C12", 12]] as const) {
 const bank = getBank(`punjab-${cls}-${subject}`)!;
 const pattern = getPattern(subject, cls)!;
 const liveChs = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);

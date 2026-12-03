@@ -8314,6 +8314,308 @@
      "excluded": false
     }
    ]
+  },
+  {
+   "subject": "chemistry",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "PECTAA ALP Notification 1258 (14 Nov 2026), Grade 12, annual exam 2027",
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1,
+      "28": 1,
+      "29": 1,
+      "30": 1,
+      "31": 1,
+      "32": 1,
+      "33": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "17": 1,
+      "18": 1,
+      "19": 3,
+      "20": 2,
+      "24": 3,
+      "25": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "21": 1,
+      "22": 1,
+      "23": 2,
+      "27": 2,
+      "28": 3,
+      "29": 3
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "26": 1,
+      "30": 2,
+      "31": 2,
+      "32": 2,
+      "33": 2
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        21
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        26
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        20
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        31
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        22
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        32
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        23
+       ],
+       "marks": 4
+      },
+      {
+       "label": "b",
+       "chapters": [
+        33
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 8
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "notes": "Chapters are numbered 17-33 (continuing from the Class 11 book).",
+   "topic_exclusions": "ALP 1258: see topics-punjab-12-chemistry.json",
+   "chapters": [
+    {
+     "no": 17,
+     "name": "Group 2 Elements",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Transition Metals",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Basics of Organic Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Aromatic Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Halogenoalkanes",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Hydroxy Compounds",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Carbonyl Compounds and Carboxylic Acids",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Organic Nitrogen Compounds",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "Organic Synthesis",
+     "excluded": false
+    },
+    {
+     "no": 26,
+     "name": "Polymers",
+     "excluded": false
+    },
+    {
+     "no": 27,
+     "name": "Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 28,
+     "name": "Chromatography",
+     "excluded": false
+    },
+    {
+     "no": 29,
+     "name": "Spectroscopy I",
+     "excluded": false
+    },
+    {
+     "no": 30,
+     "name": "Spectroscopy II (NMR)",
+     "excluded": false
+    },
+    {
+     "no": 31,
+     "name": "Materials and Energy",
+     "excluded": false
+    },
+    {
+     "no": 32,
+     "name": "Medicine, Agriculture and Industry",
+     "excluded": false
+    },
+    {
+     "no": 33,
+     "name": "Water",
+     "excluded": false
+    }
+   ]
   }
  ]
 }
