@@ -1,0 +1,2783 @@
+{
+ "board": "punjab",
+ "class": 12,
+ "subject": "computer",
+ "textbook": "PECTAA 2026 (Computer Science & Entrepreneurship), English medium",
+ "mcq": [
+  {
+   "id": "CS12-C1-M01",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 10,
+   "diff": "easy",
+   "q": "Which protocol is mainly used to view web pages?",
+   "o": [
+    "DNS",
+    "TCP",
+    "FTP",
+    "HTTP"
+   ],
+   "a": 3,
+   "why": "HyperText Transfer Protocol.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "q": "Which device converts digital signals for internet transmission over telephone/cable lines?",
+   "o": [
+    "NIC",
+    "hub",
+    "modem",
+    "switch"
+   ],
+   "a": 2,
+   "why": "Modulator–demodulator.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "A network covering a building or campus is a:",
+   "o": [
+    "MAN",
+    "WAN",
+    "LAN",
+    "PAN"
+   ],
+   "a": 2,
+   "why": "Local area network.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 3,
+   "diff": "easy",
+   "q": "The largest WAN in the world is the:",
+   "o": [
+    "intranet",
+    "Ethernet",
+    "LAN",
+    "Internet"
+   ],
+   "a": 3,
+   "why": "Public WAN.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "In which topology does failure of the central device stop the whole network?",
+   "o": [
+    "mesh",
+    "ring",
+    "star",
+    "bus"
+   ],
+   "a": 2,
+   "why": "All nodes connect to the hub/switch.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "In a bus topology, terminators are used at the ends of the cable to:",
+   "o": [
+    "boost the signal",
+    "connect to the internet",
+    "encrypt data",
+    "absorb signals and stop reflection"
+   ],
+   "a": 3,
+   "why": "Prevent signal bounce.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M07",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 8,
+   "diff": "easy",
+   "q": "The OSI model has how many layers?",
+   "o": [
+    "5",
+    "4",
+    "9",
+    "7"
+   ],
+   "a": 3,
+   "why": "Physical to application.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M08",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 9,
+   "diff": "medium",
+   "q": "Routing of packets between networks is done at the OSI:",
+   "o": [
+    "transport layer",
+    "network layer",
+    "session layer",
+    "data link layer"
+   ],
+   "a": 1,
+   "why": "Uses IP addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M09",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 10,
+   "diff": "medium",
+   "q": "DNS is used to:",
+   "o": [
+    "transfer files",
+    "send email",
+    "convert domain names into IP addresses",
+    "encrypt web pages"
+   ],
+   "a": 2,
+   "why": "Phonebook of the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M10",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 11,
+   "diff": "medium",
+   "q": "Network Address Translation (NAT) allows:",
+   "o": [
+    "file transfer",
+    "name resolution",
+    "many private devices to share one public IP address",
+    "faster cables"
+   ],
+   "a": 2,
+   "why": "Used in home routers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M11",
+   "ch": 1,
+   "sec": "1.14",
+   "page": 15,
+   "diff": "easy",
+   "q": "A system that filters incoming and outgoing network traffic by rules is a:",
+   "o": [
+    "modem",
+    "repeater",
+    "router",
+    "firewall"
+   ],
+   "a": 3,
+   "why": "Network security device.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-M12",
+   "ch": 1,
+   "sec": "1.15",
+   "page": 16,
+   "diff": "medium",
+   "q": "Keeping copies of data to restore it after loss is called:",
+   "o": [
+    "backup",
+    "compression",
+    "routing",
+    "encryption"
+   ],
+   "a": 0,
+   "why": "Data backup and recovery.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M01",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which of the following is a compound proposition?",
+   "o": [
+    "P",
+    "P AND Q",
+    "Q",
+    "True"
+   ],
+   "a": 1,
+   "why": "Built with a connective.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 23,
+   "diff": "easy",
+   "q": "A proposition is a statement that is:",
+   "o": [
+    "either true or false",
+    "a question",
+    "a command",
+    "always true"
+   ],
+   "a": 0,
+   "why": "Has a truth value.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 25,
+   "diff": "easy",
+   "q": "The purpose of a truth table is to:",
+   "o": [
+    "write programs",
+    "design algorithms",
+    "evaluate logical expressions",
+    "store data"
+   ],
+   "a": 2,
+   "why": "All combinations of truth values.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M04",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 24,
+   "diff": "medium",
+   "q": "P ∧ Q is true only when:",
+   "o": [
+    "both P and Q are true",
+    "P is true",
+    "Q is true",
+    "either is true"
+   ],
+   "a": 0,
+   "why": "Conjunction.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 24,
+   "diff": "medium",
+   "q": "P → Q is false only when:",
+   "o": [
+    "P true, Q false",
+    "P false, Q true",
+    "P false, Q false",
+    "P true, Q true"
+   ],
+   "a": 0,
+   "why": "Implication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M06",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 25,
+   "diff": "medium",
+   "q": "A truth table for 3 variables has how many rows?",
+   "o": [
+    "6",
+    "8",
+    "9",
+    "3"
+   ],
+   "a": 1,
+   "why": "2³.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M07",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 26,
+   "diff": "medium",
+   "q": "A proposition that is true for at least one combination of truth values is called:",
+   "o": [
+    "equivalent",
+    "invalid",
+    "satisfiable",
+    "unsatisfiable"
+   ],
+   "a": 2,
+   "why": "At least one model.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M08",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 26,
+   "diff": "medium",
+   "q": "A compound proposition that is always true is a:",
+   "o": [
+    "tautology",
+    "predicate",
+    "contingency",
+    "contradiction"
+   ],
+   "a": 0,
+   "why": "E.g. P ∨ ¬P.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M09",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 27,
+   "diff": "medium",
+   "q": "The symbol ∀ is called the:",
+   "o": [
+    "negation",
+    "universal quantifier",
+    "existential quantifier",
+    "biconditional"
+   ],
+   "a": 1,
+   "why": "'For all'.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M10",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 28,
+   "diff": "medium",
+   "q": "∃x Student(x) means:",
+   "o": [
+    "all x are students",
+    "there exists at least one x who is a student",
+    "no x is a student",
+    "x is not a student"
+   ],
+   "a": 1,
+   "why": "Existential quantifier.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-M11",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "Breaking a complex problem into smaller parts is called:",
+   "o": [
+    "decomposition",
+    "debugging",
+    "abstraction",
+    "pattern recognition"
+   ],
+   "a": 0,
+   "why": "Part of computational thinking.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 33,
+   "diff": "easy",
+   "q": "Which concept hides data inside a class?",
+   "o": [
+    "abstraction",
+    "encapsulation",
+    "inheritance",
+    "polymorphism"
+   ],
+   "a": 1,
+   "why": "Data hiding.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "easy",
+   "q": "Which keyword is used to define a class in Python?",
+   "o": [
+    "def",
+    "function",
+    "object",
+    "class"
+   ],
+   "a": 3,
+   "why": "class Name:",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "easy",
+   "q": "An object is a(n):",
+   "o": [
+    "function",
+    "blueprint of a class",
+    "instance of a class",
+    "module"
+   ],
+   "a": 2,
+   "why": "Created from a class.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "medium",
+   "q": "The constructor method in a Python class is:",
+   "o": [
+    "constructor()",
+    "__start__",
+    "__init__",
+    "__new__ only"
+   ],
+   "a": 2,
+   "why": "Runs when an object is created.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "medium",
+   "q": "In a method definition, the first parameter self refers to:",
+   "o": [
+    "the class name",
+    "the parent class",
+    "the current object",
+    "a global variable"
+   ],
+   "a": 2,
+   "why": "Instance itself.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 35,
+   "diff": "medium",
+   "q": "In Python, an attribute name starting with two underscores (e.g. __balance) is meant to be:",
+   "o": [
+    "private",
+    "static",
+    "global",
+    "public"
+   ],
+   "a": 0,
+   "why": "Name mangling for data hiding.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 37,
+   "diff": "medium",
+   "q": "The mechanism by which a class acquires properties of another class is:",
+   "o": [
+    "abstraction",
+    "encapsulation",
+    "inheritance",
+    "overloading"
+   ],
+   "a": 2,
+   "why": "Parent and child classes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 37,
+   "diff": "medium",
+   "q": "class Dog(Animal): means that:",
+   "o": [
+    "Dog is an object of Animal",
+    "both are unrelated",
+    "Dog inherits Animal",
+    "Animal inherits Dog"
+   ],
+   "a": 2,
+   "why": "Parent in parentheses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 38,
+   "diff": "medium",
+   "q": "Grandfather → Father → Son is an example of:",
+   "o": [
+    "hierarchical inheritance",
+    "multilevel inheritance",
+    "multiple inheritance",
+    "single inheritance"
+   ],
+   "a": 1,
+   "why": "Chain of inheritance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 38,
+   "diff": "medium",
+   "q": "The function used to call a parent class method from a child class is:",
+   "o": [
+    "base()",
+    "super()",
+    "parent()",
+    "self()"
+   ],
+   "a": 1,
+   "why": "super().__init__().",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-M11",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 33,
+   "diff": "easy",
+   "q": "OOP organizes a program around:",
+   "o": [
+    "objects",
+    "loops",
+    "files",
+    "functions only"
+   ],
+   "a": 0,
+   "why": "Data and behaviour together.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "CRUD operations in a database stand for:",
+   "o": [
+    "Create, Run, Update, Delete",
+    "Create, Read, Update, Download",
+    "Create, Read, Manage, Delete",
+    "Create, Read, Update, Delete"
+   ],
+   "a": 3,
+   "why": "Basic data operations.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "A unique identifier for each record in a table is the:",
+   "o": [
+    "foreign key",
+    "secondary key",
+    "primary key",
+    "alternate key"
+   ],
+   "a": 2,
+   "why": "No duplicates or nulls.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "Data organized in rows and columns is called:",
+   "o": [
+    "raw data",
+    "structured data",
+    "random data",
+    "unstructured data"
+   ],
+   "a": 1,
+   "why": "Tables.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "medium",
+   "q": "A field in one table that refers to the primary key of another table is a:",
+   "o": [
+    "primary key",
+    "index",
+    "foreign key",
+    "candidate key"
+   ],
+   "a": 2,
+   "why": "Creates a relationship.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "In a relational database, a row of a table is called a:",
+   "o": [
+    "column",
+    "field",
+    "attribute",
+    "record"
+   ],
+   "a": 3,
+   "why": "Tuple.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "medium",
+   "q": "A real-world object such as Student or Book about which data is stored is an:",
+   "o": [
+    "attribute",
+    "entity",
+    "key",
+    "record"
+   ],
+   "a": 1,
+   "why": "Entity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "medium",
+   "q": "Which Python module is used to work with SQLite databases?",
+   "o": [
+    "sql",
+    "database",
+    "pysql",
+    "sqlite3"
+   ],
+   "a": 3,
+   "why": "Built-in module.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "q": "Which SQL command is used for the Read operation?",
+   "o": [
+    "UPDATE",
+    "SELECT",
+    "DELETE",
+    "INSERT"
+   ],
+   "a": 1,
+   "why": "Retrieves records.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "q": "After INSERT/UPDATE in sqlite3, changes are saved using:",
+   "o": [
+    "cursor.close()",
+    "conn.save()",
+    "conn.write()",
+    "conn.commit()"
+   ],
+   "a": 3,
+   "why": "Commit the transaction.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-M10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "medium",
+   "q": "SQL stands for:",
+   "o": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "System Query Language",
+    "Sequential Query Logic"
+   ],
+   "a": 1,
+   "why": "Database language.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 74,
+   "diff": "easy",
+   "q": "Machine learning allows systems to:",
+   "o": [
+    "replace databases",
+    "only store data",
+    "work without data",
+    "learn from data and improve performance"
+   ],
+   "a": 3,
+   "why": "Learning from examples.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 72,
+   "diff": "easy",
+   "q": "Data science combines statistics, programming and:",
+   "o": [
+    "networking only",
+    "hardware repair",
+    "domain knowledge",
+    "painting"
+   ],
+   "a": 2,
+   "why": "To extract insights from data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 73,
+   "diff": "easy",
+   "q": "Images, videos and social media posts are examples of:",
+   "o": [
+    "structured data",
+    "unstructured data",
+    "metadata only",
+    "relational tables"
+   ],
+   "a": 1,
+   "why": "No fixed table format.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 75,
+   "diff": "medium",
+   "q": "Learning from labelled data is called:",
+   "o": [
+    "reinforcement learning",
+    "supervised learning",
+    "unsupervised learning",
+    "clustering"
+   ],
+   "a": 1,
+   "why": "Input–output pairs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 75,
+   "diff": "medium",
+   "q": "Grouping customers into segments without labels is an example of:",
+   "o": [
+    "reinforcement learning",
+    "clustering (unsupervised learning)",
+    "classification",
+    "regression"
+   ],
+   "a": 1,
+   "why": "Finds hidden groups.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 76,
+   "diff": "medium",
+   "q": "An agent learning by rewards and penalties uses:",
+   "o": [
+    "supervised learning",
+    "data cleaning",
+    "reinforcement learning",
+    "unsupervised learning"
+   ],
+   "a": 2,
+   "why": "Trial and error.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M07",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 77,
+   "diff": "medium",
+   "q": "Splitting data into training and testing sets is done to:",
+   "o": [
+    "remove all errors",
+    "increase data size",
+    "label the data",
+    "evaluate the model on unseen data"
+   ],
+   "a": 3,
+   "why": "Check generalization.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M08",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 77,
+   "diff": "easy",
+   "q": "Removing duplicates and filling missing values is called:",
+   "o": [
+    "encryption",
+    "data cleaning",
+    "data mining",
+    "deployment"
+   ],
+   "a": 1,
+   "why": "Data preprocessing.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M09",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 81,
+   "diff": "medium",
+   "q": "Accuracy of a classifier is:",
+   "o": [
+    "TP/(TP + FP)",
+    "FP/(FP + TN)",
+    "TP/(TP + FN)",
+    "correct predictions/total predictions"
+   ],
+   "a": 3,
+   "why": "(TP + TN)/total.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M10",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 82,
+   "diff": "medium",
+   "q": "Precision is defined as:",
+   "o": [
+    "TP/(TP + FN)",
+    "(TP + TN)/total",
+    "TN/(TN + FP)",
+    "TP/(TP + FP)"
+   ],
+   "a": 3,
+   "why": "Correct among predicted positives.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-M11",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 82,
+   "diff": "medium",
+   "q": "The harmonic mean of precision and recall is the:",
+   "o": [
+    "error rate",
+    "accuracy",
+    "F1-score",
+    "p-value"
+   ],
+   "a": 2,
+   "why": "Balances both.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "A hypothesis is a:",
+   "o": [
+    "final result",
+    "test value",
+    "dataset",
+    "proposed explanation that can be tested"
+   ],
+   "a": 3,
+   "why": "Testable statement.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 91,
+   "diff": "easy",
+   "q": "The hypothesis that states there is no effect or no difference is the:",
+   "o": [
+    "research question",
+    "alternative hypothesis",
+    "null hypothesis",
+    "conclusion"
+   ],
+   "a": 2,
+   "why": "H₀.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "Which of the following is a test statistic?",
+   "o": [
+    "median",
+    "mean",
+    "t-value",
+    "mode"
+   ],
+   "a": 2,
+   "why": "Computed from sample to test H₀.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "If the p-value is less than the significance level α, we:",
+   "o": [
+    "collect no data",
+    "accept H₀",
+    "change α",
+    "reject H₀"
+   ],
+   "a": 3,
+   "why": "Evidence against H₀.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "The commonly used significance level is:",
+   "o": [
+    "5",
+    "0.5",
+    "0.95",
+    "0.05"
+   ],
+   "a": 3,
+   "why": "5%.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 93,
+   "diff": "medium",
+   "q": "Rejecting a true null hypothesis is a:",
+   "o": [
+    "Type II error",
+    "Type I error",
+    "sampling frame",
+    "correct decision"
+   ],
+   "a": 1,
+   "why": "False positive.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 93,
+   "diff": "medium",
+   "q": "Failing to reject a false null hypothesis is a:",
+   "o": [
+    "bias",
+    "Type II error",
+    "Type I error",
+    "p-value"
+   ],
+   "a": 1,
+   "why": "False negative.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M08",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 93,
+   "diff": "medium",
+   "q": "The first step in performing a hypothesis test is to:",
+   "o": [
+    "draw a conclusion",
+    "state the null and alternative hypotheses",
+    "plot a graph",
+    "calculate the p-value"
+   ],
+   "a": 1,
+   "why": "Define H₀ and Hₐ.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M09",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 97,
+   "diff": "medium",
+   "q": "Deleting inconvenient data points to support a hypothesis is:",
+   "o": [
+    "data cleaning always",
+    "required",
+    "data manipulation (unethical)",
+    "good practice"
+   ],
+   "a": 2,
+   "why": "Ethical issue.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-M10",
+   "ch": 7,
+   "sec": "7.7",
+   "page": 98,
+   "diff": "easy",
+   "q": "Results of a hypothesis test should be communicated:",
+   "o": [
+    "without data",
+    "with hidden methods",
+    "clearly, honestly and with limitations",
+    "only if significant"
+   ],
+   "a": 2,
+   "why": "Transparency.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 103,
+   "diff": "easy",
+   "q": "Which of the following is an example of cloud computing?",
+   "o": [
+    "smartwatch",
+    "AWS",
+    "USB flash drive",
+    "MS Word installed offline"
+   ],
+   "a": 1,
+   "why": "Amazon Web Services.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 105,
+   "diff": "easy",
+   "q": "A network of physical devices with sensors connected to the internet is called:",
+   "o": [
+    "blockchain",
+    "Internet of Things",
+    "virtual reality",
+    "cloud storage"
+   ],
+   "a": 1,
+   "why": "IoT.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 104,
+   "diff": "medium",
+   "q": "Blockchain is best described as a:",
+   "o": [
+    "decentralized, tamper-resistant distributed ledger",
+    "central database owned by one bank",
+    "programming language",
+    "type of virus"
+   ],
+   "a": 0,
+   "why": "Blocks linked by hashes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M04",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 103,
+   "diff": "medium",
+   "q": "The ability of machines to perform tasks needing human intelligence is:",
+   "o": [
+    "IoT",
+    "artificial intelligence",
+    "cloud computing",
+    "networking"
+   ],
+   "a": 1,
+   "why": "AI.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M05",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 107,
+   "diff": "medium",
+   "q": "Providing software over the internet on subscription is:",
+   "o": [
+    "IaaS",
+    "PaaS",
+    "SaaS",
+    "LAN"
+   ],
+   "a": 2,
+   "why": "Software as a Service, e.g. Google Docs.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 111,
+   "diff": "medium",
+   "q": "Using IoT sensors to monitor soil moisture for irrigation is an example of:",
+   "o": [
+    "smart agriculture",
+    "blockchain mining",
+    "cyberbullying",
+    "e-waste"
+   ],
+   "a": 0,
+   "why": "Emerging tech for Pakistan.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M07",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 113,
+   "diff": "medium",
+   "q": "Rules made by government to guide the safe use of technology are called:",
+   "o": [
+    "hardware",
+    "algorithms",
+    "protocols",
+    "policies and regulations"
+   ],
+   "a": 3,
+   "why": "Responsible innovation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M08",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 114,
+   "diff": "medium",
+   "q": "Responsible innovation requires technology to be:",
+   "o": [
+    "unregulated",
+    "secret",
+    "profit-only",
+    "safe, fair, transparent and accountable"
+   ],
+   "a": 3,
+   "why": "Principles.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M09",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 104,
+   "diff": "medium",
+   "q": "In blockchain, each block is linked to the previous one by its:",
+   "o": [
+    "password",
+    "hash",
+    "IP address",
+    "file name"
+   ],
+   "a": 1,
+   "why": "Changing data breaks the chain.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-M10",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 111,
+   "diff": "medium",
+   "q": "A mobile app that gives farmers weather and crop prices is an application for:",
+   "o": [
+    "agriculture",
+    "entertainment only",
+    "hacking",
+    "gaming"
+   ],
+   "a": 0,
+   "why": "Designing apps for Pakistan.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 123,
+   "diff": "easy",
+   "q": "What is the main danger of downloading unknown software?",
+   "o": [
+    "getting rewards",
+    "extra storage",
+    "malware infection",
+    "faster browsing"
+   ],
+   "a": 2,
+   "why": "Viruses, spyware, ransomware.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 122,
+   "diff": "easy",
+   "q": "Fake emails that trick users into giving passwords are called:",
+   "o": [
+    "encryption",
+    "spam filters",
+    "phishing",
+    "firewalls"
+   ],
+   "a": 2,
+   "why": "Social engineering.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 120,
+   "diff": "medium",
+   "q": "Two-factor authentication requires:",
+   "o": [
+    "two passwords only",
+    "a password plus a second proof such as an OTP",
+    "two usernames",
+    "two computers"
+   ],
+   "a": 1,
+   "why": "Extra layer of security.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 122,
+   "diff": "medium",
+   "q": "Malware that locks files and demands payment is:",
+   "o": [
+    "worm",
+    "ransomware",
+    "spyware",
+    "adware"
+   ],
+   "a": 1,
+   "why": "Ransom.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 123,
+   "diff": "medium",
+   "q": "Verifying identity using fingerprint or face is:",
+   "o": [
+    "backup",
+    "phishing",
+    "biometric verification",
+    "encryption"
+   ],
+   "a": 2,
+   "why": "Biometrics.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 119,
+   "diff": "easy",
+   "q": "Which is a strong password?",
+   "o": [
+    "password",
+    "T#7k!vR2@q",
+    "Ali2007",
+    "123456"
+   ],
+   "a": 1,
+   "why": "Mix of characters, long.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 120,
+   "diff": "medium",
+   "q": "Reading a privacy policy helps a user to know:",
+   "o": [
+    "download speed",
+    "the app price only",
+    "the app's colour scheme",
+    "how personal data is collected, used and shared"
+   ],
+   "a": 3,
+   "why": "Data protection.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M08",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 128,
+   "diff": "medium",
+   "q": "Selling goods through websites such as Daraz is called:",
+   "o": [
+    "cloud backup",
+    "e-commerce",
+    "phishing",
+    "cyberbullying"
+   ],
+   "a": 1,
+   "why": "Online marketplace.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M09",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 128,
+   "diff": "medium",
+   "q": "Working for different clients online on a project basis is:",
+   "o": [
+    "freelancing",
+    "spamming",
+    "mining",
+    "hacking"
+   ],
+   "a": 0,
+   "why": "Remote work.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-M10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 123,
+   "diff": "medium",
+   "q": "HTTPS and encryption are used to:",
+   "o": [
+    "slow the network",
+    "create malware",
+    "transmit data securely",
+    "delete data"
+   ],
+   "a": 2,
+   "why": "Secure transmission.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "CS12-C1-S01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 3,
+   "diff": "easy",
+   "q": "What is network architecture?",
+   "ans": "The design of a network: its layout (topology), devices, communication rules (protocols) and how data flows, e.g. client–server or peer-to-peer.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 2,
+   "diff": "easy",
+   "q": "Differentiate between LAN and WAN.",
+   "ans": "LAN connects devices in a small area (home, school) at high speed and is privately owned; WAN covers large geographic areas (cities, countries) such as the Internet.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "q": "Differentiate between client–server and peer-to-peer networks.",
+   "ans": "Client–server: central server provides services/resources to clients (central control, better security). Peer-to-peer: every computer acts as both client and server and shares resources directly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "q": "A star network stops working completely when one device fails. Which device failed and why?",
+   "ans": "The central hub/switch failed; in a star topology all nodes communicate only through the central device.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 5,
+   "diff": "easy",
+   "q": "Differentiate between a switch and a router.",
+   "ans": "A switch connects devices within a LAN and forwards frames using MAC addresses; a router connects different networks and forwards packets using IP addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S06",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 10,
+   "diff": "medium",
+   "q": "How does DNS function like a phonebook for the internet?",
+   "ans": "Just as a phonebook converts a name into a number, DNS translates human-readable domain names (www.example.com) into numeric IP addresses that computers use.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S07",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 10,
+   "diff": "easy",
+   "q": "What is the difference between HTTP and HTTPS?",
+   "ans": "HTTP transfers web pages in plain text; HTTPS encrypts the data using SSL/TLS, making communication secure.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S08",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 11,
+   "diff": "medium",
+   "q": "What is subnetting? Give one benefit.",
+   "ans": "Dividing a large network into smaller sub-networks; it reduces traffic, improves performance and security.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S09",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 9,
+   "diff": "medium",
+   "q": "Name the layers of the TCP/IP model.",
+   "ans": "Application, transport, internet and network access (link) layers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S10",
+   "ch": 1,
+   "sec": "1.14",
+   "page": 15,
+   "diff": "medium",
+   "q": "What is encryption? Why is it used?",
+   "ans": "Converting data into an unreadable code using a key so that only authorized users can read it; protects data during transmission and storage.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-S11",
+   "ch": 1,
+   "sec": "1.15",
+   "page": 16,
+   "diff": "medium",
+   "q": "Why is data backup important? Name two backup methods.",
+   "ans": "It allows recovery after hardware failure, malware or accidental deletion; full, incremental and differential backups (on external drives or the cloud).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "easy",
+   "q": "What is meant by computational thinking?",
+   "ans": "A problem-solving approach using decomposition, pattern recognition, abstraction and algorithm design so that a computer can carry out the solution.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 23,
+   "diff": "easy",
+   "q": "What do you mean by a proposition? Give an example.",
+   "ans": "A declarative statement that is either true or false, e.g. 'Lahore is in Punjab' (true).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 24,
+   "diff": "easy",
+   "q": "What are truth values?",
+   "ans": "The values true (T/1) or false (F/0) that a proposition can take.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 24,
+   "diff": "medium",
+   "q": "Name the basic logical connectives with their symbols.",
+   "ans": "Negation (¬), conjunction AND (∧), disjunction OR (∨), implication (→) and biconditional (↔).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 25,
+   "diff": "medium",
+   "q": "Construct the truth table of P → Q.",
+   "ans": "P=T,Q=T: T; P=T,Q=F: F; P=F,Q=T: T; P=F,Q=F: T.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S06",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 26,
+   "diff": "medium",
+   "q": "Differentiate between satisfiable and unsatisfiable propositions.",
+   "ans": "Satisfiable: true for at least one assignment of truth values. Unsatisfiable (contradiction): false for every assignment, e.g. P ∧ ¬P.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S07",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 26,
+   "diff": "medium",
+   "q": "When are two propositions logically equivalent? Give an example.",
+   "ans": "When they have identical truth values in every row of the truth table, e.g. ¬(P ∧ Q) ≡ ¬P ∨ ¬Q (De Morgan).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S08",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 27,
+   "diff": "medium",
+   "q": "Why is propositional logic insufficient for a statement like 'All students love coding'?",
+   "ans": "Propositional logic treats the whole sentence as one unit and cannot express 'all' or refer to individuals; predicate logic with variables and quantifiers is needed: ∀x (Student(x) → LovesCoding(x)).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S09",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 27,
+   "diff": "medium",
+   "q": "Differentiate between propositional and predicate logic.",
+   "ans": "Propositional logic works with whole statements that are true or false; predicate logic uses predicates, variables and quantifiers to express properties of objects and relations, e.g. Tall(Ali).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-S10",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 28,
+   "diff": "medium",
+   "q": "What are quantifiers? Name their types.",
+   "ans": "Symbols that state how many objects satisfy a predicate: universal quantifier ∀ ('for all') and existential quantifier ∃ ('there exists').",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 33,
+   "diff": "easy",
+   "q": "What is object-oriented programming?",
+   "ans": "A programming paradigm that organizes software as objects combining data (attributes) and behaviour (methods), created from classes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "easy",
+   "q": "What is the difference between a class and an object?",
+   "ans": "A class is a blueprint/template defining attributes and methods; an object is an actual instance created from the class with its own data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 35,
+   "diff": "medium",
+   "q": "What is encapsulation in OOP? Why is it important?",
+   "ans": "Bundling data and the methods that operate on it into a class and restricting direct access (private attributes); it protects data from misuse and hides internal details.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 35,
+   "diff": "medium",
+   "q": "How does encapsulation help in keeping data secure and private?",
+   "ans": "Attributes are made private (__balance) and accessed only through public methods (getters/setters) that can validate changes, so outside code cannot alter data directly.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "medium",
+   "q": "For a class Player in a video game, write a single line of code (inside __init__) to add a health attribute set to 100.",
+   "ans": "self.health = 100",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "medium",
+   "q": "What is the role of the __init__ method?",
+   "ans": "It is the constructor; it runs automatically when an object is created and initializes the object's attributes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 37,
+   "diff": "medium",
+   "q": "What is inheritance? Give its advantage.",
+   "ans": "A child class acquires attributes and methods of a parent class; it promotes code reuse and extends existing classes.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 38,
+   "diff": "medium",
+   "q": "Name the types of inheritance.",
+   "ans": "Single, multiple, multilevel, hierarchical and hybrid inheritance.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 38,
+   "diff": "medium",
+   "q": "What is the use of super() in Python?",
+   "ans": "It calls a method (often __init__) of the parent class from the child class, so parent initialization can be reused.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-S10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "medium",
+   "q": "Write a Python class Circle with an attribute radius and a method area().",
+   "ans": "class Circle:\n    def __init__(self, r):\n        self.radius = r\n    def area(self):\n        return 3.14 * self.radius ** 2",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "What is a database?",
+   "ans": "An organized collection of related data stored electronically so it can be easily accessed, managed and updated.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "Differentiate between entity and attribute.",
+   "ans": "An entity is a real-world object about which data is stored (Student); an attribute is a property of the entity (name, roll number).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "medium",
+   "q": "What do you mean by a relationship in a database?",
+   "ans": "An association between entities/tables, e.g. a Student enrolls in a Course, implemented by linking a foreign key to a primary key.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "medium",
+   "q": "Differentiate between primary key and foreign key.",
+   "ans": "Primary key uniquely identifies each record in its table and cannot be null; a foreign key is a field in another table that refers to that primary key, linking the tables.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "easy",
+   "q": "What is a relational database?",
+   "ans": "A database that stores data in tables (rows and columns) related to each other through keys.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "easy",
+   "q": "What are CRUD operations in database management?",
+   "ans": "Create (INSERT), Read (SELECT), Update (UPDATE) and Delete (DELETE) — the four basic operations on stored data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "medium",
+   "q": "How do you connect Python to an SQLite database?",
+   "ans": "import sqlite3; conn = sqlite3.connect('school.db'); cur = conn.cursor(); then execute SQL with cur.execute(...), save with conn.commit() and close with conn.close().",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "q": "Write a Python statement to insert a record into a table students(name, age) using sqlite3.",
+   "ans": "cur.execute(\"INSERT INTO students (name, age) VALUES (?, ?)\", (\"Ali\", 17)); conn.commit()",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "q": "Write SQL to update the age of student 'Ali' to 18 and to delete students older than 20.",
+   "ans": "UPDATE students SET age = 18 WHERE name = 'Ali'; DELETE FROM students WHERE age > 20;",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-S10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "medium",
+   "q": "What is a cursor in Python database programming?",
+   "ans": "An object created from the connection that executes SQL commands and fetches results (fetchone, fetchall).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 72,
+   "diff": "easy",
+   "q": "What is data science?",
+   "ans": "An interdisciplinary field that uses statistics, programming and domain knowledge to collect, clean, analyse and interpret data to make decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 73,
+   "diff": "easy",
+   "q": "Differentiate between structured and unstructured data.",
+   "ans": "Structured data is organized in rows and columns (tables, spreadsheets); unstructured data has no fixed format (text, images, videos).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 74,
+   "diff": "easy",
+   "q": "Why do we use machine learning?",
+   "ans": "To let computers learn patterns from data and make predictions or decisions without being explicitly programmed, e.g. spam detection, recommendations.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 75,
+   "diff": "medium",
+   "q": "What is the primary difference between supervised and unsupervised learning?",
+   "ans": "Supervised learning trains on labelled data to predict known outputs (classification, regression); unsupervised learning finds hidden patterns in unlabelled data (clustering).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 76,
+   "diff": "medium",
+   "q": "What is reinforcement learning? Give an example.",
+   "ans": "An agent learns by interacting with an environment and receiving rewards or penalties, e.g. a robot or game-playing program improving by trial and error.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S06",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 76,
+   "diff": "easy",
+   "q": "Give two applications of machine learning.",
+   "ans": "Medical diagnosis, fraud detection, recommendation systems, speech recognition, self-driving cars.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S07",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 77,
+   "diff": "medium",
+   "q": "Name the steps of building a machine learning model.",
+   "ans": "Define problem, collect data, clean/preprocess data, select features, split into training and testing sets, train the model, evaluate, then deploy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S08",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 81,
+   "diff": "medium",
+   "q": "What is a confusion matrix?",
+   "ans": "A table comparing predicted and actual classes: true positives, true negatives, false positives and false negatives; used to compute accuracy, precision and recall.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S09",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 82,
+   "diff": "medium",
+   "q": "Differentiate between precision and recall.",
+   "ans": "Precision = TP/(TP + FP): how many predicted positives are correct. Recall = TP/(TP + FN): how many actual positives were found.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-S10",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 82,
+   "diff": "medium",
+   "q": "A model gives TP = 40, FP = 10, FN = 10, TN = 40. Find accuracy and precision.",
+   "ans": "Accuracy = 80/100 = 0.80; precision = 40/50 = 0.80.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 89,
+   "diff": "easy",
+   "q": "What is hypothesis testing?",
+   "ans": "A statistical method that uses sample data to decide whether there is enough evidence to reject a claim (null hypothesis) about a population.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 91,
+   "diff": "easy",
+   "q": "What is the main difference between the null hypothesis (H₀) and the alternative hypothesis (Hₐ)?",
+   "ans": "H₀ states no effect or no difference (status quo); Hₐ states the effect or difference the researcher wants to show.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "Why is the p-value important in hypothesis testing?",
+   "ans": "It is the probability of getting results as extreme as observed if H₀ is true; a small p-value (< α) gives evidence to reject H₀.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "If H₀ is rejected at α = 0.05, what is the chance of rejecting a true hypothesis?",
+   "ans": "5%; α is the probability of a Type I error.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 93,
+   "diff": "medium",
+   "q": "Differentiate between Type I and Type II errors.",
+   "ans": "Type I: rejecting H₀ when it is true (false positive, probability α). Type II: failing to reject H₀ when it is false (false negative, probability β).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "q": "What is a significance level?",
+   "ans": "The threshold probability α (commonly 0.05) for rejecting H₀; it is the maximum risk of a Type I error the researcher accepts.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S07",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 93,
+   "diff": "medium",
+   "q": "List the steps of performing a hypothesis test.",
+   "ans": "State H₀ and Hₐ, choose α, collect data and compute the test statistic, find the p-value, compare with α and decide, then state the conclusion.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S08",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 97,
+   "diff": "medium",
+   "q": "Why is it unethical to delete outliers just to make a hypothesis look correct?",
+   "ans": "It manipulates data, gives false conclusions and misleads others; outliers should be removed only for valid, reported reasons.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S09",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 97,
+   "diff": "medium",
+   "q": "Name two ethical issues in data science.",
+   "ans": "Privacy of personal data and informed consent; bias in data or models; manipulation or selective reporting of results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-S10",
+   "ch": 7,
+   "sec": "7.7",
+   "page": 98,
+   "diff": "medium",
+   "q": "How should results of a statistical study be communicated?",
+   "ans": "Clearly and honestly, stating hypotheses, methods, p-values and limitations, using simple language and appropriate charts for the audience.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 103,
+   "diff": "easy",
+   "q": "How is artificial intelligence useful in daily life? Give two examples.",
+   "ans": "Voice assistants (Siri, Google Assistant), recommendation systems on YouTube, navigation apps, face unlock, spam filters.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 104,
+   "diff": "medium",
+   "q": "How does blockchain ensure security and transparency in transactions?",
+   "ans": "Transactions are stored in blocks linked by cryptographic hashes on a distributed ledger shared by many nodes; changing a block breaks the chain, and everyone can verify records.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 105,
+   "diff": "easy",
+   "q": "What is the Internet of Things? Give two examples.",
+   "ans": "A network of everyday devices with sensors connected to the internet to collect and share data, e.g. smart home thermostats, smart meters, fitness bands.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S04",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 107,
+   "diff": "medium",
+   "q": "What is cloud computing? Name its service models.",
+   "ans": "Delivering computing resources (storage, servers, software) over the internet on demand; IaaS, PaaS and SaaS.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 111,
+   "diff": "medium",
+   "q": "Suggest one way emerging technologies can help Pakistan.",
+   "ans": "Smart agriculture with IoT sensors and AI for crop advice, telemedicine for rural areas, e-governance and digital payments.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S06",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 113,
+   "diff": "medium",
+   "q": "Why are policies and regulations needed for emerging technologies?",
+   "ans": "To protect privacy and safety, prevent misuse and bias, ensure accountability and fair competition while encouraging innovation.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S07",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 114,
+   "diff": "medium",
+   "q": "What is meant by responsible innovation?",
+   "ans": "Developing technology that is safe, ethical, inclusive and transparent, considering its impact on people and the environment.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-S08",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 105,
+   "diff": "medium",
+   "q": "Give two benefits and one risk of IoT.",
+   "ans": "Benefits: automation and efficiency, remote monitoring. Risk: security and privacy breaches of connected devices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 120,
+   "diff": "easy",
+   "q": "How does two-factor authentication (2FA) improve online security?",
+   "ans": "It requires a second proof (OTP, app code, fingerprint) besides the password, so a stolen password alone cannot open the account.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 123,
+   "diff": "easy",
+   "q": "How can downloading suspicious software affect a computer?",
+   "ans": "It may install malware (viruses, spyware, ransomware) that steals data, damages files, slows the system or gives hackers control.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 122,
+   "diff": "medium",
+   "q": "What is phishing? How can it be avoided?",
+   "ans": "Fraudulent messages pretending to be trusted sources to steal passwords or money; avoid by checking sender and links, not sharing OTPs, and using 2FA.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 119,
+   "diff": "medium",
+   "q": "Give four practices for safe and responsible use of the internet.",
+   "ans": "Use strong unique passwords, enable 2FA, keep software updated, avoid suspicious links/downloads, limit personal information shared on social media.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 120,
+   "diff": "medium",
+   "q": "Why is reading privacy policies important?",
+   "ans": "They explain what personal data is collected, how it is used, stored and shared; this helps users decide and protect their privacy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S06",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 123,
+   "diff": "medium",
+   "q": "Name three security tools that protect computers.",
+   "ans": "Antivirus software, firewall, encryption tools, password managers, 2FA apps.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S07",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 128,
+   "diff": "medium",
+   "q": "What is e-commerce? Give two examples.",
+   "ans": "Buying and selling goods and services online, e.g. Daraz, Amazon, online food delivery apps.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S08",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 129,
+   "diff": "medium",
+   "q": "How can social media be used for business promotion?",
+   "ans": "By creating business pages, posting product content, running targeted ads, engaging customers through comments and influencers.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-S09",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 129,
+   "diff": "medium",
+   "q": "What is freelancing? Name two platforms.",
+   "ans": "Working independently for different clients on a project basis, often online; Fiverr, Upwork.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "CS12-C1-LA01",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 8,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is the OSI model? Explain its layers and their functions.",
+   "ans": "Open Systems Interconnection reference model with 7 layers. Physical: transmits raw bits over media. Data link: framing, MAC addressing, error detection (switches). Network: logical (IP) addressing and routing (routers). Transport: end-to-end delivery, segmentation, flow and error control (TCP/UDP). Session: sets up, manages and ends sessions. Presentation: translation, encryption, compression. Application: network services to users (HTTP, FTP, SMTP, DNS).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-LA02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 6,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain network topologies with their advantages and disadvantages.",
+   "ans": "Bus: single backbone with terminators — cheap, easy, but a cable fault stops all and collisions. Star: all nodes to a central switch — easy to manage and isolate faults, but central device failure stops network. Ring: each node connected to two others in a loop — orderly, but one break affects all. Mesh: many/all interconnections — reliable, redundant, but costly. Tree/hybrid combine these.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-LA03",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 10,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe common network protocols and services: HTTP/HTTPS, FTP, SMTP/POP3, DNS and DHCP.",
+   "ans": "HTTP transfers web pages (HTTPS encrypted with SSL/TLS). FTP transfers files between computers. SMTP sends email; POP3/IMAP retrieve it. DNS translates domain names to IP addresses. DHCP automatically assigns IP addresses and settings to devices. TCP provides reliable delivery, UDP fast connectionless delivery.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-LA01",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the logical connectives with truth tables and construct the truth table of (P ∧ Q) → ¬R.",
+   "ans": "¬P negation, P ∧ Q true when both true, P ∨ Q true when at least one true, P → Q false only for T→F, P ↔ Q true when both same. For (P ∧ Q) → ¬R: false only when P = T, Q = T, R = T; true in the other 7 rows.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-LA02",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 27,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain predicate logic, predicates, variables and quantifiers with examples.",
+   "ans": "Predicate logic extends propositional logic to talk about objects. A predicate expresses a property or relation, e.g. Student(x), Loves(x, y). Variables stand for objects. Universal quantifier ∀x P(x): P is true for every x ('All students study'). Existential ∃x P(x): at least one x ('Some students play cricket'). E.g. ∀x (Student(x) → Studies(x)).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-LA01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 38,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python program to demonstrate multilevel inheritance using Grandfather, Father and Son classes.",
+   "ans": "class Grandfather:\n    def __init__(self, gname): self.gname = gname\n    def show_g(self): print('Grandfather:', self.gname)\nclass Father(Grandfather):\n    def __init__(self, gname, fname):\n        super().__init__(gname); self.fname = fname\n    def show_f(self): print('Father:', self.fname)\nclass Son(Father):\n    def __init__(self, gname, fname, sname):\n        super().__init__(gname, fname); self.sname = sname\n    def show_s(self): print('Son:', self.sname)\ns = Son('Akram', 'Aslam', 'Ali'); s.show_g(); s.show_f(); s.show_s()\nSon inherits from Father, which inherits from Grandfather.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-LA02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 35,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain encapsulation with a Python program of a BankAccount class having a private balance.",
+   "ans": "class BankAccount:\n    def __init__(self, owner, balance=0):\n        self.owner = owner; self.__balance = balance\n    def deposit(self, amt):\n        if amt > 0: self.__balance += amt\n    def withdraw(self, amt):\n        if 0 < amt <= self.__balance: self.__balance -= amt\n    def get_balance(self): return self.__balance\nThe balance is private (__balance) and can be changed only through methods that validate input, protecting data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-LA03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 33,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the core concepts of OOP: class, object, attributes, methods, encapsulation and inheritance.",
+   "ans": "Class: blueprint (class Car:). Object: instance (c = Car()). Attributes: data (self.color). Methods: functions inside the class (def drive(self)). Encapsulation: bundling and hiding data with controlled access. Inheritance: child class reuses parent features (class ElectricCar(Car)). These make code modular, reusable and easy to maintain.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-LA01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 55,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain CRUD operations with SQL commands and Python sqlite3 code.",
+   "ans": "Create: cur.execute(\"INSERT INTO students VALUES (?, ?)\", ('Ali', 17)). Read: cur.execute('SELECT * FROM students'); rows = cur.fetchall(). Update: cur.execute(\"UPDATE students SET age = 18 WHERE name = 'Ali'\"). Delete: cur.execute(\"DELETE FROM students WHERE name = 'Ali'\"). conn.commit() saves changes; conn.close() ends the connection.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-LA02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the structure of a relational database: tables, records, fields, primary key, foreign key and relationships.",
+   "ans": "Data is stored in tables; each row is a record and each column a field (attribute). A primary key (StudentID) uniquely identifies each record. A foreign key (StudentID in Enrolment table) refers to the primary key of another table, creating a relationship (one-to-one, one-to-many, many-to-many). This avoids duplication and keeps data consistent.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-LB01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 4,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the basic network devices: hub, switch, router, modem, access point and NIC.",
+   "ans": "NIC connects a computer to the network (MAC address). Hub broadcasts data to all ports. Switch forwards data only to the destination port using MAC addresses. Router joins different networks and chooses paths using IP addresses. Modem converts digital and analogue signals for internet connection. Wireless access point lets Wi-Fi devices join a wired network.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-LB02",
+   "ch": 1,
+   "sec": "1.14",
+   "page": 15,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss network security threats and the measures used to protect a network, including data backup.",
+   "ans": "Threats: malware, phishing, unauthorized access, eavesdropping, denial of service. Measures: firewalls, strong passwords and authentication, encryption, antivirus software, regular updates, access control. Backup and recovery: regular full/incremental backups to external drives or cloud, tested recovery plan to restore data after failure or attack.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C1-LB03",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 11,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain IP addressing, subnetting and NAT.",
+   "ans": "An IP address uniquely identifies a device on a network (IPv4 32-bit e.g. 192.168.1.10; IPv6 128-bit). Subnetting divides a network into smaller sub-networks using a subnet mask, reducing traffic and improving security. NAT in a router translates many private addresses into one public address, saving IPv4 addresses and hiding internal devices.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-LB01",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain tautology, contradiction, contingency, satisfiability and logical equivalence using truth tables.",
+   "ans": "Tautology: always true (P ∨ ¬P). Contradiction/unsatisfiable: always false (P ∧ ¬P). Contingency: sometimes true, sometimes false (P → Q). Satisfiable: true in at least one row. Two formulas are equivalent if their truth-table columns are identical, e.g. P → Q ≡ ¬P ∨ Q, and De Morgan's laws.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C2-LB02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 21,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is computational thinking? Explain its four components with an everyday example.",
+   "ans": "A problem-solving method: decomposition (break problem into parts), pattern recognition (find similarities), abstraction (ignore unnecessary details), algorithm design (step-by-step solution). E.g. planning a school trip: divide tasks, reuse previous plans, focus on key needs, make an ordered schedule.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-LB01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 37,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is inheritance? Explain single and hierarchical inheritance with Python examples.",
+   "ans": "Inheritance lets a class acquire attributes and methods of another. Single: class Animal: def speak(self): print('sound'); class Dog(Animal): pass — Dog().speak(). Hierarchical: several children of one parent: class Cat(Animal) and class Dog(Animal) both reuse speak(). Benefits: reuse, extension, less duplication.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-LB02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 34,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python class Student with attributes name and marks, a constructor, and methods to display data and return the grade (A if marks ≥ 80, B if ≥ 60, else C). Create two objects.",
+   "ans": "class Student:\n    def __init__(self, name, marks):\n        self.name = name; self.marks = marks\n    def display(self): print(self.name, self.marks)\n    def grade(self):\n        if self.marks >= 80: return 'A'\n        elif self.marks >= 60: return 'B'\n        return 'C'\ns1 = Student('Sara', 85); s2 = Student('Usman', 62)\ns1.display(); print(s1.grade(), s2.grade())  # A B",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C3-LB03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 33,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Compare procedural programming and object-oriented programming.",
+   "ans": "Procedural: program is a sequence of functions acting on shared data; data less protected; harder to maintain for large programs. OOP: program built from objects combining data and methods; encapsulation protects data; inheritance gives reuse; models real-world entities; easier to scale and maintain.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-LB01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 54,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a Python program that creates an SQLite database school.db with a table students(id, name, age), inserts two records and displays all records.",
+   "ans": "import sqlite3\nconn = sqlite3.connect('school.db')\ncur = conn.cursor()\ncur.execute('CREATE TABLE IF NOT EXISTS students (id INTEGER PRIMARY KEY, name TEXT, age INTEGER)')\ncur.execute(\"INSERT INTO students (name, age) VALUES ('Ali', 17)\")\ncur.execute(\"INSERT INTO students (name, age) VALUES ('Sara', 16)\")\nconn.commit()\nfor row in cur.execute('SELECT * FROM students'): print(row)\nconn.close()",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C4-LB02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 53,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a database? Explain entities, attributes and relationships with an example of a school database.",
+   "ans": "A database is an organized collection of related data. Entities: Student, Teacher, Course. Attributes: Student(RollNo, Name, Class), Course(CourseID, Title). Relationships: a Student enrolls in many Courses; a Teacher teaches a Course (one-to-many), implemented with keys.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-LA01",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 81,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe model evaluation techniques and explain accuracy, precision, recall and F1-score.",
+   "ans": "A model is evaluated on test data not used for training (train–test split, cross-validation). Using the confusion matrix (TP, TN, FP, FN): accuracy = (TP + TN)/total — overall correctness; precision = TP/(TP + FP) — reliability of positive predictions; recall = TP/(TP + FN) — ability to find actual positives; F1 = 2PR/(P + R) — balance of precision and recall, useful for imbalanced data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-LA02",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 75,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types of machine learning with examples.",
+   "ans": "Supervised: labelled data; classification (spam/not spam) and regression (house price). Unsupervised: unlabelled data; clustering customers, association rules. Reinforcement: agent learns by rewards/penalties (game playing, robots, self-driving).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-LA03",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 77,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the steps of building a machine learning model.",
+   "ans": "Problem definition; data collection; data cleaning and preprocessing (missing values, duplicates, scaling); feature selection; splitting into training and test sets; choosing an algorithm and training; evaluating with metrics; tuning; deployment and monitoring.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-LA01",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 93,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the steps of hypothesis testing with an example.",
+   "ans": "1 State H₀ (e.g. new teaching method does not change mean score) and Hₐ (it changes the mean). 2 Choose α = 0.05. 3 Collect sample data and compute a test statistic (e.g. t-value). 4 Find the p-value. 5 If p < α reject H₀, otherwise fail to reject. 6 State the conclusion in context.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-LA02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the null and alternative hypotheses, significance level, p-value and Type I and Type II errors.",
+   "ans": "H₀: no effect; Hₐ: an effect. α: threshold (0.05) — probability of rejecting a true H₀. p-value: probability of results at least as extreme if H₀ were true; reject H₀ when p < α. Type I error: rejecting true H₀ (α). Type II error: not rejecting a false H₀ (β).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-LA01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 103,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain emerging technologies: artificial intelligence, Internet of Things, cloud computing and blockchain, with one application of each.",
+   "ans": "AI: machines performing intelligent tasks (voice assistants, medical diagnosis). IoT: connected devices with sensors (smart homes, smart agriculture). Cloud computing: on-demand storage and software over the internet (Google Drive, AWS). Blockchain: decentralized hash-linked ledger (cryptocurrency, land records, supply chains).",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-LA02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 111,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How can emerging technologies be used to design applications for the needs of Pakistan?",
+   "ans": "Agriculture: IoT soil sensors, AI crop-disease detection, weather and market-price apps for farmers. Health: telemedicine and AI diagnosis for rural areas. Education: e-learning platforms in Urdu. Governance: e-services, digital payments, blockchain land records. Design must consider local language, low connectivity, low cost and privacy.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-LA03",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 113,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the benefits and challenges of AI in society. How can policies and regulations ensure fair and responsible use of AI?",
+   "ans": "Benefits: automation, better healthcare, personalized learning, efficiency. Challenges: job displacement, bias, privacy invasion, misinformation (deepfakes), accountability. Policies: data protection laws, transparency and explainability requirements, bias audits, human oversight, AI governance bodies, responsible-innovation guidelines.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-LA01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 120,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe how privacy and security settings on online platforms can be managed. Explain why reading privacy policies is important for data protection.",
+   "ans": "Settings: make profile private, control who sees posts and contact details, turn off location sharing, review app permissions, enable 2FA and login alerts, use strong unique passwords, log out of shared devices. Privacy policies tell what data is collected, why, with whom it is shared and how long it is kept; reading them helps users give informed consent and avoid apps that misuse data.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-LA02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 122,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain common cyber threats and how they affect individuals and organizations.",
+   "ans": "Malware (viruses, worms, trojans, ransomware, spyware), phishing, identity theft, hacking, denial-of-service, social engineering. Effects: loss or theft of data and money, privacy breaches, damaged reputation, downtime and legal penalties for organizations.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-LA03",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 128,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss opportunities for entrepreneurs in the digital age: e-commerce, social media marketing and freelancing.",
+   "ans": "E-commerce platforms (Daraz, Shopify stores) let small businesses sell nationwide. Social media enables low-cost promotion, targeted ads and customer engagement. Freelancing platforms (Fiverr, Upwork) give remote work. Steps: identify market needs, make a simple business plan and budget, build online presence, use digital payments and AI tools.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-LB01",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 76,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss applications of machine learning in different fields.",
+   "ans": "Healthcare: disease diagnosis from images. Finance: fraud detection, credit scoring. E-commerce: recommendations. Transport: route optimization, self-driving cars. Agriculture: crop disease detection, yield prediction. Communication: speech recognition, translation, spam filtering.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-LB02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 73,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is data? Explain types of data and the role of data science in decision making.",
+   "ans": "Data: raw facts and figures. Structured (tables), semi-structured (JSON, XML), unstructured (text, images, video); quantitative and qualitative. Data science collects, cleans, analyses and visualizes data to find patterns and make evidence-based decisions, e.g. sales forecasting, healthcare planning.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C6-LB03",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 82,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "A disease-screening model tested on 200 people gives TP = 50, FN = 10, FP = 20, TN = 120. Calculate accuracy, precision, recall and F1-score and comment.",
+   "ans": "Accuracy = 170/200 = 0.85. Precision = 50/70 ≈ 0.714. Recall = 50/60 ≈ 0.833. F1 = 2(0.714)(0.833)/(1.547) ≈ 0.769. High recall means most sick people are found; lower precision means some healthy people are flagged.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-LB01",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 97,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss ethical issues in data science and how results should be communicated.",
+   "ans": "Issues: privacy and consent of individuals, biased samples or algorithms, p-hacking and deleting outliers to get desired results, misleading graphs. Good practice: transparency of methods, honest reporting including non-significant results, stating limitations, clear language and appropriate visuals for the audience.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C7-LB02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 89,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is the role of hypothesis testing in data analysis? Give two real-life examples.",
+   "ans": "It lets analysts decide from samples whether an observed effect is real or due to chance, supporting evidence-based decisions. Examples: testing whether a new medicine lowers blood pressure; whether a website design increases sales (A/B testing); whether a teaching method improves results.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-LB01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 107,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is cloud computing? Explain its service models, benefits and risks.",
+   "ans": "Delivery of computing resources over the internet on demand. IaaS (virtual machines, storage — AWS EC2), PaaS (development platforms — Google App Engine), SaaS (ready software — Gmail, Google Docs). Benefits: low cost, scalability, access anywhere, automatic backup. Risks: dependence on internet, data security and privacy, vendor lock-in.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-LB02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 104,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain blockchain technology and how it ensures security and transparency.",
+   "ans": "A distributed ledger where transactions are grouped into blocks; each block stores the hash of the previous one, forming a chain. Copies are kept by many nodes and new blocks are added by consensus, so altering data needs changing all later blocks on most nodes. Everyone can verify records; uses: cryptocurrency, supply chain, digital identity.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C8-LB03",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 114,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is responsible innovation? Explain the principles for developing responsible technology.",
+   "ans": "Developing technology while considering its effects on society and environment. Principles: safety and security, privacy, fairness and non-discrimination, transparency, accountability, inclusiveness and sustainability; following laws and policies, and involving stakeholders.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-LB01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 123,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain security tools and techniques used to protect data, including biometric verification and secure transmission.",
+   "ans": "Antivirus and anti-malware, firewalls, strong passwords and password managers, two-factor authentication, biometric verification (fingerprint, face), encryption of stored data, HTTPS/SSL/TLS and VPN for secure transmission, regular updates and backups.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-LB02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 119,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are safe and responsible digital practices? Explain with examples.",
+   "ans": "Using strong passwords and 2FA, not sharing personal information publicly, checking links before clicking, downloading software only from trusted sources, keeping devices updated, respecting others online (no cyberbullying), verifying information before sharing, and managing digital footprint.",
+   "status": "draft"
+  },
+  {
+   "id": "CS12-C9-LB03",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 128,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How can a person start a small digital business? Explain basic business planning and budgeting.",
+   "ans": "Identify a market need and target customers; choose product/service; write a simple plan (mission, market, pricing, marketing, costs); estimate startup and running costs and expected income; set a budget; build an online store or social page; use digital payments; track sales and adjust.",
+   "status": "draft"
+  }
+ ]
+}

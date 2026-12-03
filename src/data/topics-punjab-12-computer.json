@@ -1,0 +1,360 @@
+{
+ "book": "Computer Science and Entrepreneurship 12 (PECTAA 2026, English medium)",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1258); unit 5 is wholly excluded; listed exercise questions are excluded too.",
+ "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Introduction to computer networks (LAN, WAN, Internet)",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "Network architecture, devices and topologies",
+    "page": 3,
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "label": "1.6",
+    "name": "Network models and layers (OSI, TCP/IP)",
+    "page": 8,
+    "removed": false
+   },
+   {
+    "sec": "1.7",
+    "label": "1.7",
+    "name": "Network protocols and services; IP addressing, subnetting, NAT",
+    "page": 10,
+    "removed": false
+   },
+   {
+    "sec": "1.9",
+    "label": "1.9",
+    "name": "Home network setup, Wi-Fi security, router configuration, diagnostic tools",
+    "page": 12,
+    "removed": true
+   },
+   {
+    "sec": "1.13",
+    "label": "1.13",
+    "name": "Network load balancing",
+    "page": 15,
+    "removed": true
+   },
+   {
+    "sec": "1.14",
+    "label": "1.14",
+    "name": "Network security",
+    "page": 15,
+    "removed": false
+   },
+   {
+    "sec": "1.14U",
+    "label": "1.14",
+    "name": "Usability and security trade-offs",
+    "page": 16,
+    "removed": true
+   },
+   {
+    "sec": "1.15",
+    "label": "1.15",
+    "name": "Data backup and recovery",
+    "page": 16,
+    "removed": false
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Computational thinking",
+    "page": 21,
+    "removed": false
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Logic as a knowledge representation framework",
+    "page": 22,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "Propositional logic and connectives",
+    "page": 23,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Truth tables",
+    "page": 24,
+    "removed": false
+   },
+   {
+    "sec": "2.6",
+    "label": "2.6",
+    "name": "Satisfiability, tautology and equivalence",
+    "page": 26,
+    "removed": false
+   },
+   {
+    "sec": "2.8",
+    "label": "2.8",
+    "name": "Predicate logic and quantifiers",
+    "page": 27,
+    "removed": false
+   },
+   {
+    "sec": "2.10",
+    "label": "2.10",
+    "name": "Applying predicate logic to real-world problems",
+    "page": 28,
+    "removed": true
+   },
+   {
+    "sec": "2.11",
+    "label": "2.11",
+    "name": "Logic-based reasoning and inference",
+    "page": 29,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "Object-oriented programming using Python",
+    "page": 33,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "label": "3.2",
+    "name": "Core concepts: classes, objects, encapsulation, inheritance",
+    "page": 33,
+    "removed": false
+   },
+   {
+    "sec": "3.2P",
+    "label": "3.2",
+    "name": "Polymorphism",
+    "page": 39,
+    "removed": true
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "GUI development with Tkinter",
+    "page": 45,
+    "removed": true
+   },
+   {
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Databases with Python: entities, keys, SQLite, CRUD",
+    "page": 53,
+    "removed": false
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Code testing and debugging (whole unit)",
+    "page": 60,
+    "removed": true
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "Introduction to data science",
+    "page": 72,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Understanding data",
+    "page": 73,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "Overview of machine learning",
+    "page": 74,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Types of machine learning",
+    "page": 75,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Applications of machine learning",
+    "page": 76,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "label": "6.6",
+    "name": "Building a machine learning model",
+    "page": 77,
+    "removed": false
+   },
+   {
+    "sec": "6.7",
+    "label": "6.7",
+    "name": "Model evaluation and performance metrics",
+    "page": 81,
+    "removed": false
+   },
+   {
+    "sec": "6.8",
+    "label": "6.8",
+    "name": "Validation and model improvement",
+    "page": 82,
+    "removed": true
+   },
+   {
+    "sec": "6.9",
+    "label": "6.9",
+    "name": "Predictive modeling and causality",
+    "page": 83,
+    "removed": true
+   },
+   {
+    "sec": "6.10",
+    "label": "6.10",
+    "name": "Machine learning tools and platforms",
+    "page": 84,
+    "removed": true
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "Introduction to hypothesis testing",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Concepts in hypothesis testing",
+    "page": 91,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Performing hypothesis tests",
+    "page": 93,
+    "removed": false
+   },
+   {
+    "sec": "7.5",
+    "label": "7.5",
+    "name": "Data visualization for hypothesis testing",
+    "page": 96,
+    "removed": true
+   },
+   {
+    "sec": "7.6",
+    "label": "7.6",
+    "name": "Ethical issues in data science",
+    "page": 97,
+    "removed": false
+   },
+   {
+    "sec": "7.7",
+    "label": "7.7",
+    "name": "Communicating results and conclusions",
+    "page": 98,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Understanding emerging technologies (AI, IoT, cloud, blockchain)",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
+    "name": "Cultural and ethical implications of AI systems",
+    "page": 108,
+    "removed": true
+   },
+   {
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Designing applications for Pakistan using emerging technologies",
+    "page": 111,
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "label": "8.4",
+    "name": "Policies, regulations and responsible innovation",
+    "page": 113,
+    "removed": false
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "label": "9.1",
+    "name": "Safe and responsible digital practices",
+    "page": 119,
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "label": "9.2",
+    "name": "Cybersecurity awareness and threat management",
+    "page": 121,
+    "removed": false
+   },
+   {
+    "sec": "9.3",
+    "label": "9.3",
+    "name": "Digital collaboration and equity in computing",
+    "page": 124,
+    "removed": true
+   },
+   {
+    "sec": "9.4",
+    "label": "9.4",
+    "name": "Entrepreneurship in the digital age",
+    "page": 128,
+    "removed": false
+   },
+   {
+    "sec": "9.5",
+    "label": "9.5",
+    "name": "Ethical, legal and environmental impacts of computing",
+    "page": 131,
+    "removed": true
+   }
+  ]
+ }
+}
