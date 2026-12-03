@@ -1,27 +1,27 @@
 {
  "book": "Chemistry 12 (PECTAA 2026, English medium)",
- "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1258); listed quick checks and exercise questions in live topics are excluded too. Section numbers and pages of live topics are provisional.",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1258); listed quick checks and exercise questions in live topics are excluded too.",
  "chapters": {
   "17": [
    {
     "sec": "17.1",
     "label": "17.1",
-    "name": "Physical properties and trends of Group 2 elements",
-    "page": 1,
+    "name": "Properties and trends of Group 2 elements",
+    "page": 2,
     "removed": false
    },
    {
     "sec": "17.2",
     "label": "17.2",
-    "name": "Reactions of Group 2 elements, their oxides and hydroxides",
+    "name": "Chemical reactions of Group 2 elements (oxygen, water, acids)",
     "page": 3,
     "removed": false
    },
    {
     "sec": "17.4",
     "label": "17.4",
-    "name": "Thermal decomposition of Group 2 nitrates and carbonates",
-    "page": 6,
+    "name": "Thermal decomposition of carbonates and nitrates",
+    "page": 5,
     "removed": false
    },
    {
@@ -41,7 +41,7 @@
    {
     "sec": "17.7",
     "label": "17.7",
-    "name": "Extraction of magnesium (Dow's process)",
+    "name": "Extraction of Group 2 elements: Dow process, quicklime",
     "page": 9,
     "removed": false
    },
@@ -57,29 +57,29 @@
    {
     "sec": "18.1",
     "label": "18.1",
-    "name": "Electronic configuration of transition elements",
+    "name": "First row transition elements and their electronic configuration",
+    "page": 16,
+    "removed": false
+   },
+   {
+    "sec": "18.2",
+    "label": "18.2",
+    "name": "Properties: oxidation states, catalysis, magnetism",
     "page": 16,
     "removed": false
    },
    {
     "sec": "18.3",
     "label": "18.3",
-    "name": "General properties: oxidation states, catalysis, magnetism",
+    "name": "Transition metal complexes, ligands, formula and geometry",
     "page": 19,
     "removed": false
    },
    {
     "sec": "18.6",
     "label": "18.6",
-    "name": "Complex compounds: ligands and coordination number",
-    "page": 22,
-    "removed": false
-   },
-   {
-    "sec": "18.8",
-    "label": "18.8",
-    "name": "Splitting of d orbitals and colour of complexes",
-    "page": 26,
+    "name": "Colour of complexes and d-orbital splitting",
+    "page": 23,
     "removed": false
    },
    {
@@ -101,57 +101,50 @@
    {
     "sec": "19.1",
     "label": "19.1",
-    "name": "Introduction and nature of organic compounds",
+    "name": "Catenation and classification of organic compounds",
     "page": 36,
     "removed": false
    },
    {
     "sec": "19.3",
     "label": "19.3",
-    "name": "Classification and functional groups",
-    "page": 38,
+    "name": "Functional groups",
+    "page": 37,
     "removed": false
    },
    {
     "sec": "19.4",
     "label": "19.4",
-    "name": "IUPAC nomenclature",
-    "page": 40,
-    "removed": false
-   },
-   {
-    "sec": "19.5",
-    "label": "19.5",
-    "name": "Hybridization and bonding in carbon compounds",
-    "page": 42,
+    "name": "Nomenclature of aliphatic organic compounds",
+    "page": 38,
     "removed": false
    },
    {
     "sec": "19.7",
     "label": "19.7",
-    "name": "Bond fission, electrophiles and nucleophiles",
-    "page": 45,
+    "name": "Understanding organic reactions: bond fission, electrophiles and nucleophiles",
+    "page": 44,
     "removed": false
    },
    {
     "sec": "19.8",
     "label": "19.8",
     "name": "Mechanisms of chemical reactions",
-    "page": 46,
+    "page": 47,
     "removed": true
    },
    {
     "sec": "19.9",
     "label": "19.9",
     "name": "Isomerism",
-    "page": 47,
+    "page": 48,
     "removed": true
    },
    {
     "sec": "19.10",
     "label": "19.10",
     "name": "Stereochemistry in drug development",
-    "page": 52,
+    "page": 53,
     "removed": true
    }
   ],
@@ -160,57 +153,57 @@
     "sec": "20.1",
     "label": "20.1",
     "name": "Structure and stability of benzene",
-    "page": 56,
+    "page": 57,
     "removed": false
    },
    {
     "sec": "20.3",
     "label": "20.3",
-    "name": "Reactivity of benzene compared with alkanes and alkenes",
-    "page": 60,
+    "name": "Comparison of reactivity of benzene with alkanes and alkenes",
+    "page": 61,
     "removed": true
    },
    {
-    "sec": "20.5",
-    "label": "20.5",
-    "name": "Electrophilic substitution reactions of benzene",
+    "sec": "20.3.1",
+    "label": "20.3.1",
+    "name": "Electrophilic aromatic substitution",
     "page": 62,
     "removed": false
    },
    {
-    "sec": "20.6",
-    "label": "20.6",
-    "name": "Other reactions of benzene",
+    "sec": "20.4",
+    "label": "20.4",
+    "name": "Orientation in electrophilic substitution",
     "page": 65,
-    "removed": true
+    "removed": false
    },
    {
-    "sec": "20.7",
-    "label": "20.7",
-    "name": "Directing effects of substituents",
-    "page": 67,
-    "removed": false
+    "sec": "20.4.1",
+    "label": "20.4.1",
+    "name": "Other reactions of benzene (combustion, side-chain oxidation, addition)",
+    "page": 66,
+    "removed": true
    }
   ],
   "21": [
    {
     "sec": "21.1",
     "label": "21.1",
-    "name": "Classification and nomenclature of halogenoalkanes",
-    "page": 72,
+    "name": "Halogenoalkanes and their preparation",
+    "page": 74,
     "removed": false
    },
    {
-    "sec": "21.2",
-    "label": "21.2",
+    "sec": "21.1P",
+    "label": "21.1",
     "name": "Preparation of halogenoalkanes",
-    "page": 73,
+    "page": 74,
     "removed": false
    },
    {
     "sec": "21.3",
     "label": "21.3",
-    "name": "Nucleophilic substitution (SN1, SN2)",
+    "name": "Reactions: nucleophilic substitution (SN1, SN2)",
     "page": 75,
     "removed": false
    },
@@ -218,21 +211,21 @@
     "sec": "21.3E",
     "label": "21.3",
     "name": "Elimination reactions",
-    "page": 77,
+    "page": 76,
     "removed": false
    },
    {
     "sec": "21.4",
     "label": "21.4",
     "name": "Examples of reactions of halogenoalkanes",
-    "page": 78,
+    "page": 79,
     "removed": true
    },
    {
     "sec": "21.5",
     "label": "21.5",
     "name": "Halogenoarenes",
-    "page": 80,
+    "page": 81,
     "removed": true
    }
   ],
@@ -240,22 +233,22 @@
    {
     "sec": "22.1",
     "label": "22.1",
-    "name": "Alcohols: classification and nomenclature",
-    "page": 84,
+    "name": "Alcohols",
+    "page": 86,
     "removed": false
    },
    {
     "sec": "22.2",
     "label": "22.2",
     "name": "Acidity of alcohols and phenols",
-    "page": 86,
+    "page": 87,
     "removed": true
    },
    {
     "sec": "22.3",
     "label": "22.3",
-    "name": "Preparation of alcohols",
-    "page": 87,
+    "name": "Synthesis of alcohols",
+    "page": 88,
     "removed": false
    },
    {
@@ -266,82 +259,75 @@
     "removed": false
    },
    {
-    "sec": "22.6",
-    "label": "22.6",
-    "name": "Phenol: preparation and reactions of the –OH group",
-    "page": 91,
+    "sec": "22.6.1",
+    "label": "22.6.1",
+    "name": "Phenol: reactions of the –OH group",
+    "page": 92,
     "removed": false
    },
    {
     "sec": "22.6.2",
     "label": "22.6.2",
     "name": "Reactions of the aromatic ring in phenols",
-    "page": 92,
+    "page": 93,
     "removed": true
    }
   ],
   "23": [
    {
-    "sec": "23.2",
-    "label": "23.2",
+    "sec": "23.1",
+    "label": "23.1",
     "name": "Preparation of aldehydes and ketones",
-    "page": 100,
+    "page": 99,
     "removed": false
    },
    {
-    "sec": "23.3",
-    "label": "23.3",
-    "name": "Oxidation of aldehydes and ketones",
-    "page": 102,
+    "sec": "23.3.1",
+    "label": "23.3.1",
+    "name": "Nucleophilic addition reactions (HCN, reduction, 2,4-DNPH)",
+    "page": 101,
+    "removed": false
+   },
+   {
+    "sec": "23.3.2",
+    "label": "23.3.2",
+    "name": "Tests of aldehydes and ketones (oxidation: Tollens, Fehling; iodoform)",
+    "page": 103,
     "removed": true
    },
    {
     "sec": "23.4",
     "label": "23.4",
-    "name": "Nucleophilic addition and reduction of carbonyl compounds",
-    "page": 103,
+    "name": "Carboxylic acids and their preparation",
+    "page": 105,
     "removed": false
    },
    {
     "sec": "23.5",
     "label": "23.5",
-    "name": "Tests for carbonyl compounds",
-    "page": 105,
+    "name": "Reactions of carboxylic acids and esters",
+    "page": 107,
     "removed": false
    },
    {
     "sec": "23.6",
     "label": "23.6",
-    "name": "Preparation of carboxylic acids",
-    "page": 106,
-    "removed": false
-   },
-   {
-    "sec": "23.7",
-    "label": "23.7",
-    "name": "Reactions of carboxylic acids",
+    "name": "Relative acidities of carboxylic acids",
     "page": 108,
-    "removed": false
-   },
-   {
-    "sec": "23.7A",
-    "label": "23.7",
-    "name": "Acidity of substituted carboxylic acids",
-    "page": 109,
     "removed": false
    },
    {
     "sec": "23.8",
     "label": "23.8",
     "name": "Acyl chlorides",
-    "page": 110,
+    "page": 111,
     "removed": true
    },
    {
     "sec": "23.9",
     "label": "23.9",
     "name": "Hydrolysis of acyl, alkyl and aryl chlorides",
-    "page": 110,
+    "page": 111,
     "removed": true
    }
   ],
@@ -349,57 +335,57 @@
    {
     "sec": "24.1",
     "label": "24.1",
-    "name": "Amines: classification and nomenclature",
+    "name": "Amines",
     "page": 116,
     "removed": false
    },
    {
     "sec": "24.2",
     "label": "24.2",
-    "name": "Basicity of amines",
+    "name": "Preparation of amines",
     "page": 117,
     "removed": false
    },
    {
-    "sec": "24.3",
-    "label": "24.3",
-    "name": "Preparation of amines",
-    "page": 118,
+    "sec": "24.3.1",
+    "label": "24.3.1",
+    "name": "Basicity of amines",
+    "page": 119,
     "removed": false
    },
    {
     "sec": "24.3.2",
     "label": "24.3.2",
     "name": "Distinction between primary and secondary amines",
-    "page": 119,
+    "page": 120,
     "removed": true
    },
    {
     "sec": "24.3.3",
     "label": "24.3.3",
     "name": "Reactions of phenylamine",
-    "page": 119,
+    "page": 121,
     "removed": true
    },
    {
     "sec": "24.4",
     "label": "24.4",
     "name": "Alkanenitriles",
-    "page": 122,
+    "page": 124,
     "removed": true
    },
    {
     "sec": "24.5",
     "label": "24.5",
     "name": "Amides",
-    "page": 122,
+    "page": 124,
     "removed": true
    },
    {
     "sec": "24.6",
     "label": "24.6",
     "name": "Amino acids and peptides",
-    "page": 124,
+    "page": 126,
     "removed": false
    }
   ],
@@ -407,29 +393,29 @@
    {
     "sec": "25.1",
     "label": "25.1",
-    "name": "Functional group interconversion and synthetic routes",
-    "page": 130,
+    "name": "Synthesis and retrosynthesis",
+    "page": 131,
     "removed": false
    },
    {
     "sec": "25.2",
     "label": "25.2",
     "name": "Retrosynthesis and synthesis of some compounds",
-    "page": 132,
+    "page": 134,
     "removed": true
    },
    {
     "sec": "25.3",
     "label": "25.3",
     "name": "Synthesis of pharmaceutical products",
-    "page": 134,
+    "page": 136,
     "removed": true
    },
    {
     "sec": "25.4",
     "label": "25.4",
     "name": "AI in drug design",
-    "page": 137,
+    "page": 139,
     "removed": true
    }
   ],
@@ -437,43 +423,43 @@
    {
     "sec": "26.1",
     "label": "26.1",
-    "name": "Addition and condensation polymerization",
-    "page": 142,
+    "name": "Addition and condensation polymerisation",
+    "page": 143,
     "removed": false
    },
    {
     "sec": "26.2",
     "label": "26.2",
     "name": "Nylon",
-    "page": 145,
+    "page": 147,
     "removed": true
    },
    {
     "sec": "26.3",
     "label": "26.3",
     "name": "Identifying polymer type, repeat unit and monomers",
-    "page": 147,
+    "page": 149,
     "removed": true
    },
    {
     "sec": "26.4",
     "label": "26.4",
-    "name": "Properties and uses of common polymers",
-    "page": 148,
+    "name": "Using monomers to predict the type of polymer",
+    "page": 151,
     "removed": false
    },
    {
     "sec": "26.5",
     "label": "26.5",
     "name": "Challenge of non-degradable polymers",
-    "page": 150,
+    "page": 152,
     "removed": true
    },
    {
     "sec": "26.6",
     "label": "26.6",
     "name": "Polymers in artificial organs",
-    "page": 151,
+    "page": 153,
     "removed": true
    }
   ],
@@ -482,63 +468,63 @@
     "sec": "27.1",
     "label": "27.1",
     "name": "Carbohydrates",
-    "page": 156,
+    "page": 158,
     "removed": false
    },
    {
     "sec": "27.1.1",
     "label": "27.1.1",
     "name": "Nutritional importance of carbohydrates",
-    "page": 158,
+    "page": 160,
     "removed": true
    },
    {
     "sec": "27.2",
     "label": "27.2",
-    "name": "Proteins and their structure",
-    "page": 160,
+    "name": "Proteins: structure-based classification",
+    "page": 161,
     "removed": false
    },
    {
     "sec": "27.2.2",
     "label": "27.2.2",
     "name": "Biological functions of proteins",
-    "page": 161,
+    "page": 163,
     "removed": true
    },
    {
     "sec": "27.3",
     "label": "27.3",
     "name": "Enzymes as biocatalysts",
-    "page": 162,
+    "page": 164,
     "removed": true
    },
    {
     "sec": "27.4",
     "label": "27.4",
-    "name": "Lipids: fats and oils",
-    "page": 164,
+    "name": "Lipids (simple, compound, derived)",
+    "page": 166,
     "removed": false
    },
    {
     "sec": "27.4.4",
     "label": "27.4.4",
     "name": "Nutritional and biological importance of lipids",
-    "page": 166,
+    "page": 168,
     "removed": true
    },
    {
     "sec": "27.5",
     "label": "27.5",
     "name": "Nucleic acids",
-    "page": 167,
+    "page": 169,
     "removed": true
    },
    {
     "sec": "27.6",
     "label": "27.6",
     "name": "Minerals",
-    "page": 169,
+    "page": 171,
     "removed": true
    }
   ],
@@ -546,36 +532,29 @@
    {
     "sec": "28.1",
     "label": "28.1",
-    "name": "Principles of chromatography and Rf value",
-    "page": 172,
+    "name": "Introduction: phases and Rf value",
+    "page": 175,
     "removed": false
    },
    {
     "sec": "28.2",
     "label": "28.2",
     "name": "Paper chromatography",
-    "page": 173,
+    "page": 176,
     "removed": false
    },
    {
     "sec": "28.3",
     "label": "28.3",
-    "name": "Thin layer chromatography",
-    "page": 174,
-    "removed": false
-   },
-   {
-    "sec": "28.3C",
-    "label": "28.3",
-    "name": "Column chromatography",
-    "page": 175,
+    "name": "Thin-layer chromatography",
+    "page": 176,
     "removed": false
    },
    {
     "sec": "28.4",
     "label": "28.4",
     "name": "Gas chromatography",
-    "page": 176,
+    "page": 178,
     "removed": true
    }
   ],
@@ -584,42 +563,42 @@
     "sec": "29.1",
     "label": "29.1",
     "name": "Index of hydrogen deficiency",
-    "page": 182,
+    "page": 184,
     "removed": true
    },
    {
     "sec": "29.2",
     "label": "29.2",
     "name": "Atomic spectrum",
-    "page": 184,
+    "page": 186,
     "removed": true
    },
    {
     "sec": "29.3",
     "label": "29.3",
-    "name": "Electromagnetic spectrum and spectroscopy",
-    "page": 185,
+    "name": "Spectroscopy",
+    "page": 187,
     "removed": false
    },
    {
     "sec": "29.4",
     "label": "29.4",
-    "name": "UV-visible spectroscopy",
-    "page": 186,
+    "name": "UV/visible spectroscopy",
+    "page": 187,
     "removed": false
    },
    {
     "sec": "29.5",
     "label": "29.5",
     "name": "Infrared spectroscopy",
-    "page": 188,
+    "page": 189,
     "removed": false
    },
    {
     "sec": "29.6",
     "label": "29.6",
     "name": "Mass spectrometry",
-    "page": 190,
+    "page": 192,
     "removed": true
    }
   ],
@@ -627,29 +606,29 @@
    {
     "sec": "30.1",
     "label": "30.1",
-    "name": "Principle of NMR spectroscopy",
-    "page": 198,
+    "name": "Principle of proton NMR",
+    "page": 199,
+    "removed": false
+   },
+   {
+    "sec": "30.2",
+    "label": "30.2",
+    "name": "Solvents and TMS standard for NMR",
+    "page": 200,
     "removed": false
    },
    {
     "sec": "30.3",
     "label": "30.3",
-    "name": "TMS and solvents in ¹H NMR",
-    "page": 201,
+    "name": "Chemical environment and chemical shift",
+    "page": 200,
     "removed": false
    },
    {
     "sec": "30.4",
     "label": "30.4",
-    "name": "Chemical shift and integration",
-    "page": 202,
-    "removed": false
-   },
-   {
-    "sec": "30.5",
-    "label": "30.5",
-    "name": "Spin–spin splitting and interpretation",
-    "page": 204,
+    "name": "Interpretation of ¹H NMR spectra and splitting",
+    "page": 203,
     "removed": false
    },
    {
@@ -664,57 +643,64 @@
    {
     "sec": "31.1",
     "label": "31.1",
-    "name": "Materials: alloys and composites",
-    "page": 214,
+    "name": "Materials: metals, alloys and composites",
+    "page": 215,
+    "removed": false
+   },
+   {
+    "sec": "31.1.2",
+    "label": "31.1.2",
+    "name": "Ceramics",
+    "page": 217,
+    "removed": false
+   },
+   {
+    "sec": "31.1.5",
+    "label": "31.1.5",
+    "name": "Semiconductors",
+    "page": 218,
     "removed": false
    },
    {
     "sec": "31.2",
     "label": "31.2",
     "name": "Toxicity and recycling in materials science",
-    "page": 216,
+    "page": 218,
     "removed": true
    },
    {
     "sec": "31.3",
     "label": "31.3",
-    "name": "Ceramics",
-    "page": 218,
+    "name": "X-ray crystallography and structure analysis",
+    "page": 220,
     "removed": false
    },
    {
     "sec": "31.4",
     "label": "31.4",
-    "name": "Semiconductors",
-    "page": 219,
-    "removed": false
-   },
-   {
-    "sec": "31.5",
-    "label": "31.5",
-    "name": "X-ray crystallography",
-    "page": 220,
-    "removed": false
-   },
-   {
-    "sec": "31.6",
-    "label": "31.6",
-    "name": "Nanomaterials",
-    "page": 222,
+    "name": "Fossil fuels, refining and petrochemicals",
+    "page": 221,
     "removed": false
    },
    {
     "sec": "31.7",
     "label": "31.7",
     "name": "Energy density and specific energy",
-    "page": 223,
+    "page": 225,
     "removed": true
    },
    {
     "sec": "31.8",
     "label": "31.8",
+    "name": "Nuclear energy: fission and fusion",
+    "page": 225,
+    "removed": false
+   },
+   {
+    "sec": "31.8S",
+    "label": "31.8S",
     "name": "Solar energy and photovoltaic cells",
-    "page": 224,
+    "page": 226,
     "removed": true
    }
   ],
@@ -723,121 +709,142 @@
     "sec": "32.1",
     "label": "32.1",
     "name": "Therapeutic index and therapeutic window",
-    "page": 228,
+    "page": 230,
     "removed": true
    },
    {
     "sec": "32.2",
     "label": "32.2",
-    "name": "Antibiotics: penicillin",
-    "page": 229,
+    "name": "Importance of pH in stomach",
+    "page": 231,
+    "removed": false
+   },
+   {
+    "sec": "32.3",
+    "label": "32.3",
+    "name": "Mechanism of drug action: penicillin",
+    "page": 231,
     "removed": false
    },
    {
     "sec": "32.3.2",
     "label": "32.3.2",
     "name": "Opiates and opioid receptors",
-    "page": 230,
+    "page": 232,
     "removed": true
    },
    {
     "sec": "32.4",
     "label": "32.4",
     "name": "Challenges in treating viral infections",
-    "page": 231,
+    "page": 233,
     "removed": true
    },
    {
     "sec": "32.5",
     "label": "32.5",
     "name": "Fertilizers",
-    "page": 231,
+    "page": 234,
     "removed": false
    },
    {
     "sec": "32.6",
     "label": "32.6",
     "name": "Pesticides",
-    "page": 232,
+    "page": 234,
+    "removed": false
+   },
+   {
+    "sec": "32.7",
+    "label": "32.7",
+    "name": "Acid rain",
+    "page": 235,
     "removed": false
    },
    {
     "sec": "32.8",
     "label": "32.8",
     "name": "Effect of climate change on crops",
-    "page": 234,
+    "page": 236,
     "removed": true
    },
    {
     "sec": "32.9",
     "label": "32.9",
     "name": "Genetic engineering",
-    "page": 235,
+    "page": 237,
     "removed": true
+   },
+   {
+    "sec": "32.10",
+    "label": "32.10",
+    "name": "Raw materials and chemical industries of Pakistan",
+    "page": 238,
+    "removed": false
    },
    {
     "sec": "32.13",
     "label": "32.13",
     "name": "Applications of industrial chemistry",
-    "page": 238,
+    "page": 240,
     "removed": true
    },
    {
     "sec": "32.14",
     "label": "32.14",
     "name": "Safety measures and precautions",
-    "page": 238,
+    "page": 240,
     "removed": true
    }
   ],
   "33": [
    {
-    "sec": "33.2",
-    "label": "33.2",
-    "name": "Water quality parameters",
+    "sec": "33.1",
+    "label": "33.1",
+    "name": "Properties and quality of water",
     "page": 244,
     "removed": false
    },
    {
     "sec": "33.3",
     "label": "33.3",
-    "name": "Chemical pollutants of water",
-    "page": 246,
+    "name": "Sources and common water pollutants",
+    "page": 247,
     "removed": false
    },
    {
     "sec": "33.4",
     "label": "33.4",
     "name": "Water pollution due to human activities",
-    "page": 249,
+    "page": 251,
     "removed": true
    },
    {
     "sec": "33.5",
     "label": "33.5",
     "name": "Effects of water pollution on the environment",
-    "page": 250,
+    "page": 252,
     "removed": true
    },
    {
     "sec": "33.6",
     "label": "33.6",
-    "name": "Water treatment technologies",
-    "page": 251,
+    "name": "Wastewater treatment",
+    "page": 253,
     "removed": false
    },
    {
     "sec": "33.7",
     "label": "33.7",
     "name": "Protection and conservation of water resources",
-    "page": 253,
+    "page": 255,
     "removed": true
    },
    {
     "sec": "33.8",
     "label": "33.8",
     "name": "Rules and regulations on water pollution and conservation",
-    "page": 254,
+    "page": 256,
     "removed": true
    }
   ]
