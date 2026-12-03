@@ -1,0 +1,605 @@
+{
+ "book": "Physics 12 (PECTAA 2026, English medium)",
+ "note": "Topics marked removed are excluded by the ALP 2026-27 notification (1258); some exercise questions in live topics are excluded too.",
+ "chapters": {
+  "13": [
+   {
+    "sec": "13.1",
+    "label": "13.1",
+    "name": "Brownian motion",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "13.2",
+    "label": "13.2",
+    "name": "Kinetic theory of gases",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "13.3",
+    "label": "13.3",
+    "name": "Pressure in a gas (PV = ⅓Nm<v²>)",
+    "page": 3,
+    "removed": false
+   },
+   {
+    "sec": "13.4",
+    "label": "13.4",
+    "name": "Average translational kinetic energy of a gas",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "13.5",
+    "label": "13.5",
+    "name": "Kinetic theory and statistical physics",
+    "page": 8,
+    "removed": false
+   },
+   {
+    "sec": "13.6",
+    "label": "13.6",
+    "name": "Stellar evolution",
+    "page": 9,
+    "removed": true
+   }
+  ],
+  "14": [
+   {
+    "sec": "14.2",
+    "label": "14.2",
+    "name": "Simple harmonic motion",
+    "page": 18,
+    "removed": false
+   },
+   {
+    "sec": "14.3",
+    "label": "14.3",
+    "name": "Practical SHM systems (mass-spring, simple pendulum)",
+    "page": 18,
+    "removed": false
+   },
+   {
+    "sec": "14.4",
+    "label": "14.4",
+    "name": "SHM and uniform circular motion",
+    "page": 22,
+    "removed": true
+   },
+   {
+    "sec": "14.5",
+    "label": "14.5",
+    "name": "Phase",
+    "page": 25,
+    "removed": false
+   },
+   {
+    "sec": "14.6",
+    "label": "14.6",
+    "name": "Graphical representation of SHM",
+    "page": 28,
+    "removed": true
+   },
+   {
+    "sec": "14.7",
+    "label": "14.7",
+    "name": "Conservation of energy in SHM",
+    "page": 28,
+    "removed": false
+   },
+   {
+    "sec": "14.8",
+    "label": "14.8",
+    "name": "Free and forced oscillations",
+    "page": 32,
+    "removed": false
+   },
+   {
+    "sec": "14.9",
+    "label": "14.9",
+    "name": "Damped oscillations",
+    "page": 32,
+    "removed": false
+   },
+   {
+    "sec": "14.10",
+    "label": "14.10",
+    "name": "Resonance",
+    "page": 33,
+    "removed": false
+   },
+   {
+    "sec": "14.11",
+    "label": "14.11",
+    "name": "Sharpness of resonance",
+    "page": 35,
+    "removed": true
+   }
+  ],
+  "15": [
+   {
+    "sec": "15.1",
+    "label": "15.1",
+    "name": "Wavefronts",
+    "page": 42,
+    "removed": false
+   },
+   {
+    "sec": "15.2",
+    "label": "15.2",
+    "name": "Huygens' principle",
+    "page": 43,
+    "removed": false
+   },
+   {
+    "sec": "15.3",
+    "label": "15.3",
+    "name": "Interference and coherence",
+    "page": 44,
+    "removed": false
+   },
+   {
+    "sec": "15.4",
+    "label": "15.4",
+    "name": "Interference of microwaves",
+    "page": 46,
+    "removed": true
+   },
+   {
+    "sec": "15.5",
+    "label": "15.5",
+    "name": "Young's double slit experiment",
+    "page": 47,
+    "removed": false
+   },
+   {
+    "sec": "15.6",
+    "label": "15.6",
+    "name": "Interference in thin films",
+    "page": 50,
+    "removed": false
+   },
+   {
+    "sec": "15.7",
+    "label": "15.7",
+    "name": "Newton's rings",
+    "page": 51,
+    "removed": true
+   },
+   {
+    "sec": "15.8",
+    "label": "15.8",
+    "name": "Diffraction grating",
+    "page": 52,
+    "removed": true
+   },
+   {
+    "sec": "15.9",
+    "label": "15.9",
+    "name": "Diffraction of X-rays by crystals (Bragg's law)",
+    "page": 53,
+    "removed": false
+   }
+  ],
+  "16": [
+   {
+    "sec": "16.1",
+    "label": "16.1",
+    "name": "Electric potential difference",
+    "page": 59,
+    "removed": false
+   },
+   {
+    "sec": "16.2",
+    "label": "16.2",
+    "name": "Electric potential",
+    "page": 59,
+    "removed": false
+   },
+   {
+    "sec": "16.3",
+    "label": "16.3",
+    "name": "Electric potential energy",
+    "page": 62,
+    "removed": false
+   },
+   {
+    "sec": "16.4",
+    "label": "16.4",
+    "name": "Capacitors (parallel plate)",
+    "page": 64,
+    "removed": false
+   },
+   {
+    "sec": "16.5",
+    "label": "16.5",
+    "name": "Dielectrics",
+    "page": 66,
+    "removed": false
+   },
+   {
+    "sec": "16.6",
+    "label": "16.6",
+    "name": "Combined capacitance of capacitors",
+    "page": 68,
+    "removed": true
+   },
+   {
+    "sec": "16.7",
+    "label": "16.7",
+    "name": "Energy stored in a capacitor",
+    "page": 71,
+    "removed": false
+   },
+   {
+    "sec": "16.8",
+    "label": "16.8",
+    "name": "Charging and discharging a capacitor",
+    "page": 73,
+    "removed": false
+   },
+   {
+    "sec": "16.9",
+    "label": "16.9",
+    "name": "Exponential decay of a discharging capacitor",
+    "page": 75,
+    "removed": true
+   },
+   {
+    "sec": "16.10",
+    "label": "16.10",
+    "name": "Uses of capacitors",
+    "page": 77,
+    "removed": false
+   }
+  ],
+  "17": [
+   {
+    "sec": "17.1",
+    "label": "17.1",
+    "name": "Alternating current and its characteristics (rms, average, power)",
+    "page": 82,
+    "removed": false
+   },
+   {
+    "sec": "17.4",
+    "label": "17.4",
+    "name": "AC circuits",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "17.5",
+    "label": "17.5",
+    "name": "AC through a resistor",
+    "page": 89,
+    "removed": false
+   },
+   {
+    "sec": "17.6",
+    "label": "17.6",
+    "name": "AC through an inductor",
+    "page": 91,
+    "removed": false
+   },
+   {
+    "sec": "17.7",
+    "label": "17.7",
+    "name": "Choke",
+    "page": 93,
+    "removed": false
+   },
+   {
+    "sec": "17.8",
+    "label": "17.8",
+    "name": "AC through a capacitor",
+    "page": 93,
+    "removed": false
+   },
+   {
+    "sec": "17.10",
+    "label": "17.10",
+    "name": "AC through RC-series circuit",
+    "page": 96,
+    "removed": true
+   },
+   {
+    "sec": "17.11",
+    "label": "17.11",
+    "name": "AC through RL-series circuit",
+    "page": 97,
+    "removed": true
+   },
+   {
+    "sec": "17.12",
+    "label": "17.12",
+    "name": "RLC-series circuit and resonance",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "17.13",
+    "label": "17.13",
+    "name": "RLC-parallel circuit",
+    "page": 102,
+    "removed": false
+   },
+   {
+    "sec": "17.14",
+    "label": "17.14",
+    "name": "Rectification",
+    "page": 103,
+    "removed": true
+   },
+   {
+    "sec": "17.16",
+    "label": "17.16",
+    "name": "Self induction and energy stored in an inductor",
+    "page": 107,
+    "removed": false
+   },
+   {
+    "sec": "17.17",
+    "label": "17.17",
+    "name": "Mutual induction",
+    "page": 110,
+    "removed": false
+   }
+  ],
+  "18": [
+   {
+    "sec": "18.1",
+    "label": "18.1",
+    "name": "Quantum theory of radiation",
+    "page": 116,
+    "removed": false
+   },
+   {
+    "sec": "18.2",
+    "label": "18.2",
+    "name": "Photoelectric effect",
+    "page": 116,
+    "removed": false
+   },
+   {
+    "sec": "18.3",
+    "label": "18.3",
+    "name": "Compton effect",
+    "page": 120,
+    "removed": false
+   },
+   {
+    "sec": "18.4",
+    "label": "18.4",
+    "name": "Wave nature of particles (de Broglie)",
+    "page": 122,
+    "removed": false
+   },
+   {
+    "sec": "18.5",
+    "label": "18.5",
+    "name": "Wave-particle duality",
+    "page": 124,
+    "removed": true
+   },
+   {
+    "sec": "18.6",
+    "label": "18.6",
+    "name": "Electron microscope",
+    "page": 125,
+    "removed": true
+   },
+   {
+    "sec": "18.7",
+    "label": "18.7",
+    "name": "Atomic spectra",
+    "page": 125,
+    "removed": true
+   },
+   {
+    "sec": "18.8",
+    "label": "18.8",
+    "name": "Uncertainty principle",
+    "page": 128,
+    "removed": false
+   }
+  ],
+  "19": [
+   {
+    "sec": "19.1",
+    "label": "19.1",
+    "name": "Mass defect and binding energy",
+    "page": 135,
+    "removed": false
+   },
+   {
+    "sec": "19.2",
+    "label": "19.2",
+    "name": "Nuclear fission",
+    "page": 137,
+    "removed": false
+   },
+   {
+    "sec": "19.3",
+    "label": "19.3",
+    "name": "Nuclear reactor",
+    "page": 140,
+    "removed": true
+   },
+   {
+    "sec": "19.4",
+    "label": "19.4",
+    "name": "Nuclear fusion",
+    "page": 142,
+    "removed": false
+   },
+   {
+    "sec": "19.5",
+    "label": "19.5",
+    "name": "Activity and half-life",
+    "page": 144,
+    "removed": false
+   },
+   {
+    "sec": "19.6",
+    "label": "19.6",
+    "name": "Radioactive tracers",
+    "page": 147,
+    "removed": true
+   },
+   {
+    "sec": "19.7",
+    "label": "19.7",
+    "name": "Annihilation reactions",
+    "page": 148,
+    "removed": true
+   }
+  ],
+  "20": [
+   {
+    "sec": "20.1",
+    "label": "20.1",
+    "name": "Ultrasound and piezoelectric effect",
+    "page": 154,
+    "removed": false
+   },
+   {
+    "sec": "20.2",
+    "label": "20.2",
+    "name": "Diagnostic use of ultrasound",
+    "page": 155,
+    "removed": false
+   },
+   {
+    "sec": "20.3",
+    "label": "20.3",
+    "name": "X-rays: production, spectra and imaging",
+    "page": 157,
+    "removed": false
+   },
+   {
+    "sec": "20.4",
+    "label": "20.4",
+    "name": "Computed tomography (CT) scanning",
+    "page": 159,
+    "removed": true
+   },
+   {
+    "sec": "20.5",
+    "label": "20.5",
+    "name": "Positron emission tomography (PET) scanning",
+    "page": 161,
+    "removed": true
+   }
+  ],
+  "21": [
+   {
+    "sec": "21.1",
+    "label": "21.1",
+    "name": "Luminosity of stars",
+    "page": 167,
+    "removed": false
+   },
+   {
+    "sec": "21.2",
+    "label": "21.2",
+    "name": "Radiant flux intensity",
+    "page": 168,
+    "removed": false
+   },
+   {
+    "sec": "21.3",
+    "label": "21.3",
+    "name": "Standard candles",
+    "page": 169,
+    "removed": false
+   },
+   {
+    "sec": "21.4",
+    "label": "21.4",
+    "name": "Blackbody radiation (Wien, Stefan-Boltzmann)",
+    "page": 169,
+    "removed": false
+   },
+   {
+    "sec": "21.5",
+    "label": "21.5",
+    "name": "Radius of a star",
+    "page": 171,
+    "removed": false
+   },
+   {
+    "sec": "21.6",
+    "label": "21.6",
+    "name": "Emission and absorption spectra of stars",
+    "page": 171,
+    "removed": true
+   },
+   {
+    "sec": "21.7",
+    "label": "21.7",
+    "name": "Cosmic redshift",
+    "page": 172,
+    "removed": true
+   },
+   {
+    "sec": "21.8",
+    "label": "21.8",
+    "name": "Hubble's law",
+    "page": 173,
+    "removed": false
+   },
+   {
+    "sec": "21.9",
+    "label": "21.9",
+    "name": "Earth's climate system",
+    "page": 175,
+    "removed": false
+   },
+   {
+    "sec": "21.10",
+    "label": "21.10",
+    "name": "Ocean currents and wind patterns",
+    "page": 176,
+    "removed": true
+   },
+   {
+    "sec": "21.11",
+    "label": "21.11",
+    "name": "Global climate and energy budget",
+    "page": 176,
+    "removed": false
+   },
+   {
+    "sec": "21.12",
+    "label": "21.12",
+    "name": "Atmospheric circulation and cells",
+    "page": 178,
+    "removed": false
+   },
+   {
+    "sec": "21.13",
+    "label": "21.13",
+    "name": "Role of salt and density in ocean circulation",
+    "page": 179,
+    "removed": false
+   },
+   {
+    "sec": "21.14",
+    "label": "21.14",
+    "name": "Thermohaline circulation",
+    "page": 179,
+    "removed": false
+   },
+   {
+    "sec": "21.15",
+    "label": "21.15",
+    "name": "Satellite remote sensing",
+    "page": 181,
+    "removed": true
+   }
+  ]
+ }
+}

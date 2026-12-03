@@ -7794,6 +7794,265 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "physics",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "PECTAA ALP Notification 1258 (14 Nov 2026), Grade 12, annual exam 2027",
+   "chapters": [
+    {
+     "no": 13,
+     "name": "Thermal Physics",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Simple Harmonic Motion",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Physical Optics",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Alternating Current",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Quantum Physics",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Nuclear and Particle Physics",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Medical Physics",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Space and Environment",
+     "excluded": false
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "topic_exclusions": "ALP 1258: see topics-punjab-12-physics.json (removed topics)",
+   "notes": "Pairing scheme and model paper 2027: Q1 17 MCQs (2 each from ch 13-20, 1 from ch 21); Q2 8 of 12 (ch 13-15, 4 each), Q3 8 of 12 (ch 16-18, 4 each), Q4 6 of 9 (ch 19-21, 3 each); Q5-Q9 attempt any 3, (a) 5 marks long + (b) 3 marks numerical: Q5 13|14, Q6 15|16, Q7 17, Q8 18|19, Q9 20|21.",
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2,
+      "20": 2,
+      "21": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "13": 4,
+      "14": 4,
+      "15": 4
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "16": 4,
+      "17": 4,
+      "18": 4
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "19": 3,
+      "20": 3,
+      "21": 3
+     }
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13,
+        14
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        13,
+        14
+       ],
+       "marks": 3
+      }
+     ],
+     "marks_each": 8,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15,
+        16
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        15,
+        16
+       ],
+       "marks": 3
+      }
+     ],
+     "marks_each": 8,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        17
+       ],
+       "marks": 3
+      }
+     ],
+     "marks_each": 8,
+     "rule": "parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18,
+        19
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        18,
+        19
+       ],
+       "marks": 3
+      }
+     ],
+     "marks_each": 8,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        20,
+        21
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        20,
+        21
+       ],
+       "marks": 3
+      }
+     ],
+     "marks_each": 8,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ]
   }
  ]
 }

@@ -9,6 +9,7 @@ import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
 import computer9 from "@/data/banks/punjab-9-computer.json";
 import physics10 from "@/data/banks/punjab-10-physics.json";
 import physics11 from "@/data/banks/punjab-11-physics.json";
+import physics12 from "@/data/banks/punjab-12-physics.json";
 import mathematics11 from "@/data/banks/punjab-11-mathematics.json";
 import biology11 from "@/data/banks/punjab-11-biology.json";
 import chemistry11 from "@/data/banks/punjab-11-chemistry.json";
@@ -39,6 +40,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-9-computer": computer9 as unknown as QuestionBank,
   "punjab-10-physics": physics10 as unknown as QuestionBank,
   "punjab-11-physics": physics11 as unknown as QuestionBank,
+  "punjab-12-physics": physics12 as unknown as QuestionBank,
   "punjab-11-mathematics": mathematics11 as unknown as QuestionBank,
   "punjab-11-biology": biology11 as unknown as QuestionBank,
   "punjab-11-chemistry": chemistry11 as unknown as QuestionBank,
