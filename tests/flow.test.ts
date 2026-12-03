@@ -8,7 +8,7 @@ import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
 
 let total = 0;
-for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10], ["chemistry", 16, "16.7", 10], ["pakstudies", 3, "3.1", 10], ["mathematics", 7, "7.2", 10], ["biology", 3, "3.2", 10], ["computer", 4, "4.4", 10], ["physics", 5, "5.11", 11], ["mathematics", 6, "6.2", 11], ["biology", 8, "8.11", 11], ["chemistry", 9, "9.7", 11], ["computer", 4, "4.1.2", 11], ["physics", 18, "18.2", 12]] as const) {
+for (const [subject, oneCh, oneSec, cls] of [["physics", 2, "2.12", 9], ["chemistry", 4, "4.7", 9], ["biology", 6, "6.2", 9], ["mathematics", 7, "7.2", 9], ["computer", 3, "3.4", 9], ["physics", 14, "14.4", 10], ["chemistry", 16, "16.7", 10], ["pakstudies", 3, "3.1", 10], ["mathematics", 7, "7.2", 10], ["biology", 3, "3.2", 10], ["computer", 4, "4.4", 10], ["physics", 5, "5.11", 11], ["mathematics", 6, "6.2", 11], ["biology", 8, "8.11", 11], ["chemistry", 9, "9.7", 11], ["computer", 4, "4.1.2", 11], ["physics", 18, "18.2", 12], ["mathematics", 3, "3.4", 12]] as const) {
 const cat = getCatalog(`punjab-${cls}-${subject}`)!;
 assert.ok(cat, "catalog loads");
 // Pakistan Studies: whole 10-mark long questions (no part (b)) and no typed board papers yet

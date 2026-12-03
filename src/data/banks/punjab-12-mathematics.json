@@ -1,0 +1,5432 @@
+{
+ "board": "punjab",
+ "class": 12,
+ "subject": "mathematics",
+ "textbook": "PECTAA 2026, English medium",
+ "mcq": [
+  {
+   "id": "M12-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "The y-intercept of the graph of y = 2(x + 1)(x − 3) is:",
+   "o": [
+    "−3",
+    "−6",
+    "6",
+    "3"
+   ],
+   "a": 1,
+   "why": "Put x = 0: 2(1)(−3) = −6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "The x-intercepts of y = (x − 2)(x + 5) are:",
+   "o": [
+    "−2 and −5",
+    "−2 and 5",
+    "2 and −5",
+    "2 and 5"
+   ],
+   "a": 2,
+   "why": "Each factor equal to zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 3,
+   "diff": "medium",
+   "q": "A parabola touches the x-axis at x = 3. Its equation can be:",
+   "o": [
+    "y = (x + 3)²",
+    "y = (x − 3)²",
+    "y = x² − 3",
+    "y = x(x − 3)"
+   ],
+   "a": 1,
+   "why": "A repeated factor gives a touching point.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M04",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 5,
+   "diff": "easy",
+   "q": "The domain of f(x) = 3ˣ is:",
+   "o": [
+    "(0, ∞)",
+    "R − {0}",
+    "[0, ∞)",
+    "R"
+   ],
+   "a": 3,
+   "why": "aˣ is defined for every real x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 5,
+   "diff": "easy",
+   "q": "The range of f(x) = 2ˣ is:",
+   "o": [
+    "(1, ∞)",
+    "[0, ∞)",
+    "(0, ∞)",
+    "R"
+   ],
+   "a": 2,
+   "why": "aˣ > 0 for all x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 6,
+   "diff": "easy",
+   "q": "Every graph y = aˣ (a > 0, a ≠ 1) passes through the point:",
+   "o": [
+    "(1, 0)",
+    "(0, 0)",
+    "(1, 1)",
+    "(0, 1)"
+   ],
+   "a": 3,
+   "why": "a⁰ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M07",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "easy",
+   "q": "cosh x is defined as:",
+   "o": [
+    "(eˣ + e⁻ˣ)/2",
+    "(eˣ − e⁻ˣ)/2",
+    "2/(eˣ + e⁻ˣ)",
+    "(eˣ + e⁻ˣ)/(eˣ − e⁻ˣ)"
+   ],
+   "a": 0,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M08",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "easy",
+   "q": "cosh² x − sinh² x is equal to:",
+   "o": [
+    "1",
+    "−1",
+    "cosh 2x",
+    "0"
+   ],
+   "a": 0,
+   "why": "Basic hyperbolic identity.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M09",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "q": "The range of cosh x is:",
+   "o": [
+    "R",
+    "[1, ∞)",
+    "(0, ∞)",
+    "(−1, 1)"
+   ],
+   "a": 1,
+   "why": "cosh x ≥ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M10",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "q": "The range of tanh x is:",
+   "o": [
+    "[−1, 1]",
+    "(0, 1]",
+    "R",
+    "(−1, 1)"
+   ],
+   "a": 3,
+   "why": "|tanh x| < 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M11",
+   "ch": 1,
+   "sec": "1.5.3",
+   "page": 13,
+   "diff": "medium",
+   "q": "sinh⁻¹ x is equal to:",
+   "o": [
+    "½ ln((1 + x)/(1 − x))",
+    "ln(1/x + √(1 + x²)/x)",
+    "ln(x + √(x² − 1))",
+    "ln(x + √(x² + 1))"
+   ],
+   "a": 3,
+   "why": "Solve x = sinh y for y.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M12",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 15,
+   "diff": "easy",
+   "q": "The domain of f(x) = ln x is:",
+   "o": [
+    "[0, ∞)",
+    "(0, ∞)",
+    "R − {0}",
+    "R"
+   ],
+   "a": 1,
+   "why": "Logarithm of a positive number only.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M13",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 15,
+   "diff": "easy",
+   "q": "The inverse of f(x) = eˣ is:",
+   "o": [
+    "e⁻ˣ",
+    "1/eˣ",
+    "ln x",
+    "log₁₀ x"
+   ],
+   "a": 2,
+   "why": "y = eˣ ⇔ x = ln y.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M14",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 18,
+   "diff": "easy",
+   "q": "The graph of f⁻¹ is the reflection of the graph of f in the line:",
+   "o": [
+    "x = 0",
+    "y = 0",
+    "y = −x",
+    "y = x"
+   ],
+   "a": 3,
+   "why": "Inverse swaps x and y.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M15",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 19,
+   "diff": "easy",
+   "q": "If the graph of y = f(x) is shifted 3 units upward, the new function is:",
+   "o": [
+    "f(x + 3)",
+    "f(x) + 3",
+    "3f(x)",
+    "f(x − 3)"
+   ],
+   "a": 1,
+   "why": "Vertical shift adds a constant.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M16",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 19,
+   "diff": "easy",
+   "q": "The graph of y = f(x − 2) is the graph of y = f(x) shifted:",
+   "o": [
+    "2 units up",
+    "2 units left",
+    "2 units right",
+    "2 units down"
+   ],
+   "a": 2,
+   "why": "Replace x by x − 2 ⇒ right shift.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M17",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 20,
+   "diff": "medium",
+   "q": "The graph of y = 2f(x) is obtained from y = f(x) by:",
+   "o": [
+    "vertical stretch by 2",
+    "horizontal compression by 2",
+    "shift 2 units up",
+    "horizontal stretch by 2"
+   ],
+   "a": 0,
+   "why": "Multiplying the output.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M18",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 20,
+   "diff": "medium",
+   "q": "The graph of y = f(3x) is obtained from y = f(x) by:",
+   "o": [
+    "horizontal compression by factor 3",
+    "horizontal stretch by 3",
+    "shift 3 left",
+    "vertical stretch by 3"
+   ],
+   "a": 0,
+   "why": "Multiplying the input by 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M19",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 24,
+   "diff": "medium",
+   "q": "The solution of 2ˣ = 32 is:",
+   "o": [
+    "16",
+    "5",
+    "6",
+    "4"
+   ],
+   "a": 1,
+   "why": "32 = 2⁵.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M20",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 24,
+   "diff": "medium",
+   "q": "The solution of log₂(x − 1) = 3 is:",
+   "o": [
+    "8",
+    "10",
+    "9",
+    "7"
+   ],
+   "a": 2,
+   "why": "x − 1 = 2³.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-M21",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 28,
+   "diff": "medium",
+   "q": "If N = 300e^(0.02t), the initial value of N is:",
+   "o": [
+    "600",
+    "300",
+    "0.02",
+    "6"
+   ],
+   "a": 1,
+   "why": "Put t = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "easy",
+   "q": "d/dx (tan x) is:",
+   "o": [
+    "sec x tan x",
+    "sec² x",
+    "−cosec² x",
+    "cot x"
+   ],
+   "a": 1,
+   "why": "Standard derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "easy",
+   "q": "d/dx (cosec x) is:",
+   "o": [
+    "−cosec x cot x",
+    "sec x tan x",
+    "cosec x cot x",
+    "−cosec² x"
+   ],
+   "a": 0,
+   "why": "Standard derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "easy",
+   "q": "d/dx (cot x) is:",
+   "o": [
+    "−sec² x",
+    "sec² x",
+    "cosec² x",
+    "−cosec² x"
+   ],
+   "a": 3,
+   "why": "Standard derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "If y = sin(3x²), then dy/dx is:",
+   "o": [
+    "cos 3x²",
+    "3x² cos 3x²",
+    "−6x cos 3x²",
+    "6x cos 3x²"
+   ],
+   "a": 3,
+   "why": "Chain rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 37,
+   "diff": "medium",
+   "q": "If x = at² and y = 2at, then dy/dx is:",
+   "o": [
+    "1/t",
+    "t",
+    "2t",
+    "2/t"
+   ],
+   "a": 0,
+   "why": "(2a)/(2at).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M06",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 38,
+   "diff": "medium",
+   "q": "If x² + y² = 25, then dy/dx is:",
+   "o": [
+    "−y/x",
+    "x/y",
+    "−x/y",
+    "y/x"
+   ],
+   "a": 2,
+   "why": "2x + 2y y′ = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M07",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "easy",
+   "q": "d/dx (sin⁻¹ x) is:",
+   "o": [
+    "1/√(1 − x²)",
+    "1/(1 + x²)",
+    "−1/√(1 − x²)",
+    "1/(x√(x² − 1))"
+   ],
+   "a": 0,
+   "why": "Standard derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M08",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 38,
+   "diff": "medium",
+   "q": "If y = tan⁻¹(2x), then dy/dx is:",
+   "o": [
+    "2/(1 + 2x²)",
+    "2x/(1 + 4x²)",
+    "2/(1 + 4x²)",
+    "1/(1 + 4x²)"
+   ],
+   "a": 2,
+   "why": "Chain rule: 2/(1 + (2x)²).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M09",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "easy",
+   "q": "d/dx (cot⁻¹ x) is:",
+   "o": [
+    "−1/√(1 − x²)",
+    "1/(1 + x²)",
+    "−1/(1 + x²)",
+    "1/(x√(x² − 1))"
+   ],
+   "a": 2,
+   "why": "Standard derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M10",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 41,
+   "diff": "easy",
+   "q": "d/dx (aˣ) is:",
+   "o": [
+    "aˣ/ln a",
+    "aˣ ln a",
+    "aˣ",
+    "x aˣ⁻¹"
+   ],
+   "a": 1,
+   "why": "Standard derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M11",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 41,
+   "diff": "medium",
+   "q": "If y = e^(sin x), then dy/dx is:",
+   "o": [
+    "sin x · e^(sin x)",
+    "e^(cos x)",
+    "cos x · e^(sin x)",
+    "e^(sin x)"
+   ],
+   "a": 2,
+   "why": "Chain rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M12",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "d/dx (log₁₀ x) is:",
+   "o": [
+    "ln 10/x",
+    "1/(x ln 10)",
+    "1/x",
+    "10/x"
+   ],
+   "a": 1,
+   "why": "log_a x = ln x/ln a.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M13",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "If y = ln(cos x), then dy/dx is:",
+   "o": [
+    "−tan x",
+    "tan x",
+    "cot x",
+    "−sin x"
+   ],
+   "a": 0,
+   "why": "(−sin x)/cos x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M14",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 44,
+   "diff": "medium",
+   "q": "The slope of the tangent to y = x² at (2, 4) is:",
+   "o": [
+    "4",
+    "8",
+    "−1/4",
+    "2"
+   ],
+   "a": 0,
+   "why": "y′ = 2x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M15",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 44,
+   "diff": "medium",
+   "q": "The slope of the normal to y = x³ at x = 1 is:",
+   "o": [
+    "−3",
+    "1/3",
+    "3",
+    "−1/3"
+   ],
+   "a": 3,
+   "why": "Normal slope = −1/y′.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M16",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 45,
+   "diff": "easy",
+   "q": "If y = x⁴, then y₂ is:",
+   "o": [
+    "24x",
+    "12x²",
+    "12x",
+    "4x³"
+   ],
+   "a": 1,
+   "why": "Differentiate twice.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M17",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 45,
+   "diff": "medium",
+   "q": "If y = sin x, then y₄ is:",
+   "o": [
+    "sin x",
+    "−cos x",
+    "cos x",
+    "−sin x"
+   ],
+   "a": 0,
+   "why": "Derivatives repeat every four.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M18",
+   "ch": 2,
+   "sec": "2.9",
+   "page": 48,
+   "diff": "medium",
+   "q": "f(x) = x² − 4x is increasing on:",
+   "o": [
+    "(0, 4)",
+    "(−∞, 2)",
+    "(−∞, 4)",
+    "(2, ∞)"
+   ],
+   "a": 3,
+   "why": "f′(x) = 2x − 4 > 0 ⇒ x > 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M19",
+   "ch": 2,
+   "sec": "2.9",
+   "page": 49,
+   "diff": "easy",
+   "q": "At a stationary point of f, f′(x) is:",
+   "o": [
+    "positive",
+    "negative",
+    "undefined",
+    "zero"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M20",
+   "ch": 2,
+   "sec": "2.10",
+   "page": 54,
+   "diff": "medium",
+   "q": "The function f(x) = x³ − 3x has a relative maximum at x =",
+   "o": [
+    "1",
+    "0",
+    "3",
+    "−1"
+   ],
+   "a": 3,
+   "why": "f′ = 3x² − 3 = 0, f″(−1) = −6 < 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M21",
+   "ch": 2,
+   "sec": "2.10",
+   "page": 54,
+   "diff": "medium",
+   "q": "If f′(c) = 0 and f″(c) > 0, then f has at x = c a:",
+   "o": [
+    "point of inflection",
+    "relative minimum",
+    "zero",
+    "relative maximum"
+   ],
+   "a": 1,
+   "why": "Second derivative test.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M22",
+   "ch": 2,
+   "sec": "2.11",
+   "page": 56,
+   "diff": "medium",
+   "q": "The linear approximation of f(x) near x = a is:",
+   "o": [
+    "f′(a)(x − a)",
+    "f(a) + f′(a)(x − a)",
+    "f(x) + f′(x)a",
+    "f(a) − f′(a)(x − a)"
+   ],
+   "a": 1,
+   "why": "Tangent line approximation.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M23",
+   "ch": 2,
+   "sec": "2.12",
+   "page": 59,
+   "diff": "easy",
+   "q": "If y = x³, then dy is:",
+   "o": [
+    "3x² dx",
+    "3x²",
+    "3x dx",
+    "x³ dx"
+   ],
+   "a": 0,
+   "why": "dy = f′(x) dx.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-M24",
+   "ch": 2,
+   "sec": "2.13",
+   "page": 61,
+   "diff": "medium",
+   "q": "If the side of a cube has a 1% error, the approximate percentage error in its volume is:",
+   "o": [
+    "6%",
+    "3%",
+    "1%",
+    "2%"
+   ],
+   "a": 1,
+   "why": "dV/V = 3 dx/x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 71,
+   "diff": "easy",
+   "q": "∫ cos 3x dx is:",
+   "o": [
+    "⅓ sin 3x + c",
+    "−3 sin 3x + c",
+    "−⅓ sin 3x + c",
+    "3 sin 3x + c"
+   ],
+   "a": 0,
+   "why": "Reverse of the chain rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "easy",
+   "q": "∫ f′(x)/f(x) dx is:",
+   "o": [
+    "ln|f(x)| + c",
+    "f(x) + c",
+    "[f(x)]²/2 + c",
+    "1/f(x) + c"
+   ],
+   "a": 0,
+   "why": "Standard formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 72,
+   "diff": "easy",
+   "q": "∫ x⁵ dx is:",
+   "o": [
+    "x⁶ + c",
+    "x⁶/6 + c",
+    "5x⁴ + c",
+    "x⁵/5 + c"
+   ],
+   "a": 1,
+   "why": "Power rule.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "easy",
+   "q": "∫ eˣ dx is:",
+   "o": [
+    "ln x + c",
+    "eˣ⁺¹/(x + 1) + c",
+    "eˣ + c",
+    "x eˣ⁻¹ + c"
+   ],
+   "a": 2,
+   "why": "Standard formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M05",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "easy",
+   "q": "∫ sec² x dx is:",
+   "o": [
+    "tan x + c",
+    "sec x tan x + c",
+    "−cot x + c",
+    "sec x + c"
+   ],
+   "a": 0,
+   "why": "d/dx tan x = sec² x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M06",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "medium",
+   "q": "∫ dx/(1 + x²) is:",
+   "o": [
+    "ln(1 + x²) + c",
+    "sin⁻¹ x + c",
+    "sec⁻¹ x + c",
+    "tan⁻¹ x + c"
+   ],
+   "a": 3,
+   "why": "Standard formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M07",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "medium",
+   "q": "∫ aˣ dx is:",
+   "o": [
+    "aˣ⁺¹/(x + 1) + c",
+    "aˣ ln a + c",
+    "aˣ/ln a + c",
+    "x aˣ⁻¹ + c"
+   ],
+   "a": 2,
+   "why": "d/dx aˣ = aˣ ln a.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 77,
+   "diff": "medium",
+   "q": "∫ 2x(x² + 1)³ dx is:",
+   "o": [
+    "(x² + 1)⁴ + c",
+    "(x² + 1)⁴/8 + c",
+    "2(x² + 1)⁴ + c",
+    "(x² + 1)⁴/4 + c"
+   ],
+   "a": 3,
+   "why": "Put u = x² + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 77,
+   "diff": "medium",
+   "q": "∫ tan x dx is:",
+   "o": [
+    "ln|sec x| + c",
+    "−ln|sec x| + c",
+    "ln|cos x| + c",
+    "sec² x + c"
+   ],
+   "a": 0,
+   "why": "−ln|cos x| = ln|sec x|.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M10",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 80,
+   "diff": "medium",
+   "q": "For ∫ dx/√(a² − x²), the suitable substitution is:",
+   "o": [
+    "x = a sec θ",
+    "x = a tan θ",
+    "x = a sin θ",
+    "x = a²θ"
+   ],
+   "a": 2,
+   "why": "1 − sin² θ = cos² θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M11",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 84,
+   "diff": "medium",
+   "q": "∫ x eˣ dx is:",
+   "o": [
+    "x eˣ + c",
+    "eˣ(x − 1) + c",
+    "x² eˣ/2 + c",
+    "eˣ(x + 1) + c"
+   ],
+   "a": 1,
+   "why": "Integration by parts.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 84,
+   "diff": "medium",
+   "q": "∫ ln x dx is:",
+   "o": [
+    "x ln x − x + c",
+    "1/x + c",
+    "x ln x + c",
+    "ln x/x + c"
+   ],
+   "a": 0,
+   "why": "Parts with u = ln x, dv = dx.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M13",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 90,
+   "diff": "medium",
+   "q": "For ∫ (5x + 7)/((x + 1)(x + 2)) dx, the partial fractions are:",
+   "o": [
+    "4/(x + 1) + 1/(x + 2)",
+    "2/(x + 1) + 3/(x + 2)",
+    "3/(x + 1) + 2/(x + 2)",
+    "1/(x + 1) + 4/(x + 2)"
+   ],
+   "a": 1,
+   "why": "A = 2 (x = −1), B = 3 (x = −2).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M14",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 94,
+   "diff": "easy",
+   "q": "∫₀¹ x² dx is:",
+   "o": [
+    "1/3",
+    "1",
+    "2/3",
+    "1/2"
+   ],
+   "a": 0,
+   "why": "x³/3 from 0 to 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M15",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 96,
+   "diff": "easy",
+   "q": "∫ₐᵃ f(x) dx is equal to:",
+   "o": [
+    "0",
+    "2a",
+    "1",
+    "f(a)"
+   ],
+   "a": 0,
+   "why": "Equal limits.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M16",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 96,
+   "diff": "medium",
+   "q": "∫ₐᵇ f(x) dx + (integral of f(x) from b to a) is:",
+   "o": [
+    "0",
+    "2∫ₐᵇ f(x) dx",
+    "1",
+    "f(b) − f(a)"
+   ],
+   "a": 0,
+   "why": "Interchanging limits changes sign.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M17",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 96,
+   "diff": "medium",
+   "q": "If f is an odd function, ∫₋ₐᵃ f(x) dx is:",
+   "o": [
+    "f(a)",
+    "0",
+    "2∫₀ᵃ f(x) dx",
+    "a"
+   ],
+   "a": 1,
+   "why": "Areas cancel.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M18",
+   "ch": 3,
+   "sec": "3.7.1",
+   "page": 103,
+   "diff": "medium",
+   "q": "The area bounded by y = x², the x-axis and the lines x = 0 and x = 3 is:",
+   "o": [
+    "9",
+    "6",
+    "27",
+    "3"
+   ],
+   "a": 0,
+   "why": "∫₀³ x² dx = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M19",
+   "ch": 3,
+   "sec": "3.7.3",
+   "page": 111,
+   "diff": "medium",
+   "q": "The volume of the solid formed by revolving y = f(x), a ≤ x ≤ b, about the x-axis is:",
+   "o": [
+    "2π∫ₐᵇ f(x) dx",
+    "π∫ₐᵇ f(x) dx",
+    "π∫ₐᵇ [f(x)]² dx",
+    "∫ₐᵇ f(x) dx"
+   ],
+   "a": 2,
+   "why": "Disc method.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-M20",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 119,
+   "diff": "medium",
+   "q": "The average value of f on [a, b] is:",
+   "o": [
+    "f(b) − f(a)",
+    "∫ₐᵇ f(x) dx",
+    "(b − a)∫ₐᵇ f(x) dx",
+    "(1/(b − a))∫ₐᵇ f(x) dx"
+   ],
+   "a": 3,
+   "why": "Mean value of a function.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 124,
+   "diff": "easy",
+   "q": "The order of d²y/dx² + 3(dy/dx)³ + y = 0 is:",
+   "o": [
+    "3",
+    "1",
+    "6",
+    "2"
+   ],
+   "a": 3,
+   "why": "Highest derivative is second.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 124,
+   "diff": "easy",
+   "q": "The degree of (d²y/dx²)³ + (dy/dx)⁴ = x is:",
+   "o": [
+    "2",
+    "3",
+    "7",
+    "4"
+   ],
+   "a": 1,
+   "why": "Power of the highest-order derivative.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "The differential equation dy/dx = (x + y)/x is:",
+   "o": [
+    "homogeneous",
+    "separable",
+    "of degree 2",
+    "of order 2"
+   ],
+   "a": 0,
+   "why": "RHS is a function of y/x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "The general solution of dy/dx = 2x is:",
+   "o": [
+    "y = x² + c",
+    "y = 2x² + c",
+    "y = 2 + c",
+    "y = x²"
+   ],
+   "a": 0,
+   "why": "Integrate both sides.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "The general solution of y dx + x dy = 0 is:",
+   "o": [
+    "x + y = c",
+    "xy = c",
+    "y = cx",
+    "x² + y² = c"
+   ],
+   "a": 1,
+   "why": "d(xy) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 130,
+   "diff": "medium",
+   "q": "To solve a homogeneous differential equation we put:",
+   "o": [
+    "y = x + v",
+    "y = v/x",
+    "x = y + v",
+    "y = vx"
+   ],
+   "a": 3,
+   "why": "Standard substitution.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 134,
+   "diff": "medium",
+   "q": "If dN/dt = kN, then N is equal to:",
+   "o": [
+    "N₀/k",
+    "N₀ + kt",
+    "N₀kt",
+    "N₀e^(kt)"
+   ],
+   "a": 3,
+   "why": "Exponential growth law.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-M08",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 125,
+   "diff": "medium",
+   "q": "A differential equation whose general solution has one arbitrary constant is of order:",
+   "o": [
+    "3",
+    "2",
+    "0",
+    "1"
+   ],
+   "a": 3,
+   "why": "Order equals number of arbitrary constants.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 140,
+   "diff": "easy",
+   "q": "The slope of the line 3x − 4y + 7 = 0 is:",
+   "o": [
+    "4/3",
+    "−3/4",
+    "3/4",
+    "−4/3"
+   ],
+   "a": 2,
+   "why": "m = −a/b = 3/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 143,
+   "diff": "easy",
+   "q": "The x-intercept of 2x + 3y = 12 is:",
+   "o": [
+    "4",
+    "12",
+    "3",
+    "6"
+   ],
+   "a": 3,
+   "why": "Put y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 143,
+   "diff": "medium",
+   "q": "In the normal form x cos α + y sin α = p, p is:",
+   "o": [
+    "the perpendicular distance from origin",
+    "the x-intercept",
+    "the y-intercept",
+    "the slope"
+   ],
+   "a": 0,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 146,
+   "diff": "medium",
+   "q": "The point of intersection of the medians of a triangle is called the:",
+   "o": [
+    "incentre",
+    "orthocentre",
+    "circumcentre",
+    "centroid"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 146,
+   "diff": "medium",
+   "q": "The right bisectors of the sides of a triangle meet at the:",
+   "o": [
+    "centroid",
+    "circumcentre",
+    "orthocentre",
+    "incentre"
+   ],
+   "a": 1,
+   "why": "Equidistant from the vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 148,
+   "diff": "medium",
+   "q": "Three lines are concurrent if they:",
+   "o": [
+    "have equal slopes",
+    "pass through one point",
+    "are perpendicular",
+    "are parallel"
+   ],
+   "a": 1,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M07",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 155,
+   "diff": "medium",
+   "q": "Two lines with slopes m₁ and m₂ are perpendicular if:",
+   "o": [
+    "m₁ + m₂ = 0",
+    "m₁m₂ = −1",
+    "m₁m₂ = 1",
+    "m₁ = m₂"
+   ],
+   "a": 1,
+   "why": "tan 90° undefined ⇒ 1 + m₁m₂ = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M08",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 155,
+   "diff": "medium",
+   "q": "The angle from a line of slope 1 to a line of slope √3 is:",
+   "o": [
+    "30°",
+    "60°",
+    "45°",
+    "15°"
+   ],
+   "a": 3,
+   "why": "60° − 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M09",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 157,
+   "diff": "medium",
+   "q": "The area of the triangle with vertices (0, 0), (4, 0), (0, 3) is:",
+   "o": [
+    "7",
+    "3.5",
+    "12",
+    "6"
+   ],
+   "a": 3,
+   "why": "½ · 4 · 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M10",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 159,
+   "diff": "medium",
+   "q": "The lines represented by ax² + 2hxy + by² = 0 are perpendicular if:",
+   "o": [
+    "a + b = 0",
+    "a − b = 0",
+    "h = 0",
+    "h² = ab"
+   ],
+   "a": 0,
+   "why": "Sum of the coefficients of x² and y² is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M11",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 159,
+   "diff": "medium",
+   "q": "The lines represented by ax² + 2hxy + by² = 0 are coincident if:",
+   "o": [
+    "h² > ab",
+    "h² < ab",
+    "a + b = 0",
+    "h² = ab"
+   ],
+   "a": 3,
+   "why": "Discriminant zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M12",
+   "ch": 5,
+   "sec": "5.9",
+   "page": 160,
+   "diff": "medium",
+   "q": "x² − y² = 0 represents two lines that are:",
+   "o": [
+    "parallel",
+    "imaginary",
+    "coincident",
+    "perpendicular"
+   ],
+   "a": 3,
+   "why": "y = ±x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-M13",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 140,
+   "diff": "easy",
+   "q": "The line through (2, 3) parallel to the x-axis is:",
+   "o": [
+    "x = 3",
+    "y = 3",
+    "x = 2",
+    "y = 2"
+   ],
+   "a": 1,
+   "why": "Horizontal line.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 166,
+   "diff": "easy",
+   "q": "The centre of the circle x² + y² − 6x + 4y − 3 = 0 is:",
+   "o": [
+    "(6, −4)",
+    "(3, −2)",
+    "(−3, 2)",
+    "(−6, 4)"
+   ],
+   "a": 1,
+   "why": "Centre (−g, −f) with g = −3, f = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 166,
+   "diff": "medium",
+   "q": "The radius of x² + y² − 4x + 6y − 12 = 0 is:",
+   "o": [
+    "5",
+    "√12",
+    "√13",
+    "25"
+   ],
+   "a": 0,
+   "why": "√(4 + 9 + 12).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 164,
+   "diff": "easy",
+   "q": "The parametric equations of the circle x² + y² = r² are:",
+   "o": [
+    "x = r tan θ, y = r sec θ",
+    "x = rt², y = 2rt",
+    "x = r cos θ, y = r sin θ",
+    "x = r sec θ, y = r tan θ"
+   ],
+   "a": 2,
+   "why": "cos² θ + sin² θ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 176,
+   "diff": "medium",
+   "q": "The point (1, 2) with respect to x² + y² = 9 lies:",
+   "o": [
+    "outside the circle",
+    "inside the circle",
+    "at the centre",
+    "on the circle"
+   ],
+   "a": 1,
+   "why": "1 + 4 − 9 < 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "The equation of the tangent to x² + y² = a² at (x₁, y₁) is:",
+   "o": [
+    "xx₁ − yy₁ = a²",
+    "x + y = a",
+    "xy₁ + yx₁ = a²",
+    "xx₁ + yy₁ = a²"
+   ],
+   "a": 3,
+   "why": "Standard result.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 183,
+   "diff": "easy",
+   "q": "The focus of the parabola y² = 8x is:",
+   "o": [
+    "(0, 2)",
+    "(4, 0)",
+    "(8, 0)",
+    "(2, 0)"
+   ],
+   "a": 3,
+   "why": "4a = 8 ⇒ a = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "The directrix of y² = 12x is:",
+   "o": [
+    "y = −3",
+    "x = −12",
+    "x = 3",
+    "x = −3"
+   ],
+   "a": 3,
+   "why": "x = −a with a = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M08",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 184,
+   "diff": "medium",
+   "q": "The length of the latus rectum of x² = 16y is:",
+   "o": [
+    "8",
+    "4",
+    "32",
+    "16"
+   ],
+   "a": 3,
+   "why": "4a = 16.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M09",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 188,
+   "diff": "easy",
+   "q": "For an ellipse, the eccentricity e satisfies:",
+   "o": [
+    "e = 0",
+    "e = 1",
+    "0 < e < 1",
+    "e > 1"
+   ],
+   "a": 2,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M10",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 190,
+   "diff": "medium",
+   "q": "The eccentricity of x²/25 + y²/16 = 1 is:",
+   "o": [
+    "5/3",
+    "3/5",
+    "3/4",
+    "4/5"
+   ],
+   "a": 1,
+   "why": "c = √(25 − 16) = 3, e = 3/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M11",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 190,
+   "diff": "medium",
+   "q": "The length of the major axis of x²/9 + y²/25 = 1 is:",
+   "o": [
+    "5",
+    "18",
+    "10",
+    "6"
+   ],
+   "a": 2,
+   "why": "2a = 10 along the y-axis.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M12",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 200,
+   "diff": "medium",
+   "q": "The eccentricity of the hyperbola x²/9 − y²/16 = 1 is:",
+   "o": [
+    "5/4",
+    "5/3",
+    "3/5",
+    "4/3"
+   ],
+   "a": 1,
+   "why": "c = √(9 + 16) = 5, e = 5/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M13",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 200,
+   "diff": "medium",
+   "q": "The asymptotes of x²/a² − y²/b² = 1 are:",
+   "o": [
+    "y = ±(a/b)x",
+    "y = ±x",
+    "x = ±a",
+    "y = ±(b/a)x"
+   ],
+   "a": 3,
+   "why": "Standard result.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M14",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 199,
+   "diff": "easy",
+   "q": "For a hyperbola the eccentricity is:",
+   "o": [
+    "less than 1",
+    "zero",
+    "equal to 1",
+    "greater than 1"
+   ],
+   "a": 3,
+   "why": "c > a.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-M15",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 183,
+   "diff": "easy",
+   "q": "A conic with eccentricity 1 is a:",
+   "o": [
+    "hyperbola",
+    "parabola",
+    "circle",
+    "ellipse"
+   ],
+   "a": 1,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 218,
+   "diff": "easy",
+   "q": "Which of the following is a vector quantity?",
+   "o": [
+    "speed",
+    "time",
+    "distance",
+    "displacement"
+   ],
+   "a": 3,
+   "why": "Displacement has magnitude and direction.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 218,
+   "diff": "easy",
+   "q": "Which of the following is a scalar quantity?",
+   "o": [
+    "velocity",
+    "acceleration",
+    "speed",
+    "displacement"
+   ],
+   "a": 2,
+   "why": "Speed has magnitude only.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "easy",
+   "q": "The rate of change of displacement with respect to time is:",
+   "o": [
+    "acceleration",
+    "speed",
+    "distance",
+    "velocity"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "If the position of a particle is x(t) = t³ − 2t, its velocity at t = 2 s is:",
+   "o": [
+    "6",
+    "10",
+    "12",
+    "4"
+   ],
+   "a": 1,
+   "why": "v = 3t² − 2 = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "If v(t) = 4t + 3, the acceleration is:",
+   "o": [
+    "7",
+    "4t",
+    "3",
+    "4"
+   ],
+   "a": 3,
+   "why": "a = dv/dt.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M06",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 226,
+   "diff": "easy",
+   "q": "A car starts from rest with uniform acceleration 2 m/s². Its velocity after 5 s is:",
+   "o": [
+    "2.5 m/s",
+    "7 m/s",
+    "10 m/s",
+    "25 m/s"
+   ],
+   "a": 2,
+   "why": "v = u + at = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M07",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 226,
+   "diff": "medium",
+   "q": "For uniform acceleration, v² − u² is equal to:",
+   "o": [
+    "at",
+    "as",
+    "2at",
+    "2as"
+   ],
+   "a": 3,
+   "why": "Third equation of motion.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M08",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 227,
+   "diff": "medium",
+   "q": "A body moving at 20 m/s is brought to rest in 4 s. Its retardation is:",
+   "o": [
+    "16 m/s²",
+    "5 m/s²",
+    "4 m/s²",
+    "80 m/s²"
+   ],
+   "a": 1,
+   "why": "20/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M09",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 229,
+   "diff": "medium",
+   "q": "A ball thrown vertically upward with speed u reaches a maximum height of:",
+   "o": [
+    "u²/g",
+    "u²/2g",
+    "u/g",
+    "2u/g"
+   ],
+   "a": 1,
+   "why": "v = 0 at the top.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M10",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 229,
+   "diff": "medium",
+   "q": "A stone dropped from rest falls for 2 s. The distance covered is (g = 9.8 m/s²):",
+   "o": [
+    "19.6 m",
+    "39.2 m",
+    "4.9 m",
+    "9.8 m"
+   ],
+   "a": 0,
+   "why": "½·9.8·4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-M11",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 229,
+   "diff": "medium",
+   "q": "The time taken by a body thrown upward with speed u to return to the thrower is:",
+   "o": [
+    "u/2g",
+    "u²/g",
+    "2u/g",
+    "u/g"
+   ],
+   "a": 2,
+   "why": "Up time = down time = u/g.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 233,
+   "diff": "easy",
+   "q": "By the Location of Root Theorem, a root of x³ − x − 4 = 0 lies in:",
+   "o": [
+    "(2, 3)",
+    "(0, 1)",
+    "(3, 4)",
+    "(1, 2)"
+   ],
+   "a": 3,
+   "why": "f(1) = −4 < 0, f(2) = 2 > 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 233,
+   "diff": "easy",
+   "q": "If f is continuous on [a, b] and f(a)f(b) < 0, then f(x) = 0 has:",
+   "o": [
+    "at least one root in (a, b)",
+    "exactly two roots",
+    "no root in (a, b)",
+    "a root at a"
+   ],
+   "a": 0,
+   "why": "Location of Root Theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 237,
+   "diff": "easy",
+   "q": "In the bisection method, the next approximation for a root in [a, b] is:",
+   "o": [
+    "(af(b) − bf(a))/(f(b) − f(a))",
+    "a + b",
+    "(a + b)/2",
+    "a − f(a)/f′(a)"
+   ],
+   "a": 2,
+   "why": "Midpoint of the interval.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 239,
+   "diff": "medium",
+   "q": "The Regula-Falsi formula is:",
+   "o": [
+    "c = (a − b)/2",
+    "c = (a + b)/2",
+    "c = a − f(a)/f′(a)",
+    "c = (af(b) − bf(a))/(f(b) − f(a))"
+   ],
+   "a": 3,
+   "why": "Chord through (a, f(a)) and (b, f(b)).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 241,
+   "diff": "easy",
+   "q": "The Newton–Raphson iteration is:",
+   "o": [
+    "xₙ₊₁ = f(xₙ)",
+    "xₙ₊₁ = (xₙ + xₙ₋₁)/2",
+    "xₙ₊₁ = xₙ + f(xₙ)/f′(xₙ)",
+    "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)"
+   ],
+   "a": 3,
+   "why": "Tangent line method.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 241,
+   "diff": "medium",
+   "q": "The Newton–Raphson method fails if at an iterate:",
+   "o": [
+    "f″(xₙ) = 0",
+    "xₙ = 0",
+    "f′(xₙ) = 0",
+    "f(xₙ) = 0"
+   ],
+   "a": 2,
+   "why": "Division by zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M07",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 244,
+   "diff": "medium",
+   "q": "The trapezoidal rule with step h for ∫ₐᵇ f(x) dx is:",
+   "o": [
+    "h[y₀ + yₙ + 2(y₁ + … + yₙ₋₁)]",
+    "h(y₀ + yₙ)/2 only",
+    "(h/2)[y₀ + yₙ + 2(y₁ + … + yₙ₋₁)]",
+    "(h/3)[y₀ + 4y₁ + yₙ]"
+   ],
+   "a": 2,
+   "why": "Sum of trapezium areas.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-M08",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 244,
+   "diff": "medium",
+   "q": "To evaluate ∫₀⁴ f(x) dx by the trapezium rule with n = 4, h is:",
+   "o": [
+    "0.5",
+    "2",
+    "4",
+    "1"
+   ],
+   "a": 3,
+   "why": "h = (b − a)/n.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 255,
+   "diff": "easy",
+   "q": "The principal value of sin⁻¹(−½) is:",
+   "o": [
+    "5π/6",
+    "11π/6",
+    "−π/6",
+    "7π/6"
+   ],
+   "a": 2,
+   "why": "Range of sin⁻¹ is [−π/2, π/2].",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 255,
+   "diff": "easy",
+   "q": "The range (principal values) of sin⁻¹ x is:",
+   "o": [
+    "[0, 2π]",
+    "[−π/2, π/2]",
+    "[0, π]",
+    "(−π/2, π/2)"
+   ],
+   "a": 1,
+   "why": "Restricted domain of sine.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 256,
+   "diff": "easy",
+   "q": "The range (principal values) of cos⁻¹ x is:",
+   "o": [
+    "[0, π]",
+    "[−π, π]",
+    "[−π/2, π/2]",
+    "(0, π)"
+   ],
+   "a": 0,
+   "why": "Restricted domain of cosine.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 258,
+   "diff": "medium",
+   "q": "The principal value of tan⁻¹(−√3) is:",
+   "o": [
+    "−π/6",
+    "−π/3",
+    "2π/3",
+    "π/3"
+   ],
+   "a": 1,
+   "why": "tan(−π/3) = −√3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 256,
+   "diff": "medium",
+   "q": "The principal value of cos⁻¹(−½) is:",
+   "o": [
+    "−π/3",
+    "2π/3",
+    "π/3",
+    "4π/3"
+   ],
+   "a": 1,
+   "why": "cos(2π/3) = −½.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 255,
+   "diff": "medium",
+   "q": "The domain of sin⁻¹ x is:",
+   "o": [
+    "[−1, 1]",
+    "[0, 1]",
+    "R",
+    "(−1, 1)"
+   ],
+   "a": 0,
+   "why": "|sin y| ≤ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M07",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 269,
+   "diff": "medium",
+   "q": "sin⁻¹ x + cos⁻¹ x is equal to:",
+   "o": [
+    "π/4",
+    "0",
+    "π/2",
+    "π"
+   ],
+   "a": 2,
+   "why": "Standard identity.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 269,
+   "diff": "medium",
+   "q": "tan⁻¹ x + tan⁻¹ y (xy < 1) is equal to:",
+   "o": [
+    "tan⁻¹((x − y)/(1 + xy))",
+    "tan⁻¹(x + y)",
+    "tan⁻¹(xy)",
+    "tan⁻¹((x + y)/(1 − xy))"
+   ],
+   "a": 3,
+   "why": "Sum formula.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-M09",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 270,
+   "diff": "medium",
+   "q": "tan⁻¹(1/2) + tan⁻¹(1/3) is equal to:",
+   "o": [
+    "π/2",
+    "π/4",
+    "π/3",
+    "π/6"
+   ],
+   "a": 1,
+   "why": "(5/6)/(5/6) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 274,
+   "diff": "easy",
+   "q": "The solutions of tan x = 1 in [0, 2π] are:",
+   "o": [
+    "3π/4, 7π/4",
+    "π/4, 5π/4",
+    "π/4, 3π/4",
+    "π/4 only"
+   ],
+   "a": 1,
+   "why": "Period of tan is π.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 274,
+   "diff": "easy",
+   "q": "If cos x = −½ and x lies in the third quadrant, then x =",
+   "o": [
+    "2π/3",
+    "4π/3",
+    "5π/3",
+    "7π/6"
+   ],
+   "a": 1,
+   "why": "π + π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 274,
+   "diff": "easy",
+   "q": "The general solution of sin x = 0 is:",
+   "o": [
+    "x = 2nπ",
+    "x = (2n + 1)π/2",
+    "x = nπ/2",
+    "x = nπ"
+   ],
+   "a": 3,
+   "why": "Zeros of sine.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 275,
+   "diff": "medium",
+   "q": "The general solution of cos x = 0 is:",
+   "o": [
+    "x = (2n + 1)π/2",
+    "x = nπ + π/4",
+    "x = 2nπ",
+    "x = nπ"
+   ],
+   "a": 0,
+   "why": "Zeros of cosine.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 275,
+   "diff": "medium",
+   "q": "The solutions of sin x = 1/√2 in [0, 2π] are:",
+   "o": [
+    "π/4, 5π/4",
+    "π/4, 3π/4",
+    "π/4, 7π/4",
+    "3π/4, 7π/4"
+   ],
+   "a": 1,
+   "why": "First and second quadrants.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 275,
+   "diff": "medium",
+   "q": "Since sine has period 2π, if x₀ is a solution of sin x = k, so is:",
+   "o": [
+    "x₀ + nπ/2",
+    "−x₀",
+    "x₀ + π",
+    "x₀ + 2nπ"
+   ],
+   "a": 3,
+   "why": "Periodicity.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 276,
+   "diff": "medium",
+   "q": "The general solution of tan x = √3 is:",
+   "o": [
+    "nπ − π/3",
+    "2nπ + π/3",
+    "nπ + π/6",
+    "nπ + π/3"
+   ],
+   "a": 3,
+   "why": "Period π.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M08",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 276,
+   "diff": "medium",
+   "q": "The number of solutions of sin x = ½ in [0, 2π] is:",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 3,
+   "why": "π/6 and 5π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-M09",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 282,
+   "diff": "medium",
+   "q": "A tree casts a shadow equal to its height. The angle of elevation of the sun is:",
+   "o": [
+    "90°",
+    "30°",
+    "60°",
+    "45°"
+   ],
+   "a": 3,
+   "why": "tan θ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 287,
+   "diff": "easy",
+   "q": "A function whose output is a vector is called a:",
+   "o": [
+    "linear function",
+    "scalar function",
+    "vector-valued function",
+    "constant function"
+   ],
+   "a": 2,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 287,
+   "diff": "easy",
+   "q": "Which of the following is a scalar function of t?",
+   "o": [
+    "r(t) = t i + t² j",
+    "r(t) = ⟨t, 1, 2t⟩",
+    "r(t) = cos t i + sin t j",
+    "f(t) = t² + 3t"
+   ],
+   "a": 3,
+   "why": "Output is a number.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 288,
+   "diff": "medium",
+   "q": "The domain of r(t) = √t i + ln(t − 1) j is:",
+   "o": [
+    "(0, ∞)",
+    "[0, ∞)",
+    "[1, ∞)",
+    "(1, ∞)"
+   ],
+   "a": 3,
+   "why": "Need t ≥ 0 and t > 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M04",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 288,
+   "diff": "medium",
+   "q": "The domain of r(t) = (1/t) i + √(4 − t) j is:",
+   "o": [
+    "(−∞, 4]",
+    "(0, 4]",
+    "(−∞, 0) ∪ (0, 4]",
+    "R"
+   ],
+   "a": 2,
+   "why": "t ≠ 0, t ≤ 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M05",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "q": "If r(t) = t² i + sin t j, then r′(t) is:",
+   "o": [
+    "t i − cos t j",
+    "2 i + cos t j",
+    "2t i − cos t j",
+    "2t i + cos t j"
+   ],
+   "a": 3,
+   "why": "Differentiate each component.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M06",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "q": "If r(t) = eᵗ i + 3t j, then r′(0) is:",
+   "o": [
+    "i",
+    "e i + 3j",
+    "i + 3j",
+    "3j"
+   ],
+   "a": 2,
+   "why": "e⁰ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M07",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 287,
+   "diff": "medium",
+   "q": "The vector function r(t) = a cos t i + a sin t j traces a:",
+   "o": [
+    "straight line",
+    "circle",
+    "helix",
+    "parabola"
+   ],
+   "a": 1,
+   "why": "x² + y² = a².",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-M08",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "q": "d/dt [r(t) · s(t)] is equal to:",
+   "o": [
+    "r′ · s′",
+    "r′ × s + r × s′",
+    "r′ · s + r · s′",
+    "r · s′"
+   ],
+   "a": 2,
+   "why": "Product rule for the dot product.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "M12-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "easy",
+   "q": "Find the x- and y-intercepts of y = (x + 1)(x − 3) and state whether the parabola opens up or down.",
+   "ans": "x-intercepts −1 and 3; y-intercept (1)(−3) = −3; leading coefficient 1 > 0, so it opens upward.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 3,
+   "diff": "medium",
+   "q": "Find the quadratic function whose graph has x-intercepts −1 and −2 and passes through (−3, 2).",
+   "ans": "y = a(x + 1)(x + 2); 2 = a(−2)(−1) ⇒ a = 1; y = x² + 3x + 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 3,
+   "diff": "medium",
+   "q": "Find the quadratic function whose graph cuts the x-axis at −1 and 1 and has vertex (0, −2).",
+   "ans": "y = a(x + 1)(x − 1); −2 = a(−1) ⇒ a = 2; y = 2x² − 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 4,
+   "diff": "easy",
+   "q": "Define an algebraic function and a transcendental function with one example of each.",
+   "ans": "Algebraic: obtained from x by finitely many algebraic operations and roots, e.g. √(x² + 2x). Transcendental: not algebraic, e.g. eˣ, ln x, sin x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 5,
+   "diff": "easy",
+   "q": "State the domain and range of f(x) = 3ˣ and the point through which its graph always passes.",
+   "ans": "Domain R, range (0, ∞); passes through (0, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S06",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "easy",
+   "q": "Prove that cosh² x − sinh² x = 1.",
+   "ans": "[(eˣ + e⁻ˣ)² − (eˣ − e⁻ˣ)²]/4 = (2 + 2)/4 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S07",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "q": "Prove that 1 − tanh² x = sech² x.",
+   "ans": "Divide cosh² x − sinh² x = 1 by cosh² x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S08",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "q": "Prove that sinh 2x = 2 sinh x cosh x.",
+   "ans": "2·(eˣ − e⁻ˣ)/2·(eˣ + e⁻ˣ)/2 = (e²ˣ − e⁻²ˣ)/2 = sinh 2x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S09",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "q": "Prove that coth² x − 1 = cosech² x.",
+   "ans": "Divide cosh² x − sinh² x = 1 by sinh² x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S10",
+   "ch": 1,
+   "sec": "1.5.3",
+   "page": 13,
+   "diff": "medium",
+   "q": "Show that sinh⁻¹ x = ln(x + √(x² + 1)).",
+   "ans": "y = sinh⁻¹ x ⇒ eʸ − e⁻ʸ = 2x ⇒ e²ʸ − 2x eʸ − 1 = 0 ⇒ eʸ = x + √(x² + 1) (positive root) ⇒ y = ln(x + √(x² + 1)).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S11",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 15,
+   "diff": "easy",
+   "q": "State the domain and range of f(x) = log₂ x and find f⁻¹(x).",
+   "ans": "Domain (0, ∞), range R; f⁻¹(x) = 2ˣ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S12",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 18,
+   "diff": "medium",
+   "q": "Find the inverse of f(x) = log₃(x − 2) and state its domain and range.",
+   "ans": "y = log₃(x − 2) ⇒ x = 3ʸ + 2 ⇒ f⁻¹(x) = 3ˣ + 2; f⁻¹ has domain R and range (2, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S13",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 20,
+   "diff": "easy",
+   "q": "Given f(x) = √x, find the function after a vertical stretch by factor 2.",
+   "ans": "g(x) = 2√x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S14",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 20,
+   "diff": "medium",
+   "q": "Given f(x) = √x, find the function after a horizontal shift of 3 units to the right followed by a vertical stretch by factor 2.",
+   "ans": "g(x) = 2√(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S15",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 21,
+   "diff": "medium",
+   "q": "Given f(x) = ln x, find the function after shifting 1 unit right, compressing vertically by factor 2 and shifting 3 units up.",
+   "ans": "g(x) = ½ ln(x − 1) + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S16",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 24,
+   "diff": "medium",
+   "q": "Solve ln(x² − 1) = ln(3x − 3).",
+   "ans": "x² − 1 = 3x − 3 ⇒ x² − 3x + 2 = 0 ⇒ x = 1, 2. x = 1 makes the logs undefined, so x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S17",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 24,
+   "diff": "medium",
+   "q": "Solve 2ˣ⁺¹ = 16.",
+   "ans": "x + 1 = 4 ⇒ x = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S18",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 25,
+   "diff": "medium",
+   "q": "Solve the inequality log₂(x − 1) > 3.",
+   "ans": "x − 1 > 8 ⇒ x > 9.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S19",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 28,
+   "diff": "medium",
+   "q": "A population grows as N = 300e^(0.07t), t in hours. Find when the population becomes 600.",
+   "ans": "e^(0.07t) = 2 ⇒ t = ln 2/0.07 ≈ 9.9 hours.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S20",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 30,
+   "diff": "medium",
+   "q": "A sum of Rs. 4000 is invested at 6% per annum compounded annually for 3 years. Find the amount.",
+   "ans": "A = 4000(1.06)³ ≈ Rs. 4764.06.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-S21",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 30,
+   "diff": "medium",
+   "q": "A sound has intensity I = 10⁻⁶ W/m² and reference intensity I₀ = 10⁻¹² W/m². Find the sound level L = 10 log(I/I₀).",
+   "ans": "L = 10 log 10⁶ = 60 dB.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "easy",
+   "q": "Differentiate y = x² cos x with respect to x.",
+   "ans": "y′ = 2x cos x − x² sin x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "medium",
+   "q": "Derive the formula d/dx (sec x) = sec x tan x.",
+   "ans": "sec x = 1/cos x; quotient rule: (0·cos x + sin x)/cos² x = sec x tan x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "medium",
+   "q": "Differentiate y = sin x/(1 + cos x).",
+   "ans": "y′ = [cos x(1 + cos x) + sin² x]/(1 + cos x)² = (1 + cos x)/(1 + cos x)² = 1/(1 + cos x).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "Find dy/dx if y = (sin x + cos x)³.",
+   "ans": "3(sin x + cos x)²(cos x − sin x).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 36,
+   "diff": "medium",
+   "q": "Find f′(x) if f(x) = sin(2ˣ).",
+   "ans": "f′(x) = cos(2ˣ)·2ˣ ln 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S06",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 37,
+   "diff": "medium",
+   "q": "Find dy/dx if x = a cos t, y = b sin t.",
+   "ans": "dy/dx = (b cos t)/(−a sin t) = −(b/a) cot t.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 38,
+   "diff": "medium",
+   "q": "Find dy/dx by implicit differentiation if x² + xy + y² = 7.",
+   "ans": "2x + y + xy′ + 2yy′ = 0 ⇒ y′ = −(2x + y)/(x + 2y).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 38,
+   "diff": "medium",
+   "q": "Find dy/dx if x + tan(xy) = 0.",
+   "ans": "1 + sec²(xy)(y + xy′) = 0 ⇒ y′ = −[1 + y sec²(xy)]/(x sec²(xy)).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S09",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "medium",
+   "q": "Differentiate y = sin⁻¹(x²).",
+   "ans": "y′ = 2x/√(1 − x⁴).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S10",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "medium",
+   "q": "Differentiate y = tan⁻¹(√x).",
+   "ans": "y′ = 1/(1 + x) · 1/(2√x) = 1/(2√x(1 + x)).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S11",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 41,
+   "diff": "easy",
+   "q": "Find dy/dx if y = e^(3x) sin x.",
+   "ans": "y′ = e^(3x)(3 sin x + cos x).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S12",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 41,
+   "diff": "medium",
+   "q": "Find dy/dx if y = 10^(x²).",
+   "ans": "y′ = 10^(x²)·2x ln 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S13",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "Find dy/dx if y = ln(x + √(x² + 1)).",
+   "ans": "y′ = [1 + x/√(x² + 1)]/(x + √(x² + 1)) = 1/√(x² + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S14",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 42,
+   "diff": "medium",
+   "q": "Find dy/dx if y = ln x/x.",
+   "ans": "y′ = (1 − ln x)/x².",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S15",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 44,
+   "diff": "medium",
+   "q": "Find the equation of the tangent to y = x³ − 2x at x = 1.",
+   "ans": "y(1) = −1, y′ = 3x² − 2 = 1; y + 1 = 1(x − 1) ⇒ y = x − 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S16",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 44,
+   "diff": "medium",
+   "q": "Find the equation of the normal to y = x² at (1, 1).",
+   "ans": "Slope of tangent 2, normal −½: y − 1 = −½(x − 1) ⇒ x + 2y − 3 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S17",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 45,
+   "diff": "easy",
+   "q": "Find y₂ if y = x⁴ − 3x² + 4x − 5.",
+   "ans": "y₁ = 4x³ − 6x + 4; y₂ = 12x² − 6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S18",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 45,
+   "diff": "medium",
+   "q": "Find y₂ if y = ln(2x + 3).",
+   "ans": "y₁ = 2/(2x + 3); y₂ = −4/(2x + 3)².",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S19",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 46,
+   "diff": "medium",
+   "q": "If y = e^(2x), show that y₂ − 4y = 0.",
+   "ans": "y₁ = 2e^(2x), y₂ = 4e^(2x) = 4y.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S20",
+   "ch": 2,
+   "sec": "2.9",
+   "page": 48,
+   "diff": "medium",
+   "q": "Find the intervals where f(x) = x² − 6x + 5 is increasing or decreasing.",
+   "ans": "f′(x) = 2x − 6: decreasing on (−∞, 3), increasing on (3, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S21",
+   "ch": 2,
+   "sec": "2.9",
+   "page": 49,
+   "diff": "medium",
+   "q": "Find the stationary points of f(x) = x³ − 3x² + 1.",
+   "ans": "f′ = 3x² − 6x = 0 ⇒ x = 0, 2; points (0, 1) and (2, −3).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S22",
+   "ch": 2,
+   "sec": "2.10",
+   "page": 54,
+   "diff": "medium",
+   "q": "Using the second derivative test, find the local extreme value of f(x) = 8 − 2x².",
+   "ans": "f′ = −4x = 0 ⇒ x = 0; f″ = −4 < 0: local maximum f(0) = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S23",
+   "ch": 2,
+   "sec": "2.11",
+   "page": 56,
+   "diff": "medium",
+   "q": "Find the linear approximation of f(x) = √(x² + 16) at x = 3.",
+   "ans": "f(3) = 5, f′(x) = x/√(x² + 16), f′(3) = 3/5; L(x) = 5 + (3/5)(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S24",
+   "ch": 2,
+   "sec": "2.11",
+   "page": 56,
+   "diff": "medium",
+   "q": "Find the local linear approximation of f(x) = sin x at x = 0 and use it to estimate sin 0.02.",
+   "ans": "L(x) = x; sin 0.02 ≈ 0.02.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S25",
+   "ch": 2,
+   "sec": "2.12",
+   "page": 59,
+   "diff": "easy",
+   "q": "Find the differential dy if y = x³ − 3√x.",
+   "ans": "dy = (3x² − 3/(2√x)) dx.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S26",
+   "ch": 2,
+   "sec": "2.12",
+   "page": 59,
+   "diff": "medium",
+   "q": "Use dy to approximate Δy for y = x² − x when x changes from 3 to 3.02.",
+   "ans": "dy = (2x − 1)dx = 5(0.02) = 0.1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-S27",
+   "ch": 2,
+   "sec": "2.13",
+   "page": 61,
+   "diff": "medium",
+   "q": "The side of a cube is measured as 30 cm with a possible error of 0.1 cm. Estimate the maximum error in its volume.",
+   "ans": "V = x³, dV = 3x² dx = 3(900)(0.1) = 270 cm³.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 72,
+   "diff": "easy",
+   "q": "Find ∫ x²(x + 1/x) dx.",
+   "ans": "∫ (x³ + x) dx = x⁴/4 + x²/2 + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 72,
+   "diff": "easy",
+   "q": "Evaluate ∫ (3x² + 10x + 20) dx.",
+   "ans": "x³ + 5x² + 20x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "medium",
+   "q": "Evaluate ∫ (√x − 1/√x) dx, x > 0.",
+   "ans": "(2/3)x^(3/2) − 2√x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "medium",
+   "q": "Evaluate ∫ tan² x dx.",
+   "ans": "∫ (sec² x − 1) dx = tan x − x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S05",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 73,
+   "diff": "medium",
+   "q": "Evaluate ∫ √(1 − cos 2x) dx (0 < x < π).",
+   "ans": "√(2 sin² x) = √2 sin x; integral −√2 cos x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 77,
+   "diff": "medium",
+   "q": "Find the antiderivative ∫ eˣ/(1 + e²ˣ) dx.",
+   "ans": "Put u = eˣ: ∫ du/(1 + u²) = tan⁻¹(eˣ) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 77,
+   "diff": "medium",
+   "q": "Evaluate ∫ x(7x² + 8)³ dx.",
+   "ans": "u = 7x² + 8, du = 14x dx: (7x² + 8)⁴/56 + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 78,
+   "diff": "medium",
+   "q": "Evaluate ∫ cos x/(1 + sin x) dx.",
+   "ans": "ln|1 + sin x| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 78,
+   "diff": "medium",
+   "q": "Evaluate ∫ (ln x)/x dx.",
+   "ans": "(ln x)²/2 + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S10",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 80,
+   "diff": "medium",
+   "q": "Evaluate ∫ dx/√(4 − x²).",
+   "ans": "Put x = 2 sin θ: sin⁻¹(x/2) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S11",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 81,
+   "diff": "medium",
+   "q": "Evaluate ∫ dx/(9 + x²).",
+   "ans": "(1/3) tan⁻¹(x/3) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 84,
+   "diff": "easy",
+   "q": "Evaluate ∫ ln x dx.",
+   "ans": "x ln x − x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S13",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 84,
+   "diff": "medium",
+   "q": "Evaluate ∫ x cos x dx.",
+   "ans": "x sin x + cos x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S14",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 85,
+   "diff": "medium",
+   "q": "Evaluate ∫ x eˣ dx.",
+   "ans": "x eˣ − eˣ + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S15",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 86,
+   "diff": "medium",
+   "q": "Evaluate ∫ tan⁻¹ x dx.",
+   "ans": "x tan⁻¹ x − ½ ln(1 + x²) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S16",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 90,
+   "diff": "medium",
+   "q": "Evaluate ∫ (5x + 7)/((x + 1)(x + 2)) dx by partial fractions.",
+   "ans": "2/(x + 1) + 3/(x + 2): 2 ln|x + 1| + 3 ln|x + 2| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S17",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 90,
+   "diff": "medium",
+   "q": "Evaluate ∫ dx/(x² − 1).",
+   "ans": "½[1/(x − 1) − 1/(x + 1)]: ½ ln|(x − 1)/(x + 1)| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S18",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 94,
+   "diff": "easy",
+   "q": "Evaluate ∫₁² (x² + x) dx.",
+   "ans": "[x³/3 + x²/2]₁² = (8/3 + 2) − (1/3 + 1/2) = 23/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S19",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 95,
+   "diff": "medium",
+   "q": "Evaluate ∫₀^(π/2) cos x dx.",
+   "ans": "[sin x]₀^(π/2) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S20",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 95,
+   "diff": "medium",
+   "q": "Evaluate ∫₀¹ eˣ dx.",
+   "ans": "e − 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S21",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 96,
+   "diff": "medium",
+   "q": "Evaluate ∫₋₁¹ x³ dx and give the reason for your answer.",
+   "ans": "0, since x³ is an odd function.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S22",
+   "ch": 3,
+   "sec": "3.7.1",
+   "page": 103,
+   "diff": "medium",
+   "q": "Find the area bounded by y = x³, the x-axis and the lines x = 0 and x = 2.",
+   "ans": "∫₀² x³ dx = 4 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S23",
+   "ch": 3,
+   "sec": "3.7.1",
+   "page": 104,
+   "diff": "medium",
+   "q": "Find the area under y = cos x from x = 0 to x = π/2.",
+   "ans": "[sin x]₀^(π/2) = 1 square unit.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S24",
+   "ch": 3,
+   "sec": "3.7.2",
+   "page": 107,
+   "diff": "medium",
+   "q": "Define consumer surplus.",
+   "ans": "The difference between what consumers are willing to pay (area under the demand curve) and what they actually pay at the market price: CS = ∫₀^(Q₀) D(q) dq − P₀Q₀.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S25",
+   "ch": 3,
+   "sec": "3.7.3",
+   "page": 111,
+   "diff": "medium",
+   "q": "Find the volume generated when y = x, 0 ≤ x ≤ 3, is revolved about the x-axis.",
+   "ans": "π∫₀³ x² dx = 9π cubic units.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S26",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 119,
+   "diff": "medium",
+   "q": "Find the average value of f(x) = x² on [0, 3].",
+   "ans": "(1/3)∫₀³ x² dx = (1/3)(9) = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-S27",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 117,
+   "diff": "medium",
+   "q": "The velocity of a particle is v(t) = 3t² m/s. Find the distance covered from t = 0 to t = 2 s.",
+   "ans": "∫₀² 3t² dt = 8 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 124,
+   "diff": "easy",
+   "q": "Write the order and degree of (d²y/dx²)² + 3(dy/dx)³ − y = 0.",
+   "ans": "Order 2, degree 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 124,
+   "diff": "easy",
+   "q": "Define the order and degree of a differential equation.",
+   "ans": "Order: the order of the highest derivative present. Degree: the power of the highest-order derivative when the equation is polynomial in the derivatives.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 125,
+   "diff": "medium",
+   "q": "Show that y = cx − 1 is a solution of x dy/dx = 1 + y.",
+   "ans": "dy/dx = c; x·c = cx = 1 + (cx − 1). ✓",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 125,
+   "diff": "medium",
+   "q": "Form the differential equation of y = A e^(2x) by eliminating A.",
+   "ans": "y′ = 2Ae^(2x) = 2y ⇒ dy/dx − 2y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "easy",
+   "q": "Find the general solution of y dx + x dy = 0.",
+   "ans": "d(xy) = 0 ⇒ xy = c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "Solve dy/dx = y/x.",
+   "ans": "dy/y = dx/x ⇒ ln y = ln x + ln c ⇒ y = cx.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "Solve dy/dx = x/y.",
+   "ans": "y dy = x dx ⇒ y² − x² = c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 129,
+   "diff": "medium",
+   "q": "Solve dy/dx = e^(x − y).",
+   "ans": "eʸ dy = eˣ dx ⇒ eʸ = eˣ + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 130,
+   "diff": "medium",
+   "q": "Solve sec² x tan y dx + sec² y tan x dy = 0.",
+   "ans": "Divide by tan x tan y: ∫ sec² x/tan x dx + ∫ sec² y/tan y dy = 0 ⇒ ln|tan x| + ln|tan y| = ln c ⇒ tan x tan y = c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 130,
+   "diff": "medium",
+   "q": "Show that dy/dx = (x² + y²)/(xy) is homogeneous.",
+   "ans": "Replacing x, y by λx, λy leaves the right side unchanged; it equals (1 + v²)/v with v = y/x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S11",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 134,
+   "diff": "medium",
+   "q": "A particle moves with acceleration a = 2t − 7. Find v in terms of t if v = 10 m/s at t = 0.",
+   "ans": "v = t² − 7t + c; c = 10 ⇒ v = t² − 7t + 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-S12",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 135,
+   "diff": "medium",
+   "q": "A radioactive isotope has a half-life of 12 hours. Write the law of decay and find k.",
+   "ans": "dN/dt = −kN ⇒ N = N₀e^(−kt); ½ = e^(−12k) ⇒ k = ln 2/12 ≈ 0.0578 per hour.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 140,
+   "diff": "easy",
+   "q": "Find the equation of the line through (2, −3) with slope 4.",
+   "ans": "y + 3 = 4(x − 2) ⇒ 4x − y − 11 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 143,
+   "diff": "medium",
+   "q": "Transform 3x + 4y − 12 = 0 into the two-intercept form.",
+   "ans": "3x + 4y = 12 ⇒ x/4 + y/3 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 143,
+   "diff": "medium",
+   "q": "Transform 3x − 4y + 10 = 0 into normal form.",
+   "ans": "Divide by −√(9 + 16) = −5 (to make p > 0): −(3/5)x + (4/5)y = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 146,
+   "diff": "medium",
+   "q": "Find the equation of the median through A of the triangle A(1, 2), B(5, −6), C(7, −2).",
+   "ans": "Midpoint of BC (6, −4); slope (−4 − 2)/(6 − 1) = −6/5; y − 2 = −(6/5)(x − 1) ⇒ 6x + 5y − 16 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 146,
+   "diff": "medium",
+   "q": "Find the equation of the right bisector of the segment joining (1, 3) and (5, 7).",
+   "ans": "Midpoint (3, 5), slope of segment 1, so perpendicular slope −1: x + y − 8 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 148,
+   "diff": "medium",
+   "q": "Find k so that the lines x + y − 4 = 0, 2x − y + 1 = 0 and kx + 2y − 10 = 0 are concurrent.",
+   "ans": "First two meet at (1, 3); k + 6 − 10 = 0 ⇒ k = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S07",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 149,
+   "diff": "medium",
+   "q": "Find the equation of the line through the intersection of x + y = 3 and x − y = 1 and through the origin.",
+   "ans": "Intersection (2, 1); line through (0, 0): x − 2y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S08",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 155,
+   "diff": "medium",
+   "q": "Find the acute angle between the lines y = 2x + 1 and y = −3x + 4.",
+   "ans": "tan θ = |(−3 − 2)/(1 − 6)| = 1 ⇒ θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S09",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 155,
+   "diff": "medium",
+   "q": "Find the angle from the line x − y + 1 = 0 to the line √3x − y + 2 = 0.",
+   "ans": "m₁ = 1, m₂ = √3: tan θ = (√3 − 1)/(1 + √3) = 2 − √3 ⇒ θ = 15°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S10",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 157,
+   "diff": "medium",
+   "q": "Find the area of the triangle formed by A(−3, 2), B(4, −1), C(1, 5).",
+   "ans": "½|−3(−1 − 5) + 4(5 − 2) + 1(2 + 1)| = ½|18 + 12 + 3| = 16.5 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S11",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 159,
+   "diff": "medium",
+   "q": "Find the lines represented by 6x² − 5xy − 4y² = 0.",
+   "ans": "(3x − 4y)(2x + y) = 0 ⇒ 3x − 4y = 0, 2x + y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S12",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 159,
+   "diff": "medium",
+   "q": "Find k so that the lines (k − 8)x² − 9xy + 3ky² = 0 are perpendicular.",
+   "ans": "a + b = 0 ⇒ k − 8 + 3k = 0 ⇒ k = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S13",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 159,
+   "diff": "medium",
+   "q": "Prove that the lines 9y² + 6xy + x² = 0 are coincident.",
+   "ans": "(x + 3y)² = 0; also h² = 9 = ab = 1·9.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S14",
+   "ch": 5,
+   "sec": "5.9",
+   "page": 160,
+   "diff": "medium",
+   "q": "Find the acute angle between the lines x² − 4xy + y² = 0.",
+   "ans": "a = 1, h = −2, b = 1: tan θ = 2√(h² − ab)/(a + b) = 2√3/2 = √3 ⇒ θ = 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-S15",
+   "ch": 5,
+   "sec": "5.10",
+   "page": 161,
+   "diff": "medium",
+   "q": "A(−2, −1) and B(3, 4) are two points on a solar panel roof. Find the slope and the tilt angle.",
+   "ans": "Slope = 5/5 = 1, tilt angle 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 164,
+   "diff": "easy",
+   "q": "Find the equation of the circle with centre (5, 7) and radius 2.",
+   "ans": "(x − 5)² + (y − 7)² = 4 ⇒ x² + y² − 10x − 14y + 70 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 166,
+   "diff": "medium",
+   "q": "Find the centre and radius of x² + y² + 6x − 8y = 0.",
+   "ans": "Centre (−3, 4), radius √(9 + 16) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 167,
+   "diff": "medium",
+   "q": "Find the equation of the circle with (1, 2) and (5, 6) as ends of a diameter.",
+   "ans": "(x − 1)(x − 5) + (y − 2)(y − 6) = 0 ⇒ x² + y² − 6x − 8y + 17 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 176,
+   "diff": "medium",
+   "q": "Find the position of the point (3, 4) with respect to the circle x² + y² − 4x − 6y − 12 = 0.",
+   "ans": "9 + 16 − 12 − 24 − 12 = −23 < 0, so the point is inside.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "Find the equation of the tangent to x² + y² = 25 at (3, 4).",
+   "ans": "3x + 4y = 25.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 174,
+   "diff": "medium",
+   "q": "Find the equations of the tangents to x² + y² = 4 parallel to 3x + 4y + 1 = 0.",
+   "ans": "y = −(3/4)x + c, c² = a²(1 + m²) = 4(25/16) ⇒ c = ±5/2: 3x + 4y ± 10 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 180,
+   "diff": "medium",
+   "q": "Find the length of the tangent from (4, 5) to x² + y² = 16.",
+   "ans": "√(16 + 25 − 16) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 175,
+   "diff": "medium",
+   "q": "Find the equation of the normal to x² + y² = 25 at (3, 4).",
+   "ans": "Normal passes through the centre: y = (4/3)x ⇒ 4x − 3y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S09",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "Find the focus and directrix of the parabola x² = −8y.",
+   "ans": "4a = 8, a = 2, opens downward: focus (0, −2), directrix y = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 184,
+   "diff": "medium",
+   "q": "Write the equation of the parabola with focus (−3, 2) and directrix x = 5.",
+   "ans": "(x + 3)² + (y − 2)² = (x − 5)² ⇒ (y − 2)² = −16(x − 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S11",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 186,
+   "diff": "medium",
+   "q": "Find the equation of the tangent to y² = 12x parallel to y = x + 5.",
+   "ans": "Condition c = a/m with a = 3, m = 1: y = x + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S12",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 190,
+   "diff": "medium",
+   "q": "Find the eccentricity and foci of x²/25 + y²/9 = 1.",
+   "ans": "c = √(25 − 9) = 4: e = 4/5, foci (±4, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S13",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 189,
+   "diff": "medium",
+   "q": "Find the equation of the ellipse with foci (±3, 0) and major axis 10.",
+   "ans": "a = 5, c = 3, b² = 16: x²/25 + y²/16 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S14",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 195,
+   "diff": "medium",
+   "q": "Find the equation of the tangent to x²/16 + y²/9 = 1 at (0, 3).",
+   "ans": "xx₁/16 + yy₁/9 = 1 ⇒ y = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S15",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 200,
+   "diff": "medium",
+   "q": "Find the length of the latus rectum of the hyperbola 9x² − 16y² = 144.",
+   "ans": "x²/16 − y²/9 = 1: 2b²/a = 2(9)/4 = 9/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S16",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 200,
+   "diff": "medium",
+   "q": "Find the foci and eccentricity of x²/16 − y²/9 = 1.",
+   "ans": "c = √(16 + 9) = 5: foci (±5, 0), e = 5/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S17",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 200,
+   "diff": "medium",
+   "q": "Write the equations of the asymptotes of x²/9 − y²/4 = 1.",
+   "ans": "y = ±(2/3)x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-S18",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 211,
+   "diff": "medium",
+   "q": "A parabolic arch has a base of 120 m and a height of 25 m. Find its equation with the vertex at the origin.",
+   "ans": "x² = −4ay through (60, −25): 3600 = 100a ⇒ a = 36; x² = −144y.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 218,
+   "diff": "easy",
+   "q": "Distinguish between distance and displacement.",
+   "ans": "Distance is the length of the path covered (scalar); displacement is the change in position in a definite direction (vector).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "easy",
+   "q": "Define average velocity and instantaneous velocity.",
+   "ans": "Average velocity = total displacement/total time. Instantaneous velocity v = dx/dt, the limit of average velocity as the time interval tends to zero.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "The position of a particle is x(t) = t³ − 6t² + 9t. Find when the particle is momentarily at rest.",
+   "ans": "v = 3t² − 12t + 9 = 3(t − 1)(t − 3) = 0 ⇒ t = 1 s and t = 3 s.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "medium",
+   "q": "The position of a particle is s(t) = 2t³ − 3t² + 4. Find its acceleration at t = 2 s.",
+   "ans": "v = 6t² − 6t, a = 12t − 6 = 18 m/s².",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S05",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 226,
+   "diff": "medium",
+   "q": "A vehicle moving at 36 km/h is stopped by brakes in 5 s. Find the retardation and the distance covered.",
+   "ans": "u = 10 m/s, a = −10/5 = −2 m/s²; s = (u + v)t/2 = 25 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S06",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 226,
+   "diff": "medium",
+   "q": "A train moving at 54 km/h is accelerated uniformly to 90 km/h in 20 s. Find the acceleration and the distance covered.",
+   "ans": "u = 15, v = 25 m/s: a = 0.5 m/s²; s = (15 + 25)(20)/2 = 400 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S07",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 227,
+   "diff": "medium",
+   "q": "A particle starts from rest and reaches 30 km/h in 5 s with uniform acceleration. Find the distance travelled in the last three seconds.",
+   "ans": "v = 25/3 m/s, a = 5/3 m/s². s(5) − s(2) = ½(5/3)(25 − 4) = 17.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S08",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 227,
+   "diff": "medium",
+   "q": "The acceleration of a particle is a(t) = 1/(1 + t), t ≥ 0. If v = 0 at t = 0, find v at t = 5 s.",
+   "ans": "v = ln(1 + t) + c, c = 0; v(5) = ln 6 ≈ 1.79 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S09",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 228,
+   "diff": "medium",
+   "q": "A particle moves with acceleration a = 2t − 7. Find v in terms of t if v = 10 m/s at t = 0.",
+   "ans": "v = t² − 7t + 10.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S10",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 229,
+   "diff": "medium",
+   "q": "A ball is thrown vertically upward with 20 m/s. Find the maximum height and the time to reach it.",
+   "ans": "h = u²/2g = 400/19.6 ≈ 20.4 m; t = u/g ≈ 2.04 s.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S11",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 229,
+   "diff": "medium",
+   "q": "A stone is dropped from a cliff and hits the ground after 3 s. Find the height of the cliff and the speed on hitting the ground.",
+   "ans": "h = ½(9.8)(9) = 44.1 m; v = 9.8 × 3 = 29.4 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-S12",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 230,
+   "diff": "medium",
+   "q": "With what speed must a ball be thrown upward to reach a height of 40 m?",
+   "ans": "u² = 2gh = 784 ⇒ u = 28 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 233,
+   "diff": "easy",
+   "q": "State the Location of Root Theorem.",
+   "ans": "If f is continuous on [a, b] and f(a) and f(b) have opposite signs, then f(x) = 0 has at least one root in (a, b).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 233,
+   "diff": "medium",
+   "q": "Show that x³ − x − 1 = 0 has a root between 1 and 2.",
+   "ans": "f(1) = −1 < 0, f(2) = 5 > 0 and f is continuous, so a root lies in (1, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 234,
+   "diff": "medium",
+   "q": "Find an interval of length 1 containing the real root of f(x) = x³ − 3x − 10 by locating a sign change.",
+   "ans": "f(2) = −4 < 0, f(3) = 8 > 0: the root lies in [2, 3].",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 237,
+   "diff": "medium",
+   "q": "Perform two iterations of the bisection method for x³ − 3x − 10 = 0 in [2, 3].",
+   "ans": "c₁ = 2.5, f(2.5) = −1.875 < 0 ⇒ [2.5, 3]; c₂ = 2.75, f(2.75) ≈ 2.55 > 0 ⇒ root in [2.5, 2.75].",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 237,
+   "diff": "medium",
+   "q": "Perform two iterations of the bisection method for x³ − x − 1 = 0 in [1, 2].",
+   "ans": "c₁ = 1.5, f = 0.875 > 0 ⇒ [1, 1.5]; c₂ = 1.25, f ≈ −0.297 < 0 ⇒ root in [1.25, 1.5].",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 239,
+   "diff": "medium",
+   "q": "Use one step of the Regula-Falsi method to approximate √3 as the root of x² − 3 = 0 in [1, 2].",
+   "ans": "c = (1·1 − 2·(−2))/(1 − (−2)) = 5/3 ≈ 1.667.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S07",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 241,
+   "diff": "medium",
+   "q": "Write the Newton–Raphson formula for finding √N.",
+   "ans": "f(x) = x² − N: xₙ₊₁ = xₙ − (xₙ² − N)/(2xₙ) = ½(xₙ + N/xₙ).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 241,
+   "diff": "medium",
+   "q": "Find one Newton–Raphson iterate for eˣ − 4x = 0 starting at x₀ = 2.",
+   "ans": "x₁ = 2 − (e² − 8)/(e² − 4) ≈ 2 − (−0.611)/3.389 ≈ 2.180.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 242,
+   "diff": "medium",
+   "q": "Find one Newton–Raphson iterate for x³ + 2x − 5 = 0 with x₀ = 1.5.",
+   "ans": "f(1.5) = 1.375, f′(1.5) = 8.75; x₁ = 1.5 − 0.157 ≈ 1.343.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S10",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 244,
+   "diff": "medium",
+   "q": "Use the trapezoidal rule with n = 4 to approximate ∫₀⁴ √x dx.",
+   "ans": "h = 1: ½[0 + 2 + 2(1 + 1.4142 + 1.7321)] = ½(10.2926) ≈ 5.146.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S11",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 245,
+   "diff": "medium",
+   "q": "Use the trapezoidal rule with n = 4 to approximate ∫₀² x² dx and compare with the exact value.",
+   "ans": "h = 0.5: 0.25[0 + 4 + 2(0.25 + 1 + 2.25)] = 0.25(11) = 2.75; exact 8/3 ≈ 2.667.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-S12",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 245,
+   "diff": "medium",
+   "q": "Use the trapezoidal rule with n = 4 to approximate ∫₀¹ dx/(1 + x).",
+   "ans": "h = 0.25: 0.125[1 + 0.5 + 2(0.8 + 0.6667 + 0.5714)] ≈ 0.697 (exact ln 2 ≈ 0.693).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 255,
+   "diff": "easy",
+   "q": "Find the principal value of sin⁻¹(√3/2).",
+   "ans": "π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 258,
+   "diff": "easy",
+   "q": "Find the principal value of tan⁻¹(−√3).",
+   "ans": "−π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 256,
+   "diff": "medium",
+   "q": "Find the principal value of cos⁻¹(−√3/2).",
+   "ans": "5π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 262,
+   "diff": "medium",
+   "q": "Find the principal value of cosec⁻¹(−√2).",
+   "ans": "−π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 255,
+   "diff": "medium",
+   "q": "Find the domain of f(x) = sin⁻¹(5x − 3).",
+   "ans": "−1 ≤ 5x − 3 ≤ 1 ⇒ 2/5 ≤ x ≤ 4/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 256,
+   "diff": "medium",
+   "q": "Find the domain of g(x) = cos⁻¹(ln x).",
+   "ans": "−1 ≤ ln x ≤ 1 ⇒ 1/e ≤ x ≤ e.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 256,
+   "diff": "medium",
+   "q": "Find the value of sin(cos⁻¹(3/5)) without using a calculator.",
+   "ans": "cos θ = 3/5, θ ∈ [0, π] ⇒ sin θ = 4/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S08",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 258,
+   "diff": "medium",
+   "q": "Find the value of tan(sin⁻¹(5/13)).",
+   "ans": "sin θ = 5/13, cos θ = 12/13 ⇒ tan θ = 5/12.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S09",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 269,
+   "diff": "medium",
+   "q": "Prove that cos(sin⁻¹ x) = √(1 − x²).",
+   "ans": "Let θ = sin⁻¹ x ∈ [−π/2, π/2], so cos θ ≥ 0 and cos θ = √(1 − sin² θ) = √(1 − x²).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 270,
+   "diff": "medium",
+   "q": "Show that tan⁻¹(1/2) + tan⁻¹(1/3) = π/4.",
+   "ans": "tan⁻¹((1/2 + 1/3)/(1 − 1/6)) = tan⁻¹(1) = π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S11",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 270,
+   "diff": "medium",
+   "q": "Show that 2 tan⁻¹(1/3) = tan⁻¹(3/4).",
+   "ans": "2 tan⁻¹ x = tan⁻¹(2x/(1 − x²)) = tan⁻¹((2/3)/(8/9)) = tan⁻¹(3/4).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-S12",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 269,
+   "diff": "medium",
+   "q": "Prove that sin⁻¹ x + cos⁻¹ x = π/2.",
+   "ans": "Let sin⁻¹ x = θ; then x = cos(π/2 − θ) with π/2 − θ ∈ [0, π], so cos⁻¹ x = π/2 − θ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 274,
+   "diff": "easy",
+   "q": "Solve sin x = 1/√2.",
+   "ans": "x = π/4 + 2nπ or 3π/4 + 2nπ, n ∈ Z.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 274,
+   "diff": "easy",
+   "q": "Solve 2 cos x = −1.",
+   "ans": "cos x = −½: x = 2π/3 + 2nπ or 4π/3 + 2nπ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 275,
+   "diff": "medium",
+   "q": "Solve 3 tan² x = 1.",
+   "ans": "tan x = ±1/√3 ⇒ x = nπ ± π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 275,
+   "diff": "medium",
+   "q": "Solve 2 cos² x − 3 cos x + 1 = 0.",
+   "ans": "(2 cos x − 1)(cos x − 1) = 0 ⇒ x = 2nπ ± π/3 or x = 2nπ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 275,
+   "diff": "medium",
+   "q": "Solve sin² x − 3 cos² x = 0.",
+   "ans": "tan² x = 3 ⇒ x = nπ ± π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 276,
+   "diff": "medium",
+   "q": "Solve √2 cos x sin x − sin x = 0.",
+   "ans": "sin x(√2 cos x − 1) = 0 ⇒ x = nπ or x = 2nπ ± π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 276,
+   "diff": "medium",
+   "q": "Solve 2 cos x sin x − sin x = 0.",
+   "ans": "sin x(2 cos x − 1) = 0 ⇒ x = nπ or x = 2nπ ± π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S08",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 276,
+   "diff": "medium",
+   "q": "Solve cos 2x = cos x.",
+   "ans": "2cos² x − cos x − 1 = 0 ⇒ cos x = 1 or −½ ⇒ x = 2nπ or 2nπ ± 2π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S09",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 277,
+   "diff": "medium",
+   "q": "Solve 9 − 3 cosec² x = 5.",
+   "ans": "cosec² x = 4/3 ⇒ sin² x = 3/4 ⇒ x = nπ ± π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S10",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 277,
+   "diff": "medium",
+   "q": "Solve sin 2x − √3 cos x = 0.",
+   "ans": "cos x(2 sin x − √3) = 0 ⇒ x = (2n + 1)π/2, or x = π/3 + 2nπ, 2π/3 + 2nπ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S11",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 282,
+   "diff": "medium",
+   "q": "A person 20 m from the foot of a tree sees its top at an angle of elevation of 30°. Find the height of the tree.",
+   "ans": "h = 20 tan 30° = 20/√3 ≈ 11.55 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-S12",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 283,
+   "diff": "medium",
+   "q": "A ladder 10 m long reaches a window 8 m high. Find the angle the ladder makes with the ground.",
+   "ans": "sin θ = 8/10 ⇒ θ = sin⁻¹(0.8) ≈ 53.1°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 287,
+   "diff": "easy",
+   "q": "Give two real-life examples where vector-valued functions are necessary.",
+   "ans": "The path of a projectile or a drone (position changes in direction and magnitude with time), and the motion of a planet or satellite in orbit.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 287,
+   "diff": "easy",
+   "q": "Distinguish between a scalar function and a vector-valued function.",
+   "ans": "A scalar function gives a number, e.g. f(t) = t² + 1; a vector-valued function gives a vector, e.g. r(t) = t i + t² j.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S03",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 287,
+   "diff": "easy",
+   "q": "Given x(t) = t² + 1 and y(t) = √t, construct r(t).",
+   "ans": "r(t) = (t² + 1) i + √t j.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 288,
+   "diff": "medium",
+   "q": "Construct a vector function for a particle moving in a circle of radius 3 centred at the origin.",
+   "ans": "r(t) = 3 cos t i + 3 sin t j, 0 ≤ t ≤ 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S05",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 288,
+   "diff": "medium",
+   "q": "Write a vector function for a car moving along the parabola y = x².",
+   "ans": "r(t) = t i + t² j.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 288,
+   "diff": "medium",
+   "q": "Create a 3D vector function for a drone flying upward in a spiral (helix).",
+   "ans": "r(t) = cos t i + sin t j + t k.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S07",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 288,
+   "diff": "medium",
+   "q": "Find the domain of r(t) = √t i + ln(t − 1) j.",
+   "ans": "t ≥ 0 and t > 1 ⇒ domain (1, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S08",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 289,
+   "diff": "medium",
+   "q": "Find the domain of r(t) = (1/(t − 2)) i + √(9 − t²) j.",
+   "ans": "t ≠ 2 and −3 ≤ t ≤ 3 ⇒ [−3, 2) ∪ (2, 3].",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S09",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 289,
+   "diff": "medium",
+   "q": "Find the domain of r(t) = ln t i + eᵗ j + √(t + 1) k.",
+   "ans": "t > 0 and t ≥ −1 ⇒ (0, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S10",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "q": "Find the first derivative of r(t) = (t² + 1) i + (t³ + t² + 3t) j.",
+   "ans": "r′(t) = 2t i + (3t² + 2t + 3) j.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S11",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "q": "Find r′(0) if r(t) = t e⁻ᵗ i + cos 3t j + ln(1 + t²) k.",
+   "ans": "r′(t) = (1 − t)e⁻ᵗ i − 3 sin 3t j + 2t/(1 + t²) k; r′(0) = i.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S12",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "q": "Find r′(t) if r(t) = sin 2t i + e³ᵗ j + t³ k.",
+   "ans": "r′(t) = 2 cos 2t i + 3e³ᵗ j + 3t² k.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S13",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 292,
+   "diff": "medium",
+   "q": "Find r″(t) if r(t) = t³ i + cos t j.",
+   "ans": "r′ = 3t² i − sin t j; r″ = 6t i − cos t j.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-S14",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 292,
+   "diff": "medium",
+   "q": "If r(t) = t i + t² j and s(t) = t² i + t j, find d/dt [r(t) · s(t)].",
+   "ans": "r · s = t³ + t³ = 2t³ ⇒ derivative 6t².",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "M12-C1-LA01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 1,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Sketch the graph of y = 2x² + x − 3 by factorization, showing intercepts and the vertex.",
+   "ans": "y = (2x + 3)(x − 1): x-intercepts −3/2, 1; y-intercept −3; vertex at x = −1/4, y = 2(1/16) − 1/4 − 3 = −25/8; opens upward.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LA02",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 10,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that (i) cosh 2x = cosh² x + sinh² x (ii) sinh(x + y) = sinh x cosh y + cosh x sinh y.",
+   "ans": "(i) [(eˣ + e⁻ˣ)² + (eˣ − e⁻ˣ)²]/4 = (2e²ˣ + 2e⁻²ˣ)/4 = cosh 2x. (ii) Expand the right side: [(eˣ − e⁻ˣ)(eʸ + e⁻ʸ) + (eˣ + e⁻ˣ)(eʸ − e⁻ʸ)]/4 = (2eˣ⁺ʸ − 2e⁻ˣ⁻ʸ)/4 = sinh(x + y).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LA03",
+   "ch": 1,
+   "sec": "1.5.3",
+   "page": 13,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that tanh⁻¹ x = ½ ln((1 + x)/(1 − x)), |x| < 1.",
+   "ans": "y = tanh⁻¹ x ⇒ x = (e²ʸ − 1)/(e²ʸ + 1) ⇒ e²ʸ(1 − x) = 1 + x ⇒ y = ½ ln((1 + x)/(1 − x)).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LA04",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 25,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve the equation 3ˣ⁺¹ − 2·9ˣ + 9 = 0.",
+   "ans": "Put u = 3ˣ: 3u − 2u² + 9 = 0 ⇒ 2u² − 3u − 9 = 0 ⇒ (2u + 3)(u − 3) = 0; u = 3 (u > 0) ⇒ x = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LA05",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 26,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve the inequality log₃(x − 1) > log₃(5 − x).",
+   "ans": "Need x > 1, x < 5 and x − 1 > 5 − x ⇒ x > 3. Solution 3 < x < 5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 37,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If x = a sec t and y = b tan t, show that dy/dx = (b/a) cosec t and d²y/dx² = −b/(a² tan³ t).",
+   "ans": "dx/dt = a sec t tan t, dy/dt = b sec² t: y′ = b sec t/(a tan t) = (b/a) cosec t. d/dt[(b/a) cosec t] = −(b/a) cosec t cot t; divide by a sec t tan t: −b/(a² tan³ t).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Differentiate (i) y = sin⁻¹(2x√(1 − x²)) for |x| < 1/√2 (ii) y = tan⁻¹((1 + x)/(1 − x)).",
+   "ans": "(i) Put x = sin θ: y = 2θ = 2 sin⁻¹ x ⇒ y′ = 2/√(1 − x²). (ii) Put x = tan θ: y = π/4 + θ ⇒ y′ = 1/(1 + x²).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA03",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 44,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equations of the tangent and the normal to the curve y = x² − 3x + 2 at the point where it cuts the y-axis.",
+   "ans": "Point (0, 2); y′ = 2x − 3 = −3. Tangent y − 2 = −3x ⇒ 3x + y − 2 = 0. Normal y − 2 = x/3 ⇒ x − 3y + 6 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA04",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 46,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If y = a cos(ln x) + b sin(ln x), show that x²y₂ + xy₁ + y = 0.",
+   "ans": "xy₁ = −a sin(ln x) + b cos(ln x). Differentiate: xy₂ + y₁ = [−a cos(ln x) − b sin(ln x)]/x = −y/x ⇒ x²y₂ + xy₁ + y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA05",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 46,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If y = eᵃˣ sin bx, show that y₂ − 2ay₁ + (a² + b²)y = 0.",
+   "ans": "y₁ = ay + beᵃˣ cos bx; y₂ = ay₁ + abeᵃˣ cos bx − b²y = ay₁ + a(y₁ − ay) − b²y. Hence y₂ − 2ay₁ + (a² + b²)y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA06",
+   "ch": 2,
+   "sec": "2.10",
+   "page": 54,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Using the second derivative test, find the local extreme values of f(x) = x⁴ − 8x² + 2.",
+   "ans": "f′ = 4x³ − 16x = 4x(x² − 4) = 0 ⇒ x = 0, ±2. f″ = 12x² − 16: f″(0) = −16 < 0 ⇒ local max f(0) = 2; f″(±2) = 32 > 0 ⇒ local min f(±2) = 16 − 32 + 2 = −14.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA07",
+   "ch": 2,
+   "sec": "2.11",
+   "page": 57,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the linear approximation of f(x) = √(x + 1) at x = 3 and use it to approximate √4.1 and √3.9.",
+   "ans": "f(3) = 2, f′(3) = 1/4: L(x) = 2 + (x − 3)/4. √4.1 = f(3.1) ≈ 2.025, √3.9 = f(2.9) ≈ 1.975.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA08",
+   "ch": 2,
+   "sec": "2.14",
+   "page": 64,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find two positive integers whose sum is 12 and the product of one with the square of the other is maximum.",
+   "ans": "P = x²(12 − x); P′ = 24x − 3x² = 0 ⇒ x = 8; P″ = 24 − 6x < 0. Numbers 8 and 4 (P = 256).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA09",
+   "ch": 2,
+   "sec": "2.14",
+   "page": 66,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "From a 40 cm by 25 cm sheet, equal squares are cut from the corners and the sides folded up to make an open box. Find the side of the square for maximum volume.",
+   "ans": "V = x(40 − 2x)(25 − 2x) = 4x³ − 130x² + 1000x; V′ = 12x² − 260x + 1000 = 0 ⇒ 3x² − 65x + 250 = 0 ⇒ x = 5 or 50/3; x = 50/3 is not admissible (25 − 2x < 0). V″(5) = 24(5) − 260 < 0, so x = 5 cm (V = 2250 cm³).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA10",
+   "ch": 2,
+   "sec": "2.14",
+   "page": 66,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A closed cylindrical tank must have volume 54π m³. Find the radius and height that minimize the surface area.",
+   "ans": "πr²h = 54π ⇒ h = 54/r². S = 2πr² + 2πrh = 2πr² + 108π/r; S′ = 4πr − 108π/r² = 0 ⇒ r³ = 27 ⇒ r = 3, h = 6. S″ > 0, so minimum when h = 2r.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA11",
+   "ch": 2,
+   "sec": "2.14",
+   "page": 67,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The perimeter of a triangle is 16 cm and one side is 6 cm. Find the other sides for maximum area.",
+   "ans": "Other sides x and 10 − x, s = 8. A² = 8(2)(8 − x)(x − 2) = 16(8 − x)(x − 2), maximum when (8 − x)(x − 2) is maximum ⇒ x = 5. Sides 5 cm and 5 cm, area 12 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 81,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate ∫ √(a² − x²) dx using a trigonometric substitution.",
+   "ans": "x = a sin θ: ∫ a² cos² θ dθ = (a²/2)(θ + sin θ cos θ) = (a²/2) sin⁻¹(x/a) + (x/2)√(a² − x²) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 86,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate ∫ eˣ sin x dx.",
+   "ans": "I = −eˣ cos x + ∫ eˣ cos x dx = −eˣ cos x + eˣ sin x − I ⇒ I = (eˣ/2)(sin x − cos x) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA03",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 85,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate ∫ x² eˣ dx.",
+   "ans": "x²eˣ − 2∫ x eˣ dx = x²eˣ − 2(x − 1)eˣ = eˣ(x² − 2x + 2) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA04",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 91,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate ∫ (x² + 1)/((x − 1)(x + 1)(x + 2)) dx.",
+   "ans": "A/(x − 1) + B/(x + 1) + C/(x + 2): A = 2/(2·3) = 1/3, B = 2/(−2·1) = −1, C = 5/(−3·−1) = 5/3. Integral (1/3)ln|x − 1| − ln|x + 1| + (5/3)ln|x + 2| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA05",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 97,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate (i) ∫₀^(π/4) sec² x dx (ii) ∫₁ᵉ (ln x)/x dx.",
+   "ans": "(i) [tan x]₀^(π/4) = 1. (ii) [(ln x)²/2]₁ᵉ = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA06",
+   "ch": 3,
+   "sec": "3.7.1",
+   "page": 104,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the area bounded by the parabola y = x² − 6x + 8, the lines x = 2, x = 4 and the x-axis.",
+   "ans": "The curve is below the axis on (2, 4). ∫₂⁴ (x² − 6x + 8) dx = [x³/3 − 3x² + 8x]₂⁴ = (64/3 − 48 + 32) − (8/3 − 12 + 16) = 16/3 − 20/3 = −4/3; area = 4/3 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LA07",
+   "ch": 3,
+   "sec": "3.7.1",
+   "page": 105,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the area enclosed between y = x² and y = x.",
+   "ans": "Intersections x = 0, 1. Area = ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6 square unit.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 168,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the circle passing through (4, 5), (−4, −3) and (8, −3).",
+   "ans": "x² + y² + 2gx + 2fy + c = 0. Subtracting pairs: (−4, −3), (8, −3) ⇒ g = −2; (4, 5) and (−4, −3): 16g + 16f = −16 ⇒ f = 1. Then 16 + 25 − 16 + 10 + c = 0 ⇒ c = −35. x² + y² − 4x + 2y − 35 = 0 (centre (2, −1), radius √40).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 169,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the circle passing through (1, 3) and (2, −1) with its centre on the line 2x + y − 4 = 0.",
+   "ans": "Centre (h, 4 − 2h): (h − 1)² + (1 − 2h)² = (h − 2)² + (5 − 2h)² ⇒ −6h + 2 = −24h + 29 ⇒ h = 3/2, k = 1. r² = 1/4 + 4 = 17/4. (x − 3/2)² + (y − 1)² = 17/4 ⇒ x² + y² − 3x − 2y − 1 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 174,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that the line 4x + 3y − 25 = 0 touches the circle x² + y² = 25 and find the point of contact.",
+   "ans": "Distance from origin 25/5 = 5 = radius, so it is a tangent. The point of contact is the foot of the perpendicular from O: (4·25/25, 3·25/25) = (4, 3); check 16 + 9 = 25.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 186,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equations of the tangent and normal to the parabola y² = 4ax at (at², 2at).",
+   "ans": "Tangent: y(2at) = 2a(x + at²) ⇒ ty = x + at². Normal slope −t: y − 2at = −t(x − at²) ⇒ y + tx = 2at + at³.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 189,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the ellipse as the locus of points P(x, y) such that the sum of the distances from P to (−3, 0) and (3, 0) is 10.",
+   "ans": "2a = 10 ⇒ a = 5, c = 3, b² = 25 − 9 = 16: x²/25 + y²/16 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA06",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 202,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the centre, foci, eccentricity, vertices and directrices of 16x² − 9y² = 144.",
+   "ans": "x²/9 − y²/16 = 1: centre (0, 0), c = 5, foci (±5, 0), e = 5/3, vertices (±3, 0), directrices x = ±9/5.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LA06",
+   "ch": 1,
+   "sec": "1.9",
+   "page": 22,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Draw the graph of f(x) = |x| and find the equation after applying in order: a shift of 7 units to the right, a horizontal compression by factor 2, a downward shift of 6 units and a vertical compression by factor 2.",
+   "ans": "|x − 7| → |2x − 7| → |2x − 7| − 6 → g(x) = ½(|2x − 7| − 6) = ½|2x − 7| − 3. The V-shaped graph has its vertex moved from (0, 0) to (3.5, −3).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LA12",
+   "ch": 2,
+   "sec": "2.10",
+   "page": 55,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the local extreme values of f(x) = x³ − 6x² + 9x + 1 by the second derivative test.",
+   "ans": "f′ = 3(x − 1)(x − 3) = 0 ⇒ x = 1, 3. f″ = 6x − 12: f″(1) = −6 ⇒ local max f(1) = 5; f″(3) = 6 ⇒ local min f(3) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LA07",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 203,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the hyperbola with foci (±5, 0) and vertices (±3, 0); also find its eccentricity, latus rectum and asymptotes.",
+   "ans": "a = 3, c = 5, b² = 16: x²/9 − y²/16 = 1; e = 5/3; latus rectum 2b²/a = 32/3; asymptotes y = ±(4/3)x.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LA01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 130,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve (y² + 2xy) dx + x² dy = 0.",
+   "ans": "Homogeneous; y = vx: dy/dx = −(v² + 2v) ⇒ v + x dv/dx = −v² − 2v ⇒ x dv/dx = −v(v + 3) ⇒ ∫ dv/(v(v + 3)) = −∫ dx/x ⇒ (1/3)ln|v/(v + 3)| = −ln x + c ⇒ v/(v + 3) = C/x³ ⇒ x³y = C(y + 3x).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LA02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 136,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "In a culture there were 1000 bacteria initially and 900 after five hours. Assuming exponential change, find the number after 10 hours.",
+   "ans": "N = 1000e^(kt); e^(5k) = 0.9. After 10 h: N = 1000(0.9)² = 810.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LA01",
+   "ch": 5,
+   "sec": "5.8",
+   "page": 159,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the joint equation of the lines through the origin perpendicular to the lines x² − 5xy + 4y² = 0.",
+   "ans": "Given lines x = y and x = 4y, slopes 1 and 1/4. Perpendicular slopes −1 and −4: (x + y)(4x + y) = 0 ⇒ 4x² + 5xy + y² = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LA02",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the line through the point of intersection of 2x + y − 5 = 0 and x − y − 1 = 0 and perpendicular to 3x − 4y + 2 = 0.",
+   "ans": "Intersection (2, 1). Perpendicular slope −4/3: y − 1 = −(4/3)(x − 2) ⇒ 4x + 3y − 11 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LB01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 130,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve the differential equation (x² + 3y²) dx − 2xy dy = 0.",
+   "ans": "Homogeneous; y = vx: dy/dx = (1 + 3v²)/(2v) ⇒ x dv/dx = (1 + v²)/(2v) ⇒ ∫ 2v dv/(1 + v²) = ∫ dx/x ⇒ ln(1 + v²) = ln cx ⇒ x² + y² = cx³.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LB02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 131,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve the initial value problem dy/dx − x = xy²; y(0) = 1.",
+   "ans": "dy/dx = x(1 + y²) ⇒ tan⁻¹ y = x²/2 + c; y(0) = 1 ⇒ c = π/4. y = tan(x²/2 + π/4).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LB03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 131,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve ds/dt + 2st = 0 given s = 4 when t = 0.",
+   "ans": "ds/s = −2t dt ⇒ ln s = −t² + c ⇒ s = Ae^(−t²); A = 4 ⇒ s = 4e^(−t²).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LB04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 136,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The number of bacteria in a culture is now 1000; three hours ago it was 750. Assuming exponential growth, find the growth rate k and the time when the number will be 2000.",
+   "ans": "1000 = 750e^(3k) ⇒ k = (1/3) ln(4/3) ≈ 0.0959. 2000 = 1000e^(kt) ⇒ t = ln 2/k ≈ 7.23 hours from now.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C4-LB05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 137,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A radioactive isotope has a half-life of 12 hours and an initial mass of 160 g. Find the mass after 36 hours and when 10 g will remain.",
+   "ans": "N = 160(½)^(t/12). After 36 h: 160/8 = 20 g. 10 = 160(½)^(t/12) ⇒ (½)^(t/12) = 1/16 ⇒ t = 48 hours.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LB01",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 147,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The vertices of △PQR are P(1, 2), Q(5, −6) and R(7, −2). Find the equations of all three medians.",
+   "ans": "Mid QR (6, −4): PM: 6x + 5y − 16 = 0. Mid PR (4, 0): through Q(5, −6), slope −6: 6x + y − 24 = 0. Mid PQ (3, −2): through R(7, −2): y + 2 = 0. All meet at the centroid (13/3, −2).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LB02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 147,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equations of the altitudes of the triangle A(−3, −7), B(4, 5), C(−1, 2) and show they are concurrent.",
+   "ans": "Slope BC = 3/5 ⇒ altitude from A: 5x + 3y + 36 = 0. Slope CA = 9/2 ⇒ altitude from B: 2x + 9y − 53 = 0. Slope AB = 12/7 ⇒ altitude from C: 7x + 12y − 17 = 0. Solving the first two: x = −161/13, y = 337/39; this point also satisfies 7x + 12y − 17 = 0, so the altitudes are concurrent at the orthocentre (−161/13, 337/39).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LB03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 148,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Check whether the lines 2x + 3y − 7 = 0, 4x − y − 5 = 0 and 6x + 2y − 12 = 0 are concurrent; if so, find the point of concurrency.",
+   "ans": "First two: from 4x − y = 5, y = 4x − 5; 2x + 12x − 15 = 7 ⇒ x = 11/7, y = 9/7. Third: 66/7 + 18/7 − 84/7 = 0 ✓. Concurrent at (11/7, 9/7).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LB04",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 156,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the interior angles of the triangle with vertices A(−2, 11), B(−6, −3), C(4, −9).",
+   "ans": "m_AB = 14/4 = 7/2, m_BC = −6/10 = −3/5, m_CA = 20/(−6) = −10/3. Using tan θ = (m₂ − m₁)/(1 + m₁m₂) taken round the triangle: tan A = 41/64 ⇒ A ≈ 32.6°; at B the lines BC and BA give tan = −41/11, so the interior angle B ≈ 180° − 75.0° = 105.0°; C = 180° − A − B ≈ 42.3°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C5-LB05",
+   "ch": 5,
+   "sec": "5.9",
+   "page": 160,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the lines represented by 2x² − 7xy + 3y² = 0 and the angle between them.",
+   "ans": "(2x − y)(x − 3y) = 0: y = 2x, y = x/3. tan θ = 2√(h² − ab)/(a + b) = 2√(49/4 − 6)/5 = 2(5/2)/5 = 1 ⇒ θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LB01",
+   "ch": 2,
+   "sec": "2.9",
+   "page": 48,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Determine the intervals where f(x) = x³ + 3x² − 9x + 2 is increasing or decreasing.",
+   "ans": "f′ = 3(x + 3)(x − 1): increasing on (−∞, −3) and (1, ∞), decreasing on (−3, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C2-LB02",
+   "ch": 2,
+   "sec": "2.12",
+   "page": 60,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use differentials to approximate (i) ∛28 (ii) (33)^(1/5).",
+   "ans": "(i) y = x^(1/3), x = 27, dx = 1: dy = 1/(3·9) ≈ 0.037 ⇒ ∛28 ≈ 3.037. (ii) y = x^(1/5), x = 32, dx = 1: dy = 1/(5·16) = 0.0125 ⇒ (33)^(1/5) ≈ 2.0125.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LB01",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 30,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A culture grows as N = 150e^(kt), t in hours. After 10 hours N = 250. Find k and the population after 20 hours.",
+   "ans": "e^(10k) = 5/3 ⇒ k = (1/10) ln(5/3) ≈ 0.0511. N(20) = 150(5/3)² ≈ 416.7.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LB01",
+   "ch": 3,
+   "sec": "3.8",
+   "page": 117,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A particle moves with velocity v(t) = t² − 4t + 3 m/s. Find the displacement and the total distance travelled from t = 0 to t = 3 s.",
+   "ans": "Displacement ∫₀³ v dt = 9 − 18 + 9 = 0. v < 0 on (1, 3): distance = ∫₀¹ v dt − ∫₁³ v dt = 4/3 + 4/3 = 8/3 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LB01",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 212,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The cables of a suspension bridge hang in a parabola. The towers are 200 m apart and the cable is 40 m above the road at the towers and touches the road midway. Find the equation of the cable and its height 50 m from the centre.",
+   "ans": "Vertex (0, 0): x² = 4ay through (100, 40): 10000 = 160a ⇒ x² = 250y. At x = 50: y = 2500/250 = 10 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C1-LB02",
+   "ch": 1,
+   "sec": "1.10",
+   "page": 25,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve 2ˣ + 2²⁻ˣ = 5.",
+   "ans": "u = 2ˣ: u + 4/u = 5 ⇒ u² − 5u + 4 = 0 ⇒ u = 1, 4 ⇒ x = 0, 2.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C3-LB02",
+   "ch": 3,
+   "sec": "3.7.3",
+   "page": 112,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the volume of the solid generated by revolving y = √x, 0 ≤ x ≤ 4, about the x-axis.",
+   "ans": "π∫₀⁴ x dx = π[x²/2]₀⁴ = 8π cubic units.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C6-LB02",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 191,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the centre, foci, eccentricity, vertices and directrices of 9x² + 25y² = 225.",
+   "ans": "x²/25 + y²/9 = 1: centre (0, 0), c = 4, foci (±4, 0), e = 4/5, vertices (±5, 0), directrices x = ±a/e = ±25/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LA01",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 227,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A train starts from rest and accelerates uniformly at 0.5 m/s² for 40 s, then moves uniformly for 2 minutes and finally comes to rest with uniform retardation in 20 s. Find the total distance.",
+   "ans": "v = 20 m/s. s₁ = ½(0.5)(1600) = 400 m; s₂ = 20(120) = 2400 m; s₃ = (20/2)(20) = 200 m. Total 3000 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LA01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 233,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that 3x + sin x − eˣ = 0 has a root in [0, 1] and find it correct to two decimal places by the bisection method.",
+   "ans": "f(0) = −1, f(1) ≈ 1.123. Midpoints 0.5 (+0.33), 0.25 (−0.28), 0.375 (+0.03), 0.3125 (−0.12), 0.34375 (−0.04), 0.359 (−0.005), 0.367 (+0.01) ⇒ root ≈ 0.36.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-LA01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 256,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the domains of (i) sin⁻¹(5x − 3) (ii) cos⁻¹(ln x) (iii) sec⁻¹(x + 2), and the principal value of sec⁻¹(2).",
+   "ans": "(i) [2/5, 4/5] (ii) [1/e, e] (iii) |x + 2| ≥ 1 ⇒ x ≤ −3 or x ≥ −1. sec⁻¹ 2 = π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-LA01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 277,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve sin x + sin 3x = 0 and list the solutions in [0, 2π].",
+   "ans": "2 sin 2x cos x = 0 ⇒ sin 2x = 0 or cos x = 0 ⇒ x = nπ/2. In [0, 2π]: 0, π/2, π, 3π/2, 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-LA01",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 291,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "For r(t) = (t² + 1) i + eᵗ j + sin 2t k, find r′(t), r″(t) and r′(0).",
+   "ans": "r′ = 2t i + eᵗ j + 2 cos 2t k; r″ = 2 i + eᵗ j − 4 sin 2t k; r′(0) = j + 2k.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-LA02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 289,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the domain and the vector derivative of r(t) = √(t − 1) i + ln(4 − t) j + t² k.",
+   "ans": "Domain: t ≥ 1 and t < 4 ⇒ [1, 4). r′(t) = 1/(2√(t − 1)) i − 1/(4 − t) j + 2t k (for 1 < t < 4).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LA02",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 230,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A rock is dropped from a cliff; one second later another rock is dropped from the same point. Find the separation between them 3 s after the first rock was dropped.",
+   "ans": "Distances 4.9(3)² = 44.1 m and 4.9(2)² = 19.6 m; separation 24.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LA02",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 246,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the trapezoidal rule with n = 4 to approximate ∫₀¹ dx/(1 + x²) and hence estimate π.",
+   "ans": "h = 0.25: 0.125[1 + 0.5 + 2(0.9412 + 0.8 + 0.64)] ≈ 0.7828. Since the integral is π/4, π ≈ 3.131.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-LA02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 272,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Without using a calculator, find cos(sin⁻¹(3/5) + cos⁻¹(12/13)).",
+   "ans": "A = sin⁻¹(3/5): cos A = 4/5. B = cos⁻¹(12/13): sin B = 5/13. cos(A + B) = (4/5)(12/13) − (3/5)(5/13) = 33/65.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-LA02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 277,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve sin x + cos x = 1.",
+   "ans": "√2 sin(x + π/4) = 1 ⇒ x + π/4 = π/4 + 2nπ or 3π/4 + 2nπ ⇒ x = 2nπ or π/2 + 2nπ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LB01",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 230,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A particle is projected vertically upward with 100 m/s and at the same instant another is dropped from a height of 200 m directly above it. Find the height of the point where they meet.",
+   "ans": "Relative speed 100 m/s, separation 200 m ⇒ meet after 2 s. Height = 100(2) − ½(9.8)(4) = 200 − 19.6 = 180.4 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LB02",
+   "ch": 7,
+   "sec": "7.1.7",
+   "page": 230,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A ball is thrown vertically upward with 20 m/s. Find the maximum height, the total time of flight and the velocity after 3 s.",
+   "ans": "h = 400/19.6 ≈ 20.4 m; T = 2u/g ≈ 4.08 s; v(3) = 20 − 29.4 = −9.4 m/s (9.4 m/s downward).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LB03",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 227,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A particle starting from rest moves with uniform acceleration. It covers 25 m in the 5th second. Find the acceleration and the distance covered in 10 s.",
+   "ans": "Distance in nth second = a(2n − 1)/2 ⇒ 25 = 9a/2 ⇒ a = 50/9 m/s². s(10) = ½(50/9)(100) ≈ 277.8 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LB04",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 227,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A cyclist moving at 10 m/s accelerates uniformly at 2 m/s² for 8 s, then moves with constant velocity for 10 s. Find the total distance covered.",
+   "ans": "v after 8 s = 26 m/s; s₁ = 10(8) + ½(2)(64) = 144 m; s₂ = 26(10) = 260 m; total 404 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LB05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 219,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The position of a particle is x(t) = t³ − 6t² + 9t + 2 (metres, seconds). Find the velocity and acceleration functions, the times when it is at rest and the total distance covered in the first 4 s.",
+   "ans": "v = 3t² − 12t + 9, a = 6t − 12. At rest at t = 1, 3. x(0) = 2, x(1) = 6, x(3) = 2, x(4) = 6. Distance = 4 + 4 + 4 = 12 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C7-LB06",
+   "ch": 7,
+   "sec": "7.1.6",
+   "page": 228,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "The motion of a robotic arm along a straight track has acceleration a(t) = 6t − 4 m/s². At t = 0, v = 2 m/s and x = 1 m. Find v(t) and x(t), and the position at t = 2 s.",
+   "ans": "v = 3t² − 4t + 2; x = t³ − 2t² + 2t + 1; x(2) = 8 − 8 + 4 + 1 = 5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LB01",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 241,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the real root of eˣ = 4x near x = 2, accurate to 3 decimal places, using the Newton–Raphson method.",
+   "ans": "f = eˣ − 4x, f′ = eˣ − 4. x₁ ≈ 2.1803, x₂ ≈ 2.1540, x₃ ≈ 2.1533, x₄ ≈ 2.1533. Root ≈ 2.153.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LB02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 237,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the real root of x³ − 3x − 10 = 0 in [2, 3] by the Newton–Raphson method correct to three decimal places (x₀ = 2.5).",
+   "ans": "x₁ = 2.5 − (−1.875)/15.75 ≈ 2.6190, x₂ ≈ 2.6129, x₃ ≈ 2.6129. Root ≈ 2.613.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LB03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 238,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the bisection method to find the root of x³ − x − 1 = 0 in [1, 2] after five iterations.",
+   "ans": "Midpoints: 1.5 (+), 1.25 (−), 1.375 (+), 1.3125 (−), 1.34375 (+). Root lies in [1.3125, 1.34375]; approximation ≈ 1.328 (true root 1.3247).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LB04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 240,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the Regula-Falsi method to find the root of x³ − 2x − 5 = 0 in [2, 3] (three iterations).",
+   "ans": "f(2) = −1, f(3) = 16. c₁ = (2·16 − 3·(−1))/17 = 35/17 ≈ 2.0588 (f < 0); c₂ ≈ 2.0813; c₃ ≈ 2.0896. The root (≈ 2.0946) is being approached from the left.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LB05",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 245,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the trapezoidal rule with n = 4 to approximate ∫₀¹ eˣ dx and find the error compared with the exact value.",
+   "ans": "h = 0.25: 0.125[1 + 2.7183 + 2(1.2840 + 1.6487 + 2.1170)] ≈ 1.7272. Exact e − 1 ≈ 1.7183; error ≈ 0.0089.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C8-LB06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 242,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the real root of x³ − x − 4 = 0 by the Newton–Raphson method correct to four decimal places, starting from x₀ = 2.",
+   "ans": "f′ = 3x² − 1. x₁ = 2 − 2/11 ≈ 1.8182, x₂ ≈ 1.7966, x₃ ≈ 1.7963, x₄ ≈ 1.7963. Root ≈ 1.7963.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-LB01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 270,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that sin⁻¹(12/13) − sin⁻¹(3/5) = sin⁻¹(33/65).",
+   "ans": "Let A = sin⁻¹(12/13), B = sin⁻¹(3/5): cos A = 5/13, cos B = 4/5. sin(A − B) = (12/13)(4/5) − (5/13)(3/5) = 33/65, and A − B lies in [−π/2, π/2].",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-LB02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 271,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that tan⁻¹(1/4) + tan⁻¹(2/9) = ½ cos⁻¹(3/5).",
+   "ans": "LHS = tan⁻¹((1/4 + 2/9)/(1 − 1/18)) = tan⁻¹((17/36)/(34/36)) = tan⁻¹(1/2). If θ = tan⁻¹(1/2), cos 2θ = (1 − 1/4)/(1 + 1/4) = 3/5, so θ = ½ cos⁻¹(3/5).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-LB03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 271,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that sin⁻¹(4/5) + sin⁻¹(5/13) = sin⁻¹(63/65).",
+   "ans": "cos values 3/5 and 12/13: sin(A + B) = (4/5)(12/13) + (3/5)(5/13) = 63/65; A + B < π/2 since both are acute and cos(A + B) = 36/65 − 20/65 > 0.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C9-LB04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 271,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Prove that tan⁻¹(1/2) + tan⁻¹(1/5) + tan⁻¹(1/8) = π/4.",
+   "ans": "tan⁻¹(1/2) + tan⁻¹(1/5) = tan⁻¹((7/10)/(9/10)) = tan⁻¹(7/9). Then tan⁻¹(7/9) + tan⁻¹(1/8) = tan⁻¹((65/72)/(65/72)) = tan⁻¹ 1 = π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-LB01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 276,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve 3 cot² x + 3 cosec² x = 5 and write all the solutions in [0, 2π].",
+   "ans": "3cot² x + 3(1 + cot² x) = 5 ⇒ cot² x = 1/3 ⇒ x = nπ ± π/3. In [0, 2π]: π/3, 2π/3, 4π/3, 5π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-LB02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 277,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve 2 sin² x + 3 sin x − 2 = 0 and list the solutions in [0, 2π].",
+   "ans": "(2 sin x − 1)(sin x + 2) = 0; sin x = −2 impossible, sin x = ½ ⇒ x = π/6 + 2nπ, 5π/6 + 2nπ. In [0, 2π]: π/6, 5π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-LB03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 277,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the general solution of sin 3x = cos 2x.",
+   "ans": "Write sin 3x = cos(π/2 − 3x). Then cos 2x = cos(π/2 − 3x) ⇒ 2x = 2nπ ± (π/2 − 3x). With +: 5x = 2nπ + π/2 ⇒ x = (4n + 1)π/10. With −: −x = 2nπ − π/2 ⇒ x = π/2 − 2nπ, i.e. x = π/2 + 2mπ.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C10-LB04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 283,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "From the top of a 50 m tower, the angles of depression of two cars on the same side of the tower are 30° and 60°. Find the distance between the cars.",
+   "ans": "Distances from the foot: 50 cot 60° = 50/√3 ≈ 28.87 m and 50 cot 30° = 50√3 ≈ 86.60 m; separation ≈ 57.74 m (= 100/√3).",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-LB01",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 292,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find r′(t) and r″(t) for r(t) = eᵗ cos t i + eᵗ sin t j + 2t k, and evaluate r′(0).",
+   "ans": "r′ = eᵗ(cos t − sin t) i + eᵗ(sin t + cos t) j + 2k; r″ = −2eᵗ sin t i + 2eᵗ cos t j; r′(0) = i + j + 2k.",
+   "status": "draft"
+  },
+  {
+   "id": "M12-C11-LB02",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 292,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If r(t) = t i + t² j + t³ k and s(t) = i + t j, find d/dt [r · s] and d/dt [r × s].",
+   "ans": "r · s = t + t³ ⇒ derivative 1 + 3t². r × s = (−t⁴) i + t³ j + (t² − t²) k = −t⁴ i + t³ j; derivative −4t³ i + 3t² j.",
+   "status": "draft"
+  }
+ ]
+}

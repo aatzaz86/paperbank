@@ -10,7 +10,7 @@ const TOTAL: Record<string, number> = { physics: 60, chemistry: 60, biology: 60,
 // Class 11 (1st year): physics/chemistry/biology 85, maths/English/Urdu 100, computer 75, Islamiat and Tarjuma 50
 const TOTAL11: Record<string, number> = { physics: 85, chemistry: 85, biology: 85, mathematics: 100, english: 100, urdu: 100, computer: 75, islamiat: 50, tarjuma: 50 };
 let n = 0;
-for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-biology", "10-biology", "9-mathematics", "10-mathematics", "9-computer", "10-computer", "10-pakstudies", "11-physics", "11-mathematics", "11-biology", "11-chemistry", "11-computer", "12-physics"]) {
+for (const key of ["9-physics", "10-physics", "9-chemistry", "10-chemistry", "9-biology", "10-biology", "9-mathematics", "10-mathematics", "9-computer", "10-computer", "10-pakstudies", "11-physics", "11-mathematics", "11-biology", "11-chemistry", "11-computer", "12-physics", "12-mathematics"]) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
   const want = cls >= 11 ? TOTAL11[subject] : TOTAL[subject];
   const pattern = getPattern(subject, cls)!;

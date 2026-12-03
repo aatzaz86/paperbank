@@ -13,6 +13,7 @@ import oldCS9 from "@/data/oldpapers-punjab-9-computer.json";
 import topicsP10 from "@/data/topics-punjab-10-physics.json";
 import topicsP11 from "@/data/topics-punjab-11-physics.json";
 import topicsP12 from "@/data/topics-punjab-12-physics.json";
+import topicsM12 from "@/data/topics-punjab-12-mathematics.json";
 import topicsM11 from "@/data/topics-punjab-11-mathematics.json";
 import topicsB11 from "@/data/topics-punjab-11-biology.json";
 import topicsC11 from "@/data/topics-punjab-11-chemistry.json";
@@ -151,6 +152,11 @@ const SOURCES: Record<string, Sources> = {
   // Class 12 (2nd year): new PECTAA book 2026, English medium; chapters 13-21
   "punjab-12-physics": {
     topics: (topicsP12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "punjab-12-mathematics": {
+    topics: (topicsM12 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },
