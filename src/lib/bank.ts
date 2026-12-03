@@ -26,6 +26,7 @@ import urdu9 from "@/data/banks/punjab-9-urdu.json";
 import islamiat9 from "@/data/banks/punjab-9-islamiat.json";
 import tarjuma9 from "@/data/banks/punjab-9-tarjuma.json";
 import tarjuma10 from "@/data/banks/punjab-10-tarjuma.json";
+import tarjuma11 from "@/data/banks/punjab-11-tarjuma.json";
 import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./types";
 
 const BANKS: Record<string, QuestionBank> = {
@@ -53,6 +54,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-9-islamiat": islamiat9 as unknown as QuestionBank,
   "punjab-9-tarjuma": tarjuma9 as unknown as QuestionBank,
   "punjab-10-tarjuma": tarjuma10 as unknown as QuestionBank,
+  "punjab-11-tarjuma": tarjuma11 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

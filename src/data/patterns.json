@@ -6753,6 +6753,180 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "tarjuma",
+   "class": 11,
+   "total": 50,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 75
+   },
+   "source": "PCTB Tarjuma-tul-Quran-il-Majeed 11 book model paper (p. 142-143) + 2026 pairing scheme (no 2027 ALP published for this subject)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "سورۃ البقرۃ",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "سورۃ آلِ عمران",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "سورۃ الانفال",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "سورۃ التوبۃ",
+     "excluded": false
+    }
+   ],
+   "topic_exclusions": "None: no ALP for Tarjuma-tul-Quran 11 (2027). Translation only from the book's selected ayat: Al-Baqarah 1-7, 255, 275, 284-286; Aal-e-Imran 26-27, 102-104, 123-125, 134, 190-194; Al-Anfal 1-4, 15, 45-48; At-Tawbah 24, 38-41, 60, 71-72, 100, 119, 128-129.",
+   "notes": "Pattern from the 2026 pairing scheme and the book's model paper (p. 142-143): 10 MCQs, 8 short questions incl. phrase translation (attempt 5), 8 words (attempt 5), 5 ayat portions (attempt 3), 2 notes (attempt 1). Times (15 + 75 min) are assumed. Paper prints in Urdu; Arabic in a naskh font.",
+   "print_lang": "ur",
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "سوال نمبر ۱:",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کی نشان دہی کریں۔",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "mcq",
+       "units": [
+        1,
+        2
+       ],
+       "n": 5
+      },
+      {
+       "kind": "mcq",
+       "units": [
+        3,
+        4
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "سوال نمبر ۲:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "کوئی سے پانچ سوالوں کے مختصر جواب دیجیے۔",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "n": 6
+      },
+      {
+       "kind": "phrase",
+       "units": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "n": 2
+      }
+     ],
+     "head": "حصہ دوم (انشائی)"
+    },
+    {
+     "id": "Q3",
+     "label": "سوال نمبر ۳:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "درج ذیل میں سے کوئی سے پانچ قرآنی الفاظ کے معنی لکھیے۔",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "word",
+       "units": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "سوال نمبر ۴:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے تین اجزا کا بامحاورہ ترجمہ لکھیے۔",
+     "marks_each": 5,
+     "given": 5,
+     "attempt": 3,
+     "pick": [
+      {
+       "kind": "ayat",
+       "units": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "سوال نمبر ۵:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی ایک موضوع پر نوٹ لکھیں۔",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "note",
+       "units": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "n": 2
+      }
+     ]
+    }
+   ]
   }
  ]
 }
