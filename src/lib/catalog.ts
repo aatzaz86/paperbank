@@ -18,6 +18,7 @@ import topicsC11 from "@/data/topics-punjab-11-chemistry.json";
 import topicsCS11 from "@/data/topics-punjab-11-computer.json";
 import topicsI11 from "@/data/topics-punjab-11-islamiat.json";
 import topicsT11 from "@/data/topics-punjab-11-tarjuma.json";
+import topicsE11 from "@/data/topics-punjab-11-english.json";
 import oldP10 from "@/data/oldpapers-punjab-10-physics.json";
 import urP9 from "@/data/urdu/punjab-9-physics.json";
 import urC9 from "@/data/urdu/punjab-9-chemistry.json";
@@ -174,6 +175,12 @@ const SOURCES: Record<string, Sources> = {
   // Islamiat 11: task paper printed in Urdu, like Islamiat 9
   "punjab-11-islamiat": {
     topics: (topicsI11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  // English 11: task paper (ALP 1239 model paper); no old papers collected yet
+  "punjab-11-english": {
+    topics: (topicsE11 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },

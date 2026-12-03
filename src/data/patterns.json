@@ -6927,6 +6927,422 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "english",
+   "class": 11,
+   "total": 100,
+   "time": {
+    "objective_min": 30,
+    "subjective_min": 150
+   },
+   "source": "PECTAA ALP Notification 1239 (06 Nov 2026), Grade 11 English pairing scheme and model paper, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Khatam-un-Nabiyeen Hazrat Muhammad (PBUH)",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Responsibility of the Youth in Nation-Building",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "A Bird Came Down the Walk (poem)",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Team Moon",
+     "excluded": true
+    },
+    {
+     "no": 5,
+     "name": "Impact of Global Warming on Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "The Echoing Green (poem)",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "What You Do is What You Are",
+     "excluded": true
+    },
+    {
+     "no": 8,
+     "name": "Clean Water",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Freedom (poem)",
+     "excluded": true
+    },
+    {
+     "no": 10,
+     "name": "The Punishment of Shahpesh, the Persian, on Khipil, the Builder",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Those Winter Sundays (poem)",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "The Impact of AI on Society, Human Relationships, and Ethics",
+     "excluded": true
+    },
+    {
+     "no": 13,
+     "name": "Ruba'iyat (poem)",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "The End of the Beginning (play)",
+     "excluded": false
+    }
+   ],
+   "topic_exclusions": "Units 4 (Team Moon), 7 (What You Do is What You Are), 9 (Freedom, poem) and 12 (The Impact of AI ...) excluded (ALP 2026-27).",
+   "notes": "Official ALP 1239 model paper. Unit 0 = English Grammar and Composition 11-12 (letters, applications, stories, pairs of words, essays). Q2 from units 1, 2, 5, 8, 10; Q3 from poems 3, 6, 11, 13; Q4 from the play (unit 14). Q7(a) stanzas only from the public-domain poems (units 3 and 6).",
+   "sections": [
+    {
+     "id": "Q1a",
+     "label": "1. (a)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option in meaning to the underlined words.",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        1,
+        2,
+        5,
+        8,
+        10
+       ],
+       "n": 5
+      },
+      {
+       "kind": "meaning",
+       "units": [
+        3,
+        6,
+        11,
+        13
+       ],
+       "n": 3
+      },
+      {
+       "kind": "meaning",
+       "units": [
+        14
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q1b",
+     "label": "(b)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct answer.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "cmcq",
+       "units": [
+        1,
+        2,
+        5,
+        8,
+        10
+       ],
+       "n": 3
+      },
+      {
+       "kind": "cmcq",
+       "units": [
+        3,
+        6,
+        11,
+        13
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q1c",
+     "label": "(c)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct form of verb.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "verb",
+       "units": [
+        1,
+        2,
+        5,
+        8,
+        10,
+        3,
+        6,
+        11,
+        13,
+        14
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Write short answers (in 3-5 lines / sentences) of any SEVEN questions of the following:",
+     "marks_each": 2,
+     "given": 10,
+     "attempt": 7,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        1,
+        2,
+        5,
+        8,
+        10
+       ],
+       "n": 10
+      }
+     ],
+     "head": "Section I"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Write short answers (in 3-5 lines / sentences) of any FIVE questions of the following:",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        3,
+        6,
+        11,
+        13
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Write short answers (in 3-5 lines / sentences) of any THREE questions of the following:",
+     "marks_each": 2,
+     "given": 5,
+     "attempt": 3,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        14
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "letter",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "application",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "Section II"
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a story on the moral lesson:",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "story",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q7a",
+     "label": "7. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Explain the following lines with reference to the context:",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "rtc",
+       "units": [
+        3,
+        6,
+        11,
+        13
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Punctuate the following lines:",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "punct",
+       "units": [
+        1,
+        2,
+        5,
+        8,
+        10
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7c",
+     "label": "(c)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Use any FIVE of the following pairs of words in your own sentences.",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "pair",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Translate the following passage into Urdu.",
+     "marks_each": 15,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        1,
+        2,
+        5,
+        8,
+        10
+       ],
+       "n": 1
+      }
+     ],
+     "alt": {
+      "kind": "essay",
+      "units": [
+       0
+      ],
+      "title": "Write an essay on"
+     }
+    }
+   ]
   }
  ]
 }

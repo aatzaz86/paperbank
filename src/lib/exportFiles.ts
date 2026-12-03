@@ -282,7 +282,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
           }
         } else if (s.style === "paras") body.push(P([enRun(`(${"abcdefgh"[n]}) ${q.q}`)], { indent: 280, align: "both" }));
         else if (s.style === "rtl") body.push(P(urRuns(`(${rn(n)}) ${q.q}`), { rtl: true, align: "right" }));
-        else if (q.kind === "sher") { body.push(LP(`(${rn(n)})`, { indent: 280, after: 0 })); lines(q.q); }
+        else if (q.kind === "sher" || q.kind === "rtc") { body.push(LP(`(${rn(n)})`, { indent: 280, after: 0 })); lines(q.q); }
         else body.push(LP(`(${rn(n)}) ${plain(q.q)}`, { indent: 280 }));
       });
       if (s.alt) {

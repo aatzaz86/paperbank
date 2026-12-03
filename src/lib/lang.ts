@@ -139,6 +139,8 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   qa: { t: "Answer the following questions." }, play: { t: "Answer the following questions from the play." },
   para: { t: "Translate the following paragraph(s) into Urdu, or rewrite them in simple English." },
   poem: { t: "Write the summary of the poem.", choice: true }, stanza: { t: "Paraphrase the following lines with reference to the context.", choice: true },
+  rtc: { t: "Explain the following lines with reference to the context." }, punct: { t: "Punctuate the following lines." },
+  cmcq: { t: "Choose the correct answer." }, application: { t: "Write an application.", choice: true },
   word: { t: "Use the following words / phrases / idioms in your sentences." },
   letter: { t: "Write a letter.", choice: true }, story: { t: "Write a story.", choice: true }, dialogue: { t: "Write a dialogue.", choice: true },
   passage: { t: "Read the following passage carefully and answer the questions given at the end." },

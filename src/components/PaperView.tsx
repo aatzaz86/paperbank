@@ -273,7 +273,8 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <b>Paraphrase the following lines into simple English with reference to the context:</b>
         <div className="stanza">{q.q}</div>
       </>
-    ) : q.kind === "sher" ? <div className="stanza sher">{q.q}</div>
+    ) : q.kind === "rtc" ? <div className="stanza">{q.q}</div>
+      : q.kind === "sher" ? <div className="stanza sher">{q.q}</div>
       : q.kind === "ayat" || q.kind === "word" ? <span className="arb" lang="ar">{q.q}</span>
       : q.kind === "phrase" || q.kind === "hadith" ? <>{arabic(q.q)}</>
       : q.kind === "urdu" ? <Ur s={q.q} /> : q.kind === "urdu_para" ? <Ur s={q.q} block /> : <>{marked(q.q)}</>;
