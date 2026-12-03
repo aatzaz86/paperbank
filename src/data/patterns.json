@@ -9137,6 +9137,152 @@
      "rule": "one 8-mark question from one chapter: parts (a) and (b) from the same chapter"
     }
    ]
+  },
+  {
+   "subject": "pakstudies",
+   "class": 12,
+   "total": 50,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PECTAA ALP Notification 1258 (14 Nov 2026), Grade 12 Pakistan Studies, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Islam and Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Constitutional and Political Development in Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Constitutional and Administrative System",
+     "excluded": true
+    },
+    {
+     "no": 4,
+     "name": "Pakistan and International Affairs",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Education, Sports and Tourism in Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Resources and Economic Development of Pakistan",
+     "excluded": true
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "4": 3,
+      "5": 3
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "1": 4,
+      "2": 5
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 9,
+     "attempt": 6,
+     "from_chapters": {
+      "4": 3,
+      "5": 6
+     }
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1,
+        5
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole 8-mark exercise question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole 8-mark exercise question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole 8-mark exercise question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   },
+   "notes": "Chapters 3 and 6 are deleted. The ALP pairing scheme calls the foreign-affairs chapter 'chapter 6'; it is the book's chapter 4 (its model paper asks foreign-policy questions there). Short and long questions come from the book's exercises. Q4 chapter 1 or 5, Q5 chapter 2, Q6 chapter 4; attempt any 2.",
+   "topic_exclusions": "ALP 1258: see topics-punjab-12-pakstudies.json"
   }
  ]
 }

@@ -374,7 +374,8 @@ export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: T
   const longAttempt = Object.values(pattern.choice_groups ?? {}).reduce((n, g) => n + g.attempt, 0) || 2;
   const shorts = pattern.sections.filter((x) => x.type === "short") as McqOrShortSection[];
   // the full-book test copies the board's short sections when they differ in size (Pakistan Studies 12/8, 12/8, 13/9)
-  const uneven = shorts.some((x) => x.given !== r.group || x.attempt !== r.attempt);
+  // (or when there are not three short sections, e.g. Pakistan Studies 12: two groups of 9/6)
+  const uneven = shorts.length !== 3 || shorts.some((x) => x.given !== r.group || x.attempt !== r.attempt);
   const size: TestSize =
     scope === "chapter" ? { mcq: 8, short: r.group, long: 2 } :
     // half book and full book are both full papers (the subject's full marks), like the board paper

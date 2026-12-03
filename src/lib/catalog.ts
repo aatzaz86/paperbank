@@ -17,6 +17,8 @@ import topicsM12 from "@/data/topics-punjab-12-mathematics.json";
 import topicsC12 from "@/data/topics-punjab-12-chemistry.json";
 import topicsB12 from "@/data/topics-punjab-12-biology.json";
 import topicsCS12 from "@/data/topics-punjab-12-computer.json";
+import topicsPS12 from "@/data/topics-punjab-12-pakstudies.json";
+import urPS12 from "@/data/urdu/punjab-12-pakstudies.json";
 import topicsM11 from "@/data/topics-punjab-11-mathematics.json";
 import topicsB11 from "@/data/topics-punjab-11-biology.json";
 import topicsC11 from "@/data/topics-punjab-11-chemistry.json";
@@ -177,6 +179,12 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsCS12 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
+  },
+  // Pakistan Studies 12: Urdu medium book, prints in Urdu or English
+  "punjab-12-pakstudies": {
+    topics: (topicsPS12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urPS12 as Record<string, string>,
   },
   // Class 11 (1st year): new PECTAA book 2025, English medium; old papers not collected yet
   "punjab-11-physics": {

@@ -97,6 +97,10 @@ SUBJECTS = {
     "computer12": dict(subject="computer", cls=12, prefix="CS12", textbook="PECTAA 2026 (Computer Science & Entrepreneurship), English medium",
                        drafts=["scripts/drafts/cs12_ch1_4.py", "scripts/drafts/cs12_ch6_9.py"],
                        long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
+    # Class 12 Pakistan Studies: whole 8-mark long questions (exercise questions), stored as part "a"; no part "b"
+    "pakstudies12": dict(subject="pakstudies", cls=12, prefix="PS12", textbook="PECTAA Mutalia-e-Pakistan 12 (2026), Urdu medium (questions in English, Urdu wording in the Urdu file)",
+                         drafts=["scripts/drafts/pakstudies12.py"],
+                         long_marks={"a": 8, "b": 8}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     "computer11": dict(subject="computer", cls=11, prefix="CS11", textbook="PECTAA 2025 (Computer Science & Entrepreneurship), English medium",
                        drafts=["scripts/drafts/cs11_ch1_5.py", "scripts/drafts/cs11_ch6_9.py"],
                        long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
