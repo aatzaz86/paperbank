@@ -7343,6 +7343,457 @@
      }
     }
    ]
+  },
+  {
+   "subject": "urdu",
+   "class": 11,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "PECTAA ALP Notification 1239 (06 Nov 2026), Grade 11 Urdu pairing scheme and model paper, annual exam 2027",
+   "chapters": [
+    {
+     "no": 0,
+     "name": "اُردو قواعد و انشا",
+     "excluded": false
+    },
+    {
+     "no": 1,
+     "name": "حمد",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "نعت",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "اخلاقِ نبوی ﷺ",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "فاقہ میں روزہ",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "مکاتیبِ غالب",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "ایک اُستاد عدالت کے کٹہرے میں",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "چارپائی",
+     "excluded": true
+    },
+    {
+     "no": 8,
+     "name": "اور پاکستان بن گیا",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "نیا قانون",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "دہلیز",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "تاریخ کا کفن",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "پاکستانی زبانیں اور ان کا باہمی رشتہ",
+     "excluded": true
+    },
+    {
+     "no": 13,
+     "name": "اے وادیِ لولاب!",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "او دیس سے آنے والے بتا!",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "آزادی",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "اخلاص",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "کھڑا ڈنر",
+     "excluded": true
+    },
+    {
+     "no": 18,
+     "name": "غزل (میر تقی میر)",
+     "excluded": true
+    },
+    {
+     "no": 19,
+     "name": "غزل (فراق گورکھپوری)",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "غزل (منیر نیازی)",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "غزل (احمد فراز)",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "غزل (پروین شاکر)",
+     "excluded": false
+    }
+   ],
+   "topic_exclusions": "Lessons 7 (چارپائی), 12 (پاکستانی زبانیں اور ان کا باہمی رشتہ), 17 (کھڑا ڈنر) and 18 (میر کی غزل) excluded (ALP 2026-27). Author/poet introductions are not asked.",
+   "notes": "ALP 1239 model paper. Unit 0 = اُردو قواعد و انشا 11-12. Paper prints in Urdu (right to left). Poems and ghazals still in copyright are printed as textbook references (page + sher numbers), not reprinted.",
+   "print_lang": "ur",
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "۱۔",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "ہر سوال کے چار ممکنہ جوابات دیے گئے ہیں۔ درست جواب کے گرد دائرہ لگائیں۔",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "pick": [
+      {
+       "kind": "mcq_n",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        4,
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        6,
+        8
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        10,
+        11
+       ],
+       "n": 1
+      },
+      {
+       "kind": "gender",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "idiom",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "bayan",
+       "units": [
+        0
+       ],
+       "n": 5
+      },
+      {
+       "kind": "istilah",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2a",
+     "label": "۲۔ (الف)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک حصے کی تشریح کیجیے۔ نظم کا عنوان (۱) اور شاعر کا نام (۱) بھی لکھیے۔",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "sher",
+       "units": [
+        1,
+        2,
+        13
+       ],
+       "n": 1
+      },
+      {
+       "kind": "sher",
+       "units": [
+        14,
+        15,
+        16
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q2b",
+     "label": "(ب)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک حصے کے اشعار کی تشریح کیجیے۔ شاعر کا نام (۱) بھی لکھیے۔",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "sher_g",
+       "units": [
+        19,
+        20
+       ],
+       "n": 1
+      },
+      {
+       "kind": "sher_g",
+       "units": [
+        21,
+        22
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q3",
+     "label": "۳۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک اقتباس کی تشریح کیجیے۔ سبق کا عنوان (۱)، مصنف کا نام (۱)، سیاق و سباق (۳) اور تشریح (۱۰)۔",
+     "marks_each": 15,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        3,
+        4,
+        5,
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "para",
+       "units": [
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "۴۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khulasa",
+       "units": [
+        3,
+        4,
+        5,
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "khulasa",
+       "units": [
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "۵۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "markazi",
+       "units": [
+        1,
+        2,
+        13
+       ],
+       "n": 1
+      },
+      {
+       "kind": "markazi",
+       "units": [
+        14,
+        15,
+        16
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "۶۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "mukalma",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "roodad",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "۷۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "darkhwast",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "raseed",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q8",
+     "label": "۸۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "درج ذیل عبارت کی تلخیص کیجیے اور مناسب عنوان تجویز کیجیے۔ (عنوان ۲، تلخیص ۸)",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "talkhees",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
   }
  ]
 }

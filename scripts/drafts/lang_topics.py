@@ -27,9 +27,15 @@ UR10_PROSE, UR10_POEM = (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16), (1, 2, 13, 14, 15
 UR10_GRAMMAR = [("zu_mani", "ذو معنی، مماثل و متشابہ الفاظ"), ("talaffuz", "تلفظ / اعراب"), ("tashbih", "تشبیہ و استعارہ"),
                 ("sarf", "صرف و نحو: اسم، فعل، حرف اور ان کی اقسام"), ("mazmoon", "مضمون نویسی"), ("tafheem", "تفہیمِ عبارت")]
 
+# class 11: lessons 3-12 prose, 1, 2, 13-17 poems, 18-22 ghazals
+UR11_PROSE, UR11_POEM = (3, 4, 5, 6, 7, 8, 9, 10, 11, 12), (1, 2, 13, 14, 15, 16, 17)
+UR11_GRAMMAR = [("gender", "تذکیر و تانیث کی اغلاط"), ("idiom", "محاورات"), ("bayan", "علمِ بیان و علمِ بدیع"), ("istilah", "شعری اصطلاحات"),
+                ("mukalma", "مکالمہ نویسی"), ("roodad", "روداد نویسی"), ("roznamcha", "روزنامچہ"), ("darkhwast", "درخواست نویسی"),
+                ("raseed", "رسید نویسی"), ("talkhees", "تلخیص نگاری")]
+
 def ur_topics(ch, cls=9):
-    prose, grammar = (UR10_PROSE, UR10_GRAMMAR) if cls == 10 else (UR_PROSE, UR_GRAMMAR)
-    poem = UR10_POEM if cls == 10 else UR_POEM
+    prose, grammar = {10: (UR10_PROSE, UR10_GRAMMAR), 11: (UR11_PROSE, UR11_GRAMMAR)}.get(cls, (UR_PROSE, UR_GRAMMAR))
+    poem = {10: UR10_POEM, 11: UR11_POEM}.get(cls, UR_POEM)
     if ch == 0:
         return [(k, n, False) for k, n in grammar]
     if ch in prose:
@@ -41,7 +47,7 @@ def ur_topics(ch, cls=9):
 def ur_sec(q):
     k = q["kind"]
     if q["ch"] == 0: return k
-    return {"sher": "t", "para": "t", "sq": "s", "khulasa": "k", "markazi": "k", "khulasa_nazm": "k"}.get(k, "m")
+    return {"sher": "t", "sher_g": "t", "para": "t", "sq": "s", "khulasa": "k", "markazi": "k", "khulasa_nazm": "k"}.get(k, "m")
 
 # ---------------- Islamiat: the book's lessons (book pages), removed lessons marked
 IS_LESSONS = {

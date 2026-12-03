@@ -1,0 +1,716 @@
+{
+ "book": "اُردو 11 (PECTAA) and اُردو قواعد و انشا 11-12",
+ "chapters": {
+  "0": [
+   {
+    "sec": "gender",
+    "label": "1.",
+    "name": "تذکیر و تانیث کی اغلاط",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "idiom",
+    "label": "2.",
+    "name": "محاورات",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "bayan",
+    "label": "3.",
+    "name": "علمِ بیان و علمِ بدیع",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "istilah",
+    "label": "4.",
+    "name": "شعری اصطلاحات",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "mukalma",
+    "label": "5.",
+    "name": "مکالمہ نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "roodad",
+    "label": "6.",
+    "name": "روداد نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "roznamcha",
+    "label": "7.",
+    "name": "روزنامچہ",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "darkhwast",
+    "label": "8.",
+    "name": "درخواست نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "raseed",
+    "label": "9.",
+    "name": "رسید نویسی",
+    "page": 1,
+    "removed": false
+   },
+   {
+    "sec": "talkhees",
+    "label": "10.",
+    "name": "تلخیص نگاری",
+    "page": 1,
+    "removed": false
+   }
+  ],
+  "1": [
+   {
+    "sec": "t",
+    "label": "1.1",
+    "name": "اشعار کی تشریح",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "1.2",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 2,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "1.3",
+    "name": "شاعر کا تعارف",
+    "page": 2,
+    "removed": true
+   }
+  ],
+  "2": [
+   {
+    "sec": "t",
+    "label": "2.1",
+    "name": "اشعار کی تشریح",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "2.2",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 6,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "2.3",
+    "name": "شاعر کا تعارف",
+    "page": 6,
+    "removed": true
+   }
+  ],
+  "3": [
+   {
+    "sec": "m",
+    "label": "3.1",
+    "name": "معروضی سوالات",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "3.2",
+    "name": "اقتباس کی تشریح",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "3.3",
+    "name": "سبق کا خلاصہ",
+    "page": 12,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "3.4",
+    "name": "مصنف کا تعارف",
+    "page": 12,
+    "removed": true
+   }
+  ],
+  "4": [
+   {
+    "sec": "m",
+    "label": "4.1",
+    "name": "معروضی سوالات",
+    "page": 21,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "4.2",
+    "name": "اقتباس کی تشریح",
+    "page": 21,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "4.3",
+    "name": "سبق کا خلاصہ",
+    "page": 21,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "4.4",
+    "name": "مصنف کا تعارف",
+    "page": 21,
+    "removed": true
+   }
+  ],
+  "5": [
+   {
+    "sec": "m",
+    "label": "5.1",
+    "name": "معروضی سوالات",
+    "page": 30,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "5.2",
+    "name": "اقتباس کی تشریح",
+    "page": 30,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "5.3",
+    "name": "سبق کا خلاصہ",
+    "page": 30,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "5.4",
+    "name": "مصنف کا تعارف",
+    "page": 30,
+    "removed": true
+   }
+  ],
+  "6": [
+   {
+    "sec": "m",
+    "label": "6.1",
+    "name": "معروضی سوالات",
+    "page": 37,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "6.2",
+    "name": "اقتباس کی تشریح",
+    "page": 37,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "6.3",
+    "name": "سبق کا خلاصہ",
+    "page": 37,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "6.4",
+    "name": "مصنف کا تعارف",
+    "page": 37,
+    "removed": true
+   }
+  ],
+  "7": [
+   {
+    "sec": "m",
+    "label": "7.1",
+    "name": "معروضی سوالات",
+    "page": 45,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "7.2",
+    "name": "اقتباس کی تشریح",
+    "page": 45,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "7.3",
+    "name": "مختصر سوالات",
+    "page": 45,
+    "removed": true
+   },
+   {
+    "sec": "k",
+    "label": "7.4",
+    "name": "سبق کا خلاصہ",
+    "page": 45,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "7.5",
+    "name": "مصنف کا تعارف",
+    "page": 45,
+    "removed": true
+   }
+  ],
+  "8": [
+   {
+    "sec": "m",
+    "label": "8.1",
+    "name": "معروضی سوالات",
+    "page": 51,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "8.2",
+    "name": "اقتباس کی تشریح",
+    "page": 51,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "8.3",
+    "name": "سبق کا خلاصہ",
+    "page": 51,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "8.4",
+    "name": "مصنف کا تعارف",
+    "page": 51,
+    "removed": true
+   }
+  ],
+  "9": [
+   {
+    "sec": "m",
+    "label": "9.1",
+    "name": "معروضی سوالات",
+    "page": 60,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "9.2",
+    "name": "اقتباس کی تشریح",
+    "page": 60,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "9.3",
+    "name": "سبق کا خلاصہ",
+    "page": 60,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "9.4",
+    "name": "مصنف کا تعارف",
+    "page": 60,
+    "removed": true
+   }
+  ],
+  "10": [
+   {
+    "sec": "m",
+    "label": "10.1",
+    "name": "معروضی سوالات",
+    "page": 71,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "10.2",
+    "name": "اقتباس کی تشریح",
+    "page": 71,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "10.3",
+    "name": "سبق کا خلاصہ",
+    "page": 71,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "10.4",
+    "name": "مصنف کا تعارف",
+    "page": 71,
+    "removed": true
+   }
+  ],
+  "11": [
+   {
+    "sec": "m",
+    "label": "11.1",
+    "name": "معروضی سوالات",
+    "page": 81,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "11.2",
+    "name": "اقتباس کی تشریح",
+    "page": 81,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "11.3",
+    "name": "سبق کا خلاصہ",
+    "page": 81,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "11.4",
+    "name": "مصنف کا تعارف",
+    "page": 81,
+    "removed": true
+   }
+  ],
+  "12": [
+   {
+    "sec": "m",
+    "label": "12.1",
+    "name": "معروضی سوالات",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "12.2",
+    "name": "اقتباس کی تشریح",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "12.3",
+    "name": "مختصر سوالات",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "k",
+    "label": "12.4",
+    "name": "سبق کا خلاصہ",
+    "page": 91,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "12.5",
+    "name": "مصنف کا تعارف",
+    "page": 91,
+    "removed": true
+   }
+  ],
+  "13": [
+   {
+    "sec": "m",
+    "label": "13.1",
+    "name": "معروضی سوالات",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "13.2",
+    "name": "اشعار کی تشریح",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "13.3",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 99,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "13.4",
+    "name": "شاعر کا تعارف",
+    "page": 99,
+    "removed": true
+   }
+  ],
+  "14": [
+   {
+    "sec": "m",
+    "label": "14.1",
+    "name": "معروضی سوالات",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "14.2",
+    "name": "اشعار کی تشریح",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "14.3",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 103,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "14.4",
+    "name": "شاعر کا تعارف",
+    "page": 103,
+    "removed": true
+   }
+  ],
+  "15": [
+   {
+    "sec": "m",
+    "label": "15.1",
+    "name": "معروضی سوالات",
+    "page": 108,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "15.2",
+    "name": "اشعار کی تشریح",
+    "page": 108,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "15.3",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 108,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "15.4",
+    "name": "شاعر کا تعارف",
+    "page": 108,
+    "removed": true
+   }
+  ],
+  "16": [
+   {
+    "sec": "m",
+    "label": "16.1",
+    "name": "معروضی سوالات",
+    "page": 113,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "16.2",
+    "name": "اشعار کی تشریح",
+    "page": 113,
+    "removed": false
+   },
+   {
+    "sec": "k",
+    "label": "16.3",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 113,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "16.4",
+    "name": "شاعر کا تعارف",
+    "page": 113,
+    "removed": true
+   }
+  ],
+  "17": [
+   {
+    "sec": "m",
+    "label": "17.1",
+    "name": "معروضی سوالات",
+    "page": 117,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "17.2",
+    "name": "اشعار کی تشریح",
+    "page": 117,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "17.3",
+    "name": "مختصر سوالات",
+    "page": 117,
+    "removed": true
+   },
+   {
+    "sec": "k",
+    "label": "17.4",
+    "name": "نظم کا خلاصہ / مرکزی خیال",
+    "page": 117,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "17.5",
+    "name": "شاعر کا تعارف",
+    "page": 117,
+    "removed": true
+   }
+  ],
+  "18": [
+   {
+    "sec": "m",
+    "label": "18.1",
+    "name": "معروضی سوالات",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "t",
+    "label": "18.2",
+    "name": "اشعار کی تشریح",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "s",
+    "label": "18.3",
+    "name": "مختصر سوالات",
+    "page": 122,
+    "removed": true
+   },
+   {
+    "sec": "a",
+    "label": "18.4",
+    "name": "شاعر کا تعارف",
+    "page": 122,
+    "removed": true
+   }
+  ],
+  "19": [
+   {
+    "sec": "m",
+    "label": "19.1",
+    "name": "معروضی سوالات",
+    "page": 127,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "19.2",
+    "name": "اشعار کی تشریح",
+    "page": 127,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "19.3",
+    "name": "شاعر کا تعارف",
+    "page": 127,
+    "removed": true
+   }
+  ],
+  "20": [
+   {
+    "sec": "m",
+    "label": "20.1",
+    "name": "معروضی سوالات",
+    "page": 132,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "20.2",
+    "name": "اشعار کی تشریح",
+    "page": 132,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "20.3",
+    "name": "شاعر کا تعارف",
+    "page": 132,
+    "removed": true
+   }
+  ],
+  "21": [
+   {
+    "sec": "m",
+    "label": "21.1",
+    "name": "معروضی سوالات",
+    "page": 137,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "21.2",
+    "name": "اشعار کی تشریح",
+    "page": 137,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "21.3",
+    "name": "شاعر کا تعارف",
+    "page": 137,
+    "removed": true
+   }
+  ],
+  "22": [
+   {
+    "sec": "m",
+    "label": "22.1",
+    "name": "معروضی سوالات",
+    "page": 141,
+    "removed": false
+   },
+   {
+    "sec": "t",
+    "label": "22.2",
+    "name": "اشعار کی تشریح",
+    "page": 141,
+    "removed": false
+   },
+   {
+    "sec": "a",
+    "label": "22.3",
+    "name": "شاعر کا تعارف",
+    "page": 141,
+    "removed": true
+   }
+  ]
+ }
+}
