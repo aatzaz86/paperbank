@@ -1,0 +1,68 @@
+"""Federal Board (FBISE) paper patterns -> src/data/patterns-federal.json.
+
+Computer Science 9: FBISE Assessment Framework + Model Question Paper, NCP 2022-23,
+Inclusive Scheme of Studies 2024, "50% MCQs & 50% Descriptive" (BoG 124th meeting, 28 July 2026;
+SSC-I from the Second Annual Examination 2026). 60 marks theory:
+Section A 60 MCQs x 0.5 (40 straight + 20 with a stimulus/scenario), 1:20 hours;
+Section B 6 SRQs x 3, each with an internal choice (OR); Section C 2 ERQs x 6, each with OR; 1:40 hours.
+MCQs per domain follow the model paper's Table of Specifications (A 10, B 8, C 13, D 9, E 10, F 8, H 2);
+the two choices of a B/C question come from different SLOs (here: different units), as the ToS note says.
+Domain G (Digital Literacy) is not examined in grade IX.
+"""
+import json, os
+
+CS9_UNITS = [
+    (1, "Computer Systems"),
+    (2, "Computational Thinking and Algorithms"),
+    (3, "Programming Fundamentals"),
+    (4, "Data and Analysis"),
+    (5, "Applications of Computer Science"),
+    (6, "Impacts of Computing"),
+    (7, "Entrepreneurship in the Digital Age"),
+]
+# straight MCQs, scenario MCQs per unit (model paper ToS: 10, 8, 13, 9, 10, 8, 2)
+MCQ = {1: (7, 3), 2: (5, 3), 3: (9, 4), 4: (6, 3), 5: (7, 3), 6: (5, 3), 7: (1, 1)}
+# Section B / C: the two choices of each question (model paper pairing)
+SRQ = [(7, 1), (1, 4), (6, 2), (7, 4), (1, 5), (3, 1)]
+ERQ = [(6, 1), (3, 2)]
+
+
+def cs9():
+    secs = [{
+        "id": "A", "label": "", "part": "objective", "type": "task", "base": "mcq", "style": "mcq",
+        "title": "Choose the correct option. Each question carries 0.5 mark.", "marks_each": 0.5,
+        "given": 60, "attempt": 60, "head": "SECTION – A",
+        "pick": [{"kind": "obj", "units": [u], "n": a} for u, (a, b) in MCQ.items()]
+              + [{"kind": "obj_s", "units": [u], "n": b} for u, (a, b) in MCQ.items()],
+    }]
+    for i, (x, y) in enumerate(SRQ, 1):
+        secs.append({
+            "id": f"B{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
+            "title": "", "marks_each": 3, "given": 2, "attempt": 1,
+            **({"head": "SECTION – B (Short response questions: attempt all, each has a choice)"} if i == 1 else {}),
+            "pick": [{"kind": "srq", "units": [x], "n": 1}, {"kind": "srq", "units": [y], "n": 1}],
+        })
+    for i, (x, y) in enumerate(ERQ, len(SRQ) + 1):
+        secs.append({
+            "id": f"C{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
+            "title": "", "marks_each": 6, "given": 2, "attempt": 1,
+            **({"head": "SECTION – C (Extended response questions: attempt all, each has a choice)"} if i == len(SRQ) + 1 else {}),
+            "pick": [{"kind": "erq", "units": [x], "n": 1}, {"kind": "erq", "units": [y], "n": 1}],
+        })
+    total = 60 * 0.5 + sum(s["marks_each"] for s in secs[1:])
+    assert total == 60, total
+    assert sum(a + b for a, b in MCQ.values()) == 60 and sum(a for a, _ in MCQ.values()) == 40
+    return {
+        "subject": "computer", "label": "Computer Science", "class": 9, "total": 60, "strict_units": True,
+        "time": {"objective_min": 80, "subjective_min": 100},
+        "source": "FBISE Assessment Framework and Model Question Paper, Computer Science Grade IX, NCP 2022-23, Inclusive Scheme of Studies 2024, 50% MCQs & 50% Descriptive (notified 7 Aug 2026)",
+        "chapters": [{"no": n, "name": t, "excluded": False} for n, t in CS9_UNITS],
+        "sections": secs,
+        "notes": "Section A: 60 MCQs (40 straight, 20 with a situation/scenario), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks, each question with an internal choice (OR), 1:40 hours. Only SLOs marked summative for theory are examined; lab SLOs are assessed in the separate Practical Based Assessment (PBA).",
+    }
+
+
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9()]}
+path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
+json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
+print("ok", path)

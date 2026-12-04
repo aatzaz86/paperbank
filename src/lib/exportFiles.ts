@@ -242,9 +242,18 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   // language paper: tasks, printed in the paper's own language (English, or Urdu right to left for the Urdu paper)
   if (paper.layout === "lang") {
     const rn = (n: number) => ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"][n] ?? String(n + 1);
-    const plain = (t: string) => t.replace(/\*\*/g, "");
+    // program code (between ``` marks) goes on its own lines in a monospace font
+    const plain = (t: string) => t.replace(/\*\*/g, "").replace(/```/g, "\u0001");
+    const codeRuns = (t: string) => {
+      const out: InstanceType<typeof TextRun>[] = [];
+      t.split("\u0001").forEach((part, i) => {
+        if (i % 2 === 0) { if (part.trim()) out.push(new TextRun({ text: part, size: hp(), font: EN_FONT, break: i ? 1 : 0 })); return; }
+        part.split("\n").forEach((line) => out.push(new TextRun({ text: line, size: hp() - 2, font: "Courier New", break: 1 })));
+      });
+      return out;
+    };
     /** Runs in the paper's language. */
-    const R = (t: string, o: { bold?: boolean; italics?: boolean; size?: number } = {}) => (isUr ? urRuns(t, { bold: o.bold, size: o.size }) : [enRun(t, o)]);
+    const R = (t: string, o: { bold?: boolean; italics?: boolean; size?: number } = {}) => (isUr ? urRuns(t, { bold: o.bold, size: o.size }) : t.includes("\u0001") ? codeRuns(t) : [enRun(t, o)]);
     /** A paragraph in the paper's language (Urdu: right to left). */
     const LP = (t: string, o: { bold?: boolean; italics?: boolean; align?: "center" | "both"; indent?: number; before?: number; after?: number; pageBreak?: boolean } = {}) =>
       P(R(t, o), { rtl: isUr, align: o.align ?? (isUr ? "right" : undefined), indent: o.indent, before: o.before, after: o.after, pageBreak: o.pageBreak });
@@ -254,6 +263,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
     body.push(...H(isUr ? UR.objective : "Part I: Objective", isUr ? `${UR.time}: ${urMinutes(paper.time.objective_min)} · ${UR.marks}: ${objMarks}` : `Time: ${formatMinutes(paper.time.objective_min)} · Marks: ${objMarks}`));
     body.push(isUr ? P(urRuns(UR.note, { size: hp(0.9) }), { rtl: true, align: "right" }) : P([enRun("Encircle the correct option. Cutting or overwriting will not be accepted.", { italics: true, size: hp(0.9) })]));
     for (const s of objective) {
+      if (s.head) body.push(LP(s.head, { bold: true, align: "center", before: 120 }));
       body.push(...H(`${s.label} ${s.title}`, `(${s.attempt * s.marksEach})`));
       slotOrder(s, set, paper.seed).forEach((sl, n) => {
         const q = sl.pick ? index.get(sl.pick) : undefined;

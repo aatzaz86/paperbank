@@ -5,9 +5,9 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateLangPaper, swapLang } from "../src/lib/lang";
 import type { TaskSection } from "../src/lib/types";
 
-for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12]] as const) {
-  const pattern = getPattern(subject, cls)!;
-  const cat = getCatalog(`punjab-${cls}-${subject}`)!;
+for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12], ["computer", 9, "federal"]] as [string, number, string?][]) {
+  const pattern = getPattern(subject, cls, board)!;
+  const cat = getCatalog(`${board}-${cls}-${subject}`)!;
   const removed = pattern.chapters.filter((c) => c.excluded).map((c) => c.no);
   for (const i of cat.items) assert.ok(i.ch !== null && !removed.includes(i.ch), `${i.id} from a removed unit`);
   const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
@@ -18,7 +18,11 @@ for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["ur
     for (const units of [undefined, ...halves]) {
       const p = generateLangPaper(pattern, cat, seed, { units });
       const where = `${subject} ${cls} seed ${seed} units ${units ?? "all"}`;
-      assert.equal(p.totalMarks, pattern.total, where);
+      // Federal: a test on a few units has only the questions those units have (never from other units)
+      if (pattern.strict_units && units) {
+        assert.ok(p.totalMarks <= pattern.total && p.totalMarks >= pattern.total / 2, `${where}: ${p.totalMarks} marks`);
+        for (const sl of p.sections.flatMap((x) => x.slots)) assert.ok(units.includes(cat.byId.get(sl.pick!)!.ch!), `${where}: ${sl.pick} outside the units`);
+      } else assert.equal(p.totalMarks, pattern.total, where);
       assert.deepEqual(p.warnings, [], where);
       const ids = p.sections.flatMap((s) => s.slots.map((sl) => sl.pick));
       assert.ok(ids.every(Boolean), where);
@@ -57,11 +61,11 @@ for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["ur
 
 // Make your own paper: picks grouped into one task per kind, marks from the pattern
 import { buildLangCustom } from "../src/lib/lang";
-for (const [subject, cls] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12]] as const) {
-  const pattern = getPattern(subject, cls)!;
-  const cat = getCatalog(`punjab-${cls}-${subject}`)!;
-  const board = generateLangPaper(pattern, cat, 3);
-  const ids = (t: string) => board.sections.filter((s) => s.type === t).flatMap((s) => s.slots.map((x) => x.pick!));
+for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12], ["computer", 9, "federal"]] as [string, number, string?][]) {
+  const pattern = getPattern(subject, cls, board)!;
+  const cat = getCatalog(`${board}-${cls}-${subject}`)!;
+  const full = generateLangPaper(pattern, cat, 3);
+  const ids = (t: string) => full.sections.filter((s) => s.type === t).flatMap((s) => s.slots.map((x) => x.pick!));
   const p = buildLangCustom(pattern, cat, { mcq: ids("mcq"), short: ids("short") }, 3);
   assert.equal(p.layout, "lang");
   assert.equal(p.sections.reduce((n, s) => n + s.slots.length, 0), ids("mcq").length + ids("short").length, subject);

@@ -225,7 +225,9 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   // ---- language papers (English): tasks
   const isLang = paper.layout === "lang";
   /** **word** in a question prints bold and underlined (the word to explain). */
-  const marked = (t: string) => t.split(/(\*\*[^*]+\*\*)/).map((p, i) => (p.startsWith("**") ? <b key={i}><u>{p.slice(2, -2)}</u></b> : <span key={i}>{p}</span>));
+  const boldU = (t: string) => t.split(/(\*\*[^*]+\*\*)/).map((p, i) => (p.startsWith("**") ? <b key={i}><u>{p.slice(2, -2)}</u></b> : <span key={i}>{p}</span>));
+  // program code inside a question is written between ``` marks and prints in a monospace box
+  const marked = (t: string) => (t.includes("```") ? t.split("```").map((p, i) => (i % 2 ? <pre key={i} className="code" dir="ltr">{p}</pre> : <span key={i}>{boldU(p)}</span>)) : boldU(t));
   const taskMarks = (s: PaperSection) => (s.style === "or" || s.style === "passage" || s.attempt === 1 && s.slots.length <= 1 ? `(${s.attempt * s.marksEach})` : `(${s.marksEach} × ${s.attempt} = ${s.attempt * s.marksEach})`);
   const taskHead = (s: PaperSection) => (
     <>
@@ -235,6 +237,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   );
   const langMcq = (s: PaperSection) => (
     <section key={s.id}>
+      {s.head && <div className="p-q center"><span>{s.head}</span></div>}
       <div className="p-q"><span>{s.label} {s.title}</span><span className="mk"><bdi dir="ltr">({s.attempt * s.marksEach})</bdi></span></div>
       <ol>
         {slotOrder(s, set, paper.seed).map((sl, n) => {

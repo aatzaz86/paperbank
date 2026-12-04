@@ -15,7 +15,8 @@ interface Props {
   onTypeChs: (t: TypeChapters) => void;
   defaults: TestSize; // sizes for the current test type, used when a skipped type is switched back on
   shortRule: { group: number; attempt: number };
-  shortGroups?: { given: number; attempt: number }[]; // board-sized short sections (full-book test of Pakistan Studies)
+  shortGroups?: { given: number; attempt: number }[];
+  strict?: boolean; // Federal: questions only from the chosen units // board-sized short sections (full-book test of Pakistan Studies)
   longMarks: number;
   longAttempt: number;
   onMake: () => void;
@@ -30,7 +31,7 @@ const PARTS: { key: keyof TestSize; label: string }[] = [
 ];
 
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake, lang }: Props) {
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake, lang, strict }: Props) {
   const shortMarks = (n: number) =>
     shortGroups && n === shortGroups.reduce((k, g) => k + g.given, 0)
       ? shortGroups.reduce((k, g) => k + g.attempt * 2, 0)
@@ -100,9 +101,9 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
         </section>
       )}
 
-      {scope === "full" && <p className="hint testpick">All chapters in the 2027 syllabus: {live.map((c) => c.no).join(", ")}.{chapters.some((c) => c.excluded) && ` Skipped by ALP 2026-27: chapter ${chapters.filter((c) => c.excluded).map((c) => c.no).join(", ")}.`}</p>}
+      {scope === "full" && <p className="hint testpick">All chapters in the syllabus: {live.map((c) => c.no).join(", ")}.{chapters.some((c) => c.excluded) && ` Skipped by ALP 2026-27: chapter ${chapters.filter((c) => c.excluded).map((c) => c.no).join(", ")}.`}</p>}
 
-      {lang ? <p className="hint testpick">Every test is a full {lang}-mark paper in the 2027 pattern. Questions on the textbook come from the chosen units; grammar and composition tasks (letters, stories and the like) come from the grammar book.</p> : <section className="testpick">
+      {lang ? <p className="hint testpick">{strict ? `Every test follows the full ${lang}-mark board pattern, with questions only from the chosen units. A test on one or two units is shorter when they do not have enough questions.` : `Every test is a full ${lang}-mark paper in the 2027 pattern. Questions on the textbook come from the chosen units; grammar and composition tasks (letters, stories and the like) come from the grammar book.`}</p> : <section className="testpick">
         <h3>What should the test have?</h3>
         <div className="chips" role="group" aria-label="Question types">
           {PARTS.map((p) => (

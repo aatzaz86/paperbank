@@ -1,7 +1,7 @@
 "use client";
-// App flow: Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
+// App flow: Board → Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
 import { useMemo, useState } from "react";
-import { getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
+import { BOARDS, boardInfo, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
 import { buildCustomPaper, DEFAULT_CUSTOM, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
@@ -44,7 +44,10 @@ function fullPaperText(p: BoardPattern): string {
 }
 
 export function App() {
-  const subjects = listSubjects();
+  const allSubjects = listSubjects();
+  const [board, setBoard] = useState<string | null>(null);
+  const subjects = allSubjects.filter((s) => s.board === board);
+  const bi = boardInfo(board ?? "punjab");
   const [cls, setCls] = useState<number | null>(null);
   const [book, setBook] = useState<SubjectEntry | null>(null);
   const [view, setView] = useState<View>("home");
@@ -62,7 +65,7 @@ export function App() {
   const [testOpts, setTestOpts] = useState<CustomOptions>(TEST_OPTIONS.chapter);
 
   const catalog = useMemo(() => (book ? getCatalog(book.key) : null), [book]);
-  const pattern = book ? getPattern(book.subject, book.cls) : null;
+  const pattern = book ? getPattern(book.subject, book.cls, book.board) : null;
   const merged = useMemo(() => (catalog ? bankWithBoard(catalog) : null), [catalog]);
   const boardBank = boardSrc === "bank" || !merged ? catalog?.bank : merged.bank;
 
@@ -102,13 +105,14 @@ export function App() {
   const reset = () => { setBook(null); setView("home"); setTopics(new Set()); setPicks(EMPTY); setOverride(null); };
 
   // ---------- header with breadcrumbs
-  const crumbs: { label: string; on?: () => void }[] = [{ label: "Classes", on: cls ? () => { setCls(null); reset(); } : undefined }];
+  const crumbs: { label: string; on?: () => void }[] = [{ label: "Boards", on: board ? () => { setBoard(null); setCls(null); reset(); } : undefined }];
+  if (board) crumbs.push({ label: bi.name, on: cls ? () => { setCls(null); reset(); } : undefined });
   if (cls) crumbs.push({ label: `Class ${cls}`, on: book ? reset : undefined });
   if (book) crumbs.push({ label: book.label, on: view !== "home" ? () => go("home") : undefined });
   if (book && (view === "topics" || view === "questions" || view === "custom")) crumbs.push({ label: "Topics", on: view !== "topics" ? () => go("topics") : undefined });
   if (book && (view === "questions" || view === "custom")) crumbs.push({ label: "Questions", on: view !== "questions" ? () => go("questions") : undefined });
   if (view === "custom") crumbs.push({ label: "Paper" });
-  if (view === "board") crumbs.push({ label: "Board paper 2027" });
+  if (view === "board") crumbs.push({ label: bi.paperName });
   if (view === "tests" || view === "test") crumbs.push({ label: "Tests", on: view === "test" ? () => go("tests") : undefined });
   if (view === "test") crumbs.push({ label: testScope === "chapter" ? "Chapter test" : testScope === "half" ? "Half book" : "Full book" });
   if (view === "oldpapers" || view === "oldpaper" || view === "remix") crumbs.push({ label: "Old papers", on: view !== "oldpapers" ? () => go("oldpapers") : undefined });
@@ -116,10 +120,10 @@ export function App() {
   if (view === "remix") crumbs.push({ label: "Remix" });
 
   const header = (
-    <header className={`top no-print${cls ? " small" : ""}`}>
+    <header className={`top no-print${board ? " small" : ""}`}>
       <h1>PaperKit</h1>
-      {!cls && <p>Board-pattern test papers for Pakistani schools, in under a minute.</p>}
-      {cls && (
+      {!board && <p>Board-pattern test papers for Pakistani schools, in under a minute.</p>}
+      {board && (
         <nav aria-label="Steps" className="crumbs">
           {crumbs.map((c, i) => (
             <span key={i}>
@@ -132,6 +136,35 @@ export function App() {
     </header>
   );
 
+  // ---------- step 0: board
+  if (!board)
+    return (
+      <>
+        {header}
+        <main className="home">
+          <h2 className="steptitle">Choose your board</h2>
+          <div className="cards big">
+            {BOARDS.map((b) => {
+              const n = allSubjects.filter((s) => s.board === b.id && s.available).length;
+              return (
+                <button key={b.id} type="button" className="card" onClick={() => setBoard(b.id)}>
+                  <span className="cname">{b.name}</span>
+                  <span className="cmeta">{b.covers} · {n} book{n === 1 ? "" : "s"} ready</span>
+                </button>
+              );
+            })}
+            {["Sindh boards", "KPK boards", "Balochistan Board"].map((n) => (
+              <button key={n} type="button" className="card soon" disabled>
+                <span className="cname">{n}</span>
+                <span className="cmeta">Coming soon</span>
+              </button>
+            ))}
+          </div>
+          <p className="foot">Each board has its own books, paper pattern and syllabus. Not affiliated with any board.</p>
+        </main>
+      </>
+    );
+
   // ---------- step 1: class
   if (!cls)
     return (
@@ -140,14 +173,17 @@ export function App() {
         <main className="home">
           <h2 className="steptitle">Choose your class</h2>
           <div className="cards big">
-            {[...new Set(subjects.map((s) => s.cls))].map((c) => (
-              <button key={c} type="button" className="card" onClick={() => setCls(c)}>
-                <span className="cname">Class {c}</span>
-                <span className="cmeta">{subjects.filter((s) => s.cls === c).length} books · Punjab Board</span>
-              </button>
-            ))}
+            {[9, 10, 11, 12].map((c) => {
+              const n = subjects.filter((s) => s.cls === c && s.available).length;
+              return (
+                <button key={c} type="button" className={`card${n ? "" : " soon"}`} disabled={!n} onClick={() => setCls(c)}>
+                  <span className="cname">Class {c}</span>
+                  <span className="cmeta">{n ? `${n} book${n === 1 ? "" : "s"} · ${bi.name}` : "Coming soon"}</span>
+                </button>
+              );
+            })}
           </div>
-          <p className="foot">Punjab Board (PECTAA) 2027 paper patterns · 2026-27 Smart Syllabus. Not affiliated with any board.</p>
+          <p className="foot">{bi.full} · {bi.syllabus}. Not affiliated with any board.</p>
         </main>
       </>
     );
@@ -161,7 +197,7 @@ export function App() {
           <h2 className="steptitle">Choose a book</h2>
           <div className="cards">
             {subjects.filter((s) => s.cls === cls).map((s) => (
-              <button key={s.key} type="button" className={`card${s.available ? "" : " soon"}`} disabled={!s.available} onClick={() => { setBook(s); setView("home"); const pt = getPattern(s.subject, s.cls); if (pt) setOpts(optionsFor(pt, DEFAULT_CUSTOM)); }}>
+              <button key={s.key} type="button" className={`card${s.available ? "" : " soon"}`} disabled={!s.available} onClick={() => { setBook(s); setView("home"); const pt = getPattern(s.subject, s.cls, s.board); if (pt) setOpts(optionsFor(pt, DEFAULT_CUSTOM)); }}>
                 <span className="cname">{s.label}</span>
                 <span className="cmeta">{s.available ? `${s.questionCount} questions + old papers` : "Coming soon"}</span>
               </button>
@@ -182,6 +218,7 @@ export function App() {
           {(() => {
             const skipCh = pattern?.chapters.filter((c) => c.excluded) ?? [];
             const skipTopics = Object.entries(catalog.topics).filter(([c]) => !skipCh.some((x) => x.no === Number(c))).reduce((n, [, ts]) => n + ts.filter((t) => t.removed).length, 0);
+            if (book.board !== "punjab") return pattern.notes ? <p className="alpnote"><b>{bi.syllabus}:</b> {pattern.notes}</p> : null;
             if (!skipCh.length && !skipTopics) return null;
             return (
               <p className="alpnote">
@@ -202,8 +239,8 @@ export function App() {
               <span className="cmeta">{isTaskPattern(pattern) ? "Choose lessons and their parts, then pick the questions yourself. Each kind prints as its own question, like the board paper." : "Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones."}</span>
             </button>
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>
-              <span className="cname">Board paper 2027</span>
-              <span className="cmeta">A full {pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.</span>
+              <span className="cname">{bi.paperName}</span>
+              <span className="cmeta">{book.board === "punjab" ? `A full ${pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.` : `A full ${pattern?.total ?? 60}-mark paper in the ${bi.name} pattern (${pattern.source?.split(",")[0] ?? bi.name}), ready in one tap.`}</span>
             </button>
             {oldCount > 0 && (
               <button type="button" className="card" onClick={() => go("oldpapers")}>
@@ -240,7 +277,7 @@ export function App() {
         <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs} typeChs={typeChs} onTypeChs={setTypeChs}
           size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} shortGroups={testOpts.shortGroups} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
           onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTypeChs({}); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
-          lang={isTaskPattern(pattern) ? pattern.total : undefined}
+          lang={isTaskPattern(pattern) ? pattern.total : undefined} strict={pattern.strict_units}
           onMake={() => { setSeed(newSeed()); go("test"); }} />
       </>
     );
@@ -326,7 +363,7 @@ export function App() {
             {paper.totalMarks < pattern.total && (testScope === "chapter"
               ? <p className="hint">A chapter test is a short class test ({paper.totalMarks} marks). For a full {pattern.total}-mark paper choose “Half book test” or “Full book test”.</p>
               : <p className="warn">This test is {paper.totalMarks} marks, not the full {pattern.total}: the chosen chapters{Object.values(typeChs).some((l) => l?.length) ? " (for each type of question)" : ""} do not have enough questions. Choose more chapters to fill it.</p>)}
-            <p className="draft">{paper.layout === "lang" ? `Textbook tasks come from the chosen units; ${paper.printLang === "ur" ? "grammar, applications, letters, stories, dialogues, corrections and proverbs" : "grammar, letters, stories, comprehension, translation and voice"} come from the grammar book. Questions are drafts awaiting teacher review.` : "Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print)."}</p>
+            <p className="draft">{pattern.strict_units ? `All questions come from the chosen units only, in the ${bi.name} pattern; when those units run out of a kind of question the test is shorter. Questions are drafts awaiting teacher review.` : paper.layout === "lang" ? `Textbook tasks come from the chosen units; ${paper.printLang === "ur" ? "grammar, applications, letters, stories, dialogues, corrections and proverbs" : "grammar, letters, stories, comprehension, translation and voice"} come from the grammar book. Questions are drafts awaiting teacher review.` : "Questions are spread over the chosen chapters, mixing textbook questions (drafts awaiting teacher review) and past board questions (tagged on screen; tags don’t print)."}</p>
           </>}
         />
       </>
@@ -338,7 +375,7 @@ export function App() {
       <>
         {header}
         <PaperScreen
-          title="Board paper 2027" subtitle={`Punjab Board · exact 2027 pattern · ${pattern?.total ?? 60} marks`}
+          title={bi.paperName} subtitle={book.board === "punjab" ? `Punjab Board · exact 2027 pattern · ${pattern?.total ?? 60} marks` : `${bi.name} · ${pattern.source.split(",")[0]} · ${pattern?.total ?? 60} marks`}
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("home")} backLabel={book.label}
           onNew={() => setSeed(newSeed())}
@@ -357,8 +394,8 @@ export function App() {
           }
           notes={
             <>
-              <p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>
-              <details className="pairing">
+              {book.board !== "punjab" ? <p className="draft">MCQs from each unit as in the {bi.name} model paper&apos;s Table of Specifications; each question of Sections B and C gives a choice from two different units. Questions are drafts awaiting teacher review.</p> : <p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>}
+              {!isTaskPattern(pattern) && <details className="pairing">
                 <summary>2027 pairing scheme: which chapters each question comes from</summary>
                 <ul>
                   {pattern.sections.filter((sec) => !(pattern.long_as_one && sec.type === "long")).map((sec) => {
@@ -374,7 +411,7 @@ export function App() {
                     return <li><b>Q{n}</b> long question, one part from each: {ls.map((x, k) => `(${["i", "ii", "iii", "iv", "v", "vi"][k]}) ch ${"parts" in x && x.parts ? x.parts[0].chapters.join(" or ") : ""}`).join(", ")}</li>;
                   })()}
                 </ul>
-              </details>
+              </details>}
             </>
           }
         />

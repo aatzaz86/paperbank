@@ -121,6 +121,8 @@ export type PatternSection = McqOrShortSection | LongSection | EnglishTaskSectio
 
 export interface BoardPattern {
   subject: string;
+  /** Book name when the board calls it differently (Federal: "Computer Science"). */
+  label?: string;
   class: number;
   total: number;
   time: { objective_min: number; subjective_min: number };
@@ -131,6 +133,8 @@ export interface BoardPattern {
   notes?: string;
   /** Print all long questions as ONE question with parts (i), (ii)... (Pakistan Studies: Q5, attempt any 3 of 5). */
   long_as_one?: boolean;
+  /** A test on chosen units never takes questions from other units; places it cannot fill are dropped (Federal Board). */
+  strict_units?: boolean;
   /** Language paper written in Urdu: prints in Urdu, right to left. */
   print_lang?: "ur";
 }

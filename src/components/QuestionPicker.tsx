@@ -267,7 +267,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
               <label>
                 <input type="checkbox" checked={chosen.has(i.id)} onChange={() => toggle(i)} />
                 <span className="qbody">
-                  <span className="qtext" dir="auto">{i.type === "long" && !single && <b>({i.part}) </b>}{i.q}</span>
+                  <span className="qtext" dir="auto">{i.type === "long" && !single && <b>({i.part}) </b>}{i.q.replace(/```/g, " ")}</span>
                   {i.type === "mcq" && i.o && <span className="qopts" dir="auto">{i.o.map((o, k) => <span key={k} className={k === i.a ? "right" : ""}>({"abcd"[k]}) {o}</span>)}</span>}
                   {meta(i)}
                 </span>

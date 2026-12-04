@@ -62,6 +62,7 @@ import oldI9 from "@/data/oldpapers-punjab-9-islamiat.json";
 import topicsT9 from "@/data/topics-punjab-9-tarjuma.json";
 import oldT9 from "@/data/oldpapers-punjab-9-tarjuma.json";
 import topicsT10 from "@/data/topics-punjab-10-tarjuma.json";
+import topicsF9C from "@/data/topics-federal-9-computer.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -234,6 +235,11 @@ const SOURCES: Record<string, Sources> = {
     urdu: {},
   },
   // English 12: task paper (ALP 1258 model paper); no old papers collected yet
+  "federal-9-computer": {
+    topics: (topicsF9C as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
   "punjab-12-english": {
     topics: (topicsE12 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],

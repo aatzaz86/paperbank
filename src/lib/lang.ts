@@ -65,7 +65,7 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     };
     take(poolOf(cat, base, kind, units));
     if (out.length < n) take(poolOf(cat, base, kind, only ?? live));
-    if (out.length < n && only) take(poolOf(cat, base, kind, live));
+    if (out.length < n && only && !pattern.strict_units) take(poolOf(cat, base, kind, live));
     return out;
   };
 
@@ -81,6 +81,8 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
       if (g.kind === "poem" || g.kind === "stanza") poemTitle = got[0]?.title ?? poemTitle;
       for (let i = 0; i < g.n; i++) {
         const q = got[i];
+        // a test on chosen units only (Federal): a place with no question left in those units is dropped, the paper gets shorter
+        if (!q && only && pattern.strict_units) continue;
         slots.push({ key: `${t.id}-${slots.length + 1}`, type: t.base, ch: q?.ch ?? units[0] ?? 0, kind: g.kind, units, marks: t.marks_each, pick: q?.id ?? null });
         if (!q) warnings.push(`${t.label} ${t.title}: not enough questions in the bank.`);
       }
@@ -91,6 +93,7 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
       const q = pickN(t.base, t.alt.kind, units, 1)[0];
       alt = { title: t.alt.title, slot: { key: `${t.id}-alt`, type: t.base, ch: q?.ch ?? 0, kind: t.alt.kind, units, marks: 0, pick: q?.id ?? null } };
     }
+    if (!slots.length && only && pattern.strict_units) continue;
     sections.push({
       id: t.id, label: t.label, part: t.part, type: t.base, style: t.style, title: t.title, instruction: "",
       given: slots.length, attempt: Math.min(t.attempt, slots.length || t.attempt), marksEach: t.marks_each, slots,
@@ -133,6 +136,9 @@ export function swapLang(paper: Paper, cat: Catalog, pattern: BoardPattern, slot
 
 /** Heading of a group of one kind of question in a paper the teacher builds; "choice" = attempt one of them. */
 const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
+  // Federal Board Computer Science: straight and situation-based MCQs, short (SRQ) and extended (ERQ) response questions
+  obj: { t: "Choose the correct option." }, obj_s: { t: "Read the situation and choose the correct option." },
+  srq: { t: "Answer the following short response questions." }, erq: { t: "Answer the following extended response questions." },
   // English
   verb: { t: "Choose the correct form of verb." }, spelling: { t: "Choose the word with correct spelling." },
   meaning: { t: "Choose the correct meaning of the underlined word." }, grammar: { t: "Choose the correct option according to grammar." },

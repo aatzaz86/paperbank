@@ -2,6 +2,8 @@
 // later these functions will read from the database (Supabase) instead,
 // and the rest of the app will not need to change.
 import patternsFile from "@/data/patterns.json";
+import patternsFederal from "@/data/patterns-federal.json";
+import fedComputer9 from "@/data/banks/federal-9-computer.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -77,6 +79,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-12-english": english12 as unknown as QuestionBank,
   "punjab-12-urdu": urdu12 as unknown as QuestionBank,
   "punjab-11-urdu": urdu11 as unknown as QuestionBank,
+  "federal-9-computer": fedComputer9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {
@@ -102,30 +105,54 @@ const LABELS: Record<string, string> = {
   pakstudies: "Pakistan Studies",
 };
 
+/** Exam boards. Each board has its own patterns file, books and syllabus. */
+export interface BoardInfo {
+  id: string;
+  name: string; // "Punjab Board"
+  full: string; // "Punjab Board (PECTAA)"
+  covers: string; // where the board's papers are used
+  paperName: string; // the full paper card: "Board paper 2027"
+  syllabus: string; // what decides the syllabus: "ALP 2026-27 (smart syllabus)"
+}
+
+export const BOARDS: BoardInfo[] = [
+  { id: "punjab", name: "Punjab Board", full: "Punjab Board (PECTAA)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
+  { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
+];
+
+export function boardInfo(id: string): BoardInfo {
+  return BOARDS.find((b) => b.id === id) ?? BOARDS[0];
+}
+
+const PATTERNS: Record<string, BoardPattern[]> = {
+  punjab: (patternsFile as { patterns: BoardPattern[] }).patterns,
+  federal: (patternsFederal as unknown as { patterns: BoardPattern[] }).patterns,
+};
+
 export function listSubjects(): SubjectEntry[] {
-  const patterns = (patternsFile as { patterns: BoardPattern[] }).patterns;
-  return patterns.map((p) => {
-    const key = `punjab-${p.class}-${p.subject}`;
-    const bank = BANKS[key];
-    return {
-      key,
-      board: "punjab",
-      cls: p.class,
-      subject: p.subject,
-      label: LABELS[p.subject] ?? p.subject,
-      available: Boolean(bank),
-      questionCount: bank ? bank.mcq.length + bank.short.length + bank.long.length : 0,
-    };
-  });
+  return Object.entries(PATTERNS).flatMap(([board, patterns]) =>
+    patterns.map((p) => {
+      const key = `${board}-${p.class}-${p.subject}`;
+      const bank = BANKS[key];
+      return {
+        key,
+        board,
+        cls: p.class,
+        subject: p.subject,
+        label: p.label ?? LABELS[p.subject] ?? p.subject,
+        available: Boolean(bank),
+        questionCount: bank ? bank.mcq.length + bank.short.length + bank.long.length : 0,
+      };
+    }),
+  );
 }
 
 export function getBank(key: string): QuestionBank | null {
   return BANKS[key] ?? null;
 }
 
-export function getPattern(subject: string, cls: number): BoardPattern | null {
-  const patterns = (patternsFile as { patterns: BoardPattern[] }).patterns;
-  return patterns.find((p) => p.subject === subject && p.class === cls) ?? null;
+export function getPattern(subject: string, cls: number, board = "punjab"): BoardPattern | null {
+  return (PATTERNS[board] ?? []).find((p) => p.subject === subject && p.class === cls) ?? null;
 }
 
 /** Index every question by id for quick lookup. */

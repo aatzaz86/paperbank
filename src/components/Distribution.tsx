@@ -23,7 +23,7 @@ export function Distribution({ paper, index, unitWord = "Chapter" }: { paper: Pa
   const shortMarks = others.filter((s) => s.type === "short").reduce((n, s) => n + s.attempt * s.marksEach, 0);
   const lang = paper.layout === "lang";
   const name = (s: PaperSection) => (lang ? s.label ?? s.id : s.id);
-  const kind = (s: PaperSection) => lang ? (s.title || "").replace(/[:.]$/, "").slice(0, 70) || (s.type === "mcq" ? "MCQs" : "Task") : s.type === "mcq" ? "MCQs" : s.type === "short" ? "Short questions" : "Long question";
+  const kind = (s: PaperSection) => lang ? (s.title || "").replace(/[:.]$/, "").slice(0, 70) || (s.type === "mcq" ? "MCQs" : s.slots[0]?.kind === "srq" ? "Short response question (choice of 2)" : s.slots[0]?.kind === "erq" ? "Extended response question (choice of 2)" : "Task") : s.type === "mcq" ? "MCQs" : s.type === "short" ? "Short questions" : "Long question";
   const row = (s: PaperSection) => (
     <tr key={s.id}>
       <td>{name(s)}</td>
