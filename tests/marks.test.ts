@@ -41,6 +41,7 @@ assert.equal(getPattern("tarjuma", 11)!.total, TOTAL11.tarjuma, "tarjuma 11 patt
 assert.equal(getPattern("tarjuma", 12)!.total, TOTAL11.tarjuma, "tarjuma 12 pattern total");
 assert.equal(getPattern("english", 11)!.total, TOTAL11.english, "english 11 pattern total");
 assert.equal(getPattern("english", 12)!.total, TOTAL11.english, "english 12 pattern total");
+assert.equal(getPattern("urdu", 12)!.total, TOTAL11.urdu, "urdu 12 pattern total");
 assert.equal(getPattern("urdu", 11)!.total, TOTAL11.urdu, "urdu 11 pattern total");
 for (const c of [9, 10]) assert.equal(getPattern("tarjuma", c)!.total, TOTAL.tarjuma, `tarjuma ${c} pattern total`);
 // Computer: every test is the board layout (10 MCQs, 3 groups of 6 short attempt 4, long 2 of 3), long (a) and (b) from one chapter

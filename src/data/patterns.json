@@ -9954,6 +9954,418 @@
      }
     }
    ]
+  },
+  {
+   "subject": "urdu",
+   "class": 12,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "PECTAA ALP 1258, Grade 12 Urdu pairing scheme and model paper, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "حمد",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "نعت",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "ہجرتِ حبشہ",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "ماں جی",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "کافی",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "رستم و سہراب",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "محشر",
+     "excluded": true
+    },
+    {
+     "no": 8,
+     "name": "مینار",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "سیر دوسرے درویش کی",
+     "excluded": true
+    },
+    {
+     "no": 10,
+     "name": "بہادر خان کی سرگزشت",
+     "excluded": true
+    },
+    {
+     "no": 11,
+     "name": "حکیم احسن اللہ خان",
+     "excluded": true
+    },
+    {
+     "no": 12,
+     "name": "نظریۂ پاکستان",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "انسانِ کامل کی برکات",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "داستان تیاری میں باغ کی",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "نثار میں تیری گلیوں کے",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "نئی نسل کا نوحہ",
+     "excluded": true
+    },
+    {
+     "no": 17,
+     "name": "میں روزے سے ہوں",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "غزل (خواجہ میر درد)",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "غزل (مرزا غالب)",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "غزل (علامہ اقبال)",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "غزل (ادا جعفری)",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "غزل (محسن احسان)",
+     "excluded": true
+    }
+   ],
+   "topic_exclusions": "Lessons 7 (محشر), 9 (سیر دوسرے درویش کی), 10 (بہادر خان کی سرگزشت), 11 (حکیم احسن اللہ خان), 16 (نئی نسل کا نوحہ) and 22 (محسن احسان کی غزل) excluded (ALP 2026-27). Author/poet introductions are not asked.",
+   "notes": "ALP 1258 model paper. Unit 0 = پنجاب کی اُردو قواعد و انشا 11-12: grammar MCQs (مطابقت pp. 21-22 & 29-30, حروف pp. 16-17, رموزِ اوقاف pp. 13-15, امدادی افعال pp. 18-21), essays (pp. 146-192), letters (pp. 79-89) and آپ بیتی (pp. 114-128). Paper prints in Urdu. Copyright texts are printed as textbook references (page + sher numbers / first words).",
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "۱۔",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "ہر سوال کے چار ممکنہ جوابات دیے گئے ہیں۔ درست جواب کے گرد دائرہ لگائیں۔",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "pick": [
+      {
+       "kind": "mcq_n",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mcq_n",
+       "units": [
+        8,
+        12
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mutabqat",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "harf",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "ramooz",
+       "units": [
+        0
+       ],
+       "n": 5
+      },
+      {
+       "kind": "imdadi",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2a",
+     "label": "۲۔ (الف)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل نظمیہ اجزا میں سے کسی ایک جز کی آسان تشریح کیجیے۔ نظم کا عنوان (۱) اور شاعر کا نام (۱) بھی لکھیے۔",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "sher",
+       "units": [
+        1,
+        2,
+        13
+       ],
+       "n": 1
+      },
+      {
+       "kind": "sher",
+       "units": [
+        14,
+        15,
+        17
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q2b",
+     "label": "(ب)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل غزلیہ اجزا میں سے کسی ایک جز کے ہر شعر کی الگ الگ تشریح کیجیے۔ شاعر کا نام (۱) بھی لکھیے۔",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "sher_g",
+       "units": [
+        18,
+        19
+       ],
+       "n": 1
+      },
+      {
+       "kind": "sher_g",
+       "units": [
+        20,
+        21
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q3",
+     "label": "۳۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "سیاق و سباق کے حوالے سے کسی ایک جز کی تشریح کیجیے۔ مصنف کا نام (۱) اور سبق کا عنوان (۱) بھی لکھیے۔ (سیاق و سباق ۳، تشریح ۱۰)",
+     "marks_each": 15,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        3,
+        4,
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "para",
+       "units": [
+        6,
+        8,
+        12
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "۴۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "کسی ایک نثری سبق کا خلاصہ لکھیے اور مصنف کا نام بھی تحریر کیجیے۔ (۱+۹)",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khulasa",
+       "units": [
+        3,
+        4,
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "khulasa",
+       "units": [
+        6,
+        8,
+        12
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "۵۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "کسی ایک نظم کا خلاصہ یا مرکزی خیال لکھیے اور شاعر کا نام بھی تحریر کیجیے۔ (۱+۴)",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "markazi",
+       "units": [
+        1,
+        2,
+        13
+       ],
+       "n": 1
+      },
+      {
+       "kind": "markazi",
+       "units": [
+        14,
+        15,
+        17
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "۶۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "درج ذیل عنوانات میں سے کسی ایک عنوان پر مفصل مضمون تحریر کیجیے:",
+     "marks_each": 20,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "mazmoon",
+       "units": [
+        0
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "۷۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khat",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "aapbeeti",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "print_lang": "ur"
   }
  ]
 }

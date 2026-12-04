@@ -33,9 +33,14 @@ UR11_GRAMMAR = [("gender", "تذکیر و تانیث کی اغلاط"), ("idiom"
                 ("mukalma", "مکالمہ نویسی"), ("roodad", "روداد نویسی"), ("roznamcha", "روزنامچہ"), ("darkhwast", "درخواست نویسی"),
                 ("raseed", "رسید نویسی"), ("talkhees", "تلخیص نگاری")]
 
+# class 12: lessons 3-12 prose, 1, 2, 13-17 poems, 18-22 ghazals
+UR12_PROSE, UR12_POEM = (3, 4, 5, 6, 7, 8, 9, 10, 11, 12), (1, 2, 13, 14, 15, 16, 17)
+UR12_GRAMMAR = [("mutabqat", "مطابقت"), ("harf", "حروف کا درست استعمال"), ("ramooz", "رموزِ اوقاف"), ("imdadi", "امدادی افعال"),
+                ("mazmoon", "مضمون نویسی"), ("khat", "مکتوب نگاری"), ("aapbeeti", "آپ بیتی")]
+
 def ur_topics(ch, cls=9):
-    prose, grammar = {10: (UR10_PROSE, UR10_GRAMMAR), 11: (UR11_PROSE, UR11_GRAMMAR)}.get(cls, (UR_PROSE, UR_GRAMMAR))
-    poem = {10: UR10_POEM, 11: UR11_POEM}.get(cls, UR_POEM)
+    prose, grammar = {10: (UR10_PROSE, UR10_GRAMMAR), 11: (UR11_PROSE, UR11_GRAMMAR), 12: (UR12_PROSE, UR12_GRAMMAR)}.get(cls, (UR_PROSE, UR_GRAMMAR))
+    poem = {10: UR10_POEM, 11: UR11_POEM, 12: UR12_POEM}.get(cls, UR_POEM)
     if ch == 0:
         return [(k, n, False) for k, n in grammar]
     if ch in prose:
