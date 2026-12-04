@@ -4,6 +4,7 @@
 import patternsFile from "@/data/patterns.json";
 import patternsFederal from "@/data/patterns-federal.json";
 import fedComputer9 from "@/data/banks/federal-9-computer.json";
+import fedPhysics9 from "@/data/banks/federal-9-physics.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -80,6 +81,7 @@ const BANKS: Record<string, QuestionBank> = {
   "punjab-12-urdu": urdu12 as unknown as QuestionBank,
   "punjab-11-urdu": urdu11 as unknown as QuestionBank,
   "federal-9-computer": fedComputer9 as unknown as QuestionBank,
+  "federal-9-physics": fedPhysics9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

@@ -62,7 +62,54 @@ def cs9():
     }
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9()]}
+PH9_UNITS = [(1, "Physical Quantities and Measurement"), (2, "Kinematics"), (3, "Dynamics I"), (4, "Dynamics II"),
+             (5, "Pressure and Deformation in Solids"), (6, "Work and Energy"), (7, "Density and Temperature"),
+             (8, "Magnetism"), (9, "Nature of Science")]
+# Physics SSC-I model paper ToS (MCQs 1-40 straight, 41-60 stimulus-based), mapped to NBF book chapters:
+# Measurements 6/0, Kinematics 5/2, Dynamics I 7/4, Dynamics II 5/4 + Modern Physics (orbital speed, planetary data,
+# NBF ch 4) 0/2, Pressure and Deformation 4/4, Work and Energy 6/0, Density and Temperature 3/0, Magnetism 1/4, Nature of Science 3/0.
+PH9_MCQ = {1: (6, 0), 2: (5, 2), 3: (7, 4), 4: (5, 6), 5: (4, 4), 6: (6, 0), 7: (3, 0), 8: (1, 4), 9: (3, 0)}
+PH9_SRQ = [(1, 3), (2, 5), (6, 5), (2, 8), (3, 7), (4, 3)]
+PH9_ERQ = [(8, 4), (2, 6)]
+
+
+def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note=""):
+    secs = [{
+        "id": "A", "label": "", "part": "objective", "type": "task", "base": "mcq", "style": "mcq",
+        "title": "Choose the correct option. Each question carries 0.5 mark.", "marks_each": 0.5,
+        "given": 60, "attempt": 60, "head": "SECTION – A",
+        "pick": [{"kind": "obj", "units": [u], "n": a} for u, (a, b) in mcq.items() if a]
+              + [{"kind": "obj_s", "units": [u], "n": b} for u, (a, b) in mcq.items() if b],
+    }]
+    for i, (x, y) in enumerate(srq, 1):
+        secs.append({
+            "id": f"B{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
+            "title": "", "marks_each": 3, "given": 2, "attempt": 1,
+            **({"head": "SECTION – B (Short response questions: attempt all, each has a choice)"} if i == 1 else {}),
+            "pick": [{"kind": "srq", "units": [x], "n": 1}, {"kind": "srq", "units": [y], "n": 1}],
+        })
+    for i, (x, y) in enumerate(erq, len(srq) + 1):
+        secs.append({
+            "id": f"C{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
+            "title": "", "marks_each": 6, "given": 2, "attempt": 1,
+            **({"head": f"SECTION – C (Extended response questions: attempt all, each has a choice{erq_note})"} if i == len(srq) + 1 else {}),
+            "pick": [{"kind": "erq", "units": [x], "n": 1}, {"kind": "erq", "units": [y], "n": 1}],
+        })
+    assert sum(a + b for a, b in mcq.values()) == 60 and sum(a for a, _ in mcq.values()) == 40, mcq
+    assert 60 * 0.5 + sum(s["marks_each"] for s in secs[1:]) == 60
+    return {"subject": subject, "label": label, "class": cls, "total": 60, "strict_units": True,
+            "time": {"objective_min": 80, "subjective_min": 100}, "source": source,
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in units], "sections": secs, "notes": notes}
+
+
+def ph9():
+    return federal("physics", "Physics", 9, PH9_UNITS, PH9_MCQ, PH9_SRQ, PH9_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Physics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
+                   "Section A: 60 MCQs (40 straight, 20 with a situation), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks (three parts of 2 marks), each question with an internal choice (OR), 1:40 hours. Lab-only SLOs (using vernier calipers, screw gauge, measuring cylinder, stopwatch; rounding off; least count; load-extension graphs) are assessed in the separate Practical Based Assessment.",
+                   ", 2 + 2 + 2 marks")
+
+
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
