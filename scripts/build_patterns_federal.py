@@ -170,6 +170,34 @@ def en9():
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar), 20 minutes. Section B (40): unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C (20): formal letter (8), paragraph (6), dialogue (6). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."}
 
 
+UR9_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+
+
+def ur9():
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: d["head"] = head
+        return d
+    secs = [
+        sec("A", "۱۔", [("umcq", [3], 15)], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 16, 1, 1, "passage", "درج ذیل عبارت کو فہم کے ساتھ پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے دو نمبر)", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔ (ہر سوال کے دو نمبر)"),
+        sec("Q2c", "(ج)", [("ugram", [3], 4)], 2, 4, 4, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
+        sec("Q3", "۳۔", [("unasr", [1], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
+        sec("Q4", "۴۔", [("unazm", [2], 2)], 5, 2, 1, "or", "درج ذیل نظمیہ اشعار کو غور سے پڑھ کر کسی ایک جز کی تشریح کریں۔"),
+        sec("Q5", "۵۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔"),
+        sec("Q6", "۶۔", [("aapbeeti", [4], 1), ("roodad", [4], 1)], 6, 2, 1, "or", ""),
+        sec("Q7", "۷۔", [("umazmoon", [4], 1), ("email", [4], 1)], 5, 2, 1, "or", ""),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "urdu", "label": "Urdu", "class": 9, "total": 75, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "FBISE Assessment Framework and Model Question Paper, Urdu (Compulsory) SSC-I, NCP 2022-23",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR9_UNITS], "sections": secs,
+            "notes": "Total 75 marks. Part I: 15 MCQs (grammar, literary terms, genres), 20 minutes. Part II (34): unseen prose passage with 8 questions (16), verses with 5 questions (10), 4 grammar/literary questions (8). Part III (26): explanation of one prose extract (5), one nazm extract (5) and one ghazal extract (5), aap beeti or roodad (6), essay or e-mail (5). 2 hours 40 minutes. The paper is SLO-based: the texts are unseen, not from textbook lessons. Paper prints in Urdu."}
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -186,7 +214,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

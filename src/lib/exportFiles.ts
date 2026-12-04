@@ -288,7 +288,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
           if (q.kind === "stanza") {
             body.push(P([enRun("Paraphrase the following lines into simple English with reference to the context:", { bold: true })]));
             lines(q.q);
-          } else if (q.kind === "fstanza" || q.kind === "fpoemq") lines(q.q);
+          } else if (["fstanza", "fpoemq", "upoemq", "unazm", "ughazal"].includes(q.kind ?? "")) lines(q.q);
           else q.q.split("\n").filter((x) => x.trim()).forEach((para) => body.push(LP(plain(para), { align: s.style === "passage" && !isUr ? "both" : undefined })));
           if (q.qs) {
             body.push(P([enRun("Questions:", { bold: true })]));

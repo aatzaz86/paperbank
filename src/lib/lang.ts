@@ -82,7 +82,7 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     for (const g of t.pick) {
       const units = unitsFor(g.units, only);
       // a poem's summary and the stanza to explain come from different poems
-      const fp = g.kind === "fstanza" || g.kind === "fpoemq";
+      const fp = ["fstanza", "fpoemq", "upoemq", "unazm", "ughazal"].includes(g.kind);
       const got = pickN(t.base, g.kind, units, g.n, (q) => (!!poemTitle && q.title === poemTitle) || (fp && !!q.title && fPoems.has(q.title)));
       if (g.kind === "poem" || g.kind === "stanza") poemTitle = got[0]?.title ?? poemTitle;
       if (fp) got.forEach((q) => q.title && fPoems.add(q.title));
@@ -150,6 +150,12 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   fmcq: { t: "Choose the correct option." }, fpassage: { t: "Read the following passage carefully and answer the questions given at the end." },
   fstanza: { t: "Paraphrase any ONE of the following stanzas.", choice: true }, fpoemq: { t: "Read the stanza and answer the questions given at the end.", choice: true },
   ftrans: { t: "Fill the blanks using appropriate transitional devices given in the bar." }, fsent: { t: "Do as directed in the brackets." },
+  // Federal Board Urdu (SLO-based: unseen prose and verses)
+  umcq: { t: "درست جواب کا انتخاب کیجیے۔" }, upassage: { t: "درج ذیل عبارت کو غور سے پڑھیں اور سوالات کے جوابات لکھیں۔" },
+  upoemq: { t: "درج ذیل اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔" }, ugram: { t: "درج ذیل اجزا کے جوابات لکھیں۔" },
+  unasr: { t: "کسی ایک عبارت کی تشریح کریں۔", choice: true }, unazm: { t: "کسی ایک نظمیہ جز کی تشریح کریں۔", choice: true },
+  ughazal: { t: "کسی ایک غزلیہ جز کی تشریح کیجیے۔", choice: true },
+  umazmoon: { t: "مضمون تحریر کریں۔", choice: true }, email: { t: "ای میل لکھیے۔", choice: true },
   // English
   verb: { t: "Choose the correct form of verb." }, spelling: { t: "Choose the word with correct spelling." },
   meaning: { t: "Choose the correct meaning of the underlined word." }, grammar: { t: "Choose the correct option according to grammar." },
