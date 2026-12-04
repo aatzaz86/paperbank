@@ -109,6 +109,24 @@ def ph9():
                    ", 2 + 2 + 2 marks")
 
 
+CH9_UNITS = [(1, "Nature of Science in Chemistry"), (2, "Matter"), (3, "Atomic Structure"), (4, "Periodic Table and Periodicity of Properties"),
+             (5, "Chemical Bonding"), (6, "Stoichiometry"), (7, "Electrochemistry"), (8, "Energetics"), (9, "Chemical Equilibrium"),
+             (10, "Acids, Bases and Salts"), (11, "Environmental Chemistry - Air"), (12, "Environmental Chemistry - Water"),
+             (13, "Organic Chemistry"), (14, "Hydrocarbons"), (15, "Biochemistry")]
+# Chemistry SSC-I model paper ToS (60 MCQs: 40 straight, 20 stimulus); its content areas are the NBF units
+# ("Group Properties and Elements" 2 MCQs is part of unit 4). Units 16-19 are formative / PBA only.
+CH9_MCQ = {1: (0, 4), 2: (3, 4), 3: (5, 2), 4: (4, 2), 5: (2, 0), 6: (7, 0), 7: (4, 0), 8: (3, 0), 9: (1, 0), 10: (3, 0),
+           11: (2, 4), 12: (0, 0), 13: (4, 4), 14: (1, 0), 15: (1, 0)}
+CH9_SRQ = [(4, 2), (4, 7), (11, 15), (10, 12), (13, 9), (3, 1)]
+CH9_ERQ = [(5, 14), (8, 6)]
+
+
+def ch9():
+    return federal("chemistry", "Chemistry", 9, CH9_UNITS, CH9_MCQ, CH9_SRQ, CH9_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Chemistry Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
+                   "Section A: 60 MCQs (40 straight, 20 with a situation), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks, each question with an internal choice (OR), 1:40 hours. Units 16-19 (empirical data, separation techniques, qualitative analysis, chromatography) are formative or assessed in the Practical Based Assessment, so they are not in the theory paper.")
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -125,7 +143,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), m9()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), m9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
