@@ -794,6 +794,480 @@
     }
    ],
    "notes": "Section A: 60 MCQs (40 straight, 20 with a situation), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks (three parts of 2 marks), each question with an internal choice (OR), 1:40 hours. Lab-only SLOs (using vernier calipers, screw gauge, measuring cylinder, stopwatch; rounding off; least count; load-extension graphs) are assessed in the separate Practical Based Assessment."
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 9,
+   "total": 75,
+   "strict_units": true,
+   "time": {
+    "objective_min": 80,
+    "subjective_min": 100
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Real Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Logarithms",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Sets and Relations",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Factorization and Algebraic Manipulation",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Linear Equations and Inequalities",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Trigonometry",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Coordinate Geometry",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Geometry of Straight Lines",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Geometry and Polygons",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Practical Geometry",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Basic Statistics",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 0.75 mark.",
+     "marks_each": 0.75,
+     "given": 48,
+     "attempt": 48,
+     "head": "SECTION – A",
+     "pick": [
+      {
+       "kind": "obj",
+       "units": [
+        1
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        4
+       ],
+       "n": 5
+      },
+      {
+       "kind": "obj",
+       "units": [
+        5
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        6
+       ],
+       "n": 4
+      },
+      {
+       "kind": "obj",
+       "units": [
+        7
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        8
+       ],
+       "n": 5
+      },
+      {
+       "kind": "obj",
+       "units": [
+        9
+       ],
+       "n": 5
+      },
+      {
+       "kind": "obj",
+       "units": [
+        10
+       ],
+       "n": 3
+      },
+      {
+       "kind": "obj",
+       "units": [
+        11
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj_s",
+       "units": [
+        3
+       ],
+       "n": 4
+      },
+      {
+       "kind": "obj_s",
+       "units": [
+        7
+       ],
+       "n": 4
+      },
+      {
+       "kind": "obj_s",
+       "units": [
+        9
+       ],
+       "n": 4
+      },
+      {
+       "kind": "obj_s",
+       "units": [
+        11
+       ],
+       "n": 4
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "label": "1.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – B (Short response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        9
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        8
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        11
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – C (Extended response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        9
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C10",
+     "label": "10.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        10
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        11
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Total 75 marks. Section A: 48 MCQs (32 straight, 16 with a situation), 0.75 mark each. Section B: 7 questions of 3 marks, Section C: 3 questions of 6 marks, each question with an internal choice (OR). SLOs the Assessment Framework marks as formative only (e.g. history of numbers, logic, constructions of quadrilaterals) are not examined in the theory paper."
   }
  ]
 }

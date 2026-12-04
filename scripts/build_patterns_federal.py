@@ -73,11 +73,11 @@ PH9_SRQ = [(1, 3), (2, 5), (6, 5), (2, 8), (3, 7), (4, 3)]
 PH9_ERQ = [(8, 4), (2, 6)]
 
 
-def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note=""):
+def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="", mcq_mark=0.5, n_mcq=60, n_straight=40, total=60):
     secs = [{
         "id": "A", "label": "", "part": "objective", "type": "task", "base": "mcq", "style": "mcq",
-        "title": "Choose the correct option. Each question carries 0.5 mark.", "marks_each": 0.5,
-        "given": 60, "attempt": 60, "head": "SECTION – A",
+        "title": f"Choose the correct option. Each question carries {mcq_mark:g} mark.", "marks_each": mcq_mark,
+        "given": n_mcq, "attempt": n_mcq, "head": "SECTION – A",
         "pick": [{"kind": "obj", "units": [u], "n": a} for u, (a, b) in mcq.items() if a]
               + [{"kind": "obj_s", "units": [u], "n": b} for u, (a, b) in mcq.items() if b],
     }]
@@ -95,9 +95,9 @@ def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="
             **({"head": f"SECTION – C (Extended response questions: attempt all, each has a choice{erq_note})"} if i == len(srq) + 1 else {}),
             "pick": [{"kind": "erq", "units": [x], "n": 1}, {"kind": "erq", "units": [y], "n": 1}],
         })
-    assert sum(a + b for a, b in mcq.values()) == 60 and sum(a for a, _ in mcq.values()) == 40, mcq
-    assert 60 * 0.5 + sum(s["marks_each"] for s in secs[1:]) == 60
-    return {"subject": subject, "label": label, "class": cls, "total": 60, "strict_units": True,
+    assert sum(a + b for a, b in mcq.values()) == n_mcq and sum(a for a, _ in mcq.values()) == n_straight, mcq
+    assert n_mcq * mcq_mark + sum(s["marks_each"] for s in secs[1:]) == total
+    return {"subject": subject, "label": label, "class": cls, "total": total, "strict_units": True,
             "time": {"objective_min": 80, "subjective_min": 100}, "source": source,
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in units], "sections": secs, "notes": notes}
 
@@ -109,7 +109,23 @@ def ph9():
                    ", 2 + 2 + 2 marks")
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9()]}
+M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
+            (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
+            (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
+# Mathematics SSC-I model paper ToS (48 MCQs x 0.75: 32 straight, 16 with a situation), mapped to NBF book units.
+M9_MCQ = {1: (2, 0), 2: (1, 0), 3: (1, 4), 4: (5, 0), 5: (2, 0), 6: (4, 0), 7: (2, 4), 8: (5, 0), 9: (5, 4), 10: (3, 0), 11: (2, 4)}
+M9_SRQ = [(1, 8), (5, 9), (8, 6), (4, 5), (11, 2), (9, 6), (3, 6)]
+M9_ERQ = [(3, 9), (4, 6), (10, 11)]
+
+
+def m9():
+    return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
+                   "Total 75 marks. Section A: 48 MCQs (32 straight, 16 with a situation), 0.75 mark each. Section B: 7 questions of 3 marks, Section C: 3 questions of 6 marks, each question with an internal choice (OR). SLOs the Assessment Framework marks as formative only (e.g. history of numbers, logic, constructions of quadrilaterals) are not examined in the theory paper.",
+                   "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
+
+
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), m9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

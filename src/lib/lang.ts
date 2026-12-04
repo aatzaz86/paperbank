@@ -43,7 +43,8 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
 
   /** n questions of a kind spread over the units; tops up from the rest of the book when the units run short. */
   const pickN = (base: "mcq" | "short", kind: string, units: number[], n: number, avoid: (q: QItem) => boolean = () => false): QItem[] => {
-    const fresh = (q: QItem) => !used.has(q.id) && !avoid(q) && !taken.some((t) => similar(t, q.q));
+    let loose = false;
+    const fresh = (q: QItem) => !used.has(q.id) && !avoid(q) && (loose || !taken.some((t) => similar(t, q.q)));
     const out: QItem[] = [];
     const take = (pool: QItem[]) => {
       const byUnit = new Map<number, QItem[]>();
@@ -64,6 +65,8 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
       }
     };
     take(poolOf(cat, base, kind, units));
+    // Federal (strict units): a question that looks like one already in the paper is better than one from another unit
+    if (out.length < n && pattern.strict_units) { loose = true; take(poolOf(cat, base, kind, units)); loose = false; }
     if (out.length < n) take(poolOf(cat, base, kind, only ?? live));
     if (out.length < n && only && !pattern.strict_units) take(poolOf(cat, base, kind, live));
     return out;
