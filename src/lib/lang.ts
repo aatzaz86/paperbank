@@ -149,6 +149,9 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   narration: { t: "Change the following sentences into indirect form." }, pair: { t: "Use the following pairs of words in your own sentences." },
   essay: { t: "Write an essay.", choice: true }, paragraph: { t: "Write a paragraph.", choice: true },
   urdu_para: { t: "Translate the following paragraph into English." },
+  opposite: { t: "Choose the correct antonym of the underlined word." }, prep: { t: "Choose the correct preposition for the blank." },
+  correct: { t: "Choose the correct sentence." }, crit: { t: "Write a critical appreciation of the poem.", choice: true },
+  idiom_e: { t: "Use the following idioms in sentences of your own." }, phrasal: { t: "Use the following phrasal verbs in sentences of your own." },
   // Urdu
   mcq_n: { t: "درست جواب کا انتخاب کیجیے۔" }, mcq_p: { t: "درست جواب کا انتخاب کیجیے۔" }, mcq_g: { t: "درست جواب کا انتخاب کیجیے۔" },
   gender: { t: "درست جواب کا انتخاب کیجیے۔" }, number: { t: "درست جواب کا انتخاب کیجیے۔" }, synonym: { t: "درست جواب کا انتخاب کیجیے۔" },

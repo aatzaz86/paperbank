@@ -9594,6 +9594,366 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "english",
+   "class": 12,
+   "total": 100,
+   "time": {
+    "objective_min": 30,
+    "subjective_min": 150
+   },
+   "source": "PECTAA ALP 1258, Grade 12 English pairing scheme and model paper, annual exam 2027",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Journey to Taif",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "The Last Lesson",
+     "excluded": true
+    },
+    {
+     "no": 3,
+     "name": "On His Blindness (poem)",
+     "excluded": true
+    },
+    {
+     "no": 4,
+     "name": "The Power of Digital Learning",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "The Giving Tree",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "The Fun They Had",
+     "excluded": true
+    },
+    {
+     "no": 7,
+     "name": "Because I Could Not Stop for Death (poem)",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "The Devoted Friend",
+     "excluded": true
+    },
+    {
+     "no": 9,
+     "name": "The Doll's House",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "All the World's a Stage (poem)",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "A Letter to God",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "A Visit to the Swat Valley",
+     "excluded": true
+    },
+    {
+     "no": 13,
+     "name": "The Pearl (novel)",
+     "excluded": false
+    }
+   ],
+   "topic_exclusions": "Units 2 (The Last Lesson), 3 (On His Blindness), 6 (The Fun They Had), 8 (The Devoted Friend) and 12 (A Visit to the Swat Valley) excluded (ALP 2026-27).",
+   "notes": "Official ALP 1258 model paper. Q1: 4 synonyms from units 1, 4, 5 and 3 from units 7, 9, 10, 11; 3 antonyms from the novel (unit 13); 5 prepositions and 5 correct sentences from the whole live book. Q2 units 1, 4, 5; Q3 units 7, 9, 10, 11; Q4 the novel; Q5 critical appreciation of poem 7 or 10. Unit 0 = English Grammar and Composition 11-12 + unseen: Q6 essay (4 topics, attempt 1), Q7 6 idioms + 2 phrasal verbs (attempt 5), Q8 unseen Urdu paragraph into English, or a paragraph for English-medium candidates. The ALP prints Q4's heading as 'any SEVEN' but 8 given / 2 x 5 = 10 marks, so attempt 5.",
+   "sections": [
+    {
+     "id": "Q1a",
+     "label": "1. (a)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct synonym of the underlined word.",
+     "marks_each": 1,
+     "given": 7,
+     "attempt": 7,
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        1,
+        4,
+        5
+       ],
+       "n": 4
+      },
+      {
+       "kind": "meaning",
+       "units": [
+        7,
+        9,
+        10,
+        11
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "Q1b",
+     "label": "(b)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct antonym of the underlined word.",
+     "marks_each": 1,
+     "given": 3,
+     "attempt": 3,
+     "pick": [
+      {
+       "kind": "opposite",
+       "units": [
+        13
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "Q1c",
+     "label": "(c)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option for the following blanks.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "prep",
+       "units": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        13
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q1d",
+     "label": "(d)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct sentence from each of the groups.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "correct",
+       "units": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        13
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Write short answers (in 3-5 lines) of any FIVE questions of the following:",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        1,
+        4,
+        5
+       ],
+       "n": 8
+      }
+     ],
+     "head": "Section I"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Write short answers (in 3-5 lines) of any FIVE questions of the following:",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        7,
+        9,
+        10,
+        11
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Write short answers (in 3-5 lines) of any FIVE questions of the following:",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        13
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "crit",
+       "units": [
+        7,
+        10
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Write an essay (300-400 words) on any ONE of the following topics:",
+     "marks_each": 15,
+     "given": 4,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "essay",
+       "units": [
+        0
+       ],
+       "n": 4
+      }
+     ],
+     "head": "Section II"
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Use any FIVE of the following idioms / phrasal verbs in sentences of your own:",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "idiom_e",
+       "units": [
+        0
+       ],
+       "n": 6
+      },
+      {
+       "kind": "phrasal",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Translate the following passage into English:",
+     "marks_each": 15,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "urdu_para",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "alt": {
+      "kind": "paragraph",
+      "units": [
+       0
+      ],
+      "title": "(English medium / foreign candidates) Write a paragraph (150-200 words) on"
+     }
+    }
+   ]
   }
  ]
 }

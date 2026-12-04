@@ -3,18 +3,18 @@
 # with the parts the ALP 2026-27 leaves out marked removed (shown "Not in 2027").
 
 # ---------------- English
-EN_UNIT = [("v", "Vocabulary: spellings, meanings, words", {"spelling", "meaning", "word"}),
+EN_UNIT = [("v", "Vocabulary: spellings, meanings, words", {"spelling", "meaning", "word", "opposite"}),
            ("c", "Content MCQs", {"cmcq"}),
-           ("g", "Grammar (textbook exercises)", {"grammar", "verb"}),
+           ("g", "Grammar (textbook exercises)", {"grammar", "verb", "prep", "correct"}),
            ("q", "Comprehension questions", {"qa", "play"}),
            ("p", "Paragraphs (translation / simple English)", {"para"}),
            ("pu", "Punctuation", {"punct"}),
-           ("po", "Poem: summary and stanzas", {"poem", "stanza", "rtc"})]
+           ("po", "Poem: summary and stanzas", {"poem", "stanza", "rtc", "crit"})]
 EN_GRAMMAR = [("verb", "Verb forms"), ("grammar", "Grammar (parts of speech, tenses, usage)"), ("voice", "Active and passive voice"),
               ("urdu", "Translation into English"), ("letter", "Letters"), ("application", "Applications"), ("story", "Stories"), ("dialogue", "Dialogues"),
               ("essay10", "Ten sentences on a topic"), ("passage", "Comprehension passages"),
               ("narration", "Direct and indirect narration"), ("pair", "Pairs of words"), ("essay", "Essays"), ("paragraph", "Paragraphs on topics"),
-              ("urdu_para", "Urdu paragraph into English")]
+              ("urdu_para", "Urdu paragraph into English"), ("idiom_e", "Idioms"), ("phrasal", "Phrasal verbs")]
 
 # ---------------- Urdu
 UR_PROSE, UR_POEM, UR_GHAZAL = (3, 4, 5, 6, 7, 8, 9, 10, 11, 15), (1, 2, 12, 13, 14), (16, 17, 18, 19)
