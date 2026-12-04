@@ -127,6 +127,20 @@ def ch9():
                    "Section A: 60 MCQs (40 straight, 20 with a situation), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks, each question with an internal choice (OR), 1:40 hours. Units 16-19 (empirical data, separation techniques, qualitative analysis, chromatography) are formative or assessed in the Practical Based Assessment, so they are not in the theory paper.")
 
 
+BIO9_UNITS = [(1, "The Science of Biology"), (2, "Biodiversity"), (3, "Cell"), (4, "Cell Cycle"), (5, "Tissues, Organs and Organ Systems"),
+              (6, "Molecular Biology"), (7, "Metabolism"), (8, "Plant Physiology"), (9, "Plant Reproduction"), (10, "Evolution")]
+# Biology SSC-I model paper ToS (MCQs 1-40 straight, 41-60 stimulus-based); its units are the NBF book units.
+BIO9_MCQ = {1: (6, 0), 2: (4, 0), 3: (6, 0), 4: (6, 0), 5: (6, 0), 6: (7, 0), 7: (1, 8), 8: (2, 4), 9: (2, 4), 10: (0, 4)}
+BIO9_SRQ = [(2, 9), (6, 1), (8, 1), (6, 10), (9, 4), (4, 7)]
+BIO9_ERQ = [(5, 3), (7, 8)]
+
+
+def bio9():
+    return federal("biology", "Biology", 9, BIO9_UNITS, BIO9_MCQ, BIO9_SRQ, BIO9_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Biology Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
+                   "Section A: 60 MCQs (40 straight, 20 with a situation), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks, each question with an internal choice (OR), 1:40 hours. Practical SLOs are assessed in the separate Practical Based Assessment.")
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -143,7 +157,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), m9()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
