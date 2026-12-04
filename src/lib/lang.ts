@@ -150,6 +150,9 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   fmcq: { t: "Choose the correct option." }, fpassage: { t: "Read the following passage carefully and answer the questions given at the end." },
   fstanza: { t: "Paraphrase any ONE of the following stanzas.", choice: true }, fpoemq: { t: "Read the stanza and answer the questions given at the end.", choice: true },
   ftrans: { t: "Fill the blanks using appropriate transitional devices given in the bar." }, fsent: { t: "Do as directed in the brackets." },
+  // Federal Board Islamiyat
+  imcq: { t: "درست جواب کا انتخاب کیجیے۔" }, isrq: { t: "مختصر جوابات تحریر کیجیے۔" },
+  ierq: { t: "تفصیلی جواب تحریر کیجیے۔", choice: true }, ihadith: { t: "حدیثِ مبارکہ پڑھ کر سوالات کے جوابات دیں۔" },
   // Federal Board Urdu (SLO-based: unseen prose and verses)
   umcq: { t: "درست جواب کا انتخاب کیجیے۔" }, upassage: { t: "درج ذیل عبارت کو غور سے پڑھیں اور سوالات کے جوابات لکھیں۔" },
   upoemq: { t: "درج ذیل اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔" }, ugram: { t: "درج ذیل اجزا کے جوابات لکھیں۔" },
@@ -226,7 +229,10 @@ export function buildLangCustom(pattern: BoardPattern, cat: Catalog, picks: { mc
   const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
   const order = new Map<string, number>();
   tasks.forEach((t, i) => t.pick.forEach((g) => { if (!order.has(g.kind)) order.set(g.kind, i); }));
-  const info = (kind: string) => tasks.find((t) => t.pick.some((g) => g.kind === kind));
+  const info = (kind: string, ch?: number | null) =>
+    // a kind asked in several choice questions (Federal ERQs) goes to the question whose units hold the item
+    (ch != null ? tasks.find((t) => t.style === "or" && t.pick.some((g) => g.kind === kind && g.units.includes(ch))) : undefined) ??
+    tasks.find((t) => t.pick.some((g) => g.kind === kind));
   const group = (base: "mcq" | "short", ids: string[]) => {
     const by = new Map<string, QItem[]>();
     for (const id of ids) {
@@ -234,7 +240,7 @@ export function buildLangCustom(pattern: BoardPattern, cat: Catalog, picks: { mc
       if (!q) continue;
       // kinds the board offers as choices of one question (letter OR story OR dialogue) stay together
       const kd = PERSON.has(q.kind ?? "") ? "shakhs_a" : q.kind ?? base;
-      const ts = info(kd);
+      const ts = info(kd, q.ch);
       const k = ts && (ts.style === "or" || ts.style === "passage") && ts.pick.length > 1 ? `@${ts.id}` : kd;
       by.set(k, [...(by.get(k) ?? []), q]);
     }

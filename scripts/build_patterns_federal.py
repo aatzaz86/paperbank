@@ -198,6 +198,35 @@ def ur9():
             "notes": "Total 75 marks. Part I: 15 MCQs (grammar, literary terms, genres), 20 minutes. Part II (34): unseen prose passage with 8 questions (16), verses with 5 questions (10), 4 grammar/literary questions (8). Part III (26): explanation of one prose extract (5), one nazm extract (5) and one ghazal extract (5), aap beeti or roodad (6), essay or e-mail (5). 2 hours 40 minutes. The paper is SLO-based: the texts are unseen, not from textbook lessons. Paper prints in Urdu."}
 
 
+IS9_UNITS = [(1, "قرآن مجید"), (2, "حدیث و سنت"), (3, "سیرتِ طیبہ"), (4, "ایمانیات و عبادات"), (5, "اخلاق و آداب"), (6, "احکام و معاملات"),
+             (7, "سیرتِ صحابہ و صحابیات"), (8, "اسلامی تعلیمات اور عصرِ حاضر"), (9, "مشاہیرِ اسلام")]
+
+
+def is9():
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: d["head"] = head
+        return d
+    mcq = [("imcq", [u], n) for u, n in {1: 3, 2: 2, 3: 3, 4: 3, 5: 2, 6: 2, 7: 2, 8: 1, 9: 2}.items()]
+    srq = [("isrq", [u], n) for u, n in {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 2, 7: 1, 8: 1, 9: 1}.items()]
+    secs = [
+        sec("A", "سوال نمبر ۱:", mcq, 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2", "سوال نمبر ۲:", srq, 3, 12, 12, "list", "تمام سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        sec("Q3", "سوال نمبر ۳:", [("ierq", [4], 1), ("ierq", [8, 1], 1)], 10, 2, 1, "or", "", "حصہ سوم (تفصیلی سوالات: ہر سوال میں ایک کا جواب دیں)"),
+        sec("Q4", "سوال نمبر ۴:", [("ierq", [3], 1), ("ierq", [5, 6], 1)], 10, 2, 1, "or", ""),
+        sec("Q5", "سوال نمبر ۵:", [("ierq", [7], 1), ("ierq", [9, 6, 1], 1)], 10, 2, 1, "or", ""),
+        sec("Q6a", "سوال نمبر ۶: (الف)", [("ihadith", [2], 1)], 7, 1, 1, "passage", "درج ذیل حدیثِ مبارکہ کو غور سے پڑھیں اور سوالات کے جوابات دیں۔", "حصہ چہارم"),
+        sec("Q6b", "(ب)", [("ihadith", [2], 1)], 7, 1, 1, "passage", "درج ذیل حدیثِ مبارکہ کو غور سے پڑھیں اور سوالات کے جوابات دیں۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "islamiat", "label": "Islamiat", "class": 9, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 30, "subjective_min": 150},
+            "source": "FBISE Assessment Framework and Model Question Paper, Islamiyat (Compulsory) SSC-I, NCP 2022-23, Inclusive Scheme of Studies 2024",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in IS9_UNITS], "sections": secs,
+            "notes": "Total 100 marks, 3 hours (the split between Section A and the rest is not stated; 30 + 150 minutes assumed). Section A: 20 MCQs. Section B: 12 short response questions of 3 marks. Section C: 3 extended response questions of 10 marks, each with an internal choice. Section D: two ahadith with translation, explanation and practical application (2 + 3 + 2). Islamiyat is examined only at SSC-I (100 marks) in the Inclusive Scheme of Studies 2024; the paper is SLO-based. Paper prints in Urdu."}
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -214,7 +243,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
