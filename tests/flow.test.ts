@@ -154,12 +154,15 @@ for (const op of cat.oldPapers) {
         assert.ok(tp.totalMarks <= pat.total && tp.totalMarks >= 30, `${subject} ${name} marks ${tp.totalMarks}`);
         continue;
       }
+      // Pakistan Studies sets MCQs only from the book exercise: a chapter with fewer exercise MCQs gives what it has
+      const mcqHave = cat.bank.mcq.filter((q) => list.includes(q.ch)).length;
+      const mcqN = Math.min(size.mcq, mcqHave);
       const shortMarks = opts.shortGroups ? opts.shortGroups.reduce((n, g) => n + g.attempt * 2, 0) : Math.ceil(size.short / opts.shortGroupSize) * opts.shortAttemptPerGroup * 2;
-      const marks = size.mcq + shortMarks + Math.min(size.long, opts.longAttempt) * lm;
+      const marks = mcqN + shortMarks + Math.min(size.long, opts.longAttempt) * lm;
       assert.equal(tp.totalMarks, marks, `${subject} ${name} marks`);
       if (scope === "full") assert.equal(tp.totalMarks, pat.total, `${subject} full-book test has the board paper's total`);
       const ids = tp.sections.flatMap((x) => x.slots.map((y) => y.pick!));
-      assert.equal(ids.length, size.mcq + size.short + (single ? 1 : 2) * size.long, `${subject} ${name} full`);
+      assert.equal(ids.length, mcqN + size.short + (single ? 1 : 2) * size.long, `${subject} ${name} full`);
       assert.equal(new Set(ids).size, ids.length);
       for (const id of ids) assert.ok(list.includes(cat.byId.get(id)!.ch!), `${subject} ${name}: ${id} outside chapters`);
       if (same) for (const p of picks.long) assert.equal(cat.byId.get(p.a!)!.ch, cat.byId.get(p.b!)!.ch, `${subject} ${name}: one long question from one chapter`);

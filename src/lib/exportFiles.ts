@@ -3,7 +3,7 @@
 // Word: built from the paper itself, so teachers can edit it in MS Word.
 import type { Paper, PaperSection, QItem } from "./types";
 import { longOrder, optionOrder, slotOrder } from "./generator";
-import { formatMinutes, SET_NAMES, type SchoolDetails } from "./school";
+import { formatMinutes, SET_NAMES, titles, type SchoolDetails } from "./school";
 import { contentHeightPx, contentWidthPx, FONT_PX, MARGIN_MM, PAGE_MM, type PageSetup } from "./pageSetup";
 import { longAttemptOf, longOneTitle, splitLtr, UR, UR_LETTERS, urClass, urLongNote, urLongOneTitle, urMinutes, urShortTitle, urSubject } from "./paperLang";
 
@@ -208,10 +208,13 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
     const out: (InstanceType<typeof Paragraph> | InstanceType<typeof Table>)[] = [];
     out.push(P([enRun(school.school.trim() || "Your School Name", { bold: true, size: hp(1.5) })], { align: "center", after: 0, pageBreak: part }));
     if (school.urduOn && school.schoolUrdu.trim()) out.push(P(urRuns(school.schoolUrdu, { size: hp(1.3) }), { align: "center", rtl: true, after: 0 }));
+    const [tEn, tUr] = titles(school);
+    if (isUr && tEn) out.push(P([enRun(tEn, { size: hp(1.1) })], { align: "center", after: 0 }));
     const line = isUr
-      ? [school.testName.trim(), urSubject(subjectLabel), urClass(paper.cls), inp.showSet ? `${UR.paper} ${UR.set[set]}` : "", part ? UR.subjective : ""].filter(Boolean).join(" · ")
-      : [school.testName.trim(), subjectLabel, `Class ${paper.cls}th`, inp.showSet ? `Paper ${sname}` : "", part ? "Subjective" : ""].filter(Boolean).join(" · ");
-    out.push(P(isUr ? urRuns(line, { size: hp(1.1) }) : [enRun(line, { size: hp(1.1) })], { align: "center", rtl: isUr, after: 120 }));
+      ? [tUr, urSubject(subjectLabel), urClass(paper.cls), inp.showSet ? `${UR.paper} ${UR.set[set]}` : "", part ? UR.subjective : ""].filter(Boolean).join(" · ")
+      : [tEn, subjectLabel, `Class ${paper.cls}th`, inp.showSet ? `Paper ${sname}` : "", part ? "Subjective" : ""].filter(Boolean).join(" · ");
+    out.push(P(isUr ? urRuns(line, { size: hp(1.1) }) : [enRun(line, { size: hp(1.1) })], { align: "center", rtl: isUr, after: !isUr && tUr ? 0 : 120 }));
+    if (!isUr && tUr) out.push(P(urRuns(tUr, { size: hp(1.1) }), { align: "center", rtl: true, after: 120 }));
     const meta: [string, string, string][] = [
       ["Class", UR.class, isUr ? urClass(paper.cls).replace(`${UR.class} `, "") : `${paper.cls}th`],
       ["Subject", UR.subject, isUr ? urSubject(subjectLabel) : subjectLabel],
@@ -401,7 +404,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   const tw = (mm: number) => Math.round((mm / 25.4) * 1440);
   const doc = new Document({
     creator: "PaperKit",
-    title: [school.testName.trim(), subjectLabel, `Class ${paper.cls}`].filter(Boolean).join(" · "),
+    title: [titles(school)[0] || titles(school)[1], subjectLabel, `Class ${paper.cls}`].filter(Boolean).join(" · "),
     styles: { default: { document: { run: { font: EN_FONT, size: hp() } } } },
     sections: [{ properties: { page: { size: { width: tw(pw), height: tw(ph) }, margin: { top: tw(MARGIN_MM[setup.margin]), bottom: tw(MARGIN_MM[setup.margin]), left: tw(MARGIN_MM[setup.margin]), right: tw(MARGIN_MM[setup.margin]) } } }, children: body }],
   });

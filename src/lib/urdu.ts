@@ -129,3 +129,41 @@ export function toUrdu(english: string): string {
     .replace(/ ،/g, "،")
     .trim();
 }
+
+// ---- paper titles ("December Test 2026", "First Term Examination") in Urdu: exam words are translated, digits stay
+const TITLE_PHRASES: [RegExp, string][] = [
+  [/\bsend[- ]?up\b/gi, "سینڈ اپ"], [/\bpre[- ]?board\b/gi, "پری بورڈ"], [/\bmid[- ]?term\b/gi, "وسط مدتی"],
+  [/\bfirst term\b/gi, "پہلی سہ ماہی"], [/\bsecond term\b/gi, "دوسری سہ ماہی"], [/\bthird term\b/gi, "تیسری سہ ماہی"],
+  [/\bfinal term\b/gi, "آخری سہ ماہی"], [/\bhalf[- ]?yearly\b/gi, "ششماہی"], [/\bfull[- ]?book\b/gi, "مکمل کتاب"],
+  [/\bhalf[- ]?book\b/gi, "نصف کتاب"], [/\bmonthly\b/gi, "ماہانہ"], [/\bweekly\b/gi, "ہفتہ وار"], [/\bannual\b/gi, "سالانہ"],
+];
+const TITLE_WORDS: Record<string, string> = {
+  test: "ٹیسٹ", tests: "ٹیسٹ", exam: "امتحان", examination: "امتحان", examinations: "امتحانات", paper: "پرچہ", quiz: "کوئز",
+  term: "سہ ماہی", class: "جماعت", chapter: "باب", chapters: "ابواب", unit: "یونٹ", revision: "دہرائی", practice: "مشقی",
+  model: "ماڈل", assessment: "جائزہ", final: "حتمی", first: "پہلا", second: "دوسرا", third: "تیسرا", fourth: "چوتھا",
+  january: "جنوری", february: "فروری", march: "مارچ", april: "اپریل", may: "مئی", june: "جون", july: "جولائی",
+  august: "اگست", september: "ستمبر", october: "اکتوبر", november: "نومبر", december: "دسمبر",
+  and: "اور", of: "", for: "برائے", the: "", session: "سیشن", board: "بورڈ", summer: "گرما", winter: "سرما",
+};
+const UR_DIGITS_T = "۰۱۲۳۴۵۶۷۸۹";
+
+/** A paper title in Urdu: exam words translated, other words written by sound, digits in Urdu. The teacher can edit it. */
+export function titleToUrdu(english: string): string {
+  let s = english.trim();
+  const keep: string[] = [];
+  for (const [re, ur] of TITLE_PHRASES) s = s.replace(re, () => { keep.push(ur); return ` @${keep.length - 1}@ `; });
+  return s
+    .split(/(\s+|-|\/|,)/)
+    .map((tok) => {
+      if (!tok || /^\s+$/.test(tok)) return tok;
+      const k = tok.match(/^@(\d+)@$/);
+      if (k) return keep[Number(k[1])];
+      if (/^\d+$/.test(tok)) return tok.replace(/\d/g, (d) => UR_DIGITS_T[Number(d)]);
+      const w = TITLE_WORDS[tok.toLowerCase()];
+      if (w !== undefined) return w;
+      return toUrdu(tok);
+    })
+    .join("")
+    .replace(/\s+/g, " ")
+    .trim();
+}

@@ -62,6 +62,8 @@ SUBJECTS = {
     # whole 10-mark long questions (exercise questions), stored as part "a"; no part "b"
     "pakstudies10": dict(subject="pakstudies", cls=10, prefix="PS10", textbook="PCTB Mutalia-e-Pakistan 10, Urdu medium (questions in English, Urdu wording in the Urdu file)",
                          drafts=["scripts/drafts/pakstudies10_ch1_3.py", "scripts/drafts/pakstudies10_ch5_8.py"],
+                         # MCQs only from the book exercise (the first N of each chapter in the drafts); counts read from the book
+                         ex_mcq={1: 8, 2: 10, 3: 10, 5: 8, 6: 8, 8: 8},
                          long_marks={"a": 10, "b": 10}, long_kind={"a": "descriptive", "b": "descriptive"},
                          oldpapers="scripts/drafts/oldpapers_ps10.py", short_rule={}),
     # new book in 2026-27: no board papers yet
@@ -100,6 +102,7 @@ SUBJECTS = {
     # Class 12 Pakistan Studies: whole 8-mark long questions (exercise questions), stored as part "a"; no part "b"
     "pakstudies12": dict(subject="pakstudies", cls=12, prefix="PS12", textbook="PECTAA Mutalia-e-Pakistan 12 (2026), Urdu medium (questions in English, Urdu wording in the Urdu file)",
                          drafts=["scripts/drafts/pakstudies12.py"],
+                         ex_mcq={1: 8, 2: 10, 4: 5, 5: 10},
                          long_marks={"a": 8, "b": 8}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     "computer11": dict(subject="computer", cls=11, prefix="CS11", textbook="PECTAA 2025 (Computer Science & Entrepreneurship), English medium",
                        drafts=["scripts/drafts/cs11_ch1_5.py", "scripts/drafts/cs11_ch6_9.py"],
@@ -124,6 +127,8 @@ def export(name, cfg):
     rng = random.Random(20261128)
     for d in drafts:
         for q in d["MCQ"]:
+            if "ex_mcq" in cfg and count[(q["ch"], "M")] >= cfg["ex_mcq"][q["ch"]]:
+                continue  # text MCQ, not in the book exercise: the board sets MCQs from the exercise only
             order = list(range(4))
             rng.shuffle(order)
             opts = [q["o"][i] for i in order]

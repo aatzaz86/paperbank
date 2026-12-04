@@ -11,8 +11,9 @@ import {
 } from "@/lib/pageSetup";
 import { makeUrdu } from "@/lib/paperLang";
 import { PaperView } from "./PaperView";
+import { Distribution } from "./Distribution";
 import { measureFit, NO_FIT, type Fit } from "@/lib/fit";
-import { toUrdu } from "@/lib/urdu";
+import { titleToUrdu, toUrdu } from "@/lib/urdu";
 
 interface Props {
   title: string;
@@ -69,7 +70,8 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
 
   const setS = (k: "school" | "testName" | "date") => (e: React.ChangeEvent<HTMLInputElement>) => setSchool((s) => ({ ...s, [k]: e.target.value }));
   const urdu = school.urduAuto ? toUrdu(school.school) : school.schoolUrdu;
-  const printed: SchoolDetails = { ...school, schoolUrdu: urdu };
+  const titleUr = school.testUrAuto ? titleToUrdu(school.testName) : school.testNameUrdu;
+  const printed: SchoolDetails = { ...school, schoolUrdu: urdu, testNameUrdu: titleUr };
   const swap = onSwap
     ? (key: string) => {
         if (!onSwap(key)) setToast("No other question from these topics is left to swap in.");
@@ -135,9 +137,18 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
               </p>
             </>
           )}
-          <label htmlFor="test">Paper title</label>
-          <input id="test" type="text" placeholder="e.g. First Term Test 2026" value={school.testName} onChange={setS("testName")} />
-          <p className="hint">Printed under the school name, with the subject (<b>{subjectLabel}</b>) and class (<b>{paper.cls}th</b>) added for you.</p>
+          <label htmlFor="test">Paper title (English)</label>
+          <input id="test" type="text" placeholder="e.g. December Test 2026" value={school.testName} onChange={setS("testName")} />
+          <label className="check"><input type="checkbox" checked={school.testEnOn} onChange={(e) => setSchool((s) => ({ ...s, testEnOn: e.target.checked }))} /> <span>Print the title in English</span></label>
+          <label htmlFor="testur">Paper title (Urdu)</label>
+          <input id="testur" type="text" dir="rtl" lang="ur" className="ur" placeholder="خود لکھا جائے گا" value={titleUr}
+            onChange={(e) => setSchool((s) => ({ ...s, testUrAuto: false, testNameUrdu: e.target.value }))} />
+          <label className="check"><input type="checkbox" checked={school.testUrOn} onChange={(e) => setSchool((s) => ({ ...s, testUrOn: e.target.checked }))} /> <span>Print the title in Urdu</span></label>
+          <p className="hint">
+            {school.testUrAuto ? "Urdu title written from the English one; tap it to correct." : "Your own Urdu title."}
+            {!school.testUrAuto && <> <button type="button" className="link" onClick={() => setSchool((s) => ({ ...s, testUrAuto: true }))}>Write again from English</button></>}
+            {" "}Untick either one to leave it out. The subject (<b>{subjectLabel}</b>) and class (<b>{paper.cls}th</b>) are added for you.
+          </p>
           <label htmlFor="date">Date</label>
           <input id="date" type="text" placeholder="e.g. 5 Dec 2026" value={school.date} onChange={setS("date")} />
         </fieldset>
@@ -194,6 +205,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           </div>
           <span className="hint">{printView ? "Exactly what students get. No labels, no buttons." : "Yellow labels and Swap buttons are only for you. They never print."}</span>
         </div>
+        <Distribution paper={paper} index={catalog.byId} unitWord={paper.layout === "lang" ? "Unit" : "Chapter"} />
         {notes && !printView && <div className="notes no-print">{notes}</div>}
         <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}

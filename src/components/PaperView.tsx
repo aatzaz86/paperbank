@@ -3,7 +3,7 @@
 import type { CSSProperties } from "react";
 import type { Paper, PaperSection, QItem, Slot } from "@/lib/types";
 import { longOrder, optionOrder, slotOrder } from "@/lib/generator";
-import { formatMinutes, roman, SET_NAMES, type SchoolDetails } from "@/lib/school";
+import { formatMinutes, roman, SET_NAMES, titles, type SchoolDetails } from "@/lib/school";
 import { PAPER_CSS } from "./paperStyles";
 import type { PaperLang } from "@/lib/pageSetup";
 import { longAttemptOf, longOneTitle, splitLtr, UR, UR_LETTERS, urClass, urLongNote, urLongOneTitle, urMinutes, urShortTitle, urSubject } from "@/lib/paperLang";
@@ -98,16 +98,19 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const sname = SET_NAMES[set];
 
   const urSet = UR.set[set];
+  const [tEn, tUr] = titles(school);
   const lbl = (en: string, u: string) => (isUr ? <Ur s={u} /> : isBoth ? <>{en} / <Ur s={u} /></> : en);
   const header = (part?: "Subjective") => (
     <>
       <p className="p-school">{school.school.trim() || "Your School Name"}</p>
       {school.urduOn && school.schoolUrdu.trim() && <p className="p-ur" lang="ur" dir="rtl">{school.schoolUrdu}</p>}
+      {isUr && tEn && <p className="p-test">{tEn}</p>}
       <p className="p-test">
         {isUr
-          ? [school.testName.trim(), urSubject(subjectLabel), urClass(paper.cls), showSet ? `${UR.paper} ${urSet}` : "", part ? UR.subjective : ""].filter(Boolean).join(" · ")
-          : [school.testName.trim(), subjectLabel, `Class ${paper.cls}th`, showSet ? `Paper ${sname}` : "", part ?? ""].filter(Boolean).join(" · ")}
+          ? [tUr, urSubject(subjectLabel), urClass(paper.cls), showSet ? `${UR.paper} ${urSet}` : "", part ? UR.subjective : ""].filter(Boolean).join(" · ")
+          : [tEn, subjectLabel, `Class ${paper.cls}th`, showSet ? `Paper ${sname}` : "", part ?? ""].filter(Boolean).join(" · ")}
       </p>
+      {!isUr && tUr && <p className="p-test" lang="ur" dir="rtl">{tUr}</p>}
       <div className="p-meta">
         <div><b>{lbl("Class", UR.class)}:</b> {isUr ? urClass(paper.cls).replace(`${UR.class} `, "") : `${paper.cls}th`}</div>
         <div><b>{lbl("Subject", UR.subject)}:</b> {isUr ? urSubject(subjectLabel) : subjectLabel}</div>
@@ -355,7 +358,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
   const key = (
     <div className="ans break">
       <p className="p-school">Answer key · Paper {sname}</p>
-      <p className="p-test">{[school.testName.trim(), subjectLabel, `Class ${paper.cls}th`].filter(Boolean).join(" · ")}</p>
+      <p className="p-test">{[tEn || tUr, subjectLabel, `Class ${paper.cls}th`].filter(Boolean).join(" · ")}</p>
       {objective.map((s) => (
         <div key={s.id}>
           <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : `${s.id.replace("Q", "")}. MCQs`}</span></div>

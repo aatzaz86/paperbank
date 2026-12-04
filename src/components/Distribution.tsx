@@ -1,0 +1,64 @@
+"use client";
+// "How this paper is divided": objective / short / long questions, marks and the chapters each question comes from,
+// shown above the paper (never printed) so a teacher can check it against the board pairing scheme.
+import type { Paper, PaperSection, QItem } from "@/lib/types";
+
+const chList = (chs: number[]) => {
+  const n = new Map<number, number>();
+  for (const c of chs) n.set(c, (n.get(c) ?? 0) + 1);
+  return [...n.entries()].sort((a, b) => a[0] - b[0]).map(([c, k]) => (c === 0 ? `grammar/composition${k > 1 ? ` ×${k}` : ""}` : `ch ${c}${k > 1 ? ` ×${k}` : ""}`)).join(", ");
+};
+
+export function Distribution({ paper, index, unitWord = "Chapter" }: { paper: Paper; index: Map<string, QItem>; unitWord?: string }) {
+  const chOf = (s: PaperSection) => s.slots.map((sl) => (sl.pick ? index.get(sl.pick)?.ch ?? sl.ch : sl.ch) ?? 0);
+  const obj = paper.sections.filter((s) => s.part === "objective");
+  const subj = paper.sections.filter((s) => s.part === "subjective");
+  const longs = subj.filter((s) => s.type === "long");
+  const others = subj.filter((s) => s.type !== "long");
+  const objMarks = obj.reduce((n, s) => n + s.attempt * s.marksEach, 0);
+  const otherMarks = others.reduce((n, s) => n + s.attempt * s.marksEach, 0);
+  const longEach = longs[0]?.marksEach ?? 0;
+  const longAttempt = longEach ? Math.round((paper.totalMarks - objMarks - otherMarks) / longEach) : 0;
+  const longMarks = longAttempt * longEach;
+  const shortMarks = others.filter((s) => s.type === "short").reduce((n, s) => n + s.attempt * s.marksEach, 0);
+  const lang = paper.layout === "lang";
+  const name = (s: PaperSection) => (lang ? s.label ?? s.id : s.id);
+  const kind = (s: PaperSection) => lang ? (s.title || "").replace(/[:.]$/, "").slice(0, 70) || (s.type === "mcq" ? "MCQs" : "Task") : s.type === "mcq" ? "MCQs" : s.type === "short" ? "Short questions" : "Long question";
+  const row = (s: PaperSection) => (
+    <tr key={s.id}>
+      <td>{name(s)}</td>
+      <td>{kind(s)}</td>
+      <td>{s.given === s.attempt ? `${s.given}` : `${s.attempt} of ${s.given}`}</td>
+      <td>{s.marksEach}</td>
+      <td>{s.attempt * s.marksEach}</td>
+      <td>{chList(chOf(s))}</td>
+    </tr>
+  );
+  return (
+    <details className="dist no-print" open>
+      <summary>
+        <b>Paper plan: {paper.totalMarks} marks</b>
+        {" — "}Objective {objMarks}
+        {lang ? <> · Subjective {paper.totalMarks - objMarks}</> : <> · Short {shortMarks}{longs.length ? <> · Long {longMarks} ({longAttempt} of {longs.length} × {longEach})</> : null}</>}
+        {" · "}Time {paper.time.objective_min} + {paper.time.subjective_min} min
+      </summary>
+      <table>
+        <thead><tr><th>Q</th><th>Type</th><th>Attempt</th><th>Marks each</th><th>Marks</th><th>{unitWord}s the questions come from</th></tr></thead>
+        <tbody>
+          {obj.map(row)}
+          {others.map(row)}
+          {longs.length > 0 && (
+            <tr>
+              <td>{longs.map((s) => s.id).join(", ")}</td>
+              <td>Long questions</td>
+              <td>{longAttempt} of {longs.length}</td>
+              <td>{longEach}</td>
+              <td>{longMarks}</td>
+              <td>{longs.map((s) => `${s.id}: ${chList(chOf(s)).replace(/ ×\d+/g, "")}`).join(" · ")}</td>
+            </tr>
+          )}
+        </tbody>
+      </table>
+    </details>
+  );
+}

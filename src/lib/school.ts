@@ -7,6 +7,10 @@ export interface SchoolDetails {
   urduAuto: boolean; // Urdu is written automatically from the English name (until the teacher edits it)
   schoolUrdu: string; // the teacher's own Urdu spelling, used when urduAuto is false
   testName: string; // the teacher's title for this paper, e.g. "First Term Test 2026"
+  testEnOn: boolean; // print the title in English
+  testUrOn: boolean; // print the title in Urdu too
+  testUrAuto: boolean; // the Urdu title is written from the English one (until the teacher edits it)
+  testNameUrdu: string; // the teacher's own Urdu title, used when testUrAuto is false
   date: string;
 }
 
@@ -16,6 +20,10 @@ export const DEFAULT_SCHOOL: SchoolDetails = {
   urduAuto: true,
   schoolUrdu: "",
   testName: "",
+  testEnOn: true,
+  testUrOn: true,
+  testUrAuto: true,
+  testNameUrdu: "",
   date: "",
 };
 
@@ -56,3 +64,8 @@ export function formatMinutes(min: number): string {
 }
 
 export const SET_NAMES = ["A", "B", "C", "D"];
+
+/** The paper title as printed: [English, Urdu]; either is "" when switched off or empty. */
+export function titles(s: SchoolDetails): [string, string] {
+  return [s.testEnOn ? s.testName.trim() : "", s.testUrOn ? s.testNameUrdu.trim() : ""];
+}
