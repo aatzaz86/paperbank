@@ -141,6 +141,35 @@ def bio9():
                    "Section A: 60 MCQs (40 straight, 20 with a situation), 0.5 mark each, 1:20 hours. Section B: 6 questions of 3 marks, Section C: 2 questions of 6 marks, each question with an internal choice (OR), 1:40 hours. Practical SLOs are assessed in the separate Practical Based Assessment.")
 
 
+EN9_UNITS = [(1, "Reading: unseen passages"), (2, "Poetry: unseen stanzas"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+
+
+def en9():
+    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
+        if head: d["head"] = head
+        return d
+    secs = [
+        sec("A", "1.", "fmcq", [3], 15, 1, 15, 15, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        sec("Q2", "2.", "fpassage", [1], 1, 18, 1, 1, "passage", "Read the following passage carefully and answer any FIVE questions including Question No. (i). Question (i) carries 6 marks (summary 5 + title 1); the rest carry 3 marks each.", "SECTION – B"),
+        sec("Q3a", "3. (a)", "fstanza", [2], 2, 3, 2, 1, "or", "Paraphrase any ONE of the following stanzas:"),
+        sec("Q3b", "(b)", "fpoemq", [2], 2, 6, 2, 1, "or", "Read the following stanza carefully and answer the questions given at the end (2 marks each):"),
+        sec("Q4a", "4. (a)", "ftrans", [3], 1, 4, 1, 1, "list", "Fill any FOUR of the blanks in the passage using appropriate transitional devices given in the bar."),
+        sec("Q4b", "(b)", "fsent", [3], 8, 1, 8, 6, "list", "Attempt any SIX of the given sentences as per the direction given in the bracket."),
+        sec("Q4c", "(c)", "punct", [3], 1, 3, 1, 1, "list", "Punctuate the following para/line(s). Spot at least six mistakes and rewrite after correcting them."),
+        sec("Q5", "5.", "letter", [4], 2, 8, 2, 1, "or", "Write a letter on ONE of the following:", "SECTION – C"),
+        sec("Q6", "6.", "paragraph", [4], 2, 6, 2, 1, "or", "Write a paragraph of about 80 to 100 words on any ONE of the following topics:"),
+        sec("Q7", "7.", "dialogue", [4], 2, 6, 2, 1, "or", "Write a dialogue on ONE of the following (at least six sets of conversation; setting in brackets):"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "english", "label": "English", "class": 9, "total": 75, "strict_units": True,
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) SSC-I, NCP 2022-23",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs,
+            "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar), 20 minutes. Section B (40): unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C (20): formal letter (8), paragraph (6), dialogue (6). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."}
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -157,7 +186,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

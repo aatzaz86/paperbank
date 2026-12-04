@@ -72,6 +72,8 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     return out;
   };
 
+  // Federal English: the stanza to paraphrase and the stanza with questions never come from the same poem
+  const fPoems = new Set<string>();
   for (const sec of pattern.sections) {
     if (sec.type !== "task") continue;
     const t = sec as TaskSection;
@@ -80,8 +82,10 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     for (const g of t.pick) {
       const units = unitsFor(g.units, only);
       // a poem's summary and the stanza to explain come from different poems
-      const got = pickN(t.base, g.kind, units, g.n, (q) => !!poemTitle && q.title === poemTitle);
+      const fp = g.kind === "fstanza" || g.kind === "fpoemq";
+      const got = pickN(t.base, g.kind, units, g.n, (q) => (!!poemTitle && q.title === poemTitle) || (fp && !!q.title && fPoems.has(q.title)));
       if (g.kind === "poem" || g.kind === "stanza") poemTitle = got[0]?.title ?? poemTitle;
+      if (fp) got.forEach((q) => q.title && fPoems.add(q.title));
       for (let i = 0; i < g.n; i++) {
         const q = got[i];
         // a test on chosen units only (Federal): a place with no question left in those units is dropped, the paper gets shorter
@@ -142,6 +146,10 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   // Federal Board Computer Science: straight and situation-based MCQs, short (SRQ) and extended (ERQ) response questions
   obj: { t: "Choose the correct option." }, obj_s: { t: "Read the situation and choose the correct option." },
   srq: { t: "Answer the following short response questions." }, erq: { t: "Answer the following extended response questions." },
+  // Federal Board English (curriculum-based: unseen passage, unseen poetry, grammar)
+  fmcq: { t: "Choose the correct option." }, fpassage: { t: "Read the following passage carefully and answer the questions given at the end." },
+  fstanza: { t: "Paraphrase any ONE of the following stanzas.", choice: true }, fpoemq: { t: "Read the stanza and answer the questions given at the end.", choice: true },
+  ftrans: { t: "Fill the blanks using appropriate transitional devices given in the bar." }, fsent: { t: "Do as directed in the brackets." },
   // English
   verb: { t: "Choose the correct form of verb." }, spelling: { t: "Choose the word with correct spelling." },
   meaning: { t: "Choose the correct meaning of the underlined word." }, grammar: { t: "Choose the correct option according to grammar." },

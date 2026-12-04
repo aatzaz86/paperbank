@@ -2133,6 +2133,256 @@
     }
    ],
    "notes": "Total 75 marks. Section A: 48 MCQs (32 straight, 16 with a situation), 0.75 mark each. Section B: 7 questions of 3 marks, Section C: 3 questions of 6 marks, each question with an internal choice (OR). SLOs the Assessment Framework marks as formative only (e.g. history of numbers, logic, constructions of quadrilaterals) are not examined in the theory paper."
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 9,
+   "total": 75,
+   "strict_units": true,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) SSC-I, NCP 2022-23",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Reading: unseen passages",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Poetry: unseen stanzas",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Vocabulary and Grammar",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Writing",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "fmcq",
+       "units": [
+        3
+       ],
+       "n": 15
+      }
+     ],
+     "head": "SECTION – A"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer any FIVE questions including Question No. (i). Question (i) carries 6 marks (summary 5 + title 1); the rest carry 3 marks each.",
+     "marks_each": 18,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpassage",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION – B"
+    },
+    {
+     "id": "Q3a",
+     "label": "3. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Paraphrase any ONE of the following stanzas:",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fstanza",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q3b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Read the following stanza carefully and answer the questions given at the end (2 marks each):",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpoemq",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4a",
+     "label": "4. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Fill any FOUR of the blanks in the passage using appropriate transitional devices given in the bar.",
+     "marks_each": 4,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "ftrans",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Attempt any SIX of the given sentences as per the direction given in the bracket.",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "fsent",
+       "units": [
+        3
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q4c",
+     "label": "(c)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Punctuate the following para/line(s). Spot at least six mistakes and rewrite after correcting them.",
+     "marks_each": 3,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "punct",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a letter on ONE of the following:",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "letter",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ],
+     "head": "SECTION – C"
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a paragraph of about 80 to 100 words on any ONE of the following topics:",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "paragraph",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a dialogue on ONE of the following (at least six sets of conversation; setting in brackets):",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "dialogue",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ]
+    }
+   ],
+   "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar), 20 minutes. Section B (40): unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C (20): formal letter (8), paragraph (6), dialogue (6). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."
   }
  ]
 }

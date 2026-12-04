@@ -5,7 +5,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateLangPaper, swapLang } from "../src/lib/lang";
 import type { TaskSection } from "../src/lib/types";
 
-for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12], ["computer", 9, "federal"], ["physics", 9, "federal"], ["mathematics", 9, "federal"], ["chemistry", 9, "federal"], ["biology", 9, "federal"]] as [string, number, string?][]) {
+for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12], ["computer", 9, "federal"], ["physics", 9, "federal"], ["mathematics", 9, "federal"], ["chemistry", 9, "federal"], ["biology", 9, "federal"], ["english", 9, "federal"]] as [string, number, string?][]) {
   const pattern = getPattern(subject, cls, board)!;
   const cat = getCatalog(`${board}-${cls}-${subject}`)!;
   const removed = pattern.chapters.filter((c) => c.excluded).map((c) => c.no);
@@ -13,7 +13,7 @@ for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10],
   const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
   assert.equal(tasks.reduce((n, t) => n + t.attempt * t.marks_each, 0), pattern.total);
   const live = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);
-  const halves = [live.slice(0, 4), live.slice(4), [live[0]], [live[5]]];
+  const halves = [live.slice(0, 4), live.slice(4), [live[0]], [live[5]]].filter((u) => u.length && u.every((x) => x !== undefined));
   for (let seed = 1; seed <= 40; seed++) {
     for (const units of [undefined, ...halves]) {
       const p = generateLangPaper(pattern, cat, seed, { units });
@@ -48,12 +48,13 @@ for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10],
       }
       assert.equal(p.printLang, pattern.print_lang, where);
       // swapping keeps the kind and never repeats a question
-      const key = p.sections[4].slots[0].key;
+      const si = Math.min(4, p.sections.length - 1);
+      const key = p.sections[si].slots[0].key;
       const r = swapLang(p, cat, pattern, key, () => 0.3);
       assert.ok(r.swapped);
       const ids2 = r.paper.sections.flatMap((s) => s.slots.map((sl) => sl.pick));
       assert.equal(new Set(ids2).size, ids2.length);
-      assert.equal(cat.byId.get(r.paper.sections[4].slots[0].pick!)!.kind, p.sections[4].slots[0].kind);
+      assert.equal(cat.byId.get(r.paper.sections[si].slots[0].pick!)!.kind, p.sections[si].slots[0].kind);
     }
   }
   console.log(`${subject} ${cls}: ${cat.items.length} items, papers and tests OK.`);
@@ -61,7 +62,7 @@ for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10],
 
 // Make your own paper: picks grouped into one task per kind, marks from the pattern
 import { buildLangCustom } from "../src/lib/lang";
-for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12], ["computer", 9, "federal"], ["physics", 9, "federal"], ["mathematics", 9, "federal"], ["chemistry", 9, "federal"], ["biology", 9, "federal"]] as [string, number, string?][]) {
+for (const [subject, cls, board = "punjab"] of [["english", 9], ["english", 10], ["urdu", 9], ["urdu", 10], ["islamiat", 9], ["islamiat", 11], ["tarjuma", 9], ["tarjuma", 10], ["tarjuma", 11], ["tarjuma", 12], ["english", 11], ["english", 12], ["urdu", 11], ["urdu", 12], ["computer", 9, "federal"], ["physics", 9, "federal"], ["mathematics", 9, "federal"], ["chemistry", 9, "federal"], ["biology", 9, "federal"], ["english", 9, "federal"]] as [string, number, string?][]) {
   const pattern = getPattern(subject, cls, board)!;
   const cat = getCatalog(`${board}-${cls}-${subject}`)!;
   const full = generateLangPaper(pattern, cat, 3);

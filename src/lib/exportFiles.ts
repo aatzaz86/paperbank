@@ -288,13 +288,15 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
           if (q.kind === "stanza") {
             body.push(P([enRun("Paraphrase the following lines into simple English with reference to the context:", { bold: true })]));
             lines(q.q);
-          } else body.push(LP(plain(q.q), { align: s.style === "passage" && !isUr ? "both" : undefined }));
+          } else if (q.kind === "fstanza" || q.kind === "fpoemq") lines(q.q);
+          else q.q.split("\n").filter((x) => x.trim()).forEach((para) => body.push(LP(plain(para), { align: s.style === "passage" && !isUr ? "both" : undefined })));
           if (q.qs) {
             body.push(P([enRun("Questions:", { bold: true })]));
             q.qs.forEach((x, k) => body.push(P([enRun(`(${rn(k)}) ${x}`)], { indent: 280 })));
           }
         } else if (s.style === "paras") body.push(P([enRun(`(${"abcdefgh"[n]}) ${q.q}`)], { indent: 280, align: "both" }));
         else if (s.style === "rtl") body.push(P(urRuns(`(${rn(n)}) ${q.q}`), { rtl: true, align: "right" }));
+        else if (q.kind === "ftrans") q.q.split("\n").forEach((line) => body.push(LP(plain(line), { indent: 280, align: "both" })));
         else if (q.kind === "sher" || q.kind === "rtc") { body.push(LP(`(${rn(n)})`, { indent: 280, after: 0 })); lines(q.q); }
         else body.push(LP(`(${rn(n)}) ${plain(q.q)}`, { indent: 280 }));
       });
