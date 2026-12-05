@@ -5,11 +5,12 @@ import json, random
 def build(d, pre, subject, units, letter, slo_names, textbook, book, slo_prefix, cls=12):
     mcq, short = [], []
     for u, dom in d.U.items():
-        for slo, diff, q, opts, why in dom["MCQ"]:
-            assert len(opts) == 4 and len(set(opts)) == 4, q
-            o = opts[:]; random.Random(f"{pre}-{q}").shuffle(o)
-            mcq.append(dict(id=f"F{cls}{pre}-M{len(mcq)+1:03d}", kind="obj", ch=u, sec=slo, page=0, diff=diff, status="draft",
-                            q=q, o=o, a=o.index(opts[0]), why=why, slo=f"{slo_prefix}-{cls}-{slo}"))
+        for kind, key in (("obj", "MCQ"), ("obj_s", "MCQS")):
+            for slo, diff, q, opts, why in dom.get(key, []):
+                assert len(opts) == 4 and len(set(opts)) == 4, q
+                o = opts[:]; random.Random(f"{pre}-{q}").shuffle(o)
+                mcq.append(dict(id=f"F{cls}{pre}-M{len(mcq)+1:03d}", kind=kind, ch=u, sec=slo, page=0, diff=diff, status="draft",
+                                q=q, o=o, a=o.index(opts[0]), why=why, slo=f"{slo_prefix}-{cls}-{slo}"))
         for kind in ("SRQ", "ERQ"):
             for slo, diff, q, ans in dom[kind]:
                 short.append(dict(id=f"F{cls}{pre}-{kind[0]}{len(short)+1:03d}", kind=kind.lower(), ch=u, sec=slo, page=0, diff=diff,
@@ -25,4 +26,4 @@ def build(d, pre, subject, units, letter, slo_names, textbook, book, slo_prefix,
         topics[str(u)] = [dict(sec=s, label=f"{u}.{i}", name=slo_names[s], page=0, removed=False) for i, s in enumerate(secs, 1)]
     json.dump(dict(book=book, chapters=topics), open(f"src/data/topics-federal-{cls}-{subject}.json", "w"), indent=1, ensure_ascii=False)
     for u in units:
-        print(u, units[u], {k: sum(1 for q in mcq + short if q["ch"] == u and q["kind"] == k) for k in ("obj", "srq", "erq")})
+        print(u, units[u], {k: sum(1 for q in mcq + short if q["ch"] == u and q["kind"] == k) for k in ("obj", "obj_s", "srq", "erq")})

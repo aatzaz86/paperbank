@@ -126,3 +126,9 @@ U[8] = dict(MCQ=[
 ("H-01", "easy", "List three tools used to build a prototype.", "Figma, Canva or Adobe XD for app/web mock-ups; paper sketches; Arduino or 3D printing for physical products; no-code website builders."),
 ("H-01", "medium", "Describe the design-test-iterate cycle for a business idea.", "Design a simple prototype; test it with real users and collect feedback; improve (iterate) and test again until the product meets user needs."),
 ], ERQ=[])
+
+# 50% MCQ pattern (2026): extra straight and situation-based MCQs
+from fb_cs11_more import MORE, SCEN
+for _u in U:
+    U[_u]["MCQ"] = U[_u]["MCQ"] + MORE.get(_u, [])
+    U[_u]["MCQS"] = SCEN.get(_u, [])

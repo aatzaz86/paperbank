@@ -159,6 +159,196 @@
   {
    "id": "F11C-M009",
    "kind": "obj",
+   "ch": 1,
+   "sec": "A-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The output of an XOR gate is 1 when:",
+   "o": [
+    "The inputs are different",
+    "Both inputs are 1",
+    "Both inputs are 0",
+    "Any input is 1"
+   ],
+   "a": 0,
+   "why": "Exclusive OR.",
+   "slo": "CS-11-A-01"
+  },
+  {
+   "id": "F11C-M010",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In Boolean algebra, A + A·B equals:",
+   "o": [
+    "A",
+    "B",
+    "A·B",
+    "1"
+   ],
+   "a": 0,
+   "why": "Absorption law.",
+   "slo": "CS-11-A-01"
+  },
+  {
+   "id": "F11C-M011",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A Karnaugh map for three variables has:",
+   "o": [
+    "8 cells",
+    "6 cells",
+    "16 cells",
+    "4 cells"
+   ],
+   "a": 0,
+   "why": "2³.",
+   "slo": "CS-11-A-01"
+  },
+  {
+   "id": "F11C-M012",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The first phase of the SDLC is usually:",
+   "o": [
+    "Deployment",
+    "Maintenance",
+    "Planning / requirement analysis",
+    "Testing"
+   ],
+   "a": 2,
+   "why": "Start.",
+   "slo": "CS-11-A-02"
+  },
+  {
+   "id": "F11C-M013",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Testing the internal logic and code paths of a program is called:",
+   "o": [
+    "White-box testing",
+    "Acceptance testing",
+    "Beta testing",
+    "Black-box testing"
+   ],
+   "a": 0,
+   "why": "Code visible.",
+   "slo": "CS-11-A-02"
+  },
+  {
+   "id": "F11C-M014",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In which topology is every device connected to every other device?",
+   "o": [
+    "Star",
+    "Bus",
+    "Ring",
+    "Mesh"
+   ],
+   "a": 3,
+   "why": "Fully connected.",
+   "slo": "CS-11-A-03"
+  },
+  {
+   "id": "F11C-M015",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Malware that demands payment to unlock files is:",
+   "o": [
+    "Cookie",
+    "Ransomware",
+    "Firewall",
+    "Adware"
+   ],
+   "a": 1,
+   "why": "Ransom.",
+   "slo": "CS-11-A-04"
+  },
+  {
+   "id": "F11C-M016",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Sara receives an email from 'her bank' asking her to click a link and confirm her password. This is most likely:",
+   "o": [
+    "Two-factor authentication",
+    "A phishing attack",
+    "Encryption",
+    "A software update"
+   ],
+   "a": 1,
+   "why": "Fake request for credentials.",
+   "slo": "CS-11-A-04"
+  },
+  {
+   "id": "F11C-M017",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A startup's customers keep changing their requirements every few weeks. Which development approach suits them best?",
+   "o": [
+    "Waterfall",
+    "Big-bang release only",
+    "Agile",
+    "No testing"
+   ],
+   "a": 2,
+   "why": "Flexible iterations.",
+   "slo": "CS-11-A-02"
+  },
+  {
+   "id": "F11C-M018",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A school lab connects 30 PCs to one switch. When one PC's cable breaks, only that PC loses connection. The topology is:",
+   "o": [
+    "Ring",
+    "Bus",
+    "Star",
+    "Mesh"
+   ],
+   "a": 2,
+   "why": "Central switch.",
+   "slo": "CS-11-A-03"
+  },
+  {
+   "id": "F11C-M019",
+   "kind": "obj",
    "ch": 2,
    "sec": "B-02",
    "page": 0,
@@ -176,7 +366,7 @@
    "slo": "CS-11-B-02"
   },
   {
-   "id": "F11C-M010",
+   "id": "F11C-M020",
    "kind": "obj",
    "ch": 2,
    "sec": "B-01",
@@ -195,7 +385,7 @@
    "slo": "CS-11-B-01"
   },
   {
-   "id": "F11C-M011",
+   "id": "F11C-M021",
    "kind": "obj",
    "ch": 2,
    "sec": "B-02",
@@ -214,7 +404,7 @@
    "slo": "CS-11-B-02"
   },
   {
-   "id": "F11C-M012",
+   "id": "F11C-M022",
    "kind": "obj",
    "ch": 2,
    "sec": "B-01",
@@ -233,7 +423,7 @@
    "slo": "CS-11-B-01"
   },
   {
-   "id": "F11C-M013",
+   "id": "F11C-M023",
    "kind": "obj",
    "ch": 2,
    "sec": "B-02",
@@ -252,7 +442,178 @@
    "slo": "CS-11-B-02"
   },
   {
-   "id": "F11C-M014",
+   "id": "F11C-M024",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A trace table is used to:",
+   "o": [
+    "Store a database",
+    "Track variable values step by step while running an algorithm",
+    "Compile a program",
+    "Draw a flowchart"
+   ],
+   "a": 1,
+   "why": "Dry run.",
+   "slo": "CS-11-B-01"
+  },
+  {
+   "id": "F11C-M025",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The maximum number of comparisons in a linear search of n items is:",
+   "o": [
+    "n²",
+    "1",
+    "n",
+    "log₂ n"
+   ],
+   "a": 2,
+   "why": "Worst case.",
+   "slo": "CS-11-B-02"
+  },
+  {
+   "id": "F11C-M026",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "After the first pass of bubble sort on a list in ascending order:",
+   "o": [
+    "The smallest element is at the start",
+    "Nothing moves",
+    "The list is fully sorted",
+    "The largest element is at the end"
+   ],
+   "a": 3,
+   "why": "Bubbles up.",
+   "slo": "CS-11-B-02"
+  },
+  {
+   "id": "F11C-M027",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "In a flowchart, input and output are shown by a:",
+   "o": [
+    "Rectangle",
+    "Circle",
+    "Diamond",
+    "Parallelogram"
+   ],
+   "a": 3,
+   "why": "Symbol.",
+   "slo": "CS-11-B-01"
+  },
+  {
+   "id": "F11C-M028",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A library has 100 000 books sorted by ID. To find one book by its ID as quickly as possible, the librarian's program should use:",
+   "o": [
+    "Random guessing",
+    "Bubble sort",
+    "Linear search",
+    "Binary search"
+   ],
+   "a": 3,
+   "why": "Sorted + large.",
+   "slo": "CS-11-B-02"
+  },
+  {
+   "id": "F11C-M029",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Ali splits his school-website project into login, timetable and results modules. He is using:",
+   "o": [
+    "Encryption",
+    "Decomposition",
+    "Abstraction",
+    "Sorting"
+   ],
+   "a": 1,
+   "why": "Breaking into parts.",
+   "slo": "CS-11-B-02"
+  },
+  {
+   "id": "F11C-M030",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A program should multiply only the odd numbers from 1 to 9. Which pseudocode step is correct?",
+   "o": [
+    "product ← 0 then multiply",
+    "FOR i ← 1 TO 9: product ← product + i",
+    "FOR i ← 1 TO 9 STEP 2: product ← product × i",
+    "FOR i ← 0 TO 9 STEP 2: product ← product × i"
+   ],
+   "a": 2,
+   "why": "Odd numbers, start product at 1.",
+   "slo": "CS-11-B-01"
+  },
+  {
+   "id": "F11C-M031",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A list [7, 3, 5] is sorted with bubble sort. After the first pass it becomes:",
+   "o": [
+    "[3, 5, 7]",
+    "[5, 3, 7]",
+    "[3, 7, 5]",
+    "[7, 5, 3]"
+   ],
+   "a": 0,
+   "why": "7 moves to the end.",
+   "slo": "CS-11-B-02"
+  },
+  {
+   "id": "F11C-M032",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A route-finding app shows only roads and junctions, not buildings or trees. This is an example of:",
+   "o": [
+    "Debugging",
+    "Decomposition",
+    "Abstraction",
+    "Iteration"
+   ],
+   "a": 2,
+   "why": "Hide details.",
+   "slo": "CS-11-B-02"
+  },
+  {
+   "id": "F11C-M033",
    "kind": "obj",
    "ch": 3,
    "sec": "C-02",
@@ -271,7 +632,7 @@
    "slo": "CS-11-C-02"
   },
   {
-   "id": "F11C-M015",
+   "id": "F11C-M034",
    "kind": "obj",
    "ch": 3,
    "sec": "C-05",
@@ -290,7 +651,7 @@
    "slo": "CS-11-C-05"
   },
   {
-   "id": "F11C-M016",
+   "id": "F11C-M035",
    "kind": "obj",
    "ch": 3,
    "sec": "C-02",
@@ -309,7 +670,7 @@
    "slo": "CS-11-C-02"
   },
   {
-   "id": "F11C-M017",
+   "id": "F11C-M036",
    "kind": "obj",
    "ch": 3,
    "sec": "C-06",
@@ -328,7 +689,7 @@
    "slo": "CS-11-C-06"
   },
   {
-   "id": "F11C-M018",
+   "id": "F11C-M037",
    "kind": "obj",
    "ch": 3,
    "sec": "C-05",
@@ -347,7 +708,7 @@
    "slo": "CS-11-C-05"
   },
   {
-   "id": "F11C-M019",
+   "id": "F11C-M038",
    "kind": "obj",
    "ch": 3,
    "sec": "C-02",
@@ -366,7 +727,7 @@
    "slo": "CS-11-C-02"
   },
   {
-   "id": "F11C-M020",
+   "id": "F11C-M039",
    "kind": "obj",
    "ch": 3,
    "sec": "C-04",
@@ -385,7 +746,368 @@
    "slo": "CS-11-C-04"
   },
   {
-   "id": "F11C-M021",
+   "id": "F11C-M040",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Which is a valid variable name in Python?",
+   "o": [
+    "class",
+    "2marks",
+    "total-marks",
+    "total_marks"
+   ],
+   "a": 3,
+   "why": "Letters, digits, underscore; not a keyword.",
+   "slo": "CS-11-C-02"
+  },
+  {
+   "id": "F11C-M041",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The value of 17 // 5 in Python is:",
+   "o": [
+    "4",
+    "3",
+    "2",
+    "3.4"
+   ],
+   "a": 1,
+   "why": "Floor division.",
+   "slo": "CS-11-C-02"
+  },
+  {
+   "id": "F11C-M042",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The value of 17 % 5 in Python is:",
+   "o": [
+    "5",
+    "3",
+    "3.4",
+    "2"
+   ],
+   "a": 3,
+   "why": "Remainder.",
+   "slo": "CS-11-C-02"
+  },
+  {
+   "id": "F11C-M043",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Which function reads input from the user as a string?",
+   "o": [
+    "input()",
+    "read()",
+    "scan()",
+    "print()"
+   ],
+   "a": 0,
+   "why": "Built-in.",
+   "slo": "CS-11-C-02"
+  },
+  {
+   "id": "F11C-M044",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "int(\"25\") + 5 gives:",
+   "o": [
+    "30",
+    "An error",
+    "\"255\"",
+    "25"
+   ],
+   "a": 0,
+   "why": "Converted to integer.",
+   "slo": "CS-11-C-02"
+  },
+  {
+   "id": "F11C-M045",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "What is len([4, 7, 9, 2])?",
+   "o": [
+    "9",
+    "3",
+    "22",
+    "4"
+   ],
+   "a": 3,
+   "why": "Number of items.",
+   "slo": "CS-11-C-05"
+  },
+  {
+   "id": "F11C-M046",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "If marks = [10, 20, 30], then marks[-1] is:",
+   "o": [
+    "10",
+    "An error",
+    "30",
+    "20"
+   ],
+   "a": 2,
+   "why": "Last item.",
+   "slo": "CS-11-C-05"
+  },
+  {
+   "id": "F11C-M047",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Which method adds an item to the end of a list?",
+   "o": [
+    "add()",
+    "push()",
+    "append()",
+    "insert_end()"
+   ],
+   "a": 2,
+   "why": "list.append.",
+   "slo": "CS-11-C-05"
+  },
+  {
+   "id": "F11C-M048",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "How many times does this loop run?\n```for i in range(2, 10, 3):\n    print(i)```",
+   "o": [
+    "3",
+    "8",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "why": "2, 5, 8.",
+   "slo": "CS-11-C-05"
+  },
+  {
+   "id": "F11C-M049",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-06",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A function is defined in Python with the keyword:",
+   "o": [
+    "function",
+    "define",
+    "def",
+    "func"
+   ],
+   "a": 2,
+   "why": "Syntax.",
+   "slo": "CS-11-C-06"
+  },
+  {
+   "id": "F11C-M050",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Values passed to a function when it is called are called:",
+   "o": [
+    "Parameters",
+    "Keywords",
+    "Arguments",
+    "Returns"
+   ],
+   "a": 2,
+   "why": "Call-time values.",
+   "slo": "CS-11-C-06"
+  },
+  {
+   "id": "F11C-M051",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An error that occurs while the program is running, such as division by zero, is a:",
+   "o": [
+    "Compile warning",
+    "Syntax error",
+    "Logical error",
+    "Runtime error"
+   ],
+   "a": 3,
+   "why": "During execution.",
+   "slo": "CS-11-C-07"
+  },
+  {
+   "id": "F11C-M052",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A program runs but gives the wrong answer. This is a:",
+   "o": [
+    "Syntax error",
+    "Hardware error",
+    "Runtime error",
+    "Logical error"
+   ],
+   "a": 3,
+   "why": "Wrong logic.",
+   "slo": "CS-11-C-07"
+  },
+  {
+   "id": "F11C-M053",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "C-04",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "In turtle graphics, which command moves the turtle forward by 100 units?",
+   "o": [
+    "go(100)",
+    "step(100)",
+    "forward(100)",
+    "move(100)"
+   ],
+   "a": 2,
+   "why": "turtle.forward.",
+   "slo": "CS-11-C-04"
+  },
+  {
+   "id": "F11C-M054",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A student writes print(\"Total: \" + 50) and gets an error. The best fix is:",
+   "o": [
+    "print(\"Total: \" + str(50))",
+    "print(\"Total: \" - 50)",
+    "print(\"Total: \" * 50)",
+    "print(Total + 50)"
+   ],
+   "a": 0,
+   "why": "Convert number to string.",
+   "slo": "CS-11-C-02"
+  },
+  {
+   "id": "F11C-M055",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A teacher stores marks in a list and wants the average. Which expression gives it?",
+   "o": [
+    "sum(marks) / len(marks)",
+    "marks / len(marks)",
+    "len(marks) / sum(marks)",
+    "max(marks) / 2"
+   ],
+   "a": 0,
+   "why": "Sum over count.",
+   "slo": "CS-11-C-05"
+  },
+  {
+   "id": "F11C-M056",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "C-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Hina writes a function area(l, w) and calls area(5, 3). Here 5 and 3 are:",
+   "o": [
+    "Arguments",
+    "Parameters",
+    "Local variables",
+    "Global constants"
+   ],
+   "a": 0,
+   "why": "Values in the call.",
+   "slo": "CS-11-C-06"
+  },
+  {
+   "id": "F11C-M057",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A shop program must keep asking for prices until the user types 0. Which loop is most suitable?",
+   "o": [
+    "while loop",
+    "for loop over a fixed range",
+    "No loop",
+    "if statement only"
+   ],
+   "a": 0,
+   "why": "Unknown number of repetitions.",
+   "slo": "CS-11-C-05"
+  },
+  {
+   "id": "F11C-M058",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "C-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A program to find the average divides by len(marks), but crashes when the list is empty. The error type is:",
+   "o": [
+    "Syntax error",
+    "Indentation error",
+    "Logical error only",
+    "Runtime error (ZeroDivisionError)"
+   ],
+   "a": 3,
+   "why": "Division by zero.",
+   "slo": "CS-11-C-07"
+  },
+  {
+   "id": "F11C-M059",
    "kind": "obj",
    "ch": 4,
    "sec": "D-03",
@@ -404,7 +1126,7 @@
    "slo": "CS-11-D-03"
   },
   {
-   "id": "F11C-M022",
+   "id": "F11C-M060",
    "kind": "obj",
    "ch": 4,
    "sec": "D-02",
@@ -423,7 +1145,7 @@
    "slo": "CS-11-D-02"
   },
   {
-   "id": "F11C-M023",
+   "id": "F11C-M061",
    "kind": "obj",
    "ch": 4,
    "sec": "D-01",
@@ -442,7 +1164,7 @@
    "slo": "CS-11-D-01"
   },
   {
-   "id": "F11C-M024",
+   "id": "F11C-M062",
    "kind": "obj",
    "ch": 4,
    "sec": "D-02",
@@ -461,7 +1183,7 @@
    "slo": "CS-11-D-02"
   },
   {
-   "id": "F11C-M025",
+   "id": "F11C-M063",
    "kind": "obj",
    "ch": 4,
    "sec": "D-03",
@@ -480,7 +1202,121 @@
    "slo": "CS-11-D-03"
   },
   {
-   "id": "F11C-M026",
+   "id": "F11C-M064",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "D-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The value that occurs most often in a data set is the:",
+   "o": [
+    "Range",
+    "Median",
+    "Mean",
+    "Mode"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "slo": "CS-11-D-03"
+  },
+  {
+   "id": "F11C-M065",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "D-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In y = 3x + 2, the slope is:",
+   "o": [
+    "5",
+    "3",
+    "x",
+    "2"
+   ],
+   "a": 1,
+   "why": "Coefficient of x.",
+   "slo": "CS-11-D-01"
+  },
+  {
+   "id": "F11C-M066",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "D-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A group that does not receive the treatment in an experiment is the:",
+   "o": [
+    "Sample error",
+    "Treatment group",
+    "Outlier",
+    "Control group"
+   ],
+   "a": 3,
+   "why": "Comparison.",
+   "slo": "CS-11-D-02"
+  },
+  {
+   "id": "F11C-M067",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "D-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A taxi charges Rs 100 to start and Rs 50 per km. The fare for 6 km is:",
+   "o": [
+    "Rs 400",
+    "Rs 350",
+    "Rs 300",
+    "Rs 600"
+   ],
+   "a": 0,
+   "why": "100 + 50 × 6.",
+   "slo": "CS-11-D-01"
+  },
+  {
+   "id": "F11C-M068",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "D-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A teacher wants to show the share of students in each house (Red, Blue, Green, Yellow) of the school. The best chart is:",
+   "o": [
+    "Pie chart",
+    "Histogram",
+    "Line graph",
+    "Scatter plot"
+   ],
+   "a": 0,
+   "why": "Parts of a whole.",
+   "slo": "CS-11-D-03"
+  },
+  {
+   "id": "F11C-M069",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "D-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A survey finds that students who sleep more get higher marks. The researcher should conclude that:",
+   "o": [
+    "Sleep definitely causes higher marks",
+    "Marks cause sleep",
+    "There is no relationship",
+    "Sleep and marks are correlated, but causation is not proved"
+   ],
+   "a": 3,
+   "why": "Correlation ≠ causation.",
+   "slo": "CS-11-D-02"
+  },
+  {
+   "id": "F11C-M070",
    "kind": "obj",
    "ch": 5,
    "sec": "E-02",
@@ -499,7 +1335,7 @@
    "slo": "CS-11-E-02"
   },
   {
-   "id": "F11C-M027",
+   "id": "F11C-M071",
    "kind": "obj",
    "ch": 5,
    "sec": "E-01",
@@ -518,7 +1354,7 @@
    "slo": "CS-11-E-01"
   },
   {
-   "id": "F11C-M028",
+   "id": "F11C-M072",
    "kind": "obj",
    "ch": 5,
    "sec": "E-01",
@@ -537,7 +1373,178 @@
    "slo": "CS-11-E-01"
   },
   {
-   "id": "F11C-M029",
+   "id": "F11C-M073",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "E-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Renting virtual servers and storage over the internet is:",
+   "o": [
+    "LAN",
+    "SaaS",
+    "IaaS",
+    "PaaS"
+   ],
+   "a": 2,
+   "why": "Infrastructure.",
+   "slo": "CS-11-E-01"
+  },
+  {
+   "id": "F11C-M074",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "E-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A smart meter that sends electricity usage to the company is an example of:",
+   "o": [
+    "Compiler",
+    "Blockchain",
+    "Spreadsheet",
+    "Internet of Things"
+   ],
+   "a": 3,
+   "why": "Connected device.",
+   "slo": "CS-11-E-01"
+  },
+  {
+   "id": "F11C-M075",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "E-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Each block in a blockchain is linked to the previous block by its:",
+   "o": [
+    "Password",
+    "File name",
+    "IP address",
+    "Hash"
+   ],
+   "a": 3,
+   "why": "Chain of hashes.",
+   "slo": "CS-11-E-01"
+  },
+  {
+   "id": "F11C-M076",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "E-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The AI field that enables computers to interpret images is:",
+   "o": [
+    "Natural language processing",
+    "Computer vision",
+    "Networking",
+    "Cloud computing"
+   ],
+   "a": 1,
+   "why": "Vision.",
+   "slo": "CS-11-E-02"
+  },
+  {
+   "id": "F11C-M077",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "E-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Bias in an AI system most often comes from:",
+   "o": [
+    "Large screens",
+    "Fast processors",
+    "Good documentation",
+    "Unrepresentative training data"
+   ],
+   "a": 3,
+   "why": "Data bias.",
+   "slo": "CS-11-E-02"
+  },
+  {
+   "id": "F11C-M078",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "E-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Google Docs used through a web browser is an example of:",
+   "o": [
+    "SaaS",
+    "PaaS",
+    "Firmware",
+    "IaaS"
+   ],
+   "a": 0,
+   "why": "Software as a service.",
+   "slo": "CS-11-E-01"
+  },
+  {
+   "id": "F11C-M079",
+   "kind": "obj_s",
+   "ch": 5,
+   "sec": "E-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A bank uses a chatbot that answers customers' typed questions in Urdu and English. The main AI technology used is:",
+   "o": [
+    "Computer vision",
+    "Blockchain",
+    "Robotics",
+    "Natural language processing"
+   ],
+   "a": 3,
+   "why": "Language.",
+   "slo": "CS-11-E-02"
+  },
+  {
+   "id": "F11C-M080",
+   "kind": "obj_s",
+   "ch": 5,
+   "sec": "E-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A farmer's soil-moisture sensors switch on pumps automatically and report to his phone. This system is an example of:",
+   "o": [
+    "IoT",
+    "SaaS",
+    "Blockchain",
+    "Virtual reality"
+   ],
+   "a": 0,
+   "why": "Connected sensors.",
+   "slo": "CS-11-E-01"
+  },
+  {
+   "id": "F11C-M081",
+   "kind": "obj_s",
+   "ch": 5,
+   "sec": "E-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A company wants a tamper-proof record of each step a mango shipment takes from farm to shop. The best technology is:",
+   "o": [
+    "Blockchain",
+    "Email",
+    "Spreadsheet on one PC",
+    "Paper register"
+   ],
+   "a": 0,
+   "why": "Shared ledger.",
+   "slo": "CS-11-E-01"
+  },
+  {
+   "id": "F11C-M082",
    "kind": "obj",
    "ch": 6,
    "sec": "F-02",
@@ -556,7 +1563,7 @@
    "slo": "CS-11-F-02"
   },
   {
-   "id": "F11C-M030",
+   "id": "F11C-M083",
    "kind": "obj",
    "ch": 6,
    "sec": "F-01",
@@ -575,7 +1582,7 @@
    "slo": "CS-11-F-01"
   },
   {
-   "id": "F11C-M031",
+   "id": "F11C-M084",
    "kind": "obj",
    "ch": 6,
    "sec": "F-02",
@@ -594,7 +1601,121 @@
    "slo": "CS-11-F-02"
   },
   {
-   "id": "F11C-M032",
+   "id": "F11C-M085",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "F-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A screen reader is an example of:",
+   "o": [
+    "Cloud storage",
+    "Malware",
+    "Encryption",
+    "Assistive technology"
+   ],
+   "a": 3,
+   "why": "Helps the visually impaired.",
+   "slo": "CS-11-F-02"
+  },
+  {
+   "id": "F11C-M086",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "F-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A viral post claims a cure for diabetes but gives no source. Before sharing it, Bilal should:",
+   "o": [
+    "Check trusted health sources",
+    "Add more claims",
+    "Forward to all groups",
+    "Share it quickly"
+   ],
+   "a": 0,
+   "why": "Verify.",
+   "slo": "CS-11-F-01"
+  },
+  {
+   "id": "F11C-M087",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "F-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A village school has no internet while city schools take online classes. This illustrates:",
+   "o": [
+    "Assistive technology",
+    "Encryption",
+    "Cloud computing",
+    "The digital divide"
+   ],
+   "a": 3,
+   "why": "Access gap.",
+   "slo": "CS-11-F-02"
+  },
+  {
+   "id": "F11C-M088",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "F-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A student who cannot use her hands writes assignments using speech-to-text software. This is an example of:",
+   "o": [
+    "Assistive technology",
+    "Cyberbullying",
+    "Data mining",
+    "Phishing"
+   ],
+   "a": 0,
+   "why": "Accessibility.",
+   "slo": "CS-11-F-02"
+  },
+  {
+   "id": "F11C-M089",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "F-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A news website shows only stories that match a reader's past clicks. This can create:",
+   "o": [
+    "Better encryption",
+    "Assistive technology",
+    "A filter bubble with one-sided information",
+    "Faster internet"
+   ],
+   "a": 2,
+   "why": "Algorithmic bias.",
+   "slo": "CS-11-F-01"
+  },
+  {
+   "id": "F11C-M090",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "F-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A company runs a huge data centre on coal power. The main environmental concern is:",
+   "o": [
+    "Less e-waste",
+    "More paper use",
+    "Lower electricity bills",
+    "High carbon emissions"
+   ],
+   "a": 3,
+   "why": "Energy source.",
+   "slo": "CS-11-F-02"
+  },
+  {
+   "id": "F11C-M091",
    "kind": "obj",
    "ch": 7,
    "sec": "G-01",
@@ -613,7 +1734,7 @@
    "slo": "CS-11-G-01"
   },
   {
-   "id": "F11C-M033",
+   "id": "F11C-M092",
    "kind": "obj",
    "ch": 7,
    "sec": "G-01",
@@ -632,7 +1753,7 @@
    "slo": "CS-11-G-01"
   },
   {
-   "id": "F11C-M034",
+   "id": "F11C-M093",
    "kind": "obj",
    "ch": 7,
    "sec": "G-01",
@@ -651,7 +1772,140 @@
    "slo": "CS-11-G-01"
   },
   {
-   "id": "F11C-M035",
+   "id": "F11C-M094",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "To search only within the website fbise.edu.pk, you type:",
+   "o": [
+    "site:fbise.edu.pk",
+    "\"fbise.edu.pk\"",
+    "link fbise",
+    "-fbise.edu.pk"
+   ],
+   "a": 0,
+   "why": "site: operator.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M095",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A visual that combines charts, icons and short text to explain data is a(n):",
+   "o": [
+    "Database",
+    "Spreadsheet",
+    "Algorithm",
+    "Infographic"
+   ],
+   "a": 3,
+   "why": "Visual summary.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M096",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Amna wants opinions of 500 students about the canteen quickly. The best data collection method is:",
+   "o": [
+    "Observation for a year",
+    "One-to-one interviews with all",
+    "Online survey",
+    "Laboratory experiment"
+   ],
+   "a": 2,
+   "why": "Many people, quick.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M097",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Usman searches for climate change reports but wants only PDF files. He should add:",
+   "o": [
+    "-pdf",
+    "site:pdf",
+    "\"pdf\" only",
+    "filetype:pdf"
+   ],
+   "a": 3,
+   "why": "Filter by type.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M098",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A student copies a paragraph from a website into her assignment without credit. This is:",
+   "o": [
+    "Research",
+    "Citation",
+    "Plagiarism",
+    "Paraphrasing"
+   ],
+   "a": 2,
+   "why": "Using others' work.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M099",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Results of a class survey on favourite sports must be shared on the notice board in an attractive way. The best option is:",
+   "o": [
+    "A long paragraph",
+    "An infographic",
+    "Raw spreadsheet printout",
+    "Source code"
+   ],
+   "a": 1,
+   "why": "Visual communication.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M100",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "G-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A pilot trains on a computer model of an aircraft before flying a real one. This is an example of:",
+   "o": [
+    "Data mining",
+    "Encryption",
+    "Prototyping a business",
+    "Simulation"
+   ],
+   "a": 3,
+   "why": "Model of reality.",
+   "slo": "CS-11-G-01"
+  },
+  {
+   "id": "F11C-M101",
    "kind": "obj",
    "ch": 8,
    "sec": "H-01",
@@ -670,7 +1924,7 @@
    "slo": "CS-11-H-01"
   },
   {
-   "id": "F11C-M036",
+   "id": "F11C-M102",
    "kind": "obj",
    "ch": 8,
    "sec": "H-01",
@@ -689,7 +1943,7 @@
    "slo": "CS-11-H-01"
   },
   {
-   "id": "F11C-M037",
+   "id": "F11C-M103",
    "kind": "obj",
    "ch": 8,
    "sec": "H-01",
@@ -705,6 +1959,82 @@
    ],
    "a": 0,
    "why": "Test before building.",
+   "slo": "CS-11-H-01"
+  },
+  {
+   "id": "F11C-M104",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "H-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Getting feedback from real users on an early version of a product is called:",
+   "o": [
+    "User testing",
+    "Encryption",
+    "Compilation",
+    "Deployment"
+   ],
+   "a": 0,
+   "why": "Validate.",
+   "slo": "CS-11-H-01"
+  },
+  {
+   "id": "F11C-M105",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "H-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Zara designs clickable screens of her food-delivery app in Figma before writing code. She is making a:",
+   "o": [
+    "Prototype",
+    "Database",
+    "Final release",
+    "Firewall"
+   ],
+   "a": 0,
+   "why": "Early model.",
+   "slo": "CS-11-H-01"
+  },
+  {
+   "id": "F11C-M106",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "H-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "After users complain that an app's checkout is confusing, the team changes the design and tests again. This step is:",
+   "o": [
+    "Iteration",
+    "Abstraction",
+    "Encryption",
+    "Sorting"
+   ],
+   "a": 0,
+   "why": "Design-test-iterate.",
+   "slo": "CS-11-H-01"
+  },
+  {
+   "id": "F11C-M107",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "H-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A student wants to know whether people would buy her handmade bags online. The cheapest first step is to:",
+   "o": [
+    "Run a social media poll",
+    "Print 10 000 flyers",
+    "Open a factory",
+    "Buy an expensive website"
+   ],
+   "a": 0,
+   "why": "Market research.",
    "slo": "CS-11-H-01"
   }
  ],

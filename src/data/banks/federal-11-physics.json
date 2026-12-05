@@ -83,6 +83,158 @@
   {
    "id": "F11P-M005",
    "kind": "obj",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The dimensions of force are:",
+   "o": [
+    "[MT⁻²]",
+    "[MLT⁻²]",
+    "[ML²T⁻²]",
+    "[MLT⁻¹]"
+   ],
+   "a": 1,
+   "why": "ma.",
+   "slo": "P-11-A-03"
+  },
+  {
+   "id": "F11P-M006",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The dimensions of velocity are:",
+   "o": [
+    "[LT⁻¹]",
+    "[LT⁻²]",
+    "[L²T]",
+    "[ML⁻¹]"
+   ],
+   "a": 0,
+   "why": "Length/time.",
+   "slo": "P-11-A-03"
+  },
+  {
+   "id": "F11P-M007",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The number of significant figures in 0.00340 is:",
+   "o": [
+    "5",
+    "6",
+    "3",
+    "2"
+   ],
+   "a": 2,
+   "why": "Leading zeros don't count.",
+   "slo": "P-11-A-04"
+  },
+  {
+   "id": "F11P-M008",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The number of SI base quantities is:",
+   "o": [
+    "6",
+    "5",
+    "9",
+    "7"
+   ],
+   "a": 3,
+   "why": "Seven base units.",
+   "slo": "P-11-A-02"
+  },
+  {
+   "id": "F11P-M009",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The prefix 'mega' stands for:",
+   "o": [
+    "10³",
+    "10⁶",
+    "10⁹",
+    "10⁻⁶"
+   ],
+   "a": 1,
+   "why": "M.",
+   "slo": "P-11-A-02"
+  },
+  {
+   "id": "F11P-M010",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Random errors can be reduced by:",
+   "o": [
+    "Rounding off",
+    "Taking the mean of repeated readings",
+    "Using a zero-error instrument",
+    "Changing units"
+   ],
+   "a": 1,
+   "why": "Averaging.",
+   "slo": "P-11-A-05"
+  },
+  {
+   "id": "F11P-M011",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A zero error in a screw gauge causes a:",
+   "o": [
+    "Random error",
+    "Personal error only",
+    "Systematic error",
+    "No error"
+   ],
+   "a": 2,
+   "why": "Same each reading.",
+   "slo": "P-11-A-05"
+  },
+  {
+   "id": "F11P-M012",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The light-year is a unit of:",
+   "o": [
+    "Time",
+    "Luminosity",
+    "Speed",
+    "Distance"
+   ],
+   "a": 3,
+   "why": "Distance light travels in a year.",
+   "slo": "P-11-A-02"
+  },
+  {
+   "id": "F11P-M013",
+   "kind": "obj",
    "ch": 2,
    "sec": "B-01",
    "page": 0,
@@ -100,7 +252,7 @@
    "slo": "P-11-B-01"
   },
   {
-   "id": "F11P-M006",
+   "id": "F11P-M014",
    "kind": "obj",
    "ch": 2,
    "sec": "B-02",
@@ -119,7 +271,7 @@
    "slo": "P-11-B-02"
   },
   {
-   "id": "F11P-M007",
+   "id": "F11P-M015",
    "kind": "obj",
    "ch": 2,
    "sec": "B-02",
@@ -138,7 +290,26 @@
    "slo": "P-11-B-02"
   },
   {
-   "id": "F11P-M008",
+   "id": "F11P-M016",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For a body to be in translational equilibrium:",
+   "o": [
+    "It must be at rest only",
+    "It must move in a circle",
+    "The vector sum of forces must be zero",
+    "The sum of torques must be zero only"
+   ],
+   "a": 2,
+   "why": "First condition.",
+   "slo": "P-11-B-01"
+  },
+  {
+   "id": "F11P-M017",
    "kind": "obj",
    "ch": 3,
    "sec": "B-05",
@@ -157,7 +328,7 @@
    "slo": "P-11-B-05"
   },
   {
-   "id": "F11P-M009",
+   "id": "F11P-M018",
    "kind": "obj",
    "ch": 3,
    "sec": "B-04",
@@ -176,7 +347,7 @@
    "slo": "P-11-B-04"
   },
   {
-   "id": "F11P-M010",
+   "id": "F11P-M019",
    "kind": "obj",
    "ch": 3,
    "sec": "B-06",
@@ -195,7 +366,7 @@
    "slo": "P-11-B-06"
   },
   {
-   "id": "F11P-M011",
+   "id": "F11P-M020",
    "kind": "obj",
    "ch": 3,
    "sec": "B-12",
@@ -214,7 +385,7 @@
    "slo": "P-11-B-12"
   },
   {
-   "id": "F11P-M012",
+   "id": "F11P-M021",
    "kind": "obj",
    "ch": 3,
    "sec": "B-13",
@@ -233,7 +404,102 @@
    "slo": "P-11-B-13"
   },
   {
-   "id": "F11P-M013",
+   "id": "F11P-M022",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A ball is kicked at 20 m/s at 30° above the horizontal. Its horizontal velocity component is about:",
+   "o": [
+    "17.3 m/s",
+    "10 m/s",
+    "20 m/s",
+    "34.6 m/s"
+   ],
+   "a": 0,
+   "why": "20 cos 30°.",
+   "slo": "P-11-B-05"
+  },
+  {
+   "id": "F11P-M023",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The same ball (20 m/s at 30°) reaches its highest point. Its vertical velocity there is:",
+   "o": [
+    "9.8 m/s",
+    "Zero",
+    "17.3 m/s",
+    "10 m/s"
+   ],
+   "a": 1,
+   "why": "Momentarily zero.",
+   "slo": "P-11-B-05"
+  },
+  {
+   "id": "F11P-M024",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For a ball kicked at 20 m/s at 30°, the time to reach maximum height is about (g = 9.8 m/s²):",
+   "o": [
+    "3.5 s",
+    "1.02 s",
+    "0.5 s",
+    "2.04 s"
+   ],
+   "a": 1,
+   "why": "u sin θ/g.",
+   "slo": "P-11-B-05"
+  },
+  {
+   "id": "F11P-M025",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A plane flying horizontally at 100 m/s at a height of 490 m drops a food packet. It reaches the ground after:",
+   "o": [
+    "20 s",
+    "4.9 s",
+    "100 s",
+    "10 s"
+   ],
+   "a": 3,
+   "why": "√(2h/g).",
+   "slo": "P-11-B-06"
+  },
+  {
+   "id": "F11P-M026",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The packet dropped from the plane (100 m/s, 490 m high) lands at a horizontal distance of:",
+   "o": [
+    "1000 m",
+    "100 m",
+    "490 m",
+    "4900 m"
+   ],
+   "a": 0,
+   "why": "100 × 10.",
+   "slo": "P-11-B-06"
+  },
+  {
+   "id": "F11P-M027",
    "kind": "obj",
    "ch": 4,
    "sec": "B-14",
@@ -252,7 +518,7 @@
    "slo": "P-11-B-14"
   },
   {
-   "id": "F11P-M014",
+   "id": "F11P-M028",
    "kind": "obj",
    "ch": 4,
    "sec": "B-19",
@@ -271,7 +537,7 @@
    "slo": "P-11-B-19"
   },
   {
-   "id": "F11P-M015",
+   "id": "F11P-M029",
    "kind": "obj",
    "ch": 4,
    "sec": "B-08",
@@ -290,7 +556,7 @@
    "slo": "P-11-B-08"
   },
   {
-   "id": "F11P-M016",
+   "id": "F11P-M030",
    "kind": "obj",
    "ch": 4,
    "sec": "B-15",
@@ -309,7 +575,7 @@
    "slo": "P-11-B-15"
   },
   {
-   "id": "F11P-M017",
+   "id": "F11P-M031",
    "kind": "obj",
    "ch": 4,
    "sec": "B-20",
@@ -328,7 +594,102 @@
    "slo": "P-11-B-20"
   },
   {
-   "id": "F11P-M018",
+   "id": "F11P-M032",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "B-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A Ferris wheel of radius 10 m makes one turn every 40 s. Its angular speed is about:",
+   "o": [
+    "0.25 rad/s",
+    "6.28 rad/s",
+    "40 rad/s",
+    "0.157 rad/s"
+   ],
+   "a": 3,
+   "why": "2π/40.",
+   "slo": "P-11-B-08"
+  },
+  {
+   "id": "F11P-M033",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "B-15",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A rider on the Ferris wheel (r = 10 m, one turn in 40 s) moves with a linear speed of about:",
+   "o": [
+    "0.157 m/s",
+    "1.57 m/s",
+    "4 m/s",
+    "15.7 m/s"
+   ],
+   "a": 1,
+   "why": "rω.",
+   "slo": "P-11-B-15"
+  },
+  {
+   "id": "F11P-M034",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "B-15",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The rider's centripetal acceleration on this Ferris wheel (v ≈ 1.57 m/s, r = 10 m) is about:",
+   "o": [
+    "9.8 m/s²",
+    "0.25 m/s²",
+    "2.5 m/s²",
+    "0.025 m/s²"
+   ],
+   "a": 1,
+   "why": "v²/r.",
+   "slo": "P-11-B-15"
+  },
+  {
+   "id": "F11P-M035",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "B-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In 10 s, the Ferris wheel (one turn in 40 s) turns through an angle of:",
+   "o": [
+    "π/4 rad",
+    "2π rad",
+    "π/2 rad",
+    "π rad"
+   ],
+   "a": 2,
+   "why": "Quarter turn.",
+   "slo": "P-11-B-08"
+  },
+  {
+   "id": "F11P-M036",
+   "kind": "obj_s",
+   "ch": 4,
+   "sec": "B-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The centripetal force on the Ferris wheel rider is directed:",
+   "o": [
+    "Towards the centre of the wheel",
+    "Away from the centre",
+    "Vertically upward always",
+    "Along the tangent"
+   ],
+   "a": 0,
+   "why": "Centre-seeking.",
+   "slo": "P-11-B-14"
+  },
+  {
+   "id": "F11P-M037",
    "kind": "obj",
    "ch": 5,
    "sec": "B-24",
@@ -347,7 +708,7 @@
    "slo": "P-11-B-24"
   },
   {
-   "id": "F11P-M019",
+   "id": "F11P-M038",
    "kind": "obj",
    "ch": 5,
    "sec": "B-22",
@@ -366,7 +727,7 @@
    "slo": "P-11-B-22"
   },
   {
-   "id": "F11P-M020",
+   "id": "F11P-M039",
    "kind": "obj",
    "ch": 5,
    "sec": "B-26",
@@ -385,7 +746,45 @@
    "slo": "P-11-B-26"
   },
   {
-   "id": "F11P-M021",
+   "id": "F11P-M040",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "B-24",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The SI unit of Young's modulus is:",
+   "o": [
+    "N m",
+    "N",
+    "N m⁻² (Pa)",
+    "No unit"
+   ],
+   "a": 2,
+   "why": "Stress/strain.",
+   "slo": "P-11-B-24"
+  },
+  {
+   "id": "F11P-M041",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "B-26",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Hooke's law states that within the proportional limit:",
+   "o": [
+    "Stress is proportional to strain",
+    "Stress is zero",
+    "Stress is inversely proportional to strain",
+    "Strain is constant"
+   ],
+   "a": 0,
+   "why": "Linear region.",
+   "slo": "P-11-B-26"
+  },
+  {
+   "id": "F11P-M042",
    "kind": "obj",
    "ch": 6,
    "sec": "B-30",
@@ -404,7 +803,7 @@
    "slo": "P-11-B-30"
   },
   {
-   "id": "F11P-M022",
+   "id": "F11P-M043",
    "kind": "obj",
    "ch": 6,
    "sec": "B-31",
@@ -423,7 +822,7 @@
    "slo": "P-11-B-31"
   },
   {
-   "id": "F11P-M023",
+   "id": "F11P-M044",
    "kind": "obj",
    "ch": 6,
    "sec": "B-32",
@@ -442,7 +841,64 @@
    "slo": "P-11-B-32"
   },
   {
-   "id": "F11P-M024",
+   "id": "F11P-M045",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-29",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "If the speed of a body is doubled, its kinetic energy becomes:",
+   "o": [
+    "Unchanged",
+    "Two times",
+    "Four times",
+    "Half"
+   ],
+   "a": 2,
+   "why": "KE ∝ v².",
+   "slo": "P-11-B-29"
+  },
+  {
+   "id": "F11P-M046",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-30",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Work done by a force is zero when the angle between force and displacement is:",
+   "o": [
+    "180°",
+    "90°",
+    "45°",
+    "0°"
+   ],
+   "a": 1,
+   "why": "cos 90° = 0.",
+   "slo": "P-11-B-30"
+  },
+  {
+   "id": "F11P-M047",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-32",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "One kilowatt-hour equals:",
+   "o": [
+    "1000 J",
+    "3.6 × 10³ J",
+    "3.6 × 10⁶ J",
+    "3600 J"
+   ],
+   "a": 2,
+   "why": "1000 W × 3600 s.",
+   "slo": "P-11-B-32"
+  },
+  {
+   "id": "F11P-M048",
    "kind": "obj",
    "ch": 7,
    "sec": "B-38",
@@ -461,7 +917,7 @@
    "slo": "P-11-B-38"
   },
   {
-   "id": "F11P-M025",
+   "id": "F11P-M049",
    "kind": "obj",
    "ch": 7,
    "sec": "B-40",
@@ -480,7 +936,7 @@
    "slo": "P-11-B-40"
   },
   {
-   "id": "F11P-M026",
+   "id": "F11P-M050",
    "kind": "obj",
    "ch": 7,
    "sec": "B-35",
@@ -499,7 +955,7 @@
    "slo": "P-11-B-35"
   },
   {
-   "id": "F11P-M027",
+   "id": "F11P-M051",
    "kind": "obj",
    "ch": 7,
    "sec": "B-42",
@@ -518,7 +974,102 @@
    "slo": "P-11-B-42"
   },
   {
-   "id": "F11P-M028",
+   "id": "F11P-M052",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "B-38",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Water flows at 2 m/s in a pipe of cross-section 4 cm², which narrows to 1 cm². The speed in the narrow part is:",
+   "o": [
+    "2 m/s",
+    "0.5 m/s",
+    "8 m/s",
+    "4 m/s"
+   ],
+   "a": 2,
+   "why": "A₁v₁ = A₂v₂.",
+   "slo": "P-11-B-38"
+  },
+  {
+   "id": "F11P-M053",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "B-40",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In the narrow part of this pipe, the water pressure compared with the wide part is:",
+   "o": [
+    "Higher",
+    "The same",
+    "Lower",
+    "Zero"
+   ],
+   "a": 2,
+   "why": "Bernoulli.",
+   "slo": "P-11-B-40"
+  },
+  {
+   "id": "F11P-M054",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "B-38",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The volume flow rate in the pipe (4 cm² at 2 m/s) is:",
+   "o": [
+    "8 × 10⁻⁴ m³/s",
+    "8 m³/s",
+    "8 × 10⁻² m³/s",
+    "2 × 10⁻⁴ m³/s"
+   ],
+   "a": 0,
+   "why": "Av.",
+   "slo": "P-11-B-38"
+  },
+  {
+   "id": "F11P-M055",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "B-40",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Air flows faster over the curved top of an aeroplane wing than below it. This produces:",
+   "o": [
+    "Drag only",
+    "Lift, because pressure above is higher",
+    "No force",
+    "Lift, because pressure above is lower"
+   ],
+   "a": 3,
+   "why": "Bernoulli.",
+   "slo": "P-11-B-40"
+  },
+  {
+   "id": "F11P-M056",
+   "kind": "obj_s",
+   "ch": 7,
+   "sec": "B-40",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A spray gun sucks paint up a tube when air is blown fast across its top. This works because:",
+   "o": [
+    "Paint is lighter than air",
+    "Fast-moving air has low pressure",
+    "Fast-moving air has high pressure",
+    "Gravity pulls the paint up"
+   ],
+   "a": 1,
+   "why": "Bernoulli.",
+   "slo": "P-11-B-40"
+  },
+  {
+   "id": "F11P-M057",
    "kind": "obj",
    "ch": 8,
    "sec": "C-08",
@@ -537,7 +1088,7 @@
    "slo": "P-11-C-08"
   },
   {
-   "id": "F11P-M029",
+   "id": "F11P-M058",
    "kind": "obj",
    "ch": 8,
    "sec": "C-10",
@@ -556,7 +1107,7 @@
    "slo": "P-11-C-10"
   },
   {
-   "id": "F11P-M030",
+   "id": "F11P-M059",
    "kind": "obj",
    "ch": 8,
    "sec": "C-16",
@@ -575,7 +1126,7 @@
    "slo": "P-11-C-16"
   },
   {
-   "id": "F11P-M031",
+   "id": "F11P-M060",
    "kind": "obj",
    "ch": 8,
    "sec": "C-20",
@@ -594,7 +1145,102 @@
    "slo": "P-11-C-20"
   },
   {
-   "id": "F11P-M032",
+   "id": "F11P-M061",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Boyle's law holds when the gas's:",
+   "o": [
+    "Volume is constant",
+    "Mass changes",
+    "Pressure is constant",
+    "Temperature is constant"
+   ],
+   "a": 3,
+   "why": "PV = constant.",
+   "slo": "P-11-C-02"
+  },
+  {
+   "id": "F11P-M062",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "C-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Absolute zero on the Celsius scale is about:",
+   "o": [
+    "273 °C",
+    "−100 °C",
+    "0 °C",
+    "−273 °C"
+   ],
+   "a": 3,
+   "why": "0 K.",
+   "slo": "P-11-C-01"
+  },
+  {
+   "id": "F11P-M063",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "C-10",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "In an adiabatic process:",
+   "o": [
+    "Temperature is constant",
+    "Volume is constant",
+    "No heat enters or leaves the system",
+    "Pressure is constant"
+   ],
+   "a": 2,
+   "why": "Q = 0.",
+   "slo": "P-11-C-10"
+  },
+  {
+   "id": "F11P-M064",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "C-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In an isochoric process, the work done by the gas is:",
+   "o": [
+    "Equal to heat absorbed",
+    "Negative always",
+    "Maximum",
+    "Zero"
+   ],
+   "a": 3,
+   "why": "No volume change.",
+   "slo": "P-11-C-08"
+  },
+  {
+   "id": "F11P-M065",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "C-12",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "No heat engine can be 100% efficient. This is a statement of the:",
+   "o": [
+    "Boyle's law",
+    "Second law of thermodynamics",
+    "Zeroth law",
+    "First law of thermodynamics"
+   ],
+   "a": 1,
+   "why": "Kelvin statement.",
+   "slo": "P-11-C-12"
+  },
+  {
+   "id": "F11P-M066",
    "kind": "obj",
    "ch": 9,
    "sec": "D-11",
@@ -613,7 +1259,7 @@
    "slo": "P-11-D-11"
   },
   {
-   "id": "F11P-M033",
+   "id": "F11P-M067",
    "kind": "obj",
    "ch": 9,
    "sec": "D-14",
@@ -632,7 +1278,7 @@
    "slo": "P-11-D-14"
   },
   {
-   "id": "F11P-M034",
+   "id": "F11P-M068",
    "kind": "obj",
    "ch": 9,
    "sec": "D-08",
@@ -651,7 +1297,7 @@
    "slo": "P-11-D-08"
   },
   {
-   "id": "F11P-M035",
+   "id": "F11P-M069",
    "kind": "obj",
    "ch": 9,
    "sec": "D-06",
@@ -670,7 +1316,102 @@
    "slo": "P-11-D-06"
   },
   {
-   "id": "F11P-M036",
+   "id": "F11P-M070",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "D-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An ambulance siren of 700 Hz approaches a pedestrian at 30 m/s (sound speed 340 m/s). The pitch he hears is about:",
+   "o": [
+    "730 Hz",
+    "700 Hz",
+    "643 Hz",
+    "768 Hz"
+   ],
+   "a": 3,
+   "why": "f v/(v − vs).",
+   "slo": "P-11-D-14"
+  },
+  {
+   "id": "F11P-M071",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "D-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "After the ambulance passes and moves away at 30 m/s, the pedestrian hears about:",
+   "o": [
+    "670 Hz",
+    "768 Hz",
+    "643 Hz",
+    "700 Hz"
+   ],
+   "a": 2,
+   "why": "f v/(v + vs).",
+   "slo": "P-11-D-14"
+  },
+  {
+   "id": "F11P-M072",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "D-14",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "As the ambulance passes the pedestrian, the pitch he hears:",
+   "o": [
+    "Stays the same",
+    "Becomes zero",
+    "Drops suddenly",
+    "Rises suddenly"
+   ],
+   "a": 2,
+   "why": "Approach then recede.",
+   "slo": "P-11-D-14"
+  },
+  {
+   "id": "F11P-M073",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "D-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Traffic police measure car speeds with a radar gun. This uses the:",
+   "o": [
+    "Polarisation",
+    "Photoelectric effect",
+    "Beats only",
+    "Doppler effect"
+   ],
+   "a": 3,
+   "why": "Frequency shift.",
+   "slo": "P-11-D-14"
+  },
+  {
+   "id": "F11P-M074",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "D-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "If the ambulance were at rest and the pedestrian ran towards it, the pitch he hears would be:",
+   "o": [
+    "Exactly 700 Hz",
+    "Higher than 700 Hz",
+    "Lower than 700 Hz",
+    "Zero"
+   ],
+   "a": 1,
+   "why": "Observer approaching.",
+   "slo": "P-11-D-14"
+  },
+  {
+   "id": "F11P-M075",
    "kind": "obj",
    "ch": 10,
    "sec": "E-02",
@@ -689,7 +1430,7 @@
    "slo": "P-11-E-02"
   },
   {
-   "id": "F11P-M037",
+   "id": "F11P-M076",
    "kind": "obj",
    "ch": 10,
    "sec": "E-01",
@@ -708,7 +1449,7 @@
    "slo": "P-11-E-01"
   },
   {
-   "id": "F11P-M038",
+   "id": "F11P-M077",
    "kind": "obj",
    "ch": 10,
    "sec": "E-05",
@@ -727,7 +1468,45 @@
    "slo": "P-11-E-05"
   },
   {
-   "id": "F11P-M039",
+   "id": "F11P-M078",
+   "kind": "obj",
+   "ch": 10,
+   "sec": "E-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Electric potential is a:",
+   "o": [
+    "Unit of charge",
+    "Vector quantity",
+    "Scalar quantity",
+    "Type of field line"
+   ],
+   "a": 2,
+   "why": "Energy per charge.",
+   "slo": "P-11-E-02"
+  },
+  {
+   "id": "F11P-M079",
+   "kind": "obj",
+   "ch": 10,
+   "sec": "E-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The electric field inside a hollow charged conductor (a Faraday cage) is:",
+   "o": [
+    "Maximum",
+    "Equal to outside",
+    "Zero",
+    "Infinite"
+   ],
+   "a": 2,
+   "why": "Charges reside on surface.",
+   "slo": "P-11-E-07"
+  },
+  {
+   "id": "F11P-M080",
    "kind": "obj",
    "ch": 11,
    "sec": "E-23",
@@ -746,7 +1525,7 @@
    "slo": "P-11-E-23"
   },
   {
-   "id": "F11P-M040",
+   "id": "F11P-M081",
    "kind": "obj",
    "ch": 11,
    "sec": "E-13",
@@ -765,7 +1544,7 @@
    "slo": "P-11-E-13"
   },
   {
-   "id": "F11P-M041",
+   "id": "F11P-M082",
    "kind": "obj",
    "ch": 11,
    "sec": "E-20",
@@ -784,7 +1563,7 @@
    "slo": "P-11-E-20"
   },
   {
-   "id": "F11P-M042",
+   "id": "F11P-M083",
    "kind": "obj",
    "ch": 11,
    "sec": "E-18",
@@ -803,7 +1582,121 @@
    "slo": "P-11-E-18"
   },
   {
-   "id": "F11P-M043",
+   "id": "F11P-M084",
+   "kind": "obj",
+   "ch": 11,
+   "sec": "E-12",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The SI unit of resistivity is:",
+   "o": [
+    "Ω/m",
+    "S",
+    "Ω m",
+    "Ω"
+   ],
+   "a": 2,
+   "why": "ρ = RA/L.",
+   "slo": "P-11-E-12"
+  },
+  {
+   "id": "F11P-M085",
+   "kind": "obj_s",
+   "ch": 11,
+   "sec": "E-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Resistors of 2 Ω, 3 Ω and 6 Ω are connected in series. The total resistance is:",
+   "o": [
+    "1 Ω",
+    "36 Ω",
+    "6 Ω",
+    "11 Ω"
+   ],
+   "a": 3,
+   "why": "Sum.",
+   "slo": "P-11-E-17"
+  },
+  {
+   "id": "F11P-M086",
+   "kind": "obj_s",
+   "ch": 11,
+   "sec": "E-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The same three resistors (2 Ω, 3 Ω, 6 Ω) in parallel have an equivalent resistance of:",
+   "o": [
+    "2 Ω",
+    "0.5 Ω",
+    "1 Ω",
+    "11 Ω"
+   ],
+   "a": 2,
+   "why": "1/2 + 1/3 + 1/6 = 1.",
+   "slo": "P-11-E-17"
+  },
+  {
+   "id": "F11P-M087",
+   "kind": "obj_s",
+   "ch": 11,
+   "sec": "E-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The 3 Ω and 6 Ω resistors are in parallel, and this pair is in series with the 2 Ω resistor across a 12 V battery. The current from the battery is:",
+   "o": [
+    "1.09 A",
+    "3 A",
+    "6 A",
+    "12 A"
+   ],
+   "a": 1,
+   "why": "2 + 2 = 4 Ω.",
+   "slo": "P-11-E-17"
+  },
+  {
+   "id": "F11P-M088",
+   "kind": "obj_s",
+   "ch": 11,
+   "sec": "E-17",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "In a parallel combination, each resistor has the same:",
+   "o": [
+    "Power",
+    "Current",
+    "Potential difference",
+    "Resistance"
+   ],
+   "a": 2,
+   "why": "Same terminals.",
+   "slo": "P-11-E-17"
+  },
+  {
+   "id": "F11P-M089",
+   "kind": "obj_s",
+   "ch": 11,
+   "sec": "E-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "When the three resistors are in series across 12 V, the current is about:",
+   "o": [
+    "1.09 A",
+    "12 A",
+    "0.5 A",
+    "3 A"
+   ],
+   "a": 0,
+   "why": "12/11.",
+   "slo": "P-11-E-17"
+  },
+  {
+   "id": "F11P-M090",
    "kind": "obj",
    "ch": 12,
    "sec": "E-33",
@@ -822,7 +1715,7 @@
    "slo": "P-11-E-33"
   },
   {
-   "id": "F11P-M044",
+   "id": "F11P-M091",
    "kind": "obj",
    "ch": 12,
    "sec": "E-33",
@@ -841,7 +1734,7 @@
    "slo": "P-11-E-33"
   },
   {
-   "id": "F11P-M045",
+   "id": "F11P-M092",
    "kind": "obj",
    "ch": 12,
    "sec": "E-30",
@@ -860,7 +1753,7 @@
    "slo": "P-11-E-30"
   },
   {
-   "id": "F11P-M046",
+   "id": "F11P-M093",
    "kind": "obj",
    "ch": 12,
    "sec": "E-41",
@@ -879,7 +1772,26 @@
    "slo": "P-11-E-41"
   },
   {
-   "id": "F11P-M047",
+   "id": "F11P-M094",
+   "kind": "obj",
+   "ch": 12,
+   "sec": "E-30",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The SI unit of magnetic flux density is the:",
+   "o": [
+    "Henry",
+    "Weber",
+    "Gauss only",
+    "Tesla"
+   ],
+   "a": 3,
+   "why": "N A⁻¹ m⁻¹.",
+   "slo": "P-11-E-30"
+  },
+  {
+   "id": "F11P-M095",
    "kind": "obj",
    "ch": 13,
    "sec": "F-04",
@@ -898,7 +1810,7 @@
    "slo": "P-11-F-04"
   },
   {
-   "id": "F11P-M048",
+   "id": "F11P-M096",
    "kind": "obj",
    "ch": 13,
    "sec": "F-05",
@@ -917,7 +1829,7 @@
    "slo": "P-11-F-05"
   },
   {
-   "id": "F11P-M049",
+   "id": "F11P-M097",
    "kind": "obj",
    "ch": 13,
    "sec": "F-02",
@@ -936,7 +1848,64 @@
    "slo": "P-11-F-02"
   },
   {
-   "id": "F11P-M050",
+   "id": "F11P-M098",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "F-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "According to special relativity, the speed of light in vacuum is:",
+   "o": [
+    "The same for all inertial observers",
+    "Infinite",
+    "Zero for a moving source",
+    "Different for moving observers"
+   ],
+   "a": 0,
+   "why": "Second postulate.",
+   "slo": "P-11-F-03"
+  },
+  {
+   "id": "F11P-M099",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "F-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The relation E = mc² shows that:",
+   "o": [
+    "Mass is always conserved separately",
+    "Mass and energy are equivalent",
+    "Energy has no mass",
+    "Light has rest mass"
+   ],
+   "a": 1,
+   "why": "Equivalence.",
+   "slo": "P-11-F-08"
+  },
+  {
+   "id": "F11P-M100",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "F-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "GPS satellites need relativistic corrections because:",
+   "o": [
+    "Their clocks run at a slightly different rate from clocks on Earth",
+    "They have no mass",
+    "They move faster than light",
+    "They use sound waves"
+   ],
+   "a": 0,
+   "why": "Time dilation.",
+   "slo": "P-11-F-08"
+  },
+  {
+   "id": "F11P-M101",
    "kind": "obj",
    "ch": 14,
    "sec": "F-16",
@@ -955,7 +1924,7 @@
    "slo": "P-11-F-16"
   },
   {
-   "id": "F11P-M051",
+   "id": "F11P-M102",
    "kind": "obj",
    "ch": 14,
    "sec": "F-12",
@@ -974,7 +1943,7 @@
    "slo": "P-11-F-12"
   },
   {
-   "id": "F11P-M052",
+   "id": "F11P-M103",
    "kind": "obj",
    "ch": 14,
    "sec": "F-17",
@@ -990,6 +1959,196 @@
    ],
    "a": 2,
    "why": "Strong force.",
+   "slo": "P-11-F-17"
+  },
+  {
+   "id": "F11P-M104",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "F-12",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A neutron is made of:",
+   "o": [
+    "Three down quarks",
+    "One up and two down quarks",
+    "An electron and a proton only",
+    "Two up and one down quark"
+   ],
+   "a": 1,
+   "why": "udd.",
+   "slo": "P-11-F-12"
+  },
+  {
+   "id": "F11P-M105",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "F-11",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The electron belongs to the family of:",
+   "o": [
+    "Leptons",
+    "Baryons",
+    "Mesons",
+    "Quarks"
+   ],
+   "a": 0,
+   "why": "Fundamental lepton.",
+   "slo": "P-11-F-11"
+  },
+  {
+   "id": "F11P-M106",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "F-15",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The antiparticle of the electron is the:",
+   "o": [
+    "Neutrino",
+    "Neutron",
+    "Proton",
+    "Positron"
+   ],
+   "a": 3,
+   "why": "Same mass, opposite charge.",
+   "slo": "P-11-F-15"
+  },
+  {
+   "id": "F11P-M107",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "F-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A meson consists of:",
+   "o": [
+    "Three quarks",
+    "A proton and a neutron",
+    "Two leptons",
+    "A quark and an antiquark"
+   ],
+   "a": 3,
+   "why": "Quark-antiquark pair.",
+   "slo": "P-11-F-11"
+  },
+  {
+   "id": "F11P-M108",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "F-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The baryon number of a proton is:",
+   "o": [
+    "−1",
+    "+1",
+    "+⅓",
+    "0"
+   ],
+   "a": 1,
+   "why": "Three quarks × ⅓.",
+   "slo": "P-11-F-14"
+  },
+  {
+   "id": "F11P-M109",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "F-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In particle physics, forces act through exchange particles. The electromagnetic force is carried by:",
+   "o": [
+    "W and Z bosons",
+    "Neutrinos",
+    "Photons",
+    "Gluons"
+   ],
+   "a": 2,
+   "why": "EM boson.",
+   "slo": "P-11-F-17"
+  },
+  {
+   "id": "F11P-M110",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "F-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The force that holds quarks together inside protons is carried by:",
+   "o": [
+    "Electrons",
+    "W bosons",
+    "Photons",
+    "Gluons"
+   ],
+   "a": 3,
+   "why": "Strong force.",
+   "slo": "P-11-F-17"
+  },
+  {
+   "id": "F11P-M111",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "F-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Beta decay of a neutron into a proton is caused by the:",
+   "o": [
+    "Electromagnetic force",
+    "Gravitational force",
+    "Strong nuclear force",
+    "Weak nuclear force"
+   ],
+   "a": 3,
+   "why": "Weak interaction.",
+   "slo": "P-11-F-17"
+  },
+  {
+   "id": "F11P-M112",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "F-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Of the four fundamental forces, the weakest is:",
+   "o": [
+    "Strong force",
+    "Gravity",
+    "Electromagnetic force",
+    "Weak nuclear force"
+   ],
+   "a": 1,
+   "why": "Very weak.",
+   "slo": "P-11-F-17"
+  },
+  {
+   "id": "F11P-M113",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "F-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The weak nuclear force is carried by:",
+   "o": [
+    "Photons",
+    "Gravitons only",
+    "Gluons",
+    "W and Z bosons"
+   ],
+   "a": 3,
+   "why": "Massive bosons.",
    "slo": "P-11-F-17"
   }
  ],
@@ -1487,7 +2646,19 @@
    "slo": "P-11-D-14"
   },
   {
-   "id": "F11P-S042",
+   "id": "F11P-E042",
+   "kind": "erq",
+   "ch": 9,
+   "sec": "D-12",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Show that the frequencies of stationary waves on a stretched string fixed at both ends are quantized, fₙ = nv/2L. A 1 m string has wave speed 200 m/s; find its first three harmonics.",
+   "ans": "Nodes at both ends, so the length holds whole loops: L = nλₙ/2 ⇒ λₙ = 2L/n and fₙ = v/λₙ = nv/2L (n = 1, 2, 3, ...), only these frequencies are allowed. f₁ = 200/2 = 100 Hz, f₂ = 200 Hz, f₃ = 300 Hz.",
+   "slo": "P-11-D-12"
+  },
+  {
+   "id": "F11P-S043",
    "kind": "srq",
    "ch": 10,
    "sec": "E-11",
@@ -1499,7 +2670,7 @@
    "slo": "P-11-E-11"
   },
   {
-   "id": "F11P-S043",
+   "id": "F11P-S044",
    "kind": "srq",
    "ch": 10,
    "sec": "E-02",
@@ -1511,7 +2682,7 @@
    "slo": "P-11-E-02"
   },
   {
-   "id": "F11P-S044",
+   "id": "F11P-S045",
    "kind": "srq",
    "ch": 10,
    "sec": "E-04",
@@ -1523,7 +2694,7 @@
    "slo": "P-11-E-04"
   },
   {
-   "id": "F11P-E045",
+   "id": "F11P-E046",
    "kind": "erq",
    "ch": 10,
    "sec": "E-02",
@@ -1535,7 +2706,7 @@
    "slo": "P-11-E-02"
   },
   {
-   "id": "F11P-S046",
+   "id": "F11P-S047",
    "kind": "srq",
    "ch": 11,
    "sec": "E-13",
@@ -1547,7 +2718,7 @@
    "slo": "P-11-E-13"
   },
   {
-   "id": "F11P-S047",
+   "id": "F11P-S048",
    "kind": "srq",
    "ch": 11,
    "sec": "E-14",
@@ -1559,7 +2730,7 @@
    "slo": "P-11-E-14"
   },
   {
-   "id": "F11P-S048",
+   "id": "F11P-S049",
    "kind": "srq",
    "ch": 11,
    "sec": "E-23",
@@ -1571,7 +2742,7 @@
    "slo": "P-11-E-23"
   },
   {
-   "id": "F11P-E049",
+   "id": "F11P-E050",
    "kind": "erq",
    "ch": 11,
    "sec": "E-20",
@@ -1583,7 +2754,7 @@
    "slo": "P-11-E-20"
   },
   {
-   "id": "F11P-E050",
+   "id": "F11P-E051",
    "kind": "erq",
    "ch": 11,
    "sec": "E-23",
@@ -1595,7 +2766,7 @@
    "slo": "P-11-E-23"
   },
   {
-   "id": "F11P-S051",
+   "id": "F11P-S052",
    "kind": "srq",
    "ch": 12,
    "sec": "E-38",
@@ -1607,7 +2778,7 @@
    "slo": "P-11-E-38"
   },
   {
-   "id": "F11P-S052",
+   "id": "F11P-S053",
    "kind": "srq",
    "ch": 12,
    "sec": "E-43",
@@ -1619,7 +2790,7 @@
    "slo": "P-11-E-43"
   },
   {
-   "id": "F11P-S053",
+   "id": "F11P-S054",
    "kind": "srq",
    "ch": 12,
    "sec": "E-32",
@@ -1631,7 +2802,7 @@
    "slo": "P-11-E-32"
   },
   {
-   "id": "F11P-S054",
+   "id": "F11P-S055",
    "kind": "srq",
    "ch": 12,
    "sec": "E-41",
@@ -1643,7 +2814,19 @@
    "slo": "P-11-E-41"
   },
   {
-   "id": "F11P-S055",
+   "id": "F11P-E056",
+   "kind": "erq",
+   "ch": 12,
+   "sec": "E-35",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Use Ampere's law to derive B = μ₀nI for a long solenoid. How does an iron core change the field? Find B for 1000 turns per metre carrying 2 A, with and without an iron core of relative permeability 1000.",
+   "ans": "Rectangular Amperian loop with one side inside: B·L = μ₀(nL)I ⇒ B = μ₀nI (field outside ≈ 0). Iron core: B = μᵣμ₀nI, much stronger because domains align. B = 4π × 10⁻⁷ × 1000 × 2 ≈ 2.51 × 10⁻³ T; with core ≈ 2.51 T.",
+   "slo": "P-11-E-35"
+  },
+  {
+   "id": "F11P-S057",
    "kind": "srq",
    "ch": 13,
    "sec": "F-05",
@@ -1655,7 +2838,7 @@
    "slo": "P-11-F-05"
   },
   {
-   "id": "F11P-S056",
+   "id": "F11P-S058",
    "kind": "srq",
    "ch": 13,
    "sec": "F-03",
@@ -1667,7 +2850,7 @@
    "slo": "P-11-F-03"
   },
   {
-   "id": "F11P-S057",
+   "id": "F11P-S059",
    "kind": "srq",
    "ch": 13,
    "sec": "F-05",
@@ -1679,7 +2862,7 @@
    "slo": "P-11-F-05"
   },
   {
-   "id": "F11P-E058",
+   "id": "F11P-E060",
    "kind": "erq",
    "ch": 13,
    "sec": "F-05",
@@ -1691,7 +2874,7 @@
    "slo": "P-11-F-05"
   },
   {
-   "id": "F11P-S059",
+   "id": "F11P-S061",
    "kind": "srq",
    "ch": 14,
    "sec": "F-17",
@@ -1703,7 +2886,7 @@
    "slo": "P-11-F-17"
   },
   {
-   "id": "F11P-S060",
+   "id": "F11P-S062",
    "kind": "srq",
    "ch": 14,
    "sec": "F-12",
@@ -1715,7 +2898,7 @@
    "slo": "P-11-F-12"
   },
   {
-   "id": "F11P-S061",
+   "id": "F11P-S063",
    "kind": "srq",
    "ch": 14,
    "sec": "F-11",
@@ -1727,7 +2910,7 @@
    "slo": "P-11-F-11"
   },
   {
-   "id": "F11P-E062",
+   "id": "F11P-E064",
    "kind": "erq",
    "ch": 14,
    "sec": "F-13",

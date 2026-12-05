@@ -183,3 +183,10 @@ U[14] = dict(MCQ=[
 ], ERQ=[
 ("F-13", "medium", "Define a quark and explain the quark family (six flavours, charges, and how quarks combine into baryons and mesons).", "Quarks are fundamental particles with fractional charge that make up hadrons. Six flavours: up, charm, top (+⅔e) and down, strange, bottom (−⅓e), each with an antiquark. Baryons are three quarks (proton uud, neutron udd); mesons are a quark-antiquark pair (pion). Quarks are held by gluons and are never found alone."),
 ])
+
+# 50% MCQ pattern (2026): extra straight and situation-based MCQs, extra ERQs
+from fb_ph11_more import MORE, SCEN, ERQX
+for _u in U:
+    U[_u]["MCQ"] = U[_u]["MCQ"] + MORE.get(_u, [])
+    U[_u]["MCQS"] = SCEN.get(_u, [])
+    U[_u]["ERQ"] = U[_u]["ERQ"] + ERQX.get(_u, [])

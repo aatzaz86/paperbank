@@ -20,6 +20,11 @@ c = {
     "bulb": near(220 ** 2 / 100, 484), "BIL": near(0.5 * 2 * 0.4, 0.4), "faraday": near(100 * 0.02 / 0.1, 20),
     "length": near(10 * sqrt(1 - 0.36), 8), "mass": near(1 / sqrt(1 - 0.36), 1.25), "dilation": near(6 / sqrt(1 - 0.64), 10),
 }
+c.update({"doppler in": near(700 * 340 / 310, 768), "doppler out": near(700 * 340 / 370, 643),
+          "plane t": near(sqrt(2 * 490 / g), 10), "ferris w": near(2 * pi / 40, 0.157), "ferris a": near(1.57 ** 2 / 10, 0.25, 0.03),
+          "pipe": near(2 * 4 / 1, 8), "flow": near(4e-4 * 2, 8e-4), "series": 2 + 3 + 6 == 11, "parallel": near(1 / (1/2 + 1/3 + 1/6), 1),
+          "mixed": near(12 / (2 + 1 / (1/3 + 1/6)), 3), "string": [n * 200 / 2 for n in (1, 2, 3)] == [100, 200, 300],
+          "solenoid": near(4 * pi * 1e-7 * 1000 * 2, 2.51e-3), "proj vx": near(20 * 0.866, 17.3), "proj t": near(10 / g, 1.02)})
 v = sqrt(2 * 2352 / 3); v25 = v - g * 2.5; ke = 0.5 * 3 * v25 ** 2
 c["rocket KE"] = near(ke, 342, 0.03) and near(2352 - ke, 2010, 0.01)
 I1, I2 = np.linalg.solve([[8, 6], [6, 10]], [12, 6])

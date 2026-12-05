@@ -428,35 +428,37 @@ def ps12():
 
 
 CS11_UNITS = CS12_UNITS
-# Computer Science HSSC-I model paper: 17 MCQs x 1, 13 SRQs x 3 (each with an OR), 4 ERQs x 6 (each with an OR); units = AF domains A-H.
-CS11_MCQ = {1: (3, 0), 2: (2, 0), 3: (2, 0), 4: (3, 0), 5: (1, 0), 6: (2, 0), 7: (2, 0), 8: (2, 0)}
-CS11_SRQ = [(3, 2), (4, 5), (1, 4), (8, 1), (3, 1), (6, 5), (2, 3), (3, 1), (7, 8), (1, 3), (7, 6), (1, 4), (3, 3)]
-CS11_ERQ = [(1, 3), (4, 1), (2, 3), (5, 6)]
+# Computer Science HSSC-I, 50% MCQ pattern (FBISE notification 2026): 80 MCQs x 0.5 (56 straight, 24 situation-based),
+# 7 SRQs x 4 and 2 ERQs x 6, each with an OR; MCQ counts per AF domain follow the model paper's alignment table.
+CS11_MCQ = {1: (12, 2), 2: (7, 4), 3: (16, 4), 4: (6, 2), 5: (7, 2), 6: (2, 4), 7: (4, 4), 8: (2, 2)}
+CS11_SRQ = [(1, 3), (1, 2), (2, 5), (4, 6), (1, 8), (3, 7), (3, 4)]
+CS11_ERQ = [(5, 2), (1, 3)]
 
 
 def cs11():
     return federal("computer", "Computer Science", 11, CS11_UNITS, CS11_MCQ, CS11_SRQ, CS11_ERQ,
-                   "FBISE Assessment Framework and Model Question Paper, Computer Science HSSC-I, NCP 2022-23",
-                   "Theory 80 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 13 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 6 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the Assessment Framework domains A-H.",
-                   ", 6 marks each", mcq_mark=1, n_mcq=17, n_straight=17, total=80, erq_mark=6, time=(25, 155))
+                   "FBISE Assessment Framework and Model Question Paper, Computer Science HSSC-I, 50% MCQs & 50% Descriptive (2026)",
+                   "Total 80 marks. Section A: 80 MCQs of 0.5 mark (56 straight, 24 situation-based), 1 hour 40 minutes. Section B: 7 short response questions of 4 marks, Section C: 2 extended response questions of 6 marks, each with an internal choice (OR), 1 hour 20 minutes. Units are the Assessment Framework domains A-H.",
+                   ", 6 marks each", mcq_mark=0.5, n_mcq=80, n_straight=56, total=80, erq_mark=6, time=(100, 80), srq_mark=4)
 
 
 PH11_UNITS = [(1, "Measurements"), (2, "Vectors and Equilibrium"), (3, "Translatory Motion and Momentum"), (4, "Rotational and Circular Motion"),
               (5, "Deformation of Solids"), (6, "Work, Energy and Power"), (7, "Fluid Dynamics"), (8, "Heat and Thermodynamics"), (9, "Waves"),
               (10, "Electrostatics"), (11, "Current Electricity"), (12, "Magnetism and Electromagnetic Induction"), (13, "Special Relativity"),
               (14, "Particle Physics")]
-# Physics HSSC-I model paper alignment: MCQs A2 B7 C1 D1 E4 F2; SRQ and ERQ OR-pairs follow the model paper.
-PH11_MCQ = {1: (2, 0), 2: (1, 0), 3: (2, 0), 4: (2, 0), 5: (1, 0), 7: (1, 0), 8: (1, 0), 9: (1, 0), 10: (1, 0), 11: (1, 0),
-            12: (2, 0), 13: (1, 0), 14: (1, 0)}
-PH11_SRQ = [(1, 2), (5, 14), (2, 12), (6, 7), (11, 1), (5, 8), (3, 7), (12, 9), (9, 5), (11, 4), (10, 7), (4, 12), (9, 8)]
-PH11_ERQ = [(3, 8), (4, 10), (14, 13), (11, 6)]
+# Physics HSSC-I, 50% MCQ pattern (FBISE 2026): 80 MCQs x 0.5 (56 straight, 24 in six situation sets: projectile, Ferris wheel,
+# fluids, Doppler, resistors, fundamental forces), 7 SRQs x 4 and 2 ERQs x 6 with OR; counts follow the model paper.
+PH11_MCQ = {1: (8, 0), 2: (2, 0), 3: (2, 4), 4: (3, 4), 5: (4, 0), 6: (4, 0), 7: (0, 4), 8: (6, 0), 9: (3, 4), 10: (4, 0),
+            11: (4, 4), 12: (4, 0), 13: (5, 0), 14: (7, 4)}
+PH11_SRQ = [(2, 13), (3, 5), (7, 6), (11, 12), (9, 8), (10, 9), (14, 7)]
+PH11_ERQ = [(8, 9), (12, 4)]
 
 
 def ph11():
     return federal("physics", "Physics", 11, PH11_UNITS, PH11_MCQ, PH11_SRQ, PH11_ERQ,
-                   "FBISE Assessment Framework and Model Question Paper, Physics HSSC-I, NCP 2022-23",
-                   "Theory 80 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 13 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 6 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the content areas of the Assessment Framework; experimentation skills (domain N) are in the Practical Based Assessment.",
-                   ", 6 marks each", mcq_mark=1, n_mcq=17, n_straight=17, total=80, erq_mark=6, time=(25, 155))
+                   "FBISE Assessment Framework and Model Question Paper, Physics HSSC-I, 50% MCQs & 50% Descriptive (2026)",
+                   "Total 80 marks. Section A: 80 MCQs of 0.5 mark (56 straight, 24 situation-based), 1 hour 40 minutes. Section B: 7 short response questions of 4 marks, Section C: 2 extended response questions of 6 marks, each with an internal choice (OR), 1 hour 20 minutes. Units are the content areas of the Assessment Framework; experimentation skills (domain N) are in the Practical Based Assessment.",
+                   ", 6 marks each", mcq_mark=0.5, n_mcq=80, n_straight=56, total=80, erq_mark=6, time=(100, 80), srq_mark=4)
 
 
 def m9():

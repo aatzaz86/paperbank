@@ -227,43 +227,50 @@
   ],
   "8": [
    {
-    "sec": "C-02",
+    "sec": "C-01",
     "label": "8.1",
-    "name": "Ideal gas equation",
+    "name": "Temperature scales and absolute zero",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "C-02",
+    "label": "8.2",
+    "name": "Gas laws and ideal gas equation",
     "page": 0,
     "removed": false
    },
    {
     "sec": "C-08",
-    "label": "8.2",
+    "label": "8.3",
     "name": "First law of thermodynamics",
     "page": 0,
     "removed": false
    },
    {
     "sec": "C-10",
-    "label": "8.3",
+    "label": "8.4",
     "name": "Isothermal and adiabatic processes",
     "page": 0,
     "removed": false
    },
    {
     "sec": "C-12",
-    "label": "8.4",
+    "label": "8.5",
     "name": "Second law of thermodynamics",
     "page": 0,
     "removed": false
    },
    {
     "sec": "C-16",
-    "label": "8.5",
+    "label": "8.6",
     "name": "Carnot engine",
     "page": 0,
     "removed": false
    },
    {
     "sec": "C-20",
-    "label": "8.6",
+    "label": "8.7",
     "name": "Entropy",
     "page": 0,
     "removed": false
@@ -292,15 +299,22 @@
     "removed": false
    },
    {
-    "sec": "D-14",
+    "sec": "D-12",
     "label": "9.4",
+    "name": "Stationary waves on strings",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "D-14",
+    "label": "9.5",
     "name": "Doppler effect",
     "page": 0,
     "removed": false
    },
    {
     "sec": "D-16",
-    "label": "9.5",
+    "label": "9.6",
     "name": "Beats",
     "page": 0,
     "removed": false
@@ -336,8 +350,15 @@
     "removed": false
    },
    {
-    "sec": "E-11",
+    "sec": "E-07",
     "label": "10.5",
+    "name": "Electric field inside conductors",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "E-11",
+    "label": "10.6",
     "name": "Electric potential difference",
     "page": 0,
     "removed": false
@@ -345,36 +366,50 @@
   ],
   "11": [
    {
-    "sec": "E-13",
+    "sec": "E-12",
     "label": "11.1",
+    "name": "Resistivity",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "E-13",
+    "label": "11.2",
     "name": "Resistance and resistivity",
     "page": 0,
     "removed": false
    },
    {
     "sec": "E-14",
-    "label": "11.2",
+    "label": "11.3",
     "name": "LDRs and thermistors",
     "page": 0,
     "removed": false
    },
    {
+    "sec": "E-17",
+    "label": "11.4",
+    "name": "Series and parallel resistors",
+    "page": 0,
+    "removed": false
+   },
+   {
     "sec": "E-18",
-    "label": "11.3",
+    "label": "11.5",
     "name": "Electric power",
     "page": 0,
     "removed": false
    },
    {
     "sec": "E-20",
-    "label": "11.4",
+    "label": "11.6",
     "name": "Kirchhoff's rules",
     "page": 0,
     "removed": false
    },
    {
     "sec": "E-23",
-    "label": "11.5",
+    "label": "11.7",
     "name": "Potentiometer and Wheatstone bridge",
     "page": 0,
     "removed": false
@@ -403,22 +438,29 @@
     "removed": false
    },
    {
-    "sec": "E-38",
+    "sec": "E-35",
     "label": "12.4",
+    "name": "Magnetic field of a solenoid",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "E-38",
+    "label": "12.5",
     "name": "Magnetic flux",
     "page": 0,
     "removed": false
    },
    {
     "sec": "E-41",
-    "label": "12.5",
+    "label": "12.6",
     "name": "Faraday's and Lenz's laws",
     "page": 0,
     "removed": false
    },
    {
     "sec": "E-43",
-    "label": "12.6",
+    "label": "12.7",
     "name": "Applications of electromagnetic induction",
     "page": 0,
     "removed": false
@@ -452,6 +494,13 @@
     "name": "Time dilation, length contraction and mass variation",
     "page": 0,
     "removed": false
+   },
+   {
+    "sec": "F-08",
+    "label": "13.5",
+    "name": "Mass-energy equivalence and applications",
+    "page": 0,
+    "removed": false
    }
   ],
   "14": [
@@ -477,15 +526,29 @@
     "removed": false
    },
    {
-    "sec": "F-16",
+    "sec": "F-14",
     "label": "14.4",
+    "name": "Baryon and lepton numbers",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "F-15",
+    "label": "14.5",
+    "name": "Antiparticles",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "F-16",
+    "label": "14.6",
     "name": "Lepton number",
     "page": 0,
     "removed": false
    },
    {
     "sec": "F-17",
-    "label": "14.5",
+    "label": "14.7",
     "name": "Force carriers",
     "page": 0,
     "removed": false
