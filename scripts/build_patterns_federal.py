@@ -73,7 +73,8 @@ PH9_SRQ = [(1, 3), (2, 5), (6, 5), (2, 8), (3, 7), (4, 3)]
 PH9_ERQ = [(8, 4), (2, 6)]
 
 
-def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="", mcq_mark=0.5, n_mcq=60, n_straight=40, total=60):
+def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="", mcq_mark=0.5, n_mcq=60, n_straight=40, total=60,
+            erq_mark=6, time=(80, 100)):
     secs = [{
         "id": "A", "label": "", "part": "objective", "type": "task", "base": "mcq", "style": "mcq",
         "title": f"Choose the correct option. Each question carries {mcq_mark:g} mark.", "marks_each": mcq_mark,
@@ -91,14 +92,14 @@ def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="
     for i, (x, y) in enumerate(erq, len(srq) + 1):
         secs.append({
             "id": f"C{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
-            "title": "", "marks_each": 6, "given": 2, "attempt": 1,
+            "title": "", "marks_each": erq_mark, "given": 2, "attempt": 1,
             **({"head": f"SECTION – C (Extended response questions: attempt all, each has a choice{erq_note})"} if i == len(srq) + 1 else {}),
             "pick": [{"kind": "erq", "units": [x], "n": 1}, {"kind": "erq", "units": [y], "n": 1}],
         })
     assert sum(a + b for a, b in mcq.values()) == n_mcq and sum(a for a, _ in mcq.values()) == n_straight, mcq
     assert n_mcq * mcq_mark + sum(s["marks_each"] for s in secs[1:]) == total
     return {"subject": subject, "label": label, "class": cls, "total": total, "strict_units": True,
-            "time": {"objective_min": 80, "subjective_min": 100}, "source": source,
+            "time": {"objective_min": time[0], "subjective_min": time[1]}, "source": source,
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in units], "sections": secs, "notes": notes}
 
 
@@ -257,6 +258,21 @@ def tq9():
             "notes": "Total 50 marks, 2 hours 30 minutes (Section A 15 minutes). Section A: 10 MCQs. Section B (24): 5 short questions of 2 marks (each with a choice in the model paper; here any 5 of 10), 5 Quranic word meanings (5), translation and explanation of 3 ayaat (9). Section C (16): two extended questions of 8 marks, each with an internal choice. 17 prescribed surahs: Maryam to Al-Ahqaf. Paper prints in Urdu."}
 
 
+CS12_UNITS = [(1, "Computer Systems"), (2, "Computational Thinking and Algorithms"), (3, "Programming Fundamentals"), (4, "Data and Analysis"),
+              (5, "Applications of Computer Science"), (6, "Impacts of Computing"), (7, "Digital Literacy"), (8, "Entrepreneurship in the Digital Age")]
+# HSSC-II model paper (FBISE AF 2025): 13 MCQs x 1, 14 SRQs x 3 (each with an OR), 4 ERQs x 5 (each with an OR); units = AF domains A-H.
+CS12_MCQ = {1: (2, 0), 2: (2, 0), 3: (1, 0), 4: (2, 0), 5: (2, 0), 6: (1, 0), 7: (2, 0), 8: (1, 0)}
+CS12_SRQ = [(1, 4), (2, 6), (2, 1), (4, 6), (1, 6), (3, 3), (1, 4), (1, 2), (2, 3), (2, 7), (6, 2), (7, 5), (5, 4), (5, 1)]
+CS12_ERQ = [(1, 8), (4, 6), (5, 7), (3, 2)]
+
+
+def cs12():
+    return federal("computer", "Computer Science", 12, CS12_UNITS, CS12_MCQ, CS12_SRQ, CS12_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Computer Science HSSC-II, NCP 2022-23",
+                   "Theory 75 marks. Section A: 13 MCQs of 1 mark, 20 minutes. Section B: 14 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 5 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units are the Assessment Framework domains A-H. Lab SLOs (nested lists, debugging, MVP testing) are in the Practical Based Assessment.",
+                   mcq_mark=1, n_mcq=13, n_straight=13, total=75, erq_mark=5, time=(20, 160))
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -273,7 +289,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
