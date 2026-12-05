@@ -298,6 +298,24 @@ def ph12():
                    ", 7 / 6 / 7 / 6 marks", mcq_mark=1, n_mcq=17, n_straight=17, total=85, erq_mark=[7, 6, 7, 6], time=(25, 165))
 
 
+CH12_UNITS = [(1, "Electrochemistry"), (2, "Chemical Equilibrium"), (3, "Acid-Base Chemistry"), (4, "Group 2 Elements"),
+              (5, "Transition Elements"), (6, "Stereoisomerism"), (7, "Hydrocarbons (Arenes)"), (8, "Halogenoalkanes"),
+              (9, "Hydroxy Compounds"), (10, "Carbonyl Compounds and Carboxylic Acids"), (11, "Nitrogen Compounds"), (12, "Polymers"),
+              (13, "Biochemistry"), (14, "Analytical Techniques"), (15, "Chemistry in Materials, Medicine, Agriculture and Industry")]
+# Chemistry HSSC-II model paper alignment: MCQs B3 C4 E9 F1; SRQs B2 C4 E6 F2 (each with OR); ERQs Q3 C, Q4 B/E, Q5 E, Q6 F/C.
+CH12_MCQ = {1: (1, 0), 2: (1, 0), 3: (1, 0), 4: (1, 0), 5: (3, 0), 6: (1, 0), 7: (2, 0), 8: (1, 0), 9: (1, 0), 10: (1, 0),
+            11: (1, 0), 12: (1, 0), 13: (1, 0), 14: (1, 0), 15: (0, 0)}
+CH12_SRQ = [(5, 10), (12, 14), (13, 5), (14, 9), (10, 10), (7, 7), (1, 3), (13, 5), (6, 12), (6, 10), (4, 15), (4, 8), (2, 1), (4, 1)]
+CH12_ERQ = [(5, 5), (3, 8), (11, 9), (14, 4)]
+
+
+def ch12():
+    return federal("chemistry", "Chemistry", 12, CH12_UNITS, CH12_MCQ, CH12_SRQ, CH12_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Chemistry HSSC-II, NCP 2022-23",
+                   "Theory 85 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 14 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 6, 6, 7 and 7 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the content areas of the Assessment Framework (physical, inorganic, organic chemistry and empirical data); Nature of Science and lab skills (PBA) are not in the theory paper.",
+                   ", 6 / 6 / 7 / 7 marks", mcq_mark=1, n_mcq=17, n_straight=17, total=85, erq_mark=[6, 6, 7, 7], time=(25, 155))
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -305,7 +323,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
