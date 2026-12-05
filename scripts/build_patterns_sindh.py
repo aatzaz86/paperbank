@@ -122,7 +122,36 @@ def en9():
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs}
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9()]}
+UR9_UNITS = [(1, "اخلاقِ نبوی ﷺ"), (2, "امید کی خوشی"), (3, "قومی ہمدردی"), (4, "رشتہ ناتا"), (5, "نظریۂ پاکستان"), (6, "اصغری"), (7, "بوڑھی کاکی"),
+             (8, "سیانا بادشاہ"), (9, "شہید"), (10, "نام دیو مالی"), (11, "ڈسٹرکٹ بورڈ"), (12, "طنز و مزاح"), (13, "کچھ ورق تاریخ سے"),
+             (14, "خط بنام گوپال تفتہ"), (15, "خط بنام میر مہدی مجروح"), (16, "حمد"), (17, "نعت"), (18, "برسات کا تماشا"), (19, "دنیائے اسلام"),
+             (20, "سرِ راہِ شہادت"), (21, "گرمی کی شدت"), (22, "جیوے جیوے پاکستان"), (23, "کرکٹ"), (24, "میر تقی میر (غزل)"),
+             (25, "خواجہ حیدر علی آتش (غزل)"), (26, "مرزا غالب (غزل)"), (27, "بہادر شاہ ظفر (غزل)"), (28, "حسرت موہانی (غزل)"),
+             (29, "جگر مراد آبادی (غزل)"), (30, "ادا جعفری (غزل)")]
+
+
+def ur9():
+    # Sindh uniform scheme 2026, Urdu IX: 75 marks, 3 hours. A: 15 MCQs. B: 35 marks. C: 25 marks (Sindh model paper summary).
+    prose, poems, ghazal = list(range(1, 16)), list(range(16, 24)), list(range(24, 31))
+    secs = [
+        task("Q1", "۱۔", "objective", "mcq", "mcq", "درست جواب کا انتخاب کیجیے۔", 1, 15, 15,
+             [("mcq_n", prose, 6), ("mcq_p", poems + ghazal, 4), ("synonym", [0], 1), ("antonym", [0], 1), ("gender", [0], 1), ("number", [0], 1), ("idiom", [0], 1)], "حصہ ”الف“"),
+        task("Q2", "۲۔", "subjective", "short", "list", "درج ذیل میں سے کوئی سے دو اشعار کی تشریح کیجیے۔ شاعر کا نام بھی لکھیے۔", 4, 3, 2, [("sher_g", ghazal, 3)], "حصہ ”ب“"),
+        task("Q3", "۳۔", "subjective", "short", "list", "درج ذیل میں سے کوئی سے پانچ سوالات کے مختصر جوابات تحریر کیجیے۔", 3, 8, 5, [("sq", prose, 6), ("sq", poems + ghazal, 2)]),
+        task("Q4", "۴۔", "subjective", "short", "or", "", 6, 2, 1, [("khulasa", prose, 1), ("markazi", poems, 1)]),
+        task("Q5", "۵۔", "subjective", "short", "list", "درج ذیل میں سے کوئی سے چھ جملوں کی درستی / ضرب الامثال کی تکمیل کیجیے۔", 1, 8, 6, [("durusti", [0], 4), ("misal", [0], 4)]),
+        task("Q6", "۶۔", "subjective", "short", "or", "درج ذیل میں سے کسی ایک عنوان پر مضمون لکھیے۔", 12, 3, 1, [("mazmoon", [0], 3)], "حصہ ”ج“"),
+        task("Q7", "۷۔", "subjective", "short", "or", "", 8, 2, 1, [("khat", [0], 1), ("darkhwast", [0], 1)]),
+        task("Q8", "۸۔", "subjective", "short", "or", "", 5, 2, 1, [("kahani", [0], 1), ("mukalma", [0], 1)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "urdu", "label": "Urdu", "class": 9, "total": 75, "print_lang": "ur", "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "Sindh uniform examination scheme 2026, Urdu SSC-I: 75 marks, Section A 15, B 35, C 25 (Sindh model paper summary)",
+            "notes": "Unit 0 = اردو قواعد و انشا. Paper prints in Urdu (right to left).",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR9_UNITS], "sections": secs}
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

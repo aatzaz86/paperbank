@@ -1273,6 +1273,504 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "urdu",
+   "label": "Urdu",
+   "class": 9,
+   "total": 75,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh uniform examination scheme 2026, Urdu SSC-I: 75 marks, Section A 15, B 35, C 25 (Sindh model paper summary)",
+   "notes": "Unit 0 = اردو قواعد و انشا. Paper prints in Urdu (right to left).",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "اخلاقِ نبوی ﷺ",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "امید کی خوشی",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "قومی ہمدردی",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "رشتہ ناتا",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "نظریۂ پاکستان",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "اصغری",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "بوڑھی کاکی",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "سیانا بادشاہ",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "شہید",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "نام دیو مالی",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "ڈسٹرکٹ بورڈ",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "طنز و مزاح",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "کچھ ورق تاریخ سے",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "خط بنام گوپال تفتہ",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "خط بنام میر مہدی مجروح",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "حمد",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "نعت",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "برسات کا تماشا",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "دنیائے اسلام",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "سرِ راہِ شہادت",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "گرمی کی شدت",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "جیوے جیوے پاکستان",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "کرکٹ",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "میر تقی میر (غزل)",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "خواجہ حیدر علی آتش (غزل)",
+     "excluded": false
+    },
+    {
+     "no": 26,
+     "name": "مرزا غالب (غزل)",
+     "excluded": false
+    },
+    {
+     "no": 27,
+     "name": "بہادر شاہ ظفر (غزل)",
+     "excluded": false
+    },
+    {
+     "no": 28,
+     "name": "حسرت موہانی (غزل)",
+     "excluded": false
+    },
+    {
+     "no": 29,
+     "name": "جگر مراد آبادی (غزل)",
+     "excluded": false
+    },
+    {
+     "no": 30,
+     "name": "ادا جعفری (غزل)",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "۱۔",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "mcq_n",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 6
+      },
+      {
+       "kind": "mcq_p",
+       "units": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+       ],
+       "n": 4
+      },
+      {
+       "kind": "synonym",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "antonym",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "gender",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "number",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "idiom",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ ”الف“"
+    },
+    {
+     "id": "Q2",
+     "label": "۲۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے دو اشعار کی تشریح کیجیے۔ شاعر کا نام بھی لکھیے۔",
+     "marks_each": 4,
+     "given": 3,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "sher_g",
+       "units": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+       ],
+       "n": 3
+      }
+     ],
+     "head": "حصہ ”ب“"
+    },
+    {
+     "id": "Q3",
+     "label": "۳۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے پانچ سوالات کے مختصر جوابات تحریر کیجیے۔",
+     "marks_each": 3,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 6
+      },
+      {
+       "kind": "sq",
+       "units": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "۴۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khulasa",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 1
+      },
+      {
+       "kind": "markazi",
+       "units": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "۵۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے چھ جملوں کی درستی / ضرب الامثال کی تکمیل کیجیے۔",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "durusti",
+       "units": [
+        0
+       ],
+       "n": 4
+      },
+      {
+       "kind": "misal",
+       "units": [
+        0
+       ],
+       "n": 4
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "۶۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک عنوان پر مضمون لکھیے۔",
+     "marks_each": 12,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "mazmoon",
+       "units": [
+        0
+       ],
+       "n": 3
+      }
+     ],
+     "head": "حصہ ”ج“"
+    },
+    {
+     "id": "Q7",
+     "label": "۷۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khat",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "darkhwast",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q8",
+     "label": "۸۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "kahani",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mukalma",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
   }
  ]
 }
