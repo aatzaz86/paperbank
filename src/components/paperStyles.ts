@@ -69,6 +69,8 @@ export const PAPER_CSS = `
 .paper .p-meta .ur,.paper .p-fill .ur{line-height:1.5}
 .paper.lang-ur .p-q,.paper.lang-ur .p-part{font-weight:700}
 .paper.lang-ur .p-note{font-style:normal}
+.paper.lang-ur ol li .txt{line-height:2.45}
+.paper.lang-ur .opts{margin-top:6px}
 .paper.lang-ur li>.qn{font-family:"Noto Serif",Tinos,"Times New Roman",serif}
 .paper.lang-both .opts>span .ur{display:block;text-align:left}
 .paper .bi{display:inline-flex;width:100%;justify-content:space-between;align-items:baseline;gap:4px 18px;vertical-align:baseline}
