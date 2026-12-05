@@ -21,7 +21,7 @@ SECS = {"1.1": "Introduction to physics", "1.2": "Measuring instruments", "1.3":
         "9.5": "Thermal expansion"}
 
 
-def build(drafts, units, secs, key, pre, textbook, book):
+def build(drafts, units, secs, key, pre, textbook, book, long_marks=6):
     U = {}
     for d in drafts: U.update(d.U)
     mcq, short, long_, ur = [], [], [], {}
@@ -43,7 +43,7 @@ def build(drafts, units, secs, key, pre, textbook, book):
             short.append(dict(id=f"{pre}-C{u}-S{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, ans=ans, status="draft")); tr(q, qu)
         for i, (sec, diff, q, qu, ans) in enumerate(dom["LONG"], 1):
             assert sec in secs and sec.split(".")[0] == str(u), q
-            long_.append(dict(id=f"{pre}-C{u}-L{i:02d}", ch=u, sec=sec, page=0, diff=diff, part="a", marks=6, kind="descriptive", q=q, ans=ans, status="draft")); tr(q, qu)
+            long_.append(dict(id=f"{pre}-C{u}-L{i:02d}", ch=u, sec=sec, page=0, diff=diff, part="a", marks=long_marks, kind="descriptive", q=q, ans=ans, status="draft")); tr(q, qu)
     assert len({x["q"] for x in mcq + short + long_}) == len(mcq + short + long_), "duplicate question"
     board, cls, subject = key.split("-")
     json.dump(dict(board=board, **{"class": int(cls)}, subject=subject, textbook=textbook, mcq=mcq, short=short, long=long_),

@@ -151,7 +151,19 @@ def ur9():
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR9_UNITS], "sections": secs}
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9()]}
+IS9_UNITS = [(1, "Holy Quran"), (2, "Hadith"), (3, "Faith and Worship"), (4, "Seerah"), (5, "Akhlaq and Adab"), (6, "Sources of Guidance: Famous Muslims")]
+
+
+def is9():
+    # Sindh uniform scheme / ZUEB Grade IX Islamic Studies 2025: 75 marks, 3 hours. A: 15 MCQs (15). B: short answers (30).
+    # C: detailed answers (30). Here: any 6 of 9 short (5 each), any 3 of 5 long (10 each). Printed in Urdu and English medium.
+    mcq = {1: 3, 2: 3, 3: 3, 4: 3, 5: 2, 6: 1}
+    short = {1: 2, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1}
+    return chapter_paper("islamiat", "Islamiat", 9, IS9_UNITS, 75, mcq, short, 9, 6, 5, [[1], [2], [3], [4], [5, 6]], 3, 10,
+                         "ZUEB Grade IX Islamic Studies model paper 2025 and exam syllabus 2025 (75 marks: Section A 15 MCQs, Section B 30, Section C 30); Sindh uniform scheme 2026")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
