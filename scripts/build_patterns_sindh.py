@@ -187,7 +187,18 @@ def ch10():
                          "Sindh uniform scheme SSC-II Chemistry (60 theory: 12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); units, weights and question grid from the ZUEB Grade X Chemistry exam syllabus 2025")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10()]}
+BIO10_UNITS = [(1, "Gaseous Exchange"), (2, "Homeostasis"), (3, "Control and Coordination"), (4, "Support and Movement"), (5, "Reproduction"),
+               (6, "Inheritance"), (7, "Man and his Environment"), (8, "Biotechnology"), (9, "Pharmacology")]
+
+
+def bio10():
+    # ZUEB Grade X Biology 2025: 60 theory = 12 MCQ + 8 of 12 CRQ (3) + 4 of 6 ERQ (6). Life processes 59 %, continuity 14 %, ecology 6 %, applications 8 %.
+    w = {1: 2, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1}
+    return chapter_paper("biology", "Biology", 10, BIO10_UNITS, 60, w, w, 12, 8, 3, [[1], [2], [3], [4], [5, 6], [7, 8, 9]], 4, 6,
+                         "ZUEB Grade X Biology exam syllabus 2025 (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6 = 60); Sindh uniform scheme SSC-II")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
