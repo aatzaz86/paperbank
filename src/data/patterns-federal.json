@@ -14099,6 +14099,1288 @@
     }
    ],
    "notes": "Total 75 marks. Section A: 15 MCQs of 1 mark, 20 minutes. Section B: 9 short response questions of 4 marks, each with an internal choice (OR). Section C: 3 extended response questions of 8 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units group the Assessment Framework SLOs (domains A Numbers and Algebra, B Geometry, C Information Handling). This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern."
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 10,
+   "total": 75,
+   "strict_units": true,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) SSC-II, NCP 2022-23 (2025)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Reading: unseen passages",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Poetry: unseen extracts",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Vocabulary and Grammar",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Writing",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "fmcq",
+       "units": [
+        3
+       ],
+       "n": 15
+      }
+     ],
+     "head": "SECTION – A"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer ALL the questions. Question (i) carries 6 marks (precis 5 + title 1); the rest carry 3 marks each. Attempt one option where a choice is given.",
+     "marks_each": 18,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpassage",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION – B"
+    },
+    {
+     "id": "Q3a",
+     "label": "3. (A)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Paraphrase any ONE of the following stanzas:",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fstanza",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q3b",
+     "label": "(B)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Read the following poetic extracts and answer the questions given at the end of any ONE (2 marks each):",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpoemq",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4a",
+     "label": "4. (A)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Fill in any FOUR of the six blanks with suitable modal auxiliaries using the hints given.",
+     "marks_each": 4,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fmodal",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4b",
+     "label": "(B)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Rewrite any FOUR of the six sentences using suitable adverbs in place of the words in capitals.",
+     "marks_each": 4,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fadverb",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4c",
+     "label": "(C)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Change the narration of the following paragraph.",
+     "marks_each": 4,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fnarr",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a narrative of about 100-125 words on ANY ONE of the following:",
+     "marks_each": 6,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "narrative",
+       "units": [
+        4
+       ],
+       "n": 3
+      }
+     ],
+     "head": "SECTION – C"
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Fill in any FIVE of the six blanks using appropriate conjunctions from the bar.",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fconj",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a multi-paragraph informative/explanatory essay of about 200-250 words on ANY ONE of the following topics:",
+     "marks_each": 10,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "essay",
+       "units": [
+        4
+       ],
+       "n": 3
+      }
+     ]
+    }
+   ],
+   "notes": "Total 75 marks. Section A: 15 MCQs (mainly vocabulary and grammar), 20 minutes. Section B (39): unseen passage with precis and title (6) and four questions of 3 marks (18), stanza paraphrase (3), poetic extract questions (6), modal auxiliaries (4), adverbs (4), direct and indirect speech (4). Section C (21): narrative of 100-125 words (6), conjunctions in a passage (5), informative essay of 200-250 words (10). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and extracts are unseen."
+  },
+  {
+   "subject": "urdu",
+   "label": "Urdu",
+   "class": 10,
+   "total": 75,
+   "strict_units": true,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "FBISE Urdu (Compulsory) SSC-II, NCP 2022-23; format of the SSC-I Assessment Framework model paper",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "نثر (غیر درسی عبارات)",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "نظم و غزل",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "قواعد و ادبی اصطلاحات",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "تحریر",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "۱۔",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "umcq",
+       "units": [
+        3
+       ],
+       "n": 15
+      }
+     ],
+     "head": "حصہ اول"
+    },
+    {
+     "id": "Q2a",
+     "label": "۲۔ (الف)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "درج ذیل عبارت کو فہم کے ساتھ پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے دو نمبر)",
+     "marks_each": 16,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "upassage",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ دوم"
+    },
+    {
+     "id": "Q2b",
+     "label": "(ب)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔ (ہر سوال کے دو نمبر)",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "upoemq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q2c",
+     "label": "(ج)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل اجزا کے جوابات لکھیں۔",
+     "marks_each": 2,
+     "given": 4,
+     "attempt": 4,
+     "pick": [
+      {
+       "kind": "ugram",
+       "units": [
+        3
+       ],
+       "n": 4
+      }
+     ]
+    },
+    {
+     "id": "Q3",
+     "label": "۳۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "unasr",
+       "units": [
+        1
+       ],
+       "n": 2
+      }
+     ],
+     "head": "حصہ سوم"
+    },
+    {
+     "id": "Q4",
+     "label": "۴۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل نظمیہ اشعار کو غور سے پڑھ کر کسی ایک جز کی تشریح کریں۔",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "unazm",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "۵۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "ughazal",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "۶۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khat",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "darkhwast",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "۷۔",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "umazmoon",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "kahani",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Total 75 marks. The Urdu text of the SSC-II model paper PDF could not be read (embedded Urdu font without a text layer), so the paper follows the SSC-I model paper format of the same NCP framework: Part I 15 MCQs, 20 minutes; Part II: unseen passage with 8 questions (16), verses with 5 questions (10), 4 grammar/literary questions (8); Part III: explanation of one prose, one nazm and one ghazal extract (5 each), letter or application (6), essay or story (5). 2 hours 40 minutes. Texts are unseen. Paper prints in Urdu."
+  },
+  {
+   "subject": "pakstudies",
+   "label": "Pakistan Studies",
+   "class": 10,
+   "total": 100,
+   "strict_units": true,
+   "time": {
+    "objective_min": 25,
+    "subjective_min": 155
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, Pakistan Studies SSC-II, NCP 2022-23, Scheme of Studies 2024",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "History of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Geography of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Resources and Economic Development",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Cultural Diversity in Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Constitution of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Pakistan and International Affairs",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "head": "SECTION – A",
+     "pick": [
+      {
+       "kind": "obj",
+       "units": [
+        1
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        2
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        4
+       ],
+       "n": 8
+      },
+      {
+       "kind": "obj",
+       "units": [
+        5
+       ],
+       "n": 6
+      },
+      {
+       "kind": "obj",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "label": "1.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – B (Short response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "label": "10.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C11",
+     "label": "11.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – C (Extended response questions: attempt all, each has a choice, 10 marks each)",
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C12",
+     "label": "12.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C13",
+     "label": "13.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Total 100 marks (SLOs of SSC-I and SSC-II). Section A: 20 MCQs of 1 mark, 25 minutes. Section B: 10 short response questions of 5 marks (five points), each with an internal choice (OR). Section C: 3 extended response questions of 10 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the Assessment Framework domains A-F. Pakistan Studies is examined at SSC-II only from the 2026-27 session."
+  },
+  {
+   "subject": "tarjuma",
+   "label": "Tarjuma-tul-Quran",
+   "class": 10,
+   "total": 50,
+   "strict_units": true,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 135
+   },
+   "source": "FBISE Translation of the Holy Quran SSC-II, Inclusive Scheme of Studies 2024 (Grade X surahs from the FBISE Scheme of Studies)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "سورۃ الانعام",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "سورۃ الاعراف",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "سورۃ یونس",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "سورۃ ہود",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "سورۃ الرعد",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "سورۃ ابراہیم",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "سورۃ الحجر",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "سورۃ النحل",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "سورۃ بنی اسرائیل",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "سورۃ الکہف",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "سورۃ المؤمنون",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "سورۃ الزمر",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "سورۃ المؤمن (غافر)",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "سورۃ حٰمٓ السجدہ (فصلت)",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "سورۃ الشوریٰ",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "سوال نمبر ۱:",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "tmcq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 10
+      }
+     ],
+     "head": "حصہ اول"
+    },
+    {
+     "id": "Q2a",
+     "label": "سوال نمبر ۲: (الف)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے پانچ سوالات کے مختصر جوابات لکھیں۔",
+     "marks_each": 2,
+     "given": 10,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "tsq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 10
+      }
+     ],
+     "head": "حصہ دوم"
+    },
+    {
+     "id": "Q2b",
+     "label": "(ب)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل قرآنی الفاظ کے معانی لکھیں۔",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "tlafz",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2c",
+     "label": "(ج)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل آیات کا ترجمہ کریں اور مختصر وضاحت لکھیں۔",
+     "marks_each": 3,
+     "given": 3,
+     "attempt": 3,
+     "pick": [
+      {
+       "kind": "tayat",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "Q3",
+     "label": "سوال نمبر ۳:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "terq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "n": 1
+      },
+      {
+       "kind": "terq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ سوم (تفصیلی سوالات: ہر سوال میں ایک کا جواب دیں)"
+    },
+    {
+     "id": "Q4",
+     "label": "سوال نمبر ۴:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "terq",
+       "units": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 1
+      },
+      {
+       "kind": "terq",
+       "units": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Total 50 marks, 2 hours 30 minutes (Section A 15 minutes), the same structure as SSC-I and HSSC: 10 MCQs; 5 of 10 short questions (10), 5 word meanings (5), translation and explanation of 3 ayaat (9); two extended questions of 8 marks with an internal choice (Q3 from Al-An'am to An-Nahl, Q4 from Bani Isra'il to Ash-Shura). 15 prescribed surahs, Al-An'am to Ash-Shura. The Urdu text of the SSC-II model paper PDF could not be read, so the structure follows the SSC-I/HSSC model papers. Paper prints in Urdu."
   }
  ]
 }

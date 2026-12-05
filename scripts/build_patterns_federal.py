@@ -171,6 +171,35 @@ def en9():
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar), 20 minutes. Section B (40): unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C (20): formal letter (8), paragraph (6), dialogue (6). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."}
 
 
+EN10_UNITS = [(1, "Reading: unseen passages"), (2, "Poetry: unseen extracts"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+
+
+def en10():
+    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
+        if head: d["head"] = head
+        return d
+    secs = [
+        sec("A", "1.", "fmcq", [3], 15, 1, 15, 15, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        sec("Q2", "2.", "fpassage", [1], 1, 18, 1, 1, "passage", "Read the following passage carefully and answer ALL the questions. Question (i) carries 6 marks (precis 5 + title 1); the rest carry 3 marks each. Attempt one option where a choice is given.", "SECTION – B"),
+        sec("Q3a", "3. (A)", "fstanza", [2], 2, 3, 2, 1, "or", "Paraphrase any ONE of the following stanzas:"),
+        sec("Q3b", "(B)", "fpoemq", [2], 2, 6, 2, 1, "or", "Read the following poetic extracts and answer the questions given at the end of any ONE (2 marks each):"),
+        sec("Q4a", "4. (A)", "fmodal", [3], 1, 4, 1, 1, "list", "Fill in any FOUR of the six blanks with suitable modal auxiliaries using the hints given."),
+        sec("Q4b", "(B)", "fadverb", [3], 1, 4, 1, 1, "list", "Rewrite any FOUR of the six sentences using suitable adverbs in place of the words in capitals."),
+        sec("Q4c", "(C)", "fnarr", [3], 1, 4, 1, 1, "list", "Change the narration of the following paragraph."),
+        sec("Q5", "5.", "narrative", [4], 3, 6, 3, 1, "or", "Write a narrative of about 100-125 words on ANY ONE of the following:", "SECTION – C"),
+        sec("Q6", "6.", "fconj", [3], 1, 5, 1, 1, "list", "Fill in any FIVE of the six blanks using appropriate conjunctions from the bar."),
+        sec("Q7", "7.", "essay", [4], 3, 10, 3, 1, "or", "Write a multi-paragraph informative/explanatory essay of about 200-250 words on ANY ONE of the following topics:"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "english", "label": "English", "class": 10, "total": 75, "strict_units": True,
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) SSC-II, NCP 2022-23 (2025)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN10_UNITS], "sections": secs,
+            "notes": "Total 75 marks. Section A: 15 MCQs (mainly vocabulary and grammar), 20 minutes. Section B (39): unseen passage with precis and title (6) and four questions of 3 marks (18), stanza paraphrase (3), poetic extract questions (6), modal auxiliaries (4), adverbs (4), direct and indirect speech (4). Section C (21): narrative of 100-125 words (6), conjunctions in a passage (5), informative essay of 200-250 words (10). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and extracts are unseen."}
+
+
 EN12_UNITS = [(1, "Reading and Critical Thinking"), (2, "Poetry and Fiction"), (3, "Vocabulary and Grammar"), (4, "Writing")]
 
 
@@ -265,6 +294,27 @@ def _ur_sec(id, label, picks, marks, given, attempt, style, title, head=None, pa
          "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
     if head: d["head"] = head
     return d
+
+
+def ur10():
+    sec = _ur_sec
+    secs = [
+        sec("A", "۱۔", [("umcq", [3], 15)], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 16, 1, 1, "passage", "درج ذیل عبارت کو فہم کے ساتھ پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے دو نمبر)", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔ (ہر سوال کے دو نمبر)"),
+        sec("Q2c", "(ج)", [("ugram", [3], 4)], 2, 4, 4, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
+        sec("Q3", "۳۔", [("unasr", [1], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
+        sec("Q4", "۴۔", [("unazm", [2], 2)], 5, 2, 1, "or", "درج ذیل نظمیہ اشعار کو غور سے پڑھ کر کسی ایک جز کی تشریح کریں۔"),
+        sec("Q5", "۵۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔"),
+        sec("Q6", "۶۔", [("khat", [4], 1), ("darkhwast", [4], 1)], 6, 2, 1, "or", ""),
+        sec("Q7", "۷۔", [("umazmoon", [4], 1), ("kahani", [4], 1)], 5, 2, 1, "or", ""),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "urdu", "label": "Urdu", "class": 10, "total": 75, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "FBISE Urdu (Compulsory) SSC-II, NCP 2022-23; format of the SSC-I Assessment Framework model paper",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR_H_UNITS], "sections": secs,
+            "notes": "Total 75 marks. The Urdu text of the SSC-II model paper PDF could not be read (embedded Urdu font without a text layer), so the paper follows the SSC-I model paper format of the same NCP framework: Part I 15 MCQs, 20 minutes; Part II: unseen passage with 8 questions (16), verses with 5 questions (10), 4 grammar/literary questions (8); Part III: explanation of one prose, one nazm and one ghazal extract (5 each), letter or application (6), essay or story (5). 2 hours 40 minutes. Texts are unseen. Paper prints in Urdu."}
 
 
 def ur11():
@@ -370,6 +420,34 @@ def is11():
 TQ9_UNITS = [(1, "سورۃ مریم"), (2, "سورۃ طٰہٰ"), (3, "سورۃ الانبیاء"), (4, "سورۃ الحج"), (5, "سورۃ الفرقان"), (6, "سورۃ الشعراء"),
              (7, "سورۃ النمل"), (8, "سورۃ القصص"), (9, "سورۃ العنکبوت"), (10, "سورۃ الروم"), (11, "سورۃ لقمان"), (12, "سورۃ السجدہ"),
              (13, "سورۃ سبا"), (14, "سورۃ فاطر"), (15, "سورۃ یٰسٓ"), (16, "سورۃ صٓ"), (17, "سورۃ الاحقاف")]
+
+
+TQ10_UNITS = [(1, "سورۃ الانعام"), (2, "سورۃ الاعراف"), (3, "سورۃ یونس"), (4, "سورۃ ہود"), (5, "سورۃ الرعد"), (6, "سورۃ ابراہیم"),
+              (7, "سورۃ الحجر"), (8, "سورۃ النحل"), (9, "سورۃ بنی اسرائیل"), (10, "سورۃ الکہف"), (11, "سورۃ المؤمنون"), (12, "سورۃ الزمر"),
+              (13, "سورۃ المؤمن (غافر)"), (14, "سورۃ حٰمٓ السجدہ (فصلت)"), (15, "سورۃ الشوریٰ")]
+
+
+def tq10():
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: d["head"] = head
+        return d
+    all_ = list(range(1, 16))
+    secs = [
+        sec("A", "سوال نمبر ۱:", [("tmcq", all_, 10)], 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "سوال نمبر ۲: (الف)", [("tsq", all_, 10)], 2, 10, 5, "list", "درج ذیل میں سے کوئی سے پانچ سوالات کے مختصر جوابات لکھیں۔", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("tlafz", all_, 5)], 1, 5, 5, "list", "درج ذیل قرآنی الفاظ کے معانی لکھیں۔"),
+        sec("Q2c", "(ج)", [("tayat", all_, 3)], 3, 3, 3, "list", "درج ذیل آیات کا ترجمہ کریں اور مختصر وضاحت لکھیں۔"),
+        sec("Q3", "سوال نمبر ۳:", [("terq", list(range(1, 9)), 1), ("terq", list(range(1, 9)), 1)], 8, 2, 1, "or", "", "حصہ سوم (تفصیلی سوالات: ہر سوال میں ایک کا جواب دیں)"),
+        sec("Q4", "سوال نمبر ۴:", [("terq", list(range(9, 16)), 1), ("terq", list(range(9, 16)), 1)], 8, 2, 1, "or", ""),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    return {"subject": "tarjuma", "label": "Tarjuma-tul-Quran", "class": 10, "total": 50, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 135},
+            "source": "FBISE Translation of the Holy Quran SSC-II, Inclusive Scheme of Studies 2024 (Grade X surahs from the FBISE Scheme of Studies)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in TQ10_UNITS], "sections": secs,
+            "notes": "Total 50 marks, 2 hours 30 minutes (Section A 15 minutes), the same structure as SSC-I and HSSC: 10 MCQs; 5 of 10 short questions (10), 5 word meanings (5), translation and explanation of 3 ayaat (9); two extended questions of 8 marks with an internal choice (Q3 from Al-An'am to An-Nahl, Q4 from Bani Isra'il to Ash-Shura). 15 prescribed surahs, Al-An'am to Ash-Shura. The Urdu text of the SSC-II model paper PDF could not be read, so the structure follows the SSC-I/HSSC model papers. Paper prints in Urdu."}
 
 
 def tq9():
@@ -522,6 +600,21 @@ def m10():
                    "FBISE Assessment Framework and Model Question Paper, Mathematics SSC-II, NCP 2022-23 (2025)",
                    "Total 75 marks. Section A: 15 MCQs of 1 mark, 20 minutes. Section B: 9 short response questions of 4 marks, each with an internal choice (OR). Section C: 3 extended response questions of 8 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units group the Assessment Framework SLOs (domains A Numbers and Algebra, B Geometry, C Information Handling). This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern.",
                    mcq_mark=1, n_mcq=15, n_straight=15, total=75, erq_mark=8, time=(20, 160), srq_mark=4)
+
+
+PS10_UNITS = [(1, "History of Pakistan"), (2, "Geography of Pakistan"), (3, "Resources and Economic Development"),
+              (4, "Cultural Diversity in Pakistan"), (5, "Constitution of Pakistan"), (6, "Pakistan and International Affairs")]
+# Pakistan Studies SSC-II model paper (2026-27): MCQs A2 B2 C1 D8 E6 F1; SRQ and ERQ OR-pairs follow its alignment chart.
+PS10_MCQ = {1: (2, 0), 2: (2, 0), 3: (1, 0), 4: (8, 0), 5: (6, 0), 6: (1, 0)}
+PS10_SRQ = [(1, 6), (6, 2), (5, 3), (1, 4), (2, 6), (3, 6), (1, 3), (2, 4), (3, 5), (3, 6)]
+PS10_ERQ = [(3, 6), (5, 2), (1, 4)]
+
+
+def ps10():
+    return federal("pakstudies", "Pakistan Studies", 10, PS10_UNITS, PS10_MCQ, PS10_SRQ, PS10_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Pakistan Studies SSC-II, NCP 2022-23, Scheme of Studies 2024",
+                   "Total 100 marks (SLOs of SSC-I and SSC-II). Section A: 20 MCQs of 1 mark, 25 minutes. Section B: 10 short response questions of 5 marks (five points), each with an internal choice (OR). Section C: 3 extended response questions of 10 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the Assessment Framework domains A-F. Pakistan Studies is examined at SSC-II only from the 2026-27 session.",
+                   ", 10 marks each", mcq_mark=1, n_mcq=20, n_straight=20, total=100, erq_mark=10, time=(25, 155), srq_mark=5)
 
 
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
@@ -741,7 +834,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12(), cs10(), ph10(), ch10(), bio10(), m10()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12(), cs10(), ph10(), ch10(), bio10(), m10(), en10(), ur10(), ps10(), tq10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

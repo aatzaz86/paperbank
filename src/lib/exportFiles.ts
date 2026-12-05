@@ -296,7 +296,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
           }
         } else if (s.style === "paras") body.push(P([enRun(`(${"abcdefgh"[n]}) ${q.q}`)], { indent: 280, align: "both" }));
         else if (s.style === "rtl") body.push(P(urRuns(`(${rn(n)}) ${q.q}`), { rtl: true, align: "right" }));
-        else if (["ftrans", "fprep", "wordform", "edit", "fnarr"].includes(q.kind ?? "")) q.q.split("\n").forEach((line) => body.push(LP(plain(line), { indent: 280, align: "both" })));
+        else if (["ftrans", "fprep", "wordform", "edit", "fnarr", "fmodal", "fadverb", "fconj"].includes(q.kind ?? "")) q.q.split("\n").forEach((line) => body.push(LP(plain(line), { indent: 280, align: "both" })));
         else if (q.kind === "sher" || q.kind === "rtc") { body.push(LP(`(${rn(n)})`, { indent: 280, after: 0 })); lines(q.q); }
         else body.push(LP(`(${rn(n)}) ${plain(q.q)}`, { indent: 280 }));
       });

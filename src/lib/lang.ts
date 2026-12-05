@@ -158,6 +158,8 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   drama: { t: "Answer the following question on drama / short story.", choice: true },
   fidiom: { t: "Choose the correct meaning of the following idioms." },
   fnarr: { t: "Change the narration of the following paragraph." },
+  fmodal: { t: "Fill in the blanks with suitable modal auxiliaries." }, fadverb: { t: "Rewrite the sentences using suitable adverbs." },
+  fconj: { t: "Fill in the blanks using suitable conjunctions from the bar." }, narrative: { t: "Write a narrative.", choice: true },
   report: { t: "Write a report.", choice: true },
   // Federal Board Tarjuma-tul-Quran
   tmcq: { t: "درست جواب کا انتخاب کیجیے۔" }, tsq: { t: "مختصر جوابات لکھیں۔" }, tlafz: { t: "قرآنی الفاظ کے معانی لکھیں۔" },
