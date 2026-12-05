@@ -112,6 +112,8 @@ import topicsSdBio10 from "@/data/topics-sindh-10-biology.json";
 import topicsSdM10 from "@/data/topics-sindh-10-mathematics.json";
 import topicsSdCs10 from "@/data/topics-sindh-10-computer.json";
 import topicsSdPs10 from "@/data/topics-sindh-10-pakstudies.json";
+import topicsSdEn10 from "@/data/topics-sindh-10-english.json";
+import urSdEn10 from "@/data/urdu/sindh-10-english.json";
 import urSdPs10 from "@/data/urdu/sindh-10-pakstudies.json";
 import urSdCs10 from "@/data/urdu/sindh-10-computer.json";
 import urSdM10 from "@/data/urdu/sindh-10-mathematics.json";
@@ -502,6 +504,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsSdPs10 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urSdPs10 as Record<string, string>,
+  },
+  "sindh-10-english": {
+    topics: (topicsSdEn10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urSdEn10 as Record<string, string>,
   },
   "federal-9-tarjuma": {
     topics: (topicsF9Q as { chapters: Record<string, Topic[]> }).chapters,

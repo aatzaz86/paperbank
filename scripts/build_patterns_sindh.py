@@ -243,7 +243,25 @@ def ps10():
                          "ZUEB SSC Pakistan Studies IX-X syllabus (Sindh textbook 2023): 75 marks = 15 MCQ + 30 CRQ + 30 ERQ; Sindh uniform scheme SSC-II")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10()]}
+EN10_UNITS = [(1, "The Voice of God"), (2, "Dignity of Work"), (3, "King Bruce and the Spider (poem)"), (4, "Social Media"), (5, "A Bad Dream"),
+              (6, "Speak Gently (poem)"), (7, "Struggle for an Education"), (8, "Civic Sense and Civic Activities")]
+
+
+def en10():
+    # Same layout as English 9 (Sindh uniform scheme, 100 marks); poems in units 3 and 6.
+    p = en9()
+    T = list(range(1, 9))
+    for sec in p["sections"]:
+        for g in sec["pick"]:
+            if g["units"] != [0]:
+                g["units"] = [3, 6] if g["kind"] == "stanza" else T
+    p.update({"class": 10, "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN10_UNITS],
+              "source": "Sindh uniform examination scheme, English (Compulsory) SSC-II: same section totals as SSC-I (ZUEB model paper 2026; Sindh model paper summary); units from the ZUEB Grade X English syllabus 2025",
+              "notes": "Unit 0 = grammar and composition. Poems: 'King Bruce and the Spider' (unit 3) and 'Speak Gently' (unit 6)."})
+    return p
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
