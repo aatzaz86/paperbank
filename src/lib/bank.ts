@@ -3,6 +3,7 @@
 // and the rest of the app will not need to change.
 import patternsFile from "@/data/patterns.json";
 import patternsFederal from "@/data/patterns-federal.json";
+import patternsSindh from "@/data/patterns-sindh.json";
 import fedComputer9 from "@/data/banks/federal-9-computer.json";
 import fedPhysics9 from "@/data/banks/federal-9-physics.json";
 import fedMaths9 from "@/data/banks/federal-9-mathematics.json";
@@ -39,6 +40,7 @@ import fedEnglish10 from "@/data/banks/federal-10-english.json";
 import fedUrdu10 from "@/data/banks/federal-10-urdu.json";
 import fedPakstudies10 from "@/data/banks/federal-10-pakstudies.json";
 import fedTarjuma10 from "@/data/banks/federal-10-tarjuma.json";
+import sdPh9 from "@/data/banks/sindh-9-physics.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -150,6 +152,7 @@ const BANKS: Record<string, QuestionBank> = {
   "federal-10-urdu": fedUrdu10 as unknown as QuestionBank,
   "federal-10-pakstudies": fedPakstudies10 as unknown as QuestionBank,
   "federal-10-tarjuma": fedTarjuma10 as unknown as QuestionBank,
+  "sindh-9-physics": sdPh9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {
@@ -188,6 +191,7 @@ export interface BoardInfo {
 export const BOARDS: BoardInfo[] = [
   { id: "punjab", name: "Punjab Board", full: "Punjab Board (PECTAA)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
   { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
+  { id: "sindh", name: "Sindh boards", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board paper 2027", syllabus: "Sindh Textbook Board books; Karachi Board 2026 paper pattern" },
 ];
 
 export function boardInfo(id: string): BoardInfo {
@@ -197,6 +201,7 @@ export function boardInfo(id: string): BoardInfo {
 const PATTERNS: Record<string, BoardPattern[]> = {
   punjab: (patternsFile as { patterns: BoardPattern[] }).patterns,
   federal: (patternsFederal as unknown as { patterns: BoardPattern[] }).patterns,
+  sindh: (patternsSindh as unknown as { patterns: BoardPattern[] }).patterns,
 };
 
 export function listSubjects(): SubjectEntry[] {

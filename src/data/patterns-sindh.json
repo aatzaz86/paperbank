@@ -1,0 +1,224 @@
+{
+ "board": "sindh",
+ "exam": "annual 2027",
+ "generated": "scripts/build_patterns_sindh.py",
+ "patterns": [
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 9,
+   "total": 60,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Board of Secondary Education Karachi, SSC-I annual examination 2026, Physics (Theory) Paper-I; Sindh Uniform Examination Syllabus",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Physical Quantities and Measurement",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Kinematics",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Dynamics",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Turning Effect of Forces",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Forces and Matter",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Gravitation",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Energy Sources and Transfer of Energy",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Properties of Matter",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Thermal Properties of Matter",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 1,
+      "6": 1,
+      "7": 2,
+      "8": 1,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 1,
+      "6": 1,
+      "7": 2,
+      "8": 1,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1,
+        2
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3,
+        5
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        6
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7,
+        8
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 4,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
+  }
+ ]
+}

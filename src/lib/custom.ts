@@ -38,6 +38,8 @@ export interface CustomOptions {
   shortAttemptPerGroup: number;
   /** Board short sections of different sizes (Pakistan Studies: 12/8, 12/8, 13/9); used first, then shortGroupSize. */
   shortGroups?: { given: number; attempt: number }[];
+  /** Marks of one short question (Punjab 2; Sindh 3). */
+  shortMarks?: number;
   longAttempt: number;
   objectiveMin: number;
   subjectiveMin: number;
@@ -71,8 +73,8 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
     const attempt = Math.min(ids.length, Math.max(1, grp?.attempt ?? opts.shortAttemptPerGroup));
     sections.push({
       id: `Q${qn++}`, part: "subjective", type: "short", title: `Write short answers to any ${attempt} questions.`, instruction: "",
-      given: ids.length, attempt, marksEach: 2,
-      slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks: 2, pick: id })),
+      given: ids.length, attempt, marksEach: opts.shortMarks ?? 2,
+      slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks: opts.shortMarks ?? 2, pick: id })),
     });
     g += ids.length;
   }
@@ -363,7 +365,8 @@ export function shortRuleOf(pattern: BoardPattern): { group: number; attempt: nu
 /** Paper rules for a subject: short-question groups follow the board pattern. */
 export function optionsFor(pattern: BoardPattern, base: CustomOptions): CustomOptions {
   const r = shortRuleOf(pattern);
-  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt };
+  const sm = (pattern.sections.find((x) => x.type === "short") as McqOrShortSection | undefined)?.marks_each;
+  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt, ...(sm && sm !== 2 ? { shortMarks: sm } : {}) };
 }
 
 /** Ready-made test sizes for a subject. The full-book test matches the board paper's counts. */

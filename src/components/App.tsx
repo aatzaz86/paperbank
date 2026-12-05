@@ -153,7 +153,7 @@ export function App() {
                 </button>
               );
             })}
-            {["Sindh boards", "KPK boards", "Balochistan Board"].map((n) => (
+            {["KPK boards", "Balochistan Board"].map((n) => (
               <button key={n} type="button" className="card soon" disabled>
                 <span className="cname">{n}</span>
                 <span className="cmeta">Coming soon</span>
