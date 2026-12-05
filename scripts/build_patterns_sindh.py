@@ -56,7 +56,25 @@ def bio9():
                          "Board of Secondary Education Karachi, SSC-I annual examination 2026, Biology (Theory); ZUEB Grade IX Biology exam syllabus 2025 (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6)")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9()]}
+M9_UNITS = [(1, "Real and Complex Numbers"), (2, "Ratio and Proportion"), (3, "Algebraic Expressions and Algebraic Formulas"), (4, "Factorization"),
+            (5, "Linear Equations and Inequalities"), (6, "Sets and Functions"), (7, "Basic Statistics"), (8, "Linear Graphs and their Applications"),
+            (9, "Pythagoras' Theorem"), (10, "Congruent Triangles"), (11, "Parallelograms and Triangles"), (12, "Line Bisectors and Angle Bisectors"),
+            (13, "Sides and Angles of a Triangle"), (14, "Projection of a Side of a Triangle"), (15, "Practical Geometry (Triangles)")]
+
+
+def m9():
+    # ZUEB Grade IX Mathematics exam syllabus 2025 (Sindh uniform scheme): 75 marks, no practical. A: 25 MCQs (1 each).
+    # B: ten constructed-response questions of 5 marks; the paper offers a choice (12 given, attempt 10). No long questions.
+    mcq = {1: 3, 2: 1, 3: 5, 4: 2, 5: 1, 6: 3, 7: 2, 8: 2, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 0}  # weights 12, 3, 20, 6, 6, 12, 9, 9, 2-5 %
+    short = {1: 1, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 11: 1, 13: 1, 15: 1}
+    p = chapter_paper("mathematics", "Mathematics", 9, M9_UNITS, 75, mcq, short, 12, 10, 5, [], 0, 0,
+                      "ZUEB Grade IX Mathematics exam syllabus 2025, Sindh uniform scheme (25 MCQ x 1, 10 CRQ x 5 = 75); Board of Secondary Education Karachi SSC-I 2026",
+                      time=(30, 150))
+    del p["choice_groups"]
+    return p
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

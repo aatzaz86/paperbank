@@ -373,17 +373,19 @@ export function optionsFor(pattern: BoardPattern, base: CustomOptions): CustomOp
 export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: TestSize; opts: CustomOptions } {
   const r = shortRuleOf(pattern);
   const mcqGiven = (pattern.sections.find((x) => x.type === "mcq") as McqOrShortSection | undefined)?.given ?? 12;
-  const longs = pattern.sections.filter((x) => x.type === "long").length || 3;
-  const longAttempt = Object.values(pattern.choice_groups ?? {}).reduce((n, g) => n + g.attempt, 0) || 2;
+  // a paper of MCQs and short questions only (Sindh mathematics 9: 25 MCQs + 10 of 12 five-mark questions) has no long questions in its tests
+  const noLong = pattern.sections.every((x) => x.type === "mcq" || x.type === "short");
+  const longs = noLong ? 0 : pattern.sections.filter((x) => x.type === "long").length || 3;
+  const longAttempt = noLong ? 0 : Object.values(pattern.choice_groups ?? {}).reduce((n, g) => n + g.attempt, 0) || 2;
   const shorts = pattern.sections.filter((x) => x.type === "short") as McqOrShortSection[];
   // the full-book test copies the board's short sections when they differ in size (Pakistan Studies 12/8, 12/8, 13/9)
   // (or when there are not three short sections, e.g. Pakistan Studies 12: two groups of 9/6)
   const uneven = shorts.length !== 3 || shorts.some((x) => x.given !== r.group || x.attempt !== r.attempt);
   const size: TestSize =
-    scope === "chapter" ? { mcq: 8, short: r.group, long: 2 } :
+    scope === "chapter" ? { mcq: 8, short: r.group, long: noLong ? 0 : 2 } :
     // half book and full book are both full papers (the subject's full marks), like the board paper
     { mcq: mcqGiven, short: uneven ? shorts.reduce((n, x) => n + x.given, 0) : 3 * r.group, long: longs };
-  const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "chapter" ? TEST_OPTIONS.chapter.longAttempt : longAttempt });
+  const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "chapter" && !noLong ? TEST_OPTIONS.chapter.longAttempt : longAttempt });
   if (uneven && scope !== "chapter") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt }));
   // computer: every test is laid out like the board paper (10 MCQs, three groups of 6 short attempt 4, long 2 of 3 = 50 marks)
   if (longSameChapter(pattern) && scope === "chapter") {

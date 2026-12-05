@@ -643,6 +643,141 @@
      ]
     }
    }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 9,
+   "total": 75,
+   "time": {
+    "objective_min": 30,
+    "subjective_min": 150
+   },
+   "source": "ZUEB Grade IX Mathematics exam syllabus 2025, Sindh uniform scheme (25 MCQ x 1, 10 CRQ x 5 = 75); Board of Secondary Education Karachi SSC-I 2026",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Real and Complex Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Ratio and Proportion",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Algebraic Expressions and Algebraic Formulas",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Factorization",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Linear Equations and Inequalities",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Sets and Functions",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Basic Statistics",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Linear Graphs and their Applications",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Pythagoras' Theorem",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Congruent Triangles",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Parallelograms and Triangles",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Line Bisectors and Angle Bisectors",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Sides and Angles of a Triangle",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Projection of a Side of a Triangle",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Practical Geometry (Triangles)",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 25,
+     "attempt": 25,
+     "from_chapters": {
+      "1": 3,
+      "2": 1,
+      "3": 5,
+      "4": 2,
+      "5": 1,
+      "6": 3,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 5,
+     "given": 12,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "11": 1,
+      "13": 1,
+      "15": 1
+     }
+    }
+   ]
   }
  ]
 }
