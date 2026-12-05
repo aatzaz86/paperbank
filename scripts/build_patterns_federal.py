@@ -461,6 +461,22 @@ def ph11():
                    ", 6 marks each", mcq_mark=0.5, n_mcq=80, n_straight=56, total=80, erq_mark=6, time=(100, 80), srq_mark=4)
 
 
+M11_UNITS = [(1, "Complex Numbers"), (2, "Matrices and Determinants"), (3, "Sequences and Series"), (4, "Mathematical Induction and Binomial Theorem"),
+             (5, "Division of Polynomials"), (6, "Vectors in Space"), (7, "Fundamental Law of Trigonometry"), (8, "Trigonometric Functions"),
+             (9, "Permutation and Combination")]
+# Mathematics HSSC-I, 50% MCQ pattern (FBISE 2026): 64 MCQs x 0.75 (40 straight, 24 in six situation sets), 7 SRQs x 4, 3 ERQs x 8.
+M11_MCQ = {1: (3, 4), 2: (3, 4), 3: (4, 4), 4: (4, 0), 5: (3, 0), 6: (6, 4), 7: (6, 0), 8: (5, 4), 9: (6, 4)}
+M11_SRQ = [(1, 2), (3, 1), (6, 5), (9, 6), (7, 3), (9, 8), (8, 9)]
+M11_ERQ = [(2, 4), (3, 5), (6, 7)]
+
+
+def m11():
+    return federal("mathematics", "Mathematics", 11, M11_UNITS, M11_MCQ, M11_SRQ, M11_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Mathematics HSSC-I, 50% MCQs & 50% Descriptive (2026)",
+                   "Total 100 marks. Section A: 64 MCQs of 0.75 mark (40 straight, 24 situation-based), 1 hour 40 minutes. Section B: 7 short response questions of 4 marks, Section C: 3 extended response questions of 8 marks, each with an internal choice (OR), 1 hour 20 minutes. Units are the topics of the Assessment Framework.",
+                   ", 8 marks each", mcq_mark=0.75, n_mcq=64, n_straight=40, total=100, erq_mark=8, time=(100, 80), srq_mark=4)
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -468,7 +484,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

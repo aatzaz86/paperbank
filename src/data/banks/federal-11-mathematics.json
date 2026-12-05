@@ -1,0 +1,2310 @@
+{
+ "board": "federal",
+ "class": 11,
+ "subject": "mathematics",
+ "textbook": "FBISE Assessment Framework and Model Question Paper, Mathematics HSSC-I, 50% MCQs (NCP 2022-23); National Book Foundation Mathematics 11",
+ "mcq": [
+  {
+   "id": "F11M-M001",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "i⁷ equals:",
+   "o": [
+    "−i",
+    "−1",
+    "1",
+    "i"
+   ],
+   "a": 0,
+   "why": "i⁴ = 1, i³ = −i.",
+   "slo": "M-11-A-01"
+  },
+  {
+   "id": "F11M-M002",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The conjugate of 3 − 4i is:",
+   "o": [
+    "3 + 4i",
+    "−3 − 4i",
+    "−3 + 4i",
+    "4 − 3i"
+   ],
+   "a": 0,
+   "why": "Change sign of imaginary part.",
+   "slo": "M-11-A-02"
+  },
+  {
+   "id": "F11M-M003",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The modulus of 3 + 4i is:",
+   "o": [
+    "25",
+    "1",
+    "5",
+    "7"
+   ],
+   "a": 2,
+   "why": "√(9 + 16).",
+   "slo": "M-11-A-02"
+  },
+  {
+   "id": "F11M-M004",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "(1 + i)² equals:",
+   "o": [
+    "2i",
+    "2",
+    "1 + 2i",
+    "0"
+   ],
+   "a": 0,
+   "why": "1 + 2i + i².",
+   "slo": "M-11-A-03"
+  },
+  {
+   "id": "F11M-M005",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "1/i equals:",
+   "o": [
+    "i",
+    "−1",
+    "−i",
+    "1"
+   ],
+   "a": 2,
+   "why": "Multiply by i/i.",
+   "slo": "M-11-A-03"
+  },
+  {
+   "id": "F11M-M006",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The argument of 1 + i is:",
+   "o": [
+    "π/4",
+    "π/2",
+    "π/3",
+    "0"
+   ],
+   "a": 0,
+   "why": "tan⁻¹(1).",
+   "slo": "M-11-A-02"
+  },
+  {
+   "id": "F11M-M007",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Consider the equation z² + 4 = 0. Its roots are:",
+   "o": [
+    "±4i",
+    "±2",
+    "±2i",
+    "2 ± i"
+   ],
+   "a": 2,
+   "why": "z² = −4.",
+   "slo": "M-11-A-04"
+  },
+  {
+   "id": "F11M-M008",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For z² + 4 = 0, the sum of the roots is:",
+   "o": [
+    "−4",
+    "4i",
+    "0",
+    "4"
+   ],
+   "a": 2,
+   "why": "2i + (−2i).",
+   "slo": "M-11-A-04"
+  },
+  {
+   "id": "F11M-M009",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For z² + 4 = 0, the product of the roots is:",
+   "o": [
+    "2i",
+    "4",
+    "−4",
+    "0"
+   ],
+   "a": 1,
+   "why": "(2i)(−2i).",
+   "slo": "M-11-A-04"
+  },
+  {
+   "id": "F11M-M010",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The modulus of each root of z² + 4 = 0 is:",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "√2"
+   ],
+   "a": 1,
+   "why": "|2i|.",
+   "slo": "M-11-A-04"
+  },
+  {
+   "id": "F11M-M011",
+   "kind": "obj_s",
+   "ch": 1,
+   "sec": "A-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The roots of z² − 2z + 5 = 0 are:",
+   "o": [
+    "1 ± i",
+    "1 ± 2i",
+    "−1 ± 2i",
+    "2 ± i"
+   ],
+   "a": 1,
+   "why": "Quadratic formula.",
+   "slo": "M-11-A-04"
+  },
+  {
+   "id": "F11M-M012",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "A-06",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The determinant of [[2, 3], [1, 4]] is:",
+   "o": [
+    "8",
+    "11",
+    "5",
+    "−5"
+   ],
+   "a": 2,
+   "why": "8 − 3.",
+   "slo": "M-11-A-06"
+  },
+  {
+   "id": "F11M-M013",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "A-06",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A square matrix whose determinant is zero is called:",
+   "o": [
+    "Identity",
+    "Symmetric",
+    "Non-singular",
+    "Singular"
+   ],
+   "a": 3,
+   "why": "No inverse.",
+   "slo": "M-11-A-06"
+  },
+  {
+   "id": "F11M-M014",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "If A is 2 × 3 and B is 3 × 4, the order of AB is:",
+   "o": [
+    "Not defined",
+    "2 × 4",
+    "3 × 3",
+    "4 × 2"
+   ],
+   "a": 1,
+   "why": "Rows of A × columns of B.",
+   "slo": "M-11-A-05"
+  },
+  {
+   "id": "F11M-M015",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "(AB)ᵗ equals:",
+   "o": [
+    "AᵗBᵗ",
+    "BᵗAᵗ",
+    "AB",
+    "BA"
+   ],
+   "a": 1,
+   "why": "Reversal law.",
+   "slo": "M-11-A-05"
+  },
+  {
+   "id": "F11M-M016",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "A-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The inverse of [[2, 1], [5, 3]] is:",
+   "o": [
+    "[[−3, 1], [5, −2]]",
+    "[[3, −1], [−5, 2]]",
+    "[[2, −1], [−5, 3]]",
+    "[[3, 1], [5, 2]]"
+   ],
+   "a": 1,
+   "why": "det = 1.",
+   "slo": "M-11-A-07"
+  },
+  {
+   "id": "F11M-M017",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "A-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A homogeneous system AX = 0 has a non-trivial solution when:",
+   "o": [
+    "A is identity",
+    "|A| = 0",
+    "|A| ≠ 0",
+    "A is diagonal"
+   ],
+   "a": 1,
+   "why": "Singular.",
+   "slo": "M-11-A-08"
+  },
+  {
+   "id": "F11M-M018",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A shop sells two items over two days. Sales matrix S = [[2, 3], [4, 1]] (rows: days, columns: items) and price matrix P = [[50], [20]] (rupees). Day 1 revenue is:",
+   "o": [
+    "Rs 380",
+    "Rs 160",
+    "Rs 220",
+    "Rs 100"
+   ],
+   "a": 1,
+   "why": "2(50) + 3(20).",
+   "slo": "M-11-A-05"
+  },
+  {
+   "id": "F11M-M019",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For the shop with S = [[2, 3], [4, 1]] and P = [[50], [20]], day 2 revenue is:",
+   "o": [
+    "Rs 220",
+    "Rs 160",
+    "Rs 230",
+    "Rs 120"
+   ],
+   "a": 0,
+   "why": "4(50) + 1(20).",
+   "slo": "M-11-A-05"
+  },
+  {
+   "id": "F11M-M020",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For the same shop, the total revenue over both days is:",
+   "o": [
+    "Rs 380",
+    "Rs 400",
+    "Rs 340",
+    "Rs 220"
+   ],
+   "a": 0,
+   "why": "160 + 220.",
+   "slo": "M-11-A-05"
+  },
+  {
+   "id": "F11M-M021",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "A-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The determinant of the sales matrix S = [[2, 3], [4, 1]] is:",
+   "o": [
+    "−14",
+    "10",
+    "−10",
+    "14"
+   ],
+   "a": 2,
+   "why": "2 − 12.",
+   "slo": "M-11-A-06"
+  },
+  {
+   "id": "F11M-M022",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "A-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The transpose of S = [[2, 3], [4, 1]] is:",
+   "o": [
+    "[[2, 4], [3, 1]]",
+    "[[2, 3], [4, 1]]",
+    "[[3, 2], [1, 4]]",
+    "[[1, 3], [4, 2]]"
+   ],
+   "a": 0,
+   "why": "Rows become columns.",
+   "slo": "M-11-A-05"
+  },
+  {
+   "id": "F11M-M023",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-09",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The nth term of the A.P. 3, 7, 11, ... is:",
+   "o": [
+    "4n + 3",
+    "4n − 1",
+    "3n + 4",
+    "n + 3"
+   ],
+   "a": 1,
+   "why": "a + (n − 1)d.",
+   "slo": "M-11-A-09"
+  },
+  {
+   "id": "F11M-M024",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-10",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The sum of the first 10 natural numbers is:",
+   "o": [
+    "55",
+    "100",
+    "45",
+    "50"
+   ],
+   "a": 0,
+   "why": "n(n + 1)/2.",
+   "slo": "M-11-A-10"
+  },
+  {
+   "id": "F11M-M025",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-12",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The geometric mean of 4 and 9 is:",
+   "o": [
+    "36",
+    "6.5",
+    "13",
+    "6"
+   ],
+   "a": 3,
+   "why": "√36.",
+   "slo": "M-11-A-12"
+  },
+  {
+   "id": "F11M-M026",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-13",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The sum to infinity of 1 + ½ + ¼ + ... is:",
+   "o": [
+    "1.5",
+    "1",
+    "2",
+    "∞"
+   ],
+   "a": 2,
+   "why": "a/(1 − r).",
+   "slo": "M-11-A-13"
+  },
+  {
+   "id": "F11M-M027",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-14",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A sequence is a harmonic progression if the reciprocals of its terms form a(n):",
+   "o": [
+    "Fibonacci sequence",
+    "A.P.",
+    "G.P.",
+    "Constant sequence"
+   ],
+   "a": 1,
+   "why": "Definition.",
+   "slo": "M-11-A-14"
+  },
+  {
+   "id": "F11M-M028",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The 10th term of the G.P. 2, 4, 8, ... is:",
+   "o": [
+    "2048",
+    "20",
+    "512",
+    "1024"
+   ],
+   "a": 3,
+   "why": "2 × 2⁹.",
+   "slo": "M-11-A-11"
+  },
+  {
+   "id": "F11M-M029",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "A-10",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The arithmetic mean of 6 and 14 is:",
+   "o": [
+    "8",
+    "20",
+    "84",
+    "10"
+   ],
+   "a": 3,
+   "why": "(6 + 14)/2.",
+   "slo": "M-11-A-10"
+  },
+  {
+   "id": "F11M-M030",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "A-10",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Ali saves Rs 100 in the first week and Rs 20 more each week than the week before. His savings in the 10th week are:",
+   "o": [
+    "Rs 280",
+    "Rs 260",
+    "Rs 300",
+    "Rs 200"
+   ],
+   "a": 0,
+   "why": "100 + 9 × 20.",
+   "slo": "M-11-A-10"
+  },
+  {
+   "id": "F11M-M031",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "A-10",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "With the same plan (Rs 100, increasing Rs 20 a week), Ali's total savings in 10 weeks are:",
+   "o": [
+    "Rs 2800",
+    "Rs 1900",
+    "Rs 1800",
+    "Rs 1000"
+   ],
+   "a": 1,
+   "why": "(10/2)(200 + 180).",
+   "slo": "M-11-A-10"
+  },
+  {
+   "id": "F11M-M032",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "A-10",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In which week will Ali (starting Rs 100, +Rs 20 weekly) save exactly Rs 400?",
+   "o": [
+    "14th",
+    "20th",
+    "16th",
+    "15th"
+   ],
+   "a": 2,
+   "why": "100 + 20(n − 1) = 400.",
+   "slo": "M-11-A-10"
+  },
+  {
+   "id": "F11M-M033",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "A-09",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Ali's weekly savings 100, 120, 140, ... form a(n):",
+   "o": [
+    "Geometric progression",
+    "Constant sequence",
+    "Harmonic progression",
+    "Arithmetic progression"
+   ],
+   "a": 3,
+   "why": "Common difference 20.",
+   "slo": "M-11-A-09"
+  },
+  {
+   "id": "F11M-M034",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "A-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Sara instead doubles her savings each week, starting with Rs 10. In the 6th week she saves:",
+   "o": [
+    "Rs 60",
+    "Rs 160",
+    "Rs 320",
+    "Rs 640"
+   ],
+   "a": 2,
+   "why": "10 × 2⁵.",
+   "slo": "M-11-A-11"
+  },
+  {
+   "id": "F11M-M035",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-16",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The number of terms in the expansion of (a + b)⁸ is:",
+   "o": [
+    "8",
+    "9",
+    "16",
+    "7"
+   ],
+   "a": 1,
+   "why": "n + 1.",
+   "slo": "M-11-A-16"
+  },
+  {
+   "id": "F11M-M036",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The middle term of (x + y)⁶ is:",
+   "o": [
+    "15x²y⁴",
+    "6x⁵y",
+    "20x²y⁴",
+    "20x³y³"
+   ],
+   "a": 3,
+   "why": "T₄ = ⁶C₃x³y³.",
+   "slo": "M-11-A-17"
+  },
+  {
+   "id": "F11M-M037",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The sum of the binomial coefficients of (1 + x)⁵ is:",
+   "o": [
+    "32",
+    "10",
+    "25",
+    "16"
+   ],
+   "a": 0,
+   "why": "2⁵.",
+   "slo": "M-11-A-17"
+  },
+  {
+   "id": "F11M-M038",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-16",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The general term of (a + b)ⁿ is:",
+   "o": [
+    "ⁿCᵣ aⁿ⁻ʳ bʳ",
+    "ⁿCᵣ aʳ bʳ",
+    "n! aⁿ bⁿ",
+    "ⁿPᵣ aⁿ⁻ʳ bʳ"
+   ],
+   "a": 0,
+   "why": "Tᵣ₊₁.",
+   "slo": "M-11-A-16"
+  },
+  {
+   "id": "F11M-M039",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-15",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The first step of mathematical induction is to:",
+   "o": [
+    "Assume it for all n",
+    "Verify the statement for n = 1",
+    "Check a large n",
+    "Prove it for n = 0 only"
+   ],
+   "a": 1,
+   "why": "Base case.",
+   "slo": "M-11-A-15"
+  },
+  {
+   "id": "F11M-M040",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The coefficient of x² in (1 + x)⁵ is:",
+   "o": [
+    "10",
+    "1",
+    "20",
+    "5"
+   ],
+   "a": 0,
+   "why": "⁵C₂.",
+   "slo": "M-11-A-17"
+  },
+  {
+   "id": "F11M-M041",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "A-18",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For small x, (1 + x)ⁿ is approximately:",
+   "o": [
+    "1 + nx",
+    "1 − nx",
+    "1 + x",
+    "nx"
+   ],
+   "a": 0,
+   "why": "First two terms.",
+   "slo": "M-11-A-18"
+  },
+  {
+   "id": "F11M-M042",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "A-20",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The remainder when x³ − 2x + 1 is divided by x − 1 is:",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "2"
+   ],
+   "a": 2,
+   "why": "f(1) = 0.",
+   "slo": "M-11-A-20"
+  },
+  {
+   "id": "F11M-M043",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "A-20",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "By the Remainder Theorem, when f(x) is divided by x − a, the remainder is:",
+   "o": [
+    "a",
+    "0",
+    "f(−a)",
+    "f(a)"
+   ],
+   "a": 3,
+   "why": "Statement.",
+   "slo": "M-11-A-20"
+  },
+  {
+   "id": "F11M-M044",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "A-21",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "If f(2) = 0, then a factor of f(x) is:",
+   "o": [
+    "x − 2",
+    "2x",
+    "x + 2",
+    "x² − 2"
+   ],
+   "a": 0,
+   "why": "Factor Theorem.",
+   "slo": "M-11-A-21"
+  },
+  {
+   "id": "F11M-M045",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "A-20",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The remainder when x² + 3x + 5 is divided by x + 1 is:",
+   "o": [
+    "9",
+    "5",
+    "1",
+    "3"
+   ],
+   "a": 3,
+   "why": "f(−1) = 1 − 3 + 5.",
+   "slo": "M-11-A-20"
+  },
+  {
+   "id": "F11M-M046",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "A-19",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Synthetic division is used when the divisor is of the form:",
+   "o": [
+    "x − a",
+    "ax² + bx",
+    "x² + a",
+    "Any polynomial"
+   ],
+   "a": 0,
+   "why": "Linear, monic.",
+   "slo": "M-11-A-19"
+  },
+  {
+   "id": "F11M-M047",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "A-19",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "When a polynomial of degree 4 is divided by a polynomial of degree 1, the quotient has degree:",
+   "o": [
+    "3",
+    "5",
+    "4",
+    "1"
+   ],
+   "a": 0,
+   "why": "4 − 1.",
+   "slo": "M-11-A-19"
+  },
+  {
+   "id": "F11M-M048",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The magnitude of 2i − j + 2k is:",
+   "o": [
+    "9",
+    "5",
+    "√5",
+    "3"
+   ],
+   "a": 3,
+   "why": "√(4 + 1 + 4).",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M049",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "i · j equals:",
+   "o": [
+    "1",
+    "−1",
+    "0",
+    "k"
+   ],
+   "a": 2,
+   "why": "Perpendicular.",
+   "slo": "M-11-B-02"
+  },
+  {
+   "id": "F11M-M050",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "i × j equals:",
+   "o": [
+    "1",
+    "−k",
+    "k",
+    "0"
+   ],
+   "a": 2,
+   "why": "Right-hand rule.",
+   "slo": "M-11-B-03"
+  },
+  {
+   "id": "F11M-M051",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The unit vector along 3i + 4k is:",
+   "o": [
+    "(3i + 4k)/7",
+    "(3i + 4k)/5",
+    "3i + 4k",
+    "(3i + 4k)/25"
+   ],
+   "a": 1,
+   "why": "Divide by magnitude.",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M052",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Two non-zero vectors are perpendicular if their:",
+   "o": [
+    "Sum is zero",
+    "Cross product is zero",
+    "Dot product is zero",
+    "Magnitudes are equal"
+   ],
+   "a": 2,
+   "why": "cos 90° = 0.",
+   "slo": "M-11-B-02"
+  },
+  {
+   "id": "F11M-M053",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The scalar triple product i · (j × k) equals:",
+   "o": [
+    "1",
+    "0",
+    "k",
+    "−1"
+   ],
+   "a": 0,
+   "why": "j × k = i.",
+   "slo": "M-11-B-04"
+  },
+  {
+   "id": "F11M-M054",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The volume of a parallelepiped with edges a, b, c is:",
+   "o": [
+    "a · b",
+    "|a · (b × c)|",
+    "|a × b|",
+    "|a| + |b| + |c|"
+   ],
+   "a": 1,
+   "why": "Triple product.",
+   "slo": "M-11-B-04"
+  },
+  {
+   "id": "F11M-M055",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The direction cosines l, m, n of a vector satisfy:",
+   "o": [
+    "lmn = 1",
+    "l² + m² + n² = 1",
+    "l + m + n = 1",
+    "l² + m² + n² = 0"
+   ],
+   "a": 1,
+   "why": "Unit vector.",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M056",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The area of a parallelogram with adjacent sides a and b is:",
+   "o": [
+    "|a × b|",
+    "|a||b|",
+    "½|a × b|",
+    "a · b"
+   ],
+   "a": 0,
+   "why": "Cross product.",
+   "slo": "M-11-B-03"
+  },
+  {
+   "id": "F11M-M057",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A drone hovers at position vector 2i + 3j + 6k metres from its base. Its distance from the base is:",
+   "o": [
+    "49 m",
+    "11 m",
+    "√13 m",
+    "7 m"
+   ],
+   "a": 3,
+   "why": "√(4 + 9 + 36).",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M058",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A drone moves from A(2i + 3j + 6k) to B(5i + 7j + 6k). Its displacement vector is:",
+   "o": [
+    "3i + 4j",
+    "−3i − 4j",
+    "3i + 4j + 6k",
+    "7i + 10j + 12k"
+   ],
+   "a": 0,
+   "why": "B − A.",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M059",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The distance flown by the drone from A(2, 3, 6) to B(5, 7, 6) is:",
+   "o": [
+    "12 m",
+    "25 m",
+    "7 m",
+    "5 m"
+   ],
+   "a": 3,
+   "why": "|3i + 4j|.",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M060",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The drone's displacement 3i + 4j and the wind 4i − 3j are:",
+   "o": [
+    "Equal",
+    "Perpendicular",
+    "Parallel",
+    "Opposite"
+   ],
+   "a": 1,
+   "why": "Dot product 0.",
+   "slo": "M-11-B-02"
+  },
+  {
+   "id": "F11M-M061",
+   "kind": "obj_s",
+   "ch": 6,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The unit vector in the drone's direction of travel 3i + 4j is:",
+   "o": [
+    "0.75i + j",
+    "0.6i + 0.8j",
+    "3i + 4j",
+    "0.8i + 0.6j"
+   ],
+   "a": 1,
+   "why": "Divide by 5.",
+   "slo": "M-11-B-01"
+  },
+  {
+   "id": "F11M-M062",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "cos(α − β) equals:",
+   "o": [
+    "cos α cos β − sin α sin β",
+    "sin α cos β − cos α sin β",
+    "cos α − cos β",
+    "cos α cos β + sin α sin β"
+   ],
+   "a": 3,
+   "why": "Fundamental law.",
+   "slo": "M-11-B-05"
+  },
+  {
+   "id": "F11M-M063",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "sin 2θ equals:",
+   "o": [
+    "sin²θ − cos²θ",
+    "2 sin θ cos θ",
+    "1 − 2 sin²θ",
+    "2 sin θ"
+   ],
+   "a": 1,
+   "why": "Double angle.",
+   "slo": "M-11-B-06"
+  },
+  {
+   "id": "F11M-M064",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "cos 2θ equals:",
+   "o": [
+    "1 + 2 sin²θ",
+    "2 cos θ",
+    "2 sin θ cos θ",
+    "1 − 2 sin²θ"
+   ],
+   "a": 3,
+   "why": "Double angle.",
+   "slo": "M-11-B-06"
+  },
+  {
+   "id": "F11M-M065",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "sin 75° equals:",
+   "o": [
+    "(√6 − √2)/4",
+    "(√3 + 1)/2",
+    "(√6 + √2)/4",
+    "√3/2"
+   ],
+   "a": 2,
+   "why": "sin(45° + 30°).",
+   "slo": "M-11-B-05"
+  },
+  {
+   "id": "F11M-M066",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "tan(45° + θ) equals:",
+   "o": [
+    "1 + tan θ",
+    "(1 + tan θ)/(1 − tan θ)",
+    "(1 − tan θ)/(1 + tan θ)",
+    "tan θ"
+   ],
+   "a": 1,
+   "why": "tan 45° = 1.",
+   "slo": "M-11-B-05"
+  },
+  {
+   "id": "F11M-M067",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "2 sin A cos B equals:",
+   "o": [
+    "cos(A + B) + cos(A − B)",
+    "sin(A + B) − sin(A − B)",
+    "sin(A + B) + sin(A − B)",
+    "cos(A − B) − cos(A + B)"
+   ],
+   "a": 2,
+   "why": "Product to sum.",
+   "slo": "M-11-B-07"
+  },
+  {
+   "id": "F11M-M068",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "cos 15° equals:",
+   "o": [
+    "1/2",
+    "(√6 + √2)/4",
+    "(√6 − √2)/4",
+    "(√3 − 1)/2"
+   ],
+   "a": 1,
+   "why": "cos(45° − 30°).",
+   "slo": "M-11-B-05"
+  },
+  {
+   "id": "F11M-M069",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "sin 3θ equals:",
+   "o": [
+    "3 sin θ − 4 sin³θ",
+    "sin θ (3 − sin²θ)",
+    "4 sin³θ − 3 sin θ",
+    "3 sin θ"
+   ],
+   "a": 0,
+   "why": "Triple angle.",
+   "slo": "M-11-B-06"
+  },
+  {
+   "id": "F11M-M070",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "tan 2θ equals:",
+   "o": [
+    "2 tan θ/(1 − tan²θ)",
+    "(1 − tan²θ)/2 tan θ",
+    "2 tan θ/(1 + tan²θ)",
+    "tan²θ"
+   ],
+   "a": 0,
+   "why": "Double angle.",
+   "slo": "M-11-B-06"
+  },
+  {
+   "id": "F11M-M071",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-09",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The period of sin x is:",
+   "o": [
+    "4π",
+    "π/2",
+    "2π",
+    "π"
+   ],
+   "a": 2,
+   "why": "Repeats every 2π.",
+   "slo": "M-11-B-09"
+  },
+  {
+   "id": "F11M-M072",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-09",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The period of tan x is:",
+   "o": [
+    "π",
+    "3π",
+    "π/2",
+    "2π"
+   ],
+   "a": 0,
+   "why": "Repeats every π.",
+   "slo": "M-11-B-09"
+  },
+  {
+   "id": "F11M-M073",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-09",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The period of sin 3x is:",
+   "o": [
+    "2π/3",
+    "π/3",
+    "6π",
+    "3π"
+   ],
+   "a": 0,
+   "why": "2π/k.",
+   "slo": "M-11-B-09"
+  },
+  {
+   "id": "F11M-M074",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-08",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The range of cos x is:",
+   "o": [
+    "[0, 1]",
+    "All real numbers",
+    "[−1, 1]",
+    "(−1, 1)"
+   ],
+   "a": 2,
+   "why": "Bounded.",
+   "slo": "M-11-B-08"
+  },
+  {
+   "id": "F11M-M075",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-10",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "sin x is an odd function because:",
+   "o": [
+    "sin x ≥ 0",
+    "sin(−x) = −sin x",
+    "It is periodic",
+    "sin(−x) = sin x"
+   ],
+   "a": 1,
+   "why": "Odd.",
+   "slo": "M-11-B-10"
+  },
+  {
+   "id": "F11M-M076",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-10",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "cos x is:",
+   "o": [
+    "Neither even nor odd",
+    "Not periodic",
+    "An odd function",
+    "An even function"
+   ],
+   "a": 3,
+   "why": "cos(−x) = cos x.",
+   "slo": "M-11-B-10"
+  },
+  {
+   "id": "F11M-M077",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-11",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The amplitude of y = 3 sin 2x is:",
+   "o": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "a": 3,
+   "why": "Coefficient.",
+   "slo": "M-11-B-11"
+  },
+  {
+   "id": "F11M-M078",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "tan x is undefined at:",
+   "o": [
+    "x = π/4",
+    "x = 0",
+    "Odd multiples of π/2",
+    "Multiples of π"
+   ],
+   "a": 2,
+   "why": "cos x = 0.",
+   "slo": "M-11-B-08"
+  },
+  {
+   "id": "F11M-M079",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The voltage in an AC circuit is V = 220 sin(100πt) volts. Its amplitude is:",
+   "o": [
+    "311 V",
+    "220 V",
+    "100 V",
+    "110 V"
+   ],
+   "a": 1,
+   "why": "Coefficient.",
+   "slo": "M-11-B-11"
+  },
+  {
+   "id": "F11M-M080",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-09",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For V = 220 sin(100πt), the period is:",
+   "o": [
+    "0.02 s",
+    "100 s",
+    "50 s",
+    "0.01 s"
+   ],
+   "a": 0,
+   "why": "2π/100π.",
+   "slo": "M-11-B-09"
+  },
+  {
+   "id": "F11M-M081",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-09",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For V = 220 sin(100πt), the frequency is:",
+   "o": [
+    "25 Hz",
+    "100 Hz",
+    "50 Hz",
+    "220 Hz"
+   ],
+   "a": 2,
+   "why": "1/T.",
+   "slo": "M-11-B-09"
+  },
+  {
+   "id": "F11M-M082",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For V = 220 sin(100πt), the voltage at t = 0.005 s is:",
+   "o": [
+    "0 V",
+    "110 V",
+    "−220 V",
+    "220 V"
+   ],
+   "a": 3,
+   "why": "sin(π/2) = 1.",
+   "slo": "M-11-B-11"
+  },
+  {
+   "id": "F11M-M083",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For V = 220 sin(100πt), the voltage at t = 0.01 s is:",
+   "o": [
+    "−220 V",
+    "0 V",
+    "110 V",
+    "220 V"
+   ],
+   "a": 1,
+   "why": "sin π = 0.",
+   "slo": "M-11-B-11"
+  },
+  {
+   "id": "F11M-M084",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "5! equals:",
+   "o": [
+    "120",
+    "720",
+    "24",
+    "60"
+   ],
+   "a": 0,
+   "why": "5 × 4 × 3 × 2 × 1.",
+   "slo": "M-11-C-01"
+  },
+  {
+   "id": "F11M-M085",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "⁶P₂ equals:",
+   "o": [
+    "15",
+    "36",
+    "12",
+    "30"
+   ],
+   "a": 3,
+   "why": "6 × 5.",
+   "slo": "M-11-C-02"
+  },
+  {
+   "id": "F11M-M086",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "⁶C₂ equals:",
+   "o": [
+    "15",
+    "30",
+    "12",
+    "6"
+   ],
+   "a": 0,
+   "why": "30/2.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M087",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "0! equals:",
+   "o": [
+    "Undefined",
+    "1",
+    "0",
+    "∞"
+   ],
+   "a": 1,
+   "why": "Convention.",
+   "slo": "M-11-C-01"
+  },
+  {
+   "id": "F11M-M088",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The number of arrangements of the letters of LEVEL is:",
+   "o": [
+    "30",
+    "120",
+    "60",
+    "20"
+   ],
+   "a": 0,
+   "why": "5!/(2! 2!).",
+   "slo": "M-11-C-02"
+  },
+  {
+   "id": "F11M-M089",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "5 people can sit around a round table in:",
+   "o": [
+    "5 ways",
+    "24 ways",
+    "120 ways",
+    "60 ways"
+   ],
+   "a": 1,
+   "why": "(n − 1)!.",
+   "slo": "M-11-C-02"
+  },
+  {
+   "id": "F11M-M090",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "ⁿCᵣ equals:",
+   "o": [
+    "ⁿCᵣ₋₁",
+    "ⁿPᵣ",
+    "r!",
+    "ⁿCₙ₋ᵣ"
+   ],
+   "a": 3,
+   "why": "Symmetry.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M091",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "¹⁰C₀ equals:",
+   "o": [
+    "1",
+    "0",
+    "10",
+    "Undefined"
+   ],
+   "a": 0,
+   "why": "One way to choose none.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M092",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The number of 3-digit numbers formed from 1, 2, 3, 4, 5 without repetition is:",
+   "o": [
+    "120",
+    "60",
+    "10",
+    "125"
+   ],
+   "a": 1,
+   "why": "⁵P₃.",
+   "slo": "M-11-C-02"
+  },
+  {
+   "id": "F11M-M093",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A committee of 3 is chosen from a class of 6 boys and 4 girls. The number of possible committees is:",
+   "o": [
+    "210",
+    "720",
+    "60",
+    "120"
+   ],
+   "a": 3,
+   "why": "¹⁰C₃.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M094",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "From 6 boys and 4 girls, the number of 3-member committees with only boys is:",
+   "o": [
+    "60",
+    "20",
+    "120",
+    "4"
+   ],
+   "a": 1,
+   "why": "⁶C₃.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M095",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "From 6 boys and 4 girls, the number of 3-member committees with exactly one girl is:",
+   "o": [
+    "15",
+    "40",
+    "60",
+    "20"
+   ],
+   "a": 2,
+   "why": "⁴C₁ × ⁶C₂.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M096",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "From 6 boys and 4 girls, the number of 3-member committees with at least one girl is:",
+   "o": [
+    "100",
+    "80",
+    "60",
+    "116"
+   ],
+   "a": 0,
+   "why": "120 − 20.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-M097",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The committee of 3 chooses a president, secretary and treasurer from its members. The number of ways is:",
+   "o": [
+    "3",
+    "1",
+    "6",
+    "9"
+   ],
+   "a": 2,
+   "why": "3!.",
+   "slo": "M-11-C-02"
+  }
+ ],
+ "short": [
+  {
+   "id": "F11M-S001",
+   "kind": "srq",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find real x and y if (x + iy)(2 − 3i) = 4 + i.",
+   "ans": "x + iy = (4 + i)/(2 − 3i) = (4 + i)(2 + 3i)/13 = (5 + 14i)/13, so x = 5/13, y = 14/13.",
+   "slo": "M-11-A-03"
+  },
+  {
+   "id": "F11M-S002",
+   "kind": "srq",
+   "ch": 1,
+   "sec": "A-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find the square roots of 5 + 12i.",
+   "ans": "Let (a + bi)² = 5 + 12i: a² − b² = 5, 2ab = 12 ⇒ a = 3, b = 2. Square roots ±(3 + 2i).",
+   "slo": "M-11-A-03"
+  },
+  {
+   "id": "F11M-S003",
+   "kind": "srq",
+   "ch": 1,
+   "sec": "A-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "If z = 2 + 3i, show that z·z̄ = |z|².",
+   "ans": "z·z̄ = (2 + 3i)(2 − 3i) = 4 + 9 = 13 and |z|² = 2² + 3² = 13.",
+   "slo": "M-11-A-02"
+  },
+  {
+   "id": "F11M-S004",
+   "kind": "srq",
+   "ch": 2,
+   "sec": "A-07",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Find A⁻¹ using row operations, where A = [[1, 2, 1], [0, 1, 3], [3, 7, 7]].",
+   "ans": "|A| = 1. Reducing [A | I] gives A⁻¹ = [[−14, −7, 5], [9, 4, −3], [−3, −1, 1]].",
+   "slo": "M-11-A-07"
+  },
+  {
+   "id": "F11M-S005",
+   "kind": "srq",
+   "ch": 2,
+   "sec": "A-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Solve by Cramer's rule: 2x + y = 5, x − y = 1.",
+   "ans": "D = −3, Dₓ = −6, D_y = −3 ⇒ x = 2, y = 1.",
+   "slo": "M-11-A-08"
+  },
+  {
+   "id": "F11M-S006",
+   "kind": "srq",
+   "ch": 2,
+   "sec": "A-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Without expanding, show that the determinant [[1, a, b + c], [1, b, c + a], [1, c, a + b]] = 0.",
+   "ans": "Add column 2 to column 3: column 3 becomes a + b + c in every row, a multiple of column 1, so the determinant is 0.",
+   "slo": "M-11-A-06"
+  },
+  {
+   "id": "F11M-E007",
+   "kind": "erq",
+   "ch": 2,
+   "sec": "A-08",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "For the system 3x + y − βz = 0, 4x − 2y − 3z = 0, 2x + 4y + βz = 0, find β so that the system has a non-trivial solution, and solve it.",
+   "ans": "Determinant = 30 − 30β = 0 ⇒ β = 1. With β = 1: z = 3x + y and 4x − 2y − 3z = 0 give y = −x, z = 2x. Solution x = t, y = −t, z = 2t.",
+   "slo": "M-11-A-08"
+  },
+  {
+   "id": "F11M-E008",
+   "kind": "erq",
+   "ch": 2,
+   "sec": "A-08",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Solve the system x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 by the matrix inverse method.",
+   "ans": "|A| = 7 (non-singular); X = A⁻¹B gives x = 1, y = 2, z = 3 (check: 1 + 2 + 3 = 6; 2 − 2 + 3 = 3; 1 + 4 − 3 = 2).",
+   "slo": "M-11-A-08"
+  },
+  {
+   "id": "F11M-S009",
+   "kind": "srq",
+   "ch": 3,
+   "sec": "A-14",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The 2nd term of an H.P. is 1/5 and the 5th term is 1/11. Find its 12th term.",
+   "ans": "Reciprocals form an A.P.: a + d = 5, a + 4d = 11 ⇒ d = 2, a = 3. 12th A.P. term = 3 + 11(2) = 25, so the 12th H.P. term is 1/25.",
+   "slo": "M-11-A-14"
+  },
+  {
+   "id": "F11M-S010",
+   "kind": "srq",
+   "ch": 3,
+   "sec": "A-10",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In an A.P., Sₙ = 3n + tn². If S₄ = 28, find t, the first term and the common difference.",
+   "ans": "12 + 16t = 28 ⇒ t = 1. a = S₁ = 4; S₂ = 10 ⇒ a₂ = 6 ⇒ d = 2.",
+   "slo": "M-11-A-10"
+  },
+  {
+   "id": "F11M-S011",
+   "kind": "srq",
+   "ch": 3,
+   "sec": "A-12",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Insert three arithmetic means between 2 and 18.",
+   "ans": "18 = 2 + 4d ⇒ d = 4: the means are 6, 10, 14.",
+   "slo": "M-11-A-12"
+  },
+  {
+   "id": "F11M-E012",
+   "kind": "erq",
+   "ch": 3,
+   "sec": "A-13",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "For the series 1 + 4/5 + 7/5² + 10/5³ + ...: (i) write its nth term (ii) find its sum to infinity.",
+   "ans": "(i) Numerators form an A.P. (1, 4, 7, ...) and denominators a G.P., so Tₙ = (3n − 2)/5ⁿ⁻¹. (ii) S = 1 + 4/5 + 7/25 + ...; S/5 = 1/5 + 4/25 + ...; S − S/5 = 1 + 3(1/5 + 1/25 + ...) = 1 + 3/4 = 7/4 ⇒ (4/5)S = 7/4 ⇒ S = 35/16.",
+   "slo": "M-11-A-13"
+  },
+  {
+   "id": "F11M-E013",
+   "kind": "erq",
+   "ch": 3,
+   "sec": "A-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Three numbers in G.P. have sum 26 and product 216. Find them.",
+   "ans": "Take a/r, a, ar: a³ = 216 ⇒ a = 6. 6/r + 6 + 6r = 26 ⇒ 6r² − 20r + 6 = 0 ⇒ r = 3 or 1/3. The numbers are 2, 6, 18.",
+   "slo": "M-11-A-11"
+  },
+  {
+   "id": "F11M-S014",
+   "kind": "srq",
+   "ch": 4,
+   "sec": "A-15",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n + 1)/2.",
+   "ans": "n = 1: 1 = 1(2)/2. Assume true for n = k. Then 1 + ... + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, true for k + 1. Hence true for all n.",
+   "slo": "M-11-A-15"
+  },
+  {
+   "id": "F11M-S015",
+   "kind": "srq",
+   "ch": 4,
+   "sec": "A-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find the term independent of x in (x + 1/x)⁶.",
+   "ans": "Tᵣ₊₁ = ⁶Cᵣ x⁶⁻²ʳ; 6 − 2r = 0 ⇒ r = 3; term = ⁶C₃ = 20.",
+   "slo": "M-11-A-17"
+  },
+  {
+   "id": "F11M-E016",
+   "kind": "erq",
+   "ch": 4,
+   "sec": "A-17",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Expand (3 + x)⁵ by the Binomial Theorem and use it with x = 0.1 to evaluate (3.1)⁵ without a calculator.",
+   "ans": "(3 + x)⁵ = 243 + 405x + 270x² + 90x³ + 15x⁴ + x⁵. With x = 0.1: 243 + 40.5 + 2.7 + 0.09 + 0.0015 + 0.00001 = 286.29151.",
+   "slo": "M-11-A-17"
+  },
+  {
+   "id": "F11M-E017",
+   "kind": "erq",
+   "ch": 4,
+   "sec": "A-15",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Prove by mathematical induction that (a) 1 + 3 + 5 + ... + (2n − 1) = n² (b) 5ⁿ − 1 is divisible by 4 for all natural numbers n.",
+   "ans": "(a) n = 1: 1 = 1². If true for k, adding 2k + 1 gives k² + 2k + 1 = (k + 1)². (b) n = 1: 4. If 5ᵏ − 1 = 4m, then 5ᵏ⁺¹ − 1 = 5(5ᵏ − 1) + 4 = 4(5m + 1), divisible by 4.",
+   "slo": "M-11-A-15"
+  },
+  {
+   "id": "F11M-S018",
+   "kind": "srq",
+   "ch": 5,
+   "sec": "A-19",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Divide 3x⁴ − 2x³ + 4x² − x + 5 by x² − x + 1.",
+   "ans": "Quotient 3x² + x + 2, remainder 0·x + 3 = 3. (Check: (x² − x + 1)(3x² + x + 2) + 3 = 3x⁴ − 2x³ + 4x² − x + 5.)",
+   "slo": "M-11-A-19"
+  },
+  {
+   "id": "F11M-S019",
+   "kind": "srq",
+   "ch": 5,
+   "sec": "A-19",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Use synthetic division to divide x³ − 7x + 6 by x − 2.",
+   "ans": "Coefficients 1, 0, −7, 6 with 2: 1, 2, −3, remainder 0. Quotient x² + 2x − 3.",
+   "slo": "M-11-A-19"
+  },
+  {
+   "id": "F11M-E020",
+   "kind": "erq",
+   "ch": 5,
+   "sec": "A-21",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For Q(x) = x³ − 6x² + 11x − 6, use the Factor Theorem to find a linear factor, divide Q(x) by it and factorise completely.",
+   "ans": "Q(1) = 1 − 6 + 11 − 6 = 0, so x − 1 is a factor. Dividing: x² − 5x + 6 = (x − 2)(x − 3). Q(x) = (x − 1)(x − 2)(x − 3).",
+   "slo": "M-11-A-21"
+  },
+  {
+   "id": "F11M-E021",
+   "kind": "erq",
+   "ch": 5,
+   "sec": "A-21",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find k if x + 2 is a factor of x³ + kx² − x + 6. Then factorise the polynomial as far as possible.",
+   "ans": "f(−2) = −8 + 4k + 2 + 6 = 4k = 0 ⇒ k = 0. x³ − x + 6 = (x + 2)(x² − 2x + 3); the quadratic has no real factors (discriminant −8).",
+   "slo": "M-11-A-21"
+  },
+  {
+   "id": "F11M-S022",
+   "kind": "srq",
+   "ch": 6,
+   "sec": "B-04",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "The vectors u = pi + j + k, v = i + qj + k and w = i + j + rk (p, q, r ≠ 1) are coplanar. Prove that 1/(1 − p) + 1/(1 − q) + 1/(1 − r) = 1.",
+   "ans": "Coplanar ⇒ det[[p, 1, 1], [1, q, 1], [1, 1, r]] = 0. Subtract row 1 from rows 2 and 3 and divide by (1 − p)(1 − q)(1 − r): p/(1 − p) + 1/(1 − q) + 1/(1 − r) = 0, i.e. 1/(1 − p) − 1 + 1/(1 − q) + 1/(1 − r) = 0, giving the result.",
+   "slo": "M-11-B-04"
+  },
+  {
+   "id": "F11M-S023",
+   "kind": "srq",
+   "ch": 6,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Resolve a = 3i + 7j + 2k into components parallel and perpendicular to b = 5i + j + 8k.",
+   "ans": "a·b = 38, |b|² = 90. Parallel: (38/90)b = (19/45)(5i + j + 8k). Perpendicular: a − (19/45)(5i + j + 8k) = (40i + 296j − 62k)/45.",
+   "slo": "M-11-B-02"
+  },
+  {
+   "id": "F11M-S024",
+   "kind": "srq",
+   "ch": 6,
+   "sec": "B-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find the angle between 2i + j − k and i − j + 2k.",
+   "ans": "Dot product = 2 − 1 − 2 = −1; magnitudes √6 and √6; cos θ = −1/6 ⇒ θ ≈ 99.6°.",
+   "slo": "M-11-B-02"
+  },
+  {
+   "id": "F11M-E025",
+   "kind": "erq",
+   "ch": 6,
+   "sec": "B-04",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "For a = 3i − j + 5k, b = 4i + 3j − 2k and c = 2i + 5j + k, verify that a · (b × c) = b · (c × a) = c · (a × b).",
+   "ans": "b × c = 13i − 8j + 14k; a · (b × c) = 39 + 8 + 70 = 117. c × a = 26i − 7j − 17k; b · (c × a) = 104 − 21 + 34 = 117. a × b = −13i + 26j + 13k; c · (a × b) = −26 + 130 + 13 = 117. All equal 117.",
+   "slo": "M-11-B-04"
+  },
+  {
+   "id": "F11M-E026",
+   "kind": "erq",
+   "ch": 6,
+   "sec": "B-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "(a) Find the area of the triangle with vertices A(1, 1, 1), B(2, 3, 4) and C(4, 3, 2). (b) Find the work done by F = 2i + 3j + k moving a particle from (1, 0, 0) to (3, 2, 1).",
+   "ans": "(a) AB = i + 2j + 3k, AC = 3i + 2j + k; AB × AC = −4i + 8j − 4k, magnitude √96 = 4√6; area = 2√6 ≈ 4.90. (b) d = 2i + 2j + k; W = F · d = 4 + 6 + 1 = 11 units.",
+   "slo": "M-11-B-03"
+  },
+  {
+   "id": "F11M-S027",
+   "kind": "srq",
+   "ch": 7,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Given y = 2 cos 5x cos x + 2 sin 3x sin x, (i) write y as a sum or difference of cosines (ii) find y when x = 15°.",
+   "ans": "2 cos 5x cos x = cos 6x + cos 4x; 2 sin 3x sin x = cos 2x − cos 4x. y = cos 6x + cos 2x. At 15°: cos 90° + cos 30° = √3/2.",
+   "slo": "M-11-B-07"
+  },
+  {
+   "id": "F11M-S028",
+   "kind": "srq",
+   "ch": 7,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Prove that sin(α + β) sin(α − β) = sin²α − sin²β.",
+   "ans": "LHS = (sin α cos β)² − (cos α sin β)² = sin²α(1 − sin²β) − (1 − sin²α) sin²β = sin²α − sin²β.",
+   "slo": "M-11-B-05"
+  },
+  {
+   "id": "F11M-S029",
+   "kind": "srq",
+   "ch": 7,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Express sin 3x cos x as a sum of sines.",
+   "ans": "sin 3x cos x = ½[sin 4x + sin 2x].",
+   "slo": "M-11-B-07"
+  },
+  {
+   "id": "F11M-E030",
+   "kind": "erq",
+   "ch": 7,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Show that cos 5θ + 2 cos 3θ + cos θ = 4 cos²θ cos 3θ, and verify it for θ = 20°.",
+   "ans": "cos 5θ + cos θ = 2 cos 3θ cos 2θ; adding 2 cos 3θ: 2 cos 3θ(cos 2θ + 1) = 2 cos 3θ(2 cos²θ) = 4 cos²θ cos 3θ. θ = 20°: LHS = cos 100° + 2 cos 60° + cos 20° ≈ −0.1736 + 1 + 0.9397 = 1.7660; RHS = 4(0.9397)²(0.5) ≈ 1.7660.",
+   "slo": "M-11-B-07"
+  },
+  {
+   "id": "F11M-E031",
+   "kind": "erq",
+   "ch": 7,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "(a) Prove that (sin 7x + sin 5x)/(cos 7x + cos 5x) = tan 6x. (b) Find the exact value of sin 105°.",
+   "ans": "(a) Numerator = 2 sin 6x cos x, denominator = 2 cos 6x cos x; ratio = tan 6x. (b) sin(60° + 45°) = (√3/2)(√2/2) + (1/2)(√2/2) = (√6 + √2)/4.",
+   "slo": "M-11-B-07"
+  },
+  {
+   "id": "F11M-S032",
+   "kind": "srq",
+   "ch": 8,
+   "sec": "B-10",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Determine whether f(x) = x sin x is even, odd or neither. Is it periodic?",
+   "ans": "f(−x) = (−x) sin(−x) = x sin x = f(x), so f is even. It is not periodic, because the factor x makes the amplitude grow without bound.",
+   "slo": "M-11-B-10"
+  },
+  {
+   "id": "F11M-S033",
+   "kind": "srq",
+   "ch": 8,
+   "sec": "B-11",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A Ferris wheel of radius 10 m has its centre 12 m above the ground and turns once every 40 s. A rider starts at the lowest point. Model the height as h(t) = a cos(kt) + c and find the height at t = 10 s.",
+   "ans": "a = −10 (starts at the bottom), k = 2π/40 = π/20, c = 12: h(t) = −10 cos(πt/20) + 12. h(10) = −10 cos(π/2) + 12 = 12 m.",
+   "slo": "M-11-B-11"
+  },
+  {
+   "id": "F11M-S034",
+   "kind": "srq",
+   "ch": 8,
+   "sec": "B-11",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Sketch y = 2 sin x for 0 ≤ x ≤ 2π and state its amplitude and period.",
+   "ans": "Amplitude 2, period 2π; passes through (0, 0), (π/2, 2), (π, 0), (3π/2, −2), (2π, 0).",
+   "slo": "M-11-B-11"
+  },
+  {
+   "id": "F11M-S035",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In a lottery, a player picks 5 different numbers from 1 to 50. (i) How many combinations are possible? (ii) What is the probability of winning with 5 different tickets?",
+   "ans": "(i) ⁵⁰C₅ = 2 118 760. (ii) 5/2 118 760 ≈ 2.36 × 10⁻⁶.",
+   "slo": "M-11-C-03"
+  },
+  {
+   "id": "F11M-S036",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "C-01",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find n if 1/(2(n − 2)!) : 1/(4!(n − 4)!) = 2 : 1, n ≥ 4.",
+   "ans": "4!(n − 4)!/(2(n − 2)!) = 2 ⇒ 12/((n − 2)(n − 3)) = 2 ⇒ (n − 2)(n − 3) = 6 ⇒ n = 5.",
+   "slo": "M-11-C-01"
+  },
+  {
+   "id": "F11M-S037",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "C-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In a class of 40, 25 passed Mathematics and 18 passed Science. Using the inclusion-exclusion principle, check the claim that at least 3 students passed both.",
+   "ans": "|M ∪ S| ≤ 40 and |M ∪ S| = 25 + 18 − |M ∩ S| ⇒ |M ∩ S| ≥ 3. The claim is correct.",
+   "slo": "M-11-C-04"
+  },
+  {
+   "id": "F11M-S038",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In how many ways can 4 different books be arranged on a shelf if two particular books must be together?",
+   "ans": "Treat the two as one unit: 3! arrangements × 2! within the unit = 12 ways.",
+   "slo": "M-11-C-02"
+  }
+ ],
+ "long": []
+}
