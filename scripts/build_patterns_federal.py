@@ -427,6 +427,20 @@ def ps12():
                    ", 8 marks each", mcq_mark=1, n_mcq=10, n_straight=10, total=50, erq_mark=8, time=(15, 135))
 
 
+CS11_UNITS = CS12_UNITS
+# Computer Science HSSC-I model paper: 17 MCQs x 1, 13 SRQs x 3 (each with an OR), 4 ERQs x 6 (each with an OR); units = AF domains A-H.
+CS11_MCQ = {1: (3, 0), 2: (2, 0), 3: (2, 0), 4: (3, 0), 5: (1, 0), 6: (2, 0), 7: (2, 0), 8: (2, 0)}
+CS11_SRQ = [(3, 2), (4, 5), (1, 4), (8, 1), (3, 1), (6, 5), (2, 3), (3, 1), (7, 8), (1, 3), (7, 6), (1, 4), (3, 3)]
+CS11_ERQ = [(1, 3), (4, 1), (2, 3), (5, 6)]
+
+
+def cs11():
+    return federal("computer", "Computer Science", 11, CS11_UNITS, CS11_MCQ, CS11_SRQ, CS11_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Computer Science HSSC-I, NCP 2022-23",
+                   "Theory 80 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 13 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 6 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the Assessment Framework domains A-H.",
+                   ", 6 marks each", mcq_mark=1, n_mcq=17, n_straight=17, total=80, erq_mark=6, time=(25, 155))
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -434,7 +448,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
