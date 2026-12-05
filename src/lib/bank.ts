@@ -33,6 +33,8 @@ import fedUr12 from "@/data/banks/federal-12-urdu.json";
 import fedComputer10 from "@/data/banks/federal-10-computer.json";
 import fedPhysics10 from "@/data/banks/federal-10-physics.json";
 import fedChemistry10 from "@/data/banks/federal-10-chemistry.json";
+import fedBiology10 from "@/data/banks/federal-10-biology.json";
+import fedMathematics10 from "@/data/banks/federal-10-mathematics.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -138,6 +140,8 @@ const BANKS: Record<string, QuestionBank> = {
   "federal-10-computer": fedComputer10 as unknown as QuestionBank,
   "federal-10-physics": fedPhysics10 as unknown as QuestionBank,
   "federal-10-chemistry": fedChemistry10 as unknown as QuestionBank,
+  "federal-10-biology": fedBiology10 as unknown as QuestionBank,
+  "federal-10-mathematics": fedMathematics10 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

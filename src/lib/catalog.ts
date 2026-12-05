@@ -92,6 +92,8 @@ import topicsF12U from "@/data/topics-federal-12-urdu.json";
 import topicsF10C from "@/data/topics-federal-10-computer.json";
 import topicsF10P from "@/data/topics-federal-10-physics.json";
 import topicsF10H from "@/data/topics-federal-10-chemistry.json";
+import topicsF10B from "@/data/topics-federal-10-biology.json";
+import topicsF10M from "@/data/topics-federal-10-mathematics.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -366,6 +368,16 @@ const SOURCES: Record<string, Sources> = {
   },
   "federal-10-chemistry": {
     topics: (topicsF10H as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "federal-10-biology": {
+    topics: (topicsF10B as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "federal-10-mathematics": {
+    topics: (topicsF10M as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },

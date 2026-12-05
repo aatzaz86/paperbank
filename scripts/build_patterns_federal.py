@@ -491,6 +491,39 @@ def ch10():
                    mcq_mark=1, n_mcq=12, n_straight=12, total=65, erq_mark=[4, 6, 6, 4], time=(20, 160))
 
 
+BIO10_UNITS = [(1, "Coordination"), (2, "Reproduction"), (3, "Inheritance"), (4, "Diseases"), (5, "Immunity"), (6, "Biotechnology"),
+               (7, "Biostatistics and Data Analysis"), (8, "Digestive System"), (9, "Circulatory System"), (10, "Respiratory System"),
+               (11, "Urinary System")]
+# Biology SSC-II model paper (2025 AF): units = its 11 ToS chapters; questions follow the model paper.
+BIO10_MCQ = {1: (3, 0), 2: (1, 0), 3: (1, 0), 4: (1, 0), 5: (0, 0), 6: (1, 0), 7: (1, 0), 8: (1, 0), 9: (1, 0), 10: (1, 0), 11: (1, 0)}
+BIO10_SRQ = [(8, 11), (9, 3), (10, 4), (1, 1), (9, 1), (2, 8), (3, 4), (5, 6), (7, 2), (5, 10), (9, 6)]
+BIO10_ERQ = [(9, 11), (8, 3), (6, 10), (1, 7)]
+
+
+def bio10():
+    return federal("biology", "Biology", 10, BIO10_UNITS, BIO10_MCQ, BIO10_SRQ, BIO10_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Biology SSC-II, NCP 2022-23 (2025)",
+                   "Theory 65 marks. Section A: 12 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 5 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units are the 11 chapters of the model paper's Table of Specification; practical SLOs are in the PBA. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern.",
+                   mcq_mark=1, n_mcq=12, n_straight=12, total=65, erq_mark=5, time=(20, 160))
+
+
+M10_UNITS = [(1, "Complex Numbers"), (2, "Quadratic Equations and Inequalities"), (3, "Matrices and Determinants"),
+             (4, "Functions and Absolute Value"), (5, "Rational Expressions and Equations"), (6, "Linear Inequalities and Graphs of Functions"),
+             (7, "Vectors"), (8, "Trigonometry"), (9, "Circles: Chords, Arcs and Tangents"), (10, "Practical Geometry of Circles"),
+             (11, "Statistics and Probability")]
+# Mathematics SSC-II model paper (2025 AF): MCQs A8 B5 C2; SRQ OR-pairs and ERQ OR-pairs follow the model paper questions.
+M10_MCQ = {1: (2, 0), 2: (2, 0), 3: (1, 0), 4: (1, 0), 5: (1, 0), 6: (1, 0), 7: (1, 0), 8: (1, 0), 9: (2, 0), 10: (1, 0), 11: (2, 0)}
+M10_SRQ = [(1, 2), (3, 1), (4, 5), (2, 6), (6, 7), (7, 4), (8, 9), (11, 5), (9, 10)]
+M10_ERQ = [(2, 1), (7, 11), (6, 10)]
+
+
+def m10():
+    return federal("mathematics", "Mathematics", 10, M10_UNITS, M10_MCQ, M10_SRQ, M10_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Mathematics SSC-II, NCP 2022-23 (2025)",
+                   "Total 75 marks. Section A: 15 MCQs of 1 mark, 20 minutes. Section B: 9 short response questions of 4 marks, each with an internal choice (OR). Section C: 3 extended response questions of 8 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units group the Assessment Framework SLOs (domains A Numbers and Algebra, B Geometry, C Information Handling). This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern.",
+                   mcq_mark=1, n_mcq=15, n_straight=15, total=75, erq_mark=8, time=(20, 160), srq_mark=4)
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -708,7 +741,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12(), cs10(), ph10(), ch10()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12(), cs10(), ph10(), ch10(), bio10(), m10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
