@@ -441,6 +441,24 @@ def cs11():
                    ", 6 marks each", mcq_mark=1, n_mcq=17, n_straight=17, total=80, erq_mark=6, time=(25, 155))
 
 
+PH11_UNITS = [(1, "Measurements"), (2, "Vectors and Equilibrium"), (3, "Translatory Motion and Momentum"), (4, "Rotational and Circular Motion"),
+              (5, "Deformation of Solids"), (6, "Work, Energy and Power"), (7, "Fluid Dynamics"), (8, "Heat and Thermodynamics"), (9, "Waves"),
+              (10, "Electrostatics"), (11, "Current Electricity"), (12, "Magnetism and Electromagnetic Induction"), (13, "Special Relativity"),
+              (14, "Particle Physics")]
+# Physics HSSC-I model paper alignment: MCQs A2 B7 C1 D1 E4 F2; SRQ and ERQ OR-pairs follow the model paper.
+PH11_MCQ = {1: (2, 0), 2: (1, 0), 3: (2, 0), 4: (2, 0), 5: (1, 0), 7: (1, 0), 8: (1, 0), 9: (1, 0), 10: (1, 0), 11: (1, 0),
+            12: (2, 0), 13: (1, 0), 14: (1, 0)}
+PH11_SRQ = [(1, 2), (5, 14), (2, 12), (6, 7), (11, 1), (5, 8), (3, 7), (12, 9), (9, 5), (11, 4), (10, 7), (4, 12), (9, 8)]
+PH11_ERQ = [(3, 8), (4, 10), (14, 13), (11, 6)]
+
+
+def ph11():
+    return federal("physics", "Physics", 11, PH11_UNITS, PH11_MCQ, PH11_SRQ, PH11_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Physics HSSC-I, NCP 2022-23",
+                   "Theory 80 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 13 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 6 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the content areas of the Assessment Framework; experimentation skills (domain N) are in the Practical Based Assessment.",
+                   ", 6 marks each", mcq_mark=1, n_mcq=17, n_straight=17, total=80, erq_mark=6, time=(25, 155))
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -448,7 +466,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
