@@ -11,6 +11,7 @@ import fedBio9 from "@/data/banks/federal-9-biology.json";
 import fedEng9 from "@/data/banks/federal-9-english.json";
 import fedUrdu9 from "@/data/banks/federal-9-urdu.json";
 import fedIsl9 from "@/data/banks/federal-9-islamiat.json";
+import fedTq9 from "@/data/banks/federal-9-tarjuma.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -94,6 +95,7 @@ const BANKS: Record<string, QuestionBank> = {
   "federal-9-english": fedEng9 as unknown as QuestionBank,
   "federal-9-urdu": fedUrdu9 as unknown as QuestionBank,
   "federal-9-islamiat": fedIsl9 as unknown as QuestionBank,
+  "federal-9-tarjuma": fedTq9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {
