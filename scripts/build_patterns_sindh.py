@@ -216,7 +216,18 @@ def m10():
     return p
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10()]}
+CS10_UNITS = [(1, "Problem Solving and Algorithm Designing"), (2, "Basics of Programming in C++"), (3, "Input/Output Handling in C++"),
+              (4, "Control Structure"), (5, "Functions"), (6, "Digital Logic and Design"), (7, "Introduction to Scratch")]
+
+
+def cs10():
+    # Karachi Board SSC-II Computer Studies Theory-II: 60 theory (+15 practical), uniform layout.
+    w = {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 1, 7: 1}
+    return chapter_paper("computer", "Computer Science", 10, CS10_UNITS, 60, w, w, 12, 8, 3, [[1], [2], [3], [4], [5], [6, 7]], 4, 6,
+                         "Board of Secondary Education Karachi SSC-II 2026 Computer Studies Theory-II; Sindh uniform scheme (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); STBB Computer Science 10 units")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
