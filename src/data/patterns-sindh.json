@@ -2599,6 +2599,146 @@
      ]
     }
    }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 10,
+   "total": 75,
+   "time": {
+    "objective_min": 30,
+    "subjective_min": 150
+   },
+   "source": "ZUEB Grade X Mathematics exam syllabus 2025 (75 theory, no PBA); layout as Grade IX (25 MCQ x 1, 10 of 12 CRQ x 5); Sindh uniform scheme",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Complex Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Matrices and Determinants",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Functions and Graphs",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Algebraic Fractions",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Linear Inequalities in Two Variables",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Quadratic Equations",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Co-ordinate Geometry",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Angle between Lines",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Vectors in Plane",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Application of Trigonometry",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Chords and Arcs of a Circle",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Tangent and Angles of a Circle",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Practical Geometry of Circles",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Tangent to the Circle",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Cumulative Frequency and Measures of Dispersion",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Probability of Combined Events",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 25,
+     "attempt": 25,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 1,
+      "6": 3,
+      "7": 2,
+      "8": 1,
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 2,
+      "15": 2,
+      "16": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 5,
+     "given": 12,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "6": 2,
+      "7": 1,
+      "9": 1,
+      "10": 1,
+      "12": 1,
+      "15": 1,
+      "16": 1
+     }
+    }
+   ]
   }
  ]
 }

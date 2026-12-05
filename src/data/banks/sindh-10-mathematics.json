@@ -1,0 +1,1236 @@
+{
+ "board": "sindh",
+ "class": 10,
+ "subject": "mathematics",
+ "textbook": "Sindh Textbook Board Mathematics X (Sindh revised curriculum); units as in the ZUEB Grade X syllabus 2025",
+ "mcq": [
+  {
+   "id": "SM10-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The modulus of z = 3 + 4i is:",
+   "o": [
+    "7",
+    "5",
+    "25",
+    "1"
+   ],
+   "a": 1,
+   "why": "√(9 + 16).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The multiplicative inverse of i is:",
+   "o": [
+    "1",
+    "−i",
+    "−1",
+    "i"
+   ],
+   "a": 1,
+   "why": "1/i = −i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The real part of (2 + 3i)(1 − i) is:",
+   "o": [
+    "5",
+    "2",
+    "−1",
+    "1"
+   ],
+   "a": 0,
+   "why": "2 − 2i + 3i + 3 = 5 + i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The additive inverse of 2 − 5i is:",
+   "o": [
+    "5 − 2i",
+    "−2 − 5i",
+    "−2 + 5i",
+    "2 + 5i"
+   ],
+   "a": 2,
+   "why": "Negate both parts.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A matrix with only one row is called a:",
+   "o": [
+    "Column matrix",
+    "Null matrix",
+    "Square matrix",
+    "Row matrix"
+   ],
+   "a": 3,
+   "why": "Order 1 × n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The determinant of [[2, 3], [1, 4]] is:",
+   "o": [
+    "−5",
+    "5",
+    "11",
+    "8"
+   ],
+   "a": 1,
+   "why": "8 − 3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A square matrix whose determinant is zero is called:",
+   "o": [
+    "Diagonal",
+    "Non-singular",
+    "Singular",
+    "Identity"
+   ],
+   "a": 2,
+   "why": "No inverse.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C2-M04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A is of order 2 × 3 and B is of order 3 × 2, the order of AB is:",
+   "o": [
+    "2 × 2",
+    "2 × 3",
+    "3 × 3",
+    "3 × 2"
+   ],
+   "a": 0,
+   "why": "Outer dimensions.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If f(x) = 2x + 3, then f(2) is:",
+   "o": [
+    "4",
+    "7",
+    "10",
+    "5"
+   ],
+   "a": 1,
+   "why": "4 + 3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A function that is both one-one and onto is called:",
+   "o": [
+    "Into",
+    "Bijective",
+    "Identity only",
+    "Constant"
+   ],
+   "a": 1,
+   "why": "One-one correspondence.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If f(x) = x + 1 and g(x) = 2x, then (f∘g)(x) is:",
+   "o": [
+    "2x + 1",
+    "2x",
+    "2x + 2",
+    "x + 2"
+   ],
+   "a": 0,
+   "why": "f(2x).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C3-M04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The graph of y = |x| is shaped like the letter:",
+   "o": [
+    "S",
+    "V",
+    "U",
+    "L"
+   ],
+   "a": 1,
+   "why": "Vertex at origin.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "√x + 2 is a/an:",
+   "o": [
+    "Irrational expression",
+    "Polynomial",
+    "Rational expression",
+    "Constant"
+   ],
+   "a": 0,
+   "why": "Variable under radical.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "(x² − 9)/(x − 3) in simplest form is:",
+   "o": [
+    "x + 3",
+    "x² − 3",
+    "9",
+    "x − 3"
+   ],
+   "a": 0,
+   "why": "Difference of squares.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C4-M03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "1/(x − 1) − 1/(x + 1) equals:",
+   "o": [
+    "2/(x² − 1)",
+    "0",
+    "2x/(x² − 1)",
+    "1/(x² − 1)"
+   ],
+   "a": 0,
+   "why": "Common denominator.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C4-M04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A can do a job in 6 days and B in 3 days, together they can do it in:",
+   "o": [
+    "3 days",
+    "4.5 days",
+    "2 days",
+    "9 days"
+   ],
+   "a": 2,
+   "why": "1/6 + 1/3 = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The point (1, 1) satisfies the inequality:",
+   "o": [
+    "2x + y > 5",
+    "x − y > 1",
+    "x + y > 3",
+    "x + y ≤ 3"
+   ],
+   "a": 3,
+   "why": "1 + 1 = 2 ≤ 3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The boundary line of the inequality 2x + y > 4 is drawn:",
+   "o": [
+    "Only as a point",
+    "Not at all",
+    "As a solid line",
+    "As a broken (dashed) line"
+   ],
+   "a": 3,
+   "why": "Strict inequality.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The standard form of a quadratic equation is:",
+   "o": [
+    "ax² + bx + c = 0, a ≠ 0",
+    "ax³ + bx = 0",
+    "ax + b = 0",
+    "a/x + b = 0"
+   ],
+   "a": 0,
+   "why": "Degree 2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The roots of x² − 5x + 6 = 0 are:",
+   "o": [
+    "−2, −3",
+    "2, 3",
+    "1, 6",
+    "−1, 6"
+   ],
+   "a": 1,
+   "why": "(x − 2)(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-M03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the roots of 2x² − 6x + 3 = 0 is:",
+   "o": [
+    "6",
+    "−3",
+    "3/2",
+    "3"
+   ],
+   "a": 3,
+   "why": "−b/a.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-M04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the discriminant b² − 4ac < 0, the roots are:",
+   "o": [
+    "Real and equal",
+    "Rational",
+    "Real and unequal",
+    "Complex (imaginary)"
+   ],
+   "a": 3,
+   "why": "No real roots.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-M05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The quadratic equation whose roots are 2 and −3 is:",
+   "o": [
+    "x² + x − 6 = 0",
+    "x² − x − 6 = 0",
+    "x² + x + 6 = 0",
+    "x² − 5x + 6 = 0"
+   ],
+   "a": 0,
+   "why": "x² − (sum)x + product.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The slope of the line through (1, 2) and (3, 6) is:",
+   "o": [
+    "1/2",
+    "4",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "why": "(6 − 2)/(3 − 1).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two lines are perpendicular if the product of their slopes is:",
+   "o": [
+    "1",
+    "−1",
+    "0",
+    "Undefined"
+   ],
+   "a": 1,
+   "why": "m₁m₂ = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The slope of the line 3x − y + 5 = 0 is:",
+   "o": [
+    "3",
+    "5",
+    "1/3",
+    "−3"
+   ],
+   "a": 0,
+   "why": "y = 3x + 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C7-M04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The y-intercept of y = 2x − 7 is:",
+   "o": [
+    "7/2",
+    "7",
+    "−7",
+    "2"
+   ],
+   "a": 2,
+   "why": "c in y = mx + c.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If θ is the angle between lines with slopes m₁ and m₂, then tan θ equals:",
+   "o": [
+    "(m₂ − m₁)/(1 − m₁m₂)",
+    "(m₁ + m₂)/(1 − m₁m₂)",
+    "m₁m₂",
+    "(m₂ − m₁)/(1 + m₁m₂)"
+   ],
+   "a": 3,
+   "why": "Formula.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The angle between the lines y = x and y = −x is:",
+   "o": [
+    "0°",
+    "90°",
+    "45°",
+    "60°"
+   ],
+   "a": 1,
+   "why": "m₁m₂ = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The magnitude of the vector 3i + 4j is:",
+   "o": [
+    "7",
+    "1",
+    "12",
+    "5"
+   ],
+   "a": 3,
+   "why": "√(9 + 16).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A(1, 2) and B(4, 6), then vector AB is:",
+   "o": [
+    "5i + 8j",
+    "4i + 3j",
+    "−3i − 4j",
+    "3i + 4j"
+   ],
+   "a": 3,
+   "why": "B − A.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C9-M03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A vector of magnitude 1 is called a:",
+   "o": [
+    "Position vector",
+    "Unit vector",
+    "Null vector",
+    "Free vector"
+   ],
+   "a": 1,
+   "why": "|u| = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "sin 150° equals:",
+   "o": [
+    "√3/2",
+    "−1/2",
+    "−√3/2",
+    "1/2"
+   ],
+   "a": 3,
+   "why": "sin(180° − 30°).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos 120° equals:",
+   "o": [
+    "−√3/2",
+    "−1/2",
+    "√3/2",
+    "1/2"
+   ],
+   "a": 1,
+   "why": "−cos 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The law of sines states that a/sin A equals:",
+   "o": [
+    "sin B/b",
+    "b/cos B",
+    "b/sin B",
+    "a/cos A"
+   ],
+   "a": 2,
+   "why": "= c/sin C.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C10-M04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The area of a triangle with sides b, c and included angle A is:",
+   "o": [
+    "bc cos A",
+    "½bc sin A",
+    "bc sin A",
+    "½bc cos A"
+   ],
+   "a": 1,
+   "why": "Area formula.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of circles that can pass through three non-collinear points is:",
+   "o": [
+    "Three",
+    "Infinite",
+    "One",
+    "Two"
+   ],
+   "a": 2,
+   "why": "Circumcircle.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The perpendicular from the centre of a circle to a chord:",
+   "o": [
+    "Bisects the chord",
+    "Is parallel to the chord",
+    "Is equal to the chord",
+    "Is a tangent"
+   ],
+   "a": 0,
+   "why": "Theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Equal chords of a circle are:",
+   "o": [
+    "Perpendicular",
+    "Parallel",
+    "Diameters",
+    "Equidistant from the centre"
+   ],
+   "a": 3,
+   "why": "Theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A tangent to a circle is ___ to the radius at the point of contact:",
+   "o": [
+    "Perpendicular to it",
+    "Parallel to it",
+    "Equal to it",
+    "Inclined at 45° to it"
+   ],
+   "a": 0,
+   "why": "Theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C12-M02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The angle in a semicircle is:",
+   "o": [
+    "45°",
+    "90°",
+    "180°",
+    "60°"
+   ],
+   "a": 1,
+   "why": "Right angle.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C12-M03",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Opposite angles of a cyclic quadrilateral are:",
+   "o": [
+    "Complementary",
+    "Right angles",
+    "Supplementary",
+    "Equal"
+   ],
+   "a": 2,
+   "why": "Sum 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C12-M04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The two tangents drawn from an external point to a circle are:",
+   "o": [
+    "Equal in length",
+    "Parallel",
+    "Perpendicular",
+    "Unequal"
+   ],
+   "a": 0,
+   "why": "Theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C13-M01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centre of a circle can be located by the intersection of the:",
+   "o": [
+    "Two arcs",
+    "Two tangents",
+    "Right bisectors of two chords",
+    "Two radii only"
+   ],
+   "a": 2,
+   "why": "Construction.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C13-M02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "To draw a circle through three points, we draw the right bisectors of:",
+   "o": [
+    "The tangents",
+    "Two line segments joining the points",
+    "The angles",
+    "The diameters"
+   ],
+   "a": 1,
+   "why": "Meet at the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C14-M01",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of tangents that can be drawn to a circle from an external point is:",
+   "o": [
+    "Infinite",
+    "Two",
+    "Three",
+    "One"
+   ],
+   "a": 1,
+   "why": "Equal in length.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C14-M02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of tangents that can be drawn to a circle at a point on it is:",
+   "o": [
+    "Infinite",
+    "None",
+    "Two",
+    "One"
+   ],
+   "a": 3,
+   "why": "Perpendicular to radius.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C15-M01",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The graph of cumulative frequency is called a/an:",
+   "o": [
+    "Histogram",
+    "Pie chart",
+    "Bar chart",
+    "Ogive"
+   ],
+   "a": 3,
+   "why": "Cumulative frequency polygon.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C15-M02",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The difference between the third and first quartiles is the:",
+   "o": [
+    "Variance",
+    "Mean deviation",
+    "Range",
+    "Interquartile range"
+   ],
+   "a": 3,
+   "why": "Q₃ − Q₁.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C15-M03",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The square root of variance is the:",
+   "o": [
+    "Median",
+    "Mean",
+    "Range",
+    "Standard deviation"
+   ],
+   "a": 3,
+   "why": "σ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C15-M04",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The 50th percentile is equal to the:",
+   "o": [
+    "Mode",
+    "First quartile",
+    "Mean",
+    "Median"
+   ],
+   "a": 3,
+   "why": "Also 5th decile, Q₂.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C16-M01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of ⁵P₂ is:",
+   "o": [
+    "20",
+    "60",
+    "10",
+    "25"
+   ],
+   "a": 0,
+   "why": "5 × 4.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C16-M02",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of ⁶C₂ is:",
+   "o": [
+    "30",
+    "12",
+    "15",
+    "36"
+   ],
+   "a": 2,
+   "why": "6 × 5 ÷ 2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C16-M03",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The probability of getting a head when a fair coin is tossed is:",
+   "o": [
+    "1/4",
+    "1",
+    "1/2",
+    "0"
+   ],
+   "a": 2,
+   "why": "Two equally likely outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C16-M04",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The probability of getting a sum of 7 with two dice is:",
+   "o": [
+    "1/6",
+    "7/36",
+    "1/36",
+    "1/12"
+   ],
+   "a": 0,
+   "why": "6 favourable of 36.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "SM10-C1-S01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If z = 3 − 2i, find z̄, |z|, z + z̄ and z·z̄.",
+   "ans": "z̄ = 3 + 2i; |z| = √(9 + 4) = √13; z + z̄ = 6; z·z̄ = 9 + 4 = 13 (= |z|²).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C1-S02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Solve for real x and y: (x + 2y) + (2x − y)i = 4 + 3i.",
+   "ans": "Equate parts: x + 2y = 4 and 2x − y = 3. From the second y = 2x − 3; x + 4x − 6 = 4, x = 2, y = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C2-S01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the inverse of A = [[4, 3], [1, 1]].",
+   "ans": "|A| = 4 − 3 = 1. Adj A = [[1, −3], [−1, 4]]. A⁻¹ = (1/|A|) adj A = [[1, −3], [−1, 4]].",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Solve by Cramer's rule: 2x + y = 7, x − y = 2.",
+   "ans": "|A| = (2)(−1) − (1)(1) = −3. |Aₓ| = (7)(−1) − (1)(2) = −9; |Aᵧ| = (2)(2) − (7)(1) = −3. x = −9/−3 = 3, y = −3/−3 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C3-S01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If f(x) = 3x − 2, find f⁻¹(x) and verify f(f⁻¹(x)) = x.",
+   "ans": "y = 3x − 2 ⇒ x = (y + 2)/3, so f⁻¹(x) = (x + 2)/3. f(f⁻¹(x)) = 3(x + 2)/3 − 2 = x + 2 − 2 = x.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C3-S02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve |2x − 1| < 5.",
+   "ans": "−5 < 2x − 1 < 5 ⇒ −4 < 2x < 6 ⇒ −2 < x < 3. Solution set {x | −2 < x < 3}.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C4-S01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify: (x + 2)/(x² − 4) + 3/(x − 2).",
+   "ans": "(x + 2)/((x − 2)(x + 2)) = 1/(x − 2). So 1/(x − 2) + 3/(x − 2) = 4/(x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C4-S02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A pipe fills a tank in 4 hours and another empties it in 6 hours. If both are opened together, in how many hours will the tank be filled?",
+   "ans": "Net rate = 1/4 − 1/6 = (3 − 2)/12 = 1/12 tank per hour, so the tank fills in 12 hours.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C5-S01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Shade the region satisfying x ≥ 0, y ≥ 0 and x + y ≤ 4. Name the corner points.",
+   "ans": "Draw the solid line x + y = 4 through (4, 0) and (0, 4); test (0, 0): 0 ≤ 4 true, so shade towards the origin; with x ≥ 0 and y ≥ 0 the region is the triangle with vertices (0, 0), (4, 0) and (0, 4).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-S01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve x² + 4x − 5 = 0 by completing the square.",
+   "ans": "x² + 4x = 5; add 4: (x + 2)² = 9; x + 2 = ±3; x = 1 or x = −5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve 3x² − 5x − 2 = 0 by the quadratic formula.",
+   "ans": "x = [5 ± √(25 + 24)]/6 = (5 ± 7)/6; x = 2 or x = −1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-S03",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of k for which x² + kx + 9 = 0 has equal roots.",
+   "ans": "Equal roots when b² − 4ac = 0: k² − 36 = 0, k = ±6.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C6-S04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "If α and β are the roots of x² − 7x + 10 = 0, find α² + β² and 1/α + 1/β.",
+   "ans": "α + β = 7, αβ = 10. α² + β² = (α + β)² − 2αβ = 49 − 20 = 29. 1/α + 1/β = (α + β)/αβ = 7/10.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C7-S01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the equation of the line through (2, 3) with slope 4. Write it in general form.",
+   "ans": "Point-slope form: y − 3 = 4(x − 2) ⇒ y − 3 = 4x − 8 ⇒ 4x − y − 5 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that the lines through (1, 2), (3, 4) and through (0, 5), (2, 3) are perpendicular.",
+   "ans": "m₁ = (4 − 2)/(3 − 1) = 1; m₂ = (3 − 5)/(2 − 0) = −1; m₁m₂ = −1, so the lines are perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the acute angle between the lines y = 2x + 1 and y = −3x + 4.",
+   "ans": "m₁ = 2, m₂ = −3. tan θ = |(m₂ − m₁)/(1 + m₁m₂)| = |(−3 − 2)/(1 − 6)| = |−5/−5| = 1, so θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C9-S01",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a = 2i − 3j and b = i + 2j, find 2a + 3b and its magnitude.",
+   "ans": "2a = 4i − 6j, 3b = 3i + 6j; 2a + 3b = 7i + 0j = 7i; magnitude = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C9-S02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find a unit vector in the direction of v = 6i − 8j.",
+   "ans": "|v| = √(36 + 64) = 10. Unit vector = v/|v| = (6/10)i − (8/10)j = 0.6i − 0.8j.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C10-S01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "In ΔABC, b = 5, c = 7 and A = 60°. Find a using the law of cosines.",
+   "ans": "a² = b² + c² − 2bc cos A = 25 + 49 − 2(5)(7)(½) = 74 − 35 = 39; a = √39 ≈ 6.24.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C10-S02",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the area of a triangle with sides 8 cm and 10 cm and included angle 30°.",
+   "ans": "Area = ½ × 8 × 10 × sin 30° = ½ × 80 × ½ = 20 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A chord of length 16 cm is at a distance of 6 cm from the centre of a circle. Find the radius.",
+   "ans": "The perpendicular bisects the chord: half chord = 8 cm. r² = 8² + 6² = 64 + 36 = 100, r = 10 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C12-S01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove that the angle subtended by an arc at the centre is double the angle subtended at any point on the remaining part of the circle.",
+   "ans": "Let arc AB subtend ∠AOB at centre O and ∠ACB at C. Join CO and extend to D. In ΔAOC, OA = OC so ∠OAC = ∠OCA; exterior ∠AOD = ∠OAC + ∠OCA = 2∠OCA. Similarly ∠BOD = 2∠OCB. Adding: ∠AOB = 2(∠OCA + ∠OCB) = 2∠ACB.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C12-S02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the length of the tangent drawn from a point 13 cm from the centre of a circle of radius 5 cm.",
+   "ans": "Tangent ⊥ radius, so tangent length = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C13-S01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe the steps to draw a circle passing through three non-collinear points A, B and C.",
+   "ans": "Join AB and BC. Draw the right bisectors of AB and BC with compasses; they meet at O. With centre O and radius OA (= OB = OC) draw the circle; it passes through A, B and C.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C14-S01",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe how to draw two tangents to a circle from an external point P.",
+   "ans": "Join P to the centre O; bisect OP at M; with centre M and radius MO draw a circle cutting the given circle at T₁ and T₂; join PT₁ and PT₂. These are the required tangents (∠OT₁P = 90° as it is an angle in a semicircle).",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C15-S01",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the mean and standard deviation of: 4, 8, 6, 10, 12.",
+   "ans": "Mean = 40/5 = 8. Deviations: −4, 0, −2, 2, 4; squares 16, 0, 4, 4, 16; sum 40. Variance = 40/5 = 8; S.D. = √8 ≈ 2.83.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C15-S02",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Marks: 0-10 (5 students), 10-20 (8), 20-30 (12), 30-40 (5). Make a cumulative frequency table and find the median class.",
+   "ans": "c.f.: 5, 13, 25, 30. n = 30, n/2 = 15; the 15th value lies in 20-30, so the median class is 20-30. Median = 20 + (15 − 13)/12 × 10 ≈ 21.67.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C16-S01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In how many ways can a committee of 3 be chosen from 7 students? In how many ways can 3 of them be arranged in a row?",
+   "ans": "Committee: ⁷C₃ = 7·6·5/(3·2·1) = 35. Arrangements: ⁷P₃ = 7 × 6 × 5 = 210.",
+   "status": "draft"
+  },
+  {
+   "id": "SM10-C16-S02",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A bag has 4 red and 6 blue balls. Two balls are drawn one after another with replacement. Find the probability that both are red.",
+   "ans": "P(red) = 4/10 = 2/5 each draw (independent). P(both red) = 2/5 × 2/5 = 4/25.",
+   "status": "draft"
+  }
+ ],
+ "long": []
+}

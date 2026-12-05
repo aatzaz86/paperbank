@@ -198,7 +198,25 @@ def bio10():
                          "ZUEB Grade X Biology exam syllabus 2025 (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6 = 60); Sindh uniform scheme SSC-II")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10()]}
+M10_UNITS = [(1, "Complex Numbers"), (2, "Matrices and Determinants"), (3, "Functions and Graphs"), (4, "Algebraic Fractions"),
+             (5, "Linear Inequalities in Two Variables"), (6, "Quadratic Equations"), (7, "Co-ordinate Geometry"), (8, "Angle between Lines"),
+             (9, "Vectors in Plane"), (10, "Application of Trigonometry"), (11, "Chords and Arcs of a Circle"), (12, "Tangent and Angles of a Circle"),
+             (13, "Practical Geometry of Circles"), (14, "Tangent to the Circle"), (15, "Cumulative Frequency and Measures of Dispersion"),
+             (16, "Probability of Combined Events")]
+
+
+def m10():
+    # ZUEB Grade X Mathematics 2025: 75 theory marks, no PBA; the same layout as Grade IX (25 MCQs + 10 of 12 five-mark questions) is used.
+    mcq = {1: 2, 2: 2, 3: 2, 4: 2, 5: 1, 6: 3, 7: 2, 8: 1, 9: 2, 10: 2, 11: 1, 12: 2, 13: 0, 14: 0, 15: 2, 16: 1}
+    short = {1: 1, 2: 1, 3: 1, 4: 1, 6: 2, 7: 1, 9: 1, 10: 1, 12: 1, 15: 1, 16: 1}
+    p = chapter_paper("mathematics", "Mathematics", 10, M10_UNITS, 75, mcq, short, 12, 10, 5, [], 0, 0,
+                      "ZUEB Grade X Mathematics exam syllabus 2025 (75 theory, no PBA); layout as Grade IX (25 MCQ x 1, 10 of 12 CRQ x 5); Sindh uniform scheme",
+                      time=(30, 150))
+    del p["choice_groups"]
+    return p
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
