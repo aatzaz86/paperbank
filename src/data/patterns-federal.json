@@ -11276,6 +11276,1748 @@
     }
    ],
    "notes": "Total 100 marks, 3 hours (the split between Section A and the rest is not stated; 25 + 155 minutes assumed). Section A: 20 MCQs. Section B (39): unseen prose passage with 6 questions of 3 marks (18), nazm verses with 3 questions (9), ghazal verses with 2 questions (6), 3 grammar/literary questions of 2 marks (6). Section C (41): explanation of one prose extract (6), one nazm extract (6), three ghazal couplets (9), a letter / e-mail / invitation with a choice (8) and an essay on one of three topics (12). The texts are unseen. Paper prints in Urdu."
+  },
+  {
+   "subject": "computer",
+   "label": "Computer Science",
+   "class": 10,
+   "total": 55,
+   "strict_units": true,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, Computer Science SSC-II, NCP 2022-23 (2025)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Computer Systems",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Computational Thinking and Algorithms",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Programming Fundamentals",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Data and Analysis",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Applications of Computer Science",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Impacts of Computing",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Digital Literacy",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Entrepreneurship",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 13,
+     "attempt": 13,
+     "head": "SECTION – A",
+     "pick": [
+      {
+       "kind": "obj",
+       "units": [
+        1
+       ],
+       "n": 3
+      },
+      {
+       "kind": "obj",
+       "units": [
+        2
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        4
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        5
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        6
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "label": "1.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – B (Short response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "label": "10.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B11",
+     "label": "11.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 2,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C12",
+     "label": "12.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – C (Extended response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C13",
+     "label": "13.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C14",
+     "label": "14.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C15",
+     "label": "15.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Theory 55 marks. Section A: 13 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 2 marks, each with an internal choice (OR). Section C: 4 extended response questions of 5 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units are the Assessment Framework domains A-H. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern; the 50% MCQ pattern applies to SSC-II only for students who took SSC-I under it."
+  },
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 10,
+   "total": 65,
+   "strict_units": true,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, Physics SSC-II, NCP 2022-23 (2025)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Heat Capacity and Heat Transfer",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Thermal Expansion and Change of State",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Waves",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Sound",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Optics",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Current Electricity",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Electric Circuits",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Electronics",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Electromagnetism",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Electromagnetic Waves",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Nuclear Physics",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "head": "SECTION – A",
+     "pick": [
+      {
+       "kind": "obj",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        10
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        11
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        12
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "label": "1.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – B (Short response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        12
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        9
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        10
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        10
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        11
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        12
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "label": "10.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B11",
+     "label": "11.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C12",
+     "label": "12.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – C (Extended response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        12
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C13",
+     "label": "13.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C14",
+     "label": "14.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C15",
+     "label": "15.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        10
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        9
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Theory 65 marks. Section A: 12 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 5 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units are the 12 content areas of the model paper's Table of Specification. PBA-only SLOs are not in the theory paper. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern."
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 10,
+   "total": 65,
+   "strict_units": true,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, Chemistry SSC-II, NCP 2022-23 (2025)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "History of Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Matter",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Stoichiometry",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Electrochemistry",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Kinetics",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Salts",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Nitrogen, Sulphur and Metals",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Oxides",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Basics of Organic Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Hydroxy Compounds",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Carbonyl Compounds",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Polymers",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Biochemistry and Energy",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "head": "SECTION – A",
+     "pick": [
+      {
+       "kind": "obj",
+       "units": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        8
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        10
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        12
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        14
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "label": "1.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – B (Short response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        9
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        13
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        14
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        12
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        10
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        11
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        8
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        14
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "label": "10.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        14
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        11
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B11",
+     "label": "11.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C12",
+     "label": "12.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 4,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – C (Extended response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C13",
+     "label": "13.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C14",
+     "label": "14.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C15",
+     "label": "15.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 4,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        13
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Theory 65 marks. Section A: 12 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions (4, 6, 6 and 4 marks), each with an internal choice. 2 hours 40 minutes for B and C. Units are the 14 content domains of the model paper's Table of Specification; lab and practical skills (domain G) are assessed in the PBA. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern."
   }
  ]
 }

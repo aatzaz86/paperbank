@@ -442,6 +442,55 @@ def cs12():
                    mcq_mark=1, n_mcq=13, n_straight=13, total=75, erq_mark=5, time=(20, 160))
 
 
+CS10_UNITS = [(1, "Computer Systems"), (2, "Computational Thinking and Algorithms"), (3, "Programming Fundamentals"), (4, "Data and Analysis"),
+              (5, "Applications of Computer Science"), (6, "Impacts of Computing"), (7, "Digital Literacy"), (8, "Entrepreneurship")]
+# Computer Science SSC-II model paper (2025 AF) alignment: MCQs A3 B2 D2 E2 F2 G1 H1; SRQ first choices A A D C A D B B D D E
+# (second choices from the question topics); ERQs Q3 A/G, Q4 B/C, Q5 E/F, Q6 D/H.
+CS10_MCQ = {1: (3, 0), 2: (2, 0), 3: (0, 0), 4: (2, 0), 5: (2, 0), 6: (2, 0), 7: (1, 0), 8: (1, 0)}
+CS10_SRQ = [(1, 4), (1, 2), (4, 1), (3, 1), (1, 5), (4, 6), (2, 3), (2, 7), (4, 6), (4, 6), (5, 6)]
+CS10_ERQ = [(1, 7), (2, 3), (5, 6), (4, 8)]
+
+
+def cs10():
+    return federal("computer", "Computer Science", 10, CS10_UNITS, CS10_MCQ, CS10_SRQ, CS10_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Computer Science SSC-II, NCP 2022-23 (2025)",
+                   "Theory 55 marks. Section A: 13 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 2 marks, each with an internal choice (OR). Section C: 4 extended response questions of 5 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units are the Assessment Framework domains A-H. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern; the 50% MCQ pattern applies to SSC-II only for students who took SSC-I under it.",
+                   mcq_mark=1, n_mcq=13, n_straight=13, total=55, erq_mark=5, time=(20, 160), srq_mark=2)
+
+
+PH10_UNITS = [(1, "Heat Capacity and Heat Transfer"), (2, "Thermal Expansion and Change of State"), (3, "Waves"), (4, "Sound"), (5, "Optics"),
+              (6, "Electrostatics"), (7, "Current Electricity"), (8, "Electric Circuits"), (9, "Electronics"), (10, "Electromagnetism"),
+              (11, "Electromagnetic Waves"), (12, "Nuclear Physics")]
+# Physics SSC-II model paper (2025 AF): units = its 12 ToS content areas; MCQs, SRQ OR-pairs and ERQ OR-pairs follow the model paper questions.
+PH10_MCQ = {1: (1, 0), 2: (1, 0), 3: (1, 0), 4: (1, 0), 5: (1, 0), 6: (1, 0), 7: (1, 0), 8: (0, 0), 9: (1, 0), 10: (2, 0), 11: (1, 0), 12: (1, 0)}
+PH10_SRQ = [(12, 1), (6, 9), (3, 8), (7, 5), (10, 7), (10, 2), (4, 6), (11, 7), (12, 5), (5, 3), (2, 5)]
+PH10_ERQ = [(1, 12), (4, 5), (2, 8), (10, 9)]
+
+
+def ph10():
+    return federal("physics", "Physics", 10, PH10_UNITS, PH10_MCQ, PH10_SRQ, PH10_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Physics SSC-II, NCP 2022-23 (2025)",
+                   "Theory 65 marks. Section A: 12 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 5 marks, each with an internal choice. 2 hours 40 minutes for B and C. Units are the 12 content areas of the model paper's Table of Specification. PBA-only SLOs are not in the theory paper. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern.",
+                   mcq_mark=1, n_mcq=12, n_straight=12, total=65, erq_mark=5, time=(20, 160))
+
+
+CH10_UNITS = [(1, "History of Chemistry"), (2, "Matter"), (3, "Stoichiometry"), (4, "Electrochemistry"), (5, "Kinetics"), (6, "Salts"),
+              (7, "Nitrogen, Sulphur and Metals"), (8, "Oxides"), (9, "Basics of Organic Chemistry"), (10, "Hydrocarbons"),
+              (11, "Hydroxy Compounds"), (12, "Carbonyl Compounds"), (13, "Polymers"), (14, "Biochemistry and Energy")]
+# Chemistry SSC-II model paper (2025 AF): units = its 14 ToS content domains; Section C is Q3 (4), Q4 (6), Q5 (6), Q6 (4).
+CH10_MCQ = {1: (1, 0), 2: (1, 0), 3: (1, 0), 4: (1, 0), 5: (1, 0), 6: (1, 0), 7: (1, 0), 8: (1, 0), 9: (1, 0), 10: (1, 0),
+            11: (0, 0), 12: (1, 0), 13: (0, 0), 14: (1, 0)}
+CH10_SRQ = [(4, 3), (7, 3), (3, 9), (13, 14), (7, 4), (12, 6), (2, 8), (10, 11), (8, 14), (14, 11), (4, 2)]
+CH10_ERQ = [(9, 7), (3, 6), (5, 7), (4, 13)]
+
+
+def ch10():
+    return federal("chemistry", "Chemistry", 10, CH10_UNITS, CH10_MCQ, CH10_SRQ, CH10_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Chemistry SSC-II, NCP 2022-23 (2025)",
+                   "Theory 65 marks. Section A: 12 MCQs of 1 mark, 20 minutes. Section B: 11 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions (4, 6, 6 and 4 marks), each with an internal choice. 2 hours 40 minutes for B and C. Units are the 14 content domains of the model paper's Table of Specification; lab and practical skills (domain G) are assessed in the PBA. This is the 2027 SSC-II pattern for students who took SSC-I under the old pattern.",
+                   mcq_mark=1, n_mcq=12, n_straight=12, total=65, erq_mark=[4, 6, 6, 4], time=(20, 160))
+
+
 M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Relations"), (4, "Factorization and Algebraic Manipulation"),
             (5, "Linear Equations and Inequalities"), (6, "Trigonometry"), (7, "Coordinate Geometry"), (8, "Geometry of Straight Lines"),
             (9, "Geometry and Polygons"), (10, "Practical Geometry"), (11, "Basic Statistics")]
@@ -659,7 +708,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12(), cs10(), ph10(), ch10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
