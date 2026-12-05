@@ -1,0 +1,2411 @@
+{
+ "board": "federal",
+ "class": 11,
+ "subject": "chemistry",
+ "textbook": "FBISE Assessment Framework and Model Question Paper, Chemistry HSSC-I, 50% MCQs (NCP 2022-23); National Book Foundation Chemistry 11",
+ "mcq": [
+  {
+   "id": "F11H-M001",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The number of neutrons in ²³Na (Z = 11) is:",
+   "o": [
+    "11",
+    "34",
+    "23",
+    "12"
+   ],
+   "a": 3,
+   "why": "23 − 11.",
+   "slo": "C-11-B-01"
+  },
+  {
+   "id": "F11H-M002",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The maximum number of electrons in the 3rd shell is:",
+   "o": [
+    "8",
+    "6",
+    "18",
+    "32"
+   ],
+   "a": 2,
+   "why": "2n².",
+   "slo": "C-11-B-03"
+  },
+  {
+   "id": "F11H-M003",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The electronic configuration of Cr (Z = 24) is:",
+   "o": [
+    "[Ar] 3d⁵ 4s¹",
+    "[Ar] 3d⁶",
+    "[Ar] 4s² 4p⁴",
+    "[Ar] 3d⁴ 4s²"
+   ],
+   "a": 0,
+   "why": "Half-filled stability.",
+   "slo": "C-11-B-05"
+  },
+  {
+   "id": "F11H-M004",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-04",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "An s-orbital has the shape of a:",
+   "o": [
+    "Ring",
+    "Sphere",
+    "Double dumb-bell",
+    "Dumb-bell"
+   ],
+   "a": 1,
+   "why": "Spherical.",
+   "slo": "C-11-B-04"
+  },
+  {
+   "id": "F11H-M005",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Isotopes of an element differ in the number of:",
+   "o": [
+    "Protons",
+    "Orbitals",
+    "Neutrons",
+    "Electrons"
+   ],
+   "a": 2,
+   "why": "Same Z.",
+   "slo": "C-11-B-06"
+  },
+  {
+   "id": "F11H-M006",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The first ionisation energy generally increases across a period because:",
+   "o": [
+    "Nuclear charge increases with little extra shielding",
+    "Electrons are added to new shells",
+    "Atomic radius increases",
+    "Shielding increases greatly"
+   ],
+   "a": 0,
+   "why": "Effective nuclear charge.",
+   "slo": "C-11-B-07"
+  },
+  {
+   "id": "F11H-M007",
+   "kind": "obj",
+   "ch": 1,
+   "sec": "B-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Hund's rule states that electrons:",
+   "o": [
+    "Fill higher energy orbitals first",
+    "Must have the same spin in one orbital",
+    "Never pair",
+    "Occupy degenerate orbitals singly before pairing"
+   ],
+   "a": 3,
+   "why": "Maximum multiplicity.",
+   "slo": "C-11-B-04"
+  },
+  {
+   "id": "F11H-M008",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-35",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The shape of a methane molecule is:",
+   "o": [
+    "Trigonal planar",
+    "Tetrahedral",
+    "Linear",
+    "Bent"
+   ],
+   "a": 1,
+   "why": "Four bond pairs.",
+   "slo": "C-11-B-35"
+  },
+  {
+   "id": "F11H-M009",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-37",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The hybridisation of carbon in ethene is:",
+   "o": [
+    "sp",
+    "dsp²",
+    "sp²",
+    "sp³"
+   ],
+   "a": 2,
+   "why": "Three σ bonds.",
+   "slo": "C-11-B-37"
+  },
+  {
+   "id": "F11H-M010",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-42",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The bond formed by sharing a pair of electrons is:",
+   "o": [
+    "Hydrogen bond",
+    "Ionic bond",
+    "Metallic bond",
+    "Covalent bond"
+   ],
+   "a": 3,
+   "why": "Shared pair.",
+   "slo": "C-11-B-42"
+  },
+  {
+   "id": "F11H-M011",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-44",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Water has a higher boiling point than H₂S mainly because of:",
+   "o": [
+    "Metallic bonding",
+    "Higher molar mass",
+    "Hydrogen bonding",
+    "Ionic bonds"
+   ],
+   "a": 2,
+   "why": "Strong intermolecular force.",
+   "slo": "C-11-B-44"
+  },
+  {
+   "id": "F11H-M012",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-40",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A dative (coordinate) bond is present in:",
+   "o": [
+    "NaCl",
+    "CH₄",
+    "H₂",
+    "NH₄⁺"
+   ],
+   "a": 3,
+   "why": "N lone pair to H⁺.",
+   "slo": "C-11-B-40"
+  },
+  {
+   "id": "F11H-M013",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-36",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The bond angle in water is about:",
+   "o": [
+    "109.5°",
+    "120°",
+    "104.5°",
+    "180°"
+   ],
+   "a": 2,
+   "why": "Two lone pairs.",
+   "slo": "C-11-B-36"
+  },
+  {
+   "id": "F11H-M014",
+   "kind": "obj",
+   "ch": 2,
+   "sec": "B-43",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Which molecule is polar?",
+   "o": [
+    "CH₄",
+    "CO₂",
+    "HCl",
+    "BF₃"
+   ],
+   "a": 2,
+   "why": "Unsymmetrical.",
+   "slo": "C-11-B-43"
+  },
+  {
+   "id": "F11H-M015",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-46",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "BF₃, NF₃ and NH₃ all have polar bonds. BF₃ has zero dipole moment because:",
+   "o": [
+    "B has a lone pair",
+    "Its trigonal planar shape makes the bond dipoles cancel",
+    "It is ionic",
+    "B-F bonds are non-polar"
+   ],
+   "a": 1,
+   "why": "Symmetry.",
+   "slo": "C-11-B-46"
+  },
+  {
+   "id": "F11H-M016",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-35",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In NH₃ (from the set BF₃, NF₃, NH₃), the shape and approximate bond angle are:",
+   "o": [
+    "Bent, 104.5°",
+    "Trigonal planar, 120°",
+    "Trigonal pyramidal, 107°",
+    "Tetrahedral, 109.5°"
+   ],
+   "a": 2,
+   "why": "One lone pair.",
+   "slo": "C-11-B-35"
+  },
+  {
+   "id": "F11H-M017",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-37",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The N-H bonds in NH₃ are formed by overlap of:",
+   "o": [
+    "p orbitals of N with p of H",
+    "sp³ orbitals of N with 1s orbitals of H",
+    "s orbitals only",
+    "sp² orbitals of N with 1s of H"
+   ],
+   "a": 1,
+   "why": "sp³ hybridised N.",
+   "slo": "C-11-B-37"
+  },
+  {
+   "id": "F11H-M018",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-44",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "NH₃ has a much higher boiling point than NF₃ mainly because of:",
+   "o": [
+    "Ionic bonding",
+    "Hydrogen bonding between NH₃ molecules",
+    "Its higher molar mass",
+    "Its planar shape"
+   ],
+   "a": 1,
+   "why": "N-H…N.",
+   "slo": "C-11-B-44"
+  },
+  {
+   "id": "F11H-M019",
+   "kind": "obj_s",
+   "ch": 2,
+   "sec": "B-36",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The bond angle in BF₃ is:",
+   "o": [
+    "109.5°",
+    "90°",
+    "120°",
+    "107°"
+   ],
+   "a": 2,
+   "why": "Trigonal planar.",
+   "slo": "C-11-B-36"
+  },
+  {
+   "id": "F11H-M020",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "B-51",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The number of molecules in 1 mol of a substance is:",
+   "o": [
+    "3.01 × 10²³",
+    "22.4",
+    "1.66 × 10⁻²⁴",
+    "6.02 × 10²³"
+   ],
+   "a": 3,
+   "why": "Avogadro constant.",
+   "slo": "C-11-B-51"
+  },
+  {
+   "id": "F11H-M021",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "B-52",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The mass of 0.5 mol of CO₂ (M = 44 g/mol) is:",
+   "o": [
+    "44 g",
+    "11 g",
+    "22 g",
+    "88 g"
+   ],
+   "a": 2,
+   "why": "n × M.",
+   "slo": "C-11-B-52"
+  },
+  {
+   "id": "F11H-M022",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "B-58",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The volume of 2 mol of a gas at STP is:",
+   "o": [
+    "22.4 dm³",
+    "44.8 dm³",
+    "24 dm³",
+    "11.2 dm³"
+   ],
+   "a": 1,
+   "why": "22.4 × 2.",
+   "slo": "C-11-B-58"
+  },
+  {
+   "id": "F11H-M023",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "B-55",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The empirical formula of a compound with molecular formula C₆H₁₂O₆ is:",
+   "o": [
+    "C₂H₄O₂",
+    "CHO",
+    "C₆H₁₂O₆",
+    "CH₂O"
+   ],
+   "a": 3,
+   "why": "Simplest ratio.",
+   "slo": "C-11-B-55"
+  },
+  {
+   "id": "F11H-M024",
+   "kind": "obj",
+   "ch": 3,
+   "sec": "B-53",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Percentage yield is:",
+   "o": [
+    "moles × 100",
+    "actual − theoretical",
+    "(theoretical/actual) × 100",
+    "(actual yield/theoretical yield) × 100"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "slo": "C-11-B-53"
+  },
+  {
+   "id": "F11H-M025",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-51",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "8.0 g of NH₄NO₃ (M = 80) reacts with 8.0 g of NaOH (M = 40): NH₄NO₃ + NaOH → NaNO₃ + NH₃ + H₂O. The limiting reagent is:",
+   "o": [
+    "Water",
+    "Both equally",
+    "NaOH",
+    "NH₄NO₃"
+   ],
+   "a": 3,
+   "why": "0.1 mol vs 0.2 mol.",
+   "slo": "C-11-B-51"
+  },
+  {
+   "id": "F11H-M026",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-52",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In the same reaction (0.10 mol NH₄NO₃ limiting), the maximum mass of NaNO₃ (M = 85) formed is:",
+   "o": [
+    "17 g",
+    "4.25 g",
+    "85 g",
+    "8.5 g"
+   ],
+   "a": 3,
+   "why": "0.1 × 85.",
+   "slo": "C-11-B-52"
+  },
+  {
+   "id": "F11H-M027",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-58",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The volume of NH₃ produced at STP from 0.10 mol NH₄NO₃ is:",
+   "o": [
+    "1.12 dm³",
+    "2.24 dm³",
+    "22.4 dm³",
+    "4.48 dm³"
+   ],
+   "a": 1,
+   "why": "0.1 × 22.4.",
+   "slo": "C-11-B-58"
+  },
+  {
+   "id": "F11H-M028",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-53",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "If only 6.8 g of NaNO₃ is obtained instead of 8.5 g, the percentage yield is:",
+   "o": [
+    "80%",
+    "68%",
+    "85%",
+    "125%"
+   ],
+   "a": 0,
+   "why": "6.8/8.5 × 100.",
+   "slo": "C-11-B-53"
+  },
+  {
+   "id": "F11H-M029",
+   "kind": "obj_s",
+   "ch": 3,
+   "sec": "B-51",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In the NH₄NO₃ + NaOH reaction with 0.20 mol NaOH and 0.10 mol NH₄NO₃, the amount of NaOH left over is:",
+   "o": [
+    "0.20 mol",
+    "0.10 mol",
+    "0 mol",
+    "0.05 mol"
+   ],
+   "a": 1,
+   "why": "1:1 ratio.",
+   "slo": "C-11-B-51"
+  },
+  {
+   "id": "F11H-M030",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "B-60",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "According to Boyle's law, at constant temperature the volume of a gas is:",
+   "o": [
+    "Independent of pressure",
+    "Directly proportional to pressure",
+    "Inversely proportional to pressure",
+    "Proportional to temperature only"
+   ],
+   "a": 2,
+   "why": "PV = k.",
+   "slo": "C-11-B-60"
+  },
+  {
+   "id": "F11H-M031",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "B-62",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Real gases deviate most from ideal behaviour at:",
+   "o": [
+    "Low pressure and high temperature",
+    "Zero pressure",
+    "High pressure and low temperature",
+    "Room conditions only"
+   ],
+   "a": 2,
+   "why": "Molecules close and slow.",
+   "slo": "C-11-B-62"
+  },
+  {
+   "id": "F11H-M032",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "B-64",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The value of the gas constant R is:",
+   "o": [
+    "8.314 J K⁻¹ mol⁻¹",
+    "22.4 J",
+    "6.02 × 10²³",
+    "0.082 J"
+   ],
+   "a": 0,
+   "why": "SI value.",
+   "slo": "C-11-B-64"
+  },
+  {
+   "id": "F11H-M033",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "B-66",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Diamond is hard because it has a:",
+   "o": [
+    "Metallic structure",
+    "Molecular structure with weak forces",
+    "Giant covalent structure",
+    "Ionic lattice"
+   ],
+   "a": 2,
+   "why": "Strong network.",
+   "slo": "C-11-B-66"
+  },
+  {
+   "id": "F11H-M034",
+   "kind": "obj",
+   "ch": 4,
+   "sec": "B-65",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The boiling point of a liquid is the temperature at which its vapour pressure equals the:",
+   "o": [
+    "Critical pressure",
+    "Melting point",
+    "Room temperature",
+    "External pressure"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "slo": "C-11-B-65"
+  },
+  {
+   "id": "F11H-M035",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "B-70",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Oxidation is:",
+   "o": [
+    "Loss of electrons",
+    "Loss of oxygen",
+    "Gain of electrons",
+    "Gain of hydrogen"
+   ],
+   "a": 0,
+   "why": "OIL RIG.",
+   "slo": "C-11-B-70"
+  },
+  {
+   "id": "F11H-M036",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "B-72",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The oxidation number of Mn in KMnO₄ is:",
+   "o": [
+    "+2",
+    "+5",
+    "+4",
+    "+7"
+   ],
+   "a": 3,
+   "why": "1 + x − 8 = 0.",
+   "slo": "C-11-B-72"
+  },
+  {
+   "id": "F11H-M037",
+   "kind": "obj",
+   "ch": 5,
+   "sec": "B-74",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In electrolysis of molten NaCl, sodium is formed at the:",
+   "o": [
+    "Electrolyte surface",
+    "Cathode",
+    "Salt bridge",
+    "Anode"
+   ],
+   "a": 1,
+   "why": "Reduction.",
+   "slo": "C-11-B-74"
+  },
+  {
+   "id": "F11H-M038",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-82",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The enthalpy change that equals the standard enthalpy of formation of propane is for:",
+   "o": [
+    "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+    "3C(s) + 4H₂(g) → C₃H₈(g)",
+    "C₃H₈ → 3C + 4H₂",
+    "3C(g) + 8H(g) → C₃H₈(g)"
+   ],
+   "a": 1,
+   "why": "From elements in standard states.",
+   "slo": "C-11-B-82"
+  },
+  {
+   "id": "F11H-M039",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-80",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A reaction that releases heat to the surroundings is:",
+   "o": [
+    "Exothermic",
+    "Endothermic",
+    "Adiabatic",
+    "Isothermal"
+   ],
+   "a": 0,
+   "why": "ΔH negative.",
+   "slo": "C-11-B-80"
+  },
+  {
+   "id": "F11H-M040",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-84",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Lattice energy is greater for ions that are:",
+   "o": [
+    "Large and singly charged",
+    "Neutral",
+    "Small and highly charged",
+    "Covalent"
+   ],
+   "a": 2,
+   "why": "Stronger attraction.",
+   "slo": "C-11-B-84"
+  },
+  {
+   "id": "F11H-M041",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-86",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Hess's law is based on the law of conservation of:",
+   "o": [
+    "Mass",
+    "Momentum",
+    "Energy",
+    "Charge"
+   ],
+   "a": 2,
+   "why": "Path independence.",
+   "slo": "C-11-B-86"
+  },
+  {
+   "id": "F11H-M042",
+   "kind": "obj",
+   "ch": 6,
+   "sec": "B-82",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "First electron affinity of chlorine is:",
+   "o": [
+    "Zero",
+    "Positive (energy absorbed)",
+    "Equal to ionisation energy",
+    "Negative (energy released)"
+   ],
+   "a": 3,
+   "why": "Exothermic.",
+   "slo": "C-11-B-82"
+  },
+  {
+   "id": "F11H-M043",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-108",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Increasing temperature increases the rate of reaction mainly because:",
+   "o": [
+    "Collisions become less frequent",
+    "Activation energy increases",
+    "More molecules have energy ≥ activation energy",
+    "Concentration decreases"
+   ],
+   "a": 2,
+   "why": "Boltzmann distribution.",
+   "slo": "C-11-B-108"
+  },
+  {
+   "id": "F11H-M044",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-109",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A catalyst increases the rate by:",
+   "o": [
+    "Being used up",
+    "Changing ΔH",
+    "Increasing the temperature",
+    "Providing a route with lower activation energy"
+   ],
+   "a": 3,
+   "why": "Alternative path.",
+   "slo": "C-11-B-109"
+  },
+  {
+   "id": "F11H-M045",
+   "kind": "obj",
+   "ch": 7,
+   "sec": "B-105",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The unit of rate of reaction is:",
+   "o": [
+    "s⁻¹ only",
+    "mol dm⁻³",
+    "mol dm⁻³ s⁻¹",
+    "J mol⁻¹"
+   ],
+   "a": 2,
+   "why": "Concentration per time.",
+   "slo": "C-11-B-105"
+  },
+  {
+   "id": "F11H-M046",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-117",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "In a dynamic equilibrium:",
+   "o": [
+    "Forward and backward rates are equal",
+    "All reactions stop",
+    "Only products are present",
+    "Concentrations keep changing"
+   ],
+   "a": 0,
+   "why": "Equal rates.",
+   "slo": "C-11-B-117"
+  },
+  {
+   "id": "F11H-M047",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-122",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The value of Kc changes only with:",
+   "o": [
+    "Temperature",
+    "Pressure",
+    "Catalyst",
+    "Concentration"
+   ],
+   "a": 0,
+   "why": "Le Chatelier.",
+   "slo": "C-11-B-122"
+  },
+  {
+   "id": "F11H-M048",
+   "kind": "obj",
+   "ch": 8,
+   "sec": "B-125",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For an exothermic reaction at equilibrium, increasing temperature:",
+   "o": [
+    "Shifts equilibrium to the left",
+    "Shifts it to the right",
+    "Increases Kc",
+    "Has no effect"
+   ],
+   "a": 0,
+   "why": "Favours endothermic.",
+   "slo": "C-11-B-125"
+  },
+  {
+   "id": "F11H-M049",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-126",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In the Haber process, N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ/mol. To increase the yield of ammonia the pressure should be:",
+   "o": [
+    "It has no effect",
+    "Decreased",
+    "Kept at zero",
+    "Increased"
+   ],
+   "a": 3,
+   "why": "Fewer gas moles on the right.",
+   "slo": "C-11-B-126"
+  },
+  {
+   "id": "F11H-M050",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-125",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In the Haber process, lowering the temperature:",
+   "o": [
+    "Decreases the yield",
+    "Increases the yield but slows the rate",
+    "Has no effect on yield",
+    "Speeds up the reaction"
+   ],
+   "a": 1,
+   "why": "Exothermic forward.",
+   "slo": "C-11-B-125"
+  },
+  {
+   "id": "F11H-M051",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-122",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For the Haber equilibrium, Kc depends on:",
+   "o": [
+    "The iron catalyst",
+    "Pressure",
+    "Temperature only",
+    "Concentration of N₂"
+   ],
+   "a": 2,
+   "why": "K changes with T.",
+   "slo": "C-11-B-122"
+  },
+  {
+   "id": "F11H-M052",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-126",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The iron catalyst in the Haber process:",
+   "o": [
+    "Shifts equilibrium to the right",
+    "Increases the yield",
+    "Helps equilibrium be reached faster without changing the yield",
+    "Changes ΔH"
+   ],
+   "a": 2,
+   "why": "Speeds both ways.",
+   "slo": "C-11-B-126"
+  },
+  {
+   "id": "F11H-M053",
+   "kind": "obj_s",
+   "ch": 8,
+   "sec": "B-126",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Removing ammonia as it forms in the Haber process:",
+   "o": [
+    "Shifts equilibrium to the left",
+    "Changes Kc",
+    "Stops the reaction",
+    "Shifts equilibrium to the right"
+   ],
+   "a": 3,
+   "why": "Le Chatelier.",
+   "slo": "C-11-B-126"
+  },
+  {
+   "id": "F11H-M054",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "B-131",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The conjugate base of CH₃COOH is:",
+   "o": [
+    "OH⁻",
+    "CH₃COOH₂⁺",
+    "CH₃COO⁻",
+    "H₃O⁺"
+   ],
+   "a": 2,
+   "why": "Loses H⁺.",
+   "slo": "C-11-B-131"
+  },
+  {
+   "id": "F11H-M055",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "B-134",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The pH of 0.001 mol dm⁻³ HCl is:",
+   "o": [
+    "0.001",
+    "1",
+    "3",
+    "11"
+   ],
+   "a": 2,
+   "why": "−log 10⁻³.",
+   "slo": "C-11-B-134"
+  },
+  {
+   "id": "F11H-M056",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "B-135",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A Lewis base is a(n):",
+   "o": [
+    "Electron pair donor",
+    "Electron pair acceptor",
+    "Proton donor",
+    "Hydroxide donor"
+   ],
+   "a": 0,
+   "why": "Definition.",
+   "slo": "C-11-B-135"
+  },
+  {
+   "id": "F11H-M057",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "B-140",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The solubility of AgCl decreases in NaCl solution because of the:",
+   "o": [
+    "Hydrolysis",
+    "Common ion effect",
+    "Catalysis",
+    "Buffer action"
+   ],
+   "a": 1,
+   "why": "Extra Cl⁻.",
+   "slo": "C-11-B-140"
+  },
+  {
+   "id": "F11H-M058",
+   "kind": "obj",
+   "ch": 9,
+   "sec": "B-129",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An aqueous solution of NH₄Cl is:",
+   "o": [
+    "Neutral",
+    "Basic",
+    "Amphoteric",
+    "Acidic"
+   ],
+   "a": 3,
+   "why": "NH₄⁺ hydrolysis.",
+   "slo": "C-11-B-129"
+  },
+  {
+   "id": "F11H-M059",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "B-131",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Solutions of HCl, NH₄Cl and CH₃COOH are tested. The conjugate base of acetic acid is:",
+   "o": [
+    "H₃O⁺",
+    "Cl⁻",
+    "NH₄⁺",
+    "Acetate ion, CH₃COO⁻"
+   ],
+   "a": 3,
+   "why": "CH₃COOH → H⁺ + CH₃COO⁻.",
+   "slo": "C-11-B-131"
+  },
+  {
+   "id": "F11H-M060",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "B-134",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The HCl solution in this test is 0.001 mol dm⁻³. Its pH is:",
+   "o": [
+    "3",
+    "11",
+    "1",
+    "2"
+   ],
+   "a": 0,
+   "why": "Strong acid.",
+   "slo": "C-11-B-134"
+  },
+  {
+   "id": "F11H-M061",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "B-129",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The NH₄Cl solution is found to be acidic because:",
+   "o": [
+    "NH₄Cl is a strong base",
+    "NH₄⁺ ions react with water to release H₃O⁺",
+    "Cl⁻ ions release H⁺",
+    "It contains HCl gas"
+   ],
+   "a": 1,
+   "why": "Salt hydrolysis.",
+   "slo": "C-11-B-129"
+  },
+  {
+   "id": "F11H-M062",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "B-135",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "When NH₃ accepts H⁺ to form NH₄⁺, NH₃ acts as a:",
+   "o": [
+    "Bronsted acid",
+    "Lewis acid",
+    "Oxidising agent",
+    "Lewis base (lone-pair donor)"
+   ],
+   "a": 3,
+   "why": "Donates lone pair.",
+   "slo": "C-11-B-135"
+  },
+  {
+   "id": "F11H-M063",
+   "kind": "obj_s",
+   "ch": 9,
+   "sec": "B-133",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "CH₃COOH at the same concentration as HCl has a higher pH because it is a:",
+   "o": [
+    "Strong acid",
+    "Weak acid, only partly ionised",
+    "Salt",
+    "Base"
+   ],
+   "a": 1,
+   "why": "Partial ionisation.",
+   "slo": "C-11-B-133"
+  },
+  {
+   "id": "F11H-M064",
+   "kind": "obj",
+   "ch": 10,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Elements of the same group have the same:",
+   "o": [
+    "Atomic mass",
+    "Number of neutrons",
+    "Number of shells",
+    "Number of valence electrons"
+   ],
+   "a": 3,
+   "why": "Group property.",
+   "slo": "C-11-C-02"
+  },
+  {
+   "id": "F11H-M065",
+   "kind": "obj",
+   "ch": 10,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Silicon is classified as a:",
+   "o": [
+    "Metalloid",
+    "Metal",
+    "Noble gas",
+    "Non-metal gas"
+   ],
+   "a": 0,
+   "why": "Intermediate properties.",
+   "slo": "C-11-C-05"
+  },
+  {
+   "id": "F11H-M066",
+   "kind": "obj",
+   "ch": 10,
+   "sec": "C-18",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Atomic radius decreases across a period because:",
+   "o": [
+    "Nuclear charge increases",
+    "Mass increases",
+    "Shielding increases sharply",
+    "Shells increase"
+   ],
+   "a": 0,
+   "why": "Stronger pull.",
+   "slo": "C-11-C-18"
+  },
+  {
+   "id": "F11H-M067",
+   "kind": "obj_s",
+   "ch": 10,
+   "sec": "C-02",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An element has the configuration 1s² 2s² 2p⁶ 3s² 3p³. It belongs to the:",
+   "o": [
+    "s-block",
+    "f-block",
+    "p-block",
+    "d-block"
+   ],
+   "a": 2,
+   "why": "Last electron in p.",
+   "slo": "C-11-C-02"
+  },
+  {
+   "id": "F11H-M068",
+   "kind": "obj_s",
+   "ch": 10,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The element with configuration [Ar] 4s¹ is in period:",
+   "o": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "a": 0,
+   "why": "Outer shell n = 4.",
+   "slo": "C-11-C-03"
+  },
+  {
+   "id": "F11H-M069",
+   "kind": "obj_s",
+   "ch": 10,
+   "sec": "C-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Of B, Al, Si and P, the metalloids shown on a periodic table diagram are:",
+   "o": [
+    "P only",
+    "B and Si",
+    "Al only",
+    "Al and P"
+   ],
+   "a": 1,
+   "why": "Staircase line.",
+   "slo": "C-11-C-05"
+  },
+  {
+   "id": "F11H-M070",
+   "kind": "obj_s",
+   "ch": 10,
+   "sec": "C-18",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Of Na, Mg, Cl and Ar in period 3, the highest first ionisation energy belongs to:",
+   "o": [
+    "Ar",
+    "Cl",
+    "Na",
+    "Mg"
+   ],
+   "a": 0,
+   "why": "Noble gas.",
+   "slo": "C-11-C-18"
+  },
+  {
+   "id": "F11H-M071",
+   "kind": "obj_s",
+   "ch": 10,
+   "sec": "C-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An element with configuration 1s² 2s² 2p⁶ 3s¹ is in:",
+   "o": [
+    "Group 3, period 1, p-block",
+    "Group 1, period 1, s-block",
+    "Group 2, period 3, s-block",
+    "Group 1, period 3, s-block"
+   ],
+   "a": 3,
+   "why": "One 3s electron.",
+   "slo": "C-11-C-03"
+  },
+  {
+   "id": "F11H-M072",
+   "kind": "obj",
+   "ch": 11,
+   "sec": "C-25",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The reducing power of halide ions increases in the order:",
+   "o": [
+    "F⁻ < Cl⁻ < Br⁻ < I⁻",
+    "Cl⁻ < F⁻ < I⁻ < Br⁻",
+    "All equal",
+    "I⁻ < Br⁻ < Cl⁻ < F⁻"
+   ],
+   "a": 0,
+   "why": "Larger ions lose electrons easily.",
+   "slo": "C-11-C-25"
+  },
+  {
+   "id": "F11H-M073",
+   "kind": "obj",
+   "ch": 11,
+   "sec": "C-26",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "AgBr precipitate is soluble in:",
+   "o": [
+    "Concentrated ammonia",
+    "Dilute ammonia only",
+    "Dilute nitric acid",
+    "Water"
+   ],
+   "a": 0,
+   "why": "Distinguishes from AgI.",
+   "slo": "C-11-C-26"
+  },
+  {
+   "id": "F11H-M074",
+   "kind": "obj",
+   "ch": 11,
+   "sec": "C-30",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Nitrogen gas is unreactive because of its:",
+   "o": [
+    "Small size only",
+    "Low mass",
+    "Strong triple bond",
+    "Ionic nature"
+   ],
+   "a": 2,
+   "why": "N≡N.",
+   "slo": "C-11-C-30"
+  },
+  {
+   "id": "F11H-M075",
+   "kind": "obj",
+   "ch": 11,
+   "sec": "C-33",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "SO₂ in the air mainly comes from:",
+   "o": [
+    "Photosynthesis",
+    "Burning fossil fuels containing sulphur",
+    "Volcanic water only",
+    "Nitrogen fixation"
+   ],
+   "a": 1,
+   "why": "Combustion.",
+   "slo": "C-11-C-33"
+  },
+  {
+   "id": "F11H-M076",
+   "kind": "obj",
+   "ch": 12,
+   "sec": "D-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Photochemical smog requires:",
+   "o": [
+    "Only SO₂",
+    "Sunlight, nitrogen oxides and hydrocarbons",
+    "Rain and CO₂",
+    "Low temperature only"
+   ],
+   "a": 1,
+   "why": "Light-driven.",
+   "slo": "C-11-D-06"
+  },
+  {
+   "id": "F11H-M077",
+   "kind": "obj",
+   "ch": 12,
+   "sec": "D-02",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The main gas responsible for acid rain is:",
+   "o": [
+    "CO₂",
+    "O₂",
+    "N₂",
+    "SO₂"
+   ],
+   "a": 3,
+   "why": "Forms H₂SO₄.",
+   "slo": "C-11-D-02"
+  },
+  {
+   "id": "F11H-M078",
+   "kind": "obj",
+   "ch": 12,
+   "sec": "D-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Ozone in the stratosphere is depleted mainly by:",
+   "o": [
+    "Chlorofluorocarbons",
+    "Argon",
+    "Water vapour",
+    "Nitrogen gas"
+   ],
+   "a": 0,
+   "why": "Cl radicals.",
+   "slo": "C-11-D-04"
+  },
+  {
+   "id": "F11H-M079",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "E-18",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "In the free-radical chlorination of methane, a propagation step is:",
+   "o": [
+    "2CH₃• → C₂H₆",
+    "Cl₂ → 2Cl•",
+    "Cl• + CH₄ → HCl + CH₃•",
+    "CH₃• + Cl• → CH₃Cl"
+   ],
+   "a": 2,
+   "why": "Radical in, radical out.",
+   "slo": "C-11-E-18"
+  },
+  {
+   "id": "F11H-M080",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "E-05",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "The IUPAC name of CH₃CH₂CH₃ is:",
+   "o": [
+    "Propene",
+    "Butane",
+    "Propane",
+    "Ethane"
+   ],
+   "a": 2,
+   "why": "Three carbons.",
+   "slo": "C-11-E-05"
+  },
+  {
+   "id": "F11H-M081",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "E-29",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Addition of HBr to propene gives mainly 2-bromopropane according to:",
+   "o": [
+    "Boyle's law",
+    "Markovnikov's rule",
+    "Hess's law",
+    "Hund's rule"
+   ],
+   "a": 1,
+   "why": "Secondary carbocation.",
+   "slo": "C-11-E-29"
+  },
+  {
+   "id": "F11H-M082",
+   "kind": "obj",
+   "ch": 13,
+   "sec": "E-20",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Alkenes decolourise bromine water because they undergo:",
+   "o": [
+    "Elimination",
+    "Substitution",
+    "Hydrolysis",
+    "Addition"
+   ],
+   "a": 3,
+   "why": "C=C.",
+   "slo": "C-11-E-20"
+  },
+  {
+   "id": "F11H-M083",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "E-30",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "In a secondary halogenoalkane, the carbon bearing the halogen is attached to:",
+   "o": [
+    "One carbon atom",
+    "No carbon atoms",
+    "Three carbon atoms",
+    "Two other carbon atoms"
+   ],
+   "a": 3,
+   "why": "Definition.",
+   "slo": "C-11-E-30"
+  },
+  {
+   "id": "F11H-M084",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "E-41",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Tertiary alcohols are not oxidised by acidified dichromate because:",
+   "o": [
+    "They have no oxygen",
+    "They are gases",
+    "They are too acidic",
+    "The C-OH carbon has no hydrogen atom"
+   ],
+   "a": 3,
+   "why": "No α-H.",
+   "slo": "C-11-E-41"
+  },
+  {
+   "id": "F11H-M085",
+   "kind": "obj",
+   "ch": 14,
+   "sec": "E-42",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A positive iodoform test indicates the presence of:",
+   "o": [
+    "Carboxylic acid",
+    "Tertiary alcohol",
+    "Phenol only",
+    "CH₃CH(OH)– group"
+   ],
+   "a": 3,
+   "why": "Methyl carbinol.",
+   "slo": "C-11-E-42"
+  },
+  {
+   "id": "F11H-M086",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "E-40",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Propane-1,2-diol, CH₂(OH)CH(OH)CH₃, contains:",
+   "o": [
+    "Two tertiary OH groups",
+    "Two primary OH groups",
+    "One tertiary OH group",
+    "One primary and one secondary OH group"
+   ],
+   "a": 3,
+   "why": "C1 primary, C2 secondary.",
+   "slo": "C-11-E-40"
+  },
+  {
+   "id": "F11H-M087",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "E-41",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Sample B turns acidified dichromate from orange to green. Sample B CANNOT be:",
+   "o": [
+    "Propan-2-ol",
+    "Ethanol",
+    "2-methylpropan-2-ol",
+    "Butan-1-ol"
+   ],
+   "a": 2,
+   "why": "Tertiary alcohol not oxidised.",
+   "slo": "C-11-E-41"
+  },
+  {
+   "id": "F11H-M088",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "E-42",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "The structural feature giving a positive iodoform test in an alcohol is:",
+   "o": [
+    "–CH₂OH at the end of a long chain",
+    "A benzene ring",
+    "CH₃CH(OH)– group",
+    "A tertiary carbon"
+   ],
+   "a": 2,
+   "why": "Triiodomethane test.",
+   "slo": "C-11-E-42"
+  },
+  {
+   "id": "F11H-M089",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "E-41",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An alcohol C₄H₁₀O turns dichromate green and gives a positive iodoform test. It is:",
+   "o": [
+    "Butan-2-ol",
+    "2-methylpropan-2-ol",
+    "2-methylpropan-1-ol",
+    "Butan-1-ol"
+   ],
+   "a": 0,
+   "why": "Secondary with CH₃CH(OH).",
+   "slo": "C-11-E-41"
+  },
+  {
+   "id": "F11H-M090",
+   "kind": "obj_s",
+   "ch": 14,
+   "sec": "E-41",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A primary alcohol heated with acidified dichromate under reflux gives a:",
+   "o": [
+    "Alkene only",
+    "Ketone",
+    "No reaction",
+    "Carboxylic acid"
+   ],
+   "a": 3,
+   "why": "Full oxidation.",
+   "slo": "C-11-E-41"
+  },
+  {
+   "id": "F11H-M091",
+   "kind": "obj",
+   "ch": 15,
+   "sec": "E-50",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Hydrolysis of a nitrile (RCN) with dilute acid gives a:",
+   "o": [
+    "Alcohol",
+    "Carboxylic acid",
+    "Primary amine",
+    "Alkene"
+   ],
+   "a": 1,
+   "why": "RCN → RCOOH.",
+   "slo": "C-11-E-50"
+  },
+  {
+   "id": "F11H-M092",
+   "kind": "obj",
+   "ch": 15,
+   "sec": "E-56",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Nitrobenzene is reduced to phenylamine using:",
+   "o": [
+    "NaOH",
+    "Cl₂ in light",
+    "Sn and concentrated HCl",
+    "KMnO₄"
+   ],
+   "a": 2,
+   "why": "Reduction.",
+   "slo": "C-11-E-56"
+  },
+  {
+   "id": "F11H-M093",
+   "kind": "obj",
+   "ch": 15,
+   "sec": "E-48",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Aldehydes give a silver mirror with:",
+   "o": [
+    "Iodine",
+    "Tollens' reagent",
+    "Litmus",
+    "Bromine water"
+   ],
+   "a": 1,
+   "why": "Oxidised to acid.",
+   "slo": "C-11-E-48"
+  },
+  {
+   "id": "F11H-M094",
+   "kind": "obj",
+   "ch": 16,
+   "sec": "F-01",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Fractional distillation of crude oil separates components by their:",
+   "o": [
+    "Colours",
+    "Densities only",
+    "Boiling points",
+    "Melting points"
+   ],
+   "a": 2,
+   "why": "Fractions.",
+   "slo": "C-11-F-01"
+  },
+  {
+   "id": "F11H-M095",
+   "kind": "obj",
+   "ch": 16,
+   "sec": "F-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Cracking of large hydrocarbons produces:",
+   "o": [
+    "Crude oil",
+    "Only methane",
+    "Coal",
+    "Smaller alkanes and alkenes"
+   ],
+   "a": 3,
+   "why": "Thermal/catalytic.",
+   "slo": "C-11-F-03"
+  },
+  {
+   "id": "F11H-M096",
+   "kind": "obj",
+   "ch": 16,
+   "sec": "F-05",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "A renewable source of energy is:",
+   "o": [
+    "Petroleum",
+    "Coal",
+    "Natural gas",
+    "Solar energy"
+   ],
+   "a": 3,
+   "why": "Never runs out.",
+   "slo": "C-11-F-05"
+  }
+ ],
+ "short": [
+  {
+   "id": "F11H-S001",
+   "kind": "srq",
+   "ch": 1,
+   "sec": "B-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Write the electronic configurations of Fe (Z = 26), Fe²⁺ and Cu (Z = 29). Explain the anomaly in Cu.",
+   "ans": "Fe [Ar]3d⁶4s²; Fe²⁺ [Ar]3d⁶; Cu [Ar]3d¹⁰4s¹ (not 3d⁹4s²) because a completely filled d-subshell is more stable.",
+   "slo": "C-11-B-05"
+  },
+  {
+   "id": "F11H-S002",
+   "kind": "srq",
+   "ch": 1,
+   "sec": "B-07",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Why is the first ionisation energy of oxygen lower than that of nitrogen?",
+   "ans": "N (2p³) has a stable half-filled p-subshell; in O (2p⁴) one 2p orbital has a pair of electrons whose mutual repulsion makes one easier to remove.",
+   "slo": "C-11-B-07"
+  },
+  {
+   "id": "F11H-S003",
+   "kind": "srq",
+   "ch": 1,
+   "sec": "B-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Calculate the relative atomic mass of chlorine from ³⁵Cl (75%) and ³⁷Cl (25%).",
+   "ans": "Ar = (35 × 75 + 37 × 25)/100 = 35.5.",
+   "slo": "C-11-B-06"
+  },
+  {
+   "id": "F11H-S004",
+   "kind": "srq",
+   "ch": 2,
+   "sec": "B-46",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain why CO₂ is non-polar but H₂O is polar, although both have polar bonds.",
+   "ans": "CO₂ is linear, so the two C=O dipoles cancel; H₂O is bent (104.5°), so the O-H dipoles do not cancel and give a net dipole.",
+   "slo": "C-11-B-46"
+  },
+  {
+   "id": "F11H-S005",
+   "kind": "srq",
+   "ch": 2,
+   "sec": "B-44",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "What is hydrogen bonding? Give two effects on the properties of water.",
+   "ans": "Attraction between H bonded to N, O or F and a lone pair on another such atom. Effects: high boiling point; ice is less dense than water (open structure); high surface tension.",
+   "slo": "C-11-B-44"
+  },
+  {
+   "id": "F11H-S006",
+   "kind": "srq",
+   "ch": 2,
+   "sec": "B-40",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Differentiate between ionic and covalent bonds with one example each.",
+   "ans": "Ionic: transfer of electrons, electrostatic attraction (NaCl). Covalent: sharing of electron pairs (Cl₂, CH₄).",
+   "slo": "C-11-B-40"
+  },
+  {
+   "id": "F11H-E007",
+   "kind": "erq",
+   "ch": 2,
+   "sec": "B-37",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Using VSEPR theory and hybridisation, explain the shapes and bond angles of CH₄, NH₃ and H₂O.",
+   "ans": "All have sp³ central atoms with four electron pairs. CH₄: four bond pairs, tetrahedral, 109.5°. NH₃: three bond pairs + one lone pair, trigonal pyramidal, ~107°. H₂O: two bond pairs + two lone pairs, bent, ~104.5°. Lone pairs repel more than bond pairs, reducing the angle.",
+   "slo": "C-11-B-37"
+  },
+  {
+   "id": "F11H-E008",
+   "kind": "erq",
+   "ch": 2,
+   "sec": "B-46",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain dipole moment and how molecular shape decides polarity. Compare BF₃ and NF₃.",
+   "ans": "Dipole moment = charge × distance, a vector. Polar bonds give a polar molecule only if dipoles do not cancel. BF₃: trigonal planar, dipoles cancel, μ = 0. NF₃: pyramidal with lone pair, dipoles do not cancel, polar (small μ).",
+   "slo": "C-11-B-46"
+  },
+  {
+   "id": "F11H-S009",
+   "kind": "srq",
+   "ch": 3,
+   "sec": "B-58",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "2.4 g of Mg reacts with 0.10 mol HCl: Mg + 2HCl → MgCl₂ + H₂. Identify the limiting reagent and find the maximum volume of H₂ at room conditions (24 dm³/mol).",
+   "ans": "Mg = 2.4/24 = 0.10 mol needs 0.20 mol HCl; only 0.10 mol HCl, so HCl is limiting (Mg in excess). H₂ = 0.05 mol × 24 = 1.2 dm³.",
+   "slo": "C-11-B-58"
+  },
+  {
+   "id": "F11H-S010",
+   "kind": "srq",
+   "ch": 3,
+   "sec": "B-55",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "A compound contains 40% C, 6.7% H and 53.3% O by mass. Find its empirical formula.",
+   "ans": "C 40/12 = 3.33, H 6.7/1 = 6.7, O 53.3/16 = 3.33; ratio 1 : 2 : 1 ⇒ CH₂O.",
+   "slo": "C-11-B-55"
+  },
+  {
+   "id": "F11H-S011",
+   "kind": "srq",
+   "ch": 3,
+   "sec": "B-52",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "How many molecules are present in 9 g of water?",
+   "ans": "n = 9/18 = 0.5 mol; molecules = 0.5 × 6.02 × 10²³ = 3.01 × 10²³.",
+   "slo": "C-11-B-52"
+  },
+  {
+   "id": "F11H-S012",
+   "kind": "srq",
+   "ch": 4,
+   "sec": "B-64",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find the volume of 0.5 mol of an ideal gas at 300 K and 100 kPa.",
+   "ans": "V = nRT/P = 0.5 × 8.314 × 300/100 000 ≈ 0.0125 m³ = 12.5 dm³.",
+   "slo": "C-11-B-64"
+  },
+  {
+   "id": "F11H-S013",
+   "kind": "srq",
+   "ch": 4,
+   "sec": "B-62",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "State two postulates of the kinetic theory that fail for real gases, and give the conditions under which gases behave ideally.",
+   "ans": "Molecules have negligible volume; there are no intermolecular forces. Real gases approach ideal behaviour at low pressure and high temperature.",
+   "slo": "C-11-B-62"
+  },
+  {
+   "id": "F11H-S014",
+   "kind": "srq",
+   "ch": 4,
+   "sec": "B-66",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Compare the structures of diamond and graphite and relate them to one property each.",
+   "ans": "Diamond: each C bonded to 4 others in a 3-D network, very hard. Graphite: layers of C (3 bonds each) with delocalised electrons, soft/slippery and conducts electricity.",
+   "slo": "C-11-B-66"
+  },
+  {
+   "id": "F11H-S015",
+   "kind": "srq",
+   "ch": 5,
+   "sec": "B-72",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Find the oxidation numbers of Cr in K₂Cr₂O₇ and S in H₂SO₄.",
+   "ans": "K₂Cr₂O₇: 2 + 2x − 14 = 0 ⇒ +6. H₂SO₄: 2 + x − 8 = 0 ⇒ +6.",
+   "slo": "C-11-B-72"
+  },
+  {
+   "id": "F11H-S016",
+   "kind": "srq",
+   "ch": 5,
+   "sec": "B-74",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "What are the products of electrolysis of concentrated aqueous NaCl with inert electrodes?",
+   "ans": "Cathode: H₂ (water reduced, NaOH left in solution). Anode: Cl₂. Solution becomes NaOH.",
+   "slo": "C-11-B-74"
+  },
+  {
+   "id": "F11H-S017",
+   "kind": "srq",
+   "ch": 6,
+   "sec": "B-82",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Define first electron affinity and lattice energy. Why is the electron affinity of Cl more negative than that of F?",
+   "ans": "First EA: energy change when 1 mol of gaseous atoms each gain one electron. Lattice energy: energy released when 1 mol of ionic solid forms from its gaseous ions. F is very small, so the added electron faces strong repulsion from the crowded 2p electrons; Cl's larger 3p subshell accommodates it more easily.",
+   "slo": "C-11-B-82"
+  },
+  {
+   "id": "F11H-S018",
+   "kind": "srq",
+   "ch": 6,
+   "sec": "B-86",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Using Hess's law, find ΔH for C(s) + ½O₂(g) → CO(g) given ΔH(C → CO₂) = −394 kJ/mol and ΔH(CO + ½O₂ → CO₂) = −283 kJ/mol.",
+   "ans": "ΔH = −394 − (−283) = −111 kJ/mol.",
+   "slo": "C-11-B-86"
+  },
+  {
+   "id": "F11H-S019",
+   "kind": "srq",
+   "ch": 6,
+   "sec": "B-80",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Differentiate exothermic and endothermic reactions with an example each.",
+   "ans": "Exothermic: releases heat, ΔH negative (combustion of methane). Endothermic: absorbs heat, ΔH positive (decomposition of CaCO₃, photosynthesis).",
+   "slo": "C-11-B-80"
+  },
+  {
+   "id": "F11H-E020",
+   "kind": "erq",
+   "ch": 6,
+   "sec": "B-85",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Draw and explain a Born-Haber cycle for KF. Explain how ionic size affects lattice energy.",
+   "ans": "Steps: atomisation of K (ΔHat), ionisation of K, atomisation of ½F₂, electron affinity of F, then lattice formation; ΔHf = sum of all steps, so lattice energy = ΔHf − (other steps). Smaller ions (e.g. LiF vs KF) come closer together, giving stronger attraction and more exothermic lattice energy; higher charges increase it further.",
+   "slo": "C-11-B-85"
+  },
+  {
+   "id": "F11H-E021",
+   "kind": "erq",
+   "ch": 6,
+   "sec": "B-86",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "State Hess's law. Calculate ΔHf of CH₄ from: ΔHc(C) = −394, ΔHc(H₂) = −286, ΔHc(CH₄) = −890 kJ/mol.",
+   "ans": "The total enthalpy change is independent of the route. ΔHf(CH₄) = ΔHc(C) + 2ΔHc(H₂) − ΔHc(CH₄) = −394 − 572 + 890 = −76 kJ/mol.",
+   "slo": "C-11-B-86"
+  },
+  {
+   "id": "F11H-S022",
+   "kind": "srq",
+   "ch": 7,
+   "sec": "B-108",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Sketch the Boltzmann distribution curve and explain the effect of raising temperature. How does a catalyst increase the rate?",
+   "ans": "Curve: number of molecules vs energy, Ea marked. At higher T the curve flattens and shifts right, so more molecules exceed Ea. A catalyst lowers Ea, so a larger fraction of molecules have enough energy.",
+   "slo": "C-11-B-108"
+  },
+  {
+   "id": "F11H-S023",
+   "kind": "srq",
+   "ch": 7,
+   "sec": "B-106",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "State three factors that affect the rate of a reaction.",
+   "ans": "Concentration (or pressure), temperature, surface area, catalyst, nature of reactants, light.",
+   "slo": "C-11-B-106"
+  },
+  {
+   "id": "F11H-S024",
+   "kind": "srq",
+   "ch": 8,
+   "sec": "B-118",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "What is dynamic equilibrium? Why is no change observed at equilibrium?",
+   "ans": "A state in a closed system where forward and backward reactions continue at equal rates; concentrations stay constant, so no macroscopic change is seen.",
+   "slo": "C-11-B-118"
+  },
+  {
+   "id": "F11H-S025",
+   "kind": "srq",
+   "ch": 8,
+   "sec": "B-124",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Write Kc for 2SO₂ + O₂ ⇌ 2SO₃ and give its units.",
+   "ans": "Kc = [SO₃]²/([SO₂]²[O₂]); units dm³ mol⁻¹.",
+   "slo": "C-11-B-124"
+  },
+  {
+   "id": "F11H-E026",
+   "kind": "erq",
+   "ch": 8,
+   "sec": "B-127",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "State Le Chatelier's principle and apply it to choose conditions for the Haber process and the Contact process.",
+   "ans": "If a condition is changed, the equilibrium shifts to oppose it. Haber (N₂ + 3H₂ ⇌ 2NH₃, exothermic): high pressure (~200 atm) favours fewer moles; moderate temperature (~450 °C) balances yield and rate; Fe catalyst; NH₃ removed. Contact (2SO₂ + O₂ ⇌ 2SO₃, exothermic): ~450 °C, slightly above 1 atm (high conversion already), V₂O₅ catalyst, excess air.",
+   "slo": "C-11-B-127"
+  },
+  {
+   "id": "F11H-E027",
+   "kind": "erq",
+   "ch": 8,
+   "sec": "B-124",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "For H₂ + I₂ ⇌ 2HI, 1.0 mol H₂ and 1.0 mol I₂ are heated in a 1 dm³ flask; at equilibrium 1.6 mol HI is present. Calculate Kc and predict the effect of pressure.",
+   "ans": "Equilibrium: H₂ 0.2, I₂ 0.2, HI 1.6 mol dm⁻³. Kc = 1.6²/(0.2 × 0.2) = 64. Equal moles of gas on both sides, so pressure has no effect on the position.",
+   "slo": "C-11-B-124"
+  },
+  {
+   "id": "F11H-S028",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "B-129",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Predict whether solutions of NH₄Cl, Na₂CO₃ and NaCl are acidic, basic or neutral. Explain with equations.",
+   "ans": "NH₄Cl acidic: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺. Na₂CO₃ basic: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻. NaCl neutral: neither ion hydrolyses.",
+   "slo": "C-11-B-129"
+  },
+  {
+   "id": "F11H-S029",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "B-134",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Calculate the pH of (a) 0.01 mol dm⁻³ HCl (b) 0.001 mol dm⁻³ NaOH.",
+   "ans": "(a) pH = 2. (b) pOH = 3, pH = 11.",
+   "slo": "C-11-B-134"
+  },
+  {
+   "id": "F11H-S030",
+   "kind": "srq",
+   "ch": 9,
+   "sec": "B-130",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Define Bronsted-Lowry acids and bases with one example of a conjugate pair.",
+   "ans": "Acid: proton donor; base: proton acceptor. HCl + H₂O → H₃O⁺ + Cl⁻: HCl/Cl⁻ and H₃O⁺/H₂O are conjugate pairs.",
+   "slo": "C-11-B-130"
+  },
+  {
+   "id": "F11H-E031",
+   "kind": "erq",
+   "ch": 9,
+   "sec": "B-140",
+   "page": 0,
+   "diff": "hard",
+   "status": "draft",
+   "q": "Ksp of Ag₂CrO₄ is 1.1 × 10⁻¹² mol³ dm⁻⁹. (a) Write the Ksp expression. (b) Calculate its solubility in water. (c) Calculate its solubility in 0.10 mol dm⁻³ AgNO₃ and explain the difference.",
+   "ans": "(a) Ksp = [Ag⁺]²[CrO₄²⁻]. (b) (2s)²s = 4s³ = 1.1 × 10⁻¹² ⇒ s ≈ 6.5 × 10⁻⁵ mol dm⁻³. (c) [Ag⁺] ≈ 0.10: 0.01s = 1.1 × 10⁻¹² ⇒ s = 1.1 × 10⁻¹⁰ mol dm⁻³; much lower because of the common ion effect (Ag⁺ shifts equilibrium to the solid).",
+   "slo": "C-11-B-140"
+  },
+  {
+   "id": "F11H-E032",
+   "kind": "erq",
+   "ch": 9,
+   "sec": "B-134",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain the Bronsted-Lowry and Lewis theories of acids and bases with examples. Calculate the pH of 0.05 mol dm⁻³ H₂SO₄ (assume complete ionisation).",
+   "ans": "Bronsted: proton donor/acceptor (HCl, NH₃). Lewis: electron-pair acceptor/donor (BF₃, NH₃), wider as it needs no proton. [H⁺] = 0.10 ⇒ pH = 1.",
+   "slo": "C-11-B-134"
+  },
+  {
+   "id": "F11H-S033",
+   "kind": "srq",
+   "ch": 10,
+   "sec": "C-04",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "An element has the configuration 1s² 2s² 2p⁶ 3s¹. Give its group, period and block, and two of its chemical properties.",
+   "ans": "Group 1, period 3, s-block (sodium). Reacts vigorously with water giving NaOH and H₂; forms an ionic oxide/chloride; strong reducing agent.",
+   "slo": "C-11-C-04"
+  },
+  {
+   "id": "F11H-S034",
+   "kind": "srq",
+   "ch": 10,
+   "sec": "C-18",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain the trend in atomic radius and electronegativity across period 3.",
+   "ans": "Radius decreases and electronegativity increases because nuclear charge increases while shielding stays almost the same, pulling electrons closer.",
+   "slo": "C-11-C-18"
+  },
+  {
+   "id": "F11H-S035",
+   "kind": "srq",
+   "ch": 11,
+   "sec": "C-25",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain the trend in reducing power of halide ions down Group 17. How are silver halides and aqueous ammonia used to distinguish Br⁻ and I⁻?",
+   "ans": "Reducing power increases down the group as ions get larger and lose electrons more easily (I⁻ strongest). AgBr (cream) dissolves in concentrated NH₃; AgI (yellow) does not dissolve even in concentrated NH₃.",
+   "slo": "C-11-C-25"
+  },
+  {
+   "id": "F11H-S036",
+   "kind": "srq",
+   "ch": 11,
+   "sec": "C-31",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Why is ammonia basic? Write its reaction with HCl.",
+   "ans": "N has a lone pair that accepts H⁺: NH₃ + HCl → NH₄Cl (white fumes).",
+   "slo": "C-11-C-31"
+  },
+  {
+   "id": "F11H-S037",
+   "kind": "srq",
+   "ch": 12,
+   "sec": "D-06",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain how photochemical smog forms. Give its effects on living organisms.",
+   "ans": "Sunlight splits NO₂ into NO and O; O + O₂ → O₃; ozone, NOₓ and hydrocarbons form PAN and other irritants. Effects: eye irritation, breathing problems, damage to plants and crops.",
+   "slo": "C-11-D-06"
+  },
+  {
+   "id": "F11H-S038",
+   "kind": "srq",
+   "ch": 12,
+   "sec": "D-03",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Give three methods to reduce air pollution from vehicles.",
+   "ans": "Catalytic converters; cleaner fuels (low-sulphur, CNG); public transport; regular engine tuning; electric vehicles.",
+   "slo": "C-11-D-03"
+  },
+  {
+   "id": "F11H-S039",
+   "kind": "srq",
+   "ch": 13,
+   "sec": "E-29",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Explain the addition of HBr to propene. Why is the secondary carbocation more stable, and what is the major product?",
+   "ans": "H⁺ adds to C1 giving the secondary carbocation CH₃C⁺HCH₃, stabilised by two electron-donating alkyl groups (more stable than primary). Br⁻ attacks it: major product 2-bromopropane (Markovnikov's rule).",
+   "slo": "C-11-E-29"
+  },
+  {
+   "id": "F11H-S040",
+   "kind": "srq",
+   "ch": 13,
+   "sec": "E-05",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Give IUPAC names: (a) CH₃CH(CH₃)CH₃ (b) CH₂=CHCH₂CH₃ (c) CH₃C≡CH (d) CH₃CH₂CH(CH₃)CH₂CH₃.",
+   "ans": "(a) 2-methylpropane (b) but-1-ene (c) propyne (d) 3-methylpentane.",
+   "slo": "C-11-E-05"
+  },
+  {
+   "id": "F11H-S041",
+   "kind": "srq",
+   "ch": 13,
+   "sec": "E-18",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Write the three stages of the free-radical chlorination of methane.",
+   "ans": "Initiation: Cl₂ → 2Cl• (UV light). Propagation: Cl• + CH₄ → HCl + CH₃•; CH₃• + Cl₂ → CH₃Cl + Cl•. Termination: two radicals combine, e.g. CH₃• + Cl• → CH₃Cl.",
+   "slo": "C-11-E-18"
+  },
+  {
+   "id": "F11H-S042",
+   "kind": "srq",
+   "ch": 13,
+   "sec": "E-34",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Give reagents and conditions to convert an alkene to a diol, and for acid- and alkali-catalysed hydrolysis of an ester.",
+   "ans": "Alkene → diol: cold dilute acidified (or alkaline) KMnO₄. Ester hydrolysis: heat under reflux with dilute H₂SO₄ (reversible) or with NaOH(aq) (complete, gives carboxylate salt + alcohol).",
+   "slo": "C-11-E-34"
+  },
+  {
+   "id": "F11H-S043",
+   "kind": "srq",
+   "ch": 14,
+   "sec": "E-30",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Define halogenoalkanes and classify them as primary, secondary and tertiary with an example each.",
+   "ans": "Alkanes in which H is replaced by a halogen. Primary: CH₃CH₂Cl; secondary: (CH₃)₂CHBr; tertiary: (CH₃)₃CCl, depending on how many carbons are attached to the C-X carbon.",
+   "slo": "C-11-E-30"
+  },
+  {
+   "id": "F11H-S044",
+   "kind": "srq",
+   "ch": 14,
+   "sec": "E-41",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "How can acidified potassium dichromate distinguish primary, secondary and tertiary alcohols?",
+   "ans": "Primary and secondary are oxidised (orange → green): primary to aldehyde/acid, secondary to ketone; tertiary give no change. Test the product with Tollens' to tell aldehyde from ketone.",
+   "slo": "C-11-E-41"
+  },
+  {
+   "id": "F11H-S045",
+   "kind": "srq",
+   "ch": 15,
+   "sec": "E-56",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "How are amines prepared by reducing nitro compounds? Give the reagents, conditions and equation for nitrobenzene.",
+   "ans": "Heat with tin and concentrated HCl under reflux, then add NaOH: C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O (phenylamine).",
+   "slo": "C-11-E-56"
+  },
+  {
+   "id": "F11H-S046",
+   "kind": "srq",
+   "ch": 15,
+   "sec": "E-50",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "Show how ethanoic acid can be obtained from (a) ethanenitrile (b) ethyl ethanoate.",
+   "ans": "(a) Reflux CH₃CN with dilute HCl: CH₃CN + 2H₂O + HCl → CH₃COOH + NH₄Cl. (b) Reflux CH₃COOC₂H₅ with dilute acid: → CH₃COOH + C₂H₅OH.",
+   "slo": "C-11-E-50"
+  },
+  {
+   "id": "F11H-S047",
+   "kind": "srq",
+   "ch": 16,
+   "sec": "F-03",
+   "page": 0,
+   "diff": "medium",
+   "status": "draft",
+   "q": "What is cracking? Why is it important in petroleum industry?",
+   "ans": "Breaking large hydrocarbon molecules into smaller ones by heat/catalyst; produces more petrol (high demand) and alkenes for plastics.",
+   "slo": "C-11-F-03"
+  },
+  {
+   "id": "F11H-S048",
+   "kind": "srq",
+   "ch": 16,
+   "sec": "F-05",
+   "page": 0,
+   "diff": "easy",
+   "status": "draft",
+   "q": "Give two advantages and one disadvantage of nuclear energy.",
+   "ans": "Advantages: large energy from little fuel; no CO₂ while generating. Disadvantage: radioactive waste and risk of accidents.",
+   "slo": "C-11-F-05"
+  }
+ ],
+ "long": []
+}
