@@ -286,6 +286,33 @@ def is9():
             "notes": "Total 100 marks, 3 hours (the split between Section A and the rest is not stated; 30 + 150 minutes assumed). Section A: 20 MCQs. Section B: 12 short response questions of 3 marks. Section C: 3 extended response questions of 10 marks, each with an internal choice. Section D: two ahadith with translation, explanation and practical application (2 + 3 + 2). Islamiyat is examined only at SSC-I (100 marks) in the Inclusive Scheme of Studies 2024; the paper is SLO-based. Paper prints in Urdu."}
 
 
+IS11_UNITS = [(1, "قرآن مجید"), (2, "ایمانیات و عبادات"), (3, "سیرتِ طیبہ"), (4, "اخلاق و آداب"), (5, "حسنِ معاملات و معاشرت"),
+              (6, "اسلام کے رسوم و شعائر"), (7, "اسلام اور عصرِ حاضر کے تقاضے")]
+
+
+def is11():
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: d["head"] = head
+        return d
+    mcq = [("imcq", [u], n) for u, n in {1: 3, 2: 3, 3: 1, 4: 1, 5: 1, 7: 1}.items()]
+    srq = [("isrq", [u], n) for u, n in {2: 2, 3: 1, 4: 1, 5: 1, 6: 1}.items()]
+    secs = [
+        sec("A", "سوال نمبر ۱:", mcq, 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2", "سوال نمبر ۲:", srq, 3, 6, 6, "list", "تمام سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        sec("Q3", "سوال نمبر ۳:", [("ierq", [3], 1), ("ierq", [2], 1)], 8, 2, 1, "or", "", "حصہ سوم (تفصیلی سوالات: ہر سوال میں ایک کا جواب دیں)"),
+        sec("Q4", "سوال نمبر ۴:", [("ierq", [4], 1), ("ierq", [7], 1)], 8, 2, 1, "or", ""),
+        sec("Q5", "سوال نمبر ۵:", [("iquran", [1], 2)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک آیت / حدیث کا ترجمہ اور تشریح کیجیے۔ (۲ + ۴)"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    return {"subject": "islamiat", "label": "Islamiat", "class": 11, "total": 50, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 135},
+            "source": "FBISE Assessment Framework and Model Question Paper, Islamiyat (Compulsory) HSSC-I, Inclusive Scheme of Studies 2024",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in IS11_UNITS], "sections": secs,
+            "notes": "Total 50 marks. Section A: 10 MCQs. Section B: 6 short questions of 3 marks. Section C: two extended questions of 8 marks (Seerat or Iman/Ibadat; Akhlaq or Islam and the present age), each with an internal choice, and a Quran/Hadith passage for translation and explanation (2 + 4). The marks of Q3 and Q4 and the time split (15 + 135 minutes) are read from a partly illegible model paper and should be checked. Paper prints in Urdu."}
+
+
 TQ9_UNITS = [(1, "سورۃ مریم"), (2, "سورۃ طٰہٰ"), (3, "سورۃ الانبیاء"), (4, "سورۃ الحج"), (5, "سورۃ الفرقان"), (6, "سورۃ الشعراء"),
              (7, "سورۃ النمل"), (8, "سورۃ القصص"), (9, "سورۃ العنکبوت"), (10, "سورۃ الروم"), (11, "سورۃ لقمان"), (12, "سورۃ السجدہ"),
              (13, "سورۃ سبا"), (14, "سورۃ فاطر"), (15, "سورۃ یٰسٓ"), (16, "سورۃ صٓ"), (17, "سورۃ الاحقاف")]
@@ -550,7 +577,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

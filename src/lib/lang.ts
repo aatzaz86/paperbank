@@ -164,7 +164,7 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   tayat: { t: "آیات کا ترجمہ اور مختصر وضاحت لکھیں۔" }, terq: { t: "تفصیلی جواب لکھیں۔", choice: true },
   // Federal Board Islamiyat
   imcq: { t: "درست جواب کا انتخاب کیجیے۔" }, isrq: { t: "مختصر جوابات تحریر کیجیے۔" },
-  ierq: { t: "تفصیلی جواب تحریر کیجیے۔", choice: true }, ihadith: { t: "حدیثِ مبارکہ پڑھ کر سوالات کے جوابات دیں۔" },
+  ierq: { t: "تفصیلی جواب تحریر کیجیے۔", choice: true }, iquran: { t: "آیت / حدیث کا ترجمہ اور تشریح کیجیے۔", choice: true }, ihadith: { t: "حدیثِ مبارکہ پڑھ کر سوالات کے جوابات دیں۔" },
   // Federal Board Urdu (SLO-based: unseen prose and verses)
   umcq: { t: "درست جواب کا انتخاب کیجیے۔" }, upassage: { t: "درج ذیل عبارت کو غور سے پڑھیں اور سوالات کے جوابات لکھیں۔" },
   upoemq: { t: "درج ذیل اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔" }, ugram: { t: "درج ذیل اجزا کے جوابات لکھیں۔" },
