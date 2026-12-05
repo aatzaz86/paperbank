@@ -316,6 +316,24 @@ def ch12():
                    ", 6 / 6 / 7 / 7 marks", mcq_mark=1, n_mcq=17, n_straight=17, total=85, erq_mark=[6, 6, 7, 7], time=(25, 155))
 
 
+BIO12_UNITS = [(1, "Gaseous Exchange"), (2, "Excretion and Osmoregulation"), (3, "Digestion"), (4, "Circulation"), (5, "Support and Movement"),
+               (6, "Thermoregulation and Homeostasis"), (7, "Nervous System and Sense Receptors"), (8, "Endocrine System"), (9, "Immunity"),
+               (10, "Biotechnology"), (11, "Biostatistics and Data Handling"), (12, "Structural and Computational Biology"),
+               (13, "Pharmacological Drugs"), (14, "Climate Change"), (15, "Selected Topics")]
+# Biology HSSC-II model paper alignment: MCQs R7 G2 I1 J2 K1 L1 T1 U1 V1; SRQ and ERQ pairs follow the model paper's OR options.
+BIO12_MCQ = {1: (1, 0), 2: (1, 0), 3: (1, 0), 4: (1, 0), 5: (2, 0), 6: (1, 0), 7: (1, 0), 8: (1, 0), 9: (1, 0), 10: (2, 0),
+             11: (1, 0), 12: (1, 0), 13: (1, 0), 14: (1, 0), 15: (1, 0)}
+BIO12_SRQ = [(2, 1), (2, 1), (5, 3), (11, 4), (13, 5), (7, 9), (5, 4), (7, 3), (8, 2), (9, 14), (10, 2), (15, 14), (12, 7), (6, 13)]
+BIO12_ERQ = [(14, 5), (8, 9), (3, 4), (1, 10)]
+
+
+def bio12():
+    return federal("biology", "Biology", 12, BIO12_UNITS, BIO12_MCQ, BIO12_SRQ, BIO12_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Biology HSSC-II, NCP 2022-23",
+                   "Theory 85 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 14 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 7, 6, 7 and 6 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the content areas of the Assessment Framework (human physiology, nervous and endocrine systems, immunity, biotechnology, biostatistics, structural biology, drugs, climate change, selected topics); experimentation skills are in the Practical Based Assessment.",
+                   ", 7 / 6 / 7 / 6 marks", mcq_mark=1, n_mcq=17, n_straight=17, total=85, erq_mark=[7, 6, 7, 6], time=(25, 155))
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -323,7 +341,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

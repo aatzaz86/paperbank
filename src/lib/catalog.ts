@@ -74,6 +74,7 @@ import topicsF9Q from "@/data/topics-federal-9-tarjuma.json";
 import topicsF12C from "@/data/topics-federal-12-computer.json";
 import topicsF12P from "@/data/topics-federal-12-physics.json";
 import topicsF12H from "@/data/topics-federal-12-chemistry.json";
+import topicsF12B from "@/data/topics-federal-12-biology.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -258,6 +259,11 @@ const SOURCES: Record<string, Sources> = {
   },
   "federal-12-chemistry": {
     topics: (topicsF12H as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "federal-12-biology": {
+    topics: (topicsF12B as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },
