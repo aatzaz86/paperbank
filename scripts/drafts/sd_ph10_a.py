@@ -1,0 +1,153 @@
+"""Sindh boards Physics 10 (STBB Physics X; units 10-20 as in the ZUEB Grade X Physics exam syllabus 2025), units 10-14.
+Format as in sd_ph9_a.py (MCQ / SHORT 3 marks / LONG 6 marks, English + Urdu)."""
+
+U = {}
+
+U[10] = dict(MCQ=[
+("10.1", "easy", "Waves transfer:", "لہریں منتقل کرتی ہیں:",
+ ["Energy", "Matter", "Mass", "Charge"], ["توانائی", "مادہ", "کمیت", "چارج"], "Particles only vibrate."),
+("10.2", "medium", "The relation between speed, frequency and wavelength is:", "رفتار، فریکوئنسی اور ویو لینتھ کا تعلق ہے:",
+ ["v = fλ", "v = f/λ", "v = λ/f", "v = f + λ"], ["⟨v = fλ⟩", "⟨v = f/λ⟩", "⟨v = λ/f⟩", "⟨v = f + λ⟩"], "Wave equation."),
+("10.1", "medium", "In a transverse wave, particles of the medium vibrate:", "عرضی (ٹرانسورس) لہر میں واسطے کے ذرات ارتعاش کرتے ہیں:",
+ ["Perpendicular to the direction of the wave", "Parallel to the direction of the wave", "In circles", "Not at all"], ["لہر کی سمت کے عموداً", "لہر کی سمت کے متوازی", "دائروں میں", "بالکل نہیں"], "e.g. waves on a string."),
+("10.4", "medium", "The time period of a simple pendulum depends on its:", "سادہ پینڈولم کا ٹائم پیریڈ منحصر ہے:",
+ ["Length", "Mass of bob", "Amplitude (small)", "Colour"], ["لمبائی پر", "گولے کی کمیت پر", "چھوٹے ایمپلیٹیوڈ پر", "رنگ پر"], "T = 2π√(l/g)."),
+("10.3", "medium", "In SHM, acceleration is directly proportional to:", "سادہ ہارمونک حرکت میں ایکسیلریشن کس کے راست متناسب ہوتا ہے؟",
+ ["Displacement from mean position", "Velocity", "Time", "Mass"], ["وسطی پوزیشن سے ڈسپلیسمنٹ", "ولاسٹی", "وقت", "کمیت"], "a = −kx/m."),
+("10.5", "easy", "Oscillations whose amplitude decreases with time are called:", "وہ ارتعاشات جن کا ایمپلیٹیوڈ وقت کے ساتھ کم ہوتا جائے، کہلاتے ہیں:",
+ ["Damped oscillations", "Free oscillations", "Forced oscillations", "Resonance"], ["ڈیمپڈ ارتعاشات", "آزاد ارتعاشات", "جبری ارتعاشات", "گمک"], "Energy lost to friction."),
+], SHORT=[
+("10.1", "medium", "Differentiate between transverse and longitudinal waves with one example each.", "عرضی اور طولی لہروں میں ایک ایک مثال کے ساتھ فرق بیان کیجیے۔",
+ "Transverse: particles vibrate perpendicular to the direction of propagation; crests and troughs; e.g. waves on a string, light. Longitudinal: particles vibrate parallel to the direction of propagation; compressions and rarefactions; e.g. sound waves, waves in a spring."),
+("10.2", "medium", "A wave has frequency 50 Hz and wavelength 4 m. Find its speed and time period.", "ایک لہر کی فریکوئنسی ⟨50 Hz⟩ اور ویو لینتھ ⟨4 m⟩ ہے۔ اس کی رفتار اور ٹائم پیریڈ معلوم کیجیے۔",
+ "v = fλ = 50 × 4 = 200 m s⁻¹. T = 1/f = 1/50 = 0.02 s."),
+("10.4", "medium", "Find the time period of a simple pendulum of length 1 m (g = 9.8 m s⁻²).", "⟨1 m⟩ لمبے سادہ پینڈولم کا ٹائم پیریڈ معلوم کیجیے ⟨(g = 9.8 m s⁻²)⟩۔",
+ "T = 2π√(l/g) = 2 × 3.14 × √(1/9.8) = 6.28 × 0.319 ≈ 2.0 s."),
+("10.3", "medium", "What is simple harmonic motion? Write two of its characteristics.", "سادہ ہارمونک حرکت کیا ہے؟ اس کی دو خصوصیات لکھیے۔",
+ "To-and-fro motion in which acceleration is directly proportional to displacement from the mean position and always directed towards it (a ∝ −x). Characteristics: it is periodic; speed is maximum at mean position and zero at extremes; acceleration is maximum at extremes; total energy remains constant (ideal)."),
+], LONG=[
+("10.4", "medium", "Show that the motion of a simple pendulum is SHM and derive the formula for its time period.", "ثابت کیجیے کہ سادہ پینڈولم کی حرکت سادہ ہارمونک حرکت ہے اور اس کے ٹائم پیریڈ کا فارمولا اخذ کیجیے۔",
+ "A bob of mass m hangs by a string of length l. When displaced by small angle θ, weight mg has components mg cosθ (balanced by tension) and mg sinθ along the arc towards the mean position. Restoring force F = −mg sinθ ≈ −mgθ (small θ). Since θ = x/l, F = −(mg/l)x, so a = −(g/l)x: acceleration ∝ displacement and towards mean position, hence SHM. For SHM T = 2π√(x/a) = 2π√(l/g). T depends on length and g only, not on mass or small amplitude."),
+("10.2", "medium", "Describe the properties of waves: reflection, refraction and diffraction, using a ripple tank.", "ریپل ٹینک کی مدد سے لہروں کی خصوصیات: انعکاس، انعطاف اور تفرق (ڈفریکشن) بیان کیجیے۔",
+ "Ripple tank: a glass tray of water with a vibrating bar producing plane waves; a lamp above projects bright and dark lines (crests and troughs) on a screen. Reflection: when waves strike a straight barrier they bounce back; angle of incidence equals angle of reflection. Refraction: when waves pass from deep to shallow water (glass plate), speed and wavelength decrease and direction changes; frequency stays the same. Diffraction: when waves pass through a gap or round an obstacle they spread out; it is most when the gap is about equal to the wavelength."),
+])
+
+U[11] = dict(MCQ=[
+("11.1", "easy", "Sound waves are:", "آواز کی لہریں ہیں:",
+ ["Longitudinal waves", "Transverse waves", "Electromagnetic waves", "Light waves"], ["طولی لہریں", "عرضی لہریں", "برقناطیسی لہریں", "روشنی کی لہریں"], "Compressions and rarefactions."),
+("11.2", "medium", "Sound travels fastest in:", "آواز سب سے تیز سفر کرتی ہے:",
+ ["Solids", "Liquids", "Gases", "Vacuum"], ["ٹھوس میں", "مائع میں", "گیس میں", "خلا میں"], "Particles closely packed."),
+("11.2", "medium", "The speed of sound in air at room temperature is about:", "کمرے کے درجۂ حرارت پر ہوا میں آواز کی رفتار تقریباً ہے:",
+ ["340 m s⁻¹", "3 × 10⁸ m s⁻¹", "1500 m s⁻¹", "34 m s⁻¹"], ["⟨340 m s⁻¹⟩", "⟨3 × 10⁸ m s⁻¹⟩", "⟨1500 m s⁻¹⟩", "⟨34 m s⁻¹⟩"], "Air at about 20-25 °C."),
+("11.1", "medium", "Pitch of a sound depends on its:", "آواز کی پچ منحصر ہوتی ہے:",
+ ["Frequency", "Amplitude", "Speed", "Quality"], ["فریکوئنسی پر", "ایمپلیٹیوڈ پر", "رفتار پر", "کوالٹی پر"], "Higher frequency, higher pitch."),
+("11.5", "easy", "Sound of frequency above 20 000 Hz is called:", "⟨20 000 Hz⟩ سے زیادہ فریکوئنسی والی آواز کہلاتی ہے:",
+ ["Ultrasound", "Infrasound", "Echo", "Noise"], ["الٹرا ساؤنڈ", "انفرا ساؤنڈ", "بازگشت", "شور"], "Beyond human hearing."),
+("11.4", "medium", "The unit of sound intensity level is:", "آواز کی شدت کی سطح کا یونٹ ہے:",
+ ["Decibel", "Hertz", "Watt", "Newton"], ["ڈیسی بیل", "ہرٹز", "واٹ", "نیوٹن"], "dB."),
+], SHORT=[
+("11.2", "medium", "What is an echo? Write the condition for hearing a clear echo.", "بازگشت کیا ہے؟ واضح بازگشت سننے کی شرط لکھیے۔",
+ "An echo is the reflection of sound heard after the original sound. The sensation of sound lasts about 0.1 s, so the reflecting surface must be at least 17 m away (340 × 0.1 ÷ 2) for a clear echo."),
+("11.2", "medium", "A person hears the echo of his clap from a cliff after 2 s. If sound travels at 340 m s⁻¹, how far is the cliff?", "ایک شخص چٹان سے اپنی تالی کی بازگشت ⟨2 s⟩ بعد سنتا ہے۔ اگر آواز کی رفتار ⟨340 m s⁻¹⟩ ہو تو چٹان کتنی دور ہے؟",
+ "Sound travels to the cliff and back: 2d = vt = 340 × 2 = 680 m, so d = 340 m."),
+("11.4", "medium", "What is noise pollution? Give two ways to reduce it.", "شور کی آلودگی کیا ہے؟ اسے کم کرنے کے دو طریقے لکھیے۔",
+ "Unwanted, loud sound that disturbs and harms health (stress, hearing loss). Reduce by: silencers on vehicles and machines, planting trees, soundproofing with curtains and acoustic tiles, banning pressure horns, keeping factories away from homes."),
+("11.5", "medium", "Write any three uses of ultrasound.", "الٹرا ساؤنڈ کے کوئی سے تین استعمال لکھیے۔",
+ "Medical imaging of the foetus and internal organs; breaking kidney stones; cleaning delicate objects; detecting cracks in metals; SONAR to find depth of sea and submarines; bats and dolphins use it for navigation."),
+], LONG=[
+("11.1", "medium", "Describe the characteristics of sound: loudness, pitch and quality. On what factors do they depend?", "آواز کی خصوصیات: بلندی، پچ اور کوالٹی بیان کیجیے۔ یہ کن عوامل پر منحصر ہیں؟",
+ "Loudness: the property by which a sound is loud or faint; depends on amplitude of vibration (loudness ∝ amplitude²), area of the vibrating body, distance from the source and density of medium; intensity is measured in W m⁻² and intensity level in decibels. Pitch: the property by which a sound is shrill or grave; depends on frequency — higher frequency gives higher pitch (e.g. a woman's voice, a whistle). Quality (timbre): the property by which two sounds of the same loudness and pitch are distinguished, e.g. the same note on a violin and a flute; depends on the waveform, i.e. the number and intensity of overtones accompanying the fundamental."),
+("11.2", "medium", "How does the speed of sound depend on the medium? Describe an experiment to measure the speed of sound in air by the echo method.", "آواز کی رفتار واسطے پر کیسے منحصر ہے؟ بازگشت کے طریقے سے ہوا میں آواز کی رفتار معلوم کرنے کا تجربہ بیان کیجیے۔",
+ "Sound needs a medium; it is faster in solids (steel ~5000 m s⁻¹), slower in liquids (water ~1500 m s⁻¹) and slowest in gases (air ~340 m s⁻¹); it increases with temperature and humidity of air and does not travel in vacuum. Experiment: stand at a measured distance d (e.g. 100 m) from a large wall; clap regularly so that each clap coincides with the echo of the previous one; a second person measures the time t for, say, 20 claps; time for sound to go and return = t/20; speed v = 2d ÷ (t/20). Repeat and average."),
+])
+
+U[12] = dict(MCQ=[
+("12.1", "easy", "The splitting of white light into seven colours by a prism is called:", "منشور سے سفید روشنی کا سات رنگوں میں بٹ جانا کہلاتا ہے:",
+ ["Dispersion", "Reflection", "Diffraction", "Polarisation"], ["انتشار (ڈسپرشن)", "انعکاس", "تفرق", "پولرائزیشن"], "Different colours refract differently."),
+("12.1", "medium", "In dispersion, the colour deviated most is:", "انتشار میں سب سے زیادہ مڑنے والا رنگ ہے:",
+ ["Violet", "Red", "Green", "Yellow"], ["بنفشی", "سرخ", "سبز", "پیلا"], "Shortest wavelength."),
+("12.2", "medium", "All electromagnetic waves travel in vacuum with speed:", "تمام برقناطیسی لہریں خلا میں سفر کرتی ہیں رفتار سے:",
+ ["3 × 10⁸ m s⁻¹", "340 m s⁻¹", "3 × 10⁶ m s⁻¹", "1500 m s⁻¹"], ["⟨3 × 10⁸ m s⁻¹⟩", "⟨340 m s⁻¹⟩", "⟨3 × 10⁶ m s⁻¹⟩", "⟨1500 m s⁻¹⟩"], "Speed of light."),
+("12.3", "medium", "Which electromagnetic waves are used in remote controls?", "ریموٹ کنٹرول میں کون سی برقناطیسی لہریں استعمال ہوتی ہیں؟",
+ ["Infrared", "X-rays", "Gamma rays", "Ultraviolet"], ["انفرا ریڈ", "ایکس ریز", "گاما ریز", "الٹرا وائلٹ"], "IR LEDs."),
+("12.3", "medium", "Electromagnetic waves used to detect broken bones are:", "ٹوٹی ہوئی ہڈیوں کا پتا لگانے کے لیے استعمال ہونے والی برقناطیسی لہریں ہیں:",
+ ["X-rays", "Radio waves", "Microwaves", "Infrared"], ["ایکس ریز", "ریڈیو لہریں", "مائیکرو ویوز", "انفرا ریڈ"], "Penetrate soft tissue."),
+], SHORT=[
+("12.2", "medium", "Write any three characteristics of electromagnetic waves.", "برقناطیسی لہروں کی کوئی سی تین خصوصیات لکھیے۔",
+ "They are transverse waves of oscillating electric and magnetic fields; they need no medium and travel in vacuum at 3 × 10⁸ m s⁻¹; they show reflection, refraction, diffraction and interference; they carry energy; they are not deflected by electric or magnetic fields."),
+("12.3", "medium", "Arrange the electromagnetic spectrum in order of increasing wavelength and give one use of microwaves and ultraviolet.", "برقناطیسی اسپیکٹرم کو بڑھتی ہوئی ویو لینتھ کی ترتیب میں لکھیے اور مائیکرو ویوز اور الٹرا وائلٹ کا ایک ایک استعمال بتائیے۔",
+ "Gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, radio waves. Microwaves: cooking, radar, satellite and mobile communication. Ultraviolet: sterilising instruments, detecting fake notes, making vitamin D."),
+("12.1", "medium", "How is a rainbow formed?", "قوسِ قزح کیسے بنتی ہے؟",
+ "Sunlight enters raindrops, is refracted and dispersed into seven colours, totally internally reflected inside the drop and refracted again on leaving; the observer with the sun behind him sees the colours as an arc, red on the outside and violet inside."),
+], LONG=[
+("12.3", "medium", "What is the electromagnetic spectrum? Describe its different regions and their uses.", "برقناطیسی اسپیکٹرم کیا ہے؟ اس کے مختلف حصے اور ان کے استعمالات بیان کیجیے۔",
+ "The whole range of electromagnetic waves arranged by frequency or wavelength; all travel at 3 × 10⁸ m s⁻¹ in vacuum. Radio waves (longest): radio and TV broadcasting, communication. Microwaves: mobile phones, satellite links, radar, microwave ovens. Infrared: heat from the sun and heaters, remote controls, night-vision cameras, physiotherapy. Visible light (400-700 nm): seeing, photography, optical fibres. Ultraviolet: sterilisation, forensic detection, vitamin D; excess causes skin cancer. X-rays: imaging bones, airport security, crystal structure. Gamma rays (shortest): killing cancer cells, sterilising food and equipment; very penetrating and dangerous."),
+("12.1", "medium", "Explain the dispersion of white light by a prism with a diagram. Why is violet light deviated most?", "منشور کے ذریعے سفید روشنی کے انتشار کی شکل کی مدد سے وضاحت کیجیے۔ بنفشی روشنی سب سے زیادہ کیوں مڑتی ہے؟",
+ "When a narrow beam of white light falls on one face of a glass prism, it refracts on entering and again on leaving, and splits into a band of seven colours (VIBGYOR) called the spectrum, seen on a screen. Diagram: incident ray, prism, emergent spread of colours with red at top (least deviated) and violet at bottom (most deviated). Reason: the refractive index of glass is different for different colours (wavelengths); violet has the shortest wavelength, travels slowest in glass and has the greatest refractive index, so it bends most; red has the longest wavelength and bends least. Newton showed that a second inverted prism recombines the colours into white light."),
+])
+
+U[13] = dict(MCQ=[
+("13.1", "easy", "According to the law of reflection, the angle of incidence is:", "انعکاس کے قانون کے مطابق زاویۂ وقوع:",
+ ["Equal to the angle of reflection", "Greater than the angle of reflection", "Less than the angle of reflection", "Always 90°"], ["زاویۂ انعکاس کے برابر ہوتا ہے", "زاویۂ انعکاس سے بڑا ہوتا ہے", "زاویۂ انعکاس سے چھوٹا ہوتا ہے", "ہمیشہ ⟨90°⟩ ہوتا ہے"], "i = r."),
+("13.2", "medium", "The focal length of a spherical mirror of radius of curvature 20 cm is:", "⟨20 cm⟩ رداسِ خمیدگی والے کروی آئینے کی فوکل لینتھ ہے:",
+ ["10 cm", "20 cm", "40 cm", "5 cm"], ["⟨10 cm⟩", "⟨20 cm⟩", "⟨40 cm⟩", "⟨5 cm⟩"], "f = R/2."),
+("13.3", "medium", "The refractive index of a medium is the ratio:", "کسی واسطے کا انعطافی اشاریہ (ریفریکٹو انڈیکس) نسبت ہے:",
+ ["Speed of light in air ÷ speed in the medium", "Speed in medium ÷ speed in air", "Angle of refraction ÷ angle of incidence", "Wavelength ÷ frequency"], ["ہوا میں روشنی کی رفتار ÷ واسطے میں رفتار", "واسطے میں رفتار ÷ ہوا میں رفتار", "زاویۂ انعطاف ÷ زاویۂ وقوع", "ویو لینتھ ÷ فریکوئنسی"], "n = c/v."),
+("13.4", "medium", "Total internal reflection occurs when light travels from:", "مکمل اندرونی انعکاس اس وقت ہوتا ہے جب روشنی سفر کرے:",
+ ["Denser to rarer medium at an angle greater than the critical angle", "Rarer to denser medium", "Air to glass at any angle", "Denser to rarer at a small angle"], ["کثیف سے لطیف واسطے میں فاصل زاویے سے بڑے زاویے پر", "لطیف سے کثیف واسطے میں", "ہوا سے شیشے میں کسی بھی زاویے پر", "کثیف سے لطیف میں چھوٹے زاویے پر"], "Optical fibres."),
+("13.6", "medium", "The power of a convex lens of focal length 50 cm is:", "⟨50 cm⟩ فوکل لینتھ والے محدب عدسے کی طاقت ہے:",
+ ["+2 D", "−2 D", "+0.5 D", "+50 D"], ["⟨+2 D⟩", "⟨−2 D⟩", "⟨+0.5 D⟩", "⟨+50 D⟩"], "P = 1/f(m) = 1/0.5."),
+("13.10", "medium", "Short-sightedness (myopia) is corrected by using a:", "کم نظری (مایوپیا) کو درست کیا جاتا ہے:",
+ ["Concave lens", "Convex lens", "Plane mirror", "Prism"], ["مقعر عدسے سے", "محدب عدسے سے", "سادہ آئینے سے", "منشور سے"], "Diverging lens."),
+("13.8", "medium", "A compound microscope has:", "مرکب خوردبین میں ہوتے ہیں:",
+ ["Two convex lenses", "Two concave lenses", "One concave mirror", "One convex lens only"], ["دو محدب عدسے", "دو مقعر عدسے", "ایک مقعر آئینہ", "صرف ایک محدب عدسہ"], "Objective and eyepiece."),
+], SHORT=[
+("13.3", "medium", "State the laws of refraction (Snell's law).", "انعطاف کے قوانین (سنیل کا قانون) بیان کیجیے۔",
+ "(1) The incident ray, refracted ray and normal at the point of incidence all lie in the same plane. (2) The ratio of sine of angle of incidence to sine of angle of refraction is constant for a given pair of media: sin i / sin r = n (refractive index)."),
+("13.4", "medium", "What is critical angle? Write the relation between critical angle and refractive index.", "فاصل زاویہ (کریٹیکل اینگل) کیا ہے؟ فاصل زاویے اور انعطافی اشاریے کا تعلق لکھیے۔",
+ "The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is 90°. n = 1 / sin C. For glass (n = 1.5), C ≈ 42°."),
+("13.6", "medium", "An object is placed 30 cm from a convex lens of focal length 10 cm. Find the image distance and magnification.", "⟨10 cm⟩ فوکل لینتھ والے محدب عدسے سے ⟨30 cm⟩ کے فاصلے پر ایک شے رکھی گئی ہے۔ عکس کا فاصلہ اور میگنیفکیشن معلوم کیجیے۔",
+ "1/f = 1/p + 1/q: 1/10 = 1/30 + 1/q, 1/q = 1/10 − 1/30 = 2/30, q = 15 cm (real image). m = q/p = 15/30 = 0.5 (diminished, inverted)."),
+("13.10", "medium", "What is long-sightedness (hypermetropia)? How is it corrected?", "دور نظری (ہائپر میٹروپیا) کیا ہے؟ اسے کیسے درست کیا جاتا ہے؟",
+ "A defect in which a person sees distant objects clearly but not near ones, because the eyeball is too short or the eye lens too weak, so the image of a near object forms behind the retina. Corrected by a convex (converging) lens of suitable power."),
+("13.4", "medium", "Write any two uses of total internal reflection.", "مکمل اندرونی انعکاس کے کوئی سے دو استعمال لکھیے۔",
+ "Optical fibres for telecommunication and internet; endoscopes to see inside the body; totally reflecting prisms in periscopes and binoculars; sparkling of diamonds; mirages."),
+], LONG=[
+("13.6", "medium", "Draw ray diagrams to show image formation by a convex lens when the object is (a) beyond 2F (b) between F and the lens. State the nature of the image in each case.", "محدب عدسے کے ذریعے عکس بننے کی شعاعی اشکال بنائیے جب شے (الف) ⟨2F⟩ سے پرے ہو (ب) ⟨F⟩ اور عدسے کے درمیان ہو۔ ہر صورت میں عکس کی نوعیت بیان کیجیے۔",
+ "Rules: a ray parallel to the principal axis passes through F after refraction; a ray through the optical centre goes straight; a ray through F emerges parallel. (a) Object beyond 2F: image between F and 2F on the other side; real, inverted, diminished (camera, eye). (b) Object between F and the lens: rays diverge after refraction; extending them backwards, the image is on the same side as the object, behind it; virtual, erect and magnified (magnifying glass)."),
+("13.8", "medium", "Describe the construction and working of a compound microscope with a ray diagram. Write the formula for its magnifying power.", "شعاعی شکل کے ساتھ مرکب خوردبین کی ساخت اور کام بیان کیجیے۔ اس کی میگنیفائنگ پاور کا فارمولا لکھیے۔",
+ "Construction: two convex lenses in a tube — an objective of short focal length near the object and an eyepiece of longer focal length near the eye. Working: the object is placed just beyond the focus of the objective, which forms a real, inverted, magnified image inside the tube; this image lies within the focal length of the eyepiece, which acts as a magnifying glass and forms a final virtual, highly magnified, inverted image at the near point (25 cm). Magnifying power M = (L/fₒ)(1 + d/fₑ), where L is the tube length, fₒ and fₑ focal lengths and d = 25 cm. Used to see bacteria, cells and blood cells."),
+("13.4", "medium", "Explain total internal reflection and critical angle with diagrams. Describe how optical fibres work.", "اشکال کی مدد سے مکمل اندرونی انعکاس اور فاصل زاویے کی وضاحت کیجیے۔ بیان کیجیے کہ آپٹیکل فائبر کیسے کام کرتی ہے۔",
+ "When light passes from a denser to a rarer medium it bends away from the normal. As angle of incidence increases, the refracted ray moves towards the surface; at the critical angle C the refracted ray grazes the surface (r = 90°). If i > C, no light is refracted and all of it is reflected back into the denser medium: total internal reflection. Conditions: light must travel from denser to rarer medium, and i > C; n = 1/sin C. Optical fibre: a very thin glass core of higher refractive index surrounded by cladding of lower refractive index; light entering one end strikes the core-cladding boundary at angles greater than C and is totally internally reflected again and again, travelling along the fibre even when it bends, with little loss. Uses: telephone and internet signals, endoscopy, decorative lamps."),
+])
+
+U[14] = dict(MCQ=[
+("14.1", "easy", "Like charges:", "یکساں چارج:",
+ ["Repel each other", "Attract each other", "Neutralise each other", "Have no effect"], ["ایک دوسرے کو دور ہٹاتے ہیں", "ایک دوسرے کو کھینچتے ہیں", "ایک دوسرے کو نیوٹرل کرتے ہیں", "کوئی اثر نہیں ڈالتے"], "Basic law."),
+("14.1", "easy", "The SI unit of charge is:", "چارج کا ایس آئی یونٹ ہے:",
+ ["Coulomb", "Ampere", "Volt", "Farad"], ["کولمب", "ایمپیئر", "وولٹ", "فیراڈ"], "C."),
+("14.4", "medium", "If the distance between two charges is doubled, the force between them becomes:", "اگر دو چارجز کا درمیانی فاصلہ دوگنا کر دیا جائے تو ان کے درمیان قوت ہو جاتی ہے:",
+ ["One-fourth", "Half", "Double", "Four times"], ["ایک چوتھائی", "نصف", "دوگنا", "چار گنا"], "Inverse square law."),
+("14.5", "medium", "The unit of electric field intensity is:", "برقی میدان کی شدت کا یونٹ ہے:",
+ ["N C⁻¹", "C N⁻¹", "J C", "V A"], ["⟨N C⁻¹⟩", "⟨C N⁻¹⟩", "⟨J C⟩", "⟨V A⟩"], "Force per unit charge (also V m⁻¹)."),
+("14.8", "medium", "The SI unit of capacitance is:", "کپیسیٹنس کا ایس آئی یونٹ ہے:",
+ ["Farad", "Coulomb", "Ohm", "Henry"], ["فیراڈ", "کولمب", "اوہم", "ہنری"], "C = Q/V."),
+("14.3", "easy", "An instrument used to detect charge is the:", "چارج کا پتا لگانے والا آلہ ہے:",
+ ["Gold-leaf electroscope", "Ammeter", "Voltmeter", "Galvanometer"], ["گولڈ لیف الیکٹرو اسکوپ", "ایمیٹر", "وولٹ میٹر", "گیلوانومیٹر"], "Leaves diverge."),
+], SHORT=[
+("14.4", "medium", "State Coulomb's law and write its mathematical form.", "کولمب کا قانون بیان کیجیے اور اس کی ریاضیاتی شکل لکھیے۔",
+ "The force of attraction or repulsion between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂ / r², where k = 9 × 10⁹ N m² C⁻²."),
+("14.4", "medium", "Two charges of 2 μC and 4 μC are 0.3 m apart. Find the force between them.", "دو چارجز ⟨2 μC⟩ اور ⟨4 μC⟩ ایک دوسرے سے ⟨0.3 m⟩ فاصلے پر ہیں۔ ان کے درمیان قوت معلوم کیجیے۔",
+ "F = kq₁q₂/r² = 9 × 10⁹ × (2 × 10⁻⁶)(4 × 10⁻⁶) / 0.09 = 9 × 10⁹ × 8 × 10⁻¹² / 0.09 = 0.8 N (repulsive)."),
+("14.2", "medium", "What is electrostatic induction?", "الیکٹرو اسٹیٹک انڈکشن کیا ہے؟",
+ "Charging of a neutral conductor without touching it, by bringing a charged body near it: opposite charge is induced on the near end and like charge on the far end; earthing the far end and then removing the charged body leaves the conductor with opposite charge."),
+("14.8", "medium", "A capacitor of 10 μF is connected to a 12 V battery. Find the charge stored.", "⟨10 μF⟩ کا کپیسیٹر ⟨12 V⟩ کی بیٹری سے جوڑا گیا ہے۔ ذخیرہ شدہ چارج معلوم کیجیے۔",
+ "Q = CV = 10 × 10⁻⁶ × 12 = 1.2 × 10⁻⁴ C."),
+("14.7", "medium", "Write any three applications of electrostatics.", "الیکٹرو اسٹیٹکس کے کوئی سے تین استعمال لکھیے۔",
+ "Photocopiers; electrostatic spray painting of cars; electrostatic precipitators to remove smoke and dust from chimneys; inkjet printers; lightning conductors on buildings."),
+], LONG=[
+("14.3", "medium", "Describe the construction and working of a gold-leaf electroscope. How is it used to detect the presence and type of charge?", "گولڈ لیف الیکٹرو اسکوپ کی ساخت اور کام بیان کیجیے۔ اس سے چارج کی موجودگی اور قسم کا پتا کیسے لگایا جاتا ہے؟",
+ "Construction: a brass rod with a brass disc at the top passes through an insulating cork into a glass jar; two thin gold leaves hang from its lower end; the jar protects leaves from air currents. Detecting charge: bring the body near the disc; if the leaves diverge, the body is charged (charges induced on leaves repel). Type of charge: first charge the electroscope with known charge, say positive, so the leaves diverge; bring the test body near the disc: if divergence increases, the body has the same (positive) charge; if divergence decreases, it is negatively charged or uncharged. Also used to identify conductors and insulators."),
+("14.8", "medium", "What is a capacitor? Derive the formula for the equivalent capacitance of capacitors connected in series and in parallel.", "کپیسیٹر کیا ہے؟ سیریز اور پیرالل میں جڑے کپیسیٹرز کی مساوی کپیسیٹنس کا فارمولا اخذ کیجیے۔",
+ "A capacitor is a device that stores charge; two conducting plates separated by an insulator (dielectric); capacitance C = Q/V, unit farad. Parallel: each capacitor has the same p.d. V; total charge Q = Q₁ + Q₂ + Q₃ = C₁V + C₂V + C₃V, so Q/V = Ceq = C₁ + C₂ + C₃. Series: each capacitor has the same charge Q; total p.d. V = V₁ + V₂ + V₃ = Q/C₁ + Q/C₂ + Q/C₃, so 1/Ceq = 1/C₁ + 1/C₂ + 1/C₃. Example: 2 μF and 3 μF give 5 μF in parallel and 1.2 μF in series."),
+])

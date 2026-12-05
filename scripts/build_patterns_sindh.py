@@ -163,7 +163,19 @@ def is9():
                          "ZUEB Grade IX Islamic Studies model paper 2025 and exam syllabus 2025 (75 marks: Section A 15 MCQs, Section B 30, Section C 30); Sindh uniform scheme 2026")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9()]}
+PH10_UNITS = [(10, "General Wave Properties"), (11, "Sound"), (12, "Electromagnetic Spectrum"), (13, "Geometrical Optics"), (14, "Electrostatics"),
+              (15, "Current Electricity"), (16, "Electromagnetism"), (17, "Introductory Electronics"), (18, "Information and Communication Technology"),
+              (19, "Atomic Structure"), (20, "Nuclear Structure")]
+
+
+def ph10():
+    # Sindh uniform scheme, Physics Part II: 60 theory (+15 PBA); same layout as Part I. ZUEB weights 10,10,5,10,12,14,14,10,5,5,5 %.
+    w = {10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 2, 16: 2, 17: 1, 18: 1, 19: 0, 20: 1}
+    return chapter_paper("physics", "Physics", 10, PH10_UNITS, 60, w, w, 12, 8, 3, [[10, 11], [12, 13], [14], [15], [16, 17], [18, 19, 20]], 4, 6,
+                         "Sindh uniform scheme SSC-II Physics (60 theory: 12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); units and weights from the ZUEB Grade X Physics exam syllabus 2025")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

@@ -1946,6 +1946,236 @@
      ]
     }
    }
+  },
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 10,
+   "total": 60,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh uniform scheme SSC-II Physics (60 theory: 12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); units and weights from the ZUEB Grade X Physics exam syllabus 2025",
+   "chapters": [
+    {
+     "no": 10,
+     "name": "General Wave Properties",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Sound",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Electromagnetic Spectrum",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Geometrical Optics",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Current Electricity",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Electromagnetism",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Introductory Electronics",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Information and Communication Technology",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Atomic Structure",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Nuclear Structure",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 2,
+      "17": 1,
+      "18": 1,
+      "20": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 2,
+      "17": 1,
+      "18": 1,
+      "20": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10,
+        11
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        12,
+        13
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        16,
+        17
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18,
+        19,
+        20
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 4,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
   }
  ]
 }

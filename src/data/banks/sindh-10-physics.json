@@ -1,0 +1,1866 @@
+{
+ "board": "sindh",
+ "class": 10,
+ "subject": "physics",
+ "textbook": "Sindh Textbook Board Physics X (Sindh revised curriculum); units as in the ZUEB Grade X syllabus 2025",
+ "mcq": [
+  {
+   "id": "SP10-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Waves transfer:",
+   "o": [
+    "Matter",
+    "Charge",
+    "Mass",
+    "Energy"
+   ],
+   "a": 3,
+   "why": "Particles only vibrate.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-M02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The relation between speed, frequency and wavelength is:",
+   "o": [
+    "v = f + λ",
+    "v = λ/f",
+    "v = fλ",
+    "v = f/λ"
+   ],
+   "a": 2,
+   "why": "Wave equation.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a transverse wave, particles of the medium vibrate:",
+   "o": [
+    "In circles",
+    "Parallel to the direction of the wave",
+    "Not at all",
+    "Perpendicular to the direction of the wave"
+   ],
+   "a": 3,
+   "why": "e.g. waves on a string.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-M04",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The time period of a simple pendulum depends on its:",
+   "o": [
+    "Mass of bob",
+    "Length",
+    "Amplitude (small)",
+    "Colour"
+   ],
+   "a": 1,
+   "why": "T = 2π√(l/g).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-M05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In SHM, acceleration is directly proportional to:",
+   "o": [
+    "Velocity",
+    "Time",
+    "Displacement from mean position",
+    "Mass"
+   ],
+   "a": 2,
+   "why": "a = −kx/m.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-M06",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Oscillations whose amplitude decreases with time are called:",
+   "o": [
+    "Free oscillations",
+    "Resonance",
+    "Damped oscillations",
+    "Forced oscillations"
+   ],
+   "a": 2,
+   "why": "Energy lost to friction.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound waves are:",
+   "o": [
+    "Electromagnetic waves",
+    "Transverse waves",
+    "Light waves",
+    "Longitudinal waves"
+   ],
+   "a": 3,
+   "why": "Compressions and rarefactions.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Sound travels fastest in:",
+   "o": [
+    "Liquids",
+    "Solids",
+    "Vacuum",
+    "Gases"
+   ],
+   "a": 1,
+   "why": "Particles closely packed.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The speed of sound in air at room temperature is about:",
+   "o": [
+    "34 m s⁻¹",
+    "340 m s⁻¹",
+    "3 × 10⁸ m s⁻¹",
+    "1500 m s⁻¹"
+   ],
+   "a": 1,
+   "why": "Air at about 20-25 °C.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-M04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Pitch of a sound depends on its:",
+   "o": [
+    "Speed",
+    "Frequency",
+    "Quality",
+    "Amplitude"
+   ],
+   "a": 1,
+   "why": "Higher frequency, higher pitch.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-M05",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound of frequency above 20 000 Hz is called:",
+   "o": [
+    "Echo",
+    "Noise",
+    "Ultrasound",
+    "Infrasound"
+   ],
+   "a": 2,
+   "why": "Beyond human hearing.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-M06",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The unit of sound intensity level is:",
+   "o": [
+    "Hertz",
+    "Decibel",
+    "Watt",
+    "Newton"
+   ],
+   "a": 1,
+   "why": "dB.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The splitting of white light into seven colours by a prism is called:",
+   "o": [
+    "Diffraction",
+    "Reflection",
+    "Dispersion",
+    "Polarisation"
+   ],
+   "a": 2,
+   "why": "Different colours refract differently.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-M02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In dispersion, the colour deviated most is:",
+   "o": [
+    "Green",
+    "Yellow",
+    "Violet",
+    "Red"
+   ],
+   "a": 2,
+   "why": "Shortest wavelength.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-M03",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "All electromagnetic waves travel in vacuum with speed:",
+   "o": [
+    "3 × 10⁶ m s⁻¹",
+    "3 × 10⁸ m s⁻¹",
+    "1500 m s⁻¹",
+    "340 m s⁻¹"
+   ],
+   "a": 1,
+   "why": "Speed of light.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-M04",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which electromagnetic waves are used in remote controls?",
+   "o": [
+    "X-rays",
+    "Ultraviolet",
+    "Infrared",
+    "Gamma rays"
+   ],
+   "a": 2,
+   "why": "IR LEDs.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-M05",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Electromagnetic waves used to detect broken bones are:",
+   "o": [
+    "Infrared",
+    "Radio waves",
+    "Microwaves",
+    "X-rays"
+   ],
+   "a": 3,
+   "why": "Penetrate soft tissue.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "According to the law of reflection, the angle of incidence is:",
+   "o": [
+    "Equal to the angle of reflection",
+    "Always 90°",
+    "Less than the angle of reflection",
+    "Greater than the angle of reflection"
+   ],
+   "a": 0,
+   "why": "i = r.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The focal length of a spherical mirror of radius of curvature 20 cm is:",
+   "o": [
+    "5 cm",
+    "20 cm",
+    "10 cm",
+    "40 cm"
+   ],
+   "a": 2,
+   "why": "f = R/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The refractive index of a medium is the ratio:",
+   "o": [
+    "Speed of light in air ÷ speed in the medium",
+    "Wavelength ÷ frequency",
+    "Angle of refraction ÷ angle of incidence",
+    "Speed in medium ÷ speed in air"
+   ],
+   "a": 0,
+   "why": "n = c/v.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M04",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Total internal reflection occurs when light travels from:",
+   "o": [
+    "Air to glass at any angle",
+    "Denser to rarer medium at an angle greater than the critical angle",
+    "Rarer to denser medium",
+    "Denser to rarer at a small angle"
+   ],
+   "a": 1,
+   "why": "Optical fibres.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M05",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The power of a convex lens of focal length 50 cm is:",
+   "o": [
+    "+50 D",
+    "−2 D",
+    "+2 D",
+    "+0.5 D"
+   ],
+   "a": 2,
+   "why": "P = 1/f(m) = 1/0.5.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M06",
+   "ch": 13,
+   "sec": "13.10",
+   "page": 0,
+   "diff": "medium",
+   "q": "Short-sightedness (myopia) is corrected by using a:",
+   "o": [
+    "Convex lens",
+    "Concave lens",
+    "Plane mirror",
+    "Prism"
+   ],
+   "a": 1,
+   "why": "Diverging lens.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-M07",
+   "ch": 13,
+   "sec": "13.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "A compound microscope has:",
+   "o": [
+    "One convex lens only",
+    "One concave mirror",
+    "Two concave lenses",
+    "Two convex lenses"
+   ],
+   "a": 3,
+   "why": "Objective and eyepiece.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-M01",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Like charges:",
+   "o": [
+    "Attract each other",
+    "Neutralise each other",
+    "Have no effect",
+    "Repel each other"
+   ],
+   "a": 3,
+   "why": "Basic law.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-M02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of charge is:",
+   "o": [
+    "Coulomb",
+    "Farad",
+    "Volt",
+    "Ampere"
+   ],
+   "a": 0,
+   "why": "C.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-M03",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the distance between two charges is doubled, the force between them becomes:",
+   "o": [
+    "Double",
+    "Half",
+    "Four times",
+    "One-fourth"
+   ],
+   "a": 3,
+   "why": "Inverse square law.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-M04",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The unit of electric field intensity is:",
+   "o": [
+    "N C⁻¹",
+    "C N⁻¹",
+    "V A",
+    "J C"
+   ],
+   "a": 0,
+   "why": "Force per unit charge (also V m⁻¹).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-M05",
+   "ch": 14,
+   "sec": "14.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of capacitance is:",
+   "o": [
+    "Ohm",
+    "Coulomb",
+    "Henry",
+    "Farad"
+   ],
+   "a": 3,
+   "why": "C = Q/V.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-M06",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "An instrument used to detect charge is the:",
+   "o": [
+    "Galvanometer",
+    "Voltmeter",
+    "Ammeter",
+    "Gold-leaf electroscope"
+   ],
+   "a": 3,
+   "why": "Leaves diverge.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M01",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of electric current is:",
+   "o": [
+    "Coulomb",
+    "Ohm",
+    "Ampere",
+    "Volt"
+   ],
+   "a": 2,
+   "why": "1 A = 1 C s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M02",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to Ohm's law, at constant temperature:",
+   "o": [
+    "V ∝ I",
+    "I ∝ R",
+    "V ∝ I²",
+    "V ∝ 1/I"
+   ],
+   "a": 0,
+   "why": "V = IR.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M03",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The resistance of a wire increases if its:",
+   "o": [
+    "Length increases",
+    "Area increases",
+    "Length decreases",
+    "Temperature decreases"
+   ],
+   "a": 0,
+   "why": "R = ρL/A.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M04",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Three 6 Ω resistors in parallel have an equivalent resistance of:",
+   "o": [
+    "6 Ω",
+    "3 Ω",
+    "2 Ω",
+    "18 Ω"
+   ],
+   "a": 2,
+   "why": "6 ÷ 3.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M05",
+   "ch": 15,
+   "sec": "15.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "1 kilowatt-hour is equal to:",
+   "o": [
+    "3.6 × 10³ J",
+    "3.6 × 10⁶ J",
+    "1000 J",
+    "3600 J"
+   ],
+   "a": 1,
+   "why": "1000 W × 3600 s.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M06",
+   "ch": 15,
+   "sec": "15.11",
+   "page": 0,
+   "diff": "easy",
+   "q": "A fuse is connected in the:",
+   "o": [
+    "Earth wire",
+    "Neutral wire",
+    "Any wire",
+    "Live wire"
+   ],
+   "a": 3,
+   "why": "Cuts off supply.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-M07",
+   "ch": 15,
+   "sec": "15.9",
+   "page": 0,
+   "diff": "medium",
+   "q": "An ammeter is connected in a circuit in:",
+   "o": [
+    "Parallel",
+    "Either way",
+    "Across the battery only",
+    "Series"
+   ],
+   "a": 3,
+   "why": "Low resistance.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-M01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A current-carrying conductor produces a:",
+   "o": [
+    "Light",
+    "Sound",
+    "Magnetic field around it",
+    "Gravitational field only"
+   ],
+   "a": 2,
+   "why": "Oersted.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-M02",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The direction of force on a current-carrying conductor in a magnetic field is given by:",
+   "o": [
+    "Right-hand grip rule only",
+    "Fleming's left-hand rule",
+    "Lenz's law",
+    "Ohm's law"
+   ],
+   "a": 1,
+   "why": "Motor rule.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-M03",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a D.C. motor, the commutator:",
+   "o": [
+    "Increases voltage",
+    "Reverses the current in the coil every half turn",
+    "Produces magnetic field",
+    "Stops the motor"
+   ],
+   "a": 1,
+   "why": "Keeps rotation in one direction.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-M04",
+   "ch": 16,
+   "sec": "16.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The production of e.m.f. by changing magnetic flux is called:",
+   "o": [
+    "Electrolysis",
+    "Thermionic emission",
+    "Electromagnetic induction",
+    "Electrostatic induction"
+   ],
+   "a": 2,
+   "why": "Faraday.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-M05",
+   "ch": 16,
+   "sec": "16.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "A step-up transformer has:",
+   "o": [
+    "Fewer turns in the secondary",
+    "Equal turns",
+    "No secondary coil",
+    "More turns in the secondary than the primary"
+   ],
+   "a": 3,
+   "why": "Ns > Np.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-M06",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "An A.C. generator converts:",
+   "o": [
+    "Chemical into electrical energy",
+    "Mechanical energy into electrical energy",
+    "Electrical energy into mechanical energy",
+    "Heat into light"
+   ],
+   "a": 1,
+   "why": "Electromagnetic induction.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-M01",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The emission of electrons from a hot metal surface is called:",
+   "o": [
+    "Induction",
+    "Thermionic emission",
+    "Photoelectric effect",
+    "Radioactivity"
+   ],
+   "a": 1,
+   "why": "Heated filament.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-M02",
+   "ch": 17,
+   "sec": "17.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "A CRO is used to:",
+   "o": [
+    "Store charge",
+    "Produce X-rays",
+    "Increase current",
+    "Display and measure waveforms"
+   ],
+   "a": 3,
+   "why": "Cathode ray oscilloscope.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-M03",
+   "ch": 17,
+   "sec": "17.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "The output of an AND gate is 1 only when:",
+   "o": [
+    "Inputs are different",
+    "All inputs are 1",
+    "Any input is 1",
+    "All inputs are 0"
+   ],
+   "a": 1,
+   "why": "Logical multiplication.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-M04",
+   "ch": 17,
+   "sec": "17.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "The gate which inverts its input is:",
+   "o": [
+    "NOT",
+    "NOR",
+    "AND",
+    "OR"
+   ],
+   "a": 0,
+   "why": "Inverter.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-M05",
+   "ch": 17,
+   "sec": "17.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Digital electronics deals with quantities having:",
+   "o": [
+    "Discrete values (0 and 1)",
+    "Infinite values",
+    "Continuously varying values",
+    "Only negative values"
+   ],
+   "a": 0,
+   "why": "Binary.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-M06",
+   "ch": 17,
+   "sec": "17.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Cathode rays are deflected towards the:",
+   "o": [
+    "Negative plate",
+    "Neither plate",
+    "Earth",
+    "Positive plate"
+   ],
+   "a": 3,
+   "why": "They are electrons.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-M01",
+   "ch": 18,
+   "sec": "18.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "ICT stands for:",
+   "o": [
+    "Information Control Technique",
+    "International Computer Technology",
+    "Information and Communication Technology",
+    "Internet Communication Tools"
+   ],
+   "a": 2,
+   "why": "Definition.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-M02",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Information is carried in optical fibres in the form of:",
+   "o": [
+    "Sound waves",
+    "Light pulses",
+    "Electric current only",
+    "Radio waves"
+   ],
+   "a": 1,
+   "why": "Total internal reflection.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-M03",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is an optical storage device?",
+   "o": [
+    "Hard disk",
+    "Flash drive",
+    "RAM",
+    "CD/DVD"
+   ],
+   "a": 3,
+   "why": "Read by laser.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-M04",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Communication satellites are placed in:",
+   "o": [
+    "The ionosphere",
+    "The moon",
+    "Geostationary orbit",
+    "The ocean"
+   ],
+   "a": 2,
+   "why": "36 000 km above the equator.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-M05",
+   "ch": 18,
+   "sec": "18.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sending messages electronically over a network is called:",
+   "o": [
+    "Letter",
+    "Fax only",
+    "E-mail",
+    "Telegram"
+   ],
+   "a": 2,
+   "why": "Electronic mail.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-M01",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The nucleus of an atom contains:",
+   "o": [
+    "Protons and neutrons",
+    "Neutrons and electrons",
+    "Electrons and protons",
+    "Electrons only"
+   ],
+   "a": 0,
+   "why": "Nucleons.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-M02",
+   "ch": 19,
+   "sec": "19.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Isotopes of an element have different numbers of:",
+   "o": [
+    "Electrons",
+    "Atomic number",
+    "Neutrons",
+    "Protons"
+   ],
+   "a": 2,
+   "why": "Same Z.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-M03",
+   "ch": 19,
+   "sec": "19.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of neutrons in ²³⁸₉₂U is:",
+   "o": [
+    "146",
+    "238",
+    "330",
+    "92"
+   ],
+   "a": 0,
+   "why": "238 − 92.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-M04",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The nuclear model of the atom was proposed by:",
+   "o": [
+    "Thomson",
+    "Rutherford",
+    "Newton",
+    "Dalton"
+   ],
+   "a": 1,
+   "why": "Gold-foil experiment.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M01",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Radioactivity was discovered by:",
+   "o": [
+    "Rutherford",
+    "Henri Becquerel",
+    "Faraday",
+    "Einstein"
+   ],
+   "a": 1,
+   "why": "1896, uranium salts.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M02",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The most penetrating radiation is:",
+   "o": [
+    "Gamma rays",
+    "Beta particles",
+    "Alpha particles",
+    "Cathode rays"
+   ],
+   "a": 0,
+   "why": "Stopped only by thick lead/concrete.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M03",
+   "ch": 20,
+   "sec": "20.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "When a nucleus emits an alpha particle, its atomic number:",
+   "o": [
+    "Increases by 1",
+    "Decreases by 4",
+    "Decreases by 2",
+    "Remains the same"
+   ],
+   "a": 2,
+   "why": "Mass number decreases by 4.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M04",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The half-life of a substance is 5 days. After 15 days the fraction left is:",
+   "o": [
+    "1/16",
+    "1/2",
+    "1/8",
+    "1/4"
+   ],
+   "a": 2,
+   "why": "Three half-lives.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M05",
+   "ch": 20,
+   "sec": "20.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The process in which a heavy nucleus splits into two lighter nuclei is:",
+   "o": [
+    "Radioactive decay",
+    "Nuclear fusion",
+    "Ionisation",
+    "Nuclear fission"
+   ],
+   "a": 3,
+   "why": "Used in nuclear reactors.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M06",
+   "ch": 20,
+   "sec": "20.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Energy of the sun is produced by:",
+   "o": [
+    "Nuclear fusion",
+    "Burning of coal",
+    "Chemical reactions",
+    "Nuclear fission"
+   ],
+   "a": 0,
+   "why": "Hydrogen to helium.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-M07",
+   "ch": 20,
+   "sec": "20.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Radiation present naturally around us all the time is called:",
+   "o": [
+    "Thermal radiation",
+    "Ultraviolet radiation only",
+    "Microwave radiation",
+    "Background radiation"
+   ],
+   "a": 3,
+   "why": "Cosmic rays, rocks, radon.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "SP10-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between transverse and longitudinal waves with one example each.",
+   "ans": "Transverse: particles vibrate perpendicular to the direction of propagation; crests and troughs; e.g. waves on a string, light. Longitudinal: particles vibrate parallel to the direction of propagation; compressions and rarefactions; e.g. sound waves, waves in a spring.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A wave has frequency 50 Hz and wavelength 4 m. Find its speed and time period.",
+   "ans": "v = fλ = 50 × 4 = 200 m s⁻¹. T = 1/f = 1/50 = 0.02 s.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-S03",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the time period of a simple pendulum of length 1 m (g = 9.8 m s⁻²).",
+   "ans": "T = 2π√(l/g) = 2 × 3.14 × √(1/9.8) = 6.28 × 0.319 ≈ 2.0 s.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-S04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is simple harmonic motion? Write two of its characteristics.",
+   "ans": "To-and-fro motion in which acceleration is directly proportional to displacement from the mean position and always directed towards it (a ∝ −x). Characteristics: it is periodic; speed is maximum at mean position and zero at extremes; acceleration is maximum at extremes; total energy remains constant (ideal).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an echo? Write the condition for hearing a clear echo.",
+   "ans": "An echo is the reflection of sound heard after the original sound. The sensation of sound lasts about 0.1 s, so the reflecting surface must be at least 17 m away (340 × 0.1 ÷ 2) for a clear echo.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-S02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A person hears the echo of his clap from a cliff after 2 s. If sound travels at 340 m s⁻¹, how far is the cliff?",
+   "ans": "Sound travels to the cliff and back: 2d = vt = 340 × 2 = 680 m, so d = 340 m.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-S03",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is noise pollution? Give two ways to reduce it.",
+   "ans": "Unwanted, loud sound that disturbs and harms health (stress, hearing loss). Reduce by: silencers on vehicles and machines, planting trees, soundproofing with curtains and acoustic tiles, banning pressure horns, keeping factories away from homes.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-S04",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three uses of ultrasound.",
+   "ans": "Medical imaging of the foetus and internal organs; breaking kidney stones; cleaning delicate objects; detecting cracks in metals; SONAR to find depth of sea and submarines; bats and dolphins use it for navigation.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-S01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three characteristics of electromagnetic waves.",
+   "ans": "They are transverse waves of oscillating electric and magnetic fields; they need no medium and travel in vacuum at 3 × 10⁸ m s⁻¹; they show reflection, refraction, diffraction and interference; they carry energy; they are not deflected by electric or magnetic fields.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-S02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Arrange the electromagnetic spectrum in order of increasing wavelength and give one use of microwaves and ultraviolet.",
+   "ans": "Gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, radio waves. Microwaves: cooking, radar, satellite and mobile communication. Ultraviolet: sterilising instruments, detecting fake notes, making vitamin D.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-S03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "How is a rainbow formed?",
+   "ans": "Sunlight enters raindrops, is refracted and dispersed into seven colours, totally internally reflected inside the drop and refracted again on leaving; the observer with the sun behind him sees the colours as an arc, red on the outside and violet inside.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-S01",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the laws of refraction (Snell's law).",
+   "ans": "(1) The incident ray, refracted ray and normal at the point of incidence all lie in the same plane. (2) The ratio of sine of angle of incidence to sine of angle of refraction is constant for a given pair of media: sin i / sin r = n (refractive index).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-S02",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is critical angle? Write the relation between critical angle and refractive index.",
+   "ans": "The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is 90°. n = 1 / sin C. For glass (n = 1.5), C ≈ 42°.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-S03",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "An object is placed 30 cm from a convex lens of focal length 10 cm. Find the image distance and magnification.",
+   "ans": "1/f = 1/p + 1/q: 1/10 = 1/30 + 1/q, 1/q = 1/10 − 1/30 = 2/30, q = 15 cm (real image). m = q/p = 15/30 = 0.5 (diminished, inverted).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-S04",
+   "ch": 13,
+   "sec": "13.10",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is long-sightedness (hypermetropia)? How is it corrected?",
+   "ans": "A defect in which a person sees distant objects clearly but not near ones, because the eyeball is too short or the eye lens too weak, so the image of a near object forms behind the retina. Corrected by a convex (converging) lens of suitable power.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-S05",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any two uses of total internal reflection.",
+   "ans": "Optical fibres for telecommunication and internet; endoscopes to see inside the body; totally reflecting prisms in periscopes and binoculars; sparkling of diamonds; mirages.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-S01",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Coulomb's law and write its mathematical form.",
+   "ans": "The force of attraction or repulsion between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂ / r², where k = 9 × 10⁹ N m² C⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-S02",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two charges of 2 μC and 4 μC are 0.3 m apart. Find the force between them.",
+   "ans": "F = kq₁q₂/r² = 9 × 10⁹ × (2 × 10⁻⁶)(4 × 10⁻⁶) / 0.09 = 9 × 10⁹ × 8 × 10⁻¹² / 0.09 = 0.8 N (repulsive).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-S03",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is electrostatic induction?",
+   "ans": "Charging of a neutral conductor without touching it, by bringing a charged body near it: opposite charge is induced on the near end and like charge on the far end; earthing the far end and then removing the charged body leaves the conductor with opposite charge.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-S04",
+   "ch": 14,
+   "sec": "14.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "A capacitor of 10 μF is connected to a 12 V battery. Find the charge stored.",
+   "ans": "Q = CV = 10 × 10⁻⁶ × 12 = 1.2 × 10⁻⁴ C.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-S05",
+   "ch": 14,
+   "sec": "14.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three applications of electrostatics.",
+   "ans": "Photocopiers; electrostatic spray painting of cars; electrostatic precipitators to remove smoke and dust from chimneys; inkjet printers; lightning conductors on buildings.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-S01",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Ohm's law. A current of 0.5 A flows through a 20 Ω resistor. Find the potential difference across it.",
+   "ans": "The current through a conductor is directly proportional to the potential difference across its ends, provided temperature and other physical conditions remain constant: V = IR. V = 0.5 × 20 = 10 V.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-S02",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Resistors of 2 Ω, 3 Ω and 6 Ω are connected (a) in series (b) in parallel. Find the equivalent resistance in each case.",
+   "ans": "(a) Series: R = 2 + 3 + 6 = 11 Ω. (b) Parallel: 1/R = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 1, R = 1 Ω.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-S03",
+   "ch": 15,
+   "sec": "15.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "A 100 W bulb is used for 5 hours daily for 30 days. Find the energy used in kWh and its cost at Rs. 40 per unit.",
+   "ans": "Energy = P × t = 0.1 kW × (5 × 30) h = 15 kWh. Cost = 15 × 40 = Rs. 600.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-S04",
+   "ch": 15,
+   "sec": "15.10",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between direct current (D.C.) and alternating current (A.C.).",
+   "ans": "D.C. flows in one direction only with constant value; obtained from cells and batteries. A.C. reverses its direction periodically (50 Hz in Pakistan) and its value changes with time; obtained from generators; can be stepped up/down by transformers.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-S05",
+   "ch": 15,
+   "sec": "15.11",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three safety measures in using electricity at home.",
+   "ans": "Use fuses and circuit breakers of correct rating; earth all metal-bodied appliances; do not touch switches with wet hands; replace damaged insulation; do not overload sockets; switch off the mains before repair.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-S01",
+   "ch": 16,
+   "sec": "16.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Faraday's law and Lenz's law of electromagnetic induction.",
+   "ans": "Faraday's law: the induced e.m.f. in a coil is directly proportional to the rate of change of magnetic flux linking it (and the number of turns). Lenz's law: the direction of the induced current is such that it opposes the change that produces it.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-S02",
+   "ch": 16,
+   "sec": "16.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "A transformer has 200 turns in the primary and 1000 in the secondary. If the primary voltage is 220 V, find the secondary voltage. Is it step-up or step-down?",
+   "ans": "Vs/Vp = Ns/Np: Vs = 220 × 1000/200 = 1100 V. Step-up, since Ns > Np.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-S03",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Fleming's left-hand rule.",
+   "ans": "Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular: if the forefinger points along the magnetic field and the middle finger along the current, the thumb gives the direction of force (motion) on the conductor.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-S04",
+   "ch": 16,
+   "sec": "16.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is mutual induction?",
+   "ans": "When the current in one coil changes, the changing magnetic flux links a nearby coil and induces an e.m.f. in it; this is mutual induction. It is the principle of the transformer.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-S01",
+   "ch": 17,
+   "sec": "17.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "Draw the symbol and truth table of an OR gate.",
+   "ans": "Symbol: curved-input gate with two inputs A, B and output X = A + B. Truth table: A=0, B=0 → 0; 0,1 → 1; 1,0 → 1; 1,1 → 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-S02",
+   "ch": 17,
+   "sec": "17.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between analogue and digital electronics.",
+   "ans": "Analogue: signals vary continuously with time (e.g. sound in a microphone, temperature); circuits like amplifiers. Digital: signals have only two discrete levels, 0 and 1; less affected by noise; easy to store and process; used in computers, calculators, mobile phones.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-S03",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is thermionic emission? Write two factors on which it depends.",
+   "ans": "Emission of electrons from the surface of a metal when it is heated to a high temperature. Depends on: temperature of the metal (higher, more emission), nature of the metal surface (work function), and surface area.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-S04",
+   "ch": 17,
+   "sec": "17.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the truth tables of NAND and NOR gates.",
+   "ans": "NAND (NOT of AND): 00 → 1, 01 → 1, 10 → 1, 11 → 0. NOR (NOT of OR): 00 → 1, 01 → 0, 10 → 0, 11 → 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-S01",
+   "ch": 18,
+   "sec": "18.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the components of information and communication technology.",
+   "ans": "Data, hardware (computers, phones), software, procedures and people (users); plus communication channels such as telephone lines, optical fibres, radio waves and satellites.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-S02",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three advantages of optical fibres over copper wires.",
+   "ans": "Carry much more information (high bandwidth); very little signal loss over long distances; not affected by electrical interference; lighter and thinner; more secure; do not corrode.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-S03",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name any three devices used to store information.",
+   "ans": "Hard disk, flash drive (USB), memory card, CD/DVD, solid-state drive, cloud storage, magnetic tape.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-S04",
+   "ch": 18,
+   "sec": "18.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three uses of the internet.",
+   "ans": "E-mail and messaging; searching information and online learning; online banking and shopping; video calls and conferencing; social media; e-government services.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-S01",
+   "ch": 19,
+   "sec": "19.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define atomic number and mass number. Find the number of protons, neutrons and electrons in ³⁵₁₇Cl.",
+   "ans": "Atomic number Z: number of protons in the nucleus. Mass number A: total number of protons and neutrons. Cl-35: protons 17, neutrons 35 − 17 = 18, electrons 17 (neutral atom).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-S02",
+   "ch": 19,
+   "sec": "19.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are isotopes? Give the isotopes of hydrogen.",
+   "ans": "Atoms of the same element with the same atomic number but different mass numbers. Hydrogen: protium ¹H (no neutron), deuterium ²H (one neutron), tritium ³H (two neutrons).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-S03",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What did Rutherford conclude from the alpha-particle scattering experiment?",
+   "ans": "Most of the atom is empty space; all positive charge and almost all mass are concentrated in a tiny nucleus at the centre; electrons revolve around the nucleus.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-S01",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define half-life. A sample of 80 g of a radioactive element has a half-life of 2 hours. How much will remain after 6 hours?",
+   "ans": "Half-life is the time in which half of the radioactive nuclei of a sample decay. 6 h = 3 half-lives: 80 → 40 → 20 → 10 g remain.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-S02",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Compare alpha, beta and gamma radiations (charge and penetrating power).",
+   "ans": "Alpha: helium nuclei, charge +2, least penetrating (stopped by paper), most ionising. Beta: fast electrons, charge −1, stopped by a few mm of aluminium. Gamma: electromagnetic waves, no charge, most penetrating (reduced by thick lead or concrete), least ionising.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-S03",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three uses of radioisotopes.",
+   "ans": "Medicine: Co-60 for cancer therapy, I-131 for thyroid, Tc-99m for imaging; sterilisation of instruments and food; carbon-14 dating; tracers to detect leaks in pipes; thickness gauges in industry; increasing crop yields.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-S04",
+   "ch": 20,
+   "sec": "20.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three safety measures for handling radioactive substances.",
+   "ans": "Handle with tongs or remote manipulators; keep in lead containers; wear protective clothing and film badges; keep distance and minimise exposure time; store and dispose of waste safely; do not eat or drink in labs.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "SP10-C10-L01",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Show that the motion of a simple pendulum is SHM and derive the formula for its time period.",
+   "ans": "A bob of mass m hangs by a string of length l. When displaced by small angle θ, weight mg has components mg cosθ (balanced by tension) and mg sinθ along the arc towards the mean position. Restoring force F = −mg sinθ ≈ −mgθ (small θ). Since θ = x/l, F = −(mg/l)x, so a = −(g/l)x: acceleration ∝ displacement and towards mean position, hence SHM. For SHM T = 2π√(x/a) = 2π√(l/g). T depends on length and g only, not on mass or small amplitude.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C10-L02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the properties of waves: reflection, refraction and diffraction, using a ripple tank.",
+   "ans": "Ripple tank: a glass tray of water with a vibrating bar producing plane waves; a lamp above projects bright and dark lines (crests and troughs) on a screen. Reflection: when waves strike a straight barrier they bounce back; angle of incidence equals angle of reflection. Refraction: when waves pass from deep to shallow water (glass plate), speed and wavelength decrease and direction changes; frequency stays the same. Diffraction: when waves pass through a gap or round an obstacle they spread out; it is most when the gap is about equal to the wavelength.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-L01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the characteristics of sound: loudness, pitch and quality. On what factors do they depend?",
+   "ans": "Loudness: the property by which a sound is loud or faint; depends on amplitude of vibration (loudness ∝ amplitude²), area of the vibrating body, distance from the source and density of medium; intensity is measured in W m⁻² and intensity level in decibels. Pitch: the property by which a sound is shrill or grave; depends on frequency — higher frequency gives higher pitch (e.g. a woman's voice, a whistle). Quality (timbre): the property by which two sounds of the same loudness and pitch are distinguished, e.g. the same note on a violin and a flute; depends on the waveform, i.e. the number and intensity of overtones accompanying the fundamental.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C11-L02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "How does the speed of sound depend on the medium? Describe an experiment to measure the speed of sound in air by the echo method.",
+   "ans": "Sound needs a medium; it is faster in solids (steel ~5000 m s⁻¹), slower in liquids (water ~1500 m s⁻¹) and slowest in gases (air ~340 m s⁻¹); it increases with temperature and humidity of air and does not travel in vacuum. Experiment: stand at a measured distance d (e.g. 100 m) from a large wall; clap regularly so that each clap coincides with the echo of the previous one; a second person measures the time t for, say, 20 claps; time for sound to go and return = t/20; speed v = 2d ÷ (t/20). Repeat and average.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-L01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is the electromagnetic spectrum? Describe its different regions and their uses.",
+   "ans": "The whole range of electromagnetic waves arranged by frequency or wavelength; all travel at 3 × 10⁸ m s⁻¹ in vacuum. Radio waves (longest): radio and TV broadcasting, communication. Microwaves: mobile phones, satellite links, radar, microwave ovens. Infrared: heat from the sun and heaters, remote controls, night-vision cameras, physiotherapy. Visible light (400-700 nm): seeing, photography, optical fibres. Ultraviolet: sterilisation, forensic detection, vitamin D; excess causes skin cancer. X-rays: imaging bones, airport security, crystal structure. Gamma rays (shortest): killing cancer cells, sterilising food and equipment; very penetrating and dangerous.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C12-L02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the dispersion of white light by a prism with a diagram. Why is violet light deviated most?",
+   "ans": "When a narrow beam of white light falls on one face of a glass prism, it refracts on entering and again on leaving, and splits into a band of seven colours (VIBGYOR) called the spectrum, seen on a screen. Diagram: incident ray, prism, emergent spread of colours with red at top (least deviated) and violet at bottom (most deviated). Reason: the refractive index of glass is different for different colours (wavelengths); violet has the shortest wavelength, travels slowest in glass and has the greatest refractive index, so it bends most; red has the longest wavelength and bends least. Newton showed that a second inverted prism recombines the colours into white light.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-L01",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw ray diagrams to show image formation by a convex lens when the object is (a) beyond 2F (b) between F and the lens. State the nature of the image in each case.",
+   "ans": "Rules: a ray parallel to the principal axis passes through F after refraction; a ray through the optical centre goes straight; a ray through F emerges parallel. (a) Object beyond 2F: image between F and 2F on the other side; real, inverted, diminished (camera, eye). (b) Object between F and the lens: rays diverge after refraction; extending them backwards, the image is on the same side as the object, behind it; virtual, erect and magnified (magnifying glass).",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-L02",
+   "ch": 13,
+   "sec": "13.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the construction and working of a compound microscope with a ray diagram. Write the formula for its magnifying power.",
+   "ans": "Construction: two convex lenses in a tube — an objective of short focal length near the object and an eyepiece of longer focal length near the eye. Working: the object is placed just beyond the focus of the objective, which forms a real, inverted, magnified image inside the tube; this image lies within the focal length of the eyepiece, which acts as a magnifying glass and forms a final virtual, highly magnified, inverted image at the near point (25 cm). Magnifying power M = (L/fₒ)(1 + d/fₑ), where L is the tube length, fₒ and fₑ focal lengths and d = 25 cm. Used to see bacteria, cells and blood cells.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C13-L03",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain total internal reflection and critical angle with diagrams. Describe how optical fibres work.",
+   "ans": "When light passes from a denser to a rarer medium it bends away from the normal. As angle of incidence increases, the refracted ray moves towards the surface; at the critical angle C the refracted ray grazes the surface (r = 90°). If i > C, no light is refracted and all of it is reflected back into the denser medium: total internal reflection. Conditions: light must travel from denser to rarer medium, and i > C; n = 1/sin C. Optical fibre: a very thin glass core of higher refractive index surrounded by cladding of lower refractive index; light entering one end strikes the core-cladding boundary at angles greater than C and is totally internally reflected again and again, travelling along the fibre even when it bends, with little loss. Uses: telephone and internet signals, endoscopy, decorative lamps.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-L01",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the construction and working of a gold-leaf electroscope. How is it used to detect the presence and type of charge?",
+   "ans": "Construction: a brass rod with a brass disc at the top passes through an insulating cork into a glass jar; two thin gold leaves hang from its lower end; the jar protects leaves from air currents. Detecting charge: bring the body near the disc; if the leaves diverge, the body is charged (charges induced on leaves repel). Type of charge: first charge the electroscope with known charge, say positive, so the leaves diverge; bring the test body near the disc: if divergence increases, the body has the same (positive) charge; if divergence decreases, it is negatively charged or uncharged. Also used to identify conductors and insulators.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C14-L02",
+   "ch": 14,
+   "sec": "14.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is a capacitor? Derive the formula for the equivalent capacitance of capacitors connected in series and in parallel.",
+   "ans": "A capacitor is a device that stores charge; two conducting plates separated by an insulator (dielectric); capacitance C = Q/V, unit farad. Parallel: each capacitor has the same p.d. V; total charge Q = Q₁ + Q₂ + Q₃ = C₁V + C₂V + C₃V, so Q/V = Ceq = C₁ + C₂ + C₃. Series: each capacitor has the same charge Q; total p.d. V = V₁ + V₂ + V₃ = Q/C₁ + Q/C₂ + Q/C₃, so 1/Ceq = 1/C₁ + 1/C₂ + 1/C₃. Example: 2 μF and 3 μF give 5 μF in parallel and 1.2 μF in series.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-L01",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive the formulae for the equivalent resistance of resistors connected in series and in parallel.",
+   "ans": "Series: the same current I flows through R₁, R₂, R₃; total p.d. V = V₁ + V₂ + V₃ = IR₁ + IR₂ + IR₃ = I(R₁ + R₂ + R₃). If Re is equivalent resistance, V = IRe, so Re = R₁ + R₂ + R₃ (greater than the largest). Parallel: the same p.d. V across each; total current I = I₁ + I₂ + I₃ = V/R₁ + V/R₂ + V/R₃. Since I = V/Re, 1/Re = 1/R₁ + 1/R₂ + 1/R₃ (less than the smallest). Household appliances are connected in parallel so each gets full voltage and works independently.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-L02",
+   "ch": 15,
+   "sec": "15.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is Joule's law of heating? Derive the formula for electrical power and describe the calculation of the electricity bill.",
+   "ans": "When a current I flows through a resistor R for time t, the work done by the source W = QV = VIt is converted into heat: H = I²Rt (Joule's law). Power P = W/t = VI = I²R = V²/R, unit watt. Electrical energy used by appliances is measured in kilowatt-hours: 1 kWh = 1000 W for 1 hour = 3.6 × 10⁶ J, called one unit. Bill: units = Σ(power in kW × hours used); cost = units × rate per unit. Example: a 1 kW iron for 2 h daily for 30 days uses 60 units; at Rs. 40 per unit cost is Rs. 2400. Applications of heating effect: electric heater, iron, kettle, bulb filament, fuse.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C15-L03",
+   "ch": 15,
+   "sec": "15.11",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the dangers of electricity and the use of fuse, circuit breaker and earth wire for safety.",
+   "ans": "Dangers: damaged insulation causing electric shock, short circuits and fire; overloading of sockets; wet conditions reduce the body's resistance. Fuse: a thin wire of low melting point connected in the live wire; if current exceeds its rating it melts and breaks the circuit, protecting appliances and wiring. Circuit breaker: an automatic switch (electromagnetic or thermal) that trips when current exceeds a safe value; can be reset. Earth wire: connects the metal body of an appliance to the earth; if the live wire touches the body, a large current flows to earth, the fuse blows and the user is protected from shock. Switches are placed in the live wire; three-pin plugs are used for heavy appliances.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-L01",
+   "ch": 16,
+   "sec": "16.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the construction and working of a transformer. Why is high voltage used for transmission of electric power?",
+   "ans": "Construction: two insulated coils — primary and secondary — wound on a laminated soft-iron core (laminations reduce eddy-current loss). Working: A.C. in the primary produces a changing magnetic flux in the core; this flux links the secondary and induces an alternating e.m.f. in it by mutual induction. Vs/Vp = Ns/Np; step-up if Ns > Np, step-down if Ns < Np. For an ideal transformer VpIp = VsIs. It works only on A.C. Transmission: power P = VI; for the same power, high voltage means low current, so the heat loss I²R in long cables is much less and thinner wires can be used; power is stepped up at the station and stepped down near consumers.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C16-L02",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the principle, construction and working of a D.C. motor with a diagram.",
+   "ans": "Principle: a current-carrying coil in a magnetic field experiences a turning effect (couple). Construction: a rectangular coil (armature) on an axle between the poles of a permanent magnet; ends of the coil joined to a split-ring commutator; carbon brushes press against the commutator and connect it to a D.C. supply. Working: current flows in opposite directions in the two sides of the coil, so by Fleming's left-hand rule one side is pushed up and the other down; the coil rotates. After half a turn the commutator reverses the current in the coil, so the forces keep turning it in the same direction. Speed increases with more current, more turns, stronger magnet. Uses: fans, toys, washing machines, electric vehicles.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-L01",
+   "ch": 17,
+   "sec": "17.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the construction and working of a cathode ray oscilloscope (CRO) and give its uses.",
+   "ans": "Construction: an evacuated glass tube with (1) electron gun — heated filament/cathode emitting electrons by thermionic emission, a grid controlling brightness and anodes accelerating and focusing the beam; (2) deflecting system — Y-plates (vertical deflection by the input signal) and X-plates (horizontal deflection by the time-base sweep); (3) fluorescent screen coated with zinc sulphide that glows where electrons strike. Working: the time base moves the spot across the screen at steady speed and flies back; the signal on the Y-plates moves it up and down, so the screen traces the waveform of the signal against time. Uses: displaying waveforms, measuring voltage and frequency, in ECG machines, radar and TV.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C17-L02",
+   "ch": 17,
+   "sec": "17.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are logic gates? Describe AND, OR and NOT gates with symbols, Boolean expressions and truth tables.",
+   "ans": "Logic gates are digital circuits that perform logical operations on one or more binary inputs to give one binary output. AND gate: X = A·B; output 1 only if both inputs are 1 (00→0, 01→0, 10→0, 11→1); like two switches in series. OR gate: X = A + B; output 1 if any input is 1 (00→0, 01→1, 10→1, 11→1); like switches in parallel. NOT gate: X = Ā; one input, output is the inverse (0→1, 1→0). Combinations give NAND and NOR, the universal gates. Uses: computers, calculators, burglar alarms, automatic control systems.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-L01",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the transmission of information by radio waves, optical fibres and satellites.",
+   "ans": "Radio waves: sound or data is converted into electrical signals which modulate a high-frequency carrier wave; transmitted from antennas through the air and received by radios, TVs and mobile phones; long waves follow the earth's curve, short waves reflect from the ionosphere. Optical fibres: electrical signals are converted into light pulses by a laser or LED; light travels along the glass fibre by repeated total internal reflection and is converted back by a photodiode at the other end; used for telephone and internet backbone. Satellites: geostationary satellites about 36 000 km above the equator move with the earth's rotation; ground stations send microwave signals up (uplink), the satellite amplifies and returns them (downlink) to distant places; used for TV broadcasting, telephone, GPS and weather.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C18-L02",
+   "ch": 18,
+   "sec": "18.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is meant by flow, storage and handling of information? Describe the role of computers in ICT.",
+   "ans": "Flow of information: transfer of data from one place to another through electrical signals, radio waves, light or satellites, e.g. telephone, fax, internet. Storage: keeping information for later use on paper, audio/video tapes, hard disks, CDs/DVDs, flash memory and cloud servers. Handling: processing, retrieving, editing and transmitting information with computers. Role of computers: they input, process, store and output huge amounts of information quickly and accurately; connect through networks and the internet; used in banking, e-commerce, education, medical diagnosis, weather forecasting, offices and communication (e-mail, video conferencing). Concerns: privacy, cybercrime and misuse.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C19-L01",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the structure of the atom with reference to Rutherford's model. Explain atomic number, mass number and isotopes with examples.",
+   "ans": "Rutherford bombarded thin gold foil with alpha particles: most passed straight, a few deflected, very few bounced back. Conclusion: an atom has a tiny, dense, positively charged nucleus containing almost all its mass; electrons revolve around it; most of the atom is empty space. The nucleus contains protons (positive) and neutrons (neutral), called nucleons. Atomic number Z = number of protons (also electrons in a neutral atom); it identifies the element. Mass number A = protons + neutrons; neutrons N = A − Z. Representation ᴬ_Z X, e.g. ¹²₆C has 6 p, 6 n. Isotopes: same Z, different A, e.g. ¹²C, ¹³C, ¹⁴C; ²³⁵U and ²³⁸U; they have the same chemical properties but different physical properties, and some are radioactive.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-L01",
+   "ch": 20,
+   "sec": "20.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain nuclear fission and nuclear fusion with equations. Describe how energy is obtained from a nuclear reactor.",
+   "ans": "Fission: a heavy nucleus such as U-235 absorbs a slow neutron and splits into two lighter nuclei with 2-3 neutrons and a large amount of energy: ²³⁵U + ¹n → ¹⁴¹Ba + ⁹²Kr + 3¹n + energy (about 200 MeV). The released neutrons cause further fissions: a chain reaction. Fusion: light nuclei join to form a heavier nucleus at very high temperature and pressure, releasing energy: ²H + ³H → ⁴He + ¹n + energy; it powers the sun and stars. In both, mass is lost and converted to energy (E = mc²). Reactor: fuel rods of uranium; a moderator (graphite or heavy water) slows neutrons; control rods (boron/cadmium) absorb extra neutrons to keep the chain reaction steady; a coolant carries heat to a heat exchanger to make steam which turns turbines and generators; thick concrete shielding protects workers. Pakistan has reactors at Karachi (KANUPP) and Chashma.",
+   "status": "draft"
+  },
+  {
+   "id": "SP10-C20-L02",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is natural radioactivity? Describe the properties of alpha, beta and gamma radiations and the changes in a nucleus when they are emitted.",
+   "ans": "Natural radioactivity: spontaneous emission of radiation by unstable nuclei of heavy elements (Z > 82), unaffected by temperature, pressure or chemical state; discovered by Becquerel (1896). Alpha (α): helium nuclei ⁴₂He, +2 charge, slow, strongly ionising, stopped by paper or skin, deflected by fields. Emission: A decreases by 4, Z by 2, e.g. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Beta (β): fast electrons, −1 charge, less ionising, stopped by aluminium; a neutron changes into a proton, so Z increases by 1 and A stays the same, e.g. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e. Gamma (γ): high-energy electromagnetic waves, no charge or mass, most penetrating, not deflected; emitted when the nucleus loses extra energy, A and Z unchanged. Change of one element into another is called transmutation.",
+   "status": "draft"
+  }
+ ]
+}
