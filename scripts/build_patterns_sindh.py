@@ -85,7 +85,44 @@ def cs9():
                          "Board of Secondary Education Karachi, SSC-I annual examination 2026, Computer Studies Theory-I; Sindh uniform scheme (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6)")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9()]}
+EN9_UNITS = [(1, "The Last Sermon of the Holy Prophet (PBUH)"), (2, "Shah Abdul Latif Bhittai"), (3, "Education and Careers"), (4, "The Great Visionaries"),
+             (5, "Health Problems"), (6, "The Role of Women in Pakistan's Creation and Development"), (7, "Life Skills"), (8, "People and Places"),
+             (9, "Poetry: Daffodils")]
+
+
+def task(id_, label, part, base, style, title, marks, given, attempt, pick, head=None):
+    s = {"id": id_, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title, "marks_each": marks,
+         "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in pick]}
+    if head: s["head"] = head
+    return s
+
+
+def en9():
+    # Sindh uniform scheme 2026, English (Compulsory) IX: 100 marks. A: 20 MCQs (textbook and language). B (40): short questions on the
+    # units (any 5 of 7), 'do as directed' (20 points), a stanza, words in sentences. C (40): comprehension passage, letter/application,
+    # essay, translation. (ZUEB model paper 2026, ilmkidunya summary of the Sindh model paper; Dawn, 14 Mar 2026.)
+    T = list(range(1, 9))
+    secs = [
+        task("Q1a", "1. (a)", "objective", "mcq", "mcq", "Choose the correct answer (textbook).", 1, 10, 10, [("cmcq", T + [9], 10)], "SECTION “A” (MCQs)"),
+        task("Q1b", "(b)", "objective", "mcq", "mcq", "Choose the correct answer (language).", 1, 10, 10, [("grammar", [0], 10)]),
+        task("Q2", "2.", "subjective", "short", "list", "Answer any FIVE of the following questions in two to three sentences each.", 2, 7, 5, [("qa", T, 7)], "SECTION “B” (SHORT ANSWER QUESTIONS)"),
+        task("Q3", "3.", "subjective", "short", "list", "Do as directed (any TWENTY).", 1, 24, 20, [("fsent", [0], 24)]),
+        task("Q4", "4.", "subjective", "short", "or", "Paraphrase any ONE of the following stanzas with reference to the context.", 5, 2, 1, [("stanza", [9], 2)]),
+        task("Q5", "5.", "subjective", "short", "grid", "Use any FIVE of the following words / phrases in sentences of your own.", 1, 8, 5, [("word", T, 8)]),
+        task("Q6", "6.", "subjective", "short", "passage", "Read the following passage carefully and answer the questions given at the end.", 10, 1, 1, [("passage", [0], 1)], "SECTION “C” (DESCRIPTIVE ANSWER QUESTIONS)"),
+        task("Q7", "7.", "subjective", "short", "or", "Write a letter OR an application on ONE of the following:", 10, 2, 1, [("letter", [0], 1), ("application", [0], 1)]),
+        task("Q8", "8.", "subjective", "short", "or", "Write an essay of about 200-250 words on any ONE of the following:", 15, 3, 1, [("essay", [0], 3)]),
+        task("Q9", "9.", "subjective", "short", "rtl", "Translate any FIVE of the following sentences into English.", 1, 8, 5, [("urdu", [0], 8)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 9, "total": 100, "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "Sindh uniform examination scheme 2026, English (Compulsory) SSC-I: ZUEB model paper 2026 (20 MCQs; Section B any five of seven short questions), "
+                      "Sindh model paper summary (essay, letter/application, comprehension in Section C)",
+            "notes": "Unit 0 = grammar and composition. Poetry: 'Daffodils' (in the 2026 model paper).",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs}
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
