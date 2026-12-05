@@ -22,6 +22,8 @@ interface Props {
   onMake: () => void;
   /** Task subjects (English, Urdu, Islamiat, Tarjuma): which paper question a kind of question belongs to. */
   kindLabel?: (kind?: string) => string | undefined;
+  /** Task subjects whose long questions are short-base kinds (Tarjuma): these kinds get the Long tab. */
+  longKinds?: Set<string>;
 }
 
 const TABS: { type: QuestionType; label: string; unit: string }[] = [
@@ -45,7 +47,13 @@ function autoOrder(pool: QItem[], seed: number): QItem[] {
 
 const short = (t: string, n = 90) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
 
-export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel }: Props) {
+export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel, longKinds }: Props) {
+  // virtual Long tab: long kinds of a task subject are stored with the short picks
+  const virt = !!longKinds && longKinds.size > 0;
+  const isVLong = (i?: QItem) => virt && !!i && i.type === "short" && longKinds!.has(i.kind ?? "");
+  // where a tab's picks are kept (never called for the real Long tab)
+  const store = (t: QuestionType): "mcq" | "short" => (t === "mcq" ? "mcq" : "short");
+  const inTab = (t: QuestionType) => (id: string) => !virt || t === "mcq" || (t === "long") === isVLong(catalog.byId.get(id));
   const [tab, setTab] = useState<QuestionType>("mcq");
   const [part, setPart] = useState<Part>("a");
   const [target, setTarget] = useState<number | null>(null); // long question waiting for a part
@@ -64,8 +72,13 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   }, [toast]);
 
   const allPools = useMemo(
-    () => ({ mcq: poolFor(catalog, topicKeys, "mcq"), short: poolFor(catalog, topicKeys, "short"), long: poolFor(catalog, topicKeys, "long") }),
-    [catalog, topicKeys],
+    () => {
+      const sh = poolFor(catalog, topicKeys, "short");
+      if (!virt) return { mcq: poolFor(catalog, topicKeys, "mcq"), short: sh, long: poolFor(catalog, topicKeys, "long") };
+      return { mcq: poolFor(catalog, topicKeys, "mcq"), short: sh.filter((i) => !isVLong(i)), long: sh.filter((i) => isVLong(i)) };
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [catalog, topicKeys, longKinds],
   );
   const chaptersOf = (t: QuestionType) => [...new Set(allPools[t].map((i) => i.ch ?? 0))].sort((a, b) => a - b);
   const inCh = (t: QuestionType) => (i: QItem) => !chF[t].length || chF[t].includes(i.ch ?? 0);
@@ -73,10 +86,10 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   // whole long questions only (no part (b) anywhere in this subject)
   const single = useMemo(() => !catalog.items.some((i) => i.type === "long" && i.part === "b"), [catalog]);
   const PARTS: Part[] = single ? ["a"] : ["a", "b"];
-  const pool = tab === "long" ? pools.long.filter((i) => i.part === part) : pools[tab];
-  const chosenIds = tab === "long" ? longIds(picks.long) : picks[tab];
+  const pool = tab === "long" && !virt ? pools.long.filter((i) => i.part === part) : pools[tab];
+  const chosenIds = tab === "long" && !virt ? longIds(picks.long) : picks[store(tab)].filter(inTab(tab));
   const chosen = new Set(chosenIds);
-  const count = (t: QuestionType) => (t === "long" ? picks.long.length : picks[t].length);
+  const count = (t: QuestionType) => (t === "long" && !virt ? picks.long.length : picks[store(t)].filter(inTab(t)).length);
 
   const shown = pool
     .filter((i) => {
@@ -91,8 +104,9 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   const setLong = (long: LongPick[]) => onPicks({ ...picks, long });
 
   const toggle = (i: QItem) => {
-    if (tab !== "long") {
-      onPicks({ ...picks, [tab]: chosen.has(i.id) ? picks[tab].filter((x) => x !== i.id) : [...picks[tab], i.id] });
+    if (tab !== "long" || virt) {
+      const k = store(tab);
+      onPicks({ ...picks, [k]: chosen.has(i.id) ? picks[k].filter((x) => x !== i.id) : [...picks[k], i.id] });
       return;
     }
     if (chosen.has(i.id)) {
@@ -109,12 +123,13 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   const addForMe = () => {
     setSeed((s) => s + 1);
     const n = add[tab];
-    if (tab !== "long") {
+    if (tab !== "long" || virt) {
+      const k = store(tab);
       const extra = autoOrder(pools[tab].filter((i) => !chosen.has(i.id)), seed).slice(0, n).map((i) => i.id);
       if (!extra.length) return setToast(`All ${TABS.find((t) => t.type === tab)!.unit} from these topics are already in your paper.`);
-      onPicks({ ...picks, [tab]: [...picks[tab], ...extra] });
+      onPicks({ ...picks, [k]: [...picks[k], ...extra] });
       setFilter("selected");
-      const what = extra.length === 1 ? (tab === "mcq" ? "MCQ" : "short question") : TABS.find((t) => t.type === tab)!.unit;
+      const what = extra.length === 1 ? (tab === "mcq" ? "MCQ" : tab === "long" ? "long question" : "short question") : TABS.find((t) => t.type === tab)!.unit;
       return setToast(`Added ${extra.length} ${what}${extra.length < n ? " (that is all that was left)" : ""}.`);
     }
     // long: complete questions missing a part first, then make new ones; (b) from a different chapter than (a) when possible
@@ -145,6 +160,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
 
   const repeatedCount = pool.filter((i) => (i.asked ?? 0) >= 2).length;
   const total = picks.mcq.length + picks.short.length + picks.long.length;
+  const realLong = tab === "long" && !virt;
   const unit = TABS.find((t) => t.type === tab)!;
   const chooseFor = (k: number, p: Part) => {
     setTarget(k);
@@ -170,18 +186,18 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       <div className="stephead">
         <button type="button" className="link" onClick={onBack}>← Change topics</button>
         <h2>Choose questions</h2>
-        <p>{topicKeys.size} topics · {pools.mcq.length} MCQs, {pools.short.length} short and {pools.long.length} long {single ? "questions" : "parts"} available</p>
+        <p>{topicKeys.size} topics · {pools.mcq.length} MCQs, {pools.short.length} short and {pools.long.length} long {single || virt ? "questions" : "parts"} available</p>
       </div>
 
       <div className="tabs" role="tablist">
-        {TABS.filter((t) => t.type !== "long" || catalog.items.some((i) => i.type === "long")).map((t) => (
+        {TABS.filter((t) => t.type !== "long" || (virt ? catalog.items.some((i) => isVLong(i)) : catalog.items.some((i) => i.type === "long"))).map((t) => (
           <button key={t.type} type="button" role="tab" aria-selected={tab === t.type} onClick={() => { setTab(t.type); setTarget(null); if (filter === "selected") setFilter("all"); }}>
             {t.label} <span className="pill">{count(t.type)}</span>
           </button>
         ))}
       </div>
 
-      {tab === "long" && (
+      {realLong && (
         <section className="longbuild" aria-label="Your long questions">
           <h3>Your long questions <span>({picks.long.length})</span></h3>
           {picks.long.length === 0 ? (
@@ -217,7 +233,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       )}
 
       <div className="toolbar">
-        {tab === "long" && !single && (
+        {realLong && !single && (
           <div className="seg" role="group" aria-label="Which part">
             {(["a", "b"] as const).map((p) => (
               <button key={p} type="button" aria-pressed={part === p} onClick={() => setPart(p)}>
@@ -252,10 +268,10 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       <div className="addrow">
         <span>Add</span>
         <NumberBox value={add[tab]} min={1} max={40} label={`How many ${unit.unit} to add`} onChange={(n) => setAdd({ ...add, [tab]: n })} />
-        <span>{tab === "long" ? (single ? "long questions" : "long questions (a + b)") : unit.unit} for me</span>
+        <span>{realLong ? (single ? "long questions" : "long questions (a + b)") : unit.unit} for me</span>
         <button type="button" className="btn" onClick={addForMe}>Add</button>
         {catalog.oldPapers.length > 0 && <span className="hint">Most repeated board questions come first.</span>}
-        {count(tab) > 0 && <button type="button" className="link" onClick={() => { onPicks({ ...picks, [tab]: [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
+        {count(tab) > 0 && <button type="button" className="link" onClick={() => { onPicks({ ...picks, [store(tab)]: virt && tab !== "mcq" ? picks.short.filter((id) => !inTab(tab)(id)) : [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
       </div>
 
       {shown.length === 0 ? (
@@ -278,7 +294,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       )}
 
       <div className="stickybar">
-        <span>{picks.mcq.length} MCQs · {picks.short.length} short · {picks.long.length} long</span>
+        <span>{picks.mcq.length} MCQs · {count("short")} short · {count("long")} long</span>
         <button type="button" className="btn main" disabled={!total} onClick={onMake}>Make paper →</button>
       </div>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>

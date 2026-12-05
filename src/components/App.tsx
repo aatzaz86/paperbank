@@ -7,7 +7,7 @@ import { buildCustomPaper, DEFAULT_CUSTOM, longSameChapter, oldPaperToPaper, opt
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, Paper, QItem } from "@/lib/types";
-import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, langRemix, swapLang } from "@/lib/lang";
+import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, longKinds, langRemix, swapLang } from "@/lib/lang";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
@@ -266,7 +266,7 @@ export function App() {
     return (
       <>
         {header}
-        <QuestionPicker catalog={catalog} topicKeys={topics} kindLabel={isTaskPattern(pattern) ? (k) => kindLabel(pattern, k) : undefined} picks={picks} onPicks={setPicks} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
+        <QuestionPicker catalog={catalog} topicKeys={topics} kindLabel={isTaskPattern(pattern) ? (k) => kindLabel(pattern, k) : undefined} longKinds={isTaskPattern(pattern) ? longKinds(pattern) : undefined} picks={picks} onPicks={setPicks} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
       </>
     );
 
@@ -306,7 +306,7 @@ export function App() {
         {header}
         <PaperScreen
           title="Your paper"
-          subtitle={`${picks.mcq.length} MCQs · ${picks.short.length} short · ${picks.long.length} long questions from ${topics.size} topics`}
+          subtitle={(() => { const lk = isTaskPattern(pattern) ? longKinds(pattern) : new Set<string>(); const nl = picks.short.filter((id) => lk.has(catalog.byId.get(id)?.kind ?? "")).length; return `${picks.mcq.length} MCQs · ${picks.short.length - nl} short · ${picks.long.length + nl} long questions from ${topics.size} topics`; })()}
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("questions")} backLabel="Edit questions"
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topics, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}

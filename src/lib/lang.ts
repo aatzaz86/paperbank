@@ -237,6 +237,14 @@ const UR_DIGITS = "۰۱۲۳۴۵۶۷۸۹";
 const urNum = (n: number) => String(n).replace(/\d/g, (d) => UR_DIGITS[Number(d)]);
 
 /** A paper of the teacher's picks: one task per kind of question, in the order the board pattern uses them. */
+/** Tarjuma-tul-Quran: kinds the board asks as long questions (5 marks or more: ayat and notes in Punjab, ERQs in Federal).
+ * The picker shows them under their own Long tab; they stay short-base items in the bank and the paper. */
+export function longKinds(pattern: BoardPattern): Set<string> {
+  if (pattern.subject !== "tarjuma") return new Set();
+  const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
+  return new Set(tasks.filter((t) => t.base === "short" && t.marks_each >= 5).flatMap((t) => t.pick.map((g) => g.kind)));
+}
+
 export function buildLangCustom(pattern: BoardPattern, cat: Catalog, picks: { mcq: string[]; short: string[] }, seed: number): Paper {
   const ur = pattern.print_lang === "ur";
   const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
