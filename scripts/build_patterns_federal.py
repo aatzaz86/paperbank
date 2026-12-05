@@ -496,6 +496,24 @@ def ch11():
                    ", 6 marks each", mcq_mark=0.5, n_mcq=80, n_straight=56, total=80, erq_mark=6, time=(100, 80), srq_mark=4)
 
 
+BIO11_UNITS = [(1, "Cell Biology"), (2, "Biomolecules"), (3, "Enzymes"), (4, "Bioenergetics"), (5, "Viruses"), (6, "Bacteria"),
+               (7, "Fungi and Protists"), (8, "Plant Diversity"), (9, "Plant Structure and Physiology"), (10, "Animal Diversity"),
+               (11, "Ecology and Environment"), (12, "Evolution"), (13, "Molecular Biology"), (14, "Genetics and Inheritance"), (15, "Human Reproduction")]
+# Biology HSSC-I, 50% MCQ pattern (FBISE 2026): 80 MCQs x 0.5 (56 straight by the model paper's topic counts; 24 in six situation sets:
+# cell signalling, Griffith, DNA structure, greenhouse gases, sex determination, Calvin cycle), 7 SRQs x 4 and 2 ERQs x 6 with OR.
+BIO11_MCQ = {1: (5, 4), 2: (4, 0), 3: (2, 0), 4: (5, 4), 5: (5, 0), 6: (2, 0), 7: (4, 0), 8: (3, 0), 9: (7, 0), 10: (3, 0),
+             11: (1, 4), 12: (4, 0), 13: (3, 8), 14: (3, 4), 15: (5, 0)}
+BIO11_SRQ = [(7, 9), (1, 6), (3, 10), (8, 11), (5, 9), (15, 12), (13, 4)]
+BIO11_ERQ = [(4, 2), (13, 14)]
+
+
+def bio11():
+    return federal("biology", "Biology", 11, BIO11_UNITS, BIO11_MCQ, BIO11_SRQ, BIO11_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Biology HSSC-I, 50% MCQs & 50% Descriptive (2026)",
+                   "Total 80 marks. Section A: 80 MCQs of 0.5 mark (56 straight, 24 situation-based), 1 hour 40 minutes. Section B: 7 short response questions of 4 marks, Section C: 2 extended response questions of 6 marks, each with an internal choice (OR), 1 hour 20 minutes. Units are the topics of the model paper.",
+                   ", 6 marks each", mcq_mark=0.5, n_mcq=80, n_straight=56, total=80, erq_mark=6, time=(100, 80), srq_mark=4)
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -503,7 +521,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
