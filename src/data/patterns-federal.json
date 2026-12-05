@@ -10089,6 +10089,256 @@
     }
    ],
    "notes": "Total 80 marks. Section A: 80 MCQs of 0.5 mark (56 straight, 24 situation-based), 1 hour 40 minutes. Section B: 7 short response questions of 4 marks, Section C: 2 extended response questions of 6 marks, each with an internal choice (OR), 1 hour 20 minutes. Units are the topics of the model paper."
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 11,
+   "total": 100,
+   "strict_units": true,
+   "time": {
+    "objective_min": 25,
+    "subjective_min": 155
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) HSSC-I, NCP 2022-23",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Reading and Critical Thinking",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Poetry and Drama",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Vocabulary and Grammar",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Writing",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "pick": [
+      {
+       "kind": "fmcq",
+       "units": [
+        3
+       ],
+       "n": 20
+      }
+     ],
+     "head": "SECTION – A"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer the questions. Question (i) carries 8 marks (summary 7 + title 1); the rest carry 4 marks each. Attempt one option where a choice is given.",
+     "marks_each": 28,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpassage",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION – B"
+    },
+    {
+     "id": "Q3a",
+     "label": "3. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Read the following extracts and answer the questions given at the end of any ONE (2 marks each):",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpoemq",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q3b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Answer ANY ONE of the following questions:",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "drama",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a job application or formal letter on ONE of the following:",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "letter",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ],
+     "head": "SECTION – C"
+    },
+    {
+     "id": "Q5a",
+     "label": "5. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Choose the correct meaning of any SIX of the following idioms.",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "fidiom",
+       "units": [
+        3
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q5b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Change the narration of the following paragraph (six changes).",
+     "marks_each": 6,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fnarr",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5c",
+     "label": "(c)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Punctuate the following passage and use capital letters where needed (eight errors, ½ mark each).",
+     "marks_each": 4,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "punct",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a report on ONE of the following:",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "report",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a paragraph of about 100-120 words on ONE of the following topics:",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "paragraph",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ]
+    }
+   ],
+   "notes": "Total 100 marks. Section A: 20 MCQs (grammar, literary terms, vocabulary), 25 minutes. Section B (40): unseen passage (28) and poetic extract (6) or drama/story question (6). Section C (40): job application or formal letter (8), idioms (6), narration (6), punctuation (4), report (8), paragraph (8). 2 hours 35 minutes. Passages and extracts are unseen; poems are public domain."
   }
  ]
 }

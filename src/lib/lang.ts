@@ -155,6 +155,10 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   fprep: { t: "Fill in the blanks using the prepositions / prepositional phrases given in the bar." },
   fverb: { t: "Choose the correct form of the verb given in brackets." },
   wordform: { t: "Complete the paragraph by changing the words in brackets into the correct form." },
+  drama: { t: "Answer the following question on drama / short story.", choice: true },
+  fidiom: { t: "Choose the correct meaning of the following idioms." },
+  fnarr: { t: "Change the narration of the following paragraph." },
+  report: { t: "Write a report.", choice: true },
   // Federal Board Tarjuma-tul-Quran
   tmcq: { t: "درست جواب کا انتخاب کیجیے۔" }, tsq: { t: "مختصر جوابات لکھیں۔" }, tlafz: { t: "قرآنی الفاظ کے معانی لکھیں۔" },
   tayat: { t: "آیات کا ترجمہ اور مختصر وضاحت لکھیں۔" }, terq: { t: "تفصیلی جواب لکھیں۔", choice: true },
