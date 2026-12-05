@@ -258,6 +258,36 @@ def tq9():
             "notes": "Total 50 marks, 2 hours 30 minutes (Section A 15 minutes). Section A: 10 MCQs. Section B (24): 5 short questions of 2 marks (each with a choice in the model paper; here any 5 of 10), 5 Quranic word meanings (5), translation and explanation of 3 ayaat (9). Section C (16): two extended questions of 8 marks, each with an internal choice. 17 prescribed surahs: Maryam to Al-Ahqaf. Paper prints in Urdu."}
 
 
+TQ12_UNITS = [(1, "سورۃ النساء"), (2, "سورۃ المائدہ"), (3, "سورۃ النور"), (4, "سورۃ الاحزاب"), (5, "سورۃ محمد"), (6, "سورۃ الفتح"),
+              (7, "سورۃ الحجرات"), (8, "سورۃ الحدید"), (9, "سورۃ المجادلہ"), (10, "سورۃ الحشر"), (11, "سورۃ الممتحنہ"), (12, "سورۃ الصف"),
+              (13, "سورۃ الجمعہ"), (14, "سورۃ المنافقون"), (15, "سورۃ التغابن"), (16, "سورۃ الطلاق"), (17, "سورۃ التحریم")]
+
+
+def tq12():
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: d["head"] = head
+        return d
+    all_ = list(range(1, 18))
+    first = list(range(1, 9))     # An-Nisa to Al-Hadid
+    second = list(range(9, 18))   # Al-Mujadilah to At-Tahrim
+    secs = [
+        sec("A", "سوال نمبر ۱:", [("tmcq", all_, 10)], 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "سوال نمبر ۲: (الف)", [("tsq", all_, 10)], 2, 10, 5, "list", "درج ذیل میں سے کوئی سے پانچ سوالات کے مختصر جوابات لکھیں۔", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("tlafz", all_, 5)], 1, 5, 5, "list", "درج ذیل قرآنی الفاظ کے معانی لکھیں۔"),
+        sec("Q2c", "(ج)", [("tayat", all_, 3)], 3, 3, 3, "list", "درج ذیل آیات کا ترجمہ کریں اور مختصر وضاحت لکھیں۔"),
+        sec("Q3", "سوال نمبر ۳:", [("terq", first, 1), ("terq", first, 1)], 8, 2, 1, "or", "", "حصہ سوم (تفصیلی سوالات: ہر سوال میں ایک کا جواب دیں)"),
+        sec("Q4", "سوال نمبر ۴:", [("terq", second, 1), ("terq", second, 1)], 8, 2, 1, "or", ""),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    return {"subject": "tarjuma", "label": "Tarjuma-tul-Quran", "class": 12, "total": 50, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 135},
+            "source": "FBISE Assessment Framework and Model Question Paper, Translation of the Holy Quran HSSC-II, Inclusive Scheme of Studies 2024",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in TQ12_UNITS], "sections": secs,
+            "notes": "Total 50 marks, 2 hours 30 minutes (Section A 15 minutes). Section A: 10 MCQs. Section B (24): 5 short questions of 2 marks (each with a choice in the model paper; here any 5 of 10), 5 Quranic word meanings (5), translation and explanation of 3 ayaat (9). Section C (16): two extended questions of 8 marks, each with an internal choice. 17 prescribed surahs: An-Nisa to At-Tahrim. Q3 draws from An-Nisa to Al-Hadid, Q4 from Al-Mujadilah to At-Tahrim. Paper prints in Urdu."}
+
+
 CS12_UNITS = [(1, "Computer Systems"), (2, "Computational Thinking and Algorithms"), (3, "Programming Fundamentals"), (4, "Data and Analysis"),
               (5, "Applications of Computer Science"), (6, "Impacts of Computing"), (7, "Digital Literacy"), (8, "Entrepreneurship in the Digital Age")]
 # HSSC-II model paper (FBISE AF 2025): 13 MCQs x 1, 14 SRQs x 3 (each with an OR), 4 ERQs x 5 (each with an OR); units = AF domains A-H.
@@ -375,7 +405,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
