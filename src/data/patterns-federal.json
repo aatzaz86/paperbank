@@ -6673,6 +6673,420 @@
     }
    ],
    "notes": "Total 100 marks. Section A: 20 MCQs of 1 mark, 25 minutes. Section B: 12 short response questions of 4 marks, each with an internal choice (OR). Section C: 4 extended response questions of 8 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the content areas of the Assessment Framework: Numbers and Algebra (functions, calculus, kinematics, differential equations, numerical methods) and Geometry (lines, vector functions, inverse trigonometric functions, conics)."
+  },
+  {
+   "subject": "pakstudies",
+   "label": "Pakistan Studies",
+   "class": 12,
+   "total": 50,
+   "strict_units": true,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 135
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, Pakistan Studies HSSC-II, NCP 2022-23",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Ideology and Establishment of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Governments, Wars and Regional Conflicts",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Location and Forests",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Climate Change and Natural Hazards",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Minerals and Energy",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Industry and Employment",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Livestock, Fisheries and CPEC",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Communication and Telecommunication",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "National Cohesion and Minorities",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Welfare State and Tourism",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Constitution and Citizens' Rights",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Foreign Policy",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "International Organisations",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "head": "SECTION – A",
+     "pick": [
+      {
+       "kind": "obj",
+       "units": [
+        1
+       ],
+       "n": 5
+      },
+      {
+       "kind": "obj",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "obj",
+       "units": [
+        12
+       ],
+       "n": 2
+      },
+      {
+       "kind": "obj",
+       "units": [
+        13
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "label": "1.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – B (Short response questions: attempt all, each has a choice)",
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        10
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        11
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        11
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        7
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 3,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "srq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "srq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "head": "SECTION – C (Extended response questions: attempt all, each has a choice, 8 marks each)",
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        8
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "C10",
+     "label": "10.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "erq",
+       "units": [
+        13
+       ],
+       "n": 1
+      },
+      {
+       "kind": "erq",
+       "units": [
+        2
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Total 50 marks. Section A: 10 MCQs of 1 mark, 15 minutes. Section B: 8 short response questions of 3 marks, each with an internal choice (OR). Section C: 2 extended response questions of 8 marks, each with an internal choice. 2 hours 15 minutes for B and C. Units are the content areas of the Assessment Framework: history, geography, resources and economy, cultural diversity, constitution, and international affairs."
   }
  ]
 }

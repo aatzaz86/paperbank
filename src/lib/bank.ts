@@ -17,6 +17,7 @@ import fedPh12 from "@/data/banks/federal-12-physics.json";
 import fedCh12 from "@/data/banks/federal-12-chemistry.json";
 import fedBio12 from "@/data/banks/federal-12-biology.json";
 import fedM12 from "@/data/banks/federal-12-mathematics.json";
+import fedPs12 from "@/data/banks/federal-12-pakstudies.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -106,6 +107,7 @@ const BANKS: Record<string, QuestionBank> = {
   "federal-12-chemistry": fedCh12 as unknown as QuestionBank,
   "federal-12-biology": fedBio12 as unknown as QuestionBank,
   "federal-12-mathematics": fedM12 as unknown as QuestionBank,
+  "federal-12-pakstudies": fedPs12 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

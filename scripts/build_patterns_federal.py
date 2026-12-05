@@ -351,6 +351,23 @@ def m12():
                    ", 8 marks each", mcq_mark=1, n_mcq=20, n_straight=20, total=100, erq_mark=8, time=(25, 155), srq_mark=4)
 
 
+PS12_UNITS = [(1, "Ideology and Establishment of Pakistan"), (2, "Governments, Wars and Regional Conflicts"), (3, "Location and Forests"),
+              (4, "Climate Change and Natural Hazards"), (5, "Minerals and Energy"), (6, "Industry and Employment"),
+              (7, "Livestock, Fisheries and CPEC"), (8, "Communication and Telecommunication"), (9, "National Cohesion and Minorities"),
+              (10, "Welfare State and Tourism"), (11, "Constitution and Citizens' Rights"), (12, "Foreign Policy"), (13, "International Organisations")]
+# Pakistan Studies HSSC-II model paper alignment: MCQs A5 B1 C1 F3; SRQ and ERQ OR-pairs follow the model paper.
+PS12_MCQ = {1: (5, 0), 3: (1, 0), 5: (1, 0), 12: (2, 0), 13: (1, 0)}
+PS12_SRQ = [(2, 10), (9, 11), (11, 5), (3, 4), (4, 6), (9, 7), (3, 7), (4, 8)]
+PS12_ERQ = [(9, 8), (13, 2)]
+
+
+def ps12():
+    return federal("pakstudies", "Pakistan Studies", 12, PS12_UNITS, PS12_MCQ, PS12_SRQ, PS12_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Pakistan Studies HSSC-II, NCP 2022-23",
+                   "Total 50 marks. Section A: 10 MCQs of 1 mark, 15 minutes. Section B: 8 short response questions of 3 marks, each with an internal choice (OR). Section C: 2 extended response questions of 8 marks, each with an internal choice. 2 hours 15 minutes for B and C. Units are the content areas of the Assessment Framework: history, geography, resources and economy, cultural diversity, constitution, and international affairs.",
+                   ", 8 marks each", mcq_mark=1, n_mcq=10, n_straight=10, total=50, erq_mark=8, time=(15, 135))
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -358,7 +375,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
