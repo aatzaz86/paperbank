@@ -74,7 +74,7 @@ PH9_ERQ = [(8, 4), (2, 6)]
 
 
 def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="", mcq_mark=0.5, n_mcq=60, n_straight=40, total=60,
-            erq_mark=6, time=(80, 100)):
+            erq_mark=6, time=(80, 100), srq_mark=3):
     secs = [{
         "id": "A", "label": "", "part": "objective", "type": "task", "base": "mcq", "style": "mcq",
         "title": f"Choose the correct option. Each question carries {mcq_mark:g} mark.", "marks_each": mcq_mark,
@@ -85,7 +85,7 @@ def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="
     for i, (x, y) in enumerate(srq, 1):
         secs.append({
             "id": f"B{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
-            "title": "", "marks_each": 3, "given": 2, "attempt": 1,
+            "title": "", "marks_each": srq_mark, "given": 2, "attempt": 1,
             **({"head": "SECTION – B (Short response questions: attempt all, each has a choice)"} if i == 1 else {}),
             "pick": [{"kind": "srq", "units": [x], "n": 1}, {"kind": "srq", "units": [y], "n": 1}],
         })
@@ -334,6 +334,23 @@ def bio12():
                    ", 7 / 6 / 7 / 6 marks", mcq_mark=1, n_mcq=17, n_straight=17, total=85, erq_mark=[7, 6, 7, 6], time=(25, 155))
 
 
+M12_UNITS = [(1, "Functions and Graphs"), (2, "Limits and Continuity"), (3, "Differentiation"), (4, "Applications of Derivatives"),
+             (5, "Integration"), (6, "Kinematics"), (7, "Differential Equations"), (8, "Numerical Methods"), (9, "Analytical Geometry"),
+             (10, "Vector Valued Functions"), (11, "Inverse Trigonometric Functions"), (12, "Conic Sections")]
+# Mathematics HSSC-II model paper alignment: MCQs A11 (i-xi) B9 (xii-xx); SRQ first choices from domain A, OR options mostly B;
+# ERQs Q3 A/A, Q4 B/B, Q5 A/B, Q6 A/A.
+M12_MCQ = {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (1, 0), 5: (3, 0), 6: (1, 0), 7: (1, 0), 8: (1, 0), 9: (2, 0), 10: (2, 0), 11: (2, 0), 12: (3, 0)}
+M12_SRQ = [(1, 7), (2, 8), (2, 9), (3, 9), (4, 10), (3, 10), (4, 12), (5, 11), (5, 11), (6, 12), (5, 12), (5, 11)]
+M12_ERQ = [(3, 5), (9, 11), (7, 12), (6, 1)]
+
+
+def m12():
+    return federal("mathematics", "Mathematics", 12, M12_UNITS, M12_MCQ, M12_SRQ, M12_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Mathematics HSSC-II, NCP 2022-23",
+                   "Total 100 marks. Section A: 20 MCQs of 1 mark, 25 minutes. Section B: 12 short response questions of 4 marks, each with an internal choice (OR). Section C: 4 extended response questions of 8 marks, each with an internal choice. 2 hours 35 minutes for B and C. Units are the content areas of the Assessment Framework: Numbers and Algebra (functions, calculus, kinematics, differential equations, numerical methods) and Geometry (lines, vector functions, inverse trigonometric functions, conics).",
+                   ", 8 marks each", mcq_mark=1, n_mcq=20, n_straight=20, total=100, erq_mark=8, time=(25, 155), srq_mark=4)
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -341,7 +358,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
