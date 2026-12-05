@@ -5,10 +5,10 @@ from collections import Counter
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
 import sd_urdu9 as u
 
-KEY, PRE = "sindh-9-urdu", "SU9"
+KEY, PRE, CLS = "sindh-9-urdu", "SU9", 9
 
 
-def build():
+def build(KEY=KEY, PRE=PRE, CLS=CLS):
     mcq, short = [], []
     def M(kind, ch, q, opts):
         assert len(opts) == 4 and len(set(opts)) == 4, q
@@ -32,7 +32,7 @@ def build():
     for t in u.KAHANI: S("kahani", 0, f"کہانی لکھیے: {t}", note)
     for t in u.MUKALMA: S("mukalma", 0, t, note)
     assert len({x["q"] for x in mcq + short}) == len(mcq + short), "duplicate"
-    json.dump(dict(board="sindh", **{"class": 9}, subject="urdu", textbook="Sindh Textbook Board Urdu, Class IX", mcq=mcq, short=short, long=[]),
+    json.dump(dict(board="sindh", **{"class": CLS}, subject="urdu", textbook="Sindh Textbook Board Urdu IX-X (one book for Classes IX and X)", mcq=mcq, short=short, long=[]),
               open(f"src/data/banks/{KEY}.json", "w"), indent=1, ensure_ascii=False)
     names = {"mcq_n": "نثر: معروضی", "mcq_p": "نظم: معروضی", "synonym": "مترادف", "antonym": "متضاد", "gender": "تذکیر و تانیث", "number": "واحد جمع",
              "idiom": "محاورات", "sher_g": "اشعار کی تشریح", "sq": "مختصر سوالات", "khulasa": "خلاصہ", "markazi": "مرکزی خیال", "durusti": "جملوں کی درستی",
@@ -41,9 +41,10 @@ def build():
     for ch in range(0, 31):
         secs = sorted({x["sec"] for x in mcq + short if x["ch"] == ch}, key=list(names).index)
         chapters[str(ch)] = [dict(sec=s, label=f"{ch}.{i+1}", name=names[s], page=0, removed=False) for i, s in enumerate(secs)]
-    json.dump(dict(book="اردو نہم، سندھ ٹیکسٹ بک بورڈ", chapters=chapters), open(f"src/data/topics-{KEY}.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(book="اردو نہم و دہم، سندھ ٹیکسٹ بک بورڈ", chapters=chapters), open(f"src/data/topics-{KEY}.json", "w"), indent=1, ensure_ascii=False)
     json.dump({}, open(f"src/data/urdu/{KEY}.json", "w"))
     print(len(mcq), "MCQs", Counter(q["kind"] for q in mcq), Counter(q["kind"] for q in short))
 
 if __name__ == "__main__":
     build()
+    build("sindh-10-urdu", "SU10", 10)  # Class X uses the same IX-X book

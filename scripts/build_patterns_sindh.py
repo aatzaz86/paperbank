@@ -261,7 +261,14 @@ def en10():
     return p
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10()]}
+def ur10():
+    # The Sindh Urdu book is one book for Classes IX and X; Class X uses the same layout (75 marks).
+    p = ur9()
+    p.update({"class": 10, "source": "Sindh uniform examination scheme, Urdu SSC-II: 75 marks, Section A 15, B 35, C 25 (Sindh model paper summary); STBB Urdu IX-X book"})
+    return p
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
