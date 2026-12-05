@@ -92,7 +92,7 @@ def federal(subject, label, cls, units, mcq, srq, erq, source, notes, erq_note="
     for i, (x, y) in enumerate(erq, len(srq) + 1):
         secs.append({
             "id": f"C{i}", "label": f"{i}.", "part": "subjective", "type": "task", "base": "short", "style": "or",
-            "title": "", "marks_each": erq_mark, "given": 2, "attempt": 1,
+            "title": "", "marks_each": erq_mark[i - len(srq) - 1] if isinstance(erq_mark, list) else erq_mark, "given": 2, "attempt": 1,
             **({"head": f"SECTION – C (Extended response questions: attempt all, each has a choice{erq_note})"} if i == len(srq) + 1 else {}),
             "pick": [{"kind": "erq", "units": [x], "n": 1}, {"kind": "erq", "units": [y], "n": 1}],
         })
@@ -282,6 +282,22 @@ M9_SRQ = [(1, 8), (5, 9), (8, 6), (4, 5), (11, 2), (9, 6), (3, 6)]
 M9_ERQ = [(3, 9), (4, 6), (10, 11)]
 
 
+PH12_UNITS = [(1, "Gravitational Field and Potential"), (2, "Kinetic Model of Gases"), (3, "Oscillations: SHM, Damping and Resonance"),
+              (4, "Diffraction and Interference"), (5, "Electrostatics and Capacitors"), (6, "Alternating Current, Rectification and Inductance"),
+              (7, "Quantum Physics"), (8, "Nuclear Physics"), (9, "Cosmology and Stars"), (10, "Earth's Climate"), (11, "Medical Imaging")]
+# Physics HSSC-II model paper ToS: MCQs B2 C1 D2 E4 F8; SRQs B2 C2 D3 E1 F6 (each with OR); ERQs Q3 B/D, Q4 D/E, Q5 E/F, Q6 F/F.
+PH12_MCQ = {1: (2, 0), 2: (1, 0), 3: (1, 0), 4: (1, 0), 5: (2, 0), 6: (2, 0), 7: (4, 0), 8: (1, 0), 9: (1, 0), 10: (1, 0), 11: (1, 0)}
+PH12_SRQ = [(1, 2), (1, 2), (2, 3), (3, 4), (4, 3), (5, 6), (7, 8), (7, 8), (7, 9), (9, 10), (10, 11), (11, 7), (6, 5), (8, 11)]
+PH12_ERQ = [(1, 3), (4, 5), (6, 7), (9, 8)]
+
+
+def ph12():
+    return federal("physics", "Physics", 12, PH12_UNITS, PH12_MCQ, PH12_SRQ, PH12_ERQ,
+                   "FBISE Assessment Framework and Model Question Paper, Physics HSSC-II, NCP 2022-23",
+                   "Theory 85 marks. Section A: 17 MCQs of 1 mark, 25 minutes. Section B: 14 short response questions of 3 marks, each with an internal choice (OR). Section C: 4 extended response questions of 7, 6, 7 and 6 marks, each with an internal choice. 2 hours 45 minutes for B and C. Units are the content areas of the Assessment Framework (gravitation, kinetic theory, waves, electricity, modern physics); domains G and H and lab SLOs are formative or in the Practical Based Assessment.",
+                   ", 7 / 6 / 7 / 6 marks", mcq_mark=1, n_mcq=17, n_straight=17, total=85, erq_mark=[7, 6, 7, 6], time=(25, 165))
+
+
 def m9():
     return federal("mathematics", "Mathematics", 9, M9_UNITS, M9_MCQ, M9_SRQ, M9_ERQ,
                    "FBISE Assessment Framework and Model Question Paper, Mathematics Grade IX, NCP 2022-23, 50% MCQs & 50% Descriptive",
@@ -289,7 +305,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
