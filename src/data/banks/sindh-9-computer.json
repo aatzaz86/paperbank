@@ -1,0 +1,1304 @@
+{
+ "board": "sindh",
+ "class": 9,
+ "subject": "computer",
+ "textbook": "Sindh Textbook Board Computer Science for Grade 9 (curriculum 2018)",
+ "mcq": [
+  {
+   "id": "SCS9-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The first mechanical calculating device was the:",
+   "o": [
+    "Analytical Engine",
+    "Slide rule",
+    "Abacus",
+    "ENIAC"
+   ],
+   "a": 2,
+   "why": "Beads on rods, China.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Who is known as the father of the computer?",
+   "o": [
+    "Blaise Pascal",
+    "John Napier",
+    "Charles Babbage",
+    "Herman Hollerith"
+   ],
+   "a": 2,
+   "why": "Difference and Analytical Engines.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Third-generation computers used:",
+   "o": [
+    "Vacuum tubes",
+    "Integrated circuits",
+    "Transistors only",
+    "Microprocessors"
+   ],
+   "a": 1,
+   "why": "1964-1971.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The brain of the computer is the:",
+   "o": [
+    "Keyboard",
+    "Monitor",
+    "CPU",
+    "Hard disk"
+   ],
+   "a": 2,
+   "why": "Central processing unit.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which memory is volatile?",
+   "o": [
+    "Flash drive",
+    "ROM",
+    "Hard disk",
+    "RAM"
+   ],
+   "a": 3,
+   "why": "Loses data when power is off.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an input device?",
+   "o": [
+    "Printer",
+    "Monitor",
+    "Speaker",
+    "Scanner"
+   ],
+   "a": 3,
+   "why": "Converts images into digital data.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M07",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Software that can be used and modified freely with its source code is called:",
+   "o": [
+    "Firmware",
+    "Open source software",
+    "Proprietary software",
+    "Shareware"
+   ],
+   "a": 1,
+   "why": "e.g. Linux.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-M08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "1 kilobyte (KB) equals:",
+   "o": [
+    "1024 bytes",
+    "1024 bits",
+    "1000 bits",
+    "8 bytes"
+   ],
+   "a": 0,
+   "why": "2¹⁰ bytes.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an operating system?",
+   "o": [
+    "MS Word",
+    "Excel",
+    "Chrome",
+    "Windows"
+   ],
+   "a": 3,
+   "why": "Manages hardware and software.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "An operating system that allows only one user to work at a time is:",
+   "o": [
+    "Single-user operating system",
+    "Network operating system",
+    "Distributed operating system",
+    "Multi-user operating system"
+   ],
+   "a": 0,
+   "why": "e.g. MS-DOS.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "GUI stands for:",
+   "o": [
+    "Graphical User Interface",
+    "Global User Interface",
+    "Graphical Utility Interface",
+    "General User Interface"
+   ],
+   "a": 0,
+   "why": "Icons, windows, menus.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Managing the allocation of RAM to programs is a function of OS called:",
+   "o": [
+    "File management",
+    "Security management",
+    "Memory management",
+    "Device management"
+   ],
+   "a": 2,
+   "why": "Allocation and de-allocation.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "A program that removes viruses from a computer is a/an:",
+   "o": [
+    "Browser",
+    "Compiler",
+    "Antivirus",
+    "Word processor"
+   ],
+   "a": 2,
+   "why": "e.g. Windows Defender.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "An operating system that responds immediately to input, used in airline reservation and robots, is:",
+   "o": [
+    "Batch processing system",
+    "Time-sharing system only",
+    "Real-time operating system",
+    "Single-user system"
+   ],
+   "a": 2,
+   "why": "Strict time limits.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-M07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Organizing files into folders and directories is called:",
+   "o": [
+    "Device management",
+    "File management",
+    "Process management",
+    "Memory management"
+   ],
+   "a": 1,
+   "why": "Create, copy, move, delete files.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "MS Word is an example of:",
+   "o": [
+    "Operating system",
+    "Presentation software",
+    "Spreadsheet software",
+    "Word processing software"
+   ],
+   "a": 3,
+   "why": "Text documents.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The shortcut key to save a document is:",
+   "o": [
+    "Ctrl + P",
+    "Ctrl + C",
+    "Ctrl + S",
+    "Ctrl + V"
+   ],
+   "a": 2,
+   "why": "Save.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The intersection of a row and a column in a spreadsheet is called a:",
+   "o": [
+    "Cell",
+    "Sheet",
+    "Formula",
+    "Range"
+   ],
+   "a": 0,
+   "why": "e.g. B3.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In MS Excel, every formula begins with:",
+   "o": [
+    "=",
+    "#",
+    "+",
+    "@"
+   ],
+   "a": 0,
+   "why": "Equal sign.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The function that adds the values in cells A1 to A5 is:",
+   "o": [
+    "=TOTAL(A1-A5)",
+    "=SUM(A1:A5)",
+    "=SUM(A1;A5;)",
+    "=ADD(A1:A5)"
+   ],
+   "a": 1,
+   "why": "Colon gives a range.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "MS PowerPoint is used to make:",
+   "o": [
+    "Spreadsheets",
+    "Presentations (slides)",
+    "Databases",
+    "Web browsers"
+   ],
+   "a": 1,
+   "why": "Slide shows.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-M07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Mail merge is used to:",
+   "o": [
+    "Check spelling",
+    "Insert a table",
+    "Send the same letter to many people with personal details",
+    "Draw shapes"
+   ],
+   "a": 2,
+   "why": "Main document + data source.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The device that converts digital signals into analog and analog into digital is a:",
+   "o": [
+    "Modem",
+    "Switch",
+    "Router",
+    "Hub"
+   ],
+   "a": 0,
+   "why": "Modulator-demodulator.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Communication in which data flows in both directions but one at a time is:",
+   "o": [
+    "Broadcast",
+    "Half duplex",
+    "Full duplex",
+    "Simplex"
+   ],
+   "a": 1,
+   "why": "e.g. walkie-talkie.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which transmission medium is fastest and immune to electromagnetic interference?",
+   "o": [
+    "Fibre optic cable",
+    "Radio waves",
+    "Twisted pair cable",
+    "Coaxial cable"
+   ],
+   "a": 0,
+   "why": "Uses light.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A network covering a city is called a:",
+   "o": [
+    "WAN",
+    "MAN",
+    "PAN",
+    "LAN"
+   ],
+   "a": 1,
+   "why": "Metropolitan area network.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In which topology are all computers connected to a central device?",
+   "o": [
+    "Bus",
+    "Star",
+    "Mesh",
+    "Ring"
+   ],
+   "a": 1,
+   "why": "Hub or switch at centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M06",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The protocol used to transfer web pages is:",
+   "o": [
+    "SMTP",
+    "FTP",
+    "HTTP",
+    "POP3"
+   ],
+   "a": 2,
+   "why": "HyperText Transfer Protocol.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-M07",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "An IPv4 address is made of:",
+   "o": [
+    "16 bits",
+    "32 bits",
+    "128 bits",
+    "64 bits"
+   ],
+   "a": 1,
+   "why": "Four octets.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A program that copies itself and damages files is called a:",
+   "o": [
+    "Compiler",
+    "Browser",
+    "Virus",
+    "Firewall"
+   ],
+   "a": 2,
+   "why": "Malware.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Malware that looks like useful software but harms the computer is a:",
+   "o": [
+    "Antivirus",
+    "Cookie",
+    "Worm",
+    "Trojan horse"
+   ],
+   "a": 3,
+   "why": "Disguised.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A fake email that tries to steal passwords or bank details is called:",
+   "o": [
+    "Backup",
+    "Encryption",
+    "Spamming only",
+    "Phishing"
+   ],
+   "a": 3,
+   "why": "Social engineering.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A hardware or software system that blocks unauthorized network access is a:",
+   "o": [
+    "Spyware",
+    "Modem",
+    "Firewall",
+    "Router only"
+   ],
+   "a": 2,
+   "why": "Filters traffic.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Converting data into a secret code is called:",
+   "o": [
+    "Decryption",
+    "Formatting",
+    "Compression",
+    "Encryption"
+   ],
+   "a": 3,
+   "why": "Ciphertext.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Using someone else's work without giving credit is called:",
+   "o": [
+    "Citation",
+    "Licensing",
+    "Copyright",
+    "Plagiarism"
+   ],
+   "a": 3,
+   "why": "Unethical.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-M07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which is the strongest password?",
+   "o": [
+    "123456",
+    "K#9t!vQ2@m",
+    "password",
+    "ali1990"
+   ],
+   "a": 1,
+   "why": "Long, mixed characters.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "HTML stands for:",
+   "o": [
+    "High Text Making Language",
+    "HyperTool Markup Language",
+    "HyperText Markup Language",
+    "Home Text Markup Language"
+   ],
+   "a": 2,
+   "why": "Language of web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The largest heading in HTML is created by:",
+   "o": [
+    "<head>",
+    "<h6>",
+    "<h1>",
+    "<heading>"
+   ],
+   "a": 2,
+   "why": "h1 to h6.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The tag used to create a hyperlink is:",
+   "o": [
+    "<a>",
+    "<link>",
+    "<url>",
+    "<href>"
+   ],
+   "a": 0,
+   "why": "Anchor with href attribute.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The tag used to insert an image is:",
+   "o": [
+    "<pic>",
+    "<image>",
+    "<src>",
+    "<img>"
+   ],
+   "a": 3,
+   "why": "With src attribute.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "An ordered (numbered) list is created with:",
+   "o": [
+    "<ul>",
+    "<ol>",
+    "<dl>",
+    "<li> only"
+   ],
+   "a": 1,
+   "why": "Items in <li>.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an HTML table, a row is defined by:",
+   "o": [
+    "<table>",
+    "<td>",
+    "<tr>",
+    "<th>"
+   ],
+   "a": 2,
+   "why": "Table row.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M07",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A software used to view web pages is a:",
+   "o": [
+    "Text editor",
+    "Web browser",
+    "Web server",
+    "Compiler"
+   ],
+   "a": 1,
+   "why": "Chrome, Firefox, Edge.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-M08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The tag that inserts a line break is:",
+   "o": [
+    "<br>",
+    "<p>",
+    "<lb>",
+    "<hr>"
+   ],
+   "a": 0,
+   "why": "Empty tag.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "SCS9-C1-S01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the main features of the second and fourth generations of computers.",
+   "ans": "Second generation (1959-1964): transistors replaced vacuum tubes; smaller, faster, less heat; magnetic core memory; assembly and high-level languages (FORTRAN, COBOL). Fourth generation (1971 onward): microprocessors (VLSI chips); personal computers; much faster, cheaper and smaller; GUI operating systems and networks.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-S02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between RAM and ROM.",
+   "ans": "RAM (random access memory): volatile, loses data when power is switched off; read and write; stores programs and data currently in use; larger. ROM (read only memory): non-volatile; normally only read; stores permanent start-up instructions (BIOS); smaller.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-S03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the three main components of a computer system and the function of each.",
+   "ans": "Input unit: takes data and instructions into the computer (keyboard, mouse). Central processing unit: processes data; consists of ALU, control unit and registers, with main memory. Output unit: gives results to the user (monitor, printer). (Storage holds data permanently.)",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-S04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between system software and application software with examples.",
+   "ans": "System software controls and manages the hardware and provides a platform for other programs, e.g. operating systems (Windows, Linux), device drivers, utility programs. Application software performs specific user tasks, e.g. MS Word, Excel, web browsers, games.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-S05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are output devices? Differentiate between soft copy and hard copy output.",
+   "ans": "Output devices present processed data to the user, e.g. monitor, printer, speakers, plotter. Soft copy: output shown on screen or heard, not permanent (monitor, speaker). Hard copy: permanent output printed on paper (printer, plotter).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an operating system? Name any two operating systems.",
+   "ans": "An operating system is system software that manages the computer's hardware and software resources and provides an interface between the user and the computer. Examples: Windows, Linux, macOS, Android, iOS.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a command line interface (CLI) and a graphical user interface (GUI).",
+   "ans": "CLI: user types text commands at a prompt; must remember commands; less memory needed; e.g. MS-DOS, Linux terminal. GUI: user interacts through windows, icons, menus and pointer (WIMP); easy to learn; needs more memory and processing; e.g. Windows, macOS.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between batch processing and time-sharing operating systems.",
+   "ans": "Batch processing: similar jobs are collected and processed in groups without user interaction, e.g. payroll, bills. Time-sharing: CPU time is divided into small slices given to many users in turn, so each user gets quick response and feels the computer is dedicated to him.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a utility program? Give two examples.",
+   "ans": "System software that helps maintain, analyse and optimise the computer, e.g. antivirus, disk cleanup, disk defragmenter, backup software, file compression (WinZip).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-S05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three functions of an operating system.",
+   "ans": "Process management (scheduling programs on the CPU); memory management (allocating RAM); file management (creating, saving, organising files); device management (controlling I/O through drivers); security (passwords, user accounts); user interface.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is office automation? Name any three office automation software.",
+   "ans": "Office automation is the use of computers and software to create, store, process and communicate office information electronically, saving time and paper. Software: word processor (MS Word), spreadsheet (MS Excel), presentation (MS PowerPoint), database (MS Access), email (Outlook).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the steps to insert a table in MS Word.",
+   "ans": "Place the cursor where the table is needed → click the Insert tab → click Table → drag over the grid to select rows and columns, or choose Insert Table and type the number of columns and rows → click OK; use Table Design/Layout tabs to format.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a formula and a function in MS Excel with examples.",
+   "ans": "Formula: an expression written by the user with cell references and operators, starting with =, e.g. =A1+B1*2. Function: a built-in predefined formula with a name and arguments, e.g. =SUM(A1:A10), =AVERAGE(B1:B5), =MAX(C1:C8).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-S04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are slide transitions and animations in PowerPoint?",
+   "ans": "Transition: visual effect when moving from one slide to the next (fade, wipe, push); applied from the Transitions tab. Animation: effect applied to an object (text, picture) on a slide, such as entrance, emphasis, exit or motion path; applied from the Animations tab.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-S05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a chart in MS Excel? Name any three types of charts.",
+   "ans": "A chart is a graphical representation of worksheet data that makes comparison and trends easy to see; inserted from the Insert tab after selecting data. Types: column, bar, line, pie, area, scatter.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the five components of a data communication system.",
+   "ans": "Message (data to be sent), sender (transmitter), receiver, transmission medium (wire, fibre, air), and protocol (rules of communication).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between simplex and full duplex modes with examples.",
+   "ans": "Simplex: data flows in one direction only, e.g. radio, TV broadcast, keyboard to computer. Full duplex: data flows in both directions at the same time, e.g. telephone, mobile phone conversation.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between LAN and WAN.",
+   "ans": "LAN: covers a small area such as a room, building or campus; high speed; low cost; usually privately owned; few errors. WAN: covers a large geographical area such as countries or the world; slower; expensive; uses public links (telephone lines, satellites); e.g. the Internet.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write two advantages and one disadvantage of star topology.",
+   "ans": "Advantages: failure of one computer or cable does not affect the others; easy to add or remove nodes and to find faults; good performance. Disadvantage: if the central hub/switch fails, the whole network stops; needs more cable.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-S05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a transmission medium? Differentiate between guided and unguided media.",
+   "ans": "The physical path through which data travels from sender to receiver. Guided (wired): signals travel along a physical cable, e.g. twisted pair, coaxial, fibre optic. Unguided (wireless): signals travel through air/space as electromagnetic waves, e.g. radio waves, microwaves, infrared, satellite.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-S06",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a protocol? Name any two network protocols.",
+   "ans": "A protocol is a set of rules that governs how data is formatted, transmitted and received between devices. Examples: TCP/IP, HTTP, FTP, SMTP, POP3.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a virus and a worm.",
+   "ans": "Virus: attaches itself to a host file/program and spreads when that file is run or shared; needs user action. Worm: standalone program that replicates itself and spreads automatically through networks without a host file or user action; consumes bandwidth and memory.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write any three symptoms of a virus-infected computer.",
+   "ans": "Computer becomes slow; programs crash or do not open; files are deleted, corrupted or renamed; unusual pop-ups and messages; unknown programs start automatically; hard disk space decreases; computer restarts by itself.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-S03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three precautions to protect a computer from malware.",
+   "ans": "Install and update antivirus software; keep the OS updated; do not open unknown email attachments or links; scan USB drives before use; download software only from trusted sites; use a firewall; take regular backups.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-S04",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are copyright and software piracy?",
+   "ans": "Copyright: legal right of the creator to control the copying, distribution and use of his work (books, software, music). Software piracy: illegal copying, distribution or use of software without a licence; it is unethical, causes losses to developers and may spread malware.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is hacking? Differentiate between ethical and unethical hackers.",
+   "ans": "Hacking: gaining unauthorised access to a computer system or network. Ethical (white-hat) hackers test systems with permission to find and fix security weaknesses. Unethical (black-hat) hackers break in illegally to steal data, cause damage or make money.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between a website, a web page and a web browser.",
+   "ans": "Web page: a single document written in HTML shown on the web. Website: a collection of related web pages under one domain name, e.g. www.bsek.edu.pk. Web browser: software used to open and display web pages, e.g. Chrome, Firefox, Edge.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the basic structure of an HTML document.",
+   "ans": "<!DOCTYPE html> <html> <head> <title>My Page</title> </head> <body> Content of the page (headings, paragraphs, images, links) </body> </html>. The head holds information about the page; the body holds visible content.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between container (paired) tags and empty tags with examples.",
+   "ans": "Container tags have an opening and a closing tag enclosing content, e.g. <p>…</p>, <b>…</b>, <h1>…</h1>. Empty tags have no closing tag and no content, e.g. <br>, <hr>, <img>.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-S04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write HTML code to display an unordered list of three fruits.",
+   "ans": "<ul> <li>Apple</li> <li>Mango</li> <li>Banana</li> </ul>. Each item appears with a bullet.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-S05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write HTML code to insert an image 'school.jpg' of width 300 pixels with alternative text 'My School'.",
+   "ans": "<img src=\"school.jpg\" width=\"300\" alt=\"My School\">. src gives the file, width sets size, alt shows text if the image cannot load.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "SCS9-C1-L01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw a block diagram of a computer system and explain the functions of the CPU (ALU, control unit and registers) and memory.",
+   "ans": "Block diagram: Input unit → CPU (control unit, ALU, registers) ↔ main memory → output unit, with secondary storage connected; arrows show data and control flow. CPU processes data and executes instructions. ALU performs arithmetic (+, −, ×, ÷) and logical operations (comparisons, AND, OR). Control unit fetches, decodes and directs the execution of instructions and coordinates all parts. Registers are small, very fast storage locations inside the CPU (e.g. accumulator, program counter, instruction register). Main memory (RAM) holds data and programs in use; ROM holds start-up instructions; secondary storage (hard disk, SSD) keeps data permanently. Communication takes place through buses (data, address, control).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-L02",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe any three input devices and any three output devices with their uses.",
+   "ans": "Input: Keyboard: typing text and commands, has alphanumeric, function, numeric and control keys. Mouse: pointing device to select and move objects in a GUI; optical and wireless types. Scanner: converts printed text and pictures into digital form; flatbed, handheld; also barcode reader, microphone, webcam, touch screen. Output: Monitor: displays soft copy; LCD/LED types; resolution in pixels. Printer: produces hard copy; impact (dot matrix) and non-impact (inkjet, laser). Speakers: produce sound output; also multimedia projector, plotter for large drawings.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C1-L03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the history of computing devices from the abacus to modern computers.",
+   "ans": "Abacus (about 3000 BC): beads on rods for counting. Napier's bones (1617) for multiplication. Slide rule (1620s, Oughtred) using logarithms. Pascaline (1642, Pascal): mechanical adding machine. Leibniz's stepped reckoner could multiply and divide. Jacquard loom (1801): punched cards. Babbage's Difference Engine and Analytical Engine (1830s): idea of a programmable computer with memory and mill; Ada Lovelace the first programmer. Hollerith's tabulating machine (1890 census) using punched cards. Mark I (1944) electromechanical; ENIAC (1946) first general-purpose electronic computer with vacuum tubes; then transistors, ICs and microprocessors leading to modern PCs, laptops and smartphones.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the types of operating systems: single-user, multi-user, batch, time-sharing, real-time and distributed.",
+   "ans": "Single-user: one user at a time; single-tasking (MS-DOS) or multitasking (Windows). Multi-user: many users share one computer's resources at the same time through terminals (Unix, Linux servers). Batch processing: jobs with similar needs are grouped and run one after another without interaction; used for payrolls and bills. Time-sharing: CPU time is shared among many users in small time slices; quick response. Real-time: processes data and responds within a fixed short time; used in flight control, robots, medical equipment, ATM. Distributed: many computers connected by a network share processing and appear as one system to users; faster and reliable.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-L02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the main functions of an operating system: process, memory, file, device and security management.",
+   "ans": "Process management: creates, schedules and terminates processes; allots CPU time; handles multitasking. Memory management: keeps track of RAM, allocates memory to programs and frees it when done; uses virtual memory. File management: creates, names, saves, copies, moves and deletes files; organises folders/directories; controls access. Device management: controls input/output devices through device drivers; handles printing queues (spooling). Security management: user accounts, passwords, permissions, firewall and protection from unauthorised access. It also provides the user interface (CLI or GUI) and handles errors.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C2-L03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are utility programs? Describe antivirus, disk cleanup, disk defragmenter and backup utilities.",
+   "ans": "Utility programs are system software that perform maintenance tasks to keep the computer running efficiently. Antivirus (e.g. Windows Defender, Avast): scans files and memory to detect, quarantine and remove viruses and malware; needs regular updates. Disk cleanup: removes temporary files, recycle-bin items and other unneeded files to free disk space. Disk defragmenter: rearranges fragmented parts of files into contiguous blocks so the hard disk reads them faster. Backup: makes copies of important files on another drive or cloud so data can be restored after loss or damage. Others: file compression, disk checking (scandisk).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-L01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe any six text formatting and page layout features of MS Word.",
+   "ans": "Font formatting: change font type, size, colour, bold (Ctrl+B), italic (Ctrl+I), underline (Ctrl+U). Paragraph alignment: left, centre, right, justify; line spacing and indentation. Bullets and numbering for lists. Page margins and orientation (portrait/landscape) from Layout tab; page size (A4, Letter). Header and footer, page numbers. Columns, page borders, watermark. Find and replace, spelling and grammar check (F7). Styles for headings; table of contents.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-L02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the basic features of MS Excel: worksheet, cell referencing, formulas, functions, sorting and charts.",
+   "ans": "Workbook contains worksheets made of rows (numbers) and columns (letters); cell is identified by its address (C5). Cell referencing: relative (A1, changes when copied), absolute ($A$1, fixed), mixed ($A1). Formulas start with = and use operators + − * / ^, e.g. =B2*C2. Functions: SUM, AVERAGE, MAX, MIN, COUNT, IF, e.g. =IF(B2>=40,\"Pass\",\"Fail\"). Sorting arranges data in ascending/descending order; filtering shows selected rows. Charts (column, pie, line) present data graphically. Autofill copies formulas and series; formatting of numbers, borders and conditional formatting.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C3-L03",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "How is a presentation created in MS PowerPoint? Describe slide layouts, themes, inserting objects, transitions, animations and slide show.",
+   "ans": "Open PowerPoint → Blank presentation; add slides with Home → New Slide and choose a layout (title slide, title and content, two content, picture with caption). Apply a design theme from the Design tab for consistent colours and fonts. Insert objects from the Insert tab: text boxes, pictures, shapes, SmartArt, charts, tables, audio and video. Apply transitions between slides (Transitions tab) and animations to objects (Animations tab) with timing. Use Slide Sorter view to rearrange slides; add speaker notes. Run the show with F5 (from beginning) or Shift+F5 (current slide); save as .pptx or PDF.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-L01",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is network topology? Describe bus, star, ring and mesh topologies with diagrams, advantages and disadvantages.",
+   "ans": "Topology is the physical or logical arrangement of computers and devices in a network. Bus: all nodes connected to a single backbone cable with terminators; cheap, easy to install; but a cable fault stops the network and performance drops with traffic. Star: all nodes connected to a central hub/switch; easy to manage and troubleshoot, one node failure does not affect others; but hub failure stops all, more cable. Ring: each node connected to two neighbours forming a closed loop; data travels in one direction (token passing); equal access; but one break can stop the network, hard to add nodes. Mesh: every node connected to every other node; very reliable, multiple paths; but expensive and complex cabling (n(n−1)/2 links).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-L02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe guided transmission media: twisted pair, coaxial and fibre optic cables, and any two unguided media.",
+   "ans": "Twisted pair: pairs of insulated copper wires twisted together to reduce interference; UTP and STP; cheap; used in telephone lines and LANs (Ethernet); limited distance. Coaxial cable: central copper conductor, insulation, metal shield and outer jacket; better bandwidth and noise protection; used for cable TV. Fibre optic cable: glass/plastic fibres carry data as light pulses by total internal reflection; very high speed and bandwidth, long distance, immune to electromagnetic interference, secure; expensive and fragile. Unguided: radio waves (Wi-Fi, FM radio, omnidirectional), microwaves (line of sight, towers), satellite communication (global coverage), infrared (remote controls, short range).",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C4-L03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is a computer network? Describe LAN, MAN, WAN and PAN, and the client-server and peer-to-peer models.",
+   "ans": "A computer network is a group of interconnected computers and devices that share data and resources (printers, internet). PAN: personal area network around one person (Bluetooth between phone and earbuds). LAN: within a building or campus, high speed, privately owned. MAN: covers a city, e.g. cable TV network or a bank's city branches. WAN: covers countries or the world, e.g. the Internet. Client-server model: central servers provide services (files, web, email) to client computers; centralised control and security; server failure affects all. Peer-to-peer model: all computers are equal and share resources directly; cheap and simple for small networks; less secure and harder to manage.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is malware? Describe virus, worm, Trojan horse, spyware and adware, and explain how malware spreads.",
+   "ans": "Malware (malicious software) is software designed to damage, disrupt or gain unauthorised access to a computer. Virus: attaches to files and spreads when they are run; may corrupt or delete data. Worm: self-replicating program spreading through networks without a host; slows networks. Trojan horse: appears useful but secretly performs harmful actions such as creating a backdoor; does not replicate. Spyware: secretly records user activity, keystrokes and passwords and sends them to others. Adware: shows unwanted advertisements, may track browsing. Ransomware locks files and demands payment. Spread: infected USB drives, email attachments and links, downloading pirated software, malicious websites, networks and file sharing.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-L02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the methods of protecting computers and data: antivirus, firewall, passwords, encryption, backup and authentication.",
+   "ans": "Antivirus: detects, quarantines and removes malware; update virus definitions regularly and scan drives. Firewall: monitors and filters incoming and outgoing network traffic according to rules; blocks unauthorised access. Strong passwords: long, mixed letters, digits and symbols; changed regularly and not shared. Encryption: converts data into ciphertext using a key so only authorised users can read it (e.g. HTTPS, encrypted drives). Backup: regular copies on external drives or cloud to restore data after loss. Authentication: verifying identity by password/PIN, biometrics (fingerprint, face), two-factor authentication (OTP). Also software updates and user awareness against phishing.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C5-L03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are computer ethics? Explain intellectual property, copyright, plagiarism, software piracy and the ethical use of the internet.",
+   "ans": "Computer ethics are moral principles that guide the responsible use of computers and the internet. Intellectual property: creations of the mind (software, inventions, writings, designs) protected by law through copyright, patents and trademarks. Copyright: gives the creator exclusive rights to copy and distribute his work. Plagiarism: presenting someone else's words or ideas as one's own without citation. Software piracy: illegal copying or use of software without licence. Ethical internet use: respect others' privacy, do not spread false information or hate, avoid cyberbullying and hacking, do not access others' data without permission, give credit to sources, follow laws such as Pakistan's Prevention of Electronic Crimes Act (PECA) 2016.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-L01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Write HTML code for a web page with the title 'My School', a main heading, a paragraph, an image and a link to www.bsek.edu.pk. Explain the tags used.",
+   "ans": "<!DOCTYPE html><html><head><title>My School</title></head><body><h1>Welcome to My School</h1><p>Our school was founded in 1990 and has well-equipped labs.</p><img src=\"school.jpg\" alt=\"School building\" width=\"400\"><br><a href=\"https://www.bsek.edu.pk\">Visit BSEK</a></body></html>. <html> root element; <head> page information; <title> text in the browser tab; <body> visible content; <h1> largest heading; <p> paragraph; <img> inserts image with src, alt, width; <br> line break; <a href> creates a hyperlink.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-L02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Write HTML code to create a table of three students with columns Name, Class and Marks, with a border and a heading row. Explain the table tags.",
+   "ans": "<table border=\"1\"><tr><th>Name</th><th>Class</th><th>Marks</th></tr><tr><td>Ali</td><td>IX</td><td>85</td></tr><tr><td>Sara</td><td>IX</td><td>90</td></tr><tr><td>Ahmed</td><td>IX</td><td>78</td></tr></table>. <table> creates the table (border attribute draws lines); <tr> table row; <th> header cell (bold, centred); <td> data cell; <caption> may give a title; attributes such as cellpadding, cellspacing, colspan and rowspan control layout.",
+   "status": "draft"
+  },
+  {
+   "id": "SCS9-C6-L03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain text formatting tags in HTML: headings, paragraph, bold, italic, underline, line break, horizontal rule and font colour, with examples.",
+   "ans": "Headings <h1> to <h6>: <h1> largest, <h6> smallest, e.g. <h2>Science</h2>. Paragraph <p>: starts a new paragraph with space. Bold <b> or <strong>: <b>Pakistan</b>. Italic <i> or <em>: <i>note</i>. Underline <u>: <u>title</u>. Line break <br>: moves to next line (empty tag). Horizontal rule <hr>: draws a horizontal line. Font colour/size: <font color=\"red\" size=\"5\">Text</font> or style attribute <p style=\"color:blue\">. Also <sup> superscript (x<sup>2</sup>) and <sub> subscript (H<sub>2</sub>O).",
+   "status": "draft"
+  }
+ ]
+}

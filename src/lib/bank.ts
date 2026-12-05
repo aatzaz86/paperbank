@@ -44,6 +44,7 @@ import sdPh9 from "@/data/banks/sindh-9-physics.json";
 import sdCh9 from "@/data/banks/sindh-9-chemistry.json";
 import sdBio9 from "@/data/banks/sindh-9-biology.json";
 import sdM9 from "@/data/banks/sindh-9-mathematics.json";
+import sdCs9 from "@/data/banks/sindh-9-computer.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -159,6 +160,7 @@ const BANKS: Record<string, QuestionBank> = {
   "sindh-9-chemistry": sdCh9 as unknown as QuestionBank,
   "sindh-9-biology": sdBio9 as unknown as QuestionBank,
   "sindh-9-mathematics": sdM9 as unknown as QuestionBank,
+  "sindh-9-computer": sdCs9 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

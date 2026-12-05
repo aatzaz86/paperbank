@@ -74,7 +74,18 @@ def m9():
     return p
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9()]}
+CS9_UNITS = [(1, "Fundamentals of Computer"), (2, "Fundamentals of Operating System"), (3, "Office Automation"),
+             (4, "Data Communication and Computer Networks"), (5, "Computer Security and Ethics"), (6, "Web Development")]
+
+
+def cs9():
+    # Karachi Board SSC-I 2026 Computer Studies Theory-I: 60 marks theory (+15 practical), same uniform layout as the sciences.
+    w = {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2}
+    return chapter_paper("computer", "Computer Science", 9, CS9_UNITS, 60, w, w, 12, 8, 3, [[1], [2], [3], [4], [5], [6]], 4, 6,
+                         "Board of Secondary Education Karachi, SSC-I annual examination 2026, Computer Studies Theory-I; Sindh uniform scheme (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6)")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
