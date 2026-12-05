@@ -2176,6 +2176,213 @@
      ]
     }
    }
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 10,
+   "total": 60,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh uniform scheme SSC-II Chemistry (60 theory: 12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); units, weights and question grid from the ZUEB Grade X Chemistry exam syllabus 2025",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Chemical Equilibrium",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Acids, Bases and Salts",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Organic Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Environmental Chemistry I: The Atmosphere",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Environmental Chemistry II: Water",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Analytical Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Chemical Industries",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5,
+        6
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        8
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 4,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
   }
  ]
 }

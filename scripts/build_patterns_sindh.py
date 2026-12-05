@@ -175,7 +175,19 @@ def ph10():
                          "Sindh uniform scheme SSC-II Physics (60 theory: 12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); units and weights from the ZUEB Grade X Physics exam syllabus 2025")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10()]}
+CH10_UNITS = [(1, "Chemical Equilibrium"), (2, "Acids, Bases and Salts"), (3, "Organic Chemistry"), (4, "Biochemistry"),
+              (5, "Environmental Chemistry I: The Atmosphere"), (6, "Environmental Chemistry II: Water"), (7, "Analytical Chemistry"), (8, "Chemical Industries")]
+
+
+def ch10():
+    # Sindh uniform scheme, Chemistry Part II: 60 theory. ZUEB weights 12, 15, 15, 11, 10, 10, 12, 15 %; ZUEB grid has no long question on unit 1.
+    w = {1: 1, 2: 2, 3: 2, 4: 2, 5: 1, 6: 1, 7: 1, 8: 2}
+    s = {1: 2, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 2}
+    return chapter_paper("chemistry", "Chemistry", 10, CH10_UNITS, 60, w, s, 12, 8, 3, [[2], [3], [4], [5, 6], [7], [8]], 4, 6,
+                         "Sindh uniform scheme SSC-II Chemistry (60 theory: 12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); units, weights and question grid from the ZUEB Grade X Chemistry exam syllabus 2025")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
