@@ -34,7 +34,29 @@ def ph9():
                          "Board of Secondary Education Karachi, SSC-I annual examination 2026, Physics (Theory) Paper-I; Sindh Uniform Examination Syllabus")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9()]}
+CH9_UNITS = [(1, "Fundamentals of Chemistry"), (2, "Structure of Atoms"), (3, "Periodic Table and Periodicity of Properties"),
+             (4, "Structure of Molecules (Chemical Bonding)"), (5, "Physical States of Matter"), (6, "Solutions"), (7, "Electrochemistry"), (8, "Chemical Reactivity")]
+
+
+def ch9():
+    # Karachi Board SSC-I 2026 Chemistry: 60 marks. A: 12 MCQs. B: any 8 of 12 short (3 each). C: any 4 of 6 (6 each).
+    w = {1: 1, 2: 2, 3: 1, 4: 2, 5: 1, 6: 2, 7: 2, 8: 1}  # ZUEB weighting 12, 14, 8, 14, 12, 16, 12, 12 %
+    return chapter_paper("chemistry", "Chemistry", 9, CH9_UNITS, 60, w, w, 12, 8, 3, [[1], [2], [3, 4], [5], [6], [7, 8]], 4, 6,
+                         "Board of Secondary Education Karachi, SSC-I annual examination 2026, Chemistry (Theory); ZUEB Grade IX Chemistry exam syllabus 2025 (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6)")
+
+
+BIO9_UNITS = [(1, "Introduction to Biology"), (2, "Solving a Biological Problem"), (3, "Biodiversity"), (4, "Cells and Tissues"), (5, "Cell Cycle"),
+              (6, "Enzymes"), (7, "Bioenergetics"), (8, "Nutrition"), (9, "Transport")]
+
+
+def bio9():
+    # Karachi Board SSC-I 2026 Biology: 60 marks. A: 12 MCQs. B: any 8 of 12 short (3 each). C: any 4 of 6 (6 each).
+    w = {1: 1, 2: 1, 3: 1, 4: 2, 5: 1, 6: 1, 7: 2, 8: 2, 9: 1}  # ZUEB: study of life 9 %, cell biology 23 %, life processes 40 %
+    return chapter_paper("biology", "Biology", 9, BIO9_UNITS, 60, w, w, 12, 8, 3, [[1, 2, 3], [4], [5, 6], [7], [8], [9]], 4, 6,
+                         "Board of Secondary Education Karachi, SSC-I annual examination 2026, Biology (Theory); ZUEB Grade IX Biology exam syllabus 2025 (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6)")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

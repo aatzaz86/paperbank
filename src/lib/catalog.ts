@@ -99,6 +99,10 @@ import topicsF10U from "@/data/topics-federal-10-urdu.json";
 import topicsF10S from "@/data/topics-federal-10-pakstudies.json";
 import topicsF10Q from "@/data/topics-federal-10-tarjuma.json";
 import topicsSdPh9 from "@/data/topics-sindh-9-physics.json";
+import topicsSdCh9 from "@/data/topics-sindh-9-chemistry.json";
+import topicsSdBio9 from "@/data/topics-sindh-9-biology.json";
+import urSdBio9 from "@/data/urdu/sindh-9-biology.json";
+import urSdCh9 from "@/data/urdu/sindh-9-chemistry.json";
 import urSdPh9 from "@/data/urdu/sindh-9-physics.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
@@ -411,6 +415,16 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsSdPh9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urSdPh9 as Record<string, string>,
+  },
+  "sindh-9-chemistry": {
+    topics: (topicsSdCh9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urSdCh9 as Record<string, string>,
+  },
+  "sindh-9-biology": {
+    topics: (topicsSdBio9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urSdBio9 as Record<string, string>,
   },
   "federal-9-tarjuma": {
     topics: (topicsF9Q as { chapters: Record<string, Topic[]> }).chapters,
