@@ -7427,6 +7427,256 @@
     }
    ],
    "notes": "Total 50 marks, 2 hours 30 minutes (Section A 15 minutes). Section A: 10 MCQs. Section B (24): 5 short questions of 2 marks (each with a choice in the model paper; here any 5 of 10), 5 Quranic word meanings (5), translation and explanation of 3 ayaat (9). Section C (16): two extended questions of 8 marks, each with an internal choice. 17 prescribed surahs: An-Nisa to At-Tahrim. Q3 draws from An-Nisa to Al-Hadid, Q4 from Al-Mujadilah to At-Tahrim. Paper prints in Urdu."
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 12,
+   "total": 100,
+   "strict_units": true,
+   "time": {
+    "objective_min": 25,
+    "subjective_min": 155
+   },
+   "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) HSSC-II, NCP 2022-23",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Reading and Critical Thinking",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Poetry and Fiction",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Vocabulary and Grammar",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Writing",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "pick": [
+      {
+       "kind": "fmcq",
+       "units": [
+        3
+       ],
+       "n": 20
+      }
+     ],
+     "head": "SECTION – A"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer ALL the questions. Question (i) carries 8 marks (summary 7 + title 1); the rest carry 4 marks each. Attempt one option where a choice is given.",
+     "marks_each": 28,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpassage",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION – B"
+    },
+    {
+     "id": "Q3a",
+     "label": "3. A.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Read the following extracts and answer the questions given at the end of any ONE (2 marks each):",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpoemq",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q3b",
+     "label": "B.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Answer ANY ONE of the following questions in 90-120 words:",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fiction",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write an essay of 250-300 words on ANY ONE of the following topics, using the outline given:",
+     "marks_each": 12,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "essay",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ],
+     "head": "SECTION – C"
+    },
+    {
+     "id": "Q5a",
+     "label": "5. A.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Rewrite the following paragraph after correcting SIX errors (sentence structure, agreement, connectives, punctuation and spelling).",
+     "marks_each": 6,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "edit",
+       "units": [
+        4
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5b",
+     "label": "B.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Fill in the blanks using the prepositions / prepositional phrases given in the bar.",
+     "marks_each": 6,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fprep",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5c",
+     "label": "C.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Attempt any SIX of the following. Choose the correct form of the verb / verbal given in brackets.",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "fverb",
+       "units": [
+        3
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Complete any FIVE blanks of the paragraph by changing the root word in brackets into the correct form.",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "wordform",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Fill any FIVE of the blanks in the passage using appropriate transitional devices given in the bar.",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "ftrans",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "Total 100 marks. Section A: 20 MCQs (parts of speech, phrases and sentences, vocabulary, figurative language, elements of fiction), 25 minutes. Section B (40): unseen passage (28: summary and title 8, four questions of 4 marks with internal choices, contextual meanings 4), poetic extract questions (6) and a fiction question (6). Section C (40): essay (12), editing (6), prepositions (6), verbs and tenses (6), word formation (5), transitional devices (5). 2 hours 35 minutes. Passages and extracts are unseen; poems are public domain."
   }
  ]
 }

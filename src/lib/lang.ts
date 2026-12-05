@@ -150,6 +150,11 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   fmcq: { t: "Choose the correct option." }, fpassage: { t: "Read the following passage carefully and answer the questions given at the end." },
   fstanza: { t: "Paraphrase any ONE of the following stanzas.", choice: true }, fpoemq: { t: "Read the stanza and answer the questions given at the end.", choice: true },
   ftrans: { t: "Fill the blanks using appropriate transitional devices given in the bar." }, fsent: { t: "Do as directed in the brackets." },
+  fiction: { t: "Answer the following question on the elements of fiction (90-120 words).", choice: true },
+  edit: { t: "Rewrite the following paragraph after correcting the errors." },
+  fprep: { t: "Fill in the blanks using the prepositions / prepositional phrases given in the bar." },
+  fverb: { t: "Choose the correct form of the verb given in brackets." },
+  wordform: { t: "Complete the paragraph by changing the words in brackets into the correct form." },
   // Federal Board Tarjuma-tul-Quran
   tmcq: { t: "درست جواب کا انتخاب کیجیے۔" }, tsq: { t: "مختصر جوابات لکھیں۔" }, tlafz: { t: "قرآنی الفاظ کے معانی لکھیں۔" },
   tayat: { t: "آیات کا ترجمہ اور مختصر وضاحت لکھیں۔" }, terq: { t: "تفصیلی جواب لکھیں۔", choice: true },

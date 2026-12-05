@@ -280,7 +280,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <div className="stanza">{q.q}</div>
       </>
     ) : q.kind === "rtc" || q.kind === "fstanza" || q.kind === "fpoemq" ? <div className="stanza">{q.q}</div>
-      : q.kind === "ftrans" || q.kind === "fpassage" ? <div className="block">{q.q}</div>
+      : q.kind === "ftrans" || q.kind === "fpassage" || q.kind === "fprep" || q.kind === "wordform" || q.kind === "edit" ? <div className="block">{q.q}</div>
       : q.kind === "sher" || q.kind === "sher_g" || q.kind === "upoemq" || q.kind === "unazm" || q.kind === "ughazal" ? <div className="stanza sher">{q.q}</div>
       : q.kind === "upassage" || q.kind === "unasr" ? <div className="block">{q.q}</div>
       : q.kind === "ayat" || q.kind === "word" ? <span className="arb" lang="ar">{q.q}</span>

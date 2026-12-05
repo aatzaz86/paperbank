@@ -171,6 +171,35 @@ def en9():
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar), 20 minutes. Section B (40): unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C (20): formal letter (8), paragraph (6), dialogue (6). 2 hours 40 minutes. The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."}
 
 
+EN12_UNITS = [(1, "Reading and Critical Thinking"), (2, "Poetry and Fiction"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+
+
+def en12():
+    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
+        if head: d["head"] = head
+        return d
+    secs = [
+        sec("A", "1.", "fmcq", [3], 20, 1, 20, 20, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        sec("Q2", "2.", "fpassage", [1], 1, 28, 1, 1, "passage", "Read the following passage carefully and answer ALL the questions. Question (i) carries 8 marks (summary 7 + title 1); the rest carry 4 marks each. Attempt one option where a choice is given.", "SECTION – B"),
+        sec("Q3a", "3. A.", "fpoemq", [2], 2, 6, 2, 1, "or", "Read the following extracts and answer the questions given at the end of any ONE (2 marks each):"),
+        sec("Q3b", "B.", "fiction", [2], 2, 6, 2, 1, "or", "Answer ANY ONE of the following questions in 90-120 words:"),
+        sec("Q4", "4.", "essay", [4], 2, 12, 2, 1, "or", "Write an essay of 250-300 words on ANY ONE of the following topics, using the outline given:", "SECTION – C"),
+        sec("Q5a", "5. A.", "edit", [4], 1, 6, 1, 1, "list", "Rewrite the following paragraph after correcting SIX errors (sentence structure, agreement, connectives, punctuation and spelling)."),
+        sec("Q5b", "B.", "fprep", [3], 1, 6, 1, 1, "list", "Fill in the blanks using the prepositions / prepositional phrases given in the bar."),
+        sec("Q5c", "C.", "fverb", [3], 8, 1, 8, 6, "list", "Attempt any SIX of the following. Choose the correct form of the verb / verbal given in brackets."),
+        sec("Q6", "6.", "wordform", [3], 1, 5, 1, 1, "list", "Complete any FIVE blanks of the paragraph by changing the root word in brackets into the correct form."),
+        sec("Q7", "7.", "ftrans", [3], 1, 5, 1, 1, "list", "Fill any FIVE of the blanks in the passage using appropriate transitional devices given in the bar."),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 12, "total": 100, "strict_units": True,
+            "time": {"objective_min": 25, "subjective_min": 155},
+            "source": "FBISE Assessment Framework and Model Question Paper, English (Compulsory) HSSC-II, NCP 2022-23",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN12_UNITS], "sections": secs,
+            "notes": "Total 100 marks. Section A: 20 MCQs (parts of speech, phrases and sentences, vocabulary, figurative language, elements of fiction), 25 minutes. Section B (40): unseen passage (28: summary and title 8, four questions of 4 marks with internal choices, contextual meanings 4), poetic extract questions (6) and a fiction question (6). Section C (40): essay (12), editing (6), prepositions (6), verbs and tenses (6), word formation (5), transitional devices (5). 2 hours 35 minutes. Passages and extracts are unseen; poems are public domain."}
+
+
 UR9_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
 
 
@@ -405,7 +434,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)
