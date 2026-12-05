@@ -2939,6 +2939,288 @@
      ]
     }
    }
+  },
+  {
+   "subject": "pakstudies",
+   "label": "Pakistan Studies",
+   "class": 10,
+   "total": 75,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "ZUEB SSC Pakistan Studies IX-X syllabus (Sindh textbook 2023): 75 marks = 15 MCQ + 30 CRQ + 30 ERQ; Sindh uniform scheme SSC-II",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Ideological Basis of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Making of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Constitutional Development in Islamic Republic of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Land and Climate of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Resources of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Industrial Development in Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "The Population of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Culture of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Education in Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Pakistan - A Welfare State",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "The Civic Life in Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Protection of Human Rights",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Protection of Citizen's Rights and the Role of Institutions",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        7,
+        8,
+        9
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q10",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11,
+        12,
+        13
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 5,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 6,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10"
+     ]
+    }
+   }
   }
  ]
 }

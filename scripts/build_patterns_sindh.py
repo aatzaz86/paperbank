@@ -227,7 +227,23 @@ def cs10():
                          "Board of Secondary Education Karachi SSC-II 2026 Computer Studies Theory-II; Sindh uniform scheme (12 MCQ, 8 of 12 CRQ x 3, 4 of 6 ERQ x 6); STBB Computer Science 10 units")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10()]}
+PS10_UNITS = [(1, "Ideological Basis of Pakistan"), (2, "Making of Pakistan"), (3, "Constitutional Development in Islamic Republic of Pakistan"),
+              (4, "Land and Climate of Pakistan"), (5, "Resources of Pakistan"), (6, "Industrial Development in Pakistan"), (7, "The Population of Pakistan"),
+              (8, "Culture of Pakistan"), (9, "Education in Pakistan"), (10, "Pakistan - A Welfare State"), (11, "The Civic Life in Pakistan"),
+              (12, "Protection of Human Rights"), (13, "Protection of Citizen's Rights and the Role of Institutions")]
+
+
+def ps10():
+    # ZUEB Pakistan Studies IX-X (Sindh textbook 2023): 75 = 15 MCQ + CRQs (30) + ERQs (30). Here: any 10 of 13 short x 3,
+    # any 6 of 8 long x 5. MCQ and long-question chapters follow the ZUEB grid (ERQs from chapters 1, 2, 3, 5, 6, 10).
+    mcq = {1: 1, 2: 2, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1}
+    short = {c: 1 for c in range(1, 14)}
+    return chapter_paper("pakstudies", "Pakistan Studies", 10, PS10_UNITS, 75, mcq, short, 13, 10, 3,
+                         [[1], [2], [3], [5], [6], [10], [4, 7, 8, 9], [11, 12, 13]], 6, 5,
+                         "ZUEB SSC Pakistan Studies IX-X syllabus (Sindh textbook 2023): 75 marks = 15 MCQ + 30 CRQ + 30 ERQ; Sindh uniform scheme SSC-II")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

@@ -5,7 +5,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateBoardPaper } from "../src/lib/generator";
 import { buildCustomPaper, pickTest, testSetupFor } from "../src/lib/custom";
 
-const TOTAL: Record<string, number> = { "9-physics": 60, "9-chemistry": 60, "9-biology": 60, "9-mathematics": 75, "9-computer": 60, "9-islamiat": 75, "10-physics": 60, "10-chemistry": 60, "10-biology": 60, "10-mathematics": 75, "10-computer": 60 };
+const TOTAL: Record<string, number> = { "9-physics": 60, "9-chemistry": 60, "9-biology": 60, "9-mathematics": 75, "9-computer": 60, "9-islamiat": 75, "10-physics": 60, "10-chemistry": 60, "10-biology": 60, "10-mathematics": 75, "10-computer": 60, "10-pakstudies": 75 };
 for (const [key, want] of Object.entries(TOTAL)) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
   const pattern = getPattern(subject, cls, "sindh")!;
