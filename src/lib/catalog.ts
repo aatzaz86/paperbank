@@ -87,6 +87,8 @@ import topicsF11B from "@/data/topics-federal-11-biology.json";
 import topicsF11E from "@/data/topics-federal-11-english.json";
 import topicsF11I from "@/data/topics-federal-11-islamiat.json";
 import topicsF11Q from "@/data/topics-federal-11-tarjuma.json";
+import topicsF11U from "@/data/topics-federal-11-urdu.json";
+import topicsF12U from "@/data/topics-federal-12-urdu.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -336,6 +338,16 @@ const SOURCES: Record<string, Sources> = {
   },
   "federal-11-tarjuma": {
     topics: (topicsF11Q as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "federal-11-urdu": {
+    topics: (topicsF11U as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "federal-12-urdu": {
+    topics: (topicsF12U as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },

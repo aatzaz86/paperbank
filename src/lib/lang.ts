@@ -82,7 +82,7 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     for (const g of t.pick) {
       const units = unitsFor(g.units, only);
       // a poem's summary and the stanza to explain come from different poems
-      const fp = ["fstanza", "fpoemq", "upoemq", "unazm", "ughazal"].includes(g.kind);
+      const fp = ["fstanza", "fpoemq", "upoemq", "ughazq", "unazm", "ughazal"].includes(g.kind);
       const got = pickN(t.base, g.kind, units, g.n, (q) => (!!poemTitle && q.title === poemTitle) || (fp && !!q.title && fPoems.has(q.title)));
       if (g.kind === "poem" || g.kind === "stanza") poemTitle = got[0]?.title ?? poemTitle;
       if (fp) got.forEach((q) => q.title && fPoems.add(q.title));
@@ -167,7 +167,8 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   ierq: { t: "تفصیلی جواب تحریر کیجیے۔", choice: true }, iquran: { t: "آیت / حدیث کا ترجمہ اور تشریح کیجیے۔", choice: true }, ihadith: { t: "حدیثِ مبارکہ پڑھ کر سوالات کے جوابات دیں۔" },
   // Federal Board Urdu (SLO-based: unseen prose and verses)
   umcq: { t: "درست جواب کا انتخاب کیجیے۔" }, upassage: { t: "درج ذیل عبارت کو غور سے پڑھیں اور سوالات کے جوابات لکھیں۔" },
-  upoemq: { t: "درج ذیل اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔" }, ugram: { t: "درج ذیل اجزا کے جوابات لکھیں۔" },
+  upoemq: { t: "درج ذیل اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔" }, ughazq: { t: "درج ذیل غزلیہ اشعار پڑھ کر سوالات کے جوابات لکھیے۔" },
+  urapat: { t: "رپورٹ لکھیے۔", choice: true }, ugram: { t: "درج ذیل اجزا کے جوابات لکھیں۔" },
   unasr: { t: "کسی ایک عبارت کی تشریح کریں۔", choice: true }, unazm: { t: "کسی ایک نظمیہ جز کی تشریح کریں۔", choice: true },
   ughazal: { t: "کسی ایک غزلیہ جز کی تشریح کیجیے۔", choice: true },
   umazmoon: { t: "مضمون تحریر کریں۔", choice: true }, email: { t: "ای میل لکھیے۔", choice: true },

@@ -257,6 +257,60 @@ def ur9():
             "notes": "Total 75 marks. Part I: 15 MCQs (grammar, literary terms, genres), 20 minutes. Part II (34): unseen prose passage with 8 questions (16), verses with 5 questions (10), 4 grammar/literary questions (8). Part III (26): explanation of one prose extract (5), one nazm extract (5) and one ghazal extract (5), aap beeti or roodad (6), essay or e-mail (5). 2 hours 40 minutes. The paper is SLO-based: the texts are unseen, not from textbook lessons. Paper prints in Urdu."}
 
 
+UR_H_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+
+
+def _ur_sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+    d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+         "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+    if head: d["head"] = head
+    return d
+
+
+def ur11():
+    sec = _ur_sec
+    secs = [
+        sec("A", "۱۔", [("umcq", [3], 20)], 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 24, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے چار نمبر)", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 12, 1, 1, "passage", "درج ذیل نظمیہ اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔ (ہر سوال کے چار نمبر)"),
+        sec("Q2c", "(ج)", [("ughazq", [2], 1)], 4, 1, 1, "passage", "درج ذیل غزلیہ اشعار پڑھ کر سوالات کے جوابات لکھیے۔ (ہر سوال کے دو نمبر)"),
+        sec("Q2d", "(د)", [("ugram", [3], 4)], 2, 4, 4, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
+        sec("Q3", "۳۔", [("unasr", [1], 2)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
+        sec("Q4", "۴۔", [("unazm", [2], 2)], 7, 2, 1, "or", "درج ذیل نظمیہ اشعار میں سے کسی ایک جز کی تشریح کریں۔ نظم کا عنوان اور شاعر کا نام بھی لکھیے۔"),
+        sec("Q5", "۵۔", [("ughazal", [2], 1)], 9, 1, 1, "passage", "درج ذیل غزلیہ اشعار کی تشریح کیجیے۔ (ہر شعر کے تین نمبر)"),
+        sec("Q6", "۶۔", [("darkhwast", [4], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر درخواست لکھیے۔"),
+        sec("Q7", "۷۔", [("urapat", [4], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر رپورٹ لکھیے۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "urdu", "label": "Urdu", "class": 11, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 25, "subjective_min": 155},
+            "source": "FBISE Model Question Paper, Urdu (Compulsory) HSSC-I (SLO-based)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR_H_UNITS], "sections": secs,
+            "notes": "Total 100 marks, 3 hours (25 minutes for Section A assumed). Section A: 20 MCQs on grammar, literary terms and genres. Section B (48): unseen prose passage with 6 questions of 4 marks (24), nazm verses with 3 questions of 4 marks (12), ghazal verses with 2 questions of 2 marks (4), 4 grammar/literary questions of 2 marks (8). Section C (32): explanation of one prose extract (6), one nazm extract (7), three ghazal couplets (9), an application (5) and a report (5), each writing task with a choice. The texts are unseen, not from textbook lessons; the marks split was read from a scanned model paper and may differ slightly. Paper prints in Urdu."}
+
+
+def ur12():
+    sec = _ur_sec
+    secs = [
+        sec("A", "۱۔", [("umcq", [3], 20)], 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 18, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 9, 1, 1, "passage", "درج ذیل نظمیہ اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔ (ہر سوال کے تین نمبر)"),
+        sec("Q2c", "(ج)", [("ughazq", [2], 1)], 6, 1, 1, "passage", "درج ذیل غزلیہ اشعار پڑھ کر سوالات کے جوابات لکھیے۔ (ہر سوال کے تین نمبر)"),
+        sec("Q2d", "(د)", [("ugram", [3], 3)], 2, 3, 3, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
+        sec("Q3", "۳۔", [("unasr", [1], 2)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
+        sec("Q4", "۴۔", [("unazm", [2], 2)], 6, 2, 1, "or", "درج ذیل نظمیہ اشعار میں سے کسی ایک جز کی تشریح کریں۔ نظم کا عنوان اور شاعر کا نام بھی لکھیے۔"),
+        sec("Q5", "۵۔", [("ughazal", [2], 1)], 9, 1, 1, "passage", "درج ذیل غزلیہ اشعار کی تشریح کیجیے۔ (ہر شعر کے تین نمبر)"),
+        sec("Q6", "۶۔", [("khat", [4], 2)], 8, 2, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر خط / ای میل / دعوت نامہ لکھیے۔"),
+        sec("Q7", "۷۔", [("umazmoon", [4], 3)], 12, 3, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر مضمون تحریر کیجیے۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "urdu", "label": "Urdu", "class": 12, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 25, "subjective_min": 155},
+            "source": "FBISE Model Question Paper, Urdu (Compulsory) HSSC-II (SLO-based)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR_H_UNITS], "sections": secs,
+            "notes": "Total 100 marks, 3 hours (the split between Section A and the rest is not stated; 25 + 155 minutes assumed). Section A: 20 MCQs. Section B (39): unseen prose passage with 6 questions of 3 marks (18), nazm verses with 3 questions (9), ghazal verses with 2 questions (6), 3 grammar/literary questions of 2 marks (6). Section C (41): explanation of one prose extract (6), one nazm extract (6), three ghazal couplets (9), a letter / e-mail / invitation with a choice (8) and an essay on one of three topics (12). The texts are unseen. Paper prints in Urdu."}
+
+
 IS9_UNITS = [(1, "قرآن مجید"), (2, "حدیث و سنت"), (3, "سیرتِ طیبہ"), (4, "ایمانیات و عبادات"), (5, "اخلاق و آداب"), (6, "احکام و معاملات"),
              (7, "سیرتِ صحابہ و صحابیات"), (8, "اسلامی تعلیمات اور عصرِ حاضر"), (9, "مشاہیرِ اسلام")]
 
@@ -605,7 +659,7 @@ def m9():
                    "", mcq_mark=0.75, n_mcq=48, n_straight=32, total=75)
 
 
-out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11()]}
+out = {"board": "federal", "exam": "FBISE SSC annual examination", "generated": "scripts/build_patterns_federal.py", "patterns": [cs9(), ph9(), ch9(), bio9(), m9(), en9(), ur9(), is9(), tq9(), cs12(), ph12(), ch12(), bio12(), m12(), ps12(), tq12(), en12(), cs11(), ph11(), m11(), ch11(), bio11(), en11(), is11(), tq11(), ur11(), ur12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-federal.json")
 json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
 print("ok", path)

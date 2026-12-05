@@ -281,7 +281,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
       </>
     ) : q.kind === "rtc" || q.kind === "fstanza" || q.kind === "fpoemq" ? <div className="stanza">{q.q}</div>
       : q.kind === "ftrans" || q.kind === "fpassage" || q.kind === "fprep" || q.kind === "wordform" || q.kind === "edit" || q.kind === "fnarr" ? <div className="block">{q.q}</div>
-      : q.kind === "sher" || q.kind === "sher_g" || q.kind === "upoemq" || q.kind === "unazm" || q.kind === "ughazal" ? <div className="stanza sher">{q.q}</div>
+      : q.kind === "sher" || q.kind === "sher_g" || q.kind === "upoemq" || q.kind === "ughazq" || q.kind === "unazm" || q.kind === "ughazal" ? <div className="stanza sher">{q.q}</div>
       : q.kind === "upassage" || q.kind === "unasr" ? <div className="block">{q.q}</div>
       : q.kind === "ayat" || q.kind === "word" ? <span className="arb" lang="ar">{q.q}</span>
       : q.kind === "phrase" || q.kind === "hadith" || q.kind === "ihadith" || q.kind === "iquran" || q.kind === "tayat" || q.kind === "tlafz" ? <>{arabic(q.q)}</>
