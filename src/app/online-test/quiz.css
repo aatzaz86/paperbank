@@ -22,8 +22,26 @@
 .quiz-btn:disabled{opacity:.5;cursor:not-allowed}
 
 /* Running */
-.quiz-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted);font-weight:600;margin-bottom:8px}
+.quiz-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-weight:600;margin-bottom:8px}
 .quiz-live{color:var(--green)}
+.quiz-timer{font-variant-numeric:tabular-nums}
+.quiz-timer.low{color:#e05a5a}
+
+/* timed toggle + best badge */
+.quiz-best-badge{margin:0 0 16px;padding:10px 14px;background:color-mix(in srgb,var(--accent) 14%,var(--panel));border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:10px;font-size:14px;color:var(--ink)}
+
+/* result actions + best */
+.quiz-newbest{display:inline-block;background:color-mix(in srgb,var(--accent) 20%,var(--panel));color:var(--ink);font-weight:700;padding:6px 16px;border-radius:100px;margin:0 0 6px}
+.quiz-best-line{color:var(--muted);font-size:14px;margin:0 0 8px}
+.quiz-result-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 26px}
+
+/* recent tests (personal leaderboard) */
+.quiz-recent{margin-top:34px}
+.quiz-recent h2{font-size:20px;color:var(--ink);margin:0 0 12px}
+.quiz-recent-list{display:flex;flex-direction:column;gap:6px}
+.quiz-recent-row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:14px}
+.quiz-recent-label{color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.quiz-recent-score{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;flex:none}
 .quiz-bar{height:6px;background:var(--line);border-radius:100px;overflow:hidden;margin-bottom:22px}
 .quiz-bar-fill{height:100%;background:var(--green);border-radius:100px;transition:width .25s}
 .quiz-q{font-size:21px;line-height:1.4;color:var(--ink);margin:0 0 20px;font-weight:700}

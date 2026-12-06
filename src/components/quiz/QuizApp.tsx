@@ -3,9 +3,11 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, getPattern, listSubjects } from "@/lib/bank";
 import { buildQuiz, quizAvailable, type QuizQuestion } from "@/lib/quiz";
+import { getBest, getRecent, fmtClock } from "@/lib/quizStore";
 import { Quiz } from "./Quiz";
 
 const COUNTS = [10, 20, 30];
+const SEC_PER_Q = 45; // timed mode: 45 seconds per question
 
 export function QuizApp() {
   const all = useMemo(() => listSubjects().filter((s) => s.available), []);
@@ -14,7 +16,12 @@ export function QuizApp() {
   const [subject, setSubject] = useState<string | null>(null);
   const [chapters, setChapters] = useState<number[]>([]);
   const [count, setCount] = useState(15);
+  const [timed, setTimed] = useState(false);
   const [quiz, setQuiz] = useState<QuizQuestion[] | null>(null);
+  const [mounted, setMounted] = useState(false);
+
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  useEffect(() => setMounted(true), []);
 
   // Deep link: /online-test?board=punjab&cls=9&subject=physics
   useEffect(() => {
@@ -52,11 +59,16 @@ export function QuizApp() {
         <Quiz
           questions={quiz}
           title={`${bi.name} ${cls}th Class ${entry?.label ?? ""} — Online Test`}
+          subjectKey={key!}
+          timedTotal={timed ? quiz.length * SEC_PER_Q : undefined}
           onRestart={() => setQuiz(null)}
         />
       </div>
     );
   }
+
+  const best = mounted && key ? getBest(key) : null;
+  const recent = mounted ? getRecent() : [];
 
   return (
     <div className="quiz-wrap">
@@ -171,10 +183,48 @@ export function QuizApp() {
           </div>
         )}
 
+        {/* Timed mode */}
+        {key && (
+          <div className="quiz-field">
+            <label>Mode</label>
+            <div className="quiz-chips">
+              <button className={`quiz-chip ${!timed ? "on" : ""}`} onClick={() => setTimed(false)}>
+                Practice (no timer)
+              </button>
+              <button className={`quiz-chip ${timed ? "on" : ""}`} onClick={() => setTimed(true)}>
+                ⏱ Timed ({SEC_PER_Q}s / question)
+              </button>
+            </div>
+          </div>
+        )}
+
+        {key && best && (
+          <p className="quiz-best-badge">
+            🏆 Your best for this subject: <b>{best.score}/{best.total}</b> ({best.pct}%)
+          </p>
+        )}
+
         {key && (
           <button className="quiz-btn primary lg" onClick={start} disabled={realCount < 1}>
-            Start Test ({realCount} questions) →
+            Start {timed ? "Timed " : ""}Test ({realCount} questions) →
           </button>
+        )}
+
+        {/* Personal leaderboard */}
+        {recent.length > 0 && (
+          <div className="quiz-recent">
+            <h2>Your recent tests</h2>
+            <div className="quiz-recent-list">
+              {recent.map((r, i) => (
+                <div key={i} className="quiz-recent-row">
+                  <span className="quiz-recent-label">{r.label.replace(" — Online Test", "")}</span>
+                  <span className="quiz-recent-score">
+                    {r.score}/{r.total} · {r.pct}% · {fmtClock(r.seconds)}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         )}
 
         {!key && (

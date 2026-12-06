@@ -1,18 +1,64 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { QuizQuestion } from "@/lib/quiz";
+import { recordAttempt, fmtClock, type Attempt } from "@/lib/quizStore";
+import { SITE } from "@/lib/seo";
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
-export function Quiz({ questions, title, onRestart }: { questions: QuizQuestion[]; title: string; onRestart: () => void }) {
+export function Quiz({
+  questions,
+  title,
+  subjectKey,
+  timedTotal,
+  onRestart,
+}: {
+  questions: QuizQuestion[];
+  title: string;
+  subjectKey: string;
+  timedTotal?: number; // seconds; if set, the test is a countdown and auto-submits at 0
+  onRestart: () => void;
+}) {
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<(number | null)[]>(() => questions.map(() => null));
   const [done, setDone] = useState(false);
+  const [elapsed, setElapsed] = useState(0);
+  const [final, setFinal] = useState<{ seconds: number; isNewBest: boolean; best: Attempt } | null>(null);
+  const [copied, setCopied] = useState(false);
+  const startRef = useRef(0);
+
+  // Start the clock when the test mounts (Date.now() must not run during render).
+  useEffect(() => {
+    startRef.current = Date.now();
+  }, []);
 
   const q = questions[idx];
   const chosen = picked[idx];
   const answered = chosen !== null;
   const score = picked.reduce<number>((n, p, i) => (p === questions[i].answer ? n + 1 : n), 0);
+
+  // Tick the clock until the test is finished.
+  useEffect(() => {
+    if (done) return;
+    const t = setInterval(() => setElapsed(Math.floor((Date.now() - startRef.current) / 1000)), 1000);
+    return () => clearInterval(t);
+  }, [done]);
+
+  // Timed mode: finish automatically when the clock runs out.
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (timedTotal && !done && elapsed >= timedTotal) setDone(true);
+  }, [elapsed, timedTotal, done]);
+
+  // Record the attempt once, when the test finishes.
+  useEffect(() => {
+    if (!done || final) return;
+    const seconds = Math.min(Math.floor((Date.now() - startRef.current) / 1000), timedTotal ?? 1e9);
+    const pct = Math.round((score / questions.length) * 100);
+    const res = recordAttempt(subjectKey, title, { score, total: questions.length, pct, seconds, date: Date.now() });
+    setFinal({ seconds, ...res });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [done]);
 
   function choose(oi: number) {
     if (answered) return;
@@ -22,6 +68,29 @@ export function Quiz({ questions, title, onRestart }: { questions: QuizQuestion[
     if (idx + 1 < questions.length) setIdx(idx + 1);
     else setDone(true);
   }
+  async function share() {
+    const pct = Math.round((score / questions.length) * 100);
+    const text = `I scored ${score}/${questions.length} (${pct}%) on ${title} 📄`;
+    const url = `${SITE.url}/online-test`;
+    try {
+      if (typeof navigator !== "undefined" && navigator.share) {
+        await navigator.share({ title: `${SITE.name} Online Test`, text, url });
+        return;
+      }
+    } catch {
+      /* user cancelled share */
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      /* ignore */
+    }
+  }
+
+  const remaining = timedTotal ? Math.max(0, timedTotal - elapsed) : null;
 
   if (done) {
     const pct = Math.round((score / questions.length) * 100);
@@ -35,7 +104,23 @@ export function Quiz({ questions, title, onRestart }: { questions: QuizQuestion[
           </div>
         </div>
         <h2>{msg}</h2>
-        <p className="quiz-pct">You scored {pct}%</p>
+        <p className="quiz-pct">
+          You scored {pct}% {final && <>· Time {fmtClock(final.seconds)}</>}
+        </p>
+        {final?.isNewBest && <div className="quiz-newbest">🏆 New personal best!</div>}
+        {final && !final.isNewBest && (
+          <p className="quiz-best-line">Your best: {final.best.score}/{final.best.total} ({final.best.pct}%)</p>
+        )}
+
+        <div className="quiz-result-actions">
+          <button className="quiz-btn primary" onClick={onRestart}>
+            Try another test →
+          </button>
+          <button className="quiz-btn" onClick={share}>
+            {copied ? "Link copied ✓" : "Share score"}
+          </button>
+        </div>
+
         <div className="quiz-review">
           {questions.map((qq, i) => {
             const p = picked[i];
@@ -56,6 +141,7 @@ export function Quiz({ questions, title, onRestart }: { questions: QuizQuestion[
                       · You chose: <span className="wrong">{qq.options[p]}</span>
                     </>
                   )}
+                  {p === null && <> · Not answered</>}
                 </div>
                 {qq.why && <div className="quiz-rev-why">{qq.why}</div>}
               </div>
@@ -74,6 +160,9 @@ export function Quiz({ questions, title, onRestart }: { questions: QuizQuestion[
       <div className="quiz-top">
         <span className="quiz-count">
           Question {idx + 1} of {questions.length}
+        </span>
+        <span className={`quiz-timer ${remaining !== null && remaining <= 10 ? "low" : ""}`}>
+          ⏱ {fmtClock(remaining !== null ? remaining : elapsed)}
         </span>
         <span className="quiz-live">Score: {score}</span>
       </div>
