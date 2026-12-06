@@ -9,6 +9,7 @@ export const SITE = {
   domain: "paperbank.pk",
   url: "https://paperbank.pk",
   tagline: "Board-Pattern Papers & Online Tests for Pakistani Students",
+  headerTagline: "Papers • Guess Papers • Online Tests",
   description:
     "Board-pattern exam papers, model papers & online tests for Punjab, Federal and Sindh boards — all classes and subjects, on the 2027 syllabus. Free to start.",
   locale: "en_PK",
