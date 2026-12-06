@@ -148,28 +148,20 @@ export function App() {
   if (view === "remix") crumbs.push({ label: "Remix" });
 
   const header = (
-    <header className={`top no-print${board ? " small" : ""}`}>
-      <div className="topbar">
-        <h1>
-          <Link href="/" className="brandlink">
-            📄 PaperBank
+    <header className={`top no-print small`}>
+      <nav aria-label="Steps" className="crumbs">
+        <span>
+          <Link href="/" className="crumb-home">
+            Home
           </Link>
-        </h1>
-        <Link href="/" className="tohome">
-          ← Back to site
-        </Link>
-      </div>
-      {!board && <p>Board-pattern test papers for Pakistani schools, in under a minute.</p>}
-      {board && (
-        <nav aria-label="Steps" className="crumbs">
-          {crumbs.map((c, i) => (
-            <span key={i}>
-              {i > 0 && <span className="sep">›</span>}
-              {c.on ? <button type="button" onClick={c.on}>{c.label}</button> : <b>{c.label}</b>}
-            </span>
-          ))}
-        </nav>
-      )}
+        </span>
+        {crumbs.map((c, i) => (
+          <span key={i}>
+            <span className="sep">›</span>
+            {c.on ? <button type="button" onClick={c.on}>{c.label}</button> : <b>{c.label}</b>}
+          </span>
+        ))}
+      </nav>
     </header>
   );
 

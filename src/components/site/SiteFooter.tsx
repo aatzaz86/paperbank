@@ -26,13 +26,21 @@ export function SiteFooter() {
         <div className="footer-links">
           <h4>Product</h4>
           <Link href="/generator">Paper Generator</Link>
-          <Link href="/#features">Features</Link>
+          <Link href="/online-test">Online Test</Link>
           <Link href="/#pricing">Pricing</Link>
+        </div>
+        <div className="footer-links">
+          <h4>Company</h4>
+          <Link href="/about">About Us</Link>
+          <Link href="/contact">Contact Us</Link>
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms">Terms of Service</Link>
+          <Link href="/disclaimer">Disclaimer</Link>
         </div>
         <div className="footer-links">
           <h4>Contact</h4>
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-          <a href={SITE.whatsapp}>WhatsApp</a>
+          <a href={SITE.whatsapp}>WhatsApp: {SITE.whatsappDisplay}</a>
         </div>
       </div>
       <div className="footer-bottom">

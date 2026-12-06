@@ -81,7 +81,8 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 
 /* breadcrumbs */
 .crumbs{display:flex;flex-wrap:wrap;gap:2px 6px;align-items:center;margin-top:4px;font-size:15px}
-.crumbs button{background:none;border:0;color:#cfe5d9;font:inherit;padding:6px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.crumbs button,.crumbs .crumb-home{background:none;border:0;color:#cfe5d9;font:inherit;padding:6px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.crumbs .crumb-home{text-decoration:underline}
 .crumbs b{color:#fff;font-weight:600}
 .crumbs .sep{color:#8fb3a2;margin:0 4px}
 .top.small{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}

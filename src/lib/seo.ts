@@ -14,7 +14,8 @@ export const SITE = {
   locale: "en_PK",
   twitter: "@paperbankpk",
   email: "hello@paperbank.pk",
-  whatsapp: "https://wa.me/923001234567",
+  whatsapp: "https://wa.me/923009669317",
+  whatsappDisplay: "0300 9669317",
 } as const;
 
 // ---- Coming-soon boards (structure + SEO presence before the question banks are built) ----
