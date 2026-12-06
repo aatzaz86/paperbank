@@ -1,6 +1,7 @@
 "use client";
 // App flow: Board → Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { BOARDS, boardInfo, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
 import { buildCustomPaper, DEFAULT_CUSTOM, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
@@ -148,7 +149,16 @@ export function App() {
 
   const header = (
     <header className={`top no-print${board ? " small" : ""}`}>
-      <h1>PaperKit</h1>
+      <div className="topbar">
+        <h1>
+          <Link href="/" className="brandlink">
+            📄 PaperBank
+          </Link>
+        </h1>
+        <Link href="/" className="tohome">
+          ← Back to site
+        </Link>
+      </div>
       {!board && <p>Board-pattern test papers for Pakistani schools, in under a minute.</p>}
       {board && (
         <nav aria-label="Steps" className="crumbs">
