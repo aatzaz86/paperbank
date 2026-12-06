@@ -120,6 +120,12 @@
 .cta-box{background:linear-gradient(165deg,#0b1914,#17362c);border-radius:16px;padding:30px 28px;text-align:center;margin:28px 0;color:#fff}
 .cta-box h3{margin:0 0 8px;font-size:22px;color:#fff}
 .cta-box p{color:#b9cfc4;margin:0 0 18px}
+/* Keep long CTA labels inside the box on small screens */
+.cta-box .btn-primary,.cta-box .btn-secondary{max-width:100%;white-space:normal;text-align:center;line-height:1.3}
+@media(max-width:480px){
+  .cta-box{padding:24px 18px}
+  .cta-box .btn-lg{font-size:16px;padding:13px 18px}
+}
 
 /* FAQ */
 .faq{margin:10px 0}
