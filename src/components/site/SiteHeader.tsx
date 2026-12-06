@@ -14,6 +14,7 @@ export function SiteHeader() {
           <Link href="/punjab-board">Punjab Board</Link>
           <Link href="/federal-board">Federal Board</Link>
           <Link href="/sindh-board">Sindh Board</Link>
+          <Link href="/online-test">Online Test</Link>
           <Link href="/generator">Paper Generator</Link>
         </div>
         <div className="nav-actions">

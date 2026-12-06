@@ -65,6 +65,7 @@ export default async function SubjectPage({
   const ov = pattern ? paperOverview(pattern) : null;
   const chapters = pattern?.chapters ?? [];
   const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}`;
+  const testHref = `/online-test?board=${id}&cls=${n}&subject=${subject}`;
 
   const faqs = subjectFaqs(id, n, subject, label);
 
@@ -103,9 +104,14 @@ export default async function SubjectPage({
             Generate a {label} paper now
           </h3>
           <p>Full board pattern, fresh questions every time. First paper free.</p>
-          <Link href={genHref} className="btn-primary btn-lg">
-            Create {label} Paper →
-          </Link>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
+            <Link href={genHref} className="btn-primary btn-lg">
+              Create {label} Paper →
+            </Link>
+            <Link href={testHref} className="btn-secondary btn-lg" style={{ color: "#fff", borderColor: "rgba(255,255,255,.35)" }}>
+              Take Online Test →
+            </Link>
+          </div>
         </div>
 
         {ov && (
