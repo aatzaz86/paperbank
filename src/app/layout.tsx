@@ -17,10 +17,31 @@ import "@fontsource/amiri/arabic-400.css";
 import "@fontsource/noto-nastaliq-urdu/arabic-700.css";
 import "@fontsource/noto-nastaliq-urdu/latin-400.css";
 import "./globals.css";
+import { SITE } from "@/lib/seo";
+import { organizationLd, websiteLd } from "@/lib/pageMeta";
+import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "PaperKit",
-  description: "Board-pattern test papers for Pakistani schools",
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: `${SITE.name} — ${SITE.tagline}`,
+    template: `%s | ${SITE.name}`,
+  },
+  description: SITE.description,
+  applicationName: SITE.name,
+  authors: [{ name: SITE.name, url: SITE.url }],
+  creator: SITE.name,
+  publisher: SITE.name,
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  openGraph: {
+    type: "website",
+    siteName: SITE.name,
+    locale: SITE.locale,
+    url: SITE.url,
+    title: `${SITE.name} — ${SITE.tagline}`,
+    description: SITE.description,
+  },
+  twitter: { card: "summary_large_image", site: SITE.twitter },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
@@ -36,6 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"
         />
+        <JsonLd data={[organizationLd(), websiteLd()]} />
       </head>
       <body>{children}</body>
     </html>

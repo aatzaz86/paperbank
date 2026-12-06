@@ -1,0 +1,126 @@
+// Helpers that build Next.js Metadata objects and JSON-LD graphs, so every page is unique,
+// canonical and entity-rich without repeating boilerplate.
+
+import type { Metadata } from "next";
+import { SITE } from "./seo";
+
+interface MetaInput {
+  title: string; // page title WITHOUT the site suffix
+  description: string;
+  path: string; // "/punjab-board/9th-class/physics"
+  keywords?: string[];
+}
+
+export function pageMetadata({ title, description, path, keywords }: MetaInput): Metadata {
+  const url = `${SITE.url}${path === "/" ? "" : path}`;
+  const fullTitle = path === "/" ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
+  return {
+    title: fullTitle,
+    description,
+    keywords,
+    alternates: { canonical: url },
+    openGraph: {
+      title: fullTitle,
+      description,
+      url,
+      siteName: SITE.name,
+      locale: SITE.locale,
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+      site: SITE.twitter,
+    },
+  };
+}
+
+// ---- JSON-LD builders ----
+
+export function organizationLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "@id": `${SITE.url}/#organization`,
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+    email: SITE.email,
+    areaServed: { "@type": "Country", name: "Pakistan" },
+    sameAs: [] as string[],
+  };
+}
+
+export function websiteLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE.url}/#website`,
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+    publisher: { "@id": `${SITE.url}/#organization` },
+    inLanguage: "en",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: { "@type": "EntryPoint", urlTemplate: `${SITE.url}/search?q={search_term_string}` },
+      "query-input": "required name=search_term_string",
+    },
+  };
+}
+
+export function softwareAppLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": `${SITE.url}/#app`,
+    name: `${SITE.name} Paper Generator`,
+    url: `${SITE.url}/generator`,
+    applicationCategory: "EducationalApplication",
+    operatingSystem: "Any (web browser)",
+    description:
+      "Generate unlimited board-pattern exam papers, model papers and online tests for Pakistani boards.",
+    offers: { "@type": "Offer", price: "0", priceCurrency: "PKR" },
+    publisher: { "@id": `${SITE.url}/#organization` },
+  };
+}
+
+export function breadcrumbLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: it.name,
+      item: `${SITE.url}${it.path === "/" ? "" : it.path}`,
+    })),
+  };
+}
+
+export function faqLd(faqs: { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+export function courseLd(opts: { name: string; description: string; path: string; subject: string }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: opts.name,
+    description: opts.description,
+    url: `${SITE.url}${opts.path}`,
+    about: opts.subject,
+    inLanguage: "en",
+    provider: { "@id": `${SITE.url}/#organization` },
+    isAccessibleForFree: true,
+  };
+}

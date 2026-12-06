@@ -1,0 +1,27 @@
+import type { MetadataRoute } from "next";
+import { SITE, seoBoards, seoClasses, allSeoSubjects } from "@/lib/seo";
+
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+  const entry = (path: string, priority: number, freq: MetadataRoute.Sitemap[number]["changeFrequency"]) => ({
+    url: `${SITE.url}${path === "/" ? "" : path}`,
+    lastModified: now,
+    changeFrequency: freq,
+    priority,
+  });
+
+  const urls: MetadataRoute.Sitemap = [
+    entry("/", 1.0, "weekly"),
+    entry("/generator", 0.9, "weekly"),
+  ];
+
+  for (const b of seoBoards()) {
+    urls.push(entry(b.path, 0.8, "weekly"));
+    for (const c of seoClasses(b.id)) urls.push(entry(c.path, 0.7, "weekly"));
+  }
+  for (const s of allSeoSubjects()) urls.push(entry(s.path, 0.8, "weekly"));
+
+  return urls;
+}

@@ -1,0 +1,220 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import "../../../site.css";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { SiteFooter } from "@/components/site/SiteFooter";
+import { Breadcrumb } from "@/components/site/Breadcrumb";
+import { JsonLd } from "@/components/JsonLd";
+import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle } from "@/lib/seo";
+import { boardInfo, getPattern } from "@/lib/bank";
+import { paperOverview, fmtTime, subjectIntro, subjectFaqs } from "@/lib/seoContent";
+import { pageMetadata, breadcrumbLd, faqLd, courseLd } from "@/lib/pageMeta";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return allSeoSubjects().map((s) => ({ board: s.boardSlug, cls: s.classSlug, subject: s.subjectSlug }));
+}
+
+function resolve(board: string, cls: string, subject: string) {
+  const id = boardIdFromSlug(board);
+  const n = classFromSlug(cls);
+  if (!id || !n) return null;
+  const sub = allSeoSubjects().find((s) => s.board === id && s.cls === n && s.subject === subject);
+  return sub ? { id, n, sub } : null;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ board: string; cls: string; subject: string }>;
+}): Promise<Metadata> {
+  const { board, cls, subject } = await params;
+  const r = resolve(board, cls, subject);
+  if (!r) return {};
+  const b = boardInfo(r.id);
+  const label = r.sub.label;
+  return pageMetadata({
+    title: `${b.name} ${classTitle(r.n)} ${label} Paper — Model Paper & Online Test 2027`,
+    description: `Generate ${b.name} ${classTitle(r.n)} ${label} board-pattern papers, model papers and chapter-wise tests for 2027. Full marks, exact pairing scheme, free PDF download on PaperBank.`,
+    path: r.sub.path,
+    keywords: [
+      `${b.name} ${classTitle(r.n)} ${label} past papers`,
+      `${classTitle(r.n)} ${label} model paper 2027`,
+      `${classTitle(r.n)} ${label} guess paper`,
+      `${label} online test`,
+      `${classTitle(r.n)} ${label} paper pattern`,
+    ],
+  });
+}
+
+export default async function SubjectPage({
+  params,
+}: {
+  params: Promise<{ board: string; cls: string; subject: string }>;
+}) {
+  const { board, cls, subject } = await params;
+  const r = resolve(board, cls, subject);
+  if (!r) notFound();
+  const { id, n, sub } = r;
+  const b = boardInfo(id);
+  const label = sub.label;
+  const pattern = getPattern(subject, n, id);
+  const ov = pattern ? paperOverview(pattern) : null;
+  const chapters = pattern?.chapters ?? [];
+  const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}`;
+
+  const faqs = subjectFaqs(id, n, subject, label);
+
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: b.name, path: `/${board}` },
+    { name: classTitle(n), path: `/${board}/${cls}` },
+    { name: label, path: sub.path },
+  ];
+
+  const ld: object[] = [
+    breadcrumbLd(crumbs),
+    faqLd(faqs),
+    courseLd({
+      name: `${b.name} ${classTitle(n)} ${label}`,
+      description: `Board-pattern papers, model papers and tests for ${b.name} ${classTitle(n)} ${label}, built on the ${b.syllabus}.`,
+      path: sub.path,
+      subject: label,
+    }),
+  ];
+
+  return (
+    <div className="site">
+      <JsonLd data={ld} />
+      <SiteHeader />
+      <Breadcrumb items={crumbs} />
+
+      <main className="doc">
+        <h1>
+          {b.name} {classTitle(n)} {label} — Model Paper &amp; Online Test (2027)
+        </h1>
+        <p className="lede">{subjectIntro(id, n, label, ov ?? { totalMarks: 0, timeMin: 0, mcqCount: 0, chapterCount: chapters.length, rows: [], isChapterPaper: false })}</p>
+
+        <div className="cta-box">
+          <h3>
+            Generate a {label} paper now
+          </h3>
+          <p>Full board pattern, fresh questions every time. First paper free.</p>
+          <Link href={genHref} className="btn-primary btn-lg">
+            Create {label} Paper →
+          </Link>
+        </div>
+
+        {ov && (
+          <>
+            <div className="stats">
+              <div className="stat">
+                <div className="n">{ov.totalMarks}</div>
+                <div className="l">Total marks</div>
+              </div>
+              <div className="stat">
+                <div className="n">{fmtTime(ov.timeMin)}</div>
+                <div className="l">Time allowed</div>
+              </div>
+              {ov.mcqCount > 0 && (
+                <div className="stat">
+                  <div className="n">{ov.mcqCount}</div>
+                  <div className="l">MCQs</div>
+                </div>
+              )}
+              <div className="stat">
+                <div className="n">{ov.chapterCount}</div>
+                <div className="l">Chapters in syllabus</div>
+              </div>
+            </div>
+
+            {ov.rows.length > 0 && (
+              <>
+                <h2>
+                  {b.name} {classTitle(n)} {label} Paper Pattern 2027
+                </h2>
+                <p>
+                  The {label} paper is of {ov.totalMarks} marks, to be solved in {fmtTime(ov.timeMin)}. It follows the
+                  official {b.syllabus}:
+                </p>
+                <table className="ptable">
+                  <thead>
+                    <tr>
+                      <th>Section</th>
+                      <th>Questions</th>
+                      <th style={{ textAlign: "right" }}>Marks</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {ov.rows.map((row) => (
+                      <tr key={row.label}>
+                        <td>{row.label}</td>
+                        <td style={{ color: "var(--muted)" }}>{row.detail}</td>
+                        <td className="num">{row.marks}</td>
+                      </tr>
+                    ))}
+                    <tr className="total">
+                      <td>Total</td>
+                      <td></td>
+                      <td className="num">{ov.totalMarks}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </>
+            )}
+          </>
+        )}
+
+        {chapters.length > 0 && (
+          <>
+            <h2>
+              {label} Syllabus — {classTitle(n)} ({b.name})
+            </h2>
+            <p>
+              Papers are generated from the following chapters. Chapters removed from the 2027 syllabus are marked and
+              excluded by default.
+            </p>
+            <div className="chips">
+              {chapters.map((c) => (
+                <span key={c.no} className={`chip ${c.excluded ? "excluded" : ""}`}>
+                  {c.no}. {c.name}
+                </span>
+              ))}
+            </div>
+          </>
+        )}
+
+        <h2>What you can create</h2>
+        <p>
+          With PaperBank you can build a full {label} board paper, a half-book test, or a chapter-wise class test — in
+          English medium, Urdu medium, or both. Every paper can be downloaded as a print-ready PDF or an editable Word
+          file, and the answer key is generated alongside.
+        </p>
+
+        <div className="cta-box">
+          <h3>Ready to start?</h3>
+          <p>
+            Create your {b.name} {classTitle(n)} {label} paper in seconds.
+          </p>
+          <Link href={genHref} className="btn-primary btn-lg">
+            Create {label} Paper — Free →
+          </Link>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div className="faq">
+          {faqs.map((f) => (
+            <details key={f.q}>
+              <summary>{f.q}</summary>
+              <div className="ans">{f.a}</div>
+            </details>
+          ))}
+        </div>
+      </main>
+
+      <SiteFooter />
+    </div>
+  );
+}

@@ -1,6 +1,6 @@
 "use client";
 // App flow: Board → Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { BOARDS, boardInfo, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
 import { buildCustomPaper, DEFAULT_CUSTOM, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
@@ -63,6 +63,24 @@ export function App() {
   const [typeChs, setTypeChs] = useState<TypeChapters>({}); // test: chapters for each type of question
   const [testSize, setTestSize] = useState<TestSize>(TEST_SIZES.chapter);
   const [testOpts, setTestOpts] = useState<CustomOptions>(TEST_OPTIONS.chapter);
+
+  // Deep link from the SEO pages: /generator?board=punjab&cls=9&subject=physics preselects the book.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const q = new URLSearchParams(window.location.search);
+    const qb = q.get("board"), qc = q.get("cls"), qs = q.get("subject");
+    if (!qb && !qc && !qs) return;
+    const match = allSubjects.find((s) => s.board === qb && String(s.cls) === qc && s.subject === qs);
+    if (match) {
+      setBoard(match.board);
+      setCls(match.cls);
+      setBook(match);
+    } else if (qb && BOARDS.some((b) => b.id === qb)) {
+      setBoard(qb);
+      if (qc) setCls(Number(qc));
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const catalog = useMemo(() => (book ? getCatalog(book.key) : null), [book]);
   const pattern = book ? getPattern(book.subject, book.cls, book.board) : null;
