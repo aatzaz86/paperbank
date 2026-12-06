@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle } from "@/lib/seo";
 import { boardInfo, getPattern } from "@/lib/bank";
 import { paperOverview, fmtTime, subjectIntro, subjectFaqs } from "@/lib/seoContent";
+import { pastPapersList, importantQuestions } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd, courseLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -66,6 +67,9 @@ export default async function SubjectPage({
   const chapters = pattern?.chapters ?? [];
   const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}`;
   const testHref = `/online-test?board=${id}&cls=${n}&subject=${subject}`;
+  const hasPastPapers = pastPapersList(sub.key).length > 0;
+  const iq = importantQuestions(sub.key);
+  const hasGuess = iq.mcq.length + iq.short.length + iq.long.length > 0;
 
   const faqs = subjectFaqs(id, n, subject, label);
 
@@ -199,6 +203,33 @@ export default async function SubjectPage({
           English medium, Urdu medium, or both. Every paper can be downloaded as a print-ready PDF or an editable Word
           file, and the answer key is generated alongside.
         </p>
+
+        {(hasPastPapers || hasGuess) && (
+          <>
+            <h2>More for {label}</h2>
+            <div className="subj-grid">
+              {hasPastPapers && (
+                <Link href={`${sub.path}/past-papers`} className="subj-card">
+                  <span className="t">Past Papers</span>
+                  <span className="m">Real board papers to solve or remix</span>
+                  <span className="m">Open →</span>
+                </Link>
+              )}
+              {hasGuess && (
+                <Link href={`${sub.path}/guess-paper`} className="subj-card">
+                  <span className="t">Guess Paper</span>
+                  <span className="m">Most important &amp; most repeated questions</span>
+                  <span className="m">Open →</span>
+                </Link>
+              )}
+              <Link href={testHref} className="subj-card">
+                <span className="t">Online Test</span>
+                <span className="m">Free MCQ test with instant score</span>
+                <span className="m">Open →</span>
+              </Link>
+            </div>
+          </>
+        )}
 
         <div className="cta-box">
           <h3>Ready to start?</h3>

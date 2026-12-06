@@ -71,11 +71,18 @@ export function App() {
     const qb = q.get("board"), qc = q.get("cls"), qs = q.get("subject");
     if (!qb && !qc && !qs) return;
     const match = allSubjects.find((s) => s.board === qb && String(s.cls) === qc && s.subject === qs);
+    const qview = q.get("view"); // "oldpapers" | "board"
+    const qsrc = q.get("src"); // "board" = guess paper
     /* eslint-disable react-hooks/set-state-in-effect */
     if (match) {
       setBoard(match.board);
       setCls(match.cls);
       setBook(match);
+      if (qview === "oldpapers") setView("oldpapers");
+      else if (qview === "board") {
+        setView("board");
+        if (qsrc === "board" || qsrc === "mix") setBoardSrc(qsrc);
+      }
     } else if (qb && BOARDS.some((b) => b.id === qb)) {
       setBoard(qb);
       if (qc) setCls(Number(qc));
