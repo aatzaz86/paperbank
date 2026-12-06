@@ -6,18 +6,28 @@ import { SITE } from "@/lib/seo";
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
+/** Render question text: strip code fences and turn **word** into bold (English vocabulary items). */
+function fmtText(t: string) {
+  const clean = t.replace(/```/g, "");
+  return clean.split(/(\*\*[^*]+\*\*)/g).map((p, i) =>
+    p.startsWith("**") && p.endsWith("**") ? <b key={i}>{p.slice(2, -2)}</b> : <span key={i}>{p}</span>,
+  );
+}
+
 export function Quiz({
   questions,
   title,
   subjectKey,
   timedTotal,
   onRestart,
+  onRetryWrong,
 }: {
   questions: QuizQuestion[];
   title: string;
   subjectKey: string;
   timedTotal?: number; // seconds; if set, the test is a countdown and auto-submits at 0
   onRestart: () => void;
+  onRetryWrong?: (qs: QuizQuestion[]) => void;
 }) {
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<(number | null)[]>(() => questions.map(() => null));
@@ -116,6 +126,14 @@ export function Quiz({
           <button className="quiz-btn primary" onClick={onRestart}>
             Try another test →
           </button>
+          {onRetryWrong && score < questions.length && (
+            <button
+              className="quiz-btn"
+              onClick={() => onRetryWrong(questions.filter((_, i) => picked[i] !== questions[i].answer))}
+            >
+              Retry wrong ({questions.length - score})
+            </button>
+          )}
           <button className="quiz-btn" onClick={share}>
             {copied ? "Link copied ✓" : "Share score"}
           </button>
@@ -130,7 +148,7 @@ export function Quiz({
                 <div className="quiz-rev-q">
                   <span className="quiz-rev-ic">{ok ? "✓" : "✗"}</span>
                   <span>
-                    {i + 1}. {qq.q.replace(/```/g, "")}
+                    {i + 1}. {fmtText(qq.q)}
                   </span>
                 </div>
                 <div className="quiz-rev-a">
@@ -171,7 +189,7 @@ export function Quiz({
       </div>
 
       <h2 className="quiz-q" dir="auto">
-        {q.q.replace(/```/g, "")}
+        {fmtText(q.q)}
       </h2>
 
       <div className="quiz-opts">
@@ -185,7 +203,7 @@ export function Quiz({
           return (
             <button key={oi} className={cls} onClick={() => choose(oi)} disabled={answered} dir="auto">
               <span className="quiz-opt-l">{LETTERS[oi]}</span>
-              <span className="quiz-opt-t">{o}</span>
+              <span className="quiz-opt-t">{fmtText(o)}</span>
               {answered && oi === q.answer && <span className="quiz-opt-mk">✓</span>}
               {answered && oi === chosen && oi !== q.answer && <span className="quiz-opt-mk">✗</span>}
             </button>

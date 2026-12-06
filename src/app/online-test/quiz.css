@@ -4,6 +4,15 @@
 /* Setup */
 .quiz-setup h1{font-size:clamp(28px,4.5vw,40px);margin:6px 0 10px;color:var(--ink);letter-spacing:-.02em}
 .quiz-intro{color:var(--muted);font-size:17px;line-height:1.6;margin:0 0 24px}
+/* Daily Challenge card */
+.quiz-daily{display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;background:linear-gradient(135deg,#17362c,#1f4f3d);border:0;border-radius:14px;padding:16px 18px;margin:0 0 24px;color:#fff;transition:transform .1s,box-shadow .15s}
+.quiz-daily:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.quiz-daily-ic{font-size:28px;flex:none}
+.quiz-daily-txt{flex:1;display:flex;flex-direction:column;gap:2px}
+.quiz-daily-txt strong{font-size:17px}
+.quiz-daily-txt span{font-size:13px;color:#b9cfc4}
+.quiz-daily-go{flex:none;background:#f2c94c;color:#1d1a0c;font-weight:700;font-size:14px;padding:8px 14px;border-radius:100px}
+
 .quiz-field{margin:0 0 20px}
 .quiz-field>label{display:block;font-size:14px;font-weight:600;color:var(--muted);margin:0 0 8px}
 .quiz-chips{display:flex;flex-wrap:wrap;gap:8px}

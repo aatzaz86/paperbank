@@ -2,12 +2,19 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, getPattern, listSubjects } from "@/lib/bank";
-import { buildQuiz, quizAvailable, type QuizQuestion } from "@/lib/quiz";
+import { buildQuiz, quizAvailable, buildDailyChallenge, todayKey, type QuizQuestion } from "@/lib/quiz";
 import { getBest, getRecent, fmtClock } from "@/lib/quizStore";
+import type { Difficulty } from "@/lib/types";
 import { Quiz } from "./Quiz";
 
 const COUNTS = [10, 20, 30];
 const SEC_PER_Q = 45; // timed mode: 45 seconds per question
+const DIFFS: { id: Difficulty | null; label: string }[] = [
+  { id: null, label: "All" },
+  { id: "easy", label: "Easy" },
+  { id: "medium", label: "Medium" },
+  { id: "hard", label: "Hard" },
+];
 
 export function QuizApp() {
   const all = useMemo(() => listSubjects().filter((s) => s.available), []);
@@ -17,7 +24,9 @@ export function QuizApp() {
   const [chapters, setChapters] = useState<number[]>([]);
   const [count, setCount] = useState(15);
   const [timed, setTimed] = useState(false);
+  const [difficulty, setDifficulty] = useState<Difficulty | null>(null);
   const [quiz, setQuiz] = useState<QuizQuestion[] | null>(null);
+  const [quizMeta, setQuizMeta] = useState<{ title: string; key: string }>({ title: "", key: "" });
   const [mounted, setMounted] = useState(false);
 
   // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -39,7 +48,7 @@ export function QuizApp() {
   const entry = key ? all.find((s) => s.key === key) : null;
   const pattern = entry ? getPattern(subject!, cls!, board!) : null;
   const liveChapters = (pattern?.chapters ?? []).filter((c) => !c.excluded);
-  const available = key && entry ? quizAvailable(key, chapters.length ? chapters : null) : 0;
+  const available = key && entry ? quizAvailable(key, chapters.length ? chapters : null, difficulty) : 0;
   const maxCount = Math.min(available, 50);
   const realCount = Math.min(count, maxCount);
 
@@ -48,24 +57,40 @@ export function QuizApp() {
 
   function start() {
     if (!key) return;
-    const qz = buildQuiz(key, chapters.length ? chapters : null, realCount);
-    if (qz.length) setQuiz(qz);
+    const bi = boardInfo(board!);
+    const qz = buildQuiz(key, chapters.length ? chapters : null, realCount, difficulty);
+    if (qz.length) {
+      setQuizMeta({ title: `${bi.name} ${cls}th Class ${entry?.label ?? ""} — Online Test`, key });
+      setQuiz(qz);
+    }
+  }
+
+  function startDaily() {
+    const qz = buildDailyChallenge(10);
+    if (qz.length) {
+      setQuizMeta({ title: "Daily Challenge", key: `daily-${todayKey()}` });
+      setQuiz(qz);
+    }
   }
 
   if (quiz) {
-    const bi = boardInfo(board!);
     return (
       <div className="quiz-wrap">
         <Quiz
           questions={quiz}
-          title={`${bi.name} ${cls}th Class ${entry?.label ?? ""} — Online Test`}
-          subjectKey={key!}
-          timedTotal={timed ? quiz.length * SEC_PER_Q : undefined}
+          title={quizMeta.title}
+          subjectKey={quizMeta.key}
+          timedTotal={timed && !quizMeta.key.startsWith("daily-") ? quiz.length * SEC_PER_Q : undefined}
           onRestart={() => setQuiz(null)}
+          onRetryWrong={(qs) => {
+            if (qs.length) setQuiz([...qs]);
+          }}
         />
       </div>
     );
   }
+
+  const dailyBest = mounted ? getBest(`daily-${todayKey()}`) : null;
 
   const best = mounted && key ? getBest(key) : null;
   const recent = mounted ? getRecent() : [];
@@ -78,6 +103,19 @@ export function QuizApp() {
           Free MCQ practice tests for Punjab, Federal and Sindh boards. Pick your subject, answer the questions, and get
           your score instantly with the correct answers.
         </p>
+
+        {/* Daily Challenge */}
+        <button className="quiz-daily" onClick={startDaily}>
+          <div className="quiz-daily-ic">🔥</div>
+          <div className="quiz-daily-txt">
+            <strong>Daily Challenge</strong>
+            <span>
+              10 mixed questions · same for everyone today
+              {dailyBest ? ` · your best ${dailyBest.score}/${dailyBest.total}` : ""}
+            </span>
+          </div>
+          <span className="quiz-daily-go">Play →</span>
+        </button>
 
         {/* Board */}
         <div className="quiz-field">
@@ -157,6 +195,24 @@ export function QuizApp() {
                   }
                 >
                   {c.no}. {c.name}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Difficulty */}
+        {key && (
+          <div className="quiz-field">
+            <label>Difficulty</label>
+            <div className="quiz-chips">
+              {DIFFS.map((d) => (
+                <button
+                  key={d.label}
+                  className={`quiz-chip ${difficulty === d.id ? "on" : ""}`}
+                  onClick={() => setDifficulty(d.id)}
+                >
+                  {d.label}
                 </button>
               ))}
             </div>
