@@ -93,7 +93,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .cards.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .cards.three .cmeta{font-size:15px;line-height:1.45}
 /* steps */
-.step{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) calc(96px + env(safe-area-inset-bottom))}
+.step{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 24px}
 .stephead h2{font-size:clamp(24px,3vw,30px);margin:4px 0 2px;letter-spacing:-.01em}
 .stephead p{margin:0 0 12px;color:var(--muted)}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:10px 0}
@@ -106,7 +106,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .topics{border-top:1px solid var(--line);margin-top:6px;padding:6px 0 4px 30px}
 .topics li{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .topics .n{font-size:13px;color:var(--muted);white-space:nowrap}
-.stickybar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:nowrap;padding:7px max(4vw,16px);padding-bottom:calc(7px + env(safe-area-inset-bottom));background:var(--panel);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08);z-index:5;font-weight:600}
+.stickybar{position:sticky;bottom:12px;margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:nowrap;padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom));background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.14);z-index:5;font-weight:600}
 .stickybar>span{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .stickybar .btn.main{flex:none;white-space:nowrap;padding:9px 18px;font-size:15px}
 .btn:disabled{opacity:.5;cursor:not-allowed}
