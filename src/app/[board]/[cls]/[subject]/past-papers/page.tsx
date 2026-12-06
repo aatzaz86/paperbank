@@ -42,7 +42,7 @@ export async function generateMetadata({
   const range = `${Math.min(...yrs)}–${Math.max(...yrs)}`;
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${r.sub.label} Past Papers (${range})`,
-    description: `Solved and solvable ${b.name} ${classTitle(r.n)} ${r.sub.label} past papers from ${range}. Practise real board papers or remix them into fresh papers on the 2027 syllabus — free on PaperBank.`,
+    description: `${b.name} ${classTitle(r.n)} ${r.sub.label} past papers (${range}). Practise real board papers or remix them for the 2027 syllabus — free on PaperBank.`,
     path: `${r.sub.path}/past-papers`,
     keywords: [
       `${b.name} ${classTitle(r.n)} ${r.sub.label} past papers`,

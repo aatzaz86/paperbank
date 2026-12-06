@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const b = boardInfo(id);
   return pageMetadata({
     title: `${b.name} Past Papers, Model Papers & Online Tests 2027`,
-    description: `Generate ${b.name} board-pattern papers, model papers and online tests for every class and subject, built on the ${b.syllabus}. Free to start on PaperBank.`,
+    description: `${b.name} board-pattern papers, model papers & online tests — every class (9–12) and subject, on the 2027 syllabus. Free to start on PaperBank.`,
     path: `/${board}`,
     keywords: [`${b.name} past papers`, `${b.name} model papers`, `${b.name} guess papers 2027`, `${b.name} online test`],
   });

@@ -46,7 +46,7 @@ export async function generateMetadata({
   const b = boardInfo(r.id);
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${r.sub.label} Guess Paper 2027 — Most Important Questions`,
-    description: `The most important and most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions, from past board papers. Study the guess paper, then generate unlimited practice papers free on PaperBank.`,
+    description: `Most important & most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions from past board papers — the 2027 guess paper. Practise free on PaperBank.`,
     path: `${r.sub.path}/guess-paper`,
     keywords: [
       `${b.name} ${classTitle(r.n)} ${r.sub.label} guess paper 2027`,

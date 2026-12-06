@@ -39,7 +39,7 @@ export async function generateMetadata({
   const label = r.sub.label;
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${label} Paper — Model Paper & Online Test 2027`,
-    description: `Generate ${b.name} ${classTitle(r.n)} ${label} board-pattern papers, model papers and chapter-wise tests for 2027. Full marks, exact pairing scheme, free PDF download on PaperBank.`,
+    description: `${b.name} ${classTitle(r.n)} ${label} board-pattern papers, model papers & online tests for 2027 — on the official syllabus, with free PDF download.`,
     path: r.sub.path,
     keywords: [
       `${b.name} ${classTitle(r.n)} ${label} past papers`,
