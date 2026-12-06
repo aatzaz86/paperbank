@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import "./site.css";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
-import { SITE, seoBoards } from "@/lib/seo";
+import { SITE, seoBoards, COMING_SOON_BOARDS } from "@/lib/seo";
 import { pageMetadata, softwareAppLd, faqLd } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
@@ -95,13 +96,25 @@ export default function HomePage() {
           {boards.map((b) => (
             <Link key={b.id} href={b.path} className="board-card" style={{ textDecoration: "none" }}>
               <h3>{b.name}</h3>
-              <div className="cmeta">
-                Class {b.classes.join(", ")}
-              </div>
+              <div className="cmeta">Class {b.classes.join(", ")}</div>
               <div className="cmeta">{b.subjectCount}+ subject papers</div>
               <div style={{ marginTop: 12 }}>
                 <span className="btn-secondary btn-sm" style={{ color: "var(--green)", borderColor: "var(--green)" }}>
                   Explore {b.name} →
+                </span>
+              </div>
+            </Link>
+          ))}
+          {COMING_SOON_BOARDS.map((b) => (
+            <Link key={b.id} href={b.path} className="board-card" style={{ textDecoration: "none", opacity: 0.85 }}>
+              <h3>
+                {b.name} <span style={{ fontSize: 12, color: "var(--gold)", fontWeight: 700 }}>SOON</span>
+              </h3>
+              <div className="cmeta">Class 9, 10, 11, 12</div>
+              <div className="cmeta">Coming soon</div>
+              <div style={{ marginTop: 12 }}>
+                <span className="btn-secondary btn-sm" style={{ color: "var(--muted)", borderColor: "var(--line)" }}>
+                  Learn more →
                 </span>
               </div>
             </Link>
@@ -193,6 +206,7 @@ export default function HomePage() {
       </section>
 
       <SiteFooter />
+      <StickyCta href="/generator" label="Create Paper" />
     </div>
   );
 }

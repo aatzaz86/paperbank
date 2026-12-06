@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE, seoBoards, seoClasses, allSeoSubjects } from "@/lib/seo";
+import { SITE, seoBoards, seoClasses, allSeoSubjects, COMING_SOON_BOARDS } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const c of seoClasses(b.id)) urls.push(entry(c.path, 0.7, "weekly"));
   }
   for (const s of allSeoSubjects()) urls.push(entry(s.path, 0.8, "weekly"));
+  for (const b of COMING_SOON_BOARDS) urls.push(entry(b.path, 0.5, "monthly"));
 
   return urls;
 }

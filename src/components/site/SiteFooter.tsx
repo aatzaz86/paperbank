@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SITE, seoBoards } from "@/lib/seo";
+import { SITE, seoBoards, COMING_SOON_BOARDS } from "@/lib/seo";
 
 export function SiteFooter() {
   const boards = seoBoards();
@@ -15,6 +15,11 @@ export function SiteFooter() {
           {boards.map((b) => (
             <Link key={b.id} href={b.path}>
               {b.name}
+            </Link>
+          ))}
+          {COMING_SOON_BOARDS.map((b) => (
+            <Link key={b.id} href={b.path}>
+              {b.name} (soon)
             </Link>
           ))}
         </div>

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import "../../../site.css";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { StickyCta } from "@/components/site/StickyCta";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
 import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle } from "@/lib/seo";
@@ -215,6 +216,7 @@ export default async function SubjectPage({
       </main>
 
       <SiteFooter />
+      <StickyCta href={genHref} label={`Create ${label} Paper`} />
     </div>
   );
 }

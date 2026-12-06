@@ -17,6 +17,40 @@ export const SITE = {
   whatsapp: "https://wa.me/923001234567",
 } as const;
 
+// ---- Coming-soon boards (structure + SEO presence before the question banks are built) ----
+export interface ComingSoonBoard {
+  id: string;
+  name: string;
+  full: string;
+  covers: string;
+  syllabus: string;
+  slug: string;
+  path: string;
+}
+
+export const COMING_SOON_BOARDS: ComingSoonBoard[] = [
+  {
+    id: "kpk",
+    name: "KPK Boards",
+    full: "Khyber Pakhtunkhwa Boards (BISE Peshawar, Mardan, Abbottabad, Swat, Bannu, D.I. Khan, Kohat, Malakand)",
+    covers: "All Khyber Pakhtunkhwa boards: Peshawar, Mardan, Abbottabad, Swat, Bannu, Dera Ismail Khan, Kohat and Malakand",
+    syllabus: "KPTBB textbooks and the KP boards’ paper pattern",
+    slug: "kpk-board",
+    path: "/kpk-board",
+  },
+  {
+    id: "balochistan",
+    name: "Balochistan Board",
+    full: "Balochistan Board (BISE Quetta / BBISE)",
+    covers: "Balochistan: BISE Quetta (BBISE) and other Balochistan boards",
+    syllabus: "Balochistan Textbook Board books and the BBISE paper pattern",
+    slug: "balochistan-board",
+    path: "/balochistan-board",
+  },
+];
+
+export const comingSoonBoard = (slug: string) => COMING_SOON_BOARDS.find((b) => b.slug === slug) ?? null;
+
 // ---- Board slugs ----
 const BOARD_SLUG: Record<string, string> = {
   punjab: "punjab-board",

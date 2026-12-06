@@ -71,6 +71,7 @@ export function App() {
     const qb = q.get("board"), qc = q.get("cls"), qs = q.get("subject");
     if (!qb && !qc && !qs) return;
     const match = allSubjects.find((s) => s.board === qb && String(s.cls) === qc && s.subject === qs);
+    /* eslint-disable react-hooks/set-state-in-effect */
     if (match) {
       setBoard(match.board);
       setCls(match.cls);
@@ -79,6 +80,7 @@ export function App() {
       setBoard(qb);
       if (qc) setCls(Number(qc));
     }
+    /* eslint-enable react-hooks/set-state-in-effect */
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
