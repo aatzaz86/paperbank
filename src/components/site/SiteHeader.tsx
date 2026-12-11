@@ -10,8 +10,7 @@ export function SiteHeader() {
       <div className="nav-inner">
         <Link href="/" className="brand" aria-label={`${SITE.name} home`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.png" alt={SITE.name} className="logo-img" width={128} height={39} />
-          <span className="brand-tag">{SITE.headerTagline}</span>
+          <img src="/logo.png" alt={`${SITE.name} — Smart Exam Paper Generator`} className="logo-img" width={195} height={52} />
         </Link>
         <div className={`nav-links ${open ? "open" : ""}`}>
           <Link href="/punjab-board">Punjab Board</Link>
