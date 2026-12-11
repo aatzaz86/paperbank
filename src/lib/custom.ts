@@ -1,6 +1,6 @@
 // Papers built from questions the teacher picked, and papers rebuilt from old board papers.
 import type { Catalog } from "./catalog";
-import { liveTopicKeys, poolFor, similar } from "./catalog";
+import { liveTopicKeys, poolFor, similar, dropDuplicateMcqs } from "./catalog";
 import { rng, shuffle } from "./generator";
 import { getPattern } from "./bank";
 import type { BoardPattern, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
@@ -55,6 +55,26 @@ export const DEFAULT_CUSTOM: CustomOptions = {
 
 const chOf = (i?: QItem) => i?.ch ?? 0;
 
+
+/**
+ * All of the chosen chapters' questions, pre-selected — used by the "Exercise" option, where
+ * every question in the bank is the book's end-of-chapter exercise. The teacher can then trim it.
+ */
+export function exercisePicks(cat: Catalog, topicKeys: Set<string>): Picks {
+  const mcq = dropDuplicateMcqs(poolFor(cat, topicKeys, "mcq")).map((i) => i.id);
+  const short = poolFor(cat, topicKeys, "short").map((i) => i.id);
+  const longPool = poolFor(cat, topicKeys, "long");
+  const as = longPool.filter((i) => i.part === "a");
+  const bs = longPool.filter((i) => i.part === "b");
+  const usedB = new Set<string>();
+  const long: LongPick[] = as.map((a) => {
+    const b = bs.find((x) => x.ch === a.ch && !usedB.has(x.id)) ?? bs.find((x) => !usedB.has(x.id));
+    if (b) usedB.add(b.id);
+    return { a: a.id, b: b?.id ?? null };
+  });
+  for (const b of bs) if (!usedB.has(b.id)) long.push({ a: null, b: b.id });
+  return { mcq, short, long };
+}
 
 export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions, seed: number, cls: number, subject: string): Paper {
   const sections: PaperSection[] = [];

@@ -662,6 +662,11 @@ export function getCatalog(key: string): Catalog | null {
   return { key, bank, topics, oldPapers: src.oldPapers, urdu: src.urdu, items, byId: new Map(items.map((i) => [i.id, i])) };
 }
 
+// Subjects whose whole bank is the book's end-of-chapter exercise (so an "Exercise" paper is just
+// all of these questions). Pakistan Studies papers are set only from the book exercise.
+const EXERCISE_SUBJECTS = new Set(["punjab-10-pakstudies", "punjab-12-pakstudies", "sindh-10-pakstudies"]);
+export const isExerciseSubject = (key: string) => EXERCISE_SUBJECTS.has(key);
+
 export const topicKey = (ch: number, sec: string) => `${ch}|${sec}`;
 
 /** Label shown next to anything outside the 2027 syllabus. */

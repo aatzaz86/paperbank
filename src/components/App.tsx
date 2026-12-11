@@ -3,8 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
-import { bankWithBoard, getCatalog, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
+import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
+import { buildCustomPaper, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, Paper, QItem } from "@/lib/types";
@@ -53,6 +53,7 @@ export function App() {
   const [book, setBook] = useState<SubjectEntry | null>(null);
   const [view, setView] = useState<View>("home");
   const [topics, setTopics] = useState<Set<string>>(new Set());
+  const [exerciseMode, setExerciseMode] = useState(false); // "Exercise" card: pre-select the book's exercise questions
   const [picks, setPicks] = useState<Picks>(EMPTY);
   const [opts, setOpts] = useState<CustomOptions>(DEFAULT_CUSTOM);
   const [seed, setSeed] = useState(20261128);
@@ -130,7 +131,7 @@ export function App() {
     setView(v);
     window.scrollTo?.(0, 0);
   };
-  const reset = () => { setBook(null); setView("home"); setTopics(new Set()); setPicks(EMPTY); setOverride(null); };
+  const reset = () => { setBook(null); setView("home"); setTopics(new Set()); setPicks(EMPTY); setOverride(null); setExerciseMode(false); };
 
   // ---------- header with breadcrumbs
   const crumbs: { label: string; on?: () => void }[] = [{ label: "Boards", on: board ? () => { setBoard(null); setCls(null); reset(); } : undefined }];
@@ -263,10 +264,16 @@ export function App() {
               <span className="cname">Make a test</span>
               <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
             </button>
-            <button type="button" className="card" onClick={() => go("topics")}>
+            <button type="button" className="card" onClick={() => { setExerciseMode(false); go("topics"); }}>
               <span className="cname">Make your own paper</span>
               <span className="cmeta">{isTaskPattern(pattern) ? "Choose lessons and their parts, then pick the questions yourself. Each kind prints as its own question, like the board paper." : "Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones."}</span>
             </button>
+            {isExerciseSubject(book.key) && (
+              <button type="button" className="card" onClick={() => { setExerciseMode(true); go("topics"); }}>
+                <span className="cname">Exercise</span>
+                <span className="cmeta">Get the book&apos;s chapter exercise questions, ready-selected. Choose chapters, then print or trim the exercise.</span>
+              </button>
+            )}
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>
               <span className="cname">{bi.paperName}</span>
               <span className="cmeta">{book.board === "punjab" ? `A full ${pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.` : `A full ${pattern?.total ?? 60}-mark paper in the ${bi.name} pattern (${pattern.source?.split(",")[0] ?? bi.name}), ready in one tap.`}</span>
@@ -287,7 +294,7 @@ export function App() {
     return (
       <>
         {header}
-        <TopicPicker catalog={catalog} chapters={isTaskPattern(pattern) && catalog.topics[0]?.length ? [{ no: 0, name: pattern.print_lang === "ur" ? "اردو قواعد و انشا" : "English Grammar and Composition 9-10", excluded: false }, ...pattern.chapters] : pattern.chapters} selected={topics} onChange={setTopics} onNext={() => go("questions")} />
+        <TopicPicker catalog={catalog} chapters={isTaskPattern(pattern) && catalog.topics[0]?.length ? [{ no: 0, name: pattern.print_lang === "ur" ? "اردو قواعد و انشا" : "English Grammar and Composition 9-10", excluded: false }, ...pattern.chapters] : pattern.chapters} selected={topics} onChange={setTopics} onNext={() => { if (exerciseMode) setPicks(exercisePicks(catalog, topics)); go("questions"); }} />
       </>
     );
 
