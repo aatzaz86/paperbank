@@ -270,9 +270,9 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
         <span>Add</span>
         <NumberBox value={add[tab]} min={1} max={40} label={`How many ${unit.unit} to add`} onChange={(n) => setAdd({ ...add, [tab]: n })} />
         <span>{realLong ? (single ? "long questions" : "long questions (a + b)") : unit.unit} for me</span>
-        <button type="button" className="btn" onClick={addForMe}>Add</button>
+        <button type="button" className="btn go" onClick={addForMe}>+ Add</button>
         {catalog.oldPapers.length > 0 && <span className="hint">Most repeated board questions come first.</span>}
-        {count(tab) > 0 && <button type="button" className="link" onClick={() => { onPicks(realLong ? { ...picks, long: [] } : { ...picks, [store(tab)]: virt && tab !== "mcq" ? picks.short.filter((id) => !inTab(tab)(id)) : [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
+        {count(tab) > 0 && <button type="button" className="btn ghost" onClick={() => { onPicks(realLong ? { ...picks, long: [] } : { ...picks, [store(tab)]: virt && tab !== "mcq" ? picks.short.filter((id) => !inTab(tab)(id)) : [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
       </div>
 
       {shown.length === 0 ? (
