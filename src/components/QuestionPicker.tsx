@@ -272,7 +272,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
         <span>{realLong ? (single ? "long questions" : "long questions (a + b)") : unit.unit} for me</span>
         <button type="button" className="btn" onClick={addForMe}>Add</button>
         {catalog.oldPapers.length > 0 && <span className="hint">Most repeated board questions come first.</span>}
-        {count(tab) > 0 && <button type="button" className="link" onClick={() => { onPicks({ ...picks, [store(tab)]: virt && tab !== "mcq" ? picks.short.filter((id) => !inTab(tab)(id)) : [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
+        {count(tab) > 0 && <button type="button" className="link" onClick={() => { onPicks(realLong ? { ...picks, long: [] } : { ...picks, [store(tab)]: virt && tab !== "mcq" ? picks.short.filter((id) => !inTab(tab)(id)) : [] }); setTarget(null); }}>Clear {unit.label.toLowerCase()}</button>}
       </div>
 
       {shown.length === 0 ? (
