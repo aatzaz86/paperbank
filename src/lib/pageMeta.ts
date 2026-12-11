@@ -9,11 +9,14 @@ interface MetaInput {
   description: string;
   path: string; // "/punjab-board/9th-class/physics"
   keywords?: string[];
+  noBrand?: boolean; // skip the " | PaperBank" suffix when the title is already long
 }
 
-export function pageMetadata({ title, description, path, keywords }: MetaInput): Metadata {
+export function pageMetadata({ title, description, path, keywords, noBrand }: MetaInput): Metadata {
   const url = `${SITE.url}${path === "/" ? "" : path}`;
-  const fullTitle = path === "/" ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
+  // Keep titles short (≈60 chars) for search: home uses "PaperBank — <title>", others "<title> | PaperBank"
+  // (brand suffix dropped when the page title is already long, e.g. board/class/subject pages).
+  const fullTitle = path === "/" ? `${SITE.name} — ${title}` : noBrand ? title : `${title} | ${SITE.name}`;
   return {
     title: fullTitle,
     description,

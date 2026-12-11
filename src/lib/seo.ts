@@ -85,6 +85,12 @@ export function classContext(cls: number): string {
 // ---- Subject slugs (subject keys are already clean) ----
 export const subjectSlug = (subject: string) => subject;
 
+// Short subject labels for page <title>s (the full label can be very long).
+const TITLE_LABEL: Record<string, string> = {
+  "Computer Science & Entrepreneurship": "Computer Science",
+};
+export const titleLabel = (label: string) => TITLE_LABEL[label] ?? label;
+
 // ---- Page listing for sitemap / static params ----
 export interface SeoSubject {
   board: string; // id

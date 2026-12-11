@@ -4,7 +4,7 @@
 // Subjects whose long questions are whole questions (Pakistan Studies: one 10-mark question) have no parts.
 import { useEffect, useMemo, useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { NOT_2027, paperLabel, poolFor } from "@/lib/catalog";
+import { NOT_2027, paperLabel, poolFor, dropDuplicateMcqs } from "@/lib/catalog";
 import { addLongPart, longIds, removeLongPart, type LongPick, type Picks } from "@/lib/custom";
 import { rng, shuffle } from "@/lib/generator";
 import type { QItem, QuestionType } from "@/lib/types";
@@ -74,8 +74,9 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   const allPools = useMemo(
     () => {
       const sh = poolFor(catalog, topicKeys, "short");
-      if (!virt) return { mcq: poolFor(catalog, topicKeys, "mcq"), short: sh, long: poolFor(catalog, topicKeys, "long") };
-      return { mcq: poolFor(catalog, topicKeys, "mcq"), short: sh.filter((i) => !isVLong(i)), long: sh.filter((i) => isVLong(i)) };
+      const mcq = dropDuplicateMcqs(poolFor(catalog, topicKeys, "mcq"));
+      if (!virt) return { mcq, short: sh, long: poolFor(catalog, topicKeys, "long") };
+      return { mcq, short: sh.filter((i) => !isVLong(i)), long: sh.filter((i) => isVLong(i)) };
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [catalog, topicKeys, longKinds],

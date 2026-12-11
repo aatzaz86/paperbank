@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
-import { boardIdFromSlug, classFromSlug, classTitle } from "@/lib/seo";
+import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
 import { pastPaperSubjects, pastPapersList, seoSubjectByParts } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
@@ -41,9 +41,10 @@ export async function generateMetadata({
   const yrs = r.papers.map((p) => p.year);
   const range = `${Math.min(...yrs)}–${Math.max(...yrs)}`;
   return pageMetadata({
-    title: `${b.name} ${classTitle(r.n)} ${r.sub.label} Past Papers (${range})`,
+    title: `${b.name} ${classTitle(r.n)} ${titleLabel(r.sub.label)} Past Papers`,
     description: `${b.name} ${classTitle(r.n)} ${r.sub.label} past papers (${range}). Practise real board papers or remix them for the 2027 syllabus — free on PaperBank.`,
     path: `${r.sub.path}/past-papers`,
+    noBrand: true,
     keywords: [
       `${b.name} ${classTitle(r.n)} ${r.sub.label} past papers`,
       `${classTitle(r.n)} ${r.sub.label} past papers`,

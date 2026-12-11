@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
-import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle } from "@/lib/seo";
+import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, getPattern } from "@/lib/bank";
 import { paperOverview, fmtTime, subjectIntro, subjectFaqs } from "@/lib/seoContent";
 import { pastPapersList, importantQuestions } from "@/lib/seoPapers";
@@ -38,9 +38,10 @@ export async function generateMetadata({
   const b = boardInfo(r.id);
   const label = r.sub.label;
   return pageMetadata({
-    title: `${b.name} ${classTitle(r.n)} ${label} Paper — Model Paper & Online Test 2027`,
+    title: `${b.name} ${classTitle(r.n)} ${titleLabel(label)} Paper 2027`,
     description: `${b.name} ${classTitle(r.n)} ${label} board-pattern papers, model papers & online tests for 2027 — on the official syllabus, with free PDF download.`,
     path: r.sub.path,
+    noBrand: true,
     keywords: [
       `${b.name} ${classTitle(r.n)} ${label} past papers`,
       `${classTitle(r.n)} ${label} model paper 2027`,
@@ -223,7 +224,7 @@ export default async function SubjectPage({
                 </Link>
               )}
               <Link href={testHref} className="subj-card">
-                <span className="t">Online Test</span>
+                <span className="t">Student Online Test</span>
                 <span className="m">Free MCQ test with instant score</span>
                 <span className="m">Open →</span>
               </Link>

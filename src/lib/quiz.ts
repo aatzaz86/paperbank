@@ -1,9 +1,9 @@
 // Builds an interactive MCQ quiz from a subject's question bank: pick N random MCQs
 // (optionally from chosen chapters), shuffle the options, and keep the correct one.
 
-import { getCatalog } from "./catalog";
+import { getCatalog, similar } from "./catalog";
 import { listSubjects } from "./bank";
-import type { Difficulty } from "./types";
+import type { Difficulty, QItem } from "./types";
 
 export interface QuizQuestion {
   id: string;
@@ -34,6 +34,37 @@ function mulberry32(seed: number): () => number {
   };
 }
 
+/**
+ * Drop repeats of the same concept: exact stem, same concept key, or near-identical wording.
+ * A board MCQ and a textbook MCQ can ask the same thing in slightly different words.
+ */
+function dedupeConcepts(items: QItem[]): QItem[] {
+  const kept: QItem[] = [];
+  const seenStem = new Set<string>();
+  const seenKey = new Set<string>();
+  for (const i of items) {
+    const stem = i.q.trim().toLowerCase();
+    if (seenStem.has(stem)) continue;
+    if (i.key && seenKey.has(i.key)) continue;
+    if (kept.some((k) => similar(k.q, i.q))) continue;
+    kept.push(i);
+    seenStem.add(stem);
+    if (i.key) seenKey.add(i.key);
+  }
+  return kept;
+}
+
+function mcqPool(key: string, chapters: number[] | null, difficulty?: Difficulty | null): QItem[] {
+  const cat = getCatalog(key);
+  if (!cat) return [];
+  let pool = cat.items.filter(
+    (i) => i.type === "mcq" && i.a !== undefined && Array.isArray(i.o) && i.o.length >= 2 && (i.st ?? "cur") === "cur",
+  );
+  if (chapters && chapters.length) pool = pool.filter((i) => i.ch !== null && chapters.includes(i.ch!));
+  if (difficulty) pool = pool.filter((i) => i.diff === difficulty);
+  return dedupeConcepts(pool);
+}
+
 export function todayKey(d = new Date()): string {
   return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")}`;
 }
@@ -50,24 +81,7 @@ export function buildQuiz(
   count: number,
   difficulty?: Difficulty | null,
 ): QuizQuestion[] {
-  const cat = getCatalog(key);
-  if (!cat) return [];
-  let pool = cat.items.filter(
-    (i) => i.type === "mcq" && i.a !== undefined && Array.isArray(i.o) && i.o.length >= 2 && (i.st ?? "cur") === "cur",
-  );
-  if (chapters && chapters.length) pool = pool.filter((i) => i.ch !== null && chapters.includes(i.ch!));
-  if (difficulty) pool = pool.filter((i) => i.diff === difficulty);
-
-  // One question per distinct stem (a board MCQ and a textbook MCQ can ask the same thing).
-  const seen = new Set<string>();
-  const unique = pool.filter((i) => {
-    const k = i.q.trim().toLowerCase();
-    if (seen.has(k)) return false;
-    seen.add(k);
-    return true;
-  });
-
-  const chosen = shuffle(unique).slice(0, count);
+  const chosen = shuffle(mcqPool(key, chapters, difficulty)).slice(0, count);
   return chosen.map((i) => {
     const opts = i.o!.map((text, idx) => ({ text, correct: idx === i.a }));
     const sh = shuffle(opts);
@@ -84,18 +98,7 @@ export function buildQuiz(
 
 /** How many MCQs are available for a subject (optionally per chapters / difficulty). */
 export function quizAvailable(key: string, chapters: number[] | null, difficulty?: Difficulty | null): number {
-  const cat = getCatalog(key);
-  if (!cat) return 0;
-  const seen = new Set<string>();
-  return cat.items.filter((i) => {
-    if (i.type !== "mcq" || i.a === undefined || !Array.isArray(i.o) || i.o.length < 2 || (i.st ?? "cur") !== "cur") return false;
-    if (chapters && chapters.length && !(i.ch !== null && chapters.includes(i.ch!))) return false;
-    if (difficulty && i.diff !== difficulty) return false;
-    const k = i.q.trim().toLowerCase();
-    if (seen.has(k)) return false;
-    seen.add(k);
-    return true;
-  }).length;
+  return mcqPool(key, chapters, difficulty).length;
 }
 
 /**
@@ -111,16 +114,8 @@ export function buildDailyChallenge(count = 10): QuizQuestion[] {
 
   const out: QuizQuestion[] = [];
   for (const key of pickSubjects) {
-    const cat = getCatalog(key);
-    if (!cat) continue;
-    const seen = new Set<string>();
-    const pool = cat.items.filter((i) => {
-      if (i.type !== "mcq" || i.a === undefined || !Array.isArray(i.o) || i.o.length < 2 || (i.st ?? "cur") !== "cur") return false;
-      const k = i.q.trim().toLowerCase();
-      if (seen.has(k)) return false;
-      seen.add(k);
-      return true;
-    });
+    const pool = mcqPool(key, null, null);
+    if (!pool.length) continue;
     for (const i of shuffle(pool, rand).slice(0, perSubject)) {
       const opts = i.o!.map((text, idx) => ({ text, correct: idx === i.a }));
       const sh = shuffle(opts, rand);

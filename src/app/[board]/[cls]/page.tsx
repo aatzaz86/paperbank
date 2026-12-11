@@ -26,9 +26,10 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   if (!id || !n) return {};
   const b = boardInfo(id);
   return pageMetadata({
-    title: `${b.name} ${classTitle(n)} Past Papers & Model Papers 2027`,
+    title: `${b.name} ${classTitle(n)} Past Papers 2027`,
     description: `${b.name} ${classTitle(n)} board-pattern papers, model papers & online tests for all subjects (${classContext(n)}), on the 2027 syllabus. Free.`,
     path: `/${board}/${cls}`,
+    noBrand: true,
     keywords: [`${b.name} ${classTitle(n)} past papers`, `${classTitle(n)} model papers`, `${classTitle(n)} guess papers 2027`],
   });
 }

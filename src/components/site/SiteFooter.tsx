@@ -26,7 +26,7 @@ export function SiteFooter() {
         <div className="footer-links">
           <h4>Product</h4>
           <Link href="/generator">Paper Generator</Link>
-          <Link href="/online-test">Online Test</Link>
+          <Link href="/online-test">Student Online Test</Link>
           <Link href="/#pricing">Pricing</Link>
         </div>
         <div className="footer-links">

@@ -8,9 +8,9 @@ import { QuizApp } from "@/components/quiz/QuizApp";
 import { pageMetadata, faqLd } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Online Test — Free MCQ Practice Tests for Pakistani Boards",
+  title: "Student Online Test — Free MCQ Tests",
   description:
-    "Take free online MCQ tests for Punjab, Federal and Sindh boards — Class 9 to 12, all subjects. Instant score, correct answers and explanations. Built on the 2027 syllabus.",
+    "Free student online MCQ tests for Punjab, Federal & Sindh boards — Class 9–12, all subjects. Instant score, answers and explanations, on the 2027 syllabus.",
   path: "/online-test",
   keywords: ["online test", "MCQ test", "9th class online test", "10th class MCQ test", "physics online test", "free quiz Pakistan boards"],
 });

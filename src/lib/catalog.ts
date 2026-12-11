@@ -697,6 +697,21 @@ export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType
   return [...board, ...bank];
 }
 
+/**
+ * Drop MCQs that repeat a concept already in the list (a board MCQ and a textbook MCQ often ask
+ * the same thing in slightly different words). Used for the "Make your own paper" MCQ picker so a
+ * teacher doesn't see — or pick — the same question twice. Short/long wording is too terse to
+ * compare this way, so they are returned unchanged.
+ */
+export function dropDuplicateMcqs(items: QItem[]): QItem[] {
+  const kept: QItem[] = [];
+  for (const i of items) {
+    if (i.type === "mcq" && kept.some((k) => k.ch === i.ch && similar(k.q, i.q))) continue;
+    kept.push(i);
+  }
+  return kept;
+}
+
 /** Concepts asked in more than one board paper, most repeated first. */
 export function mostRepeated(cat: Catalog, type: QuestionType, includeOutOfSyllabus = false): QItem[] {
   const seen = new Set<string>();

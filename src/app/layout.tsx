@@ -23,10 +23,9 @@ import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: {
-    default: `${SITE.name} — ${SITE.tagline}`,
-    template: `%s | ${SITE.name}`,
-  },
+  // Plain string (no template): each page sets its full title via pageMetadata (which adds the brand
+  // itself), so we don't double up the " | PaperBank" suffix. Used as-is only for a page with no title.
+  title: `${SITE.name} — Board Papers & Online Tests`,
   description: SITE.description,
   applicationName: SITE.name,
   authors: [{ name: SITE.name, url: SITE.url }],

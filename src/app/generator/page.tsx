@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { pageMetadata } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Paper Generator — Create Board-Pattern Papers & Tests",
+  title: "Paper Generator — Create Board Papers",
   description:
     "Generate board-pattern exam papers, model papers and chapter-wise tests for Punjab, Federal and Sindh boards. Free to start, download as PDF or Word.",
   path: "/generator",

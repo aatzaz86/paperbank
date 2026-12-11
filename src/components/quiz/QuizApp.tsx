@@ -98,10 +98,10 @@ export function QuizApp() {
   return (
     <div className="quiz-wrap">
       <div className="quiz-setup">
-        <h1>Online Test</h1>
+        <h1>Student Online Test</h1>
         <p className="quiz-intro">
-          Free MCQ practice tests for Punjab, Federal and Sindh boards. Pick your subject, answer the questions, and get
-          your score instantly with the correct answers.
+          Free MCQ tests for Punjab, Federal and Sindh boards. Pick your subject, answer the questions, and get your
+          score instantly with the correct answers and explanations.
         </p>
 
         {/* Daily Challenge */}

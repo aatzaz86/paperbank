@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
-import { boardIdFromSlug, classFromSlug, classTitle } from "@/lib/seo";
+import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
 import { guessPaperSubjects, importantQuestions, seoSubjectByParts } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
@@ -45,9 +45,10 @@ export async function generateMetadata({
   if (!r) return {};
   const b = boardInfo(r.id);
   return pageMetadata({
-    title: `${b.name} ${classTitle(r.n)} ${r.sub.label} Guess Paper 2027 — Most Important Questions`,
+    title: `${b.name} ${classTitle(r.n)} ${titleLabel(r.sub.label)} Guess Paper 2027`,
     description: `Most important & most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions from past board papers — the 2027 guess paper. Practise free on PaperBank.`,
     path: `${r.sub.path}/guess-paper`,
+    noBrand: true,
     keywords: [
       `${b.name} ${classTitle(r.n)} ${r.sub.label} guess paper 2027`,
       `${classTitle(r.n)} ${r.sub.label} important questions`,

@@ -9,7 +9,7 @@ import { SITE, seoBoards, COMING_SOON_BOARDS } from "@/lib/seo";
 import { pageMetadata, softwareAppLd, faqLd } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Board-Pattern Papers & Online Tests",
+  title: "Board Papers & Online Tests",
   description: SITE.description,
   path: "/",
   keywords: [

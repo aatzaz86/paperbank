@@ -192,7 +192,7 @@
 .footer-bottom{max-width:1200px;margin:30px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.06);font-size:13px;text-align:center;color:#566760}
 
 /* Mobile */
-@media(max-width:860px){
+@media(max-width:1024px){
   .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:14px 22px;gap:14px;border-bottom:1px solid #e6ece9;box-shadow:0 8px 20px rgba(0,0,0,.06)}
   .nav-links.open{display:flex}
   .nav-actions{display:none}
