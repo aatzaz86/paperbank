@@ -103,6 +103,8 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .chap.has{border-color:var(--green)}
 .chaprow{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .check.big{font-size:16px}
+.keylang{margin:8px 0 2px;padding-left:30px}
+.keylang .flabel{display:block;margin-bottom:5px}
 .topics{border-top:1px solid var(--line);margin-top:6px;padding:6px 0 4px 30px}
 .topics li{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .topics .n{font-size:13px;color:var(--muted);white-space:nowrap}

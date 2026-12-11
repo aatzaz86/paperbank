@@ -4,7 +4,7 @@
 import type { Paper, PaperSection, QItem } from "./types";
 import { longOrder, optionOrder, slotOrder } from "./generator";
 import { formatMinutes, SET_NAMES, titles, type SchoolDetails } from "./school";
-import { contentHeightPx, contentWidthPx, FONT_PX, MARGIN_MM, PAGE_MM, type PageSetup } from "./pageSetup";
+import { contentHeightPx, contentWidthPx, FONT_PX, MARGIN_MM, PAGE_MM, type PageSetup, type PaperLang } from "./pageSetup";
 import { longAttemptOf, longOneTitle, splitLtr, UR, UR_LETTERS, urClass, urLongNote, urLongOneTitle, urMinutes, urShortTitle, urSubject } from "./paperLang";
 
 // ---------------------------------------------------------------- saving a file
@@ -131,6 +131,8 @@ export interface DocxInput {
   set: number;
   subjectLabel: string;
   showKey: boolean;
+  /** Language of the answer key (defaults to the paper language). */
+  keyLang?: PaperLang;
   showSet: boolean;
   setup: PageSetup;
   ur: (en: string | undefined) => string | undefined;
@@ -145,6 +147,10 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   const { paper, index, school, set, subjectLabel, setup, ur } = inp;
   const lang = setup.lang;
   const isUr = lang === "ur", isBoth = lang === "both";
+  // answer key language (set separately from the paper; falls back to the paper language)
+  const kLang = inp.keyLang ?? lang;
+  const kUr = kLang === "ur", kBoth = kLang === "both";
+  const kLet = (n: number) => (kUr ? UR_LETTERS[n] : kBoth ? `${LETTERS[n]}/${UR_LETTERS[n]}` : LETTERS[n]);
   const pt = FONT_PX[setup.font] * 0.75; // px -> pt
   const hp = (k = 1) => Math.round(pt * k * 2); // half-points
   const EN_FONT = "Cambria", UR_FONT = "Jameel Noori Nastaleeq";
@@ -164,6 +170,10 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
         font: p.ltr ? EN_FONT : { ascii: EN_FONT, hAnsi: EN_FONT, cs: UR_FONT },
       }),
     );
+  // answer-key heading / value runs in the chosen key language
+  const kHeadRuns = (en: string, u: string, o: { bold?: boolean; size?: number } = {}) =>
+    kUr ? urRuns(u, o) : kBoth ? [enRun(`${en} / `, o), ...urRuns(u, o)] : [enRun(en, o)];
+  const kValRuns = (t: string, o: { bold?: boolean; size?: number } = {}) => (kUr ? urRuns(t, o) : [enRun(t, o)]);
   const P = (children: InstanceType<typeof TextRun>[], o: { align?: "center" | "left" | "right" | "both"; rtl?: boolean; after?: number; before?: number; indent?: number; pageBreak?: boolean } = {}) =>
     new Paragraph({
       children: o.pageBreak ? [new PageBreak(), ...children] : children,
@@ -387,16 +397,16 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   }
 
   if (inp.showKey) {
-    body.push(P([enRun(`Answer key · Paper ${sname}`, { bold: true, size: hp(1.3) })], { align: "center", pageBreak: true }));
+    body.push(P(kHeadRuns("Answer key", "جوابی کلید", { bold: true, size: hp(1.3) }).concat(enRun(` · Paper ${sname}`, { bold: true, size: hp(1.3) })), { align: "center", pageBreak: true, rtl: kUr }));
     for (const s of objective) {
       const keys = slotOrder(s, set, paper.seed).map((sl, n) => {
         const q = sl.pick ? index.get(sl.pick) : undefined;
-        return `${n + 1}. ${q && q.a !== undefined ? LETTERS[optionOrder(q.id, set, paper.seed).indexOf(q.a)] : "–"}`;
+        return `${n + 1}. ${q && q.a !== undefined ? kLet(optionOrder(q.id, set, paper.seed).indexOf(q.a)) : "–"}`;
       });
-      body.push(P([enRun("MCQs: ", { bold: true }), enRun(keys.join("   "))]));
+      body.push(P([...kHeadRuns("MCQs", "معروضی سوالات", { bold: true }), enRun(": ", { bold: true }), ...kValRuns(keys.join("   "))], { rtl: kUr, align: kUr ? "right" : undefined }));
     }
     for (const s of shorts) {
-      body.push(P([enRun(`${s.id.replace("Q", "")}. Short questions`, { bold: true })], { before: 100 }));
+      body.push(P([enRun(`${s.id.replace("Q", "")}. `, { bold: true }), ...kHeadRuns("Short questions", "مختصر سوالات", { bold: true })], { before: 100, rtl: kUr, align: kUr ? "right" : undefined }));
       slotOrder(s, set, paper.seed).forEach((sl, n) => {
         const q = sl.pick ? index.get(sl.pick) : undefined;
         body.push(P([enRun(`(${romanNo(n)}) ${q?.ans ?? "Answer not in our bank yet (board question)."}`)], { indent: 280 }));

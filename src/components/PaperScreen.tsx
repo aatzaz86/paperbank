@@ -40,6 +40,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [school, setSchool] = useState<SchoolDetails>(loadSchool);
   const [set, setSet] = useState(0);
   const [showKey, setShowKey] = useState(false);
+  const [keyLang, setKeyLang] = useState<PaperLang | null>(null); // null = follow the paper language
   const [printView, setPrintView] = useState(false); // hide teacher-only labels and buttons, exactly as it prints
   const [toast, setToast] = useState("");
   const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
@@ -89,7 +90,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
     try {
       const blob = kind === "pdf"
         ? await paperPdf(setup)
-        : await paperDocx({ paper, index: catalog.byId, school: printed, set, subjectLabel, showKey, showSet: true, setup, ur });
+        : await paperDocx({ paper, index: catalog.byId, school: printed, set, subjectLabel, showKey, keyLang: keyLang ?? setup.lang, showSet: true, setup, ur });
       setToast(await saveFile(`${baseName}.${kind}`, blob));
     } catch {
       setToast(`Couldn't make the ${kind === "pdf" ? "PDF" : "Word file"}. Please try again.`);
@@ -161,6 +162,15 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           </div>
           <p className="hint">Same questions in a different order, with MCQ options mixed, so students sitting together cannot copy.</p>
           <label className="check"><input type="checkbox" checked={showKey} onChange={(e) => setShowKey(e.target.checked)} /> <span>Add answer key (separate page)</span></label>
+          {showKey && paper.layout !== "lang" && !noUrdu && <div className="keylang">
+            <span className="flabel">Answer key language</span>
+            <div className="seg three" role="group" aria-label="Answer key language">
+              {(Object.keys(LANG_LABEL) as PaperLang[]).map((l) => (
+                <button key={l} type="button" aria-pressed={(keyLang ?? setup.lang) === l} onClick={() => setKeyLang(l)} className={l === "ur" ? "ur-btn" : undefined}>{LANG_LABEL[l]}</button>
+              ))}
+            </div>
+            <p className="hint">Changes the MCQ answer letters (A B C D or الف ب ج د) and the key headings. Short and long model answers stay in the language we have them.</p>
+          </div>}
         </fieldset>
         <fieldset>
           <legend>Page setup</legend>
@@ -209,7 +219,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         {notes && !printView && <div className="notes no-print">{notes}</div>}
         <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
-          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} lang={setup.lang} ur={ur} teacher={!printView}
+          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
           fit={setup.fit ? { obj: fit.obj, subj: fit.subj } : undefined} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>

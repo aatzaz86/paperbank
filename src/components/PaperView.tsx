@@ -22,6 +22,8 @@ interface Props {
   showSet?: boolean;
   /** Language of the printed paper. */
   lang?: PaperLang;
+  /** Language of the answer key (defaults to the paper language). */
+  keyLang?: PaperLang;
   /** Urdu for an English question or option text (undefined when not translated yet). */
   ur?: (en: string | undefined) => string | undefined;
   /** Teacher view: mark questions whose Urdu is not ready (never printed). */
@@ -52,7 +54,7 @@ function SwapButton({ slot, onSwap }: { slot: Slot; onSwap?: (k: string) => void
   );
 }
 
-export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor, showSet = true, lang = "en", ur = () => undefined, teacher = false, fit }: Props) {
+export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor, showSet = true, lang = "en", keyLang, ur = () => undefined, teacher = false, fit }: Props) {
   const get = (id: string | null) => (id ? index.get(id) : undefined);
   const isUr = lang === "ur", isBoth = lang === "both";
   /** A heading or label in the paper's language; "both" puts English and Urdu side by side. */
@@ -359,25 +361,29 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
     );
   };
 
-  // ---- answer key (follows the printed order for this set)
+  // ---- answer key (follows the printed order for this set); its language is set separately
+  const kLang = keyLang ?? lang;
+  const kUr = kLang === "ur", kBoth = kLang === "both";
+  const kLet = (n: number) => (kUr ? UR_LETTERS[n] : kBoth ? `${LETTERS[n]}/${UR_LETTERS[n]}` : LETTERS[n]);
+  const kHead = (en: string, u: string) => (kUr ? <Ur s={u} /> : kBoth ? <>{en} / <Ur s={u} /></> : <>{en}</>);
   const key = (
     <div className="ans break">
-      <p className="p-school">Answer key · Paper {sname}</p>
+      <p className="p-school">{kHead("Answer key", "جوابی کلید")} · Paper {sname}</p>
       <p className="p-test">{[tEn || tUr, subjectLabel, `Class ${paper.cls}th`].filter(Boolean).join(" · ")}</p>
       {objective.map((s) => (
         <div key={s.id}>
-          <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : `${s.id.replace("Q", "")}. MCQs`}</span></div>
+          <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : <>{`${s.id.replace("Q", "")}. `}{kHead("MCQs", "معروضی سوالات")}</>}</span></div>
           <div className="ans-mcq">
             {slotOrder(s, set, paper.seed).map((sl, n) => {
               const q = get(sl.pick);
-              return <span key={sl.key}>{(s.num0 ?? 0) + n + 1}. {q && q.a !== undefined ? letter(optionOrder(q.id, set, paper.seed).indexOf(q.a)) : "–"}</span>;
+              return <span key={sl.key}>{(s.num0 ?? 0) + n + 1}. {q && q.a !== undefined ? kLet(optionOrder(q.id, set, paper.seed).indexOf(q.a)) : "–"}</span>;
             })}
           </div>
         </div>
       ))}
       {shorts.map((s) => (
         <div key={s.id}>
-          <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : `${s.id.replace("Q", "")}. Short questions`}</span></div>
+          <div className="p-q"><span>{s.label ? `${s.label} ${s.title}` : <>{`${s.id.replace("Q", "")}. `}{kHead("Short questions", "مختصر سوالات")}</>}</span></div>
           <ol className="roman">
             {slotOrder(s, set, paper.seed).map((sl, n) => {
               const q = get(sl.pick);
@@ -386,7 +392,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           </ol>
         </div>
       ))}
-      {longs.length > 0 && <div className="p-q"><span>Long questions</span></div>}
+      {longs.length > 0 && <div className="p-q"><span>{kHead("Long questions", "تفصیلی سوالات")}</span></div>}
       {longs.map((s, i) => (
         <div className="long" key={s.id}>
           <div className="lhead"><bdi dir="ltr">{paper.longAsOne ? `${longStartNo}(${roman(i + 1)})` : `${longStartNo + i}.`}</bdi></div>
