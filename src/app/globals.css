@@ -68,8 +68,6 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .btn.main{background:var(--accent);border-color:var(--accent);color:var(--accentInk)}
 .btn.go{background:var(--green);border-color:var(--green);color:light-dark(#fff,#0f1d18);font-weight:800}
 .btn.go:hover{border-color:var(--green);filter:brightness(1.06)}
-.btn.ghost{background:transparent;border-color:var(--line);color:var(--muted);font-weight:700}
-.btn.ghost:hover{border-color:var(--warn);color:var(--warn)}
 .btn:disabled{opacity:.6;cursor:wait}
 .notes p,.notes ul{margin:0}
 .notes .draft{font-size:14px;color:var(--muted)}
@@ -126,7 +124,6 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .search{flex:1 1 200px;max-width:320px;font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px}
 .addrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--panel);border:1px dashed var(--green);border-radius:12px;padding:8px 12px;margin:6px 0 12px}
-.addrow .btn.ghost{margin-left:auto}
 .addrow input{width:72px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:40px}
 .addrow .hint{margin:0}
 .qlist li{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:6px 0}
