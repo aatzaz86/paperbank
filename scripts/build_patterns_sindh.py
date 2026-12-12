@@ -303,7 +303,22 @@ def ph11():
                       "ZUEB Grade XI Physics examination syllabus 2025 (HSSC-I): 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). STBB Fundamentals of Physics XI.")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11()]}
+CH11_UNITS = [(1, "Stoichiometry"), (2, "Atomic Structure"), (3, "Theories of Covalent Bonding and Shapes of Molecules"),
+              (4, "States of Matter I: Gases"), (5, "States of Matter II: Liquids"), (6, "States of Matter III: Solids"),
+              (7, "Chemical Equilibrium"), (8, "Acids, Bases and Salts"), (9, "Chemical Kinetics"),
+              (10, "Solutions and Colloids"), (11, "Thermochemistry"), (12, "Electrochemistry")]
+
+
+def ch11():
+    # ZUEB HSSC-I Chemistry (Grade XI exam syllabus 2025): 85 theory marks, same shape as Physics XI.
+    mcq = {1: 2, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 2, 12: 2}     # = 17
+    short = {1: 2, 2: 1, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1}     # = 14
+    return hssc_paper("chemistry", "Chemistry", 11, CH11_UNITS, 85, mcq, 14, 9, 4, short,
+                      [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]], 2, [8, 8],
+                      "ZUEB Grade XI Chemistry examination syllabus 2025 (HSSC-I): 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). STBB Chemistry XI.")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
