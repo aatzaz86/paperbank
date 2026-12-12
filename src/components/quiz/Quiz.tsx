@@ -211,9 +211,10 @@ export function Quiz({
         })}
       </div>
 
-      {answered && q.why && (
+      {answered && (
         <div className="quiz-why">
-          <b>Why:</b> {q.why}
+          <div className="quiz-why-ans"><b>Correct answer:</b> {LETTERS[q.answer]}. {fmtText(q.options[q.answer])}</div>
+          {q.why && <div className="quiz-why-txt"><b>Why:</b> {q.why}</div>}
         </div>
       )}
 

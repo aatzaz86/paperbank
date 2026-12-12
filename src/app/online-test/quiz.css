@@ -69,6 +69,7 @@
 .quiz-opt.wrong .quiz-opt-mk{color:#e05a5a}
 .quiz-opt.dim{opacity:.6}
 .quiz-why{margin:16px 0 0;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;color:var(--ink);font-size:15px;line-height:1.55}
+.quiz-why-txt{margin-top:6px}
 .quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px}
 .quiz-title-sm{font-size:13px;color:var(--muted)}
 
