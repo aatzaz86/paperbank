@@ -18,7 +18,7 @@
     "macOS"
    ],
    "a": 1,
-   "why": "Photoshop is application software.",
+   "why": "An operating system (Windows, Linux, macOS) runs the whole computer and manages its hardware. Photoshop is application software — a program you run on top of the OS — so it is not an operating system.",
    "status": "draft"
   },
   {
@@ -35,7 +35,7 @@
     "Equal access and data privacy"
    ],
    "a": 3,
-   "why": "Separate accounts, privacy and fair sharing.",
+   "why": "When many people share one computer, the OS gives each user a separate account, so everyone gets fair access and no one can open another user's private files.",
    "status": "draft"
   },
   {
@@ -52,7 +52,7 @@
     "BIOS settings"
    ],
    "a": 2,
-   "why": "Settings or Control Panel > User Accounts.",
+   "why": "New user accounts are made from Settings > Accounts (or Control Panel > User Accounts). Task Manager, Disk Management and BIOS are for other jobs.",
    "status": "draft"
   },
   {
@@ -69,7 +69,7 @@
     "Kernel"
    ],
    "a": 3,
-   "why": "Kernel.",
+   "why": "The kernel is the central part of the OS that talks directly to the hardware (CPU, memory, devices). The shell is only the part you type commands into.",
    "status": "draft"
   },
   {
@@ -86,7 +86,7 @@
     "Type commands only"
    ],
    "a": 1,
-   "why": "Like the Windows desktop.",
+   "why": "A graphical shell (GUI), like the Windows desktop, lets you work by clicking icons, buttons and menus instead of typing commands.",
    "status": "draft"
   },
   {
@@ -103,7 +103,7 @@
     "Share the same memory and resources"
    ],
    "a": 3,
-   "why": "Threads share the process's memory.",
+   "why": "A process can split into several threads that run together and share the same memory and resources, so one program can do more than one thing at a time.",
    "status": "draft"
   },
   {
@@ -120,7 +120,7 @@
     "write"
    ],
    "a": 2,
-   "why": "fork duplicates a process.",
+   "why": "The fork system call makes a new process by copying the current one. open, read and write are for working with files, not for creating processes.",
    "status": "draft"
   },
   {
@@ -137,7 +137,7 @@
     "traffic controller"
    ],
    "a": 3,
-   "why": "Central system controller.",
+   "why": "Like a traffic controller deciding which vehicle moves next, the OS decides which task uses the CPU first, so everything runs smoothly without clashing.",
    "status": "draft"
   },
   {
@@ -154,7 +154,7 @@
     "11111111"
    ],
    "a": 0,
-   "why": "A = 01000001.",
+   "why": "Computers store every character as a binary number using ASCII. Capital 'A' is ASCII 65, which in 8-bit binary is 01000001.",
    "status": "draft"
   },
   {
@@ -171,7 +171,7 @@
     "Administrative"
    ],
    "a": 1,
-   "why": "Standard, Administrative, Guest.",
+   "why": "Windows account types are Standard, Administrator and Guest. 'Kernel' is the core of the OS, not a type of user account.",
    "status": "draft"
   },
   {
@@ -188,7 +188,7 @@
     "command-line shell"
    ],
    "a": 3,
-   "why": "You type instructions.",
+   "why": "In a command-line shell you type instructions as text and press Enter. Command Prompt (Windows) and Terminal (Linux/macOS) work this way.",
    "status": "draft"
   },
   {
@@ -205,7 +205,7 @@
     "upper layer"
    ],
    "a": 1,
-   "why": "Lower layers work with hardware.",
+   "why": "An OS is built in layers; the lowest layer sits closest to the hardware and works directly with the CPU, RAM and storage, while upper layers are closer to the user.",
    "status": "draft"
   },
   {
@@ -222,7 +222,7 @@
     "kernels"
    ],
    "a": 2,
-   "why": "System libraries.",
+   "why": "System libraries are bundles of ready-made code that programs reuse for common jobs, so developers do not rewrite the same instructions each time.",
    "status": "draft"
   },
   {
@@ -239,7 +239,7 @@
     "applications"
    ],
    "a": 0,
-   "why": "Device drivers.",
+   "why": "A device driver is special software that lets the OS talk to a particular hardware device, such as a printer or keyboard.",
    "status": "draft"
   },
   {
@@ -256,7 +256,7 @@
     "process"
    ],
    "a": 3,
-   "why": "Running programs are processes.",
+   "why": "A program stored on disk becomes a process once it is loaded into memory and running. A file or folder only stores data.",
    "status": "draft"
   },
   {
@@ -273,7 +273,7 @@
     "input, process, output"
    ],
    "a": 1,
-   "why": "Book's three stages.",
+   "why": "A process goes through three stages: it is created, then executed (runs), and finally terminated when it finishes.",
    "status": "draft"
   },
   {
@@ -290,7 +290,7 @@
     "multitasking"
    ],
    "a": 0,
-   "why": "Concurrency (chef analogy).",
+   "why": "Concurrency means several tasks are in progress and the CPU switches between them so fast that they seem to run at once — like one chef handling several dishes by turns.",
    "status": "draft"
   },
   {
@@ -307,7 +307,7 @@
     "secondary memory"
    ],
    "a": 0,
-   "why": "Primary memory.",
+   "why": "RAM is the computer's main working memory where running programs and data are kept, so it is called primary memory. Hard disks are secondary memory.",
    "status": "draft"
   },
   {
@@ -324,7 +324,7 @@
     "cache"
    ],
    "a": 1,
-   "why": "Virtual memory.",
+   "why": "If RAM runs out, the OS temporarily uses part of the hard drive as extra memory, called virtual memory, so programs keep working (just more slowly).",
    "status": "draft"
   },
   {
@@ -341,7 +341,7 @@
     "16 KB of RAM"
    ],
    "a": 3,
-   "why": "Book's Do You Know.",
+   "why": "The 1981 IBM 5150 shipped with only 16 KB of RAM — tiny next to today's gigabytes — showing how fast computer memory has grown.",
    "status": "draft"
   },
   {
@@ -358,7 +358,7 @@
     "kernel"
    ],
    "a": 1,
-   "why": "Thread.",
+   "why": "A thread is the smallest part of a process that the CPU can run; one process can contain several threads working together.",
    "status": "draft"
   },
   {
@@ -375,7 +375,7 @@
     "file sharing"
    ],
    "a": 0,
-   "why": "Improved responsiveness.",
+   "why": "Because one thread checks spelling while another handles your typing, the program stays responsive and you never wait for one job to finish.",
    "status": "draft"
   },
   {
@@ -392,7 +392,7 @@
     "shell"
    ],
    "a": 2,
-   "why": "System call.",
+   "why": "A system call is how a program asks the OS to do something it cannot do by itself, such as reading a file or using a device.",
    "status": "draft"
   },
   {
@@ -409,7 +409,7 @@
     "read"
    ],
    "a": 1,
-   "why": "write.",
+   "why": "The write system call sends data out to a file or device (like the screen). read brings data in, and open prepares a file for use.",
    "status": "draft"
   },
   {
@@ -426,7 +426,7 @@
     "500"
    ],
    "a": 1,
-   "why": "Book's Do You Know.",
+   "why": "Windows offers nearly 2,000 system calls, which shows how many different services the OS provides to programs.",
    "status": "draft"
   },
   {
@@ -443,7 +443,7 @@
     "kernel"
    ],
    "a": 1,
-   "why": "Metadata.",
+   "why": "Metadata is 'data about data' — information describing a file (its name, size, type and dates) rather than the file's actual contents.",
    "status": "draft"
   },
   {
@@ -460,7 +460,7 @@
     "thread"
    ],
    "a": 1,
-   "why": "Directory.",
+   "why": "A folder and a directory are the same thing: a container used to organise files on a storage drive.",
    "status": "draft"
   },
   {
@@ -477,7 +477,7 @@
     "EXT4"
    ],
    "a": 2,
-   "why": "NTFS; FAT32 USB, APFS macOS, EXT4 Linux.",
+   "why": "Windows uses the NTFS file system. FAT32 is common on USB drives, APFS is used by macOS and EXT4 by Linux.",
    "status": "draft"
   },
   {
@@ -494,7 +494,7 @@
     "Windows"
    ],
    "a": 2,
-   "why": "Linux.",
+   "why": "EXT4 is the file system most commonly used by Linux to organise files on disk.",
    "status": "draft"
   },
   {
@@ -511,7 +511,7 @@
     "Mobile OS"
    ],
    "a": 1,
-   "why": "Strict deadlines.",
+   "why": "A Real-Time OS must respond within strict time limits, which is essential where even a tiny delay is dangerous, such as air-traffic control or heart monitors.",
    "status": "draft"
   },
   {
@@ -528,7 +528,7 @@
     "Network OS"
    ],
    "a": 2,
-   "why": "Embedded OS.",
+   "why": "An embedded OS is a small operating system built into a single-purpose device like a microwave, washing machine or ATM.",
    "status": "draft"
   },
   {
@@ -545,7 +545,7 @@
     "network OS"
    ],
    "a": 2,
-   "why": "Mobile OS.",
+   "why": "Symbian was a mobile OS — an operating system made for phones — used in early Nokia handsets before Android and iOS.",
    "status": "draft"
   },
   {
@@ -562,7 +562,7 @@
     "Real-Time OS"
    ],
    "a": 1,
-   "why": "Network OS.",
+   "why": "A Network OS lets many computers share resources like a central server and a common printer over a network.",
    "status": "draft"
   },
   {
@@ -579,7 +579,7 @@
     "Ignore errors"
    ],
    "a": 3,
-   "why": "Errors must be fixed.",
+   "why": "The programming process is plan, write code, then test and fix errors. Ignoring errors is never a step — errors must be found and corrected.",
    "status": "draft"
   },
   {
@@ -596,7 +596,7 @@
     "Uncheck \"Add Python to PATH\""
    ],
    "a": 1,
-   "why": "Add Python to PATH.",
+   "why": "Ticking 'Add Python to PATH' during installation lets the computer find Python from any folder, so you can run it by typing 'python' in the command line.",
    "status": "draft"
   },
   {
@@ -613,7 +613,7 @@
     "4"
    ],
    "a": 0,
-   "why": "Floor division.",
+   "why": "The // operator is floor (integer) division: it divides and drops the fraction, so 10 // 3 gives 3, not 3.33.",
    "status": "draft"
   },
   {
@@ -630,7 +630,7 @@
     "Integer"
    ],
    "a": 0,
-   "why": "Input is text.",
+   "why": "input() always returns what the user types as a string (text), even if they type digits, so you must convert it with int() or float() to do maths.",
    "status": "draft"
   },
   {
@@ -647,7 +647,7 @@
     "Exponentiation (**)"
    ],
    "a": 1,
-   "why": "Parentheses first.",
+   "why": "Parentheses have the highest precedence, so whatever is inside ( ) is always calculated first.",
    "status": "draft"
   },
   {
@@ -664,7 +664,7 @@
     "False"
    ],
    "a": 3,
-   "why": "True and False = False.",
+   "why": "5 > 3 is True but 2 < 1 is False. With 'and' the result is True only when both sides are True, so True and False gives False.",
    "status": "draft"
   },
   {
@@ -681,7 +681,7 @@
     "Adds and assigns"
    ],
    "a": 3,
-   "why": "Compound assignment.",
+   "why": "+= is a shortcut that adds to a variable and stores the result back: x += 3 means x = x + 3.",
    "status": "draft"
   },
   {
@@ -698,7 +698,7 @@
     "int()"
    ],
    "a": 3,
-   "why": "int().",
+   "why": "int() changes a string or decimal into a whole number, for example int('25') becomes 25.",
    "status": "draft"
   },
   {
@@ -715,7 +715,7 @@
     "Age: 25"
    ],
    "a": 3,
-   "why": "Text then value.",
+   "why": "print() shows its items separated by a space, so it prints the text 'Age:' followed by the value of age, giving 'Age: 25'.",
    "status": "draft"
   },
   {
@@ -732,7 +732,7 @@
     "/*"
    ],
    "a": 0,
-   "why": "# starts a comment.",
+   "why": "A # starts a comment; Python ignores everything after it on that line, so comments are notes for people, not instructions for the computer.",
    "status": "draft"
   },
   {
@@ -749,7 +749,7 @@
     "machine language"
    ],
    "a": 0,
-   "why": "High-level, simple and readable.",
+   "why": "Python is a high-level language — its code is close to English, easy to read and write, and the hardware details are hidden from the programmer.",
    "status": "draft"
   },
   {
@@ -766,7 +766,7 @@
     "VS Code"
    ],
    "a": 0,
-   "why": "Book lists PyCharm, VS Code, IDLE.",
+   "why": "An IDE is software for writing and running code, such as PyCharm, VS Code or IDLE. MS Paint is a drawing program, not an IDE.",
    "status": "draft"
   },
   {
@@ -783,7 +783,7 @@
     "Google Colab"
    ],
    "a": 3,
-   "why": "colab.research.google.com.",
+   "why": "Google Colab runs Python in the browser on Google's servers, so you can write and run code without installing anything.",
    "status": "draft"
   },
   {
@@ -800,7 +800,7 @@
     "functions"
    ],
    "a": 1,
-   "why": "Comments.",
+   "why": "Comments (lines starting with #) are skipped by Python; they only explain the code to people reading it.",
    "status": "draft"
   },
   {
@@ -817,7 +817,7 @@
     "for"
    ],
    "a": 0,
-   "why": "Must start with a letter or underscore; no keywords.",
+   "why": "A variable name must start with a letter or underscore and cannot be a keyword or start with a digit, so _name is valid.",
    "status": "draft"
   },
   {
@@ -834,7 +834,7 @@
     "not case-sensitive"
    ],
    "a": 2,
-   "why": "age and Age differ.",
+   "why": "Python treats capital and small letters as different, so 'age' and 'Age' are two separate variables.",
    "status": "draft"
   },
   {
@@ -851,7 +851,7 @@
     "float"
    ],
    "a": 3,
-   "why": "Decimal number.",
+   "why": "A number written with a decimal point, like 19.99, is a float (floating-point number) in Python.",
    "status": "draft"
   },
   {
@@ -868,7 +868,7 @@
     "str"
    ],
    "a": 0,
-   "why": "Boolean.",
+   "why": "True and False are the only Boolean values, so is_student = True is of type bool.",
    "status": "draft"
   },
   {
@@ -885,7 +885,7 @@
     "3.33"
    ],
    "a": 2,
-   "why": "Remainder.",
+   "why": "The % operator gives the remainder after division: 10 divided by 3 is 3 with 1 left over, so the answer is 1.",
    "status": "draft"
   },
   {
@@ -902,7 +902,7 @@
     "13"
    ],
    "a": 2,
-   "why": "Power.",
+   "why": "The ** operator means 'to the power of', so 10 ** 3 is 10 x 10 x 10 = 1000.",
    "status": "draft"
   },
   {
@@ -919,7 +919,7 @@
     "="
    ],
    "a": 2,
-   "why": "Not equal to.",
+   "why": "!= means 'not equal to' and compares two values, giving True or False. (A single = only assigns a value.)",
    "status": "draft"
   },
   {
@@ -936,7 +936,7 @@
     "=, +=, -="
    ],
    "a": 1,
-   "why": "Three logical operators.",
+   "why": "Python has three logical operators — and, or, not — used to combine or reverse True/False conditions.",
    "status": "draft"
   },
   {
@@ -953,7 +953,7 @@
     "20"
    ],
    "a": 3,
-   "why": "Parentheses first.",
+   "why": "Parentheses are done first: 3 + 2 = 5, then 5 x 4 = 20.",
    "status": "draft"
   },
   {
@@ -970,7 +970,7 @@
     "randomly"
    ],
    "a": 2,
-   "why": "Right associative.",
+   "why": "** is right-associative, so 2 ** 3 ** 2 is worked out as 2 ** (3 ** 2) — the right side first.",
    "status": "draft"
   },
   {
@@ -987,7 +987,7 @@
     "10"
    ],
    "a": 2,
-   "why": "Multiplication before addition.",
+   "why": "Multiplication is done before addition, so 2 * 5 = 10 first, then 3 + 10 = 13.",
    "status": "draft"
   },
   {
@@ -1004,7 +1004,7 @@
     "50"
    ],
    "a": 1,
-   "why": "10 // 5 = 2.",
+   "why": "a //= b means a = a // b (floor division), so a becomes 10 // 5 = 2.",
    "status": "draft"
   },
   {
@@ -1021,7 +1021,7 @@
     "Creates a sequence of numbers"
    ],
    "a": 3,
-   "why": "A sequence of numbers.",
+   "why": "range() produces a sequence of numbers, most often used to control how many times a for loop runs.",
    "status": "draft"
   },
   {
@@ -1038,7 +1038,7 @@
     "6"
    ],
    "a": 3,
-   "why": "2 x 3 = 6.",
+   "why": "The outer loop runs 2 times and the inner loop 3 times each, so count increases 2 x 3 = 6 times, giving 6.",
    "status": "draft"
   },
   {
@@ -1055,7 +1055,7 @@
     "add()"
    ],
    "a": 1,
-   "why": "append().",
+   "why": "append() adds a single item to the end of a list, for example fruits.append('Mango').",
    "status": "draft"
   },
   {
@@ -1072,7 +1072,7 @@
     "Only to make code longer"
    ],
    "a": 1,
-   "why": "Decision making and looping.",
+   "why": "Control structures (like if and loops) decide which code runs and how many times, so a program can make decisions and repeat tasks.",
    "status": "draft"
   },
   {
@@ -1089,7 +1089,7 @@
     "if"
    ],
    "a": 0,
-   "why": "else block.",
+   "why": "The else block runs when the if condition is False, giving the 'otherwise' action.",
    "status": "draft"
   },
   {
@@ -1106,7 +1106,7 @@
     "Use break"
    ],
    "a": 1,
-   "why": "end parameter.",
+   "why": "print() normally ends with a newline; setting end='' (or any text) replaces that newline, so the next print continues on the same line.",
    "status": "draft"
   },
   {
@@ -1123,7 +1123,7 @@
     "statistics"
    ],
    "a": 0,
-   "why": "random.randint().",
+   "why": "The random library provides functions like random.randint() to produce random numbers.",
    "status": "draft"
   },
   {
@@ -1140,7 +1140,7 @@
     "Sorts the list"
    ],
    "a": 1,
-   "why": "Adds at the end.",
+   "why": "append() places a new item at the end of the list.",
    "status": "draft"
   },
   {
@@ -1157,7 +1157,7 @@
     "Error messages"
    ],
    "a": 0,
-   "why": "Print statements.",
+   "why": "Adding print() statements to show values at different points helps you see where a program goes wrong — a simple debugging technique.",
    "status": "draft"
   },
   {
@@ -1174,7 +1174,7 @@
     "nothing"
    ],
    "a": 1,
-   "why": "Indentation is mandatory.",
+   "why": "Python uses indentation to group code blocks, so wrong indentation raises an IndentationError.",
    "status": "draft"
   },
   {
@@ -1191,7 +1191,7 @@
     "module"
    ],
    "a": 1,
-   "why": "Nesting.",
+   "why": "Placing one if inside another is called nesting, so it is a nested condition — used to check a second condition only when the first is true.",
    "status": "draft"
   },
   {
@@ -1208,7 +1208,7 @@
     "while loop"
    ],
    "a": 3,
-   "why": "while loop.",
+   "why": "A while loop keeps repeating as long as its condition stays True and stops when the condition becomes False.",
    "status": "draft"
   },
   {
@@ -1225,7 +1225,7 @@
     "0 to 4"
    ],
    "a": 3,
-   "why": "Stop value not included.",
+   "why": "range(5) gives 0, 1, 2, 3, 4 — it starts at 0 and stops before 5, so the loop prints 0 to 4.",
    "status": "draft"
   },
   {
@@ -1242,7 +1242,7 @@
     "two"
    ],
    "a": 1,
-   "why": "start, stop, step.",
+   "why": "range() can take three values: start (where to begin), stop (where to end) and step (how much to jump each time).",
    "status": "draft"
   },
   {
@@ -1259,7 +1259,7 @@
     "***Naveed"
    ],
    "a": 1,
-   "why": "end replaces the newline.",
+   "why": "The first print ends with '***' instead of a newline, so the next print continues on the same line, giving Ayyan***Naveed.",
    "status": "draft"
   },
   {
@@ -1276,7 +1276,7 @@
     "runs completely"
    ],
    "a": 3,
-   "why": "Inner loop runs fully.",
+   "why": "For every single turn of the outer loop, the inner loop runs all the way through from start to finish.",
    "status": "draft"
   },
   {
@@ -1293,7 +1293,7 @@
     "48"
    ],
    "a": 3,
-   "why": "Book example: 48.",
+   "why": "mean() adds the numbers (total 336) and divides by how many there are (7), giving 336 / 7 = 48.",
    "status": "draft"
   },
   {
@@ -1310,7 +1310,7 @@
     "[ ]"
    ],
    "a": 3,
-   "why": "Square brackets.",
+   "why": "A list is written inside square brackets, for example fruits = ['Mango', 'Apple'].",
    "status": "draft"
   },
   {
@@ -1327,7 +1327,7 @@
     "Error"
    ],
    "a": 1,
-   "why": "Index starts at 0.",
+   "why": "List positions start at 0, so index 1 is the second item, 'Apple'.",
    "status": "draft"
   },
   {
@@ -1344,7 +1344,7 @@
     "reverse()"
    ],
    "a": 1,
-   "why": "sort().",
+   "why": "sort() rearranges the items of a list into ascending (increasing) order.",
    "status": "draft"
   },
   {
@@ -1361,7 +1361,7 @@
     "all Saras"
    ],
    "a": 2,
-   "why": "First occurrence only.",
+   "why": "remove() deletes only the first matching item it finds, so just the first 'Sara' is removed.",
    "status": "draft"
   },
   {
@@ -1378,7 +1378,7 @@
     "integration testing"
    ],
    "a": 0,
-   "why": "Unit testing.",
+   "why": "Unit testing checks each small part (like a single function) on its own, so errors are found early.",
    "status": "draft"
   },
   {
@@ -1395,7 +1395,7 @@
     "regression testing"
    ],
    "a": 3,
-   "why": "Regression testing.",
+   "why": "Regression testing re-checks old features after new code is added, to make sure nothing that worked before is now broken.",
    "status": "draft"
   },
   {
@@ -1412,7 +1412,7 @@
     "debugger"
    ],
    "a": 3,
-   "why": "Python Debugger.",
+   "why": "pdb is the Python Debugger, a tool that lets you run code step by step to find errors.",
    "status": "draft"
   },
   {
@@ -1429,7 +1429,7 @@
     "debugging"
    ],
    "a": 3,
-   "why": "Debugging.",
+   "why": "Debugging is the process of finding errors (bugs) in a program and correcting them.",
    "status": "draft"
   },
   {
@@ -1446,7 +1446,7 @@
     "Understanding the Problem"
    ],
    "a": 3,
-   "why": "Step 1.",
+   "why": "The first step is understanding the problem — you must know what question you are answering before collecting any data.",
    "status": "draft"
   },
   {
@@ -1463,7 +1463,7 @@
     "Web Scraping"
    ],
    "a": 1,
-   "why": "Surveys ask people questions.",
+   "why": "A survey asks the same questions to many people at once, making it the best way to gather many opinions quickly.",
    "status": "draft"
   },
   {
@@ -1480,7 +1480,7 @@
     "High-speed data"
    ],
    "a": 1,
-   "why": "Shows only part of the truth.",
+   "why": "Bias means the data is unfair or one-sided, so it shows only part of the truth and can lead to wrong conclusions.",
    "status": "draft"
   },
   {
@@ -1497,7 +1497,7 @@
     "Blocks"
    ],
    "a": 1,
-   "why": "Tables.",
+   "why": "A relational database organises data into tables made of rows and columns.",
    "status": "draft"
   },
   {
@@ -1514,7 +1514,7 @@
     "Decorate data"
    ],
    "a": 1,
-   "why": "Patterns and decisions.",
+   "why": "Analysing data aims to find patterns and trends so people can make good decisions.",
    "status": "draft"
   },
   {
@@ -1531,7 +1531,7 @@
     "Add animations"
    ],
    "a": 1,
-   "why": "Clean data first.",
+   "why": "Data should be cleaned and validated first, so that errors and wrong entries are not saved.",
    "status": "draft"
   },
   {
@@ -1548,7 +1548,7 @@
     "YouTube"
    ],
    "a": 0,
-   "why": "Survey form.",
+   "why": "A data source is where data comes from; a survey form collects data, so it is a data source.",
    "status": "draft"
   },
   {
@@ -1565,7 +1565,7 @@
     "five"
    ],
    "a": 0,
-   "why": "Six steps.",
+   "why": "The Data Science Life Cycle is usually described in six steps, from understanding the problem to interpreting the results.",
    "status": "draft"
   },
   {
@@ -1582,7 +1582,7 @@
     "visualizing results"
    ],
    "a": 2,
-   "why": "Wrong problem gives wrong data.",
+   "why": "Understanding the problem matters most, because aiming at the wrong problem leads to the wrong data and useless results.",
    "status": "draft"
   },
   {
@@ -1599,7 +1599,7 @@
     "DBMS"
    ],
    "a": 1,
-   "why": "Application Programming Interface.",
+   "why": "An API (Application Programming Interface) lets one program request and collect data from another website or app automatically.",
    "status": "draft"
   },
   {
@@ -1616,7 +1616,7 @@
     "SQL"
    ],
    "a": 2,
-   "why": "IoT devices collect data automatically.",
+   "why": "Smart meters are IoT devices with sensors that collect data automatically and send it over the internet.",
    "status": "draft"
   },
   {
@@ -1633,7 +1633,7 @@
     "data cleaning"
    ],
    "a": 1,
-   "why": "Web scraping.",
+   "why": "Web scraping uses a program to pull public information from websites automatically.",
    "status": "draft"
   },
   {
@@ -1650,7 +1650,7 @@
     "colourful"
    ],
    "a": 2,
-   "why": "Matches the problem.",
+   "why": "Good data must also be relevant — it should actually match the problem you are trying to solve.",
    "status": "draft"
   },
   {
@@ -1667,7 +1667,7 @@
     "raw data"
    ],
    "a": 3,
-   "why": "Raw data.",
+   "why": "Raw data is the original, unprocessed data exactly as collected, before any cleaning or checking.",
    "status": "draft"
   },
   {
@@ -1684,7 +1684,7 @@
     "standardizing formats"
    ],
    "a": 3,
-   "why": "Standardize formats.",
+   "why": "Making all entries follow the same format (same capitalisation here) is called standardizing, part of cleaning data.",
    "status": "draft"
   },
   {
@@ -1701,7 +1701,7 @@
     "query"
    ],
    "a": 0,
-   "why": "Data validation.",
+   "why": "A validation rule limits what can be entered, so only allowed values are accepted and mistakes are prevented.",
    "status": "draft"
   },
   {
@@ -1718,7 +1718,7 @@
     "interpreting data"
    ],
    "a": 3,
-   "why": "Step 5.",
+   "why": "Interpreting data means making sense of the results by spotting trends and patterns so decisions can be made.",
    "status": "draft"
   },
   {
@@ -1735,7 +1735,7 @@
     "table"
    ],
    "a": 2,
-   "why": "Record.",
+   "why": "One row of a table, holding all the details about a single item, is called a record.",
    "status": "draft"
   },
   {
@@ -1752,7 +1752,7 @@
     "database"
    ],
    "a": 1,
-   "why": "Field.",
+   "why": "A column of a table, holding one type of information (like 'name'), is called a field.",
    "status": "draft"
   },
   {
@@ -1769,7 +1769,7 @@
     "DBMS"
    ],
    "a": 3,
-   "why": "Database management systems.",
+   "why": "These are Database Management Systems (DBMS) — software used to create and manage databases.",
    "status": "draft"
   },
   {
@@ -1786,7 +1786,7 @@
     "Structured Query Language"
    ],
    "a": 3,
-   "why": "Structured Query Language.",
+   "why": "SQL stands for Structured Query Language, used to store and fetch data from databases.",
    "status": "draft"
   },
   {
@@ -1803,7 +1803,7 @@
     "INSERT"
    ],
    "a": 3,
-   "why": "INSERT INTO ... VALUES.",
+   "why": "The INSERT command adds a new record to a table, for example INSERT INTO ... VALUES ...",
    "status": "draft"
   },
   {
@@ -1820,7 +1820,7 @@
     "nothing"
    ],
    "a": 1,
-   "why": "* means all columns.",
+   "why": "The * means 'all columns', so this command shows every column and row of the Sports table.",
    "status": "draft"
   },
   {
@@ -1837,7 +1837,7 @@
     "Solving math problems by hand"
    ],
    "a": 1,
-   "why": "Tasks needing human intelligence.",
+   "why": "AI is making machines do tasks that normally need human intelligence, such as understanding language or recognising images.",
    "status": "draft"
   },
   {
@@ -1854,7 +1854,7 @@
     "A TV remote"
    ],
    "a": 2,
-   "why": "Chatbot.",
+   "why": "A chatbot understands your question and replies on its own, which needs AI.",
    "status": "draft"
   },
   {
@@ -1871,7 +1871,7 @@
     "A machine without internet"
    ],
    "a": 0,
-   "why": "Learning from data.",
+   "why": "Machine Learning lets computers learn patterns from data and improve, instead of being told every rule by hand.",
    "status": "draft"
   },
   {
@@ -1888,7 +1888,7 @@
     "Google Maps"
    ],
    "a": 1,
-   "why": "YouTube.",
+   "why": "YouTube uses machine learning to study what you watch and then recommend similar videos.",
    "status": "draft"
   },
   {
@@ -1905,7 +1905,7 @@
     "Unorganized"
    ],
    "a": 1,
-   "why": "Labeled data.",
+   "why": "In supervised learning the training data already has the correct answers (labels), so the model learns from examples.",
    "status": "draft"
   },
   {
@@ -1922,7 +1922,7 @@
     "Identifying spam emails"
    ],
    "a": 2,
-   "why": "Grouping without labels.",
+   "why": "Unsupervised learning finds patterns in data that has no labels, such as grouping similar students on its own.",
    "status": "draft"
   },
   {
@@ -1939,7 +1939,7 @@
     "A calculator"
    ],
    "a": 1,
-   "why": "Smart assistant.",
+   "why": "Google Assistant understands your voice and answers, so it is a smart assistant powered by AI.",
    "status": "draft"
   },
   {
@@ -1956,7 +1956,7 @@
     "Flying drones"
    ],
    "a": 0,
-   "why": "Interpreting data.",
+   "why": "A data analyst must be able to interpret data and present it clearly through charts and graphs.",
    "status": "draft"
   },
   {
@@ -1973,7 +1973,7 @@
     "Making phone calls"
    ],
    "a": 0,
-   "why": "Smart decisions.",
+   "why": "AI is mainly used to make smart decisions and automate tasks that would otherwise need people.",
    "status": "draft"
   },
   {
@@ -1990,7 +1990,7 @@
     "Cloud computing"
    ],
    "a": 1,
-   "why": "AI in business.",
+   "why": "A chatbot helping customers on JazzCash shows AI being used in business to give service automatically.",
    "status": "draft"
   },
   {
@@ -2007,7 +2007,7 @@
     "ML is a part of AI"
    ],
    "a": 3,
-   "why": "ML is a subset of AI.",
+   "why": "Machine Learning is one branch of Artificial Intelligence, so ML is a part (subset) of AI.",
    "status": "draft"
   },
   {
@@ -2024,7 +2024,7 @@
     "a calculator"
    ],
    "a": 2,
-   "why": "ML always needs data to learn.",
+   "why": "Machine Learning always needs data to learn patterns from; without data it cannot be trained.",
    "status": "draft"
   },
   {
@@ -2041,7 +2041,7 @@
     "Linear Regression"
    ],
    "a": 1,
-   "why": "Decision trees.",
+   "why": "A Decision Tree makes a choice by asking a series of yes/no questions arranged like branches of a tree.",
    "status": "draft"
   },
   {
@@ -2058,7 +2058,7 @@
     "predicting a straight line"
    ],
    "a": 0,
-   "why": "Groups similar items.",
+   "why": "K-Means is a clustering algorithm that groups similar items together without needing labels.",
    "status": "draft"
   },
   {
@@ -2075,7 +2075,7 @@
     "decision tree"
    ],
    "a": 2,
-   "why": "Confusion matrix.",
+   "why": "A confusion matrix is a table that compares predicted results with actual results, showing how many were right or wrong.",
    "status": "draft"
   },
   {
@@ -2092,7 +2092,7 @@
     "(FP + FN) / total"
    ],
    "a": 0,
-   "why": "Correct predictions over all.",
+   "why": "Accuracy is the number of correct predictions (true positives + true negatives) divided by the total number of predictions.",
    "status": "draft"
   },
   {
@@ -2109,7 +2109,7 @@
     "True Positive"
    ],
    "a": 2,
-   "why": "Wrongly predicted pass.",
+   "why": "The model said 'pass' (positive) but it was wrong, so this is a False Positive.",
    "status": "draft"
   },
   {
@@ -2126,7 +2126,7 @@
     "85%"
    ],
    "a": 1,
-   "why": "12/15 = 0.80.",
+   "why": "Accuracy = (TP + TN) / total = (7 + 5) / 15 = 12/15 = 0.80 = 80%.",
    "status": "draft"
   },
   {
@@ -2143,7 +2143,7 @@
     "accuracy"
    ],
    "a": 2,
-   "why": "Bias in AI.",
+   "why": "Because the training data left out female voices, the system is unfair to them — this is bias caused by incomplete data.",
    "status": "draft"
   },
   {
@@ -2160,7 +2160,7 @@
     "Artificial Intelligence"
    ],
    "a": 3,
-   "why": "Artificial Intelligence.",
+   "why": "AI stands for Artificial Intelligence — making machines act with human-like intelligence.",
    "status": "draft"
   },
   {
@@ -2177,7 +2177,7 @@
     "Online calculator"
    ],
    "a": 0,
-   "why": "Voice typing.",
+   "why": "NLP lets computers understand human language; voice typing turns spoken words into text, so it uses NLP.",
    "status": "draft"
   },
   {
@@ -2194,7 +2194,7 @@
     "Short and weak data"
    ],
    "a": 2,
-   "why": "Quantity and quality.",
+   "why": "AI works best with data that is both large in amount and good in quality, so it can learn reliable patterns.",
    "status": "draft"
   },
   {
@@ -2211,7 +2211,7 @@
     "Video player"
    ],
    "a": 0,
-   "why": "Speech recognition.",
+   "why": "Speech recognition uses AI to turn spoken words into text or commands.",
    "status": "draft"
   },
   {
@@ -2228,7 +2228,7 @@
     "Writing stories"
    ],
    "a": 2,
-   "why": "Repeated or dangerous tasks.",
+   "why": "Factory robots handle repetitive or dangerous jobs, which keeps workers safe and output steady.",
    "status": "draft"
   },
   {
@@ -2245,7 +2245,7 @@
     "It works slowly"
    ],
    "a": 1,
-   "why": "Job loss.",
+   "why": "A major challenge of AI is that automation can replace some human jobs, leading to unemployment.",
    "status": "draft"
   },
   {
@@ -2262,7 +2262,7 @@
     "A computer error"
    ],
    "a": 2,
-   "why": "Unfair results.",
+   "why": "Bias in AI means the system gives unfair results because it learned from poor or one-sided data.",
    "status": "draft"
   },
   {
@@ -2279,7 +2279,7 @@
     "To give equal treatment to all users"
    ],
    "a": 3,
-   "why": "Equal treatment.",
+   "why": "Fairness matters so that AI treats all users equally and does not favour or harm any group.",
    "status": "draft"
   },
   {
@@ -2296,7 +2296,7 @@
     "Face detection"
    ],
    "a": 1,
-   "why": "Paper notebook.",
+   "why": "A paper notebook is only for writing by hand and has no intelligence, so it is not an AI tool.",
    "status": "draft"
   },
   {
@@ -2313,7 +2313,7 @@
     "data scientist and AI developer"
    ],
    "a": 3,
-   "why": "New jobs created.",
+   "why": "AI creates new jobs too, such as data scientists and AI developers who build and manage AI systems.",
    "status": "draft"
   },
   {
@@ -2330,7 +2330,7 @@
     "web design"
    ],
    "a": 0,
-   "why": "E.g. phones collect location.",
+   "why": "When devices collect data on their own (like a phone recording location), it is automatic data collection.",
    "status": "draft"
   },
   {
@@ -2347,7 +2347,7 @@
     "quantity"
    ],
    "a": 3,
-   "why": "Quantity.",
+   "why": "'How much' data there is refers to its quantity (amount), as opposed to its quality.",
    "status": "draft"
   },
   {
@@ -2364,7 +2364,7 @@
     "SQL"
    ],
    "a": 1,
-   "why": "Natural Language Processing.",
+   "why": "Chatbots understand and reply to typed questions using Natural Language Processing (NLP).",
    "status": "draft"
   },
   {
@@ -2381,7 +2381,7 @@
     "SQL"
    ],
    "a": 0,
-   "why": "Global Positioning System.",
+   "why": "Self-driving cars also use GPS (Global Positioning System) to know their location and navigate.",
    "status": "draft"
   },
   {
@@ -2398,7 +2398,7 @@
     "robot"
    ],
    "a": 1,
-   "why": "Recommendation system.",
+   "why": "A recommendation system studies your past activity and suggests items you may like, such as YouTube's video suggestions.",
    "status": "draft"
   },
   {
@@ -2415,7 +2415,7 @@
     "quantity"
    ],
    "a": 1,
-   "why": "Transparency.",
+   "why": "Transparency means an AI's decisions can be understood and explained, so people know how a result was reached.",
    "status": "draft"
   },
   {
@@ -2432,7 +2432,7 @@
     "surveillance"
    ],
    "a": 3,
-   "why": "Surveillance.",
+   "why": "Surveillance is the watching of people's actions using cameras or systems, which raises privacy concerns.",
    "status": "draft"
   },
   {
@@ -2449,7 +2449,7 @@
     "speech technology"
    ],
    "a": 0,
-   "why": "Fairness in society.",
+   "why": "Social equity means the benefits of AI reach everyone fairly, including poor and remote communities.",
    "status": "draft"
   },
   {
@@ -2466,7 +2466,7 @@
     "the way it was designed"
    ],
    "a": 3,
-   "why": "Designers are responsible.",
+   "why": "Unfair AI results usually come from how it was designed or the biased data it learned from, so its designers are responsible.",
    "status": "draft"
   },
   {
@@ -2483,7 +2483,7 @@
     "Office rent"
    ],
    "a": 2,
-   "why": "Logos are protected by trademark.",
+   "why": "Intellectual property is a creation of the mind; a brand logo is one, protected by a trademark.",
    "status": "draft"
   },
   {
@@ -2500,7 +2500,7 @@
     "Social media profile link"
    ],
    "a": 2,
-   "why": "Name or logo, description and fee.",
+   "why": "To register a trademark you submit the name or logo, a description and the fee, so a copy of the logo and business name is needed.",
    "status": "draft"
   },
   {
@@ -2517,7 +2517,7 @@
     "Cyberbullying"
    ],
    "a": 2,
-   "why": "Identity theft.",
+   "why": "If private data is not protected, criminals can steal personal details and pretend to be you — identity theft.",
    "status": "draft"
   },
   {
@@ -2534,7 +2534,7 @@
     "Website theme color"
    ],
    "a": 1,
-   "why": "Identifies a person.",
+   "why": "Personal data is information that identifies a person; an employee ID number does this, so it is personal data.",
    "status": "draft"
   },
   {
@@ -2551,7 +2551,7 @@
     "Zoho"
    ],
    "a": 3,
-   "why": "Zoho CRM.",
+   "why": "Zoho is a CRM (Customer Relationship Management) tool used to manage a business's customer information.",
    "status": "draft"
   },
   {
@@ -2568,7 +2568,7 @@
     "Reach of Internet"
    ],
    "a": 2,
-   "why": "Return on Investment.",
+   "why": "ROI stands for Return on Investment — it measures how much profit was earned compared with the money spent.",
    "status": "draft"
   },
   {
@@ -2585,7 +2585,7 @@
     "root cause"
    ],
    "a": 3,
-   "why": "Root cause.",
+   "why": "The root cause is the real, underlying reason a problem happens, not just its visible symptom.",
    "status": "draft"
   },
   {
@@ -2602,7 +2602,7 @@
     "Outcomes"
    ],
    "a": 2,
-   "why": "Strengths, Weaknesses, Opportunities, Threats.",
+   "why": "SWOT stands for Strengths, Weaknesses, Opportunities and Threats, so O is for Opportunities.",
    "status": "draft"
   },
   {
@@ -2619,7 +2619,7 @@
     "threat"
    ],
    "a": 3,
-   "why": "Outside factor that can harm.",
+   "why": "New competitors are an outside factor that can harm the business, so in SWOT they are a Threat.",
    "status": "draft"
   },
   {
@@ -2636,7 +2636,7 @@
     "weakness"
    ],
    "a": 3,
-   "why": "Area needing improvement.",
+   "why": "Slow service is an internal shortcoming the business needs to improve, so it is a Weakness.",
    "status": "draft"
   },
   {
@@ -2653,7 +2653,7 @@
     "a conflict of interest"
    ],
    "a": 0,
-   "why": "Resilience.",
+   "why": "Resilience is the ability to recover quickly from setbacks and keep going.",
    "status": "draft"
   },
   {
@@ -2670,7 +2670,7 @@
     "video dating"
    ],
    "a": 0,
-   "why": "Book's Do You Know.",
+   "why": "Netflix began by posting DVDs to customers by mail, long before it became a streaming service.",
    "status": "draft"
   },
   {
@@ -2687,7 +2687,7 @@
     "patent"
    ],
    "a": 0,
-   "why": "Trademark.",
+   "why": "A trademark legally protects brand names, logos and symbols so others cannot copy them.",
    "status": "draft"
   },
   {
@@ -2704,7 +2704,7 @@
     "patent"
    ],
    "a": 0,
-   "why": "Copyright.",
+   "why": "Copyright protects original creative works such as books, songs and computer programs.",
    "status": "draft"
   },
   {
@@ -2721,7 +2721,7 @@
     "SECP"
    ],
    "a": 1,
-   "why": "Intellectual Property Organization.",
+   "why": "Trademarks in Pakistan are registered with IPO Pakistan — the Intellectual Property Organization.",
    "status": "draft"
   },
   {
@@ -2738,7 +2738,7 @@
     "CRM"
    ],
    "a": 1,
-   "why": "Patent.",
+   "why": "A patent protects a new invention, giving the inventor exclusive rights to use it for a period.",
    "status": "draft"
   },
   {
@@ -2755,7 +2755,7 @@
     "copyright"
    ],
    "a": 0,
-   "why": "Trade secret.",
+   "why": "Confidential business information like a secret recipe or customer list is a trade secret.",
    "status": "draft"
   },
   {
@@ -2772,7 +2772,7 @@
     "pay tax"
    ],
    "a": 1,
-   "why": "Non-Disclosure Agreement.",
+   "why": "An NDA (Non-Disclosure Agreement) is a promise not to share a company's confidential information.",
    "status": "draft"
   },
   {
@@ -2789,7 +2789,7 @@
     "Known Price Index"
    ],
    "a": 2,
-   "why": "Key Performance Indicator.",
+   "why": "KPI stands for Key Performance Indicator — a measure that shows how well a goal is being achieved.",
    "status": "draft"
   },
   {
@@ -2806,7 +2806,7 @@
     "NDA"
    ],
    "a": 1,
-   "why": "Return on Investment.",
+   "why": "Comparing money earned with money spent measures Return on Investment (ROI).",
    "status": "draft"
   },
   {
@@ -2823,7 +2823,7 @@
     "photo editing"
    ],
    "a": 2,
-   "why": "Marketing automation.",
+   "why": "Mailchimp and HubSpot automate marketing tasks like sending emails, so they are marketing automation tools.",
    "status": "draft"
   },
   {
@@ -2840,7 +2840,7 @@
     "patent"
    ],
    "a": 0,
-   "why": "Retaining customers (CRM).",
+   "why": "Rewarding repeat customers (a free drink after 10 buys) is a loyalty program, used to keep customers coming back.",
    "status": "draft"
   }
  ],

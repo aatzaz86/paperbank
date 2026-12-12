@@ -117,6 +117,9 @@ def load(path):
 def export(name, cfg):
     subject, cls = cfg.get("subject", name), cfg.get("cls", 9)
     drafts = [load(p) for p in cfg["drafts"] if os.path.exists(p)]
+    # Optional fuller "Why" explanations for the online test: scripts/drafts/why_<name>.json maps question text -> explanation.
+    why_path = f"scripts/drafts/why_{name}.json"
+    why_override = json.load(open(why_path, encoding="utf-8")) if os.path.exists(why_path) else {}
     bank = {"board": "punjab", "class": cls, "subject": subject, "textbook": cfg["textbook"], "mcq": [], "short": [], "long": []}
     count = collections.Counter()
 
@@ -133,7 +136,7 @@ def export(name, cfg):
             rng.shuffle(order)
             opts = [q["o"][i] for i in order]
             bank["mcq"].append({"id": nid(q["ch"], "M"), "ch": q["ch"], "sec": q["sec"], "page": q["page"], "diff": q["diff"],
-                                "q": q["q"], "o": opts, "a": order.index(q["a"]), "why": q["why"], "status": "draft"})
+                                "q": q["q"], "o": opts, "a": order.index(q["a"]), "why": why_override.get(q["q"], q["why"]), "status": "draft"})
         for q in d["SHORT"]:
             bank["short"].append({"id": nid(q["ch"], "S"), "ch": q["ch"], "sec": q["sec"], "page": q["page"], "diff": q["diff"],
                                   "q": q["q"], "ans": q["ans"], "status": "draft"})
