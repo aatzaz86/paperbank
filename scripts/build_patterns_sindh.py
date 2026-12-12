@@ -318,7 +318,22 @@ def ch11():
                       "ZUEB Grade XI Chemistry examination syllabus 2025 (HSSC-I): 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). STBB Chemistry XI.")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11()]}
+M11_UNITS = [(1, "Complex Number"), (2, "Matrices and Determinants"), (3, "Sequences and Series"), (4, "Mathematical Induction"),
+             (5, "Binomial Theorem"), (6, "Division of Polynomial"), (7, "Vectors in Space"), (8, "Fundamental Law of Trigonometry"),
+             (9, "Trigonometric Functions"), (10, "Graphs of Trigonometric Functions"), (11, "Permutation and Combination"), (12, "Laws of Probability")]
+
+
+def m11():
+    # ZUEB Grade XI Mathematics: 100 theory marks. Section split follows the ZUEB HSSC scheme of assessment
+    # (20% MCQ, 40% short, 40% extended), as used for Physics and Chemistry XI -> 20 MCQ + 10 of 14 short x 4 + 2 of 3 long x 20 (parts 10+10).
+    mcq = {1: 2, 2: 2, 3: 2, 4: 1, 5: 2, 6: 1, 7: 2, 8: 1, 9: 2, 10: 1, 11: 2, 12: 2}     # = 20
+    short = {1: 2, 2: 1, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1}     # = 14
+    return hssc_paper("mathematics", "Mathematics", 11, M11_UNITS, 100, mcq, 14, 10, 4, short,
+                      [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]], 2, [10, 10],
+                      "ZUEB Grade XI Mathematics examination syllabus 2025 (HSSC-I): 100 theory marks; section split follows the ZUEB HSSC scheme of assessment (20% MCQ, 40% short, 40% extended) = 20 MCQ + any 10 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 10+10). STBB Mathematics XI.")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

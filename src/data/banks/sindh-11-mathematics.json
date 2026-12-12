@@ -1,0 +1,2460 @@
+{
+ "board": "sindh",
+ "class": 11,
+ "subject": "mathematics",
+ "textbook": "Sindh Textbook Board, Mathematics for Class XI (Sindh revised curriculum); chapters as in the ZUEB Grade XI Mathematics exam syllabus 2025",
+ "mcq": [
+  {
+   "id": "SM11-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of i² is:",
+   "o": [
+    "−1",
+    "i",
+    "1",
+    "0"
+   ],
+   "a": 0,
+   "why": "By definition i = √(−1), so i² = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-M02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The conjugate of the complex number 3 + 4i is:",
+   "o": [
+    "−3 + 4i",
+    "4 + 3i",
+    "−3 − 4i",
+    "3 − 4i"
+   ],
+   "a": 3,
+   "why": "Conjugate of a + bi is a − bi.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-M03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The modulus of 3 + 4i is:",
+   "o": [
+    "1",
+    "5",
+    "7",
+    "25"
+   ],
+   "a": 1,
+   "why": "|a + bi| = √(a² + b²) = √(9 + 16) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "(1 + i)² equals:",
+   "o": [
+    "1 + i",
+    "2i",
+    "−2i",
+    "2"
+   ],
+   "a": 1,
+   "why": "1 + 2i + i² = 1 + 2i − 1 = 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-M05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of i⁴ is:",
+   "o": [
+    "i",
+    "−i",
+    "1",
+    "−1"
+   ],
+   "a": 2,
+   "why": "i⁴ = (i²)² = (−1)² = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-M06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The real part of the complex number 5 − 2i is:",
+   "o": [
+    "−2",
+    "5",
+    "2",
+    "−5"
+   ],
+   "a": 1,
+   "why": "In a + bi, the real part is a = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A matrix with an equal number of rows and columns is called a:",
+   "o": [
+    "square matrix",
+    "diagonal matrix",
+    "null matrix",
+    "row matrix"
+   ],
+   "a": 0,
+   "why": "Square matrix: order n × n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-M02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The determinant of the matrix [[2, 3], [1, 4]] is:",
+   "o": [
+    "−5",
+    "5",
+    "8",
+    "11"
+   ],
+   "a": 1,
+   "why": "ad − bc = 2×4 − 3×1 = 8 − 3 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A square matrix in which every element off the main diagonal is zero is a:",
+   "o": [
+    "diagonal matrix",
+    "symmetric matrix",
+    "row matrix",
+    "singular matrix"
+   ],
+   "a": 0,
+   "why": "Only diagonal entries may be non-zero.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-M04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A square matrix A is singular if:",
+   "o": [
+    "|A| = 1",
+    "A = I",
+    "|A| ≠ 0",
+    "|A| = 0"
+   ],
+   "a": 3,
+   "why": "A singular matrix has determinant zero and no inverse.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-M05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The transpose of a matrix is obtained by interchanging its:",
+   "o": [
+    "determinant and inverse",
+    "rows and columns",
+    "signs",
+    "diagonals"
+   ],
+   "a": 1,
+   "why": "Rows become columns and vice versa.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-M06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The order of the matrix [[1, 2, 3], [4, 5, 6]] is:",
+   "o": [
+    "2 × 3",
+    "3 × 2",
+    "3 × 3",
+    "2 × 2"
+   ],
+   "a": 0,
+   "why": "2 rows, 3 columns → 2 × 3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The nth term of an arithmetic progression with first term a and common difference d is:",
+   "o": [
+    "ar^(n−1)",
+    "a + (n + 1)d",
+    "a + (n − 1)d",
+    "a + nd"
+   ],
+   "a": 2,
+   "why": "AP nth term: aₙ = a + (n − 1)d.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The nth term of a geometric progression with first term a and common ratio r is:",
+   "o": [
+    "a + (n − 1)r",
+    "ar^(n−1)",
+    "a + nr",
+    "ar^n"
+   ],
+   "a": 1,
+   "why": "GP nth term: aₙ = ar^(n−1).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-M03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The 10th term of the AP 3, 7, 11, … is:",
+   "o": [
+    "40",
+    "39",
+    "43",
+    "36"
+   ],
+   "a": 1,
+   "why": "a = 3, d = 4; a₁₀ = 3 + 9×4 = 39.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-M04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The arithmetic mean between 8 and 20 is:",
+   "o": [
+    "28",
+    "12",
+    "10",
+    "14"
+   ],
+   "a": 3,
+   "why": "AM = (8 + 20)/2 = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-M05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The common ratio of the GP 2, 6, 18, 54, … is:",
+   "o": [
+    "3",
+    "1/3",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "why": "r = 6/2 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The geometric mean between 4 and 9 is:",
+   "o": [
+    "6.5",
+    "36",
+    "6",
+    "13"
+   ],
+   "a": 2,
+   "why": "GM = √(4 × 9) = √36 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In mathematical induction, after proving the statement true for n = 1, we assume it true for n = k and then prove it for:",
+   "o": [
+    "n = k²",
+    "n = 2k",
+    "n = k − 1",
+    "n = k + 1"
+   ],
+   "a": 3,
+   "why": "Inductive step proves truth for k + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The first step of mathematical induction is to verify the statement for:",
+   "o": [
+    "all n",
+    "n = 1",
+    "n = k",
+    "n = k + 1"
+   ],
+   "a": 1,
+   "why": "Base step: check n = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "By a standard result, 1 + 2 + 3 + … + n equals:",
+   "o": [
+    "n(n + 1)/2",
+    "n(n − 1)/2",
+    "n²",
+    "n(n + 1)"
+   ],
+   "a": 0,
+   "why": "Sum of first n natural numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum 1 + 3 + 5 + … + (2n − 1) of the first n odd numbers equals:",
+   "o": [
+    "n(2n − 1)",
+    "n²",
+    "2n",
+    "n(n + 1)"
+   ],
+   "a": 1,
+   "why": "Sum of first n odd numbers is n².",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-M05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The step in which we assume the statement is true for n = k is called the:",
+   "o": [
+    "conclusion",
+    "base step",
+    "deduction",
+    "inductive hypothesis"
+   ],
+   "a": 3,
+   "why": "Assuming truth for k = inductive hypothesis.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "By induction, 2 + 4 + 6 + … + 2n equals:",
+   "o": [
+    "2n",
+    "n²",
+    "n(n + 1)",
+    "n(n − 1)"
+   ],
+   "a": 2,
+   "why": "Sum of first n even numbers = n(n + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The number of terms in the expansion of (a + b)ⁿ is:",
+   "o": [
+    "n + 1",
+    "2n",
+    "n",
+    "n − 1"
+   ],
+   "a": 0,
+   "why": "A binomial of index n has n + 1 terms.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The general (r + 1)th term in the expansion of (a + b)ⁿ is:",
+   "o": [
+    "n! a^(n−r) bʳ",
+    "C(n, r) a^n bʳ",
+    "C(n, r) aʳ b^(n−r)",
+    "C(n, r) a^(n−r) bʳ"
+   ],
+   "a": 3,
+   "why": "Tr+1 = C(n, r) a^(n−r) bʳ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The sum of the binomial coefficients in the expansion of (1 + x)ⁿ is:",
+   "o": [
+    "0",
+    "n",
+    "nⁿ",
+    "2ⁿ"
+   ],
+   "a": 3,
+   "why": "Put x = 1: sum of coefficients = 2ⁿ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-M04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The middle term in the expansion of (a + b)⁶ is the:",
+   "o": [
+    "7th term",
+    "4th term",
+    "3rd term",
+    "6th term"
+   ],
+   "a": 1,
+   "why": "n = 6 even → one middle term, the (n/2 + 1) = 4th.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The expansion of (1 + x)⁻¹ (for |x| < 1) begins:",
+   "o": [
+    "1 + x + x² + …",
+    "1 − x² + x⁴ − …",
+    "1 + 2x + 3x² + …",
+    "1 − x + x² − …"
+   ],
+   "a": 3,
+   "why": "(1 + x)⁻¹ = 1 − x + x² − x³ + …",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-M06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of C(5, 2) is:",
+   "o": [
+    "5",
+    "25",
+    "10",
+    "20"
+   ],
+   "a": 2,
+   "why": "C(5, 2) = 5!/(2!3!) = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "By the remainder theorem, the remainder when f(x) is divided by (x − a) is:",
+   "o": [
+    "f(0)",
+    "a",
+    "f(a)",
+    "f(−a)"
+   ],
+   "a": 2,
+   "why": "Remainder theorem: remainder = f(a).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "By the factor theorem, (x − a) is a factor of f(x) if:",
+   "o": [
+    "f(0) = a",
+    "f(a) ≠ 0",
+    "f(a) = 0",
+    "f(a) = 1"
+   ],
+   "a": 2,
+   "why": "(x − a) is a factor ⇔ f(a) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The remainder when f(x) = x² + 2x + 3 is divided by (x − 1) is:",
+   "o": [
+    "3",
+    "1",
+    "6",
+    "0"
+   ],
+   "a": 2,
+   "why": "f(1) = 1 + 2 + 3 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of these is a factor of f(x) = x² − 5x + 6?",
+   "o": [
+    "(x + 3)",
+    "(x + 2)",
+    "(x − 1)",
+    "(x − 2)"
+   ],
+   "a": 3,
+   "why": "f(2) = 4 − 10 + 6 = 0, so (x − 2) is a factor.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-M05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The remainder when f(x) = 2x³ − 3x + 1 is divided by (x + 1) is:",
+   "o": [
+    "−4",
+    "2",
+    "0",
+    "6"
+   ],
+   "a": 1,
+   "why": "f(−1) = −2 + 3 + 1 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Synthetic division is a short method to divide a polynomial by a linear factor of the form:",
+   "o": [
+    "a constant",
+    "(x − a)",
+    "(ax + b)²",
+    "(x² − a)"
+   ],
+   "a": 1,
+   "why": "Synthetic division works for divisors (x − a).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-M01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The scalar product of the unit vectors î and î (î·î) is:",
+   "o": [
+    "1",
+    "−1",
+    "0",
+    "î"
+   ],
+   "a": 0,
+   "why": "î·î = 1 (same unit vectors).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-M02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The vector product î × ĵ equals:",
+   "o": [
+    "k̂",
+    "0",
+    "î",
+    "−k̂"
+   ],
+   "a": 0,
+   "why": "î × ĵ = k̂ (right-hand rule).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a = 2î + 3ĵ + k̂ and b = î − ĵ + 2k̂, then a·b is:",
+   "o": [
+    "7",
+    "−1",
+    "6",
+    "1"
+   ],
+   "a": 3,
+   "why": "2×1 + 3×(−1) + 1×2 = 2 − 3 + 2 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The magnitude of the vector 3î + 4ĵ is:",
+   "o": [
+    "12",
+    "25",
+    "5",
+    "7"
+   ],
+   "a": 2,
+   "why": "√(3² + 4²) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a·b = 0 and neither vector is zero, then the vectors are:",
+   "o": [
+    "equal",
+    "opposite",
+    "parallel",
+    "perpendicular"
+   ],
+   "a": 3,
+   "why": "Zero dot product → perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-M06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The magnitude of a × b is maximum when the angle between a and b is:",
+   "o": [
+    "90°",
+    "0°",
+    "180°",
+    "45°"
+   ],
+   "a": 0,
+   "why": "|a × b| = ab sin θ, maximum at 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-M01",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "sin(A + B) equals:",
+   "o": [
+    "sin A cos B + cos A sin B",
+    "sin A cos B − cos A sin B",
+    "cos A cos B + sin A sin B",
+    "cos A cos B − sin A sin B"
+   ],
+   "a": 0,
+   "why": "Standard sum formula for sine.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-M02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos(A − B) equals:",
+   "o": [
+    "sin A sin B − cos A cos B",
+    "sin A cos B − cos A sin B",
+    "cos A cos B − sin A sin B",
+    "cos A cos B + sin A sin B"
+   ],
+   "a": 3,
+   "why": "Fundamental law gives cos(A − B).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "sin(90° − θ) equals:",
+   "o": [
+    "−cos θ",
+    "cos θ",
+    "sin θ",
+    "tan θ"
+   ],
+   "a": 1,
+   "why": "Allied angle: sin(90° − θ) = cos θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos(180° − θ) equals:",
+   "o": [
+    "−sin θ",
+    "sin θ",
+    "−cos θ",
+    "cos θ"
+   ],
+   "a": 2,
+   "why": "In the second quadrant cosine is negative.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-M05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of tan(A + B) is:",
+   "o": [
+    "(tan A + tan B)/(1 − tan A tan B)",
+    "tan A + tan B",
+    "(tan A − tan B)/(1 + tan A tan B)",
+    "(1 − tan A tan B)/(tan A + tan B)"
+   ],
+   "a": 0,
+   "why": "Sum formula for tangent.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-M06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "One radian is equal to approximately:",
+   "o": [
+    "60°",
+    "57.3°",
+    "90°",
+    "45°"
+   ],
+   "a": 1,
+   "why": "1 rad = 180°/π ≈ 57.3°.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of sin²θ + cos²θ is:",
+   "o": [
+    "1",
+    "0",
+    "sin 2θ",
+    "2"
+   ],
+   "a": 0,
+   "why": "Fundamental identity.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "sin 2θ equals:",
+   "o": [
+    "2 sin θ cos θ",
+    "2 sin θ",
+    "sin²θ − cos²θ",
+    "2 cos θ"
+   ],
+   "a": 0,
+   "why": "Double angle formula.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos 2θ is equal to:",
+   "o": [
+    "2 sin θ cos θ",
+    "2cos²θ − 1",
+    "1 − 2cos²θ",
+    "2sin²θ − 1"
+   ],
+   "a": 1,
+   "why": "cos 2θ = 2cos²θ − 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-M04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "1 + tan²θ equals:",
+   "o": [
+    "cot²θ",
+    "sec²θ",
+    "cosec²θ",
+    "cos²θ"
+   ],
+   "a": 1,
+   "why": "Pythagorean identity.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-M05",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In any triangle ABC, the law of cosines gives a² equal to:",
+   "o": [
+    "b² − c²",
+    "b² + c²",
+    "b² + c² − 2bc cos A",
+    "b² + c² + 2bc cos A"
+   ],
+   "a": 2,
+   "why": "Law of cosines.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-M06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of 2 sin 30° cos 30° is:",
+   "o": [
+    "√3/2",
+    "√3",
+    "1/2",
+    "1"
+   ],
+   "a": 0,
+   "why": "= sin 60° = √3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The period of the function sin x is:",
+   "o": [
+    "π",
+    "4π",
+    "2π",
+    "π/2"
+   ],
+   "a": 2,
+   "why": "sin x repeats every 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The range of the function cos x is:",
+   "o": [
+    "[−1, 1]",
+    "[0, 1]",
+    "[0, 2π]",
+    "(−∞, ∞)"
+   ],
+   "a": 0,
+   "why": "Cosine values lie between −1 and 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The period of tan x is:",
+   "o": [
+    "π/2",
+    "2π",
+    "3π",
+    "π"
+   ],
+   "a": 3,
+   "why": "tan x repeats every π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-M04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The period of the function sin 2x is:",
+   "o": [
+    "π",
+    "π/2",
+    "2π",
+    "4π"
+   ],
+   "a": 0,
+   "why": "Period of sin bx = 2π/b = 2π/2 = π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-M05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The domain of the inverse function sin⁻¹x is:",
+   "o": [
+    "all reals",
+    "[−π/2, π/2]",
+    "[0, π]",
+    "[−1, 1]"
+   ],
+   "a": 3,
+   "why": "Domain of sin⁻¹ is [−1, 1].",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-M06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The maximum value of the function cos x is:",
+   "o": [
+    "2π",
+    "1",
+    "0",
+    "−1"
+   ],
+   "a": 1,
+   "why": "cos x reaches a maximum of 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of 5! is:",
+   "o": [
+    "20",
+    "60",
+    "25",
+    "120"
+   ],
+   "a": 3,
+   "why": "5! = 5×4×3×2×1 = 120.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of permutations of n different things taken r at a time is:",
+   "o": [
+    "n!/(n − r)!",
+    "r!/(n − r)!",
+    "n!/(r!(n − r)!)",
+    "n!/r!"
+   ],
+   "a": 0,
+   "why": "nPr = n!/(n − r)!.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-M03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of combinations of n things taken r at a time is:",
+   "o": [
+    "n!/(n − r)!",
+    "n!/(r!(n − r)!)",
+    "r!/n!",
+    "n! r!"
+   ],
+   "a": 1,
+   "why": "nCr = n!/(r!(n − r)!).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-M04",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of ⁶P₂ is:",
+   "o": [
+    "720",
+    "36",
+    "30",
+    "15"
+   ],
+   "a": 2,
+   "why": "6P2 = 6!/4! = 6×5 = 30.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-M05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of ⁵C₃ is:",
+   "o": [
+    "20",
+    "15",
+    "60",
+    "10"
+   ],
+   "a": 3,
+   "why": "5C3 = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-M06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of 0! is:",
+   "o": [
+    "undefined",
+    "∞",
+    "0",
+    "1"
+   ],
+   "a": 3,
+   "why": "By definition 0! = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The probability of a certain (sure) event is:",
+   "o": [
+    "0",
+    "1",
+    "0.5",
+    "∞"
+   ],
+   "a": 1,
+   "why": "A sure event has probability 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-M02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The probability of getting a head when a fair coin is tossed is:",
+   "o": [
+    "1/4",
+    "1/2",
+    "2",
+    "1"
+   ],
+   "a": 1,
+   "why": "One favourable out of two outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-M03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "When a die is rolled, the probability of getting an even number is:",
+   "o": [
+    "1/2",
+    "2/3",
+    "1/3",
+    "1/6"
+   ],
+   "a": 0,
+   "why": "Even numbers 2,4,6 → 3/6 = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-M04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For mutually exclusive events A and B, P(A ∪ B) equals:",
+   "o": [
+    "P(A) + P(B)",
+    "P(A) + P(B) − P(A∩B)",
+    "P(A) − P(B)",
+    "P(A) P(B)"
+   ],
+   "a": 0,
+   "why": "Mutually exclusive: P(A∩B) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-M05",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "For two independent events A and B, P(A ∩ B) equals:",
+   "o": [
+    "P(A) P(B)",
+    "P(A) − P(B)",
+    "P(A) + P(B)",
+    "P(A)/P(B)"
+   ],
+   "a": 0,
+   "why": "Independent events: multiply probabilities.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-M06",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The probability of drawing a king from a standard pack of 52 cards is:",
+   "o": [
+    "13/52",
+    "12/52",
+    "1/52",
+    "4/52"
+   ],
+   "a": 3,
+   "why": "There are 4 kings in 52 cards.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "SM11-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a complex number and write the real and imaginary parts of 7 − 3i.",
+   "ans": "A complex number has the form z = a + bi, where a and b are real numbers and i = √(−1). For 7 − 3i the real part is 7 and the imaginary part is −3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Simplify (2 + 3i) + (4 − i) and (2 + 3i)(4 − i).",
+   "ans": "Sum = (2 + 4) + (3 − 1)i = 6 + 2i. Product = 8 − 2i + 12i − 3i² = 8 + 10i + 3 = 11 + 10i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-S03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the modulus and conjugate of −5 + 12i.",
+   "ans": "Modulus = √((−5)² + 12²) = √(25 + 144) = √169 = 13. Conjugate = −5 − 12i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Express (1 + i)/(1 − i) in the form a + bi.",
+   "ans": "Multiply top and bottom by (1 + i): ((1 + i)²)/((1 − i)(1 + i)) = (2i)/(1 − i²) = 2i/2 = i, i.e. 0 + 1i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-S05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of i¹⁰.",
+   "ans": "i¹⁰ = (i⁴)² · i² = 1 × (−1) = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a square matrix, a diagonal matrix and an identity matrix.",
+   "ans": "A square matrix has the same number of rows and columns. A diagonal matrix is a square matrix whose non-diagonal elements are all zero. An identity matrix is a diagonal matrix whose diagonal elements are all 1 (written I).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate the determinant |[[3, −2], [4, 5]]|.",
+   "ans": "|A| = (3)(5) − (−2)(4) = 15 + 8 = 23.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [[1, 2], [3, 4]], find A + Aᵀ.",
+   "ans": "Aᵀ = [[1, 3], [2, 4]]. A + Aᵀ = [[1+1, 2+3], [3+2, 4+4]] = [[2, 5], [5, 8]].",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "When does the inverse of a square matrix exist? Write the inverse of a 2 × 2 matrix [[a, b], [c, d]].",
+   "ans": "The inverse exists only if the matrix is non-singular, i.e. |A| = ad − bc ≠ 0. Then A⁻¹ = (1/(ad − bc)) [[d, −b], [−c, a]].",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-S05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define symmetric and skew-symmetric matrices.",
+   "ans": "A matrix is symmetric if Aᵀ = A (it equals its own transpose). It is skew-symmetric if Aᵀ = −A; in a skew-symmetric matrix the diagonal elements are all zero.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the 15th term of the arithmetic progression 5, 9, 13, …",
+   "ans": "a = 5, d = 4. a₁₅ = a + 14d = 5 + 14×4 = 5 + 56 = 61.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the first 20 terms of the AP 2, 5, 8, …",
+   "ans": "a = 2, d = 3, n = 20. Sₙ = n/2[2a + (n − 1)d] = 20/2[4 + 19×3] = 10[4 + 57] = 10 × 61 = 610.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the 6th term of the GP 3, 6, 12, …",
+   "ans": "a = 3, r = 2. a₆ = ar⁵ = 3 × 2⁵ = 3 × 32 = 96.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-S04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Insert two arithmetic means between 3 and 18.",
+   "ans": "The four terms form an AP: 3, A₁, A₂, 18. Here a = 3 and a + 3d = 18, so 3d = 15, d = 5. The means are 3 + 5 = 8 and 8 + 5 = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the first 5 terms of the GP 1, 3, 9, …",
+   "ans": "a = 1, r = 3, n = 5. Sₙ = a(rⁿ − 1)/(r − 1) = (3⁵ − 1)/(3 − 1) = (243 − 1)/2 = 242/2 = 121.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the principle of mathematical induction.",
+   "ans": "A statement P(n) is true for all positive integers n if: (1) P(1) is true (base step), and (2) whenever P(k) is true, P(k + 1) is also true (inductive step). Then by the principle of induction P(n) holds for every natural number n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Verify the statement 1 + 2 + 3 + … + n = n(n + 1)/2 for n = 1 and n = 2.",
+   "ans": "For n = 1: LHS = 1; RHS = 1(2)/2 = 1. True. For n = 2: LHS = 1 + 2 = 3; RHS = 2(3)/2 = 3. True.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are the two steps of a proof by mathematical induction?",
+   "ans": "(1) Base step: show the statement is true for n = 1. (2) Inductive step: assume it is true for n = k (inductive hypothesis) and then prove it is true for n = k + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the statement to be proved by induction for the sum of the first n cubes.",
+   "ans": "1³ + 2³ + 3³ + … + n³ = [n(n + 1)/2]², i.e. the sum of the first n cubes equals the square of the sum of the first n natural numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-S05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For P(n): 3ⁿ > n, verify the base step P(1).",
+   "ans": "For n = 1: 3¹ = 3 and n = 1, and 3 > 1 is true. So the base step P(1) holds.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the binomial theorem for a positive integral index n.",
+   "ans": "(a + b)ⁿ = C(n,0)aⁿ + C(n,1)a^(n−1)b + C(n,2)a^(n−2)b² + … + C(n,n)bⁿ = Σ C(n,r) a^(n−r) bʳ for r = 0 to n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the general term in the expansion of (2x + 3)⁵.",
+   "ans": "The general term Tr+1 = C(5, r)(2x)^(5−r)(3)ʳ = C(5, r) 2^(5−r) 3ʳ x^(5−r).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Expand (1 + x)⁴ using the binomial theorem.",
+   "ans": "(1 + x)⁴ = 1 + 4x + 6x² + 4x³ + x⁴ (coefficients 1, 4, 6, 4, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of C(7, 3) and C(7, 4), and show they are equal.",
+   "ans": "C(7, 3) = 7!/(3!4!) = (7×6×5)/(3×2×1) = 35. C(7, 4) = 7!/(4!3!) = 35. They are equal because C(n, r) = C(n, n − r).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the 4th term in the expansion of (x + 2)⁶.",
+   "ans": "T₄ = T(3+1) = C(6, 3) x^(6−3) 2³ = 20 × x³ × 8 = 160x³.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the remainder theorem.",
+   "ans": "If a polynomial f(x) is divided by a linear divisor (x − a), then the remainder is equal to f(a), the value of the polynomial at x = a.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the factor theorem.",
+   "ans": "If f(x) is a polynomial and f(a) = 0, then (x − a) is a factor of f(x); conversely, if (x − a) is a factor then f(a) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-S03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the remainder when x³ − 4x² + 2x − 1 is divided by (x − 2).",
+   "ans": "By the remainder theorem the remainder = f(2) = 2³ − 4(2²) + 2(2) − 1 = 8 − 16 + 4 − 1 = −5.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that (x + 1) is a factor of f(x) = x³ + 2x² − x − 2.",
+   "ans": "f(−1) = (−1)³ + 2(−1)² − (−1) − 2 = −1 + 2 + 1 − 2 = 0. Since f(−1) = 0, by the factor theorem (x + 1) is a factor.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of k if (x − 1) is a factor of f(x) = x² + kx + 2.",
+   "ans": "If (x − 1) is a factor then f(1) = 0: 1 + k + 2 = 0, so k = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-S01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the scalar (dot) product of two vectors and give its geometric meaning.",
+   "ans": "The scalar product a·b = |a||b| cos θ, where θ is the angle between the vectors; the result is a scalar. Geometrically it equals the magnitude of one vector times the projection of the other on it.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find a·b if a = î + 2ĵ − k̂ and b = 3î − ĵ + 2k̂.",
+   "ans": "a·b = (1)(3) + (2)(−1) + (−1)(2) = 3 − 2 − 2 = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the magnitude and a unit vector in the direction of a = 2î − ĵ + 2k̂.",
+   "ans": "|a| = √(2² + (−1)² + 2²) = √(4 + 1 + 4) = √9 = 3. Unit vector = a/|a| = (2î − ĵ + 2k̂)/3 = (2/3)î − (1/3)ĵ + (2/3)k̂.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-S04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the angle between the vectors a = î + ĵ and b = î − ĵ.",
+   "ans": "a·b = (1)(1) + (1)(−1) = 0. Since the dot product is zero, cos θ = 0, so θ = 90°; the vectors are perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the vector (cross) product of two vectors.",
+   "ans": "The vector product a × b has magnitude |a||b| sin θ and direction perpendicular to the plane of a and b given by the right-hand rule; the result is a vector.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the fundamental law of trigonometry.",
+   "ans": "The fundamental law of trigonometry states that for any two angles A and B, cos(A − B) = cos A cos B + sin A sin B. All the other sum and difference formulae can be derived from it.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-S02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the exact value of sin 75° using a sum formula.",
+   "ans": "sin 75° = sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30° = (1/√2)(√3/2) + (1/√2)(1/2) = (√3 + 1)/(2√2).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-S03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the values of sin(180° + θ) and cos(360° − θ).",
+   "ans": "sin(180° + θ) = −sin θ; cos(360° − θ) = cos θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-S04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find cos 105° using cos(60° + 45°).",
+   "ans": "cos 105° = cos(60° + 45°) = cos 60° cos 45° − sin 60° sin 45° = (1/2)(1/√2) − (√3/2)(1/√2) = (1 − √3)/(2√2).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-S05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Convert 150° into radians.",
+   "ans": "Angle in radians = degrees × π/180 = 150 × π/180 = 5π/6 radians.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Prove the identity 1 + tan²θ = sec²θ.",
+   "ans": "Start from sin²θ + cos²θ = 1. Divide every term by cos²θ: sin²θ/cos²θ + cos²θ/cos²θ = 1/cos²θ, i.e. tan²θ + 1 = sec²θ. Hence 1 + tan²θ = sec²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the double-angle formulae for sin 2θ and cos 2θ.",
+   "ans": "sin 2θ = 2 sin θ cos θ. cos 2θ = cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-S03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If sin θ = 4/5 and θ is acute, find cos θ and tan θ.",
+   "ans": "cos θ = √(1 − sin²θ) = √(1 − 16/25) = √(9/25) = 3/5. tan θ = sin θ / cos θ = (4/5)/(3/5) = 4/3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-S04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Express 2 sin 3θ cos θ as a sum.",
+   "ans": "Using 2 sin A cos B = sin(A + B) + sin(A − B): 2 sin 3θ cos θ = sin 4θ + sin 2θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-S05",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the law of sines for a triangle ABC.",
+   "ans": "In any triangle ABC with sides a, b, c opposite angles A, B, C: a/sin A = b/sin B = c/sin C = 2R, where R is the circumradius.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the domain and range of y = sin x.",
+   "ans": "Domain: all real numbers (−∞, ∞). Range: [−1, 1]. Its period is 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the period of (a) cos 3x and (b) tan 2x.",
+   "ans": "(a) Period of cos bx = 2π/b = 2π/3. (b) Period of tan bx = π/b = π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the maximum and minimum values of y = 3 sin x and the values of x (in [0, 2π]) where they occur.",
+   "ans": "Since sin x lies between −1 and 1, the maximum of 3 sin x is 3 (at x = π/2) and the minimum is −3 (at x = 3π/2).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-S04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the domain and range of y = cos⁻¹x.",
+   "ans": "Domain: [−1, 1]. Range (principal values): [0, π].",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by a periodic function? Give the period of sin x and cos x.",
+   "ans": "A periodic function repeats its values after a fixed interval called its period: f(x + T) = f(x). Both sin x and cos x are periodic with period 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a permutation and a combination, and state the key difference.",
+   "ans": "A permutation is an arrangement of objects in which order matters; a combination is a selection in which order does not matter. For example, choosing 2 letters from A, B, C: permutations count AB and BA separately, combinations count them as one.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-S02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In how many ways can 4 books be arranged on a shelf?",
+   "ans": "The number of arrangements = 4! = 4 × 3 × 2 × 1 = 24 ways.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5 without repetition?",
+   "ans": "This is a permutation: ⁵P₃ = 5!/(5 − 3)! = 5 × 4 × 3 = 60 numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-S04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In how many ways can a committee of 3 be chosen from 7 people?",
+   "ans": "Order does not matter, so this is a combination: ⁷C₃ = 7!/(3!4!) = (7 × 6 × 5)/(3 × 2 × 1) = 35 ways.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-S05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that ⁸C₅ = ⁸C₃.",
+   "ans": "By the property nCr = nC(n − r): ⁸C₅ = ⁸C(8 − 5) = ⁸C₃. Numerically ⁸C₃ = (8 × 7 × 6)/(3 × 2 × 1) = 56 = ⁸C₅.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define probability of an event and state its range of values.",
+   "ans": "The probability of an event = (number of favourable outcomes) ÷ (total number of equally likely outcomes). Its value always lies between 0 and 1 (0 for an impossible event, 1 for a certain event).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-S02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A die is rolled. Find the probability of getting a number greater than 4.",
+   "ans": "Favourable outcomes are 5 and 6 (2 outcomes) out of 6. Probability = 2/6 = 1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-S03",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the addition law of probability for two events A and B.",
+   "ans": "For any two events, P(A ∪ B) = P(A) + P(B) − P(A ∩ B). If A and B are mutually exclusive, P(A ∩ B) = 0, so P(A ∪ B) = P(A) + P(B).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-S04",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A coin is tossed and a die is rolled. Find the probability of a head and a six.",
+   "ans": "The two events are independent. P(head) = 1/2 and P(six) = 1/6, so P(head and six) = 1/2 × 1/6 = 1/12.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-S05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A card is drawn from a pack of 52. Find the probability that it is a red card.",
+   "ans": "There are 26 red cards (hearts and diamonds) out of 52. Probability = 26/52 = 1/2.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "SM11-C1-La01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "For z = 2 + 3i, find its real and imaginary parts, modulus, conjugate and multiplicative inverse.",
+   "ans": "Real part = 2, imaginary part = 3. Modulus |z| = √(2² + 3²) = √13. Conjugate z̄ = 2 − 3i. The multiplicative inverse is 1/z = z̄/|z|² = (2 − 3i)/13 = 2/13 − (3/13)i. Check: z × (z̄/|z|²) = |z|²/|z|² = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-La02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that for any two complex numbers z₁ and z₂, the conjugate of their product equals the product of their conjugates, and verify it for z₁ = 1 + i, z₂ = 2 − i.",
+   "ans": "Let z₁ = a + bi and z₂ = c + di. Then z₁z₂ = (ac − bd) + (ad + bc)i, so conjugate(z₁z₂) = (ac − bd) − (ad + bc)i. Also z̄₁z̄₂ = (a − bi)(c − di) = (ac − bd) − (ad + bc)i. The two are equal, so conjugate(z₁z₂) = z̄₁ z̄₂. Verify: z₁z₂ = (1 + i)(2 − i) = 2 − i + 2i − i² = 3 + i, conjugate = 3 − i. z̄₁z̄₂ = (1 − i)(2 + i) = 2 + i − 2i − i² = 3 − i. Both give 3 − i.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-Lb01",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Express z = 1 + √3 i in polar (trigonometric) form r(cos θ + i sin θ).",
+   "ans": "r = |z| = √(1² + (√3)²) = √(1 + 3) = 2. The argument θ satisfies cos θ = 1/2 and sin θ = √3/2, so θ = 60° (π/3). Hence z = 2(cos 60° + i sin 60°).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C1-Lb02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Show that (1 + i)/(1 − i) + (1 − i)/(1 + i) = 0.",
+   "ans": "(1 + i)/(1 − i) = (1 + i)²/((1 − i)(1 + i)) = 2i/2 = i. Similarly (1 − i)/(1 + i) = (1 − i)²/((1 + i)(1 − i)) = (−2i)/2 = −i. Adding: i + (−i) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-La01",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find the inverse of A = [[2, 1], [5, 3]] and verify that A A⁻¹ = I.",
+   "ans": "|A| = (2)(3) − (1)(5) = 6 − 5 = 1 ≠ 0, so A⁻¹ exists. A⁻¹ = (1/1)[[3, −1], [−5, 2]] = [[3, −1], [−5, 2]]. Verify: A A⁻¹ = [[2, 1], [5, 3]][[3, −1], [−5, 2]] = [[6 − 5, −2 + 2], [15 − 15, −5 + 6]] = [[1, 0], [0, 1]] = I.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-La02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Solve the system 2x + y = 5, 3x − y = 5 using Cramer's rule.",
+   "ans": "The coefficient determinant D = |[[2, 1], [3, −1]]| = (2)(−1) − (1)(3) = −2 − 3 = −5. Dx = |[[5, 1], [5, −1]]| = (5)(−1) − (1)(5) = −10, so x = Dx/D = −10/−5 = 2. Dy = |[[2, 5], [3, 5]]| = (2)(5) − (5)(3) = 10 − 15 = −5, so y = Dy/D = −5/−5 = 1. Hence x = 2, y = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-Lb01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "If A = [[1, 2], [3, 1]] and B = [[2, 0], [1, 4]], find AB and BA and show that AB ≠ BA.",
+   "ans": "AB = [[1×2 + 2×1, 1×0 + 2×4], [3×2 + 1×1, 3×0 + 1×4]] = [[4, 8], [7, 4]]. BA = [[2×1 + 0×3, 2×2 + 0×1], [1×1 + 4×3, 1×2 + 4×1]] = [[2, 4], [13, 6]]. Since [[4, 8], [7, 4]] ≠ [[2, 4], [13, 6]], AB ≠ BA; matrix multiplication is not commutative.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C2-Lb02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Evaluate the determinant of the 3 × 3 matrix [[1, 2, 3], [0, 1, 4], [5, 6, 0]] by expansion along the first row.",
+   "ans": "|A| = 1×|[[1, 4], [6, 0]]| − 2×|[[0, 4], [5, 0]]| + 3×|[[0, 1], [5, 6]]| = 1×(0 − 24) − 2×(0 − 20) + 3×(0 − 5) = −24 + 40 − 15 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-La01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Derive the formula for the sum of the first n terms of an arithmetic progression and use it to find the sum of the first 30 natural numbers.",
+   "ans": "Let Sₙ = a + (a + d) + … + [a + (n − 1)d]. Writing the same sum in reverse and adding term by term, each of the n pairs sums to [2a + (n − 1)d]. So 2Sₙ = n[2a + (n − 1)d], giving Sₙ = n/2[2a + (n − 1)d] = n/2(a + l), where l is the last term. For the first 30 natural numbers a = 1, d = 1, n = 30: S = 30/2[2 + 29] = 15 × 31 = 465.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-La02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Derive the formula for the sum of the first n terms of a geometric progression (r ≠ 1) and apply it to 2 + 6 + 18 + … to 6 terms.",
+   "ans": "Let Sₙ = a + ar + ar² + … + ar^(n−1). Multiply by r: rSₙ = ar + ar² + … + arⁿ. Subtract: Sₙ − rSₙ = a − arⁿ, so Sₙ(1 − r) = a(1 − rⁿ), giving Sₙ = a(1 − rⁿ)/(1 − r) = a(rⁿ − 1)/(r − 1). For 2 + 6 + 18 + … (a = 2, r = 3, n = 6): S₆ = 2(3⁶ − 1)/(3 − 1) = 2(729 − 1)/2 = 728.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-Lb01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "The third term of a GP is 12 and the sixth term is 96. Find the first term and the common ratio.",
+   "ans": "a₃ = ar² = 12 and a₆ = ar⁵ = 96. Dividing: ar⁵/ar² = r³ = 96/12 = 8, so r = 2. Then ar² = 12 gives a × 4 = 12, so a = 3. First term 3, common ratio 2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C3-Lb02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "How many terms of the AP 3, 6, 9, … add up to 165?",
+   "ans": "a = 3, d = 3. Sₙ = n/2[2a + (n − 1)d] = n/2[6 + 3(n − 1)] = n/2[3n + 3] = (3n(n + 1))/2. Set equal to 165: 3n(n + 1) = 330, so n(n + 1) = 110 = 10 × 11, giving n = 10. Ten terms add up to 165.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-La01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using mathematical induction, prove that 1 + 2 + 3 + … + n = n(n + 1)/2 for all natural numbers n.",
+   "ans": "Base step: for n = 1, LHS = 1 and RHS = 1(2)/2 = 1, so P(1) is true. Inductive step: assume P(k) is true, i.e. 1 + 2 + … + k = k(k + 1)/2. Add (k + 1) to both sides: 1 + 2 + … + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)[k/2 + 1] = (k + 1)(k + 2)/2. This is P(k + 1). Since the base step holds and P(k) ⇒ P(k + 1), by induction the formula is true for all natural numbers n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-La02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using mathematical induction, prove that 1 + 3 + 5 + … + (2n − 1) = n² for all natural numbers n.",
+   "ans": "Base step: for n = 1, LHS = 1 and RHS = 1² = 1, so P(1) is true. Inductive step: assume 1 + 3 + … + (2k − 1) = k². Add the next odd number (2k + 1): 1 + 3 + … + (2k − 1) + (2k + 1) = k² + (2k + 1) = (k + 1)². This is P(k + 1). By the principle of induction the result holds for all natural numbers n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-Lb01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using mathematical induction, prove that 2 + 4 + 6 + … + 2n = n(n + 1) for all natural numbers n.",
+   "ans": "Base step: for n = 1, LHS = 2 and RHS = 1(2) = 2, so P(1) is true. Inductive step: assume 2 + 4 + … + 2k = k(k + 1). Add 2(k + 1): sum = k(k + 1) + 2(k + 1) = (k + 1)(k + 2). This is P(k + 1), of the form n(n + 1) with n = k + 1. Hence by induction the result is true for all natural numbers n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C4-Lb02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using mathematical induction, prove that n² + n is divisible by 2 for every natural number n.",
+   "ans": "Base step: for n = 1, n² + n = 1 + 1 = 2, which is divisible by 2. Inductive step: assume k² + k is divisible by 2, say k² + k = 2m. For n = k + 1: (k + 1)² + (k + 1) = k² + 2k + 1 + k + 1 = (k² + k) + (2k + 2) = 2m + 2(k + 1) = 2(m + k + 1), which is divisible by 2. By induction n² + n is divisible by 2 for all natural numbers n.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-La01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find the term independent of x in the expansion of (x² + 1/x)⁶.",
+   "ans": "The general term is Tr+1 = C(6, r)(x²)^(6−r)(1/x)ʳ = C(6, r) x^(12 − 2r) x^(−r) = C(6, r) x^(12 − 3r). For the term independent of x, the power must be zero: 12 − 3r = 0, so r = 4. The term is C(6, 4) = 15. Hence the term independent of x is 15.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-La02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using the binomial theorem, expand (2 + x)⁵ fully.",
+   "ans": "(2 + x)⁵ = C(5,0)2⁵ + C(5,1)2⁴x + C(5,2)2³x² + C(5,3)2²x³ + C(5,4)2x⁴ + C(5,5)x⁵ = 32 + 5×16x + 10×8x² + 10×4x³ + 5×2x⁴ + x⁵ = 32 + 80x + 80x² + 40x³ + 10x⁴ + x⁵.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-Lb01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find the coefficient of x⁵ in the expansion of (x + 2)⁸.",
+   "ans": "General term Tr+1 = C(8, r) x^(8−r) 2ʳ. For x⁵ we need 8 − r = 5, so r = 3. The term is C(8, 3) x⁵ 2³ = 56 × 8 × x⁵ = 448x⁵. The coefficient of x⁵ is 448.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C5-Lb02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using the binomial series, write the expansion of (1 − x)⁻² up to the term in x³ (|x| < 1).",
+   "ans": "(1 + y)ⁿ = 1 + ny + n(n−1)/2! y² + n(n−1)(n−2)/3! y³ + … With n = −2 and y = −x: (1 − x)⁻² = 1 + (−2)(−x) + [(−2)(−3)/2](x²) + [(−2)(−3)(−4)/6](−x)³ + … = 1 + 2x + 3x² + 4x³ + … ",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-La01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using the factor theorem, factorise f(x) = x³ − 6x² + 11x − 6 completely.",
+   "ans": "Try x = 1: f(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. Dividing, f(x) = (x − 1)(x² − 5x + 6). Factorising the quadratic: x² − 5x + 6 = (x − 2)(x − 3). Therefore f(x) = (x − 1)(x − 2)(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-La02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "If f(x) = x³ + ax² + bx + 6 leaves remainder 8 when divided by (x − 1) and remainder 0 when divided by (x − 2), find a and b.",
+   "ans": "f(1) = 1 + a + b + 6 = 8, so a + b = 1. f(2) = 8 + 4a + 2b + 6 = 0, so 4a + 2b = −14, i.e. 2a + b = −7. Subtracting the first from this: a = −8. Then b = 1 − a = 1 − (−8) = 9. So a = −8, b = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-Lb01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Using synthetic division, divide f(x) = 2x³ − 3x² + 4x − 5 by (x − 2) and state the quotient and remainder.",
+   "ans": "Coefficients: 2, −3, 4, −5; divisor root a = 2. Bring down 2. Multiply 2×2 = 4, add to −3 → 1. Multiply 1×2 = 2, add to 4 → 6. Multiply 6×2 = 12, add to −5 → 7. So the quotient is 2x² + x + 6 and the remainder is 7. (Check: f(2) = 16 − 12 + 8 − 5 = 7.)",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C6-Lb02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Factorise f(x) = x³ − 7x + 6 using the factor theorem.",
+   "ans": "Try x = 1: f(1) = 1 − 7 + 6 = 0, so (x − 1) is a factor. Dividing, f(x) = (x − 1)(x² + x − 6). Factorise the quadratic: x² + x − 6 = (x + 3)(x − 2). Therefore f(x) = (x − 1)(x − 2)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-La01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "If a = î + 2ĵ + 3k̂ and b = 2î − ĵ + k̂, find a × b and verify that it is perpendicular to a.",
+   "ans": "a × b = |î ĵ k̂; 1 2 3; 2 −1 1| = î(2×1 − 3×(−1)) − ĵ(1×1 − 3×2) + k̂(1×(−1) − 2×2) = î(2 + 3) − ĵ(1 − 6) + k̂(−1 − 4) = 5î + 5ĵ − 5k̂. Check perpendicularity: (a × b)·a = 5(1) + 5(2) + (−5)(3) = 5 + 10 − 15 = 0, so a × b is perpendicular to a.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-La02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Define the scalar triple product and use it to find the volume of the parallelepiped with edges a = î, b = ĵ and c = k̂.",
+   "ans": "The scalar triple product a·(b × c) equals the determinant with the three vectors as rows, and its absolute value is the volume of the parallelepiped formed by the three vectors as edges. For a = î, b = ĵ, c = k̂: a·(b × c) = |1 0 0; 0 1 0; 0 0 1| = 1. So the volume is |1| = 1 cubic unit.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-Lb01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find the value of λ for which the vectors a = 2î + λĵ + k̂ and b = î − 2ĵ + 3k̂ are perpendicular.",
+   "ans": "Perpendicular vectors have a·b = 0. a·b = (2)(1) + (λ)(−2) + (1)(3) = 2 − 2λ + 3 = 5 − 2λ. Setting 5 − 2λ = 0 gives λ = 5/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C7-Lb02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find a vector of magnitude 6 in the direction of a = î − 2ĵ + 2k̂.",
+   "ans": "|a| = √(1 + 4 + 4) = √9 = 3. The unit vector is a/|a| = (î − 2ĵ + 2k̂)/3. A vector of magnitude 6 in this direction is 6 × (unit vector) = 6/3 (î − 2ĵ + 2k̂) = 2î − 4ĵ + 4k̂.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-La01",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that sin(A + B) = sin A cos B + cos A sin B.",
+   "ans": "Start from the fundamental law cos(A − B) = cos A cos B + sin A sin B. Replace A by (90° − A): cos(90° − A − B) = cos(90° − A)cos B + sin(90° − A) sin B. Now cos(90° − (A + B)) = sin(A + B), cos(90° − A) = sin A and sin(90° − A) = cos A. Substituting gives sin(A + B) = sin A cos B + cos A sin B.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-La02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that cos(A + B) = cos A cos B − sin A sin B and hence find cos 120°.",
+   "ans": "In the fundamental law cos(A − B) = cos A cos B + sin A sin B, replace B by (−B). Since cos(−B) = cos B and sin(−B) = −sin B, we get cos(A + B) = cos A cos B + sin A(−sin B) = cos A cos B − sin A sin B. For cos 120° = cos(60° + 60°) = cos 60° cos 60° − sin 60° sin 60° = (1/2)(1/2) − (√3/2)(√3/2) = 1/4 − 3/4 = −1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-Lb01",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "If sin A = 3/5 and cos B = 5/13, where A and B are acute, find sin(A + B).",
+   "ans": "Since A is acute, cos A = √(1 − 9/25) = 4/5. Since B is acute, sin B = √(1 − 25/169) = 12/13. Then sin(A + B) = sin A cos B + cos A sin B = (3/5)(5/13) + (4/5)(12/13) = 15/65 + 48/65 = 63/65.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C8-Lb02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that sin(90° + θ) = cos θ and cos(90° + θ) = −sin θ using the sum formulae.",
+   "ans": "sin(90° + θ) = sin 90° cos θ + cos 90° sin θ = (1)cos θ + (0)sin θ = cos θ. cos(90° + θ) = cos 90° cos θ − sin 90° sin θ = (0)cos θ − (1)sin θ = −sin θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-La01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that cos 2θ = 1 − 2 sin²θ and use it to find cos 2θ when sin θ = 1/3.",
+   "ans": "From the sum formula, cos 2θ = cos(θ + θ) = cos θ cos θ − sin θ sin θ = cos²θ − sin²θ. Replace cos²θ by (1 − sin²θ): cos 2θ = (1 − sin²θ) − sin²θ = 1 − 2 sin²θ. When sin θ = 1/3: cos 2θ = 1 − 2(1/9) = 1 − 2/9 = 7/9.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-La02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove the identity (1 − cos θ)/sin θ = sin θ/(1 + cos θ).",
+   "ans": "Take the left side and multiply top and bottom by (1 + cos θ): (1 − cos θ)(1 + cos θ) / [sin θ(1 + cos θ)] = (1 − cos²θ)/[sin θ(1 + cos θ)]. Since 1 − cos²θ = sin²θ, this is sin²θ/[sin θ(1 + cos θ)] = sin θ/(1 + cos θ), which is the right side. Hence proved.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-Lb01",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that sin 3θ = 3 sin θ − 4 sin³θ.",
+   "ans": "sin 3θ = sin(2θ + θ) = sin 2θ cos θ + cos 2θ sin θ = (2 sin θ cos θ)cos θ + (1 − 2 sin²θ)sin θ = 2 sin θ cos²θ + sin θ − 2 sin³θ. Replace cos²θ by (1 − sin²θ): = 2 sin θ(1 − sin²θ) + sin θ − 2 sin³θ = 2 sin θ − 2 sin³θ + sin θ − 2 sin³θ = 3 sin θ − 4 sin³θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C9-Lb02",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "In a triangle ABC, a = 7, b = 8 and C = 60°. Find the side c using the law of cosines.",
+   "ans": "By the law of cosines c² = a² + b² − 2ab cos C = 7² + 8² − 2(7)(8)cos 60° = 49 + 64 − 112 × (1/2) = 113 − 56 = 57. So c = √57 ≈ 7.55.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-La01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe how to draw the graph of y = sin x for 0 ≤ x ≤ 2π, giving its key features.",
+   "ans": "Make a table of values at x = 0, π/2, π, 3π/2, 2π, giving y = 0, 1, 0, −1, 0. Plot these points and join them with a smooth curve. Key features: the curve starts at the origin, rises to a maximum of 1 at x = π/2, falls back to 0 at x = π, reaches a minimum of −1 at x = 3π/2, and returns to 0 at x = 2π. The domain is all reals, the range is [−1, 1], and the function is periodic with period 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-La02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Compare the graphs of y = sin x and y = cos x, stating their periods, ranges and the shift between them.",
+   "ans": "Both y = sin x and y = cos x are smooth wave-like curves with the same shape, period 2π and range [−1, 1]. The sine curve passes through the origin (0, 0) and the cosine curve through (0, 1). The cosine graph is the sine graph shifted to the left by π/2, so cos x = sin(x + π/2). Where one is at a maximum the other is zero, and both oscillate between +1 and −1.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-Lb01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find the period, amplitude and range of y = 2 cos 3x.",
+   "ans": "For y = a cos bx: the amplitude is |a| = 2, the period is 2π/b = 2π/3, and the range is [−a, a] = [−2, 2]. So the curve oscillates between −2 and 2 and repeats every 2π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C10-Lb02",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Evaluate (a) sin⁻¹(1/2) and (b) cos⁻¹(−1), giving principal values in radians.",
+   "ans": "(a) sin⁻¹(1/2) is the angle in [−π/2, π/2] whose sine is 1/2, which is π/6. (b) cos⁻¹(−1) is the angle in [0, π] whose cosine is −1, which is π.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-La01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "In how many ways can the letters of the word 'EQUATION' be arranged? How many of these begin with a vowel?",
+   "ans": "'EQUATION' has 8 different letters, so the total arrangements = 8! = 40320. The vowels are E, U, A, I, O (5 of them). If an arrangement must begin with a vowel, choose the first letter in 5 ways and arrange the remaining 7 letters in 7! = 5040 ways. So the number beginning with a vowel = 5 × 7! = 5 × 5040 = 25200.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-La02",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "From 6 men and 4 women, in how many ways can a committee of 5 be formed that contains exactly 3 men and 2 women?",
+   "ans": "Choose 3 men from 6: ⁶C₃ = 20. Choose 2 women from 4: ⁴C₂ = 6. Since both choices must be made together, multiply: 20 × 6 = 120 ways.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-Lb01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "State the fundamental principle of counting and use it to find how many 4-digit even numbers can be formed from 1, 2, 3, 4, 5 without repetition.",
+   "ans": "The fundamental principle of counting: if one task can be done in m ways and another in n ways, then both together can be done in m × n ways. For a 4-digit even number the last digit must be even (2 or 4), giving 2 choices. The remaining three positions are filled from the other 4 digits without repetition: 4 × 3 × 2 = 24 ways. So the total = 2 × 24 = 48 even numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C11-Lb02",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Prove that nCr = nC(n − r) and verify it for n = 9, r = 2.",
+   "ans": "nCr = n!/(r!(n − r)!). Replacing r by (n − r): nC(n − r) = n!/((n − r)!(n − (n − r))!) = n!/((n − r)! r!), which is the same expression. Hence nCr = nC(n − r). Verify for n = 9, r = 2: ⁹C₂ = (9 × 8)/(2 × 1) = 36 and ⁹C₇ = 9!/(7!2!) = (9 × 8)/2 = 36. Both equal 36.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-La01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "State the addition law of probability and use it: a card is drawn from 52; find the probability it is a king or a heart.",
+   "ans": "The addition law: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Let A = king, B = heart. P(A) = 4/52, P(B) = 13/52, and P(A ∩ B) = 1/52 (the king of hearts). So P(king or heart) = 4/52 + 13/52 − 1/52 = 16/52 = 4/13.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-La02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "State the multiplication law of probability and apply it: a bag has 5 red and 3 green balls; two balls are drawn one after another without replacement. Find the probability that both are red.",
+   "ans": "The multiplication law for dependent events: P(A and B) = P(A) × P(B | A). P(first red) = 5/8. After removing one red, 4 red remain out of 7, so P(second red | first red) = 4/7. Therefore P(both red) = 5/8 × 4/7 = 20/56 = 5/14.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-Lb01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Two dice are thrown together. Find the probability that the sum of the numbers shown is 7.",
+   "ans": "The total number of outcomes is 6 × 6 = 36. The outcomes giving a sum of 7 are (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) — 6 outcomes. So the probability = 6/36 = 1/6.",
+   "status": "draft"
+  },
+  {
+   "id": "SM11-C12-Lb02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "The probability that a student passes Mathematics is 0.8 and that she passes Physics is 0.7. If the two events are independent, find the probability that she passes both and the probability that she passes at least one.",
+   "ans": "For independent events, P(both) = P(Maths) × P(Physics) = 0.8 × 0.7 = 0.56. P(at least one) = P(Maths) + P(Physics) − P(both) = 0.8 + 0.7 − 0.56 = 0.94.",
+   "status": "draft"
+  }
+ ]
+}
