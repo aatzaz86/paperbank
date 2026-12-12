@@ -18,7 +18,7 @@
     "data entry"
    ],
    "a": 2,
-   "why": "Software development.",
+   "why": "Software development is the whole process of designing, coding, testing and maintaining software.",
    "status": "draft"
   },
   {
@@ -35,7 +35,7 @@
     "design"
    ],
    "a": 1,
-   "why": "Find out what the software must do.",
+   "why": "Requirement gathering is the first SDLC stage: finding out exactly what the software must do before building it.",
    "status": "draft"
   },
   {
@@ -52,7 +52,7 @@
     "core logic of the application"
    ],
    "a": 1,
-   "why": "How well the system works.",
+   "why": "Non-functional requirements describe how well the system works — its usability, speed and performance — not what it does.",
    "status": "draft"
   },
   {
@@ -69,7 +69,7 @@
     "functional requirement"
    ],
    "a": 3,
-   "why": "What the system does.",
+   "why": "'Log in with email and password' is a functional requirement because it states a specific task the system must perform.",
    "status": "draft"
   },
   {
@@ -86,7 +86,7 @@
     "design phase"
    ],
    "a": 2,
-   "why": "Last SDLC stage.",
+   "why": "Maintenance is the last SDLC phase: fixing bugs and updating the software after it has been released.",
    "status": "draft"
   },
   {
@@ -103,7 +103,7 @@
     "deployment"
    ],
    "a": 3,
-   "why": "Deployment stage.",
+   "why": "Deployment is releasing the finished software so that users can actually use it.",
    "status": "draft"
   },
   {
@@ -120,7 +120,7 @@
     "work is done in sprints"
    ],
    "a": 0,
-   "why": "Linear and sequential.",
+   "why": "In the Waterfall model each phase must be finished before the next begins — it flows in one direction like a waterfall.",
    "status": "draft"
   },
   {
@@ -137,7 +137,7 @@
     "changing requirements"
    ],
    "a": 1,
-   "why": "Changes are costly later.",
+   "why": "Waterfall suits projects with clear, fixed requirements, because changing them later is difficult and costly.",
    "status": "draft"
   },
   {
@@ -154,7 +154,7 @@
     "Spiral model"
    ],
    "a": 2,
-   "why": "Model paper/book MCQ.",
+   "why": "Agile develops software in short repeated cycles called sprints, with frequent feedback and changes.",
    "status": "draft"
   },
   {
@@ -171,7 +171,7 @@
     "test-driven development"
    ],
    "a": 0,
-   "why": "Agile practice.",
+   "why": "Pair programming is two developers at one computer — one writes code while the other reviews it.",
    "status": "draft"
   },
   {
@@ -188,7 +188,7 @@
     "test-driven development"
    ],
    "a": 3,
-   "why": "TDD.",
+   "why": "Test-driven development (TDD) means writing the tests first, then writing code to pass them.",
    "status": "draft"
   },
   {
@@ -205,7 +205,7 @@
     "continuous integration"
    ],
    "a": 3,
-   "why": "Agile practice.",
+   "why": "Continuous integration regularly merges everyone's code into one shared repository so problems are caught early.",
    "status": "draft"
   },
   {
@@ -222,7 +222,7 @@
     "ignoring risks"
    ],
    "a": 0,
-   "why": "Book MCQ 5.",
+   "why": "Good project planning starts with understanding the project's scope and the tasks it involves.",
    "status": "draft"
   },
   {
@@ -239,7 +239,7 @@
     "number of meetings held"
    ],
    "a": 3,
-   "why": "Book MCQ 6.",
+   "why": "Cost depends on size, complexity and time — not on the number of meetings held, so that does not affect cost.",
    "status": "draft"
   },
   {
@@ -256,7 +256,7 @@
     "identify risks"
    ],
    "a": 3,
-   "why": "Identify, analyze, mitigate, monitor.",
+   "why": "Risk management begins by identifying the risks, then analysing, reducing and monitoring them.",
    "status": "draft"
   },
   {
@@ -273,7 +273,7 @@
     "Strategy"
    ],
    "a": 2,
-   "why": "Model paper MCQ.",
+   "why": "The Singleton pattern ensures only one object (instance) of a class can ever be created.",
    "status": "draft"
   },
   {
@@ -290,7 +290,7 @@
     "Singleton"
    ],
    "a": 0,
-   "why": "Factory pattern.",
+   "why": "The Factory pattern creates objects through a common method without naming the exact class each time.",
    "status": "draft"
   },
   {
@@ -307,7 +307,7 @@
     "Observer"
    ],
    "a": 3,
-   "why": "E.g. news subscribers.",
+   "why": "In the Observer pattern many objects are notified automatically when one object changes, like news subscribers.",
    "status": "draft"
   },
   {
@@ -324,7 +324,7 @@
     "Factory"
    ],
    "a": 1,
-   "why": "E.g. payment methods.",
+   "why": "The Strategy pattern lets a program pick among different algorithms at run time, such as different payment methods.",
    "status": "draft"
   },
   {
@@ -341,7 +341,7 @@
     "unit testing"
    ],
    "a": 3,
-   "why": "Smallest testable parts.",
+   "why": "Unit testing checks the smallest parts (functions or modules) of a program separately.",
    "status": "draft"
   },
   {
@@ -358,7 +358,7 @@
     "debugging"
    ],
    "a": 1,
-   "why": "Combined modules.",
+   "why": "Integration testing checks whether different modules work correctly together.",
    "status": "draft"
   },
   {
@@ -375,7 +375,7 @@
     "integration testing"
    ],
    "a": 2,
-   "why": "Final testing.",
+   "why": "Acceptance testing is done by the users to confirm the software meets their needs.",
    "status": "draft"
   },
   {
@@ -392,7 +392,7 @@
     "editor"
    ],
    "a": 0,
-   "why": "Compiler or interpreter.",
+   "why": "A translator (compiler or interpreter) converts source code into machine code the computer can run.",
    "status": "draft"
   },
   {
@@ -409,7 +409,7 @@
     "source code repository"
    ],
    "a": 2,
-   "why": "Integrated development environment.",
+   "why": "PyCharm is an IDE (Integrated Development Environment) — a tool that combines an editor, debugger and run tools.",
    "status": "draft"
   },
   {
@@ -426,7 +426,7 @@
     "source code repository"
    ],
    "a": 3,
-   "why": "Version control platform.",
+   "why": "GitHub is a source-code repository that stores code and tracks versions using Git.",
    "status": "draft"
   },
   {
@@ -443,7 +443,7 @@
     "assembly language"
    ],
    "a": 2,
-   "why": "Simple syntax.",
+   "why": "Python is a high-level, easy-to-learn language with simple, readable syntax.",
    "status": "draft"
   },
   {
@@ -460,7 +460,7 @@
     "total-marks"
    ],
    "a": 2,
-   "why": "Cannot start with digit, no hyphen, no keyword.",
+   "why": "A valid variable name cannot start with a digit, contain a hyphen or be a keyword, so total_marks is valid.",
    "status": "draft"
   },
   {
@@ -477,7 +477,7 @@
     "scan()"
    ],
    "a": 2,
-   "why": "input() returns a string.",
+   "why": "input() reads what the user types and returns it as a string.",
    "status": "draft"
   },
   {
@@ -494,7 +494,7 @@
     "x = input()"
    ],
    "a": 0,
-   "why": "Convert string to int.",
+   "why": "input() gives text, so x = int(input()) is used to read a whole number by converting it with int().",
    "status": "draft"
   },
   {
@@ -511,7 +511,7 @@
     "bool"
    ],
    "a": 2,
-   "why": "Decimal number.",
+   "why": "3.14 has a decimal point, so its data type in Python is float.",
    "status": "draft"
   },
   {
@@ -528,7 +528,7 @@
     "//"
    ],
    "a": 2,
-   "why": "Ignored by the interpreter.",
+   "why": "A comment starts with #, and the interpreter ignores everything after it on that line.",
    "status": "draft"
   },
   {
@@ -545,7 +545,7 @@
     "^"
    ],
    "a": 2,
-   "why": "2 ** 3 = 8.",
+   "why": "** is the exponentiation operator, so 2 ** 3 = 8.",
    "status": "draft"
   },
   {
@@ -562,7 +562,7 @@
     "4"
    ],
    "a": 1,
-   "why": "Floor division.",
+   "why": "// is floor division: 17 // 5 = 3 (the fraction is dropped).",
    "status": "draft"
   },
   {
@@ -579,7 +579,7 @@
     "5"
    ],
    "a": 0,
-   "why": "Remainder.",
+   "why": "% gives the remainder: 17 % 5 = 2.",
    "status": "draft"
   },
   {
@@ -596,7 +596,7 @@
     "<>"
    ],
    "a": 0,
-   "why": "!=",
+   "why": "!= is the comparison operator for 'not equal to'.",
    "status": "draft"
   },
   {
@@ -613,7 +613,7 @@
     "56"
    ],
    "a": 2,
-   "why": "** first, then *, then +: 2 + 48.",
+   "why": "Order of operations: ** first (4² = 16), then * (3 × 16 = 48), then + (2 + 48 = 50).",
    "status": "draft"
   },
   {
@@ -630,7 +630,7 @@
     "True"
    ],
    "a": 1,
-   "why": "Both must be True for and.",
+   "why": "With 'and', both sides must be True; 2 > 4 is False, so the whole result is False.",
    "status": "draft"
   },
   {
@@ -647,7 +647,7 @@
     "else if"
    ],
    "a": 2,
-   "why": "elif",
+   "why": "elif is Python's keyword for 'else if', checking another condition.",
    "status": "draft"
   },
   {
@@ -664,7 +664,7 @@
     "while loop"
    ],
    "a": 3,
-   "why": "while",
+   "why": "A while loop keeps repeating as long as its condition stays True.",
    "status": "draft"
   },
   {
@@ -681,7 +681,7 @@
     "pass"
    ],
    "a": 1,
-   "why": "break",
+   "why": "break immediately exits the loop, even if the condition is still True.",
    "status": "draft"
   },
   {
@@ -698,7 +698,7 @@
     "def"
    ],
    "a": 3,
-   "why": "def name():",
+   "why": "A function is defined with the def keyword, e.g. def name():.",
    "status": "draft"
   },
   {
@@ -715,7 +715,7 @@
     "print"
    ],
    "a": 1,
-   "why": "return statement.",
+   "why": "return sends a value back from a function to the code that called it.",
    "status": "draft"
   },
   {
@@ -732,7 +732,7 @@
     "import"
    ],
    "a": 3,
-   "why": "import math",
+   "why": "import brings a module into the program, e.g. import math.",
    "status": "draft"
   },
   {
@@ -749,7 +749,7 @@
     "remove()"
    ],
    "a": 0,
-   "why": "append adds at the end.",
+   "why": "append() adds a new item to the end of a list.",
    "status": "draft"
   },
   {
@@ -766,7 +766,7 @@
     "40"
    ],
    "a": 3,
-   "why": "Negative index from the end.",
+   "why": "A negative index counts from the end, so L[-1] is the last item, 40.",
    "status": "draft"
   },
   {
@@ -783,7 +783,7 @@
     "[10, 20, 30]"
    ],
    "a": 2,
-   "why": "Stop index excluded.",
+   "why": "Slicing L[1:3] takes items from index 1 up to (but not including) 3, giving [20, 30].",
    "status": "draft"
   },
   {
@@ -800,7 +800,7 @@
     "always empty"
    ],
    "a": 1,
-   "why": "Cannot be changed.",
+   "why": "A tuple is immutable — once created its items cannot be changed — unlike a list.",
    "status": "draft"
   },
   {
@@ -817,7 +817,7 @@
     "looping"
    ],
    "a": 2,
-   "why": "Easier to maintain.",
+   "why": "Splitting a program into separate reusable functions or modules is called modular programming.",
    "status": "draft"
   },
   {
@@ -834,7 +834,7 @@
     "well-defined"
    ],
    "a": 3,
-   "why": "E.g. sorting numbers.",
+   "why": "A well-defined problem has clear inputs, outputs and steps, like sorting a list of numbers.",
    "status": "draft"
   },
   {
@@ -851,7 +851,7 @@
     "generate-and-test method"
    ],
    "a": 3,
-   "why": "Trial and check.",
+   "why": "The generate-and-test method produces possible solutions and checks each until a correct one is found.",
    "status": "draft"
   },
   {
@@ -868,7 +868,7 @@
     "unsolvable problem"
    ],
    "a": 3,
-   "why": "Proved by Alan Turing.",
+   "why": "The Halting Problem is unsolvable — Alan Turing proved no algorithm can decide it for every program.",
    "status": "draft"
   },
   {
@@ -885,7 +885,7 @@
     "unsolvable"
    ],
    "a": 2,
-   "why": "Efficiently solvable.",
+   "why": "A problem solvable in polynomial time is called tractable (efficiently solvable).",
    "status": "draft"
   },
   {
@@ -902,7 +902,7 @@
     "intractable problem"
    ],
    "a": 3,
-   "why": "Routes grow factorially.",
+   "why": "The Travelling Salesman Problem is intractable because the number of routes grows factorially with cities.",
    "status": "draft"
   },
   {
@@ -919,7 +919,7 @@
     "output"
    ],
    "a": 0,
-   "why": "Worst-case growth.",
+   "why": "Big O notation describes how an algorithm's running time grows as the input size grows.",
    "status": "draft"
   },
   {
@@ -936,7 +936,7 @@
     "O(n²)"
    ],
    "a": 0,
-   "why": "Checks each item.",
+   "why": "Linear search checks each item one by one, so its time complexity is O(n).",
    "status": "draft"
   },
   {
@@ -953,7 +953,7 @@
     "accuracy"
    ],
    "a": 1,
-   "why": "Space complexity.",
+   "why": "Space complexity is the amount of memory an algorithm needs as the input grows.",
    "status": "draft"
   },
   {
@@ -970,7 +970,7 @@
     "brute force"
    ],
    "a": 2,
-   "why": "E.g. merge sort.",
+   "why": "Divide and conquer breaks a problem into sub-problems, solves them and combines the results, as merge sort does.",
    "status": "draft"
   },
   {
@@ -987,7 +987,7 @@
     "backtracking"
    ],
    "a": 1,
-   "why": "Locally optimal choices.",
+   "why": "A greedy algorithm picks the best option at each step, hoping it leads to the best overall answer.",
    "status": "draft"
   },
   {
@@ -1004,7 +1004,7 @@
     "dynamic programming"
    ],
    "a": 3,
-   "why": "Memoization.",
+   "why": "Dynamic programming stores the results of sub-problems (memoization) so they are not recomputed.",
    "status": "draft"
   },
   {
@@ -1021,7 +1021,7 @@
     "divide and conquer"
    ],
    "a": 1,
-   "why": "E.g. maze, Sudoku.",
+   "why": "Backtracking tries a path and goes back when it fails, as when solving a maze or Sudoku.",
    "status": "draft"
   },
   {
@@ -1038,7 +1038,7 @@
     "O(n²)"
    ],
    "a": 3,
-   "why": "Nested passes.",
+   "why": "Bubble sort compares and swaps in nested passes, so its worst-case time complexity is O(n²).",
    "status": "draft"
   },
   {
@@ -1055,7 +1055,7 @@
     "linked lists only"
    ],
    "a": 1,
-   "why": "Halves the search space.",
+   "why": "Binary search works only on a sorted list, because it repeatedly halves the search range.",
    "status": "draft"
   },
   {
@@ -1072,7 +1072,7 @@
     "O(n)"
    ],
    "a": 1,
-   "why": "Halving.",
+   "why": "Binary search halves the data each step, so its time complexity is O(log n).",
    "status": "draft"
   },
   {
@@ -1089,7 +1089,7 @@
     "O(n log n)"
    ],
    "a": 0,
-   "why": "Model paper MCQ.",
+   "why": "Depth First Search visits every vertex and edge once, so its time complexity is O(V + E).",
    "status": "draft"
   },
   {
@@ -1106,7 +1106,7 @@
     "tree only"
    ],
    "a": 2,
-   "why": "Level by level.",
+   "why": "Breadth-First Search explores level by level, using a queue to remember what to visit next.",
    "status": "draft"
   },
   {
@@ -1123,7 +1123,7 @@
     "remove an item"
    ],
    "a": 0,
-   "why": "Book MCQ 2.",
+   "why": "The 'in' keyword checks whether an item exists in a list, returning True or False.",
    "status": "draft"
   },
   {
@@ -1140,7 +1140,7 @@
     "index 0"
    ],
    "a": 1,
-   "why": "Other items shift right.",
+   "why": "L.insert(1, 'x') puts 'x' at index 1 and shifts the other items one place to the right.",
    "status": "draft"
   },
   {
@@ -1157,7 +1157,7 @@
     "no index"
    ],
    "a": 0,
-   "why": "Dynamic size property.",
+   "why": "Python lists can grow or shrink because they have a dynamic size.",
    "status": "draft"
   },
   {
@@ -1174,7 +1174,7 @@
     "priority"
    ],
    "a": 1,
-   "why": "Last in, first out.",
+   "why": "A stack follows LIFO — Last In, First Out — like a pile of plates.",
    "status": "draft"
   },
   {
@@ -1191,7 +1191,7 @@
     "add"
    ],
    "a": 1,
-   "why": "Model paper MCQ.",
+   "why": "pop removes and returns the item from the top of the stack.",
    "status": "draft"
   },
   {
@@ -1208,7 +1208,7 @@
     "pop"
    ],
    "a": 1,
-   "why": "Peek/top.",
+   "why": "peek (or top) looks at the top item of a stack without removing it.",
    "status": "draft"
   },
   {
@@ -1225,7 +1225,7 @@
     "FIFO"
    ],
    "a": 3,
-   "why": "First in, first out.",
+   "why": "A queue follows FIFO — First In, First Out — like a line of people.",
    "status": "draft"
   },
   {
@@ -1242,7 +1242,7 @@
     "peek"
    ],
    "a": 1,
-   "why": "Book MCQ 4.",
+   "why": "enqueue adds an item to the back of a queue.",
    "status": "draft"
   },
   {
@@ -1259,7 +1259,7 @@
     "graph"
    ],
    "a": 1,
-   "why": "First come, first served.",
+   "why": "Customers waiting in line are served first-come-first-served, which is a queue.",
    "status": "draft"
   },
   {
@@ -1276,7 +1276,7 @@
     "root"
    ],
    "a": 3,
-   "why": "Has no parent.",
+   "why": "The topmost node of a tree, which has no parent, is the root.",
    "status": "draft"
   },
   {
@@ -1293,7 +1293,7 @@
     "root"
    ],
    "a": 2,
-   "why": "Leaf node.",
+   "why": "A node with no children is called a leaf.",
    "status": "draft"
   },
   {
@@ -1310,7 +1310,7 @@
     "number of children of the root"
    ],
    "a": 1,
-   "why": "Book MCQ 5.",
+   "why": "The height of a tree is the number of edges from the root to its deepest node.",
    "status": "draft"
   },
   {
@@ -1327,7 +1327,7 @@
     "list"
    ],
    "a": 1,
-   "why": "Hierarchical data.",
+   "why": "A file system's folders-within-folders form a hierarchy, best represented by a tree.",
    "status": "draft"
   },
   {
@@ -1344,7 +1344,7 @@
     "roots and leaves"
    ],
    "a": 1,
-   "why": "G = (V, E).",
+   "why": "A graph is made of vertices (nodes) and edges (the links between them): G = (V, E).",
    "status": "draft"
   },
   {
@@ -1361,7 +1361,7 @@
     "a to-do list"
    ],
    "a": 1,
-   "why": "Book MCQ 6.",
+   "why": "A graph suits data with many connections, such as friendships in a social network.",
    "status": "draft"
   },
   {
@@ -1378,7 +1378,7 @@
     "have no direction"
    ],
    "a": 0,
-   "why": "One-way roads.",
+   "why": "In a directed graph each edge has a direction from one vertex to another, like one-way roads.",
    "status": "draft"
   },
   {
@@ -1395,7 +1395,7 @@
     "tree"
    ],
    "a": 2,
-   "why": "E.g. road maps.",
+   "why": "A graph whose edges carry values such as distance or cost is a weighted graph.",
    "status": "draft"
   },
   {
@@ -1412,7 +1412,7 @@
     "stack"
    ],
    "a": 3,
-   "why": "Last action undone first.",
+   "why": "The 'undo' feature stores actions on a stack, undoing the most recent action first (LIFO).",
    "status": "draft"
   },
   {
@@ -1429,7 +1429,7 @@
     "median"
    ],
    "a": 3,
-   "why": "Median.",
+   "why": "The median is the middle value when the data is arranged in order.",
    "status": "draft"
   },
   {
@@ -1446,7 +1446,7 @@
     "mode"
    ],
    "a": 3,
-   "why": "Mode.",
+   "why": "The mode is the value that occurs most often in the data.",
    "status": "draft"
   },
   {
@@ -1463,7 +1463,7 @@
     "10"
    ],
    "a": 1,
-   "why": "40/5.",
+   "why": "Mean = sum ÷ count = (4 + 8 + 6 + 10 + 12) ÷ 5 = 40 ÷ 5 = 8.",
    "status": "draft"
   },
   {
@@ -1480,7 +1480,7 @@
     "range"
    ],
    "a": 1,
-   "why": "Model paper MCQ.",
+   "why": "Variance is the square of the standard deviation; it measures how spread out the data is.",
    "status": "draft"
   },
   {
@@ -1497,7 +1497,7 @@
     "all zero"
    ],
    "a": 1,
-   "why": "Low dispersion.",
+   "why": "A small standard deviation means the values are clustered close to the mean (little spread).",
    "status": "draft"
   },
   {
@@ -1514,7 +1514,7 @@
     "0.5"
    ],
    "a": 3,
-   "why": "1 of 2 outcomes.",
+   "why": "A fair coin has two equally likely outcomes, so the probability of a head is 1 ÷ 2 = 0.5.",
    "status": "draft"
   },
   {
@@ -1531,7 +1531,7 @@
     "0"
    ],
    "a": 3,
-   "why": "Range 0 to 1.",
+   "why": "Probability ranges from 0 to 1; an impossible event has probability 0.",
    "status": "draft"
   },
   {
@@ -1548,7 +1548,7 @@
     "survey"
    ],
    "a": 3,
-   "why": "Questionnaires, online forms.",
+   "why": "A survey collects data by asking people a set of questions, e.g. with a questionnaire or online form.",
    "status": "draft"
   },
   {
@@ -1565,7 +1565,7 @@
     "observation"
    ],
    "a": 3,
-   "why": "Observation.",
+   "why": "Observation collects data by watching and recording behaviour without interfering.",
    "status": "draft"
   },
   {
@@ -1582,7 +1582,7 @@
     "data cleaning"
    ],
    "a": 3,
-   "why": "Improves quality.",
+   "why": "Data cleaning removes duplicate and incorrect entries to improve the quality of the data.",
    "status": "draft"
   },
   {
@@ -1599,7 +1599,7 @@
     "collecting data"
    ],
    "a": 1,
-   "why": "Imputation.",
+   "why": "Filling a missing value with the column's mean is a way of handling missing data (imputation).",
    "status": "draft"
   },
   {
@@ -1616,7 +1616,7 @@
     "frequency of single values"
    ],
    "a": 2,
-   "why": "Model paper MCQ.",
+   "why": "A line graph joins points over time, so it is best for showing trends over time.",
    "status": "draft"
   },
   {
@@ -1633,7 +1633,7 @@
     "scatter plot"
    ],
    "a": 1,
-   "why": "Bars for categories.",
+   "why": "A bar chart uses separate bars, making it best for comparing quantities across categories.",
    "status": "draft"
   },
   {
@@ -1650,7 +1650,7 @@
     "relationship between two variables"
    ],
    "a": 2,
-   "why": "Bins of ranges.",
+   "why": "A histogram groups continuous data into ranges (bins) and shows its frequency distribution.",
    "status": "draft"
   },
   {
@@ -1667,7 +1667,7 @@
     "relationship between two numeric variables"
    ],
    "a": 3,
-   "why": "Correlation.",
+   "why": "A scatter plot plots pairs of values to show the relationship between two numeric variables.",
    "status": "draft"
   },
   {
@@ -1684,7 +1684,7 @@
     "Notepad"
    ],
    "a": 0,
-   "why": "Insert chart.",
+   "why": "Spreadsheets like Excel or Google Sheets can turn data into charts using their Insert Chart tool.",
    "status": "draft"
   },
   {
@@ -1701,7 +1701,7 @@
     "obsolete technologies"
    ],
    "a": 2,
-   "why": "E.g. cloud, AI, edge computing.",
+   "why": "Emerging technologies are new, developing technologies — like cloud, AI and edge computing — expected to change how we live and work.",
    "status": "draft"
   },
   {
@@ -1718,7 +1718,7 @@
     "edge computing"
    ],
    "a": 2,
-   "why": "Pay as you use.",
+   "why": "Cloud computing delivers computing services (storage, servers, software) over the internet, paid as you use.",
    "status": "draft"
   },
   {
@@ -1735,7 +1735,7 @@
     "deployment"
    ],
    "a": 0,
-   "why": "Basis of cloud.",
+   "why": "Virtualization creates several virtual machines on one physical server, which is the basis of the cloud.",
    "status": "draft"
   },
   {
@@ -1752,7 +1752,7 @@
     "on-demand access"
    ],
    "a": 1,
-   "why": "Elasticity.",
+   "why": "Elasticity is automatically adding or removing resources as demand rises or falls.",
    "status": "draft"
   },
   {
@@ -1769,7 +1769,7 @@
     "PaaS"
    ],
    "a": 0,
-   "why": "Infrastructure as a Service.",
+   "why": "IaaS (Infrastructure as a Service) rents virtual servers, storage and networks from a provider.",
    "status": "draft"
   },
   {
@@ -1786,7 +1786,7 @@
     "PaaS"
    ],
    "a": 3,
-   "why": "Platform as a Service.",
+   "why": "PaaS (Platform as a Service), like Google App Engine, gives developers a ready platform to build and run apps.",
    "status": "draft"
   },
   {
@@ -1803,7 +1803,7 @@
     "PaaS"
    ],
    "a": 2,
-   "why": "Software as a Service.",
+   "why": "SaaS (Software as a Service), like Gmail and Google Docs, delivers ready software through a browser.",
    "status": "draft"
   },
   {
@@ -1820,7 +1820,7 @@
     "community cloud"
    ],
    "a": 1,
-   "why": "Model paper MCQ.",
+   "why": "A hybrid cloud combines public and private cloud, using each where it fits best.",
    "status": "draft"
   },
   {
@@ -1837,7 +1837,7 @@
     "hybrid cloud"
    ],
    "a": 1,
-   "why": "Avoids depending on one vendor.",
+   "why": "Multi-cloud uses services from more than one cloud provider, avoiding dependence on a single vendor.",
    "status": "draft"
   },
   {
@@ -1854,7 +1854,7 @@
     "multi-cloud"
    ],
    "a": 1,
-   "why": "More control and security.",
+   "why": "A private cloud is used by only one organization, giving it more control and security.",
    "status": "draft"
   },
   {
@@ -1871,7 +1871,7 @@
     "robotics"
    ],
    "a": 2,
-   "why": "Cloud storage.",
+   "why": "Saving photos on Google Drive is cloud computing used for data storage.",
    "status": "draft"
   },
   {
@@ -1888,7 +1888,7 @@
     "cost"
    ],
    "a": 0,
-   "why": "Data protection laws.",
+   "why": "Laws about where and how data must be stored relate to the compliance and regulatory side of cloud computing.",
    "status": "draft"
   },
   {
@@ -1905,7 +1905,7 @@
     "edge computing"
    ],
    "a": 3,
-   "why": "Reduces delay.",
+   "why": "Edge computing processes data close to where it is produced, instead of in a distant cloud, reducing delay.",
    "status": "draft"
   },
   {
@@ -1922,7 +1922,7 @@
     "write code while the provider manages servers"
    ],
    "a": 3,
-   "why": "Pay per execution.",
+   "why": "In serverless architecture developers just write code while the provider manages the servers, paying per execution.",
    "status": "draft"
   },
   {
@@ -1939,7 +1939,7 @@
     "stores data only in cloud"
    ],
    "a": 0,
-   "why": "Low latency.",
+   "why": "Edge computing suits autonomous vehicles because it gives fast, real-time decisions with very little delay.",
    "status": "draft"
   },
   {
@@ -1956,7 +1956,7 @@
     "patents"
    ],
    "a": 2,
-   "why": "Also terms of service.",
+   "why": "Terms of use (terms of service) are the legal agreement explaining how a service may be used.",
    "status": "draft"
   },
   {
@@ -1973,7 +1973,7 @@
     "limitation of liability"
    ],
    "a": 3,
-   "why": "Limitation of liability.",
+   "why": "A limitation-of-liability clause limits the provider's responsibility if the service fails or goes down.",
    "status": "draft"
   },
   {
@@ -1990,7 +1990,7 @@
     "termination of service"
    ],
    "a": 3,
-   "why": "Termination clause.",
+   "why": "A termination-of-service clause lets a provider suspend accounts that break the rules.",
    "status": "draft"
   },
   {
@@ -2007,7 +2007,7 @@
     "phishing"
    ],
    "a": 2,
-   "why": "Legal ramifications.",
+   "why": "Using software without a valid licence is software piracy, which can lead to legal action.",
    "status": "draft"
   },
   {
@@ -2024,7 +2024,7 @@
     "cookies"
    ],
    "a": 2,
-   "why": "Spam.",
+   "why": "Spam is unwanted, unsolicited messages received by email or phone.",
    "status": "draft"
   },
   {
@@ -2041,7 +2041,7 @@
     "spyware"
    ],
    "a": 3,
-   "why": "Model paper MCQ.",
+   "why": "Spyware is harmful software that secretly monitors a user's activity.",
    "status": "draft"
   },
   {
@@ -2058,7 +2058,7 @@
     "viruses"
    ],
    "a": 0,
-   "why": "Cookies.",
+   "why": "Cookies are small files that websites store on your device to remember details like your login.",
    "status": "draft"
   },
   {
@@ -2075,7 +2075,7 @@
     "spam filter"
    ],
    "a": 1,
-   "why": "Phishing.",
+   "why": "An email pretending to be from your bank to steal your details is phishing.",
    "status": "draft"
   },
   {
@@ -2092,7 +2092,7 @@
     "spyware"
    ],
    "a": 1,
-   "why": "Model paper MCQ.",
+   "why": "Pharming secretly redirects users to fake websites without their knowledge.",
    "status": "draft"
   },
   {
@@ -2109,7 +2109,7 @@
     "spam filter"
    ],
    "a": 1,
-   "why": "Antivirus.",
+   "why": "Antivirus software protects a computer by detecting and removing harmful programs.",
    "status": "draft"
   },
   {
@@ -2126,7 +2126,7 @@
     "telemedicine"
    ],
    "a": 0,
-   "why": "Negative impacts.",
+   "why": "Too much screen time causing addiction and health problems is a negative impact of computing on individuals.",
    "status": "draft"
   },
   {
@@ -2143,7 +2143,7 @@
     "cloud computing"
    ],
    "a": 2,
-   "why": "Digital citizenship.",
+   "why": "Using technology safely, respectfully and responsibly is called digital citizenship.",
    "status": "draft"
   },
   {
@@ -2160,7 +2160,7 @@
     "visually impaired users using screen readers"
    ],
    "a": 3,
-   "why": "Accessible digital content.",
+   "why": "Adding alt text to images helps visually impaired users, whose screen readers read the description aloud.",
    "status": "draft"
   },
   {
@@ -2177,7 +2177,7 @@
     "human-machine collaboration"
    ],
    "a": 3,
-   "why": "Collaborative problem solving.",
+   "why": "Humans and AI systems working together to solve problems is human-machine collaboration.",
    "status": "draft"
   },
   {
@@ -2194,7 +2194,7 @@
     "online research"
    ],
    "a": 3,
-   "why": "Online research.",
+   "why": "Finding information about a topic on the internet is called online research.",
    "status": "draft"
   },
   {
@@ -2211,7 +2211,7 @@
     "academic research"
    ],
    "a": 2,
-   "why": "Types of online research.",
+   "why": "Research by businesses to understand their customers and competitors is market research.",
    "status": "draft"
   },
   {
@@ -2228,7 +2228,7 @@
     "plagiarism"
    ],
    "a": 1,
-   "why": "Verification.",
+   "why": "Confirming information by checking several reliable sources is fact-checking research.",
    "status": "draft"
   },
   {
@@ -2245,7 +2245,7 @@
     "digital literacy"
    ],
    "a": 3,
-   "why": "Digital literacy.",
+   "why": "Digital literacy is the ability to use digital tools to find, understand, create and share information.",
    "status": "draft"
   },
   {
@@ -2262,7 +2262,7 @@
     "OR"
    ],
    "a": 2,
-   "why": "Model paper MCQ.",
+   "why": "The Boolean operator NOT excludes a term from search results.",
    "status": "draft"
   },
   {
@@ -2279,7 +2279,7 @@
     "NOT"
    ],
    "a": 0,
-   "why": "Broadens search.",
+   "why": "The Boolean operator OR finds pages containing either of two words, broadening the search.",
    "status": "draft"
   },
   {
@@ -2296,7 +2296,7 @@
     "peer-reviewed articles"
    ],
    "a": 3,
-   "why": "Trustworthy sources.",
+   "why": "Articles checked by other experts before publication are peer-reviewed and more trustworthy.",
    "status": "draft"
   },
   {
@@ -2313,7 +2313,7 @@
     "confidentiality"
    ],
    "a": 1,
-   "why": "Research ethics principle.",
+   "why": "Getting participants' permission before involving them in research is called informed consent.",
    "status": "draft"
   },
   {
@@ -2330,7 +2330,7 @@
     "integrity"
    ],
    "a": 3,
-   "why": "Plagiarism breaks integrity.",
+   "why": "Copying someone's work and passing it off as your own (plagiarism) violates integrity.",
    "status": "draft"
   },
   {
@@ -2347,7 +2347,7 @@
     "trademark"
    ],
    "a": 0,
-   "why": "Model paper MCQ.",
+   "why": "Physical property is a tangible object, so it is not a form of intellectual property.",
    "status": "draft"
   },
   {
@@ -2364,7 +2364,7 @@
     "copyright"
    ],
    "a": 2,
-   "why": "Trademark.",
+   "why": "A company's logo that identifies its products is protected as a trademark.",
    "status": "draft"
   },
   {
@@ -2381,7 +2381,7 @@
     "patent"
    ],
    "a": 3,
-   "why": "Patent.",
+   "why": "A patent is an exclusive right granted for a new invention.",
    "status": "draft"
   },
   {
@@ -2398,7 +2398,7 @@
     "copyrights"
    ],
    "a": 3,
-   "why": "Copyright.",
+   "why": "Books, songs, films and software are creative works protected by copyright.",
    "status": "draft"
   },
   {
@@ -2415,7 +2415,7 @@
     "trademark"
    ],
    "a": 0,
-   "why": "Confidential business information.",
+   "why": "A secret recipe kept confidential to give a business an edge is protected as a trade secret.",
    "status": "draft"
   },
   {
@@ -2432,7 +2432,7 @@
     "prototype"
    ],
    "a": 0,
-   "why": "Empathize, define, ideate, prototype, test.",
+   "why": "Design thinking starts with empathize — understanding the users and their needs.",
    "status": "draft"
   },
   {
@@ -2449,7 +2449,7 @@
     "lean manufacturing"
    ],
    "a": 2,
-   "why": "Generate many ideas.",
+   "why": "Brainstorming is used in the ideate stage to generate many possible ideas.",
    "status": "draft"
   },
   {
@@ -2466,7 +2466,7 @@
     "prototype"
    ],
    "a": 3,
-   "why": "Prototype.",
+   "why": "A prototype is a simple early model of an idea, built to test it.",
    "status": "draft"
   },
   {
@@ -2483,7 +2483,7 @@
     "pitch"
    ],
    "a": 2,
-   "why": "Executive summary.",
+   "why": "The executive summary is the brief overview of the business idea at the start of a business plan.",
    "status": "draft"
   },
   {
@@ -2500,7 +2500,7 @@
     "financial plan"
    ],
    "a": 1,
-   "why": "Market analysis.",
+   "why": "Market analysis is the part of a business plan that studies customers and competitors.",
    "status": "draft"
   },
   {
@@ -2517,7 +2517,7 @@
     "quantitative research"
    ],
    "a": 3,
-   "why": "Numbers and statistics.",
+   "why": "Research that collects numerical data, such as sales figures, is quantitative research.",
    "status": "draft"
   },
   {
@@ -2534,7 +2534,7 @@
     "pitch"
    ],
    "a": 1,
-   "why": "Focus group.",
+   "why": "A focus group is a small group of customers discussing a product with a moderator.",
    "status": "draft"
   },
   {
@@ -2551,7 +2551,7 @@
     "business plan"
    ],
    "a": 2,
-   "why": "Pitch.",
+   "why": "A business pitch is a short presentation to convince investors about a business idea.",
    "status": "draft"
   },
   {
@@ -2568,7 +2568,7 @@
     "terms of use"
    ],
    "a": 2,
-   "why": "Marketing and sales strategy.",
+   "why": "A marketing plan describes how a business will promote and sell its products.",
    "status": "draft"
   },
   {
@@ -2585,7 +2585,7 @@
     "to create new technologies only"
    ],
    "a": 1,
-   "why": "Model paper MCQ.",
+   "why": "The main goal of entrepreneurship is to solve problems and create value for customers.",
    "status": "draft"
   },
   {
@@ -2602,7 +2602,7 @@
     "storytelling"
    ],
    "a": 0,
-   "why": "Iteration.",
+   "why": "Repeatedly improving a product based on feedback is called iteration.",
    "status": "draft"
   },
   {
@@ -2619,7 +2619,7 @@
     "iteration"
    ],
    "a": 0,
-   "why": "Storytelling.",
+   "why": "Using a story to connect a brand with customers' emotions is storytelling.",
    "status": "draft"
   }
  ],

@@ -18,7 +18,7 @@
     "HTTP"
    ],
    "a": 3,
-   "why": "HyperText Transfer Protocol.",
+   "why": "HTTP (HyperText Transfer Protocol) is the protocol used to request and view web pages.",
    "status": "draft"
   },
   {
@@ -35,7 +35,7 @@
     "switch"
    ],
    "a": 2,
-   "why": "Modulator–demodulator.",
+   "why": "A modem (modulator-demodulator) converts digital signals so they can travel over telephone or cable lines.",
    "status": "draft"
   },
   {
@@ -52,7 +52,7 @@
     "PAN"
    ],
    "a": 2,
-   "why": "Local area network.",
+   "why": "A network covering one building or campus is a LAN (Local Area Network).",
    "status": "draft"
   },
   {
@@ -69,7 +69,7 @@
     "Internet"
    ],
    "a": 3,
-   "why": "Public WAN.",
+   "why": "The Internet is the largest WAN (Wide Area Network) in the world.",
    "status": "draft"
   },
   {
@@ -86,7 +86,7 @@
     "bus"
    ],
    "a": 2,
-   "why": "All nodes connect to the hub/switch.",
+   "why": "In a star topology every node connects to a central device, so if that device fails the whole network stops.",
    "status": "draft"
   },
   {
@@ -103,7 +103,7 @@
     "absorb signals and stop reflection"
    ],
    "a": 3,
-   "why": "Prevent signal bounce.",
+   "why": "In a bus topology, terminators at the cable ends absorb signals and stop them bouncing back.",
    "status": "draft"
   },
   {
@@ -120,7 +120,7 @@
     "7"
    ],
    "a": 3,
-   "why": "Physical to application.",
+   "why": "The OSI model has 7 layers, from the physical layer up to the application layer.",
    "status": "draft"
   },
   {
@@ -137,7 +137,7 @@
     "data link layer"
    ],
    "a": 1,
-   "why": "Uses IP addresses.",
+   "why": "Routing packets between networks happens at the Network layer, which uses IP addresses.",
    "status": "draft"
   },
   {
@@ -154,7 +154,7 @@
     "encrypt web pages"
    ],
    "a": 2,
-   "why": "Phonebook of the internet.",
+   "why": "DNS converts domain names like google.com into IP addresses — the phonebook of the internet.",
    "status": "draft"
   },
   {
@@ -171,7 +171,7 @@
     "faster cables"
    ],
    "a": 2,
-   "why": "Used in home routers.",
+   "why": "NAT lets many private devices share one public IP address, as home routers do.",
    "status": "draft"
   },
   {
@@ -188,7 +188,7 @@
     "firewall"
    ],
    "a": 3,
-   "why": "Network security device.",
+   "why": "A firewall filters incoming and outgoing network traffic according to security rules.",
    "status": "draft"
   },
   {
@@ -205,7 +205,7 @@
     "encryption"
    ],
    "a": 0,
-   "why": "Data backup and recovery.",
+   "why": "Keeping copies of data so it can be restored after loss is called backup.",
    "status": "draft"
   },
   {
@@ -222,7 +222,7 @@
     "True"
    ],
    "a": 1,
-   "why": "Built with a connective.",
+   "why": "'P AND Q' joins two statements with a connective, so it is a compound proposition.",
    "status": "draft"
   },
   {
@@ -239,7 +239,7 @@
     "always true"
    ],
    "a": 0,
-   "why": "Has a truth value.",
+   "why": "A proposition is a statement that is either true or false (it has a truth value).",
    "status": "draft"
   },
   {
@@ -256,7 +256,7 @@
     "store data"
    ],
    "a": 2,
-   "why": "All combinations of truth values.",
+   "why": "A truth table lists all combinations of truth values to evaluate a logical expression.",
    "status": "draft"
   },
   {
@@ -273,7 +273,7 @@
     "either is true"
    ],
    "a": 0,
-   "why": "Conjunction.",
+   "why": "The conjunction P ∧ Q is true only when both P and Q are true.",
    "status": "draft"
   },
   {
@@ -290,7 +290,7 @@
     "P true, Q true"
    ],
    "a": 0,
-   "why": "Implication.",
+   "why": "The implication P → Q is false only when P is true and Q is false.",
    "status": "draft"
   },
   {
@@ -307,7 +307,7 @@
     "3"
    ],
    "a": 1,
-   "why": "2³.",
+   "why": "A truth table for 3 variables has 2³ = 8 rows (every combination of true/false).",
    "status": "draft"
   },
   {
@@ -324,7 +324,7 @@
     "unsatisfiable"
    ],
    "a": 2,
-   "why": "At least one model.",
+   "why": "A proposition true for at least one combination of truth values is satisfiable.",
    "status": "draft"
   },
   {
@@ -341,7 +341,7 @@
     "contradiction"
    ],
    "a": 0,
-   "why": "E.g. P ∨ ¬P.",
+   "why": "A compound proposition that is always true (like P ∨ ¬P) is a tautology.",
    "status": "draft"
   },
   {
@@ -358,7 +358,7 @@
     "biconditional"
    ],
    "a": 1,
-   "why": "'For all'.",
+   "why": "The symbol ∀ means 'for all' and is called the universal quantifier.",
    "status": "draft"
   },
   {
@@ -375,7 +375,7 @@
     "x is not a student"
    ],
    "a": 1,
-   "why": "Existential quantifier.",
+   "why": "∃x Student(x) means there exists at least one x who is a student (∃ is the existential quantifier).",
    "status": "draft"
   },
   {
@@ -392,7 +392,7 @@
     "pattern recognition"
    ],
    "a": 0,
-   "why": "Part of computational thinking.",
+   "why": "Breaking a complex problem into smaller parts is decomposition, part of computational thinking.",
    "status": "draft"
   },
   {
@@ -409,7 +409,7 @@
     "polymorphism"
    ],
    "a": 1,
-   "why": "Data hiding.",
+   "why": "Encapsulation hides an object's data inside its class, exposing only what is needed.",
    "status": "draft"
   },
   {
@@ -426,7 +426,7 @@
     "class"
    ],
    "a": 3,
-   "why": "class Name:",
+   "why": "A class in Python is defined with the class keyword.",
    "status": "draft"
   },
   {
@@ -443,7 +443,7 @@
     "module"
    ],
    "a": 2,
-   "why": "Created from a class.",
+   "why": "An object is an instance of a class — a specific thing made from the class blueprint.",
    "status": "draft"
   },
   {
@@ -460,7 +460,7 @@
     "__new__ only"
    ],
    "a": 2,
-   "why": "Runs when an object is created.",
+   "why": "__init__ is the constructor method; it runs automatically when an object is created.",
    "status": "draft"
   },
   {
@@ -477,7 +477,7 @@
     "a global variable"
    ],
    "a": 2,
-   "why": "Instance itself.",
+   "why": "In a method, the first parameter self refers to the current object the method is working on.",
    "status": "draft"
   },
   {
@@ -494,7 +494,7 @@
     "public"
    ],
    "a": 0,
-   "why": "Name mangling for data hiding.",
+   "why": "An attribute name starting with two underscores (like __balance) is meant to be private (data hiding).",
    "status": "draft"
   },
   {
@@ -511,7 +511,7 @@
     "overloading"
    ],
    "a": 2,
-   "why": "Parent and child classes.",
+   "why": "Inheritance is the mechanism by which a class acquires the properties of another class.",
    "status": "draft"
   },
   {
@@ -528,7 +528,7 @@
     "Animal inherits Dog"
    ],
    "a": 2,
-   "why": "Parent in parentheses.",
+   "why": "class Dog(Animal): means Dog inherits from Animal (Animal is the parent class).",
    "status": "draft"
   },
   {
@@ -545,7 +545,7 @@
     "single inheritance"
    ],
    "a": 1,
-   "why": "Chain of inheritance.",
+   "why": "Grandfather → Father → Son is a chain of inheritance, which is multilevel inheritance.",
    "status": "draft"
   },
   {
@@ -562,7 +562,7 @@
     "self()"
    ],
    "a": 1,
-   "why": "super().__init__().",
+   "why": "super() is used to call a parent class's method from a child class.",
    "status": "draft"
   },
   {
@@ -579,7 +579,7 @@
     "functions only"
    ],
    "a": 0,
-   "why": "Data and behaviour together.",
+   "why": "Object-Oriented Programming organizes a program around objects that bundle data and behaviour.",
    "status": "draft"
   },
   {
@@ -596,7 +596,7 @@
     "Create, Read, Update, Delete"
    ],
    "a": 3,
-   "why": "Basic data operations.",
+   "why": "CRUD stands for Create, Read, Update and Delete — the four basic operations on data.",
    "status": "draft"
   },
   {
@@ -613,7 +613,7 @@
     "alternate key"
    ],
    "a": 2,
-   "why": "No duplicates or nulls.",
+   "why": "A primary key is a field that uniquely identifies each record, with no duplicates or nulls.",
    "status": "draft"
   },
   {
@@ -630,7 +630,7 @@
     "unstructured data"
    ],
    "a": 1,
-   "why": "Tables.",
+   "why": "Data organized in rows and columns (tables) is called structured data.",
    "status": "draft"
   },
   {
@@ -647,7 +647,7 @@
     "candidate key"
    ],
    "a": 2,
-   "why": "Creates a relationship.",
+   "why": "A foreign key is a field in one table that refers to the primary key of another, linking the tables.",
    "status": "draft"
   },
   {
@@ -664,7 +664,7 @@
     "record"
    ],
    "a": 3,
-   "why": "Tuple.",
+   "why": "In a relational database a row of a table is called a record (or tuple).",
    "status": "draft"
   },
   {
@@ -681,7 +681,7 @@
     "record"
    ],
    "a": 1,
-   "why": "Entity.",
+   "why": "A real-world object such as Student or Book that we store data about is an entity.",
    "status": "draft"
   },
   {
@@ -698,7 +698,7 @@
     "sqlite3"
    ],
    "a": 3,
-   "why": "Built-in module.",
+   "why": "The built-in sqlite3 module is used in Python to work with SQLite databases.",
    "status": "draft"
   },
   {
@@ -715,7 +715,7 @@
     "INSERT"
    ],
    "a": 1,
-   "why": "Retrieves records.",
+   "why": "The SELECT command performs the Read operation, retrieving records from a table.",
    "status": "draft"
   },
   {
@@ -732,7 +732,7 @@
     "conn.commit()"
    ],
    "a": 3,
-   "why": "Commit the transaction.",
+   "why": "After INSERT or UPDATE in sqlite3, conn.commit() saves the changes to the database.",
    "status": "draft"
   },
   {
@@ -749,7 +749,7 @@
     "Sequential Query Logic"
    ],
    "a": 1,
-   "why": "Database language.",
+   "why": "SQL stands for Structured Query Language, used to manage and query databases.",
    "status": "draft"
   },
   {
@@ -766,7 +766,7 @@
     "learn from data and improve performance"
    ],
    "a": 3,
-   "why": "Learning from examples.",
+   "why": "Machine learning lets systems learn from data and improve their performance with experience.",
    "status": "draft"
   },
   {
@@ -783,7 +783,7 @@
     "painting"
    ],
    "a": 2,
-   "why": "To extract insights from data.",
+   "why": "Data science combines statistics, programming and domain knowledge to get insights from data.",
    "status": "draft"
   },
   {
@@ -800,7 +800,7 @@
     "relational tables"
    ],
    "a": 1,
-   "why": "No fixed table format.",
+   "why": "Images, videos and social-media posts have no fixed table format, so they are unstructured data.",
    "status": "draft"
   },
   {
@@ -817,7 +817,7 @@
     "clustering"
    ],
    "a": 1,
-   "why": "Input–output pairs.",
+   "why": "Learning from labelled data (input-output pairs) is called supervised learning.",
    "status": "draft"
   },
   {
@@ -834,7 +834,7 @@
     "regression"
    ],
    "a": 1,
-   "why": "Finds hidden groups.",
+   "why": "Grouping customers into segments without labels is clustering, a type of unsupervised learning.",
    "status": "draft"
   },
   {
@@ -851,7 +851,7 @@
     "unsupervised learning"
    ],
    "a": 2,
-   "why": "Trial and error.",
+   "why": "An agent that learns by rewards and penalties uses reinforcement learning (trial and error).",
    "status": "draft"
   },
   {
@@ -868,7 +868,7 @@
     "evaluate the model on unseen data"
    ],
    "a": 3,
-   "why": "Check generalization.",
+   "why": "Data is split into training and testing sets so the model can be evaluated on unseen data.",
    "status": "draft"
   },
   {
@@ -885,7 +885,7 @@
     "deployment"
    ],
    "a": 1,
-   "why": "Data preprocessing.",
+   "why": "Removing duplicates and filling missing values is data cleaning (preprocessing).",
    "status": "draft"
   },
   {
@@ -902,7 +902,7 @@
     "correct predictions/total predictions"
    ],
    "a": 3,
-   "why": "(TP + TN)/total.",
+   "why": "Accuracy is the number of correct predictions divided by the total predictions, (TP + TN)/total.",
    "status": "draft"
   },
   {
@@ -919,7 +919,7 @@
     "TP/(TP + FP)"
    ],
    "a": 3,
-   "why": "Correct among predicted positives.",
+   "why": "Precision is TP/(TP + FP) — the fraction of predicted positives that are actually correct.",
    "status": "draft"
   },
   {
@@ -936,7 +936,7 @@
     "p-value"
    ],
    "a": 2,
-   "why": "Balances both.",
+   "why": "The F1-score is the harmonic mean of precision and recall, balancing the two.",
    "status": "draft"
   },
   {
@@ -953,7 +953,7 @@
     "proposed explanation that can be tested"
    ],
    "a": 3,
-   "why": "Testable statement.",
+   "why": "A hypothesis is a proposed explanation that can be tested with data.",
    "status": "draft"
   },
   {
@@ -970,7 +970,7 @@
     "conclusion"
    ],
    "a": 2,
-   "why": "H₀.",
+   "why": "The null hypothesis (H₀) states there is no effect or no difference.",
    "status": "draft"
   },
   {
@@ -987,7 +987,7 @@
     "mode"
    ],
    "a": 2,
-   "why": "Computed from sample to test H₀.",
+   "why": "A t-value is a test statistic computed from the sample to test the null hypothesis.",
    "status": "draft"
   },
   {
@@ -1004,7 +1004,7 @@
     "reject H₀"
    ],
    "a": 3,
-   "why": "Evidence against H₀.",
+   "why": "If the p-value is less than the significance level α, we reject the null hypothesis.",
    "status": "draft"
   },
   {
@@ -1021,7 +1021,7 @@
     "0.05"
    ],
    "a": 3,
-   "why": "5%.",
+   "why": "The commonly used significance level is 0.05 (5%).",
    "status": "draft"
   },
   {
@@ -1038,7 +1038,7 @@
     "correct decision"
    ],
    "a": 1,
-   "why": "False positive.",
+   "why": "Rejecting a null hypothesis that is actually true is a Type I error (a false positive).",
    "status": "draft"
   },
   {
@@ -1055,7 +1055,7 @@
     "p-value"
    ],
    "a": 1,
-   "why": "False negative.",
+   "why": "Failing to reject a null hypothesis that is actually false is a Type II error (a false negative).",
    "status": "draft"
   },
   {
@@ -1072,7 +1072,7 @@
     "calculate the p-value"
    ],
    "a": 1,
-   "why": "Define H₀ and Hₐ.",
+   "why": "A hypothesis test begins by stating the null and alternative hypotheses.",
    "status": "draft"
   },
   {
@@ -1089,7 +1089,7 @@
     "good practice"
    ],
    "a": 2,
-   "why": "Ethical issue.",
+   "why": "Deleting inconvenient data points to support a hypothesis is data manipulation, which is unethical.",
    "status": "draft"
   },
   {
@@ -1106,7 +1106,7 @@
     "only if significant"
    ],
    "a": 2,
-   "why": "Transparency.",
+   "why": "Results should be communicated clearly, honestly and with their limitations stated.",
    "status": "draft"
   },
   {
@@ -1123,7 +1123,7 @@
     "MS Word installed offline"
    ],
    "a": 1,
-   "why": "Amazon Web Services.",
+   "why": "AWS (Amazon Web Services) is a well-known example of cloud computing.",
    "status": "draft"
   },
   {
@@ -1140,7 +1140,7 @@
     "cloud storage"
    ],
    "a": 1,
-   "why": "IoT.",
+   "why": "A network of physical devices with sensors connected to the internet is the Internet of Things (IoT).",
    "status": "draft"
   },
   {
@@ -1157,7 +1157,7 @@
     "type of virus"
    ],
    "a": 0,
-   "why": "Blocks linked by hashes.",
+   "why": "Blockchain is a decentralized, tamper-resistant distributed ledger, with blocks linked by hashes.",
    "status": "draft"
   },
   {
@@ -1174,7 +1174,7 @@
     "networking"
    ],
    "a": 1,
-   "why": "AI.",
+   "why": "The ability of machines to perform tasks needing human intelligence is artificial intelligence (AI).",
    "status": "draft"
   },
   {
@@ -1191,7 +1191,7 @@
     "LAN"
    ],
    "a": 2,
-   "why": "Software as a Service, e.g. Google Docs.",
+   "why": "Providing software over the internet on subscription is SaaS (Software as a Service), e.g. Google Docs.",
    "status": "draft"
   },
   {
@@ -1208,7 +1208,7 @@
     "e-waste"
    ],
    "a": 0,
-   "why": "Emerging tech for Pakistan.",
+   "why": "Using IoT sensors to monitor soil moisture for irrigation is an example of smart agriculture.",
    "status": "draft"
   },
   {
@@ -1225,7 +1225,7 @@
     "policies and regulations"
    ],
    "a": 3,
-   "why": "Responsible innovation.",
+   "why": "Rules made by government to guide the safe use of technology are policies and regulations.",
    "status": "draft"
   },
   {
@@ -1242,7 +1242,7 @@
     "safe, fair, transparent and accountable"
    ],
    "a": 3,
-   "why": "Principles.",
+   "why": "Responsible innovation requires technology to be safe, fair, transparent and accountable.",
    "status": "draft"
   },
   {
@@ -1259,7 +1259,7 @@
     "file name"
    ],
    "a": 1,
-   "why": "Changing data breaks the chain.",
+   "why": "In a blockchain each block is linked to the previous one by its hash, so changing data breaks the chain.",
    "status": "draft"
   },
   {
@@ -1276,7 +1276,7 @@
     "gaming"
    ],
    "a": 0,
-   "why": "Designing apps for Pakistan.",
+   "why": "A mobile app giving farmers weather and crop prices is a technology application for agriculture.",
    "status": "draft"
   },
   {
@@ -1293,7 +1293,7 @@
     "faster browsing"
    ],
    "a": 2,
-   "why": "Viruses, spyware, ransomware.",
+   "why": "The main danger of downloading unknown software is malware infection (viruses, spyware, ransomware).",
    "status": "draft"
   },
   {
@@ -1310,7 +1310,7 @@
     "firewalls"
    ],
    "a": 2,
-   "why": "Social engineering.",
+   "why": "Fake emails that trick users into giving passwords are phishing (a form of social engineering).",
    "status": "draft"
   },
   {
@@ -1327,7 +1327,7 @@
     "two computers"
    ],
    "a": 1,
-   "why": "Extra layer of security.",
+   "why": "Two-factor authentication requires a password plus a second proof, such as an OTP.",
    "status": "draft"
   },
   {
@@ -1344,7 +1344,7 @@
     "adware"
    ],
    "a": 1,
-   "why": "Ransom.",
+   "why": "Malware that locks your files and demands payment to unlock them is ransomware.",
    "status": "draft"
   },
   {
@@ -1361,7 +1361,7 @@
     "encryption"
    ],
    "a": 2,
-   "why": "Biometrics.",
+   "why": "Verifying identity using a fingerprint or face is biometric verification.",
    "status": "draft"
   },
   {
@@ -1378,7 +1378,7 @@
     "123456"
    ],
    "a": 1,
-   "why": "Mix of characters, long.",
+   "why": "A strong password is long and mixes letters, numbers and symbols, like T#7k!vR2@q.",
    "status": "draft"
   },
   {
@@ -1395,7 +1395,7 @@
     "how personal data is collected, used and shared"
    ],
    "a": 3,
-   "why": "Data protection.",
+   "why": "Reading a privacy policy tells a user how their personal data is collected, used and shared.",
    "status": "draft"
   },
   {
@@ -1412,7 +1412,7 @@
     "cyberbullying"
    ],
    "a": 1,
-   "why": "Online marketplace.",
+   "why": "Selling goods through websites such as Daraz is called e-commerce.",
    "status": "draft"
   },
   {
@@ -1429,7 +1429,7 @@
     "hacking"
    ],
    "a": 0,
-   "why": "Remote work.",
+   "why": "Working for different clients online on a project basis is freelancing.",
    "status": "draft"
   },
   {
@@ -1446,7 +1446,7 @@
     "delete data"
    ],
    "a": 2,
-   "why": "Secure transmission.",
+   "why": "HTTPS and encryption are used to transmit data securely so others cannot read it.",
    "status": "draft"
   }
  ],
