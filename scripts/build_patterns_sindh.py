@@ -268,7 +268,42 @@ def ur10():
     return p
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10()]}
+# ─────────────────────────── HSSC (Class XI–XII) ───────────────────────────
+def hssc_paper(subject, label, cls, units, total, mcq, short_given, short_attempt, short_mark, short_from,
+               long_groups, long_attempt, part_marks, source, time=(20, 160)):
+    """ZUEB HSSC pattern: Q1 MCQs (all); Q2 one short block (attempt some of given, equal marks);
+    Q3.. extended-response questions, each in two parts (a)+(b), attempt some of them."""
+    assert sum(mcq.values()) + short_attempt * short_mark + long_attempt * sum(part_marks) == total, "marks do not add up"
+    assert sum(short_from.values()) == short_given, "short from_chapters must sum to given"
+    secs = [{"id": "Q1", "part": "objective", "type": "mcq", "marks_each": 1, "given": sum(mcq.values()), "attempt": sum(mcq.values()),
+             "from_chapters": {str(k): v for k, v in mcq.items() if v}},
+            {"id": "Q2", "part": "subjective", "type": "short", "marks_each": short_mark, "given": short_given, "attempt": short_attempt,
+             "from_chapters": {str(k): v for k, v in short_from.items() if v}}]
+    for i, chs in enumerate(long_groups, 3):
+        secs.append({"id": f"Q{i}", "part": "subjective", "type": "long", "group": "long",
+                     "parts": [{"label": "a", "chapters": chs, "marks": part_marks[0]}, {"label": "b", "chapters": chs, "marks": part_marks[1]}],
+                     "marks_each": sum(part_marks), "rule": "parts (a) and (b) from different chapters in this block"})
+    return {"subject": subject, "label": label, "class": cls, "total": total, "time": {"objective_min": time[0], "subjective_min": time[1]},
+            "source": source, "chapters": [{"no": n, "name": t, "excluded": False} for n, t in units], "sections": secs,
+            "choice_groups": {"long": {"attempt": long_attempt, "of": [s["id"] for s in secs if s["type"] == "long"]}}}
+
+
+PH11_UNITS = [(1, "Scope of Physics"), (2, "Scalars and Vectors"), (3, "Motion"), (4, "Motion in Two Dimensions"),
+              (5, "Torque, Angular Momentum and Equilibrium"), (6, "Gravitation"), (7, "Work, Power and Energy"),
+              (8, "Wave Motion and Sound"), (9, "Nature of Light"), (10, "Geometrical Optics")]
+
+
+def ph11():
+    # ZUEB HSSC-I Physics (Grade XI exam syllabus 2025): 85 theory marks. A: 17 MCQ x 1. B: any 9 of 14 short x 4.
+    # C: 3 extended questions (each part (a) 8 + part (b) 8), attempt any 2. 17 + 36 + 32 = 85.
+    mcq = {1: 1, 2: 2, 3: 2, 4: 2, 5: 2, 6: 1, 7: 2, 8: 2, 9: 1, 10: 2}       # = 17
+    short = {1: 1, 2: 1, 3: 2, 4: 1, 5: 1, 6: 1, 7: 2, 8: 2, 9: 1, 10: 2}      # = 14
+    return hssc_paper("physics", "Physics", 11, PH11_UNITS, 85, mcq, 14, 9, 4, short,
+                      [[1, 2, 3, 4], [5, 6, 7], [8, 9, 10]], 2, [8, 8],
+                      "ZUEB Grade XI Physics examination syllabus 2025 (HSSC-I): 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). STBB Fundamentals of Physics XI.")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

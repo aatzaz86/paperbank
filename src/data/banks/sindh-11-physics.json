@@ -1,0 +1,2076 @@
+{
+ "board": "sindh",
+ "class": 11,
+ "subject": "physics",
+ "textbook": "Sindh Textbook Board, Fundamentals of Physics for Class XI (Sindh revised curriculum); units as in the ZUEB Grade XI Physics exam syllabus 2025",
+ "mcq": [
+  {
+   "id": "SP11-C1-M01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The number of base units in the International System of Units (SI) is:",
+   "o": [
+    "5",
+    "7",
+    "9",
+    "3"
+   ],
+   "a": 1,
+   "why": "SI has seven base units.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI base unit of the amount of substance is the:",
+   "o": [
+    "mole",
+    "kilogram",
+    "candela",
+    "kelvin"
+   ],
+   "a": 0,
+   "why": "Amount of substance is measured in moles.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-M03",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The dimensions of force are:",
+   "o": [
+    "[MLT⁻¹]",
+    "[MLT⁻²]",
+    "[ML²T⁻²]",
+    "[ML⁻¹T⁻²]"
+   ],
+   "a": 1,
+   "why": "F = ma = mass × acceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-M04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which pair of quantities has the same dimensions?",
+   "o": [
+    "Force and momentum",
+    "Pressure and force",
+    "Power and energy",
+    "Work and torque"
+   ],
+   "a": 3,
+   "why": "Both have dimensions [ML²T⁻²].",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-M05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of significant figures in 0.00708 is:",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "a": 1,
+   "why": "Leading zeros are not significant; 7, 0, 8 are.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-M06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The zero error of a screw gauge is an example of a:",
+   "o": [
+    "no error",
+    "random error",
+    "personal error",
+    "systematic error"
+   ],
+   "a": 3,
+   "why": "A constant instrumental error is systematic.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-M07",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a derived quantity?",
+   "o": [
+    "Length",
+    "Time",
+    "Mass",
+    "Force"
+   ],
+   "a": 3,
+   "why": "Force is derived from mass, length and time.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A physical quantity that has both magnitude and direction is called a:",
+   "o": [
+    "dimension",
+    "scalar",
+    "vector",
+    "unit"
+   ],
+   "a": 2,
+   "why": "Vectors need direction; scalars do not.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a scalar quantity?",
+   "o": [
+    "Force",
+    "Energy",
+    "Velocity",
+    "Acceleration"
+   ],
+   "a": 1,
+   "why": "Energy has magnitude only.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The horizontal component of a vector F making an angle θ with the x-axis is:",
+   "o": [
+    "F / cos θ",
+    "F sin θ",
+    "F cos θ",
+    "F tan θ"
+   ],
+   "a": 2,
+   "why": "Fx = F cos θ.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The scalar product of two perpendicular vectors is:",
+   "o": [
+    "unity",
+    "zero",
+    "negative",
+    "maximum"
+   ],
+   "a": 1,
+   "why": "A·B = AB cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The magnitude of the vector product of two parallel vectors is:",
+   "o": [
+    "AB",
+    "one",
+    "maximum",
+    "zero"
+   ],
+   "a": 3,
+   "why": "A×B = AB sin 0° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of the dot product î·î is:",
+   "o": [
+    "−1",
+    "0",
+    "1",
+    "î"
+   ],
+   "a": 2,
+   "why": "Unit vectors: î·î = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-M07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two forces of 3 N and 4 N act at right angles. Their resultant is:",
+   "o": [
+    "12 N",
+    "5 N",
+    "1 N",
+    "7 N"
+   ],
+   "a": 1,
+   "why": "√(3² + 4²) = 5 N.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The rate of change of velocity is called:",
+   "o": [
+    "displacement",
+    "speed",
+    "momentum",
+    "acceleration"
+   ],
+   "a": 3,
+   "why": "a = Δv/Δt.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-M02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of momentum is:",
+   "o": [
+    "kg m s⁻¹",
+    "kg m² s⁻¹",
+    "N s⁻¹",
+    "kg m s⁻²"
+   ],
+   "a": 0,
+   "why": "p = mv.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Newton's second law of motion gives the relation:",
+   "o": [
+    "F = m/a",
+    "F = mv",
+    "F = v/t",
+    "F = ma"
+   ],
+   "a": 3,
+   "why": "Force = mass × acceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-M04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The product of force and the time for which it acts is called:",
+   "o": [
+    "power",
+    "impulse",
+    "energy",
+    "work"
+   ],
+   "a": 1,
+   "why": "Impulse = F·t = change in momentum.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-M05",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a perfectly elastic collision, the quantity that is conserved along with momentum is:",
+   "o": [
+    "temperature",
+    "potential energy",
+    "kinetic energy",
+    "mass only"
+   ],
+   "a": 2,
+   "why": "Both momentum and KE are conserved in an elastic collision.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-M06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body starts from rest and moves with acceleration 2 m s⁻² for 5 s. Its final velocity is:",
+   "o": [
+    "2.5 m s⁻¹",
+    "7 m s⁻¹",
+    "25 m s⁻¹",
+    "10 m s⁻¹"
+   ],
+   "a": 3,
+   "why": "v = u + at = 0 + 2×5 = 10 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "At the highest point of its path, the vertical component of a projectile's velocity is:",
+   "o": [
+    "equal to u",
+    "equal to g",
+    "maximum",
+    "zero"
+   ],
+   "a": 3,
+   "why": "Vertical velocity is momentarily zero at the top.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A projectile has maximum range when it is projected at an angle of:",
+   "o": [
+    "30°",
+    "90°",
+    "45°",
+    "60°"
+   ],
+   "a": 2,
+   "why": "R = u² sin 2θ / g is maximum at 2θ = 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "In uniform circular motion the speed is constant but the body still accelerates because its:",
+   "o": [
+    "weight changes",
+    "mass changes",
+    "speed changes",
+    "direction changes"
+   ],
+   "a": 3,
+   "why": "Velocity changes in direction, so there is acceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-M04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centripetal acceleration of a body moving in a circle of radius r with speed v is:",
+   "o": [
+    "v²r",
+    "vr",
+    "v²/r",
+    "v/r"
+   ],
+   "a": 2,
+   "why": "a = v²/r directed to the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-M05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The force that keeps a body moving in a circular path is directed:",
+   "o": [
+    "vertically down",
+    "along the tangent",
+    "away from the centre",
+    "towards the centre"
+   ],
+   "a": 3,
+   "why": "Centripetal force points to the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-M06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A 2 kg body moves in a circle of radius 0.5 m at 3 m s⁻¹. The centripetal force is:",
+   "o": [
+    "6 N",
+    "36 N",
+    "18 N",
+    "12 N"
+   ],
+   "a": 1,
+   "why": "F = mv²/r = 2×9/0.5 = 36 N.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The turning effect of a force about a point is called:",
+   "o": [
+    "impulse",
+    "torque",
+    "momentum",
+    "power"
+   ],
+   "a": 1,
+   "why": "Torque = force × moment arm.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of torque is:",
+   "o": [
+    "N",
+    "N m",
+    "J",
+    "N s"
+   ],
+   "a": 1,
+   "why": "τ = r × F, unit newton metre.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two equal and opposite parallel forces not acting along the same line form a:",
+   "o": [
+    "couple",
+    "resultant force",
+    "single force",
+    "zero torque"
+   ],
+   "a": 0,
+   "why": "Such a pair is a couple, producing pure rotation.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body is in complete equilibrium when the resultant force and the resultant:",
+   "o": [
+    "weight is zero",
+    "torque are both zero",
+    "velocity is zero",
+    "mass is zero"
+   ],
+   "a": 1,
+   "why": "First and second conditions of equilibrium.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-M05",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The angular momentum of a body is given by:",
+   "o": [
+    "L = Fr",
+    "L = ½Iω²",
+    "L = mv",
+    "L = Iω"
+   ],
+   "a": 3,
+   "why": "Angular momentum = moment of inertia × angular velocity.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-M06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A force of 20 N acts at the end of a spanner 0.25 m long, perpendicular to it. The torque is:",
+   "o": [
+    "0.0125 N m",
+    "80 N m",
+    "20 N m",
+    "5 N m"
+   ],
+   "a": 3,
+   "why": "τ = F × r = 20 × 0.25 = 5 N m.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "According to Newton's law of gravitation, the force between two masses is proportional to:",
+   "o": [
+    "difference of masses",
+    "sum of masses",
+    "ratio of masses",
+    "product of masses"
+   ],
+   "a": 3,
+   "why": "F = Gm₁m₂/r².",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The gravitational force between two bodies becomes one-fourth when the distance between them is:",
+   "o": [
+    "tripled",
+    "halved",
+    "unchanged",
+    "doubled"
+   ],
+   "a": 3,
+   "why": "F ∝ 1/r²; doubling r makes F one-fourth.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of g at the surface of the Earth is about:",
+   "o": [
+    "11 m s⁻²",
+    "3.0 m s⁻²",
+    "6.4 m s⁻²",
+    "9.8 m s⁻²"
+   ],
+   "a": 3,
+   "why": "Standard gravity ≈ 9.8 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "As we go higher above the Earth's surface, the value of g:",
+   "o": [
+    "stays constant",
+    "decreases",
+    "becomes zero at once",
+    "increases"
+   ],
+   "a": 1,
+   "why": "g = GM/(R+h)² decreases with height.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-M05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The minimum orbital speed of a satellite close to the Earth's surface is about:",
+   "o": [
+    "8 km s⁻¹",
+    "2 km s⁻¹",
+    "3 km s⁻¹",
+    "11 km s⁻¹"
+   ],
+   "a": 0,
+   "why": "Orbital speed near Earth ≈ 7.9 km s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A geostationary satellite completes one orbit of the Earth in:",
+   "o": [
+    "24 hours",
+    "365 days",
+    "12 hours",
+    "1 hour"
+   ],
+   "a": 0,
+   "why": "Its period matches the Earth's rotation (about 24 h).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Work is done when a force produces:",
+   "o": [
+    "no motion",
+    "sound",
+    "only heat",
+    "displacement in its direction"
+   ],
+   "a": 3,
+   "why": "W = F·d cos θ; needs displacement.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of work and energy is the:",
+   "o": [
+    "newton",
+    "joule",
+    "pascal",
+    "watt"
+   ],
+   "a": 1,
+   "why": "1 joule = 1 N m.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The rate of doing work is called:",
+   "o": [
+    "power",
+    "momentum",
+    "force",
+    "energy"
+   ],
+   "a": 0,
+   "why": "Power = work ÷ time.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-M04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The kinetic energy of a body of mass m moving with speed v is:",
+   "o": [
+    "mv²",
+    "mgh",
+    "mv",
+    "½mv²"
+   ],
+   "a": 3,
+   "why": "KE = ½mv².",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Work done by a force is zero when the angle between force and displacement is:",
+   "o": [
+    "180°",
+    "90°",
+    "45°",
+    "0°"
+   ],
+   "a": 1,
+   "why": "W = Fd cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A machine does 600 J of work in 4 s. Its power is:",
+   "o": [
+    "15 W",
+    "604 W",
+    "2400 W",
+    "150 W"
+   ],
+   "a": 3,
+   "why": "P = W/t = 600/4 = 150 W.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A wave in which the particles vibrate perpendicular to the direction of travel is a:",
+   "o": [
+    "sound wave",
+    "transverse wave",
+    "matter wave",
+    "longitudinal wave"
+   ],
+   "a": 1,
+   "why": "Particle vibration ⟂ propagation = transverse.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound waves in air are:",
+   "o": [
+    "longitudinal",
+    "electromagnetic",
+    "stationary only",
+    "transverse"
+   ],
+   "a": 0,
+   "why": "Air carries sound as compressions and rarefactions (longitudinal).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The relation between speed v, frequency f and wavelength λ of a wave is:",
+   "o": [
+    "v = λ / f",
+    "v = f + λ",
+    "v = f λ",
+    "v = f / λ"
+   ],
+   "a": 2,
+   "why": "Wave equation v = fλ.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-M04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The pitch of a sound depends on its:",
+   "o": [
+    "speed",
+    "frequency",
+    "medium only",
+    "amplitude"
+   ],
+   "a": 1,
+   "why": "Higher frequency = higher pitch.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-M05",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The periodic rise and fall in the loudness of sound from two nearly equal frequencies is called:",
+   "o": [
+    "echo",
+    "interference of light",
+    "resonance",
+    "beats"
+   ],
+   "a": 3,
+   "why": "Beats arise from close frequencies.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-M06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A wave has frequency 500 Hz and wavelength 0.68 m. Its speed is:",
+   "o": [
+    "500 m s⁻¹",
+    "735 m s⁻¹",
+    "340 m s⁻¹",
+    "68 m s⁻¹"
+   ],
+   "a": 2,
+   "why": "v = fλ = 500 × 0.68 = 340 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-M01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The bright and dark fringes in Young's double-slit experiment are due to:",
+   "o": [
+    "interference",
+    "refraction",
+    "reflection",
+    "polarization"
+   ],
+   "a": 0,
+   "why": "Superposition of coherent light = interference.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For constructive interference, the path difference between two waves must be:",
+   "o": [
+    "an odd number of half wavelengths",
+    "zero always",
+    "a whole number of wavelengths",
+    "one wavelength only"
+   ],
+   "a": 2,
+   "why": "Path difference = mλ gives constructive interference.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-M03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The spreading of light as it passes through a narrow slit is called:",
+   "o": [
+    "diffraction",
+    "refraction",
+    "reflection",
+    "dispersion"
+   ],
+   "a": 0,
+   "why": "Bending/spreading at a slit is diffraction.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-M04",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Polarization of light proves that light waves are:",
+   "o": [
+    "longitudinal",
+    "stationary",
+    "mechanical",
+    "transverse"
+   ],
+   "a": 3,
+   "why": "Only transverse waves can be polarized.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-M05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which phenomenon cannot be explained by the wave theory of light alone?",
+   "o": [
+    "interference",
+    "photoelectric effect",
+    "diffraction",
+    "polarization"
+   ],
+   "a": 1,
+   "why": "The photoelectric effect needs the particle (photon) theory.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-M06",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a double-slit experiment the fringe spacing increases if the:",
+   "o": [
+    "slit separation is decreased",
+    "slit separation is increased",
+    "screen is moved closer",
+    "wavelength is decreased"
+   ],
+   "a": 0,
+   "why": "Fringe spacing y = λL/d; smaller d → larger y.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "For a plane mirror the image formed is:",
+   "o": [
+    "real and erect",
+    "virtual and erect",
+    "virtual and inverted",
+    "real and inverted"
+   ],
+   "a": 1,
+   "why": "Plane mirror: virtual, erect, same size.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-M02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "When light passes from air into glass, it bends:",
+   "o": [
+    "not at all",
+    "along the surface",
+    "away from the normal",
+    "towards the normal"
+   ],
+   "a": 3,
+   "why": "Entering a denser medium, light bends towards the normal.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The refractive index of a medium is the ratio of the speed of light in:",
+   "o": [
+    "air to glass only",
+    "vacuum to that in the medium",
+    "glass to water",
+    "medium to that in vacuum"
+   ],
+   "a": 1,
+   "why": "n = c / v.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-M04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The lens used to correct short-sightedness (myopia) is a:",
+   "o": [
+    "cylindrical lens",
+    "plane glass",
+    "convex lens",
+    "concave lens"
+   ],
+   "a": 3,
+   "why": "A diverging (concave) lens corrects myopia.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-M05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The power of a lens of focal length 0.25 m is:",
+   "o": [
+    "2.5 D",
+    "4 D",
+    "0.25 D",
+    "25 D"
+   ],
+   "a": 1,
+   "why": "P = 1/f = 1/0.25 = 4 dioptre.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-M06",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A convex lens forms a real image only when the object is placed:",
+   "o": [
+    "at the lens",
+    "at infinity only",
+    "between the lens and focus",
+    "beyond the focus"
+   ],
+   "a": 3,
+   "why": "Object inside f gives a virtual image; beyond f gives a real image.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "SP11-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between base and derived physical quantities with two examples of each.",
+   "ans": "Base quantities are chosen by convention and not defined in terms of others (e.g. length, mass, time). Derived quantities are obtained by combining base quantities (e.g. force = mass × acceleration, speed = distance ÷ time).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-S02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define precision and accuracy of a measurement.",
+   "ans": "Accuracy is how close a measured value is to the true value. Precision is how close repeated measurements are to one another (the fineness of the measurement / smallness of random scatter).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-S03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State any three rules for counting significant figures.",
+   "ans": "(i) All non-zero digits are significant. (ii) Zeros between non-zero digits are significant. (iii) In a decimal fraction, zeros to the right of the last non-zero digit are significant; leading zeros are not.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-S04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by the dimensions of a physical quantity? Write the dimensions of pressure.",
+   "ans": "The dimensions of a quantity show how it is made up of the base quantities (M, L, T, …). Pressure = force ÷ area = [MLT⁻²] ÷ [L²] = [ML⁻¹T⁻²].",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-S05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The length of a rod is measured as 25.0 cm with an uncertainty of 0.1 cm. Find the percentage uncertainty.",
+   "ans": "Percentage uncertainty = (0.1 ÷ 25.0) × 100 = 0.4%.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define scalar and vector quantities, giving two examples of each.",
+   "ans": "A scalar has magnitude only (e.g. mass, temperature, energy). A vector has both magnitude and direction (e.g. velocity, force, displacement).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are the rectangular components of a vector? Write expressions for them.",
+   "ans": "A vector A making angle θ with the x-axis can be split into two mutually perpendicular components: Ax = A cos θ along the x-axis and Ay = A sin θ along the y-axis. Then A = √(Ax² + Ay²) and tan θ = Ay/Ax.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the scalar (dot) product and state two of its properties.",
+   "ans": "The scalar product A·B = AB cos θ, where θ is the angle between them; the result is a scalar. Properties: it is commutative (A·B = B·A); for perpendicular vectors it is zero; for parallel vectors it equals AB.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-S04",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the vector (cross) product and give its direction.",
+   "ans": "The vector product A×B has magnitude AB sin θ and is itself a vector. Its direction is perpendicular to the plane containing A and B, given by the right-hand rule.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-S05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A boy walks 3 m east and then 4 m north. Find the magnitude of his resultant displacement.",
+   "ans": "Resultant = √(3² + 4²) = √25 = 5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-S01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Newton's three laws of motion.",
+   "ans": "First law: a body stays at rest or in uniform motion unless acted on by a net force. Second law: the net force equals the rate of change of momentum, F = ma. Third law: to every action there is an equal and opposite reaction.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-S02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define momentum and impulse, and state the relation between them.",
+   "ans": "Momentum p = mv is the product of mass and velocity. Impulse is the product of force and the time it acts, F·t. By Newton's second law, impulse equals the change in momentum: F·t = Δp = m(v − u).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-S03",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the law of conservation of linear momentum.",
+   "ans": "For an isolated system (no external force), the total linear momentum before an interaction equals the total linear momentum after it: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-S04",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between elastic and inelastic collisions.",
+   "ans": "In an elastic collision both momentum and kinetic energy are conserved and the bodies separate after impact. In an inelastic collision momentum is conserved but some kinetic energy changes to heat/sound; in a perfectly inelastic collision the bodies stick together.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car moving at 20 m s⁻¹ is brought to rest in 4 s. Find its acceleration.",
+   "ans": "a = (v − u)/t = (0 − 20)/4 = −5 m s⁻². The negative sign shows deceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is projectile motion? Give one example.",
+   "ans": "Projectile motion is the two-dimensional motion of a body thrown near the Earth's surface under gravity alone, following a parabolic path. Example: a ball thrown at an angle, or a shell fired from a gun.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write expressions for the time of flight and horizontal range of a projectile.",
+   "ans": "Time of flight T = 2u sin θ / g. Horizontal range R = u² sin 2θ / g, where u is the launch speed and θ the angle of projection.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-S03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define angular displacement and angular velocity, and give their units.",
+   "ans": "Angular displacement is the angle swept by the radius line, measured in radians. Angular velocity ω is the rate of change of angular displacement, ω = Δθ/Δt, measured in radian per second (rad s⁻¹).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-S04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define centripetal force and centripetal acceleration.",
+   "ans": "Centripetal acceleration is the acceleration directed towards the centre that keeps a body on a circular path, a = v²/r. Centripetal force is the net force producing this acceleration, F = mv²/r, also directed to the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-S05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ball is thrown horizontally. Explain why its horizontal velocity stays constant while its vertical velocity increases.",
+   "ans": "The two motions are independent. There is no horizontal force (ignoring air resistance), so the horizontal velocity is unchanged. Gravity acts vertically downward, so the vertical velocity increases steadily at g.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define torque. On what factors does it depend?",
+   "ans": "Torque is the turning effect of a force about a point or axis, τ = F × moment arm (τ = rF sin θ). It depends on the magnitude of the force and the perpendicular distance of its line of action from the axis.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a couple? Write an expression for its torque.",
+   "ans": "A couple is a pair of equal, opposite, parallel forces whose lines of action do not coincide; it produces only rotation. Its torque = one force × the perpendicular distance between the forces, τ = F × d.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-S03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the two conditions of equilibrium.",
+   "ans": "First condition: the vector sum of all forces acting on the body is zero (ΣF = 0). Second condition: the sum of all torques about any point is zero (Στ = 0).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-S04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between stable and unstable equilibrium.",
+   "ans": "In stable equilibrium a body returns to its original position after a slight displacement (its centre of gravity rises when disturbed). In unstable equilibrium it moves further away (its centre of gravity falls when disturbed).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-S05",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define angular momentum and state its unit.",
+   "ans": "Angular momentum is the quantity of rotational motion of a body, L = Iω (moment of inertia × angular velocity), or L = mvr for a particle. Its SI unit is kg m² s⁻¹ (equivalently J s).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Newton's law of universal gravitation and write its mathematical form.",
+   "ans": "Every two bodies attract each other with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres: F = G m₁m₂ / r², where G is the universal gravitational constant.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How does the value of g vary with altitude and with depth?",
+   "ans": "With altitude h above the surface, g = GM/(R+h)², so g decreases as we go higher. With depth below the surface g also decreases, becoming zero at the centre of the Earth.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-S03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a geostationary satellite? Give one of its uses.",
+   "ans": "A geostationary satellite orbits the Earth above the equator with a period of about 24 hours, so it appears fixed over one point of the Earth. It is used for communication, TV broadcasting and weather observation.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-S04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Derive an expression for the orbital speed of a satellite close to the Earth.",
+   "ans": "For a satellite of mass m in a circular orbit of radius r, gravity provides the centripetal force: GMm/r² = mv²/r, so v = √(GM/r). Close to the surface r ≈ R and GM = gR², giving v = √(gR) ≈ 7.9 km s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-S05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the gravitational constant G and give its SI unit.",
+   "ans": "G is the force of attraction between two unit masses placed a unit distance apart. From F = Gm₁m₂/r², G = Fr²/(m₁m₂); its SI unit is N m² kg⁻² and its value is 6.67 × 10⁻¹¹ N m² kg⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define work and write its expression. When is the work done zero?",
+   "ans": "Work is done when a force moves its point of application through a distance: W = F d cos θ, where θ is the angle between the force and the displacement. Work is zero when there is no displacement, or when the force is perpendicular to the displacement (θ = 90°).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define power and give its units.",
+   "ans": "Power is the rate of doing work (or the rate of transfer of energy): P = W/t. Its SI unit is the watt (1 W = 1 J s⁻¹); a larger unit is the kilowatt, and the horsepower (1 hp ≈ 746 W).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-S03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define kinetic and potential energy with one example of each.",
+   "ans": "Kinetic energy is the energy of a body due to its motion, KE = ½mv² (e.g. a moving car). Potential energy is the energy due to a body's position or state, e.g. gravitational PE = mgh of a raised object.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-S04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the work-energy principle.",
+   "ans": "The work done by the net force on a body equals the change in its kinetic energy: W = ΔKE = ½mv² − ½mu².",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A 2 kg ball is raised 5 m. Find its gain in potential energy (g = 10 m s⁻²).",
+   "ans": "PE = mgh = 2 × 10 × 5 = 100 J.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between transverse and longitudinal waves with one example of each.",
+   "ans": "In a transverse wave the particles vibrate perpendicular to the direction of travel (e.g. waves on a string, light). In a longitudinal wave the particles vibrate along the direction of travel, forming compressions and rarefactions (e.g. sound in air).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define frequency, wavelength and time period of a wave.",
+   "ans": "Frequency f is the number of waves passing a point per second (hertz). Wavelength λ is the distance between two consecutive identical points (e.g. crest to crest). Time period T is the time for one complete wave; T = 1/f.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-S03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the difference between pitch and loudness of a sound?",
+   "ans": "Pitch is how high or low a sound seems and depends on its frequency. Loudness is how strong the sound seems and depends mainly on the amplitude (and intensity) of the wave.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-S04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "On what factors does the speed of sound in a gas depend?",
+   "ans": "The speed of sound in a gas increases with temperature and depends on the nature of the gas (its density and elasticity). It is greater in less dense gases and rises by about 0.6 m s⁻¹ for each 1 °C rise in air temperature. It does not depend on pressure if temperature is fixed.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-S05",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is resonance? Give one example.",
+   "ans": "Resonance occurs when a body is made to vibrate by a periodic force whose frequency equals the body's natural frequency, giving a large amplitude. Example: pushing a swing in time with its natural swing, or a tuning fork setting an air column vibrating.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-S01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is interference of light? State its two types.",
+   "ans": "Interference is the superposition of two coherent light waves giving a pattern of bright and dark regions. Constructive interference (bright) occurs where the waves arrive in phase; destructive interference (dark) occurs where they arrive out of phase.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are the conditions for observable (sustained) interference of light?",
+   "ans": "The two sources must be coherent (constant phase difference) and of the same frequency/wavelength. They should have nearly equal amplitudes, be narrow and close together, and ideally be derived from a single source.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-S03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is diffraction of light? On what does it depend?",
+   "ans": "Diffraction is the bending or spreading of light round the edges of an obstacle or on passing through a narrow slit. It is most noticeable when the size of the slit or obstacle is comparable to the wavelength of the light.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-S04",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by polarization of light?",
+   "ans": "Polarization is the restriction of the vibrations of a light wave to a single plane. Ordinary light vibrates in all directions perpendicular to its path; after passing through a polarizer it vibrates in only one plane. It shows that light is a transverse wave.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the laws of reflection of light.",
+   "ans": "(1) The incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane. (2) The angle of incidence equals the angle of reflection.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the laws of refraction (Snell's law).",
+   "ans": "(1) The incident ray, the refracted ray and the normal lie in the same plane. (2) The ratio sin i / sin r is a constant for two given media, equal to the refractive index: sin i / sin r = n.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-S03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define refractive index. The speed of light in glass is 2 × 10⁸ m s⁻¹; find its refractive index.",
+   "ans": "Refractive index n = speed of light in vacuum ÷ speed in the medium = c/v. n = (3 × 10⁸)/(2 × 10⁸) = 1.5.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-S04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the power of a lens and give its unit.",
+   "ans": "The power of a lens is its ability to converge or diverge light; it is the reciprocal of the focal length in metres, P = 1/f. Its unit is the dioptre (D); a convex lens has positive and a concave lens negative power.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-S05",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name two optical instruments and state their main use.",
+   "ans": "A compound microscope is used to view very small near objects greatly magnified. A telescope is used to view distant objects such as stars and planets.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "SP11-C1-La01",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is dimensional analysis? State its uses, and use dimensions to check whether the equation v = u + at is homogeneous.",
+   "ans": "Dimensional analysis expresses quantities in terms of base dimensions. Uses: to check the homogeneity of an equation, to derive relations between quantities, and to convert units. For v = u + at: [v] = [LT⁻¹], [u] = [LT⁻¹], [at] = [LT⁻²][T] = [LT⁻¹]. All terms have the same dimensions [LT⁻¹], so the equation is dimensionally homogeneous.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-La02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the different types of errors in measurement and how the uncertainty in a measurement is assessed.",
+   "ans": "Errors are of two main types. Systematic errors are constant and arise from faulty instruments or method (e.g. zero error); they can be reduced by correcting the instrument. Random errors vary unpredictably (e.g. reaction time) and are reduced by taking the mean of several readings. The uncertainty in a single reading is taken as the least count of the instrument; for repeated readings it is estimated from their scatter about the mean.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-Lb01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the International System of Units (SI): its base units and derived units, giving examples.",
+   "ans": "SI is the modern internationally agreed system of units. It has seven base units: metre (length), kilogram (mass), second (time), ampere (electric current), kelvin (temperature), mole (amount of substance) and candela (luminous intensity). Derived units are formed by combining base units, e.g. the newton (kg m s⁻²) for force, the joule (kg m² s⁻²) for energy, and the pascal (N m⁻²) for pressure.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C1-Lb02",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State the rules for rounding off, and round 3.6457 and 0.0821 each to three significant figures.",
+   "ans": "If the digit to be dropped is less than 5, the last retained digit is unchanged; if greater than 5, it is increased by one; if exactly 5, the retained digit is made even. 3.6457 → 3.65 (3 s.f.). 0.0821 already has three significant figures → 0.0821.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-La01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define rectangular components of a vector and derive expressions for finding a vector from its components.",
+   "ans": "The rectangular components of a vector A are its projections Ax and Ay on two mutually perpendicular axes. If A makes an angle θ with the x-axis, then Ax = A cos θ and Ay = A sin θ. Conversely, the magnitude A = √(Ax² + Ay²) and the direction θ = tan⁻¹(Ay/Ax). These let any vector be replaced by, or rebuilt from, its two perpendicular components.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-La02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State and explain the head-to-tail rule for the addition of vectors.",
+   "ans": "To add vectors by the head-to-tail rule, draw the first vector to scale; from its head draw the second vector, and so on, each new vector starting at the head of the previous one. The resultant is the single vector drawn from the tail of the first to the head of the last. Its length (to scale) gives the magnitude and the arrow gives the direction of the sum.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-Lb01",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define the scalar product of two vectors and prove that A·B = AxBx + AyBy + AzBz.",
+   "ans": "The scalar product A·B = AB cos θ. Using unit vectors, î·î = ĵ·ĵ = k̂·k̂ = 1 and î·ĵ = ĵ·k̂ = k̂·î = 0. Writing A = Axî + Ayĵ + Azk̂ and B = Bxî + Byĵ + Bzk̂ and multiplying term by term, only the like terms survive, giving A·B = AxBx + AyBy + AzBz.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C2-Lb02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define the vector product and list its main properties with examples.",
+   "ans": "The vector product A×B = AB sin θ n̂, where n̂ is a unit vector perpendicular to the plane of A and B (right-hand rule). Properties: it is not commutative (A×B = −B×A); for parallel vectors it is zero; its magnitude is maximum (AB) for perpendicular vectors; î×ĵ = k̂, ĵ×k̂ = î, k̂×î = ĵ. Example: torque τ = r×F.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-La01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State Newton's second law of motion and derive F = ma from the rate of change of momentum.",
+   "ans": "Newton's second law: the net force on a body equals the rate of change of its momentum. If a force F acts on mass m for time t, changing its velocity from u to v, the momentum changes from mu to mv. Rate of change of momentum = (mv − mu)/t = m(v − u)/t = ma, since a = (v − u)/t. Taking the constant of proportionality as 1 in SI units, F = ma.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-La02",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State and prove the law of conservation of momentum for two bodies colliding head-on.",
+   "ans": "Two bodies of masses m₁, m₂ moving with velocities u₁, u₂ collide and move off with v₁, v₂. During impact each exerts an equal and opposite force on the other (Newton's third law) for the same time t, so the impulses are equal and opposite: m₁(v₁ − u₁) = −m₂(v₂ − u₂). Rearranging, m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂, i.e. total momentum before = total momentum after.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-Lb01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Derive the three equations of motion for uniformly accelerated motion.",
+   "ans": "For uniform acceleration a, with initial velocity u and final velocity v after time t: (1) a = (v − u)/t gives v = u + at. (2) Distance = average velocity × time = ½(u + v)t; substituting v gives S = ut + ½at². (3) Eliminating t between these two gives v² = u² + 2aS. These are the three equations of uniformly accelerated motion.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C3-Lb02",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "For a one-dimensional elastic collision of two bodies, show that the relative velocity of approach equals the relative velocity of separation.",
+   "ans": "Conservation of momentum gives m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂. Conservation of kinetic energy gives ½m₁u₁² + ½m₂u₂² = ½m₁v₁² + ½m₂v₂². Dividing the energy equation (after grouping m₁ and m₂ terms) by the momentum equation leads to u₁ + v₁ = u₂ + v₂, i.e. u₁ − u₂ = v₂ − v₁. So the relative velocity of approach (u₁ − u₂) equals the relative velocity of separation (v₂ − v₁).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-La01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define projectile motion and derive expressions for its maximum height and horizontal range.",
+   "ans": "A projectile launched with speed u at angle θ has horizontal component u cos θ (constant) and vertical component u sin θ (acted on by g). Maximum height is reached when the vertical velocity is zero: using v² = u² − 2gH with v = 0, H = u² sin²θ / (2g). The time of flight T = 2u sin θ / g, and the range R = horizontal speed × T = u cos θ × 2u sin θ / g = u² sin 2θ / g. R is maximum at θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-La02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain uniform circular motion and derive the expression for centripetal acceleration a = v²/r.",
+   "ans": "In uniform circular motion a body moves in a circle at constant speed; its velocity changes direction continuously, so it is accelerated towards the centre. In a small time Δt the velocity vector turns through the same angle Δθ as the radius. From the similar triangles of the position and velocity vectors, Δv/v = Δs/r. Dividing by Δt: Δv/Δt = (v/r)(Δs/Δt) = v·v/r. Hence the centripetal acceleration a = v²/r, directed towards the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-Lb01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define centripetal force and derive F = mv²/r. Give two everyday examples of it.",
+   "ans": "Centripetal force is the net inward force that keeps a body of mass m moving on a circular path of radius r. Since the body has a centripetal acceleration a = v²/r directed to the centre, by Newton's second law F = ma = mv²/r. Examples: the tension in a string whirling a stone in a circle; the friction between tyres and road that lets a car turn a bend; gravity holding a satellite in orbit.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C4-Lb02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A ball is projected at 20 m s⁻¹ at 30° to the horizontal (g = 10 m s⁻²). Find its time of flight, maximum height and range.",
+   "ans": "u sin θ = 20 × 0.5 = 10 m s⁻¹; u cos θ = 20 × 0.866 = 17.3 m s⁻¹. Time of flight T = 2u sin θ / g = 20/10 = 2 s. Maximum height H = (u sin θ)²/(2g) = 100/20 = 5 m. Range R = u² sin 2θ / g = 400 × sin 60° / 10 = 400 × 0.866 / 10 = 34.6 m.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-La01",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State the two conditions of equilibrium and explain them with an example.",
+   "ans": "For a body to be in equilibrium two conditions must hold. The first (translational) condition is that the resultant of all forces is zero, ΣFx = 0 and ΣFy = 0, so the body has no linear acceleration. The second (rotational) condition is that the resultant torque about any point is zero, Στ = 0, so there is no angular acceleration. Example: a uniform ladder resting against a wall is in equilibrium because the forces (weight, normal reactions, friction) balance and their torques about any point cancel.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-La02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define torque and explain its dependence on force and moment arm with a diagram in words.",
+   "ans": "Torque measures the turning effect of a force about an axis. If a force F acts at a point whose position vector from the axis is r, making angle θ with F, then τ = rF sin θ; the factor r sin θ is the moment arm — the perpendicular distance from the axis to the line of action of the force. Torque is largest when the force acts perpendicular to r (θ = 90°) and zero when the force passes through the axis (θ = 0). This is why a door opens most easily when pushed at its outer edge, at right angles to it.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-Lb01",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State the law of conservation of angular momentum and give two examples.",
+   "ans": "If no net external torque acts on a system, its total angular momentum remains constant: Iω = constant. So if the moment of inertia decreases, the angular velocity increases, and vice versa. Examples: an ice-skater spins faster when she pulls her arms in (I decreases, ω increases); a diver curls up to somersault faster and stretches out to slow the spin before entering the water.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C5-Lb02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A uniform metre rule is pivoted at its centre. A 2 N weight hangs at the 30 cm mark. Where must a 1 N weight be hung to balance it? (Principle of moments.)",
+   "ans": "The pivot is at the 50 cm mark. Anticlockwise moment of the 2 N weight = 2 N × (50 − 30) cm = 2 × 20 = 40 N cm. By the principle of moments, the clockwise moment of the 1 N weight must also be 40 N cm, so its distance from the pivot = 40 ÷ 1 = 40 cm. It must therefore hang at the (50 + 40) = 90 cm mark.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-La01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State Newton's law of gravitation and use it to find an expression for the mass of the Earth.",
+   "ans": "Newton's law: F = G m₁m₂ / r². For a body of mass m on the Earth's surface, the gravitational force is its weight: mg = GMm/R², where M is the Earth's mass and R its radius. Cancelling m gives g = GM/R², so M = gR²/G. Putting g = 9.8 m s⁻², R = 6.4 × 10⁶ m and G = 6.67 × 10⁻¹¹ gives M ≈ 6 × 10²⁴ kg.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-La02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain how the value of g changes with altitude and derive the relation g_h = g R²/(R+h)².",
+   "ans": "At the surface g = GM/R². At height h the distance from the centre is (R+h), so g_h = GM/(R+h)². Dividing, g_h/g = R²/(R+h)², hence g_h = g R²/(R+h)². Since (R+h) > R, g_h < g: gravity weakens with altitude. For small h this gives the approximate decrease g_h ≈ g(1 − 2h/R).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-Lb01",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is meant by weightlessness? Explain why an astronaut in an orbiting spacecraft feels weightless.",
+   "ans": "Apparent weight is the force a surface exerts on a body (the normal reaction). In an orbiting spacecraft both the astronaut and the craft are in free fall towards the Earth with the same acceleration g, so the floor presses on the astronaut with no reaction force. With zero normal reaction the astronaut feels weightless, even though gravity is still acting and provides the centripetal force for the orbit.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C6-Lb02",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A satellite orbits the Earth at a height where g = 9.0 m s⁻² and the orbital radius is 6.9 × 10⁶ m. Find its orbital speed.",
+   "ans": "Gravity supplies the centripetal force, so v = √(g r) = √(9.0 × 6.9 × 10⁶) = √(6.21 × 10⁷) ≈ 7.9 × 10³ m s⁻¹ ≈ 7.9 km s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-La01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Derive an expression for the kinetic energy of a moving body (KE = ½mv²).",
+   "ans": "Kinetic energy equals the work needed to bring a body of mass m from rest to speed v. A constant force F acting through distance S does work W = FS = maS. Using v² = u² + 2aS with u = 0, aS = v²/2. Therefore W = m(v²/2) = ½mv². This work is stored as the body's kinetic energy, KE = ½mv².",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-La02",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State the law of conservation of energy and illustrate it for a freely falling body.",
+   "ans": "The law of conservation of energy states that energy can neither be created nor destroyed, only changed from one form to another; the total energy of an isolated system is constant. For a body falling from height h: at the top it has PE = mgh and no KE. As it falls, PE changes into KE; at any point the sum (PE + KE) stays equal to mgh. Just before hitting the ground all the PE has become KE = ½mv² = mgh.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-Lb01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define power and show that power can be written as P = F v.",
+   "ans": "Power is the rate of doing work, P = W/t. If a constant force F moves a body through displacement d in its own direction, the work done is W = F d, so P = F d / t. Since d/t is the speed v of the body, P = F v. Thus the power delivered by a force equals the product of the force and the velocity of its point of application.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C7-Lb02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A 1000 kg car accelerates from 10 m s⁻¹ to 20 m s⁻¹. Using the work-energy principle, find the work done by the engine.",
+   "ans": "Work done = change in kinetic energy = ½m(v² − u²) = ½ × 1000 × (20² − 10²) = 500 × (400 − 100) = 500 × 300 = 150000 J = 1.5 × 10⁵ J.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-La01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define a wave and derive the wave equation v = f λ.",
+   "ans": "A wave is a disturbance that transfers energy from one place to another without transferring matter. In one time period T the wave moves forward a distance of one wavelength λ. So the speed v = distance/time = λ/T. Since the frequency f = 1/T, substituting gives v = λ × f, i.e. v = f λ. Thus the speed of a wave equals the product of its frequency and wavelength.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-La02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the main properties of waves (reflection, refraction, diffraction).",
+   "ans": "Waves show several common properties. Reflection: a wave bounces back when it meets a barrier, obeying the law of reflection. Refraction: a wave bends when it passes from one medium to another because its speed changes, while its frequency stays the same. Diffraction: a wave bends round the edges of an obstacle or spreads out on passing through a gap, most noticeably when the gap is about equal to the wavelength.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-Lb01",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain how temperature affects the speed of sound in air, and find the speed at 25 °C if it is 331 m s⁻¹ at 0 °C.",
+   "ans": "The speed of sound in air rises with temperature because the molecules move faster and pass on the disturbance more quickly; it increases by about 0.61 m s⁻¹ for each 1 °C. At 25 °C the speed ≈ 331 + 0.61 × 25 = 331 + 15.3 ≈ 346 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C8-Lb02",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What are beats? How are they produced, and how is the beat frequency related to the two frequencies?",
+   "ans": "Beats are the regular rise and fall in loudness heard when two notes of slightly different frequencies sound together. They are produced by the superposition (interference in time) of the two waves: where they arrive in phase the sound is loud, where out of phase it is faint. The number of beats per second (beat frequency) equals the difference of the two frequencies, f_beat = |f₁ − f₂|.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-La01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe Young's double-slit experiment and explain how it demonstrates the interference of light.",
+   "ans": "Monochromatic light is passed through a single slit and then through two close parallel slits, which act as two coherent sources. The light spreading from the two slits overlaps on a screen. Where the waves arrive in phase (path difference = mλ) they reinforce and give a bright fringe; where they arrive out of phase (path difference = (m+½)λ) they cancel and give a dark fringe. The resulting regular pattern of bright and dark fringes can only be explained if light behaves as a wave, so the experiment demonstrates interference.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-La02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain diffraction of light and the use of a diffraction grating.",
+   "ans": "Diffraction is the spreading of light as it passes the edge of an obstacle or a narrow slit; it becomes clear when the slit width is close to the wavelength. A diffraction grating is a plate ruled with very many equally spaced parallel slits. When light falls on it, the waves from the slits interfere and produce sharp bright beams (orders) in directions given by d sin θ = mλ. Because the beams are sharp and their positions depend on wavelength, a grating is used to separate light into its colours and to measure wavelengths accurately.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-Lb01",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is polarization of light? Describe how it shows that light is a transverse wave.",
+   "ans": "In unpolarized light the electric vibrations occur in all directions perpendicular to the direction of travel. A polarizer (e.g. a Polaroid) transmits vibrations in only one plane, giving plane-polarized light. If this light is passed through a second Polaroid and the second is rotated, the transmitted light fades to zero when the two are 'crossed'. Such behaviour is possible only if the vibrations are perpendicular to the direction of travel — that is, only for a transverse wave. Longitudinal waves (like sound) cannot be polarized, so polarization proves light is transverse.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C9-Lb02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "In a double-slit experiment the slits are 0.5 mm apart, the screen is 1 m away, and the fringe spacing is 1.2 mm. Find the wavelength of the light.",
+   "ans": "Fringe spacing y = λL/d, so λ = y d / L = (1.2 × 10⁻³ × 0.5 × 10⁻³) / 1 = 6.0 × 10⁻⁷ m = 600 nm.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-La01",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define a thin lens and derive/state the lens formula, explaining the sign convention.",
+   "ans": "A thin lens has two spherical surfaces whose thickness is negligible. The lens formula relates the object distance u, image distance v and focal length f: 1/f = 1/v − 1/u. Using the real-is-positive convention, distances measured in the direction of the incident light are positive; f is positive for a convex (converging) lens and negative for a concave (diverging) lens. The formula lets us locate and describe the image formed by a lens for any object position.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-La02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain refraction of light and total internal reflection, and state the conditions for the latter.",
+   "ans": "Refraction is the bending of light when it passes from one medium to another because its speed changes; entering a denser medium it bends towards the normal. When light travels from a denser to a rarer medium and the angle of incidence exceeds a certain 'critical angle', no light is refracted and all of it is reflected back into the denser medium — this is total internal reflection. Conditions: (1) light must go from a denser to a rarer medium, and (2) the angle of incidence must be greater than the critical angle. It is used in optical fibres and totally reflecting prisms.",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-Lb01",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "An object is placed 30 cm from a convex lens of focal length 10 cm. Find the position and nature of the image.",
+   "ans": "Using the lens formula 1/f = 1/v − 1/u with f = 10 cm and object distance u = 30 cm: 1/v = 1/f + 1/u(numerically) = 1/10 − 1/30 = (3 − 1)/30 = 2/30, so v = 15 cm. The image is formed 15 cm from the lens on the far side. Magnification m = v/u = 15/30 = 0.5, so the image is real, inverted and diminished (half the object's size).",
+   "status": "draft"
+  },
+  {
+   "id": "SP11-C10-Lb02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the image formed by a concave mirror when the object is placed beyond the centre of curvature.",
+   "ans": "For a concave mirror with the object beyond the centre of curvature C, the reflected rays meet between the focus F and the centre of curvature C. The image formed there is real (can be caught on a screen), inverted, and diminished (smaller than the object). As the object moves from infinity towards C, the real image moves from F out towards C and grows in size.",
+   "status": "draft"
+  }
+ ]
+}
