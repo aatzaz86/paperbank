@@ -26,6 +26,7 @@ export function QuizApp() {
   const [timed, setTimed] = useState(false);
   const [difficulty, setDifficulty] = useState<Difficulty | null>(null);
   const [quiz, setQuiz] = useState<QuizQuestion[] | null>(null);
+  const [run, setRun] = useState(0); // bumps on every new test so <Quiz> remounts with fresh state
   const [quizMeta, setQuizMeta] = useState<{ title: string; key: string }>({ title: "", key: "" });
   const [mounted, setMounted] = useState(false);
 
@@ -62,6 +63,7 @@ export function QuizApp() {
     if (qz.length) {
       setQuizMeta({ title: `${bi.name} ${cls}th Class ${entry?.label ?? ""} — Online Test`, key });
       setQuiz(qz);
+      setRun((r) => r + 1);
     }
   }
 
@@ -70,6 +72,7 @@ export function QuizApp() {
     if (qz.length) {
       setQuizMeta({ title: "Daily Challenge", key: `daily-${todayKey()}` });
       setQuiz(qz);
+      setRun((r) => r + 1);
     }
   }
 
@@ -77,13 +80,17 @@ export function QuizApp() {
     return (
       <div className="quiz-wrap">
         <Quiz
+          key={run}
           questions={quiz}
           title={quizMeta.title}
           subjectKey={quizMeta.key}
           timedTotal={timed && !quizMeta.key.startsWith("daily-") ? quiz.length * SEC_PER_Q : undefined}
           onRestart={() => setQuiz(null)}
           onRetryWrong={(qs) => {
-            if (qs.length) setQuiz([...qs]);
+            if (qs.length) {
+              setQuiz([...qs]);
+              setRun((r) => r + 1);
+            }
           }}
         />
       </div>

@@ -12,7 +12,7 @@ export function SiteHeader() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo.png" alt={`${SITE.name} — Smart Exam Paper Generator`} className="logo-img" width={195} height={52} />
         </Link>
-        <div className={`nav-links ${open ? "open" : ""}`}>
+        <div className={`nav-links ${open ? "open" : ""}`} onClick={() => setOpen(false)}>
           <Link href="/punjab-board">Punjab Board</Link>
           <Link href="/federal-board">Federal Board</Link>
           <Link href="/sindh-board">Sindh Board</Link>
