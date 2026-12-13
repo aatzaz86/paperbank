@@ -404,7 +404,34 @@ def is11():
                          "ZUEB Grade XI Islamiat (Compulsory) model paper 2026 (HSSC-I): 50 marks = Section A 10 MCQs, Section B short answers, Section C detailed answers; Sindh revised curriculum. (Exact ZUEB marks grid could not be fetched; realign if it differs.)")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11()]}
+UR11_UNITS = [(1, "سرسید احمد خان (نثر)"), (2, "مولانا الطاف حسین حالی (نثر)"), (3, "مرزا غالب کے خطوط (نثر)"),
+              (4, "علامہ اقبال (نظم)"), (5, "مرزا اسد اللہ خان غالب (غزل)"), (6, "میر تقی میر (غزل)"), (7, "مسدسِ حالی (نظم)")]
+
+
+def ur11():
+    # ZUEB HSSC compulsory shape (as English XI): 100 marks, prints in Urdu. A: 20 MCQs. B: 40 (ashaar, short, khulasa/markazi).
+    # C: 40 (mazmoon, khat/darkhwast, tafheem, roodad/mukalma). Literature from well-known classical content; align to the book.
+    prose, poems, ghazal = [1, 2, 3], [4, 7], [5, 6]
+    T = list(range(1, 8))
+    secs = [
+        task("Q1", "۱۔", "objective", "mcq", "mcq", "درست جواب کا انتخاب کیجیے۔", 1, 20, 20,
+             [("mcq_n", prose, 6), ("mcq_p", poems + ghazal, 4), ("gender", [0], 2), ("synonym", [0], 2), ("antonym", [0], 2), ("idiom", [0], 4)], "حصہ ”الف“"),
+        task("Q2", "۲۔", "subjective", "short", "list", "درج ذیل میں سے کوئی سے دو اشعار کی تشریح کیجیے۔ شاعر کا نام بھی لکھیے۔", 5, 3, 2, [("sher_g", ghazal, 3)], "حصہ ”ب“"),
+        task("Q3", "۳۔", "subjective", "short", "list", "درج ذیل میں سے کوئی سے چھ سوالات کے مختصر جواب تحریر کیجیے۔", 3, 9, 6, [("sq", T, 9)]),
+        task("Q4", "۴۔", "subjective", "short", "or", "", 12, 2, 1, [("khulasa", prose, 1), ("markazi", poems, 1)]),
+        task("Q5", "۵۔", "subjective", "short", "or", "درج ذیل میں سے کسی ایک عنوان پر مضمون لکھیے۔", 15, 3, 1, [("mazmoon", [0], 3)], "حصہ ”ج“"),
+        task("Q6", "۶۔", "subjective", "short", "or", "", 10, 2, 1, [("khat", [0], 1), ("darkhwast", [0], 1)]),
+        task("Q7", "۷۔", "subjective", "short", "passage", "درج ذیل عبارت کو غور سے پڑھیے اور آخر میں دیے گئے سوالات کے جواب لکھیے۔", 10, 1, 1, [("tafheem", [0], 1)]),
+        task("Q8", "۸۔", "subjective", "short", "or", "", 5, 2, 1, [("roodad", [0], 1), ("mukalma", [0], 1)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "urdu", "label": "Urdu", "class": 11, "total": 100, "print_lang": "ur", "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "ZUEB HSSC-I compulsory-subject scheme (100 marks: Section A 20 MCQs, B 40, C 40), same shape as English XI; the Sindh XI Urdu book lesson list could not be confirmed, so literature items use well-known classical content and must be aligned to the prescribed book",
+            "notes": "Unit 0 = قواعد و انشا. Paper prints in Urdu (right to left). Literature items (prose/poetry/ghazal) are classical drafts to be aligned to the Sindh XI Urdu book.",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR11_UNITS], "sections": secs}
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
