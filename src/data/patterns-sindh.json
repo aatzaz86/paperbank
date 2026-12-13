@@ -6249,6 +6249,216 @@
      ]
     }
    }
+  },
+  {
+   "subject": "biology",
+   "label": "Biology",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh HSSC-II Biology (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 15-25 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)",
+   "chapters": [
+    {
+     "no": 15,
+     "name": "Homeostasis",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Support and Movement",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Coordination and Control",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Reproduction",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Growth and Development",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Chromosomes and DNA",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Cell Cycle and Inheritance",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Biotechnology",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Evolution",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Ecosystem and Ecology",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "Man and his Environment",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "15": 2,
+      "16": 1,
+      "17": 2,
+      "18": 2,
+      "19": 1,
+      "20": 2,
+      "21": 2,
+      "22": 1,
+      "23": 1,
+      "24": 2,
+      "25": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 14,
+     "attempt": 9,
+     "from_chapters": {
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 2,
+      "19": 1,
+      "20": 1,
+      "21": 2,
+      "22": 1,
+      "23": 1,
+      "24": 2,
+      "25": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15,
+        16,
+        17,
+        18
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        15,
+        16,
+        17,
+        18
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        19,
+        20,
+        21,
+        22
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        19,
+        20,
+        21,
+        22
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        23,
+        24,
+        25
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        23,
+        24,
+        25
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5"
+     ]
+    }
+   }
   }
  ]
 }

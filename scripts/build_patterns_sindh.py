@@ -463,7 +463,23 @@ def ch12():
                       "Sindh HSSC-II Chemistry (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 13-24 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12()]}
+BIO12_UNITS = [(15, "Homeostasis"), (16, "Support and Movement"), (17, "Coordination and Control"),
+               (18, "Reproduction"), (19, "Growth and Development"), (20, "Chromosomes and DNA"),
+               (21, "Cell Cycle and Inheritance"), (22, "Biotechnology"), (23, "Evolution"),
+               (24, "Ecosystem and Ecology"), (25, "Man and his Environment")]
+
+
+def bio12():
+    # Sindh HSSC-II Biology: 85 marks, same shape as Biology XI. Chapters 15-25 complement the Sindh XI book.
+    # Verify numbering against the ZUEB Grade XII Biology syllabus 2025.
+    mcq = {15: 2, 16: 1, 17: 2, 18: 2, 19: 1, 20: 2, 21: 2, 22: 1, 23: 1, 24: 2, 25: 1}     # = 17
+    short = {15: 1, 16: 1, 17: 1, 18: 2, 19: 1, 20: 1, 21: 2, 22: 1, 23: 1, 24: 2, 25: 1}    # = 14
+    return hssc_paper("biology", "Biology", 12, BIO12_UNITS, 85, mcq, 14, 9, 4, short,
+                      [[15, 16, 17, 18], [19, 20, 21, 22], [23, 24, 25]], 2, [8, 8],
+                      "Sindh HSSC-II Biology (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 15-25 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12(), bio12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
