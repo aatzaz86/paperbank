@@ -6,6 +6,7 @@ align the literature items to the prescribed Sindh XII Urdu book. All items are 
 import json, os, random, sys
 from collections import Counter
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from urdu_why import why_for
 import sd_urdu12 as u
 
 KEY, PRE = "sindh-12-urdu", "SU12"
@@ -17,7 +18,7 @@ def build():
     def M(kind, ch, q, opts):
         assert len(opts) == 4 and len(set(opts)) == 4, q
         o = opts[:]; random.Random(f"{PRE}-{q}").shuffle(o)
-        mcq.append(dict(id=f"{PRE}-M{len(mcq)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, o=o, a=o.index(opts[0]), why=""))
+        mcq.append(dict(id=f"{PRE}-M{len(mcq)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, o=o, a=o.index(opts[0]), why=why_for(kind, opts[0])))
 
     def S(kind, ch, q, ans, **extra):
         short.append(dict(id=f"{PRE}-S{len(short)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, ans=ans, **extra))

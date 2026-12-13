@@ -2,6 +2,7 @@
 Units: 1 نثر, 2 نظم و غزل, 3 قواعد و ادبی اصطلاحات, 4 تحریر. Texts are unseen (SLO-based)."""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from urdu_why import enrich_umcq
 sys.path.insert(0, os.path.dirname(__file__))
 import fb_urdu10 as u
 from build_fb_urdu9 import TOPIC
@@ -22,7 +23,7 @@ def build():
         seen.add((q, tuple(opts)))
         o = opts[:]; random.Random(f"U10-{q}").shuffle(o)
         mcq.append(dict(id=f"F10U-M{len(mcq)+1:03d}", kind="umcq", ch=3, sec="umcq-" + topic, page=0, diff="medium", status="draft",
-                        q=q, o=o, a=o.index(opts[0]), why=why))
+                        q=q, o=o, a=o.index(opts[0]), why=enrich_umcq(q, opts[0], why)))
     for title, text, qs, ans in u.PASSAGES:
         assert len(qs) == 8 and 110 <= len(text.split()) <= 200, (title, len(text.split()))
         S("upassage", 1, text, ans, qs=qs, title=title)

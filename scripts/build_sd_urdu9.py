@@ -3,6 +3,7 @@ Book: Sindh Textbook Board Urdu IX (prose 1-15, nazm 16-23, ghazal 24-30); unit 
 import json, os, random, sys
 from collections import Counter
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from urdu_why import why_for
 import sd_urdu9 as u
 
 KEY, PRE, CLS = "sindh-9-urdu", "SU9", 9
@@ -13,7 +14,7 @@ def build(KEY=KEY, PRE=PRE, CLS=CLS):
     def M(kind, ch, q, opts):
         assert len(opts) == 4 and len(set(opts)) == 4, q
         o = opts[:]; random.Random(f"{PRE}-{q}").shuffle(o)
-        mcq.append(dict(id=f"{PRE}-M{len(mcq)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, o=o, a=o.index(opts[0]), why=""))
+        mcq.append(dict(id=f"{PRE}-M{len(mcq)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, o=o, a=o.index(opts[0]), why=why_for(kind, opts[0])))
     def S(kind, ch, q, ans, **extra):
         short.append(dict(id=f"{PRE}-S{len(short)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, ans=ans, **extra))
     for ch, q, o in u.MCQ_N: M("mcq_n", ch, q, o)

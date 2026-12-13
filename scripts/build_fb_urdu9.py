@@ -3,6 +3,7 @@ FBISE Urdu SSC-I (NCP 2022-23) is SLO-based, not tied to textbook lessons: the p
 Units: 1 نثر (prose), 2 نظم و غزل (poetry), 3 قواعد و ادبی اصطلاحات (grammar and literary terms), 4 تحریر (writing)."""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from urdu_why import enrich_umcq
 import fb_urdu9 as u
 
 TOPIC = {"tazkeer": "تذکیر و تانیث", "wahid": "واحد جمع", "ism": "اسم اور اس کی اقسام", "harf": "حروف", "jumla": "جملہ اور اس کی اقسام",
@@ -22,7 +23,7 @@ def build():
         assert len(opts) == 4 and len(set(opts)) == 4 and topic in TOPIC, q
         o = opts[:]; random.Random(f"U9-{q}").shuffle(o)
         mcq.append(dict(id=f"F9U-M{len(mcq)+1:03d}", kind="umcq", ch=3, sec="umcq-" + topic, page=0, diff="medium", status="draft",
-                        q=q, o=o, a=o.index(opts[0]), why=why))
+                        q=q, o=o, a=o.index(opts[0]), why=enrich_umcq(q, opts[0], why)))
     for title, text, qs, ans in u.PASSAGES:
         assert len(qs) == 8 and 110 <= len(text.split()) <= 200, (title, len(text.split()))
         S("upassage", 1, text, ans, qs=qs, title=title)

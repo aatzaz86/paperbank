@@ -3,6 +3,7 @@ Run: python3 scripts/build_fb_urdu_hssc.py 11   (or 12). The papers are SLO-base
 Units: 1 نثر, 2 نظم و غزل, 3 قواعد و ادبی اصطلاحات, 4 تحریر."""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from urdu_why import enrich_umcq
 import fb_urdu_hssc as u
 from build_fb_urdu9 import TOPIC
 
@@ -25,7 +26,7 @@ def build(cls):
         assert (q, tuple(opts)) not in seen, q; seen.add((q, tuple(opts)))
         o = opts[:]; random.Random(f"U{cls}-{q}").shuffle(o)
         mcq.append(dict(id=f"{P}-M{len(mcq)+1:03d}", kind="umcq", ch=3, sec="umcq-" + topic, page=0, diff="medium", status="draft",
-                        q=q, o=o, a=o.index(opts[0]), why=why))
+                        q=q, o=o, a=o.index(opts[0]), why=enrich_umcq(q, opts[0], why)))
     for title, text, qs, ans in (u.PASSAGES11 if cls == 11 else u.PASSAGES12):
         n = len(text.split())
         assert len(qs) == 6 and 140 <= n <= 230, (title, n)
