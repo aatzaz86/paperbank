@@ -6459,6 +6459,180 @@
      ]
     }
    }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 12,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh HSSC-II Mathematics (100 theory marks: 20 MCQ + any 10 of 14 short x 4 + any 2 of 3 extended questions, 10+10); chapters 13-19 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)",
+   "chapters": [
+    {
+     "no": 13,
+     "name": "Functions and Limits",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Differentiation",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Integration",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Introduction to Analytic Geometry",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Linear Inequalities and Linear Programming",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Conic Sections",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Differential Equations",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "from_chapters": {
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 2,
+      "18": 3,
+      "19": 3
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 14,
+     "attempt": 10,
+     "from_chapters": {
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13,
+        14
+       ],
+       "marks": 10
+      },
+      {
+       "label": "b",
+       "chapters": [
+        13,
+        14
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 20,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15,
+        16
+       ],
+       "marks": 10
+      },
+      {
+       "label": "b",
+       "chapters": [
+        15,
+        16
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 20,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17,
+        18,
+        19
+       ],
+       "marks": 10
+      },
+      {
+       "label": "b",
+       "chapters": [
+        17,
+        18,
+        19
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 20,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5"
+     ]
+    }
+   }
   }
  ]
 }

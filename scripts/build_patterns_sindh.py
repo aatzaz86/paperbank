@@ -479,7 +479,22 @@ def bio12():
                       "Sindh HSSC-II Biology (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 15-25 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12(), bio12()]}
+M12_UNITS = [(13, "Functions and Limits"), (14, "Differentiation"), (15, "Integration"),
+             (16, "Introduction to Analytic Geometry"), (17, "Linear Inequalities and Linear Programming"),
+             (18, "Conic Sections"), (19, "Differential Equations")]
+
+
+def m12():
+    # Sindh HSSC-II Mathematics: 100 marks, same shape as Mathematics XI. Chapters 13-19 complement the Sindh XI book.
+    # Verify numbering against the ZUEB Grade XII Mathematics syllabus 2025.
+    mcq = {13: 3, 14: 3, 15: 3, 16: 3, 17: 2, 18: 3, 19: 3}     # = 20
+    short = {13: 2, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2}    # = 14
+    return hssc_paper("mathematics", "Mathematics", 12, M12_UNITS, 100, mcq, 14, 10, 4, short,
+                      [[13, 14], [15, 16], [17, 18, 19]], 2, [10, 10],
+                      "Sindh HSSC-II Mathematics (100 theory marks: 20 MCQ + any 10 of 14 short x 4 + any 2 of 3 extended questions, 10+10); chapters 13-19 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12(), bio12(), m12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
