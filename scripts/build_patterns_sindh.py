@@ -391,7 +391,20 @@ def en11():
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN11_UNITS], "sections": secs}
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11()]}
+IS11_UNITS = [(1, "Holy Quran"), (2, "Hadith"), (3, "Tawheed and Aqaid (Faith)"), (4, "Ibadaat (Worship)"),
+              (5, "Seerah of the Holy Prophet (PBUH)"), (6, "Akhlaq and Social Life"), (7, "Islamic Personalities")]
+
+
+def is11():
+    # ZUEB Grade XI Islamiat (Compulsory) model paper 2026: 50 marks (Section A 10 MCQs, Section B 20, Section C 20).
+    # Here: 10 MCQ + any 5 of 8 short (4 each) + any 2 of 4 whole long questions (10 each). Printed in Urdu and English medium.
+    mcq = {1: 2, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 1}
+    short = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 2}
+    return chapter_paper("islamiat", "Islamiat", 11, IS11_UNITS, 50, mcq, short, 8, 5, 4, [[1, 2], [3, 4], [5, 6], [7]], 2, 10,
+                         "ZUEB Grade XI Islamiat (Compulsory) model paper 2026 (HSSC-I): 50 marks = Section A 10 MCQs, Section B short answers, Section C detailed answers; Sindh revised curriculum. (Exact ZUEB marks grid could not be fetched; realign if it differs.)")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
