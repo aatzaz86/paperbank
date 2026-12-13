@@ -333,7 +333,22 @@ def m11():
                       "ZUEB Grade XI Mathematics examination syllabus 2025 (HSSC-I): 100 theory marks; section split follows the ZUEB HSSC scheme of assessment (20% MCQ, 40% short, 40% extended) = 20 MCQ + any 10 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 10+10). STBB Mathematics XI.")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11()]}
+BIO11_UNITS = [(1, "Introduction to Biology"), (2, "Biological Molecules"), (3, "Enzymes"), (4, "The Cell"),
+               (5, "Classification and Acellular Life"), (6, "Kingdom Prokaryotae (Monera)"), (7, "Kingdom Protista"),
+               (8, "Kingdom Fungi"), (9, "Kingdom Plantae"), (10, "Kingdom Animalia"), (11, "Bioenergetics"),
+               (12, "Nutrition"), (13, "Gaseous Exchange"), (14, "Transport")]
+
+
+def bio11():
+    # ZUEB HSSC-I Biology (Grade XI exam syllabus 2025): 85 theory marks, same shape as Physics XI and Chemistry XI.
+    mcq = {1: 1, 2: 2, 3: 1, 4: 2, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 2, 12: 1, 13: 1, 14: 1}     # = 17
+    short = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1}    # = 14
+    return hssc_paper("biology", "Biology", 11, BIO11_UNITS, 85, mcq, 14, 9, 4, short,
+                      [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10], [11, 12, 13, 14]], 2, [8, 8],
+                      "ZUEB Grade XI Biology examination syllabus 2025 (HSSC-I): 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). STBB Biology XI.")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
