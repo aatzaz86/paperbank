@@ -1,0 +1,914 @@
+{
+ "board": "sindh",
+ "class": 11,
+ "subject": "computer",
+ "textbook": "Sindh revised curriculum Grade XI Computer Science (National Curriculum 2022-23); units verified against the ZUEB/AKU-EB HSSC-I Computer Science syllabus 2025",
+ "mcq": [
+  {
+   "id": "SC11-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a digital computer, data is ultimately represented using:",
+   "o": [
+    "letters A-Z",
+    "binary digits (0 and 1)",
+    "decimal digits (0-9)",
+    "hexadecimal only"
+   ],
+   "a": 1,
+   "why": "Computers store and process everything as bits — 0s and 1s.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "One kibibyte (KiB) is exactly equal to:",
+   "o": [
+    "1024 bits",
+    "1024 bytes",
+    "8 bytes",
+    "1000 bytes"
+   ],
+   "a": 1,
+   "why": "Binary prefixes use powers of 2: 1 KiB = 2¹⁰ = 1024 bytes.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The logic gate whose output is 1 only when all its inputs are 1 is the:",
+   "o": [
+    "NOT gate",
+    "OR gate",
+    "NOR gate",
+    "AND gate"
+   ],
+   "a": 3,
+   "why": "AND gives 1 only for all-1 inputs; OR gives 1 if any input is 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M04",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A network arrangement in which every device connects to a central hub or switch is called:",
+   "o": [
+    "mesh topology",
+    "star topology",
+    "bus topology",
+    "ring topology"
+   ],
+   "a": 1,
+   "why": "In a star, all nodes connect to one central device.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M05",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Scrambling data so that only an authorised person can read it is called:",
+   "o": [
+    "debugging",
+    "encryption",
+    "formatting",
+    "compression"
+   ],
+   "a": 1,
+   "why": "Encryption converts plaintext into unreadable ciphertext needing a key.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Breaking a complex problem into smaller, easier parts is called:",
+   "o": [
+    "compilation",
+    "decomposition",
+    "iteration",
+    "abstraction"
+   ],
+   "a": 1,
+   "why": "Decomposition splits a big problem into manageable sub-problems.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Ignoring unnecessary details and focusing only on the important information is called:",
+   "o": [
+    "abstraction",
+    "decomposition",
+    "debugging",
+    "encryption"
+   ],
+   "a": 0,
+   "why": "Abstraction hides detail and keeps only what matters.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A finite, step-by-step set of instructions to solve a problem is called a/an:",
+   "o": [
+    "flowchart",
+    "program",
+    "compiler",
+    "algorithm"
+   ],
+   "a": 3,
+   "why": "An algorithm is a clear, finite sequence of steps.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a flowchart, the diamond-shaped symbol represents a:",
+   "o": [
+    "input/output",
+    "decision",
+    "process",
+    "start/stop"
+   ],
+   "a": 1,
+   "why": "The diamond is a decision with Yes/No branches.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "In Python, which function is used to display output on the screen?",
+   "o": [
+    "print()",
+    "input()",
+    "show()",
+    "display()"
+   ],
+   "a": 0,
+   "why": "print() sends output to the screen; input() reads from the user.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "In Python, the input() function always returns a value of type:",
+   "o": [
+    "boolean",
+    "float",
+    "integer",
+    "string"
+   ],
+   "a": 3,
+   "why": "input() returns a string; convert with int() or float() if a number is needed.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In Python, the operator ** is used for:",
+   "o": [
+    "modulus",
+    "integer division",
+    "exponentiation (power)",
+    "multiplication"
+   ],
+   "a": 2,
+   "why": "** raises to a power, e.g. 2**3 = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The Python statement used to make a decision between alternatives is:",
+   "o": [
+    "while",
+    "if-else",
+    "for",
+    "print"
+   ],
+   "a": 1,
+   "why": "if-else is the selection (conditional) statement.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A loop that repeats a block a known, fixed number of times in Python is usually written with:",
+   "o": [
+    "if",
+    "def",
+    "import",
+    "for"
+   ],
+   "a": 3,
+   "why": "for loops over a known range; while repeats until a condition changes.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A chart that shows parts of a whole as slices of a circle is a:",
+   "o": [
+    "histogram",
+    "line graph",
+    "pie chart",
+    "bar chart"
+   ],
+   "a": 2,
+   "why": "A pie chart shows proportions of a whole.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The most frequently occurring value in a data set is called the:",
+   "o": [
+    "mode",
+    "median",
+    "mean",
+    "range"
+   ],
+   "a": 0,
+   "why": "Mode = most frequent value; mean = average; median = middle value.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The arithmetic mean of the values 4, 8 and 12 is:",
+   "o": [
+    "24",
+    "6",
+    "8",
+    "12"
+   ],
+   "a": 2,
+   "why": "Mean = (4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an experiment, the variable that is deliberately changed is called the:",
+   "o": [
+    "dependent variable",
+    "independent variable",
+    "controlled variable",
+    "random variable"
+   ],
+   "a": 1,
+   "why": "The independent variable is changed; the dependent variable is measured.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A network of everyday physical objects that collect and exchange data over the Internet is called:",
+   "o": [
+    "Intranet",
+    "World Wide Web",
+    "Blockchain",
+    "Internet of Things (IoT)"
+   ],
+   "a": 3,
+   "why": "IoT connects sensors/devices that send and receive data.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a blockchain, data is stored in linked units called:",
+   "o": [
+    "cells",
+    "blocks",
+    "files",
+    "packets"
+   ],
+   "a": 1,
+   "why": "A blockchain is a chain of blocks, each linked to the previous one.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A key feature that makes blockchain records very hard to change is that they are:",
+   "o": [
+    "distributed and tamper-resistant",
+    "stored on one server",
+    "written in binary",
+    "unencrypted"
+   ],
+   "a": 0,
+   "why": "Copies on many nodes and cryptographic links make tampering very hard.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The people and groups who are affected by or involved in an AI system are called its:",
+   "o": [
+    "compilers",
+    "operators",
+    "stakeholders",
+    "sensors"
+   ],
+   "a": 2,
+   "why": "Stakeholders include developers, users and those affected by the system.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Keeping personal data safe from unauthorised access is known as information:",
+   "o": [
+    "visualisation",
+    "privacy and security",
+    "compression",
+    "processing"
+   ],
+   "a": 1,
+   "why": "Information privacy and security protect personal data.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Using someone else's work or ideas as your own without giving credit is called:",
+   "o": [
+    "debugging",
+    "encryption",
+    "plagiarism",
+    "backup"
+   ],
+   "a": 2,
+   "why": "Plagiarism is presenting others' work as one's own.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "An original work of the mind that is protected by law (software, music, books) is covered by:",
+   "o": [
+    "data visualisation",
+    "cloud storage",
+    "intellectual property rights",
+    "network topology"
+   ],
+   "a": 2,
+   "why": "Intellectual property rights protect original creative work.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The gap between people who have access to computers and the Internet and those who do not is called the:",
+   "o": [
+    "firewall",
+    "bandwidth",
+    "digital divide",
+    "protocol"
+   ],
+   "a": 2,
+   "why": "The digital divide is unequal access to digital technology.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The ability to find, evaluate and use digital information responsibly is called:",
+   "o": [
+    "programming",
+    "debugging",
+    "digital literacy",
+    "encryption"
+   ],
+   "a": 2,
+   "why": "Digital literacy is using digital tools and information effectively and responsibly.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a search engine, putting a phrase inside double quotation marks will:",
+   "o": [
+    "search for that exact phrase",
+    "search any single word",
+    "exclude the phrase",
+    "clear the results"
+   ],
+   "a": 0,
+   "why": "Quotes force an exact-phrase match.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which search technique removes results containing a particular word?",
+   "o": [
+    "the minus sign (-)",
+    "the asterisk (*)",
+    "the plus sign (+)",
+    "the hash (#)"
+   ],
+   "a": 0,
+   "why": "A minus before a word excludes results containing it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A planned set of questions used to collect data from people is called a:",
+   "o": [
+    "flowchart",
+    "database",
+    "spreadsheet",
+    "questionnaire (survey)"
+   ],
+   "a": 3,
+   "why": "A questionnaire/survey gathers responses from people.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "SC11-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Convert the binary number 1011 into decimal.",
+   "ans": "1011 = 1×8 + 0×4 + 1×2 + 1×1 = 8 + 0 + 2 + 1 = 11 in decimal.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a truth table? Write the truth table of the OR gate.",
+   "ans": "A truth table lists every possible combination of inputs and the resulting output of a logic gate. For a two-input OR gate: 0,0→0; 0,1→1; 1,0→1; 1,1→1. The output is 1 if at least one input is 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a LAN and a WAN.",
+   "ans": "A LAN (Local Area Network) covers a small area such as a room, building or campus, is privately owned and has high speed. A WAN (Wide Area Network) covers a large geographical area such as a country or the whole world (e.g. the Internet), often uses public/leased lines and is generally slower than a LAN.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name and define the four pillars of computational thinking.",
+   "ans": "(1) Decomposition — breaking a problem into smaller parts. (2) Pattern recognition — finding similarities or trends among problems. (3) Abstraction — focusing on important details and ignoring the rest. (4) Algorithm design — writing step-by-step instructions to solve the problem. Together they help solve problems in a way a computer can carry out.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write any three characteristics of a good algorithm.",
+   "ans": "A good algorithm has clearly defined inputs and outputs; each step is precise and unambiguous; it is finite (ends after a limited number of steps); it is effective (every step can actually be carried out); and it is general enough to solve all cases of the problem.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write an algorithm to find the sum and average of three numbers.",
+   "ans": "Step 1: Start. Step 2: Input the three numbers A, B and C. Step 3: Sum = A + B + C. Step 4: Average = Sum / 3. Step 5: Print Sum and Average. Step 6: Stop.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between a constant and a variable.",
+   "ans": "A variable is a named storage location whose value can change while the program runs (e.g. age = 15, later age = 16). A constant is a value that does not change during the program (e.g. PI = 3.14). Variables hold changing data; constants hold fixed data.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a Python program that reads a number and prints whether it is positive, negative or zero.",
+   "ans": "```\nn = int(input(\"Enter a number: \"))\nif n > 0:\n    print(\"Positive\")\nelif n < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")\n```\nThe if-elif-else statement selects one of the three messages based on the value of n.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S03",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a loop? Differentiate between a for loop and a while loop.",
+   "ans": "A loop is a control structure that repeats a block of statements. A for loop repeats a known, fixed number of times, usually over a range or sequence. A while loop repeats as long as a given condition remains true and is used when the number of repetitions is not known in advance.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define mean, median and mode.",
+   "ans": "Mean is the arithmetic average, found by adding all values and dividing by their number. Median is the middle value when the data is arranged in order (the average of the two middle values if the count is even). Mode is the value that appears most often in the data set.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is data visualisation useful? Give two examples of charts and their use.",
+   "ans": "Data visualisation presents data as pictures (charts/graphs) so that patterns, trends and comparisons can be understood quickly and clearly. Examples: a bar chart compares quantities across categories (e.g. marks of students); a line graph shows change over time (e.g. temperature during a day). A pie chart shows how a whole is divided into parts.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a controlled variable in an experiment? Why is it important?",
+   "ans": "A controlled variable is a factor that is kept the same throughout an experiment so that it does not affect the result. It is important because keeping all other factors constant ensures that any change in the dependent variable is caused only by the independent variable, making the experiment fair and its results reliable.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the Internet of Things (IoT)? Give two everyday examples.",
+   "ans": "The Internet of Things is a network of physical devices fitted with sensors and software that connect to the Internet to collect and exchange data, often working automatically. Examples: a smart watch that sends health data to a phone; a smart home system where lights, fans or a thermostat are controlled remotely; smart electricity meters.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three features of blockchain technology.",
+   "ans": "Blockchain is decentralised — copies of the ledger are kept on many computers rather than one central server; it is transparent — all participants can see the recorded transactions; and it is tamper-resistant/secure — each block is cryptographically linked to the previous one, so changing one record would break the chain. It is also append-only, meaning records can be added but not easily altered.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name any three stakeholders in an AI system and their concern.",
+   "ans": "Developers/engineers — who build the system and are concerned with its accuracy and fairness; users — who use the system and are concerned with its usefulness, safety and privacy; and society/regulators — who are concerned with the ethical, legal and social impact of the system. Businesses that deploy AI are also stakeholders, concerned with cost and benefit.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by the ethical use of information?",
+   "ans": "The ethical use of information means using information honestly and responsibly: giving proper credit to sources (avoiding plagiarism), respecting copyright and intellectual property, protecting other people's privacy, not spreading false or harmful information, and using data only for lawful and fair purposes.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three ways to protect your information privacy online.",
+   "ans": "Use strong, unique passwords and change them regularly; do not share personal details (address, phone, passwords) with unknown websites or people; adjust privacy settings on social media; avoid clicking suspicious links or downloading unknown files; and use secure (https) websites and two-factor authentication.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write one positive and one negative impact of connectivity (the Internet) on society.",
+   "ans": "Positive: connectivity gives quick access to information, online education, communication across the world and new business and job opportunities. Negative: it can cause loss of privacy, spread of misinformation, cyberbullying and addiction, and it widens the gap between those with and without access (the digital divide).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is digital literacy? Why is it important for students?",
+   "ans": "Digital literacy is the ability to use digital devices, software and the Internet to find, evaluate, create and share information effectively, safely and responsibly. It is important for students because it helps them learn and do research online, judge whether information is reliable, communicate and present their work, stay safe from online dangers, and prepare for study and jobs in a digital world.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three advanced search techniques that give better results.",
+   "ans": "Use double quotation marks for an exact phrase (\"solar system\"); use a minus sign to exclude a word (jaguar -car); use site: to search within one website (site:gov.pk); use specific keywords instead of long sentences; and use filters such as date, file type or region to narrow the results.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What should be kept in mind when designing a questionnaire to collect data?",
+   "ans": "Questions should be clear, simple and unambiguous; they should relate directly to the aim of the survey; avoid leading or biased questions; use a mix of closed (yes/no, multiple-choice) and a few open questions; keep it short; and respect privacy by not asking for unnecessary personal information. The sample of people chosen should fairly represent the group being studied.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "SC11-C1-La01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the three basic logic gates (AND, OR, NOT) with their symbols and truth tables.",
+   "ans": "A logic gate is an electronic circuit that performs a basic logical operation on one or more binary inputs to produce one binary output. (1) AND gate: output is 1 only when both inputs are 1 (0,0→0; 0,1→0; 1,0→0; 1,1→1); it behaves like multiplication. (2) OR gate: output is 1 when at least one input is 1 (0,0→0; 0,1→1; 1,0→1; 1,1→1); it behaves like addition. (3) NOT gate (inverter): has a single input and gives the opposite output (0→1; 1→0). These gates are the building blocks of all digital circuits, and from them other gates such as NAND, NOR and XOR are made.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-Lb01",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is cybersecurity? Describe any three common cybersecurity threats and how to guard against them.",
+   "ans": "Cybersecurity is the practice of protecting computers, networks, programs and data from unauthorised access, attack or damage. Common threats: (1) Malware — harmful software such as viruses, worms and ransomware that damage or lock data; guard against it with antivirus software and by not opening unknown files. (2) Phishing — fake emails or websites that trick users into giving passwords or bank details; guard by checking the sender and never sharing credentials. (3) Hacking / unauthorised access — intruders breaking into systems; guard with strong passwords, two-factor authentication, firewalls and regular updates. Encrypting data and taking backups further reduce the harm from attacks.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-La01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is computational thinking? Explain its four main components with an everyday example.",
+   "ans": "Computational thinking is a problem-solving approach that expresses a problem and its solution in steps a computer (or a person) can follow. Its four components, with the example of planning a class party: (1) Decomposition — split the task into parts: invitations, food, venue, music. (2) Pattern recognition — notice that past parties followed similar steps, so reuse what worked. (3) Abstraction — focus on the key details (number of guests, budget) and ignore unimportant ones (colour of plates). (4) Algorithm design — write the ordered steps to organise the party. These skills let us tackle large problems in a structured, reusable way.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-Lb01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a flowchart? Describe its main symbols and draw a flowchart to check whether a number is even or odd.",
+   "ans": "A flowchart is a diagram that shows the steps of an algorithm using standard symbols joined by arrows. Main symbols: oval — start/stop (terminal); parallelogram — input/output; rectangle — processing; diamond — decision; arrows — flow of control. Flowchart to check even/odd: Start → Input N → compute remainder R = N mod 2 → Decision: is R = 0? → if Yes, print 'Even'; if No, print 'Odd' → Stop. A flowchart makes the logic easy to understand and helps in finding errors before coding.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-La01",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a Python program to print the sum of the first N natural numbers using a loop, and explain how it works.",
+   "ans": "```\nN = int(input(\"Enter N: \"))\ntotal = 0\nfor i in range(1, N + 1):\n    total = total + i\nprint(\"Sum =\", total)\n```\nExplanation: the program reads N from the user and sets total to 0. The for loop runs the variable i from 1 up to N (range(1, N+1) gives 1, 2, ... N). On each pass it adds the current value of i to total. After the loop ends, total holds 1 + 2 + ... + N, which is printed. For example, if N = 5, the loop adds 1+2+3+4+5 and prints Sum = 15.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-Lb01",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is debugging? Describe the three main types of programming errors with an example of each.",
+   "ans": "Debugging is the process of finding and removing errors (bugs) from a program so that it works correctly. The three main types of errors are: (1) Syntax errors — breaking the grammar rules of the language, e.g. forgetting a colon after an if statement; the program will not run until they are fixed. (2) Runtime errors — errors that occur while the program is running, e.g. dividing by zero or converting letters with int(); the program stops with an error message. (3) Logical errors — the program runs without crashing but gives the wrong result because the logic is wrong, e.g. using + instead of * when calculating an area; these are the hardest to find and are detected by testing with known data. Good practice such as testing, using print statements and reading error messages helps in debugging.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-La01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is statistics in data science? Explain measures of central tendency (mean, median, mode) with an example.",
+   "ans": "Statistics is the branch of knowledge concerned with collecting, organising, analysing and interpreting data. Measures of central tendency describe a single typical value of a data set. Take the data 3, 5, 5, 7, 10. (1) Mean = (3+5+5+7+10) ÷ 5 = 30 ÷ 5 = 6. (2) Median = the middle value when sorted = 5. (3) Mode = the most frequent value = 5. These measures summarise a large data set in one representative figure and help in making decisions, though they should be read together with the spread (range) of the data.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-Lb01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the main steps of designing a data-science experiment (experimental design).",
+   "ans": "Experimental design is the planning of an investigation so that its results are valid and reliable. The main steps are: (1) State the question or hypothesis clearly. (2) Identify the variables — the independent variable to be changed, the dependent variable to be measured, and the controlled variables to be kept constant. (3) Plan the method — decide how data will be collected, the sample size and the tools, keeping it a fair test. (4) Collect the data accurately and record it. (5) Organise and analyse the data using tables, charts and statistics. (6) Interpret the results and draw a conclusion, stating whether the hypothesis is supported and noting any sources of error. Good experimental design reduces bias and makes the findings trustworthy.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-La01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is the Internet of Things (IoT)? Describe the core technologies that make it work and give its benefits.",
+   "ans": "The Internet of Things (IoT) is a network of physical objects — appliances, vehicles, sensors — embedded with electronics and software that connect to the Internet to collect and exchange data with little human effort. Core technologies that power it: sensors and actuators that sense the environment and act on it; connectivity (Wi-Fi, Bluetooth, mobile networks) to send data; data processing, often using cloud computing, to analyse the data; and a user interface such as a phone app to monitor and control the devices. Benefits: automation and convenience (smart homes), better monitoring (health and industrial sensors), efficient use of resources (smart meters and farming), and quick decision-making from real-time data. Concerns include security and privacy of the data collected.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-Lb01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is blockchain? Explain how a blockchain network works and mention one of its applications.",
+   "ans": "A blockchain is a shared, digital ledger of records (transactions) that is stored as a chain of blocks. Each block contains some data, a timestamp and a cryptographic 'hash' of the previous block, which links the blocks together in order. The ledger is distributed — a copy is kept on many computers (nodes) in the network rather than on one central server. When a new transaction occurs, the network nodes verify it (consensus); once accepted, it is added as a new block and the change appears in every copy. Because each block depends on the hash of the one before it, altering any past record would change all the following hashes and be rejected by the other nodes, which makes the chain tamper-resistant. A well-known application is cryptocurrency such as Bitcoin; blockchain is also used for secure record-keeping, supply-chain tracking and digital contracts.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-La01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Discuss the ethical and social issues of computing: plagiarism, intellectual property and privacy.",
+   "ans": "Computing raises important ethical and social issues. (1) Plagiarism is using another person's work or ideas as your own without acknowledgement; it is dishonest and, with digital copy-paste, very easy, so sources must always be credited. (2) Intellectual property rights (IPR) protect original creations such as software, music, books and inventions through copyright, patents and trademarks; copying or distributing such work without permission (piracy) is illegal and harms the creators. (3) Privacy concerns the protection of personal data collected by websites, apps and IoT devices; organisations should collect only needed data, keep it secure and use it fairly, and users should guard their own data. Acting ethically means respecting these rights, being honest, and using technology in ways that do not harm others.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-Lb01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the positive and negative impacts of connectivity in computing on society, economy and the environment.",
+   "ans": "Connectivity — linking people and devices through networks and the Internet — has wide impacts. Social: it improves communication, access to information and online education, but can cause cyberbullying, misinformation, reduced face-to-face contact and the digital divide between those with and without access. Economic: it creates e-commerce, online banking, remote work and new jobs and makes businesses efficient, but can also cause job losses through automation and enable cybercrime and fraud. Environmental: digital documents and online meetings can reduce paper use and travel, but the manufacture, running and disposal of billions of devices and data centres consume large amounts of energy and create electronic waste (e-waste). Overall, connectivity brings great benefits but must be used responsibly to limit its harms.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-La01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain advanced search techniques with examples and why evaluating sources matters.",
+   "ans": "Advanced search techniques help find relevant, reliable information quickly. Examples: quotation marks for an exact phrase, e.g. \"law of motion\"; a minus sign to exclude a word, e.g. python -snake; the OR operator to find either term; site: to limit results to one website, e.g. site:edu; and filters for date, language or file type. After finding results, it is important to evaluate the sources: check who the author or organisation is, whether the information is up to date, whether it is supported by evidence, and whether other reliable sites agree. Evaluating sources matters because the Internet contains much inaccurate, biased or false information, and using unreliable sources leads to wrong conclusions.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-Lb01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the steps of designing a data-collection approach for a simple survey.",
+   "ans": "Designing a data-collection approach means planning how to gather the information needed to answer a question. The steps are: (1) Define the aim — decide clearly what you want to find out. (2) Choose the data needed and the method — for example a questionnaire, interview, observation or online form. (3) Decide the sample — who will be asked and how many, so that they fairly represent the group. (4) Design clear, unbiased questions suited to the aim, mixing closed and open types. (5) Collect the data honestly and record it carefully, respecting the privacy of respondents. (6) Organise the data in a table or spreadsheet and check it for errors, then analyse it with charts and statistics. A well-designed approach produces data that is accurate, relevant and reliable.",
+   "status": "draft"
+  }
+ ]
+}

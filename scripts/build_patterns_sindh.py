@@ -348,7 +348,21 @@ def bio11():
                       "ZUEB Grade XI Biology examination syllabus 2025 (HSSC-I): 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). STBB Biology XI.")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11()]}
+CS11_UNITS = [(1, "Computing Systems"), (2, "Computational Thinking and Algorithm"), (3, "Programming Fundamentals (Python)"),
+              (4, "Data and Analysis"), (5, "Applications of Computer Science"), (6, "Impacts of Computing"), (7, "Digital Literacy")]
+
+
+def cs11():
+    # ZUEB HSSC-I Computer Science (Sindh revised curriculum, NC 2022-23): 85 theory marks, same shape as the other
+    # Sindh XI science subjects. Unit 8 (Entrepreneurship) is formative-only and not examined.
+    mcq = {1: 3, 2: 2, 3: 4, 4: 1, 5: 3, 6: 2, 7: 2}     # = 17
+    short = {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2, 7: 2}    # = 14
+    return hssc_paper("computer", "Computer Science", 11, CS11_UNITS, 85, mcq, 14, 9, 4, short,
+                      [[1, 2, 3], [4, 5], [6, 7]], 2, [8, 8],
+                      "Sindh revised curriculum Grade XI Computer Science (National Curriculum 2022-23), units from the ZUEB/AKU-EB HSSC-I Computer Science syllabus 2025: 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). Unit 8 (Entrepreneurship) is formative-only.")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
