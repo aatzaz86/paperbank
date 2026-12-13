@@ -4,6 +4,7 @@
 import patternsFile from "@/data/patterns.json";
 import patternsFederal from "@/data/patterns-federal.json";
 import patternsSindh from "@/data/patterns-sindh.json";
+import patternsMiddle from "@/data/patterns-punjab-middle.json";
 import fedComputer9 from "@/data/banks/federal-9-computer.json";
 import fedPhysics9 from "@/data/banks/federal-9-physics.json";
 import fedMaths9 from "@/data/banks/federal-9-mathematics.json";
@@ -73,6 +74,7 @@ import sdEn12 from "@/data/banks/sindh-12-english.json";
 import sdUr12 from "@/data/banks/sindh-12-urdu.json";
 import sdPs12 from "@/data/banks/sindh-12-pakstudies.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
+import P6sci from "@/data/banks/punjab-6-science.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
 import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
@@ -112,6 +114,7 @@ import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./ty
 
 const BANKS: Record<string, QuestionBank> = {
   "punjab-9-physics": physics9 as QuestionBank,
+  "punjab-6-science": P6sci as unknown as QuestionBank,
   "punjab-9-chemistry": chemistry9 as QuestionBank,
   "punjab-9-biology": biology9 as QuestionBank,
   "punjab-9-mathematics": mathematics9 as unknown as QuestionBank,
@@ -261,7 +264,7 @@ export function boardInfo(id: string): BoardInfo {
 }
 
 const PATTERNS: Record<string, BoardPattern[]> = {
-  punjab: (patternsFile as { patterns: BoardPattern[] }).patterns,
+  punjab: [...(patternsFile as { patterns: BoardPattern[] }).patterns, ...(patternsMiddle as unknown as { patterns: BoardPattern[] }).patterns],
   federal: (patternsFederal as unknown as { patterns: BoardPattern[] }).patterns,
   sindh: (patternsSindh as unknown as { patterns: BoardPattern[] }).patterns,
 };
