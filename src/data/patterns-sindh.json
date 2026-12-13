@@ -6030,6 +6030,225 @@
      ]
     }
    }
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh HSSC-II Chemistry (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 13-24 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)",
+   "chapters": [
+    {
+     "no": 13,
+     "name": "Periodic Classification and Periodicity",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "s-Block Elements",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "p-Block Elements",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Transition Elements (d- and f-block)",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Fundamental Principles of Organic Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Alkyl Halides",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Alcohols, Phenols and Ethers",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Aldehydes and Ketones",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Carboxylic Acids",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Macromolecules and Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Environmental and Industrial Chemistry",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "13": 2,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "17": 2,
+      "18": 2,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 2,
+      "24": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 14,
+     "attempt": 9,
+     "from_chapters": {
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 2,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 2,
+      "24": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13,
+        14,
+        15,
+        16
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        13,
+        14,
+        15,
+        16
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17,
+        18,
+        19,
+        20
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        17,
+        18,
+        19,
+        20
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        21,
+        22,
+        23,
+        24
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        21,
+        22,
+        23,
+        24
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5"
+     ]
+    }
+   }
   }
  ]
 }
