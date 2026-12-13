@@ -61,6 +61,7 @@ import sdCh11 from "@/data/banks/sindh-11-chemistry.json";
 import sdM11 from "@/data/banks/sindh-11-mathematics.json";
 import sdBio11 from "@/data/banks/sindh-11-biology.json";
 import sdCs11 from "@/data/banks/sindh-11-computer.json";
+import sdEn11 from "@/data/banks/sindh-11-english.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
@@ -193,6 +194,7 @@ const BANKS: Record<string, QuestionBank> = {
   "sindh-11-mathematics": sdM11 as unknown as QuestionBank,
   "sindh-11-biology": sdBio11 as unknown as QuestionBank,
   "sindh-11-computer": sdCs11 as unknown as QuestionBank,
+  "sindh-11-english": sdEn11 as unknown as QuestionBank,
 };
 
 export interface SubjectEntry {

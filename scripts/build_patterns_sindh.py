@@ -362,7 +362,36 @@ def cs11():
                       "Sindh revised curriculum Grade XI Computer Science (National Curriculum 2022-23), units from the ZUEB/AKU-EB HSSC-I Computer Science syllabus 2025: 85 theory marks = 17 MCQ + any 9 of 14 short (4 each) + any 2 of 3 extended questions (two parts, 8+8). Unit 8 (Entrepreneurship) is formative-only.")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11()]}
+EN11_UNITS = [(1, "My Financial Career (Stephen Leacock)"), (2, "Singapore"), (3, "King John and the Abbot of Canterbury"),
+              (4, "A Statement by Quaid-e-Azam"), (5, "An Essay by Ralph Waldo Emerson"),
+              (6, "The Character of a Happy Life (Sir Henry Wotton)"), (7, "Ozymandias (P. B. Shelley)"),
+              (8, "Lucy Gray (William Wordsworth)"), (9, "Don't Quit"), (10, "Good Timber (Douglas Malloch)"),
+              (11, "Visit to a Small Planet (Gore Vidal)")]
+
+
+def en11():
+    # ZUEB Grade XI English (Compulsory) model paper 2026: 100 marks. A: 20 MCQs. B (40): any 6 of 10 short on
+    # prose/poetry/play (4 each) + any 4 of 5 grammar items (4 each). C (40): comprehension, letter/report,
+    # narrative/essay, covering letter with CV (10 each).
+    T = list(range(1, 12))
+    secs = [
+        task("Q1a", "1. (a)", "objective", "mcq", "mcq", "Choose the correct answer (textbook).", 1, 10, 10, [("cmcq", T, 10)], "SECTION “A” (MCQs)"),
+        task("Q1b", "(b)", "objective", "mcq", "mcq", "Choose the correct answer (vocabulary and grammar).", 1, 10, 10, [("meaning", [0], 5), ("grammar", [0], 5)]),
+        task("Q2", "2.", "subjective", "short", "list", "Answer any SIX of the following questions in three to four sentences each.", 4, 10, 6, [("qa", T, 8), ("play", [11], 2)], "SECTION “B” (SHORT ANSWER QUESTIONS)"),
+        task("Q3", "3.", "subjective", "short", "list", "Attempt any FOUR of the following grammar questions.", 4, 5, 4, [("fsent", [0], 2), ("narration", [0], 1), ("voice", [0], 1), ("punct", [0], 1)]),
+        task("Q4", "4.", "subjective", "short", "passage", "Read the following passage carefully and answer the questions given at the end.", 10, 1, 1, [("passage", [0], 1)], "SECTION “C” (DESCRIPTIVE ANSWER QUESTIONS)"),
+        task("Q5", "5.", "subjective", "short", "or", "Write a letter OR a report on ONE of the following:", 10, 2, 1, [("letter", [0], 1), ("report", [0], 1)]),
+        task("Q6", "6.", "subjective", "short", "or", "Write a narrative OR an essay on ONE of the following:", 10, 2, 1, [("narrative", [0], 1), ("essay", [0], 1)]),
+        task("Q7", "7.", "subjective", "short", "or", "Write a covering letter along with your CV in response to the following advertisement:", 10, 1, 1, [("cv", [0], 1)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 11, "total": 100, "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "ZUEB Grade XI English (Compulsory) model paper 2026 (HSSC-I): 100 marks = Section A 20 MCQs, Section B any 6 of 10 short (4 each) + any 4 of 5 grammar items (4 each), Section C comprehension + letter/report + narrative/essay + covering letter with CV (10 each)",
+            "notes": "Unit 0 = grammar and composition. Prose, poetry and play from the ZUEB Grade XI English model paper 2026; English medium only.",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN11_UNITS], "sections": secs}
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

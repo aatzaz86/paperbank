@@ -184,6 +184,7 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   cmcq: { t: "Choose the correct answer." }, application: { t: "Write an application.", choice: true },
   word: { t: "Use the following words / phrases / idioms in your sentences." },
   letter: { t: "Write a letter.", choice: true }, story: { t: "Write a story.", choice: true }, dialogue: { t: "Write a dialogue.", choice: true },
+  cv: { t: "Write a covering letter along with your CV in response to the following advertisement." },
   passage: { t: "Read the following passage carefully and answer the questions given at the end." },
   urdu: { t: "Translate the following sentences into English." }, essay10: { t: "Write TEN sentences about:", choice: true },
   voice: { t: "Change the voice of the following." },

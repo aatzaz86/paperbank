@@ -5067,6 +5067,317 @@
      ]
     }
    }
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 11,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "ZUEB Grade XI English (Compulsory) model paper 2026 (HSSC-I): 100 marks = Section A 20 MCQs, Section B any 6 of 10 short (4 each) + any 4 of 5 grammar items (4 each), Section C comprehension + letter/report + narrative/essay + covering letter with CV (10 each)",
+   "notes": "Unit 0 = grammar and composition. Prose, poetry and play from the ZUEB Grade XI English model paper 2026; English medium only.",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "My Financial Career (Stephen Leacock)",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Singapore",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "King John and the Abbot of Canterbury",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "A Statement by Quaid-e-Azam",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "An Essay by Ralph Waldo Emerson",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "The Character of a Happy Life (Sir Henry Wotton)",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Ozymandias (P. B. Shelley)",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Lucy Gray (William Wordsworth)",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Don't Quit",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Good Timber (Douglas Malloch)",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Visit to a Small Planet (Gore Vidal)",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1a",
+     "label": "1. (a)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct answer (textbook).",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "cmcq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 10
+      }
+     ],
+     "head": "SECTION “A” (MCQs)"
+    },
+    {
+     "id": "Q1b",
+     "label": "(b)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct answer (vocabulary and grammar).",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        0
+       ],
+       "n": 5
+      },
+      {
+       "kind": "grammar",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Answer any SIX of the following questions in three to four sentences each.",
+     "marks_each": 4,
+     "given": 10,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "qa",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 8
+      },
+      {
+       "kind": "play",
+       "units": [
+        11
+       ],
+       "n": 2
+      }
+     ],
+     "head": "SECTION “B” (SHORT ANSWER QUESTIONS)"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Attempt any FOUR of the following grammar questions.",
+     "marks_each": 4,
+     "given": 5,
+     "attempt": 4,
+     "pick": [
+      {
+       "kind": "fsent",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "narration",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "voice",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "punct",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer the questions given at the end.",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "passage",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION “C” (DESCRIPTIVE ANSWER QUESTIONS)"
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a letter OR a report on ONE of the following:",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "letter",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "report",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a narrative OR an essay on ONE of the following:",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "narrative",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "essay",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a covering letter along with your CV in response to the following advertisement:",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "cv",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
   }
  ]
 }
