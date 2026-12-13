@@ -431,7 +431,22 @@ def ur11():
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR11_UNITS], "sections": secs}
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11()]}
+PH12_UNITS = [(11, "Heat and Thermodynamics"), (12, "Electrostatics"), (13, "Current Electricity"), (14, "Electromagnetism"),
+              (15, "Electromagnetic Induction and Alternating Current"), (16, "Physics of Solids and Electronics"),
+              (17, "Dawn of Modern Physics"), (18, "Atomic Spectra"), (19, "Nuclear Physics")]
+
+
+def ph12():
+    # Sindh HSSC-II Physics: 85 theory marks, same shape as Physics XI. Chapters 11-19 complement the Sindh XI book;
+    # verify against the ZUEB Grade XII Physics syllabus 2025.
+    mcq = {11: 2, 12: 2, 13: 2, 14: 2, 15: 2, 16: 2, 17: 2, 18: 1, 19: 2}     # = 17
+    short = {11: 2, 12: 2, 13: 2, 14: 1, 15: 2, 16: 1, 17: 2, 18: 1, 19: 1}    # = 14
+    return hssc_paper("physics", "Physics", 12, PH12_UNITS, 85, mcq, 14, 9, 4, short,
+                      [[11, 12, 13], [14, 15, 16], [17, 18, 19]], 2, [8, 8],
+                      "Sindh HSSC-II Physics (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 11-19 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)")
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))

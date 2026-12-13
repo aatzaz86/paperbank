@@ -5838,6 +5838,198 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh HSSC-II Physics (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); chapters 11-19 complement the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)",
+   "chapters": [
+    {
+     "no": 11,
+     "name": "Heat and Thermodynamics",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Current Electricity",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Electromagnetism",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Electromagnetic Induction and Alternating Current",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Physics of Solids and Electronics",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Dawn of Modern Physics",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Atomic Spectra",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Nuclear Physics",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 1,
+      "19": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 14,
+     "attempt": 9,
+     "from_chapters": {
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "17": 2,
+      "18": 1,
+      "19": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11,
+        12,
+        13
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        11,
+        12,
+        13
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14,
+        15,
+        16
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        14,
+        15,
+        16
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17,
+        18,
+        19
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        17,
+        18,
+        19
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5"
+     ]
+    }
+   }
   }
  ]
 }
