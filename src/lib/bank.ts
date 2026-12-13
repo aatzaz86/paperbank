@@ -75,6 +75,7 @@ import sdUr12 from "@/data/banks/sindh-12-urdu.json";
 import sdPs12 from "@/data/banks/sindh-12-pakstudies.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
 import P6sci from "@/data/banks/punjab-6-science.json";
+import P6math from "@/data/banks/punjab-6-mathematics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
 import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
@@ -115,6 +116,7 @@ import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./ty
 const BANKS: Record<string, QuestionBank> = {
   "punjab-9-physics": physics9 as QuestionBank,
   "punjab-6-science": P6sci as unknown as QuestionBank,
+  "punjab-6-mathematics": P6math as unknown as QuestionBank,
   "punjab-9-chemistry": chemistry9 as QuestionBank,
   "punjab-9-biology": biology9 as QuestionBank,
   "punjab-9-mathematics": mathematics9 as unknown as QuestionBank,

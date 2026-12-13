@@ -1,0 +1,1325 @@
+{
+ "board": "punjab",
+ "class": 6,
+ "subject": "mathematics",
+ "textbook": "PCTB Mathematics Grade 6, Punjab Curriculum and Textbook Board",
+ "mcq": [
+  {
+   "id": "P6M-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A well-defined collection of distinct objects is called a:",
+   "o": [
+    "line",
+    "set",
+    "number",
+    "graph"
+   ],
+   "a": 1,
+   "why": "A set is a well-defined collection of distinct objects.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The symbol ∈ means:",
+   "o": [
+    "union",
+    "is a subset of",
+    "belongs to",
+    "is equal to"
+   ],
+   "a": 2,
+   "why": "∈ means 'is a member/element of'.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A set having no element is called a/an:",
+   "o": [
+    "equal set",
+    "finite set",
+    "empty set",
+    "universal set"
+   ],
+   "a": 2,
+   "why": "The empty (null) set has no elements, written { } or ∅.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of elements in the set A = {2, 4, 6, 8} is:",
+   "o": [
+    "0",
+    "4",
+    "2",
+    "8"
+   ],
+   "a": 1,
+   "why": "A has four elements: 2, 4, 6, 8.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The smallest whole number is:",
+   "o": [
+    "1",
+    "10",
+    "−1",
+    "0"
+   ],
+   "a": 3,
+   "why": "Whole numbers start at 0: {0, 1, 2, ...}.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The sum of a whole number and 0 is:",
+   "o": [
+    "double the number",
+    "0",
+    "1",
+    "the number itself"
+   ],
+   "a": 3,
+   "why": "0 is the identity for addition: n + 0 = n.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which property is shown by 4 + 5 = 5 + 4?",
+   "o": [
+    "identity property",
+    "distributive property",
+    "associative property",
+    "commutative property"
+   ],
+   "a": 3,
+   "why": "Order does not change the sum (commutative).",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-M04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The product 7 × 1 is equal to:",
+   "o": [
+    "8",
+    "7",
+    "1",
+    "0"
+   ],
+   "a": 1,
+   "why": "1 is the identity for multiplication: n × 1 = n.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A number that divides another number exactly is called its:",
+   "o": [
+    "multiple",
+    "quotient",
+    "product",
+    "factor"
+   ],
+   "a": 3,
+   "why": "A factor divides a number exactly, leaving no remainder.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The HCF of 12 and 18 is:",
+   "o": [
+    "6",
+    "2",
+    "36",
+    "3"
+   ],
+   "a": 0,
+   "why": "Common factors of 12 and 18: 1,2,3,6; highest is 6.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-M03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The LCM of 4 and 6 is:",
+   "o": [
+    "12",
+    "2",
+    "24",
+    "10"
+   ],
+   "a": 0,
+   "why": "Multiples: 4,8,12...; 6,12...; least common is 12.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-M04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A number having exactly two factors (1 and itself) is called a:",
+   "o": [
+    "whole number",
+    "prime number",
+    "even number",
+    "composite number"
+   ],
+   "a": 1,
+   "why": "A prime has exactly two factors: 1 and itself.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an integer?",
+   "o": [
+    "0.5",
+    "3/4",
+    "−3",
+    "1/2"
+   ],
+   "a": 2,
+   "why": "Integers are ..., −2, −1, 0, 1, 2, ...; −3 is one.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The absolute value of −7 is:",
+   "o": [
+    "7",
+    "14",
+    "0",
+    "−7"
+   ],
+   "a": 0,
+   "why": "Absolute value is the distance from 0, always non-negative.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of (−5) + (+3) is:",
+   "o": [
+    "−8",
+    "−2",
+    "8",
+    "2"
+   ],
+   "a": 1,
+   "why": "−5 + 3 = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of (−4) × (−3) is:",
+   "o": [
+    "12",
+    "−7",
+    "−12",
+    "7"
+   ],
+   "a": 0,
+   "why": "A negative times a negative is positive: 12.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In BODMAS, the letter 'B' stands for:",
+   "o": [
+    "Brackets",
+    "Binary",
+    "Both",
+    "Base"
+   ],
+   "a": 0,
+   "why": "BODMAS: Brackets, Of, Division, Multiplication, Addition, Subtraction.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "According to the order of operations, we solve ____ first.",
+   "o": [
+    "addition",
+    "brackets",
+    "multiplication",
+    "subtraction"
+   ],
+   "a": 1,
+   "why": "Brackets are solved first in BODMAS.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of 2 + 3 × 4 is:",
+   "o": [
+    "24",
+    "9",
+    "14",
+    "20"
+   ],
+   "a": 2,
+   "why": "Multiply first: 3×4=12, then 2+12=14.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of (6 + 4) ÷ 2 is:",
+   "o": [
+    "5",
+    "8",
+    "10",
+    "12"
+   ],
+   "a": 0,
+   "why": "Brackets first: 6+4=10, then 10÷2=5.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The ratio of 4 to 8 in its simplest form is:",
+   "o": [
+    "4 : 8",
+    "1 : 2",
+    "2 : 1",
+    "1 : 4"
+   ],
+   "a": 1,
+   "why": "4:8 = 1:2 after dividing both by 4.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "An equality of two ratios is called a:",
+   "o": [
+    "percentage",
+    "fraction",
+    "factor",
+    "proportion"
+   ],
+   "a": 3,
+   "why": "A proportion states two ratios are equal, e.g. 1:2 = 3:6.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If 2 : 3 = x : 12, then x equals:",
+   "o": [
+    "18",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 3,
+   "why": "Cross-multiply: 3x = 24, so x = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-M04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The ratio 500 g to 1 kg is:",
+   "o": [
+    "1 : 500",
+    "1 : 2",
+    "500 : 1",
+    "2 : 1"
+   ],
+   "a": 1,
+   "why": "1 kg = 1000 g, so 500:1000 = 1:2.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "25% as a fraction in simplest form is:",
+   "o": [
+    "1/5",
+    "25/10",
+    "1/2",
+    "1/4"
+   ],
+   "a": 3,
+   "why": "25% = 25/100 = 1/4.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "10% of 200 is:",
+   "o": [
+    "200",
+    "10",
+    "2",
+    "20"
+   ],
+   "a": 3,
+   "why": "10% of 200 = 200 × 10/100 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the cost price is 80 rupees and the selling price is 100 rupees, the profit is:",
+   "o": [
+    "80 rupees",
+    "20 rupees",
+    "100 rupees",
+    "180 rupees"
+   ],
+   "a": 1,
+   "why": "Profit = SP − CP = 100 − 80 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-M04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A discount of 10% on a 500-rupee item reduces its price by:",
+   "o": [
+    "10 rupees",
+    "50 rupees",
+    "450 rupees",
+    "100 rupees"
+   ],
+   "a": 1,
+   "why": "10% of 500 = 50 rupees discount.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A symbol (like x) that stands for an unknown number is called a:",
+   "o": [
+    "constant",
+    "equation",
+    "variable",
+    "coefficient"
+   ],
+   "a": 2,
+   "why": "A variable represents an unknown number.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In the term 5x, the number 5 is called the:",
+   "o": [
+    "exponent",
+    "variable",
+    "constant",
+    "coefficient"
+   ],
+   "a": 3,
+   "why": "5 is the coefficient of x.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of 3x and 2x is:",
+   "o": [
+    "5x",
+    "5x²",
+    "6x",
+    "x"
+   ],
+   "a": 0,
+   "why": "Like terms add: 3x + 2x = 5x.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of the expression 2x + 3 when x = 4 is:",
+   "o": [
+    "7",
+    "11",
+    "14",
+    "9"
+   ],
+   "a": 1,
+   "why": "2(4) + 3 = 8 + 3 = 11.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-M01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The solution of the equation x + 5 = 9 is:",
+   "o": [
+    "x = 14",
+    "x = 9",
+    "x = 5",
+    "x = 4"
+   ],
+   "a": 3,
+   "why": "x = 9 − 5 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The solution of 3x = 12 is:",
+   "o": [
+    "x = 36",
+    "x = 9",
+    "x = 15",
+    "x = 4"
+   ],
+   "a": 3,
+   "why": "x = 12 ÷ 3 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "An equation in which the highest power of the variable is 1 is called a:",
+   "o": [
+    "identity",
+    "quadratic equation",
+    "linear equation",
+    "cubic equation"
+   ],
+   "a": 2,
+   "why": "Linear: highest power of the variable is 1.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution of 2x − 3 = 7 is:",
+   "o": [
+    "x = 10",
+    "x = 5",
+    "x = 4",
+    "x = 2"
+   ],
+   "a": 1,
+   "why": "2x = 10, so x = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "An angle less than 90° is called a/an:",
+   "o": [
+    "straight angle",
+    "acute angle",
+    "right angle",
+    "obtuse angle"
+   ],
+   "a": 1,
+   "why": "An acute angle is less than 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A right angle measures:",
+   "o": [
+    "60°",
+    "90°",
+    "180°",
+    "45°"
+   ],
+   "a": 1,
+   "why": "A right angle is exactly 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the three angles of a triangle is:",
+   "o": [
+    "90°",
+    "270°",
+    "180°",
+    "360°"
+   ],
+   "a": 2,
+   "why": "The angles of a triangle add up to 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A quadrilateral with all sides equal and all angles right angles is a:",
+   "o": [
+    "triangle",
+    "square",
+    "circle",
+    "rectangle"
+   ],
+   "a": 1,
+   "why": "A square has equal sides and right angles.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The perimeter of a square of side 5 cm is:",
+   "o": [
+    "25 cm",
+    "10 cm",
+    "15 cm",
+    "20 cm"
+   ],
+   "a": 3,
+   "why": "Perimeter of a square = 4 × side = 4 × 5 = 20 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The area of a rectangle of length 6 cm and width 4 cm is:",
+   "o": [
+    "24 cm²",
+    "48 cm²",
+    "20 cm²",
+    "10 cm²"
+   ],
+   "a": 0,
+   "why": "Area = length × width = 6 × 4 = 24 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The area of a square of side 7 cm is:",
+   "o": [
+    "28 cm²",
+    "21 cm²",
+    "49 cm²",
+    "14 cm²"
+   ],
+   "a": 2,
+   "why": "Area of a square = side² = 7² = 49 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-M04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The perimeter of a rectangle of length 8 cm and width 3 cm is:",
+   "o": [
+    "22 cm",
+    "16 cm",
+    "24 cm",
+    "11 cm"
+   ],
+   "a": 0,
+   "why": "Perimeter = 2(l + w) = 2(8 + 3) = 22 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A solid with six square faces is a:",
+   "o": [
+    "cube",
+    "cylinder",
+    "cone",
+    "sphere"
+   ],
+   "a": 0,
+   "why": "A cube has 6 equal square faces.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-M02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The number of edges of a cube is:",
+   "o": [
+    "12",
+    "8",
+    "6",
+    "4"
+   ],
+   "a": 0,
+   "why": "A cube has 12 edges, 6 faces and 8 vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-M03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A solid with no vertex, no edge and one curved surface is a:",
+   "o": [
+    "sphere",
+    "cube",
+    "pyramid",
+    "cuboid"
+   ],
+   "a": 0,
+   "why": "A sphere (ball) has one curved surface, no edge or vertex.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-M04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The volume of a cube of side 3 cm is:",
+   "o": [
+    "12 cm³",
+    "27 cm³",
+    "9 cm³",
+    "18 cm³"
+   ],
+   "a": 1,
+   "why": "Volume of a cube = side³ = 3³ = 27 cm³.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-M01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A chart that shows data using bars of different heights is a:",
+   "o": [
+    "bar graph",
+    "picture",
+    "line graph",
+    "pie chart"
+   ],
+   "a": 0,
+   "why": "A bar graph shows data as bars of different heights.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-M02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The average (mean) of 4, 6 and 8 is:",
+   "o": [
+    "4",
+    "18",
+    "6",
+    "9"
+   ],
+   "a": 2,
+   "why": "Mean = (4+6+8) ÷ 3 = 18 ÷ 3 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-M03",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "To find the mean of a set of numbers, we divide their sum by the:",
+   "o": [
+    "number of values",
+    "largest value",
+    "smallest value",
+    "range"
+   ],
+   "a": 0,
+   "why": "Mean = sum of values ÷ number of values.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-M04",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Data collected before it is organised is called:",
+   "o": [
+    "graph",
+    "average",
+    "raw data",
+    "mean"
+   ],
+   "a": 2,
+   "why": "Unorganised collected data is called raw data.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "P6M-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a set and write the set of the first five natural numbers.",
+   "ans": "A set is a well-defined collection of distinct objects, called its elements. The set of the first five natural numbers is N = {1, 2, 3, 4, 5}.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an empty set and a singleton set? Give one example of each.",
+   "ans": "An empty set has no element at all, written { } or ∅ (for example, the set of months with 32 days). A singleton set has exactly one element, for example {5} or {the Sun}.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-S01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the commutative and associative properties of addition with an example.",
+   "ans": "Commutative property: changing the order does not change the sum, e.g. 3 + 5 = 5 + 3 = 8. Associative property: changing the grouping does not change the sum, e.g. (2 + 3) + 4 = 2 + (3 + 4) = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Represent the whole numbers less than 5 on a number line (describe).",
+   "ans": "Draw a straight line and mark equally spaced points starting from 0. The whole numbers less than 5 are 0, 1, 2, 3 and 4, shown as dots at those points on the number line, moving to the right from 0.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define factor and multiple with an example.",
+   "ans": "A factor of a number divides it exactly (e.g. 3 is a factor of 12). A multiple of a number is obtained by multiplying it by whole numbers (e.g. 6, 9, 12 are multiples of 3). So 3 is a factor of 12, and 12 is a multiple of 3.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the HCF and LCM of 8 and 12.",
+   "ans": "8 = 2×2×2 and 12 = 2×2×3. HCF = product of common factors = 2×2 = 4. LCM = 2×2×2×3 = 24. So HCF = 4 and LCM = 24. (Check: HCF × LCM = 4 × 24 = 96 = 8 × 12.)",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are integers? Give two examples each of positive and negative integers.",
+   "ans": "Integers are the whole numbers together with their negatives: ..., −3, −2, −1, 0, 1, 2, 3, ... Positive integers: 2, 5. Negative integers: −2, −7.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate: (a) (−8) + 5  (b) (−6) − (−4)  (c) (−3) × 4.",
+   "ans": "(a) (−8) + 5 = −3. (b) (−6) − (−4) = −6 + 4 = −2. (c) (−3) × 4 = −12.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What does BODMAS stand for?",
+   "ans": "BODMAS gives the order in which operations are done: Brackets, Of (powers), Division, Multiplication, Addition, Subtraction. Operations higher in this order are done first.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify: 12 + 6 ÷ 3 − 2 × 2.",
+   "ans": "Using BODMAS, do division and multiplication first: 6 ÷ 3 = 2 and 2 × 2 = 4. Then 12 + 2 − 4 = 14 − 4 = 10. So the answer is 10.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a ratio? Write the ratio of 6 to 9 in simplest form.",
+   "ans": "A ratio is a comparison of two quantities of the same kind by division, written a : b. The ratio 6 : 9, dividing both by 3, is 2 : 3 in simplest form.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If 5 pencils cost 40 rupees, find the cost of 8 pencils (direct proportion).",
+   "ans": "Cost of 1 pencil = 40 ÷ 5 = 8 rupees. Cost of 8 pencils = 8 × 8 = 64 rupees. So 8 pencils cost 64 rupees.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Convert 3/5 into a percentage.",
+   "ans": "To convert a fraction to a percentage, multiply by 100: (3/5) × 100 = 60. So 3/5 = 60%.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A shopkeeper buys an item for 250 rupees and sells it for 300 rupees. Find the profit and the profit percentage.",
+   "ans": "Profit = selling price − cost price = 300 − 250 = 50 rupees. Profit % = (profit ÷ cost price) × 100 = (50 ÷ 250) × 100 = 20%. So the profit is 50 rupees and the profit percentage is 20%.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define variable, constant and coefficient with an example.",
+   "ans": "A variable is a symbol that stands for an unknown number (e.g. x). A constant is a fixed number whose value does not change (e.g. 7). A coefficient is the number multiplying a variable (e.g. in 5x, the coefficient is 5).",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify: 4x + 3y − 2x + 5y.",
+   "ans": "Collect like terms. The x-terms: 4x − 2x = 2x. The y-terms: 3y + 5y = 8y. So the simplified expression is 2x + 8y.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-S01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve the equation x − 7 = 3.",
+   "ans": "Add 7 to both sides: x − 7 + 7 = 3 + 7, so x = 10. Check: 10 − 7 = 3, which is correct.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve: 4x + 5 = 21.",
+   "ans": "Subtract 5 from both sides: 4x = 21 − 5 = 16. Divide both sides by 4: x = 16 ÷ 4 = 4. Check: 4(4) + 5 = 16 + 5 = 21, which is correct.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the types of angles according to their measure.",
+   "ans": "By measure, angles are: acute (less than 90°), right (exactly 90°), obtuse (between 90° and 180°), straight (exactly 180°), and reflex (between 180° and 360°).",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two angles of a triangle are 60° and 70°. Find the third angle.",
+   "ans": "The three angles of a triangle add up to 180°. So the third angle = 180° − (60° + 70°) = 180° − 130° = 50°.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the formulas for the perimeter and area of a rectangle.",
+   "ans": "For a rectangle of length l and width w: Perimeter = 2 × (l + w), and Area = l × w. Perimeter is measured in units (cm, m) and area in square units (cm², m²).",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-S02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the area and perimeter of a square whose side is 9 cm.",
+   "ans": "Perimeter of a square = 4 × side = 4 × 9 = 36 cm. Area of a square = side × side = 9 × 9 = 81 cm². So the perimeter is 36 cm and the area is 81 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "How many faces, edges and vertices does a cube have?",
+   "ans": "A cube has 6 faces (all squares), 12 edges and 8 vertices (corners). All its edges are equal in length.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-S02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the volume of a cuboid whose length, width and height are 5 cm, 4 cm and 3 cm.",
+   "ans": "Volume of a cuboid = length × width × height = 5 × 4 × 3 = 60 cm³. So the volume is 60 cubic centimetres.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-S01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the mean (average)? Find the mean of 10, 20 and 30.",
+   "ans": "The mean (average) is the sum of all the values divided by the number of values. Mean of 10, 20, 30 = (10 + 20 + 30) ÷ 3 = 60 ÷ 3 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-S02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a bar graph? Write one advantage of using it.",
+   "ans": "A bar graph is a chart that shows data using rectangular bars whose heights (or lengths) stand for the values. Its advantage is that it lets us compare different quantities quickly and clearly at a glance.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "P6M-C1-L01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Write the set A = {1, 2, 3, 4, 5, 6} in descriptive and set-builder form, and list all its subsets having exactly one element.",
+   "ans": "Tabular (roster) form: A = {1, 2, 3, 4, 5, 6}. Descriptive form: A is the set of the first six natural numbers. Set-builder form: A = {x | x is a natural number and x ≤ 6}. The subsets of A that have exactly one element are: {1}, {2}, {3}, {4}, {5} and {6} — six such subsets in all. (A subset is a set all of whose elements are also in A.)",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Use the distributive property to simplify 25 × 12, and verify your answer.",
+   "ans": "The distributive property says a × (b + c) = a × b + a × c. Write 12 = 10 + 2, so 25 × 12 = 25 × (10 + 2) = (25 × 10) + (25 × 2) = 250 + 50 = 300. Verification by direct multiplication: 25 × 12 = 300. Both give the same answer, 300, which shows the distributive property makes multiplication easier.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C3-L01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the HCF and the LCM of 18 and 24 by prime factorization, and verify that HCF × LCM = product of the numbers.",
+   "ans": "Prime factorize: 18 = 2 × 3 × 3 and 24 = 2 × 2 × 2 × 3. The HCF is the product of the common prime factors = 2 × 3 = 6. The LCM is the product of the highest powers of all prime factors = 2 × 2 × 2 × 3 × 3 = 72. Verification: HCF × LCM = 6 × 72 = 432, and the product of the numbers = 18 × 24 = 432. Since both are equal, the answer is confirmed: HCF = 6 and LCM = 72.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C4-L01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State the rules for multiplying integers and use them to evaluate (−6) × (+4), (−5) × (−3) and (+7) × (−2).",
+   "ans": "Rules for multiplying integers: (1) the product of two numbers with the same sign is positive (+ × + = + and − × − = +); (2) the product of two numbers with different signs is negative (+ × − = − and − × + = −). Applying them: (−6) × (+4): different signs, so the answer is negative = −24. (−5) × (−3): same signs, so positive = 15. (+7) × (−2): different signs, so negative = −14. Thus the answers are −24, 15 and −14.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify, showing each step: 36 ÷ (4 + 2) × 3 + 5.",
+   "ans": "Follow the order of operations (BODMAS). Step 1 — Brackets: (4 + 2) = 6, so the expression becomes 36 ÷ 6 × 3 + 5. Step 2 — Division (left to right): 36 ÷ 6 = 6, giving 6 × 3 + 5. Step 3 — Multiplication: 6 × 3 = 18, giving 18 + 5. Step 4 — Addition: 18 + 5 = 23. Therefore the simplified value is 23. Doing the operations in the correct order (brackets, then division/multiplication, then addition) is essential to get the right answer.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C6-L01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A sum of 1200 rupees is divided between two boys in the ratio 2 : 3. Find each boy's share.",
+   "ans": "The ratio is 2 : 3, so the total number of equal parts = 2 + 3 = 5. The value of one part = 1200 ÷ 5 = 240 rupees. The first boy's share = 2 parts = 2 × 240 = 480 rupees. The second boy's share = 3 parts = 3 × 240 = 720 rupees. Check: 480 + 720 = 1200 rupees, which is the whole sum. So the shares are 480 rupees and 720 rupees.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C7-L01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A bicycle is bought for 8000 rupees and sold for 9000 rupees. Find the profit and the profit percentage. Also find the selling price if it were sold at a 5% loss instead.",
+   "ans": "Cost price (CP) = 8000 rupees, selling price (SP) = 9000 rupees. Profit = SP − CP = 9000 − 8000 = 1000 rupees. Profit % = (profit ÷ CP) × 100 = (1000 ÷ 8000) × 100 = 12.5%. For a 5% loss: loss = 5% of 8000 = (5 ÷ 100) × 8000 = 400 rupees, so the selling price would be CP − loss = 8000 − 400 = 7600 rupees. Thus the profit is 1000 rupees (12.5%), and at a 5% loss the selling price would be 7600 rupees.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C8-L01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If x = 3 and y = 2, find the value of 3x² + 2y + 5, showing each step.",
+   "ans": "Substitute the given values into the expression 3x² + 2y + 5. First find x²: x² = 3² = 9. Then 3x² = 3 × 9 = 27. Next 2y = 2 × 2 = 4. Now add all the parts: 3x² + 2y + 5 = 27 + 4 + 5 = 36. Therefore the value of the expression is 36. (Remember to work out the power x² before multiplying, following the order of operations.)",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the equation 5x − 4 = 3x + 10, showing each step and checking your answer.",
+   "ans": "Start with 5x − 4 = 3x + 10. Subtract 3x from both sides to bring the variable terms together: 5x − 3x − 4 = 10, which gives 2x − 4 = 10. Add 4 to both sides: 2x = 14. Divide both sides by 2: x = 7. Check by putting x = 7 into both sides: left side = 5(7) − 4 = 35 − 4 = 31; right side = 3(7) + 10 = 21 + 10 = 31. Both sides are equal (31 = 31), so the solution x = 7 is correct.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C10-L01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define a triangle and classify triangles according to their sides and angles, with one example of each.",
+   "ans": "A triangle is a closed figure bounded by three straight sides and having three angles, whose sum is always 180°. By their sides, triangles are: equilateral (all three sides equal), isosceles (two sides equal), and scalene (all sides different). By their angles, triangles are: acute-angled (all angles less than 90°), right-angled (one angle exactly 90°), and obtuse-angled (one angle more than 90°). For example, a triangle with all sides 5 cm is equilateral, and a triangle with one 90° angle is right-angled. These classifications help in studying the properties of triangles.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C11-L01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A rectangular field is 50 m long and 30 m wide. Find its perimeter and area, and the cost of fencing it at 20 rupees per metre.",
+   "ans": "Length l = 50 m, width w = 30 m. Perimeter = 2 × (l + w) = 2 × (50 + 30) = 2 × 80 = 160 m. Area = l × w = 50 × 30 = 1500 m². Fencing goes around the field, so its length equals the perimeter, 160 m. Cost of fencing = 160 × 20 = 3200 rupees. So the perimeter is 160 m, the area is 1500 m², and the fencing costs 3200 rupees.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C12-L01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the properties (faces, edges and vertices) of a cube, a cuboid, a cylinder and a sphere.",
+   "ans": "Three-dimensional solids are shapes that have length, width and height. (1) A cube has 6 equal square faces, 12 edges and 8 vertices (e.g. a dice). (2) A cuboid has 6 rectangular faces, 12 edges and 8 vertices (e.g. a brick or a box); opposite faces are equal. (3) A cylinder has 2 flat circular faces and 1 curved surface, with 2 curved edges and no vertex (e.g. a tin can). (4) A sphere has 1 curved surface, no edge and no vertex (e.g. a ball). Knowing the number of faces, edges and vertices helps us recognise and name solids and work out their surface area and volume.",
+   "status": "draft"
+  },
+  {
+   "id": "P6M-C13-L01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The marks of a student in five subjects are 80, 75, 90, 65 and 70. Find the total marks and the average (mean) marks.",
+   "ans": "First add all the marks to get the total: 80 + 75 + 90 + 65 + 70 = 380. There are 5 subjects, so the number of values is 5. The average (mean) = total ÷ number of values = 380 ÷ 5 = 76. Therefore the total marks are 380 and the average marks are 76. The mean tells us the typical marks per subject.",
+   "status": "draft"
+  }
+ ]
+}

@@ -2,6 +2,8 @@
 // in one list of QItem so screens can filter and pick without caring where a question came from.
 import topicsP9 from "@/data/topics-punjab-9-physics.json";
 import topicsP6sci from "@/data/topics-punjab-6-science.json";
+import topicsP6math from "@/data/topics-punjab-6-mathematics.json";
+import urP6math from "@/data/urdu/punjab-6-mathematics.json";
 import urP6sci from "@/data/urdu/punjab-6-science.json";
 import oldP9 from "@/data/oldpapers-punjab-9-physics.json";
 import topicsC9 from "@/data/topics-punjab-9-chemistry.json";
@@ -183,6 +185,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsP6sci as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urP6sci as Record<string, string>,
+  },
+  "punjab-6-mathematics": {
+    topics: (topicsP6math as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP6math as Record<string, string>,
   },
   "punjab-9-chemistry": {
     topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,
