@@ -40,3 +40,11 @@ def enrich_umcq(q, ans, existing, min_len=12):
     if "صنعت" in q or "شعر" in q:
         return f"درست جواب «{a}» ہے۔"
     return f"درست جواب «{a}» ہے۔"
+
+
+def enrich_ur(ans, existing, min_len=12):
+    """Generic Urdu explanation for a content MCQ: keep a reasonably long existing why,
+    otherwise state the correct answer plainly. Used for Islamiat (content) MCQs."""
+    if existing and len(existing.strip()) >= min_len:
+        return existing
+    return f"درست جواب «{(ans or '').strip()}» ہے۔"

@@ -2,6 +2,7 @@
 FBISE HSSC-I Islamiyat (Inclusive Scheme of Studies 2024): 50 marks, SLO-based, 7 units of the Assessment Framework."""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+from urdu_why import enrich_ur
 import fb_isl11 as d
 
 UNITS = {1: "قرآن مجید", 2: "ایمانیات و عبادات", 3: "سیرتِ طیبہ", 4: "اخلاق و آداب", 5: "حسنِ معاملات و معاشرت",
@@ -15,7 +16,7 @@ def build():
     for u, q, opts, why in d.MCQ:
         assert len(opts) == 4 and len(set(opts)) == 4, q
         o = opts[:]; random.Random(f"I11-{q}").shuffle(o)
-        mcq.append(dict(id=f"F11I-M{len(mcq)+1:03d}", kind="imcq", ch=u, sec="imcq", page=0, diff="medium", status="draft", q=q, o=o, a=o.index(opts[0]), why=why))
+        mcq.append(dict(id=f"F11I-M{len(mcq)+1:03d}", kind="imcq", ch=u, sec="imcq", page=0, diff="medium", status="draft", q=q, o=o, a=o.index(opts[0]), why=enrich_ur(opts[0], why)))
     for u, q, a in d.SRQ: S("isrq", u, q, a)
     for u, q, a in d.ERQ: S("ierq", u, q, a)
     for ar, ref, tr, pts in d.QURAN:
