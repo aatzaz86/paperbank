@@ -509,7 +509,35 @@ def cs12():
                       "Sindh HSSC-II Computer Science (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); units 8-14 continue the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)")
 
 
-out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12(), bio12(), m12(), cs12()]}
+EN12_UNITS = [(1, "Pakistan and the Modern World (Liaquat Ali Khan)"), (2, "The Devoted Friend (Oscar Wilde)"),
+              (3, "Twenty Minutes with Mrs. Oakentubb"), (4, "The Silver Box (Galsworthy)"), (5, "The Day the Dam Broke"),
+              (6, "The Solitary Reaper (Wordsworth)"), (7, "Seven Ages of Man (Shakespeare)"),
+              (8, "Say Not the Struggle Naught Availeth (Clough)"), (9, "Samson Agonistes (Milton)"),
+              (10, "An Essay on Man (Pope)"), (11, "Ulysses (Tennyson)"), (12, "Ozymandias (Shelley)"),
+              (13, "The Prisoner of Zenda (novel)")]
+
+
+def en12():
+    # ZUEB Grade XII English (Compulsory) model paper 2025: 100 marks. A: 20 MCQs. B: any 10 of 15 short (4 each) on
+    # prose/drama, verse, the novel and grammar. C: poetry/novel RTC, essay, narration, comprehension (10 each).
+    T = list(range(1, 13))
+    secs = [
+        task("Q1a", "1. (a)", "objective", "mcq", "mcq", "Choose the correct answer (textbook).", 1, 12, 12, [("cmcq", T + [13], 12)], "SECTION “A” (MCQs)"),
+        task("Q1b", "(b)", "objective", "mcq", "mcq", "Choose the correct answer (vocabulary and grammar).", 1, 8, 8, [("meaning", [0], 4), ("grammar", [0], 4)]),
+        task("Q2", "2.", "subjective", "short", "list", "Answer any TEN of the following in not more than six sentences each.", 4, 15, 10, [("qa", T, 9), ("play", [3, 13], 3), ("pair", [0], 1), ("phrasal", [0], 1), ("word", [0], 1)], "SECTION “B” (SHORT ANSWER QUESTIONS)"),
+        task("Q3", "3.", "subjective", "short", "or", "Explain with reference to the context OR comment on the novel:", 10, 2, 1, [("rtc", [7, 10, 11, 12], 1), ("play", [13], 1)], "SECTION “C” (DESCRIPTIVE ANSWER QUESTIONS)"),
+        task("Q4", "4.", "subjective", "short", "or", "Write an essay on ONE of the following:", 10, 3, 1, [("essay", [0], 3)]),
+        task("Q5", "5.", "subjective", "short", "list", "Change the following sentences into indirect speech.", 10, 1, 1, [("narration", [0], 1)]),
+        task("Q6", "6.", "subjective", "short", "passage", "Read the following passage carefully and answer the questions given at the end.", 10, 1, 1, [("passage", [0], 1)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 12, "total": 100, "time": {"objective_min": 25, "subjective_min": 155},
+            "source": "ZUEB Grade XII English (Compulsory) model paper 2025 (HSSC-II): 100 marks = Section A 20 MCQs, Section B any 10 of 15 short (4 each), Section C RTC/novel + essay + narration + comprehension (10 each)",
+            "notes": "Unit 0 = grammar and composition. Prose, drama, poetry and the novel from the ZUEB Grade XII English model paper 2025; English medium only.",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN12_UNITS], "sections": secs}
+
+
+out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12(), bio12(), m12(), cs12(), en12()]}
 path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-sindh.json")
 json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
 print("ok", os.path.abspath(path))
