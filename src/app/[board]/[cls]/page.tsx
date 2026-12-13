@@ -8,7 +8,7 @@ import { StickyCta } from "@/components/site/StickyCta";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
 import { seoBoards, seoClasses, boardIdFromSlug, classFromSlug, classTitle, classContext } from "@/lib/seo";
-import { boardInfo } from "@/lib/bank";
+import { boardInfo, boardLabel } from "@/lib/bank";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -24,13 +24,13 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const id = boardIdFromSlug(board);
   const n = classFromSlug(cls);
   if (!id || !n) return {};
-  const b = boardInfo(id);
+  const bname = boardLabel(id, n);
   return pageMetadata({
-    title: `${b.name} ${classTitle(n)} Past Papers 2027`,
-    description: `${b.name} ${classTitle(n)} board-pattern papers, model papers & online tests for all subjects (${classContext(n)}), on the 2027 syllabus. Free.`,
+    title: `${bname} ${classTitle(n)} Past Papers 2027`,
+    description: `${bname} ${classTitle(n)} board-pattern papers, model papers & online tests for all subjects (${classContext(n)}), on the 2027 syllabus. Free.`,
     path: `/${board}/${cls}`,
     noBrand: true,
-    keywords: [`${b.name} ${classTitle(n)} past papers`, `${classTitle(n)} model papers`, `${classTitle(n)} guess papers 2027`],
+    keywords: [`${bname} ${classTitle(n)} past papers`, `${classTitle(n)} model papers`, `${classTitle(n)} guess papers 2027`],
   });
 }
 
@@ -40,16 +40,17 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
   const n = classFromSlug(cls);
   if (!id || !n) notFound();
   const b = boardInfo(id);
+  const bname = boardLabel(id, n);
   const klass = seoClasses(id).find((c) => c.cls === n);
   if (!klass) notFound();
 
   const faqs = [
     {
-      q: `What subjects are available for ${b.name} ${classTitle(n)}?`,
-      a: `PaperBank offers ${klass.subjects.map((s) => s.label).join(", ")} for ${b.name} ${classTitle(n)} (${classContext(n)}).`,
+      q: `What subjects are available for ${bname} ${classTitle(n)}?`,
+      a: `PaperBank offers ${klass.subjects.map((s) => s.label).join(", ")} for ${bname} ${classTitle(n)} (${classContext(n)}).`,
     },
     {
-      q: `How do I make a ${b.name} ${classTitle(n)} model paper?`,
+      q: `How do I make a ${bname} ${classTitle(n)} model paper?`,
       a: `Choose a subject below, then click generate. You get a full ${classTitle(n)} board-pattern paper matching the official 2027 marks scheme, ready to download or print.`,
     },
     {
@@ -60,7 +61,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
 
   const crumbs = [
     { name: "Home", path: "/" },
-    { name: b.name, path: `/${board}` },
+    { name: bname, path: `/${board}` },
     { name: classTitle(n), path: `/${board}/${cls}` },
   ];
 
@@ -72,10 +73,10 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
 
       <main className="doc doc-wide">
         <h1>
-          {b.name} {classTitle(n)} Past Papers &amp; Model Papers (2027)
+          {bname} {classTitle(n)} Past Papers &amp; Model Papers (2027)
         </h1>
         <p className="lede">
-          Generate board-pattern papers, model papers and chapter-wise tests for {b.name} {classTitle(n)} (
+          Generate board-pattern papers, model papers and chapter-wise tests for {bname} {classTitle(n)} (
           {classContext(n)}). Every paper is built on the {b.syllabus} and follows the exact marks distribution of the
           real examination.
         </p>
@@ -86,7 +87,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
             <Link key={s.key} href={s.path} className={`subj-card ${s.available ? "" : "soon"}`}>
               <span className="t">{s.label}</span>
               <span className="m">
-                {b.name} {classTitle(n)}
+                {bname} {classTitle(n)}
               </span>
               <span className="m">{s.available ? "Generate paper →" : "Coming soon"}</span>
             </Link>
@@ -95,7 +96,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
 
         <div className="cta-box">
           <h3>
-            Create a {b.name} {classTitle(n)} paper
+            Create a {bname} {classTitle(n)} paper
           </h3>
           <p>Pick a subject above, or open the generator directly.</p>
           <Link href="/generator" className="btn-primary">

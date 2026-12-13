@@ -265,6 +265,22 @@ export function boardInfo(id: string): BoardInfo {
   return BOARDS.find((b) => b.id === id) ?? BOARDS[0];
 }
 
+/** Middle school (classes 6-8) has no examination board: these are Punjab
+ * Curriculum & Textbook Board (PCTB) textbooks with school term papers.
+ * These helpers give the honest label for that level, and the real board
+ * name for classes 9-12. */
+export function isMiddle(cls: number): boolean {
+  return cls >= 6 && cls <= 8;
+}
+export function boardLabel(id: string, cls: number): string {
+  if (id === "punjab" && isMiddle(cls)) return "Punjab Curriculum & Textbook Board (PCTB)";
+  return boardInfo(id).name;
+}
+export function paperLabel(id: string, cls: number): string {
+  if (id === "punjab" && isMiddle(cls)) return "PCTB term paper";
+  return boardInfo(id).paperName;
+}
+
 const PATTERNS: Record<string, BoardPattern[]> = {
   punjab: [...(patternsFile as { patterns: BoardPattern[] }).patterns, ...(patternsMiddle as unknown as { patterns: BoardPattern[] }).patterns],
   federal: (patternsFederal as unknown as { patterns: BoardPattern[] }).patterns,
