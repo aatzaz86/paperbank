@@ -126,6 +126,8 @@ import topicsSdPh12 from "@/data/topics-sindh-12-physics.json";
 import topicsSdCh12 from "@/data/topics-sindh-12-chemistry.json";
 import topicsSdBio12 from "@/data/topics-sindh-12-biology.json";
 import topicsSdM12 from "@/data/topics-sindh-12-mathematics.json";
+import topicsSdCs12 from "@/data/topics-sindh-12-computer.json";
+import urSdCs12 from "@/data/urdu/sindh-12-computer.json";
 import urSdM12 from "@/data/urdu/sindh-12-mathematics.json";
 import urSdBio12 from "@/data/urdu/sindh-12-biology.json";
 import urSdCh12 from "@/data/urdu/sindh-12-chemistry.json";
@@ -600,6 +602,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsSdM12 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urSdM12 as Record<string, string>,
+  },
+  "sindh-12-computer": {
+    topics: (topicsSdCs12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urSdCs12 as Record<string, string>,
   },
   "federal-9-tarjuma": {
     topics: (topicsF9Q as { chapters: Record<string, Topic[]> }).chapters,

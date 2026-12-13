@@ -6633,6 +6633,180 @@
      ]
     }
    }
+  },
+  {
+   "subject": "computer",
+   "label": "Computer Science",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "Sindh HSSC-II Computer Science (85 theory marks: 17 MCQ + any 9 of 14 short x 4 + any 2 of 3 extended questions, 8+8); units 8-14 continue the Sindh XI book. (Exact ZUEB Grade XII numbering to be verified.)",
+   "chapters": [
+    {
+     "no": 8,
+     "name": "Object-Oriented Programming",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Data Structures and Algorithms",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Database Systems and SQL",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Web Development",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Computer Networks and Data Communication",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Artificial Intelligence and Machine Learning",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Software Engineering and Project Management",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 14,
+     "attempt": 9,
+     "from_chapters": {
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        8,
+        9,
+        10
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        8,
+        9,
+        10
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11,
+        12
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        11,
+        12
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13,
+        14
+       ],
+       "marks": 8
+      },
+      {
+       "label": "b",
+       "chapters": [
+        13,
+        14
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 16,
+     "rule": "parts (a) and (b) from different chapters in this block"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 2,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5"
+     ]
+    }
+   }
   }
  ]
 }
