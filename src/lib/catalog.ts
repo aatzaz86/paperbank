@@ -9,6 +9,14 @@ import topicsP7sci from "@/data/topics-pctb-7-science.json";
 import topicsP7math from "@/data/topics-pctb-7-mathematics.json";
 import topicsP7eng from "@/data/topics-pctb-7-english.json";
 import topicsP7urd from "@/data/topics-pctb-7-urdu.json";
+import topicsP8sci from "@/data/topics-pctb-8-science.json";
+import topicsP8math from "@/data/topics-pctb-8-mathematics.json";
+import topicsP8eng from "@/data/topics-pctb-8-english.json";
+import topicsP8urd from "@/data/topics-pctb-8-urdu.json";
+import urP8urd from "@/data/urdu/pctb-8-urdu.json";
+import urP8eng from "@/data/urdu/pctb-8-english.json";
+import urP8math from "@/data/urdu/pctb-8-mathematics.json";
+import urP8sci from "@/data/urdu/pctb-8-science.json";
 import urP7urd from "@/data/urdu/pctb-7-urdu.json";
 import urP7eng from "@/data/urdu/pctb-7-english.json";
 import urP7math from "@/data/urdu/pctb-7-mathematics.json";
@@ -232,6 +240,26 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsP7urd as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urP7urd as Record<string, string>,
+  },
+  "pctb-8-science": {
+    topics: (topicsP8sci as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP8sci as Record<string, string>,
+  },
+  "pctb-8-mathematics": {
+    topics: (topicsP8math as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP8math as Record<string, string>,
+  },
+  "pctb-8-english": {
+    topics: (topicsP8eng as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP8eng as Record<string, string>,
+  },
+  "pctb-8-urdu": {
+    topics: (topicsP8urd as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP8urd as Record<string, string>,
   },
   "punjab-9-chemistry": {
     topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,

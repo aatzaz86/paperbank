@@ -148,7 +148,37 @@ def ur7():
     return p
 
 
-PATTERNS = [sci6(), math6(), en6(), ur6(), sci7(), math7(), en7(), ur7()]
+SCI8_UNITS = [(1, "Ecology"), (2, "Human Nervous System"), (3, "Variations, Heredity and Cell Division"), (4, "Biotechnology"),
+              (5, "Periodic Table"), (6, "Chemical Reactions"), (7, "Acids, Bases and Salts"), (8, "Force and Pressure"),
+              (9, "Reflection and Refraction of Light"), (10, "Electricity and Magnetism"), (11, "Technology in Everyday Life"), (12, "Our Universe")]
+M8_UNITS = [(1, "Operations on Sets"), (2, "Real Numbers"), (3, "Number Systems and Exponents"), (4, "Financial Arithmetic"),
+            (5, "Polynomials"), (6, "Factorization"), (7, "Simultaneous Linear Equations"), (8, "Fundamentals of Geometry"),
+            (9, "Practical Geometry"), (10, "Perimeter, Area and Volume"), (11, "Pythagoras Theorem"), (12, "Data Handling")]
+
+
+def sci8():
+    return term60("science", "General Science", 8, SCI8_UNITS,
+                  "PCTB General Science Grade 8 (2025 edition): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
+
+
+def math8():
+    return term60("mathematics", "Mathematics", 8, M8_UNITS,
+                  "PCTB Mathematics Grade 8 (SNC 2022): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
+
+
+def en8():
+    q = en6(); q["class"] = 8
+    q["source"] = "PCTB English Grade 8: standard school term paper (60 marks). No board exam at this level."
+    return q
+
+
+def ur8():
+    q = ur6(); q["class"] = 8
+    q["source"] = "PCTB اردو برائے جماعت ہشتم: standard school term paper (60 marks). No board exam at this level."
+    return q
+
+
+PATTERNS = [sci6(), math6(), en6(), ur6(), sci7(), math7(), en7(), ur7(), sci8(), math8(), en8(), ur8()]
 
 if __name__ == "__main__":
     out = {"board": "pctb", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}

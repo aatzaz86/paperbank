@@ -1758,6 +1758,878 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "science",
+   "label": "General Science",
+   "class": 8,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PCTB General Science Grade 8 (2025 edition): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Ecology",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Human Nervous System",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Variations, Heredity and Cell Division",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Biotechnology",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Periodic Table",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Chemical Reactions",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Acids, Bases and Salts",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Force and Pressure",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Reflection and Refraction of Light",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Electricity and Magnetism",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Technology in Everyday Life",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Our Universe",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1,
+        7
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2,
+        8
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3,
+        9
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        10
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5,
+        11
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6,
+        12
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 4,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 8,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PCTB Mathematics Grade 8 (SNC 2022): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Operations on Sets",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Real Numbers",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Number Systems and Exponents",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Financial Arithmetic",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Polynomials",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Factorization",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Simultaneous Linear Equations",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Fundamentals of Geometry",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Practical Geometry",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Perimeter, Area and Volume",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Pythagoras Theorem",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Data Handling",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 8,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1,
+        7
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2,
+        8
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3,
+        9
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        10
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5,
+        11
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6,
+        12
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 4,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 8,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PCTB English Grade 8: standard school term paper (60 marks). No board exam at this level.",
+   "notes": "Skill-based term paper: grammar, comprehension, vocabulary, translation and composition. Unit 0 = Grammar, Comprehension and Composition.",
+   "chapters": [],
+   "sections": [
+    {
+     "id": "Q1a",
+     "label": "1. (a)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct form of the verb.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "verb",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ],
+     "head": "SECTION A (OBJECTIVE)"
+    },
+    {
+     "id": "Q1b",
+     "label": "(b)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct meaning of the underlined word.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q1c",
+     "label": "(c)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option according to grammar.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "grammar",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer the questions given at the end.",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "passage",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION B (SUBJECTIVE)"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Do as directed (attempt any TEN).",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "fsent",
+       "units": [
+        0
+       ],
+       "n": 12
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Use any FIVE of the following words / phrases in sentences of your own.",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "word",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Translate any ONE of the following paragraphs into Urdu.",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Attempt any ONE of the following.",
+     "marks_each": 15,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "story",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "letter",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "essay10",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "urdu",
+   "label": "Urdu",
+   "class": 8,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "print_lang": "ur",
+   "source": "PCTB اردو برائے جماعت ہشتم: standard school term paper (60 marks). No board exam at this level.",
+   "notes": "Skill-based term paper: grammar, comprehension, sentence correction, proverbs and composition. Unit 0 = قواعد، تفہیم اور انشا.",
+   "chapters": [],
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "mcq_g",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "synonym",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "antonym",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "gender",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "number",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "idiom",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ],
+     "head": "حصہ معروضی"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی پانچ سوالات کے مختصر جوابات تحریر کیجیے۔",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ],
+     "head": "حصہ انشائی"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "درج ذیل عبارت کو غور سے پڑھیے اور آخر میں دیے گئے سوالات کے جوابات تحریر کیجیے۔",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "tafheem",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی پانچ جملوں کی درستی کیجیے۔",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "durusti",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی پانچ ضرب الامثال مکمل کیجیے۔",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "misal",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک پر لکھیے (خط / کہانی / مضمون)۔",
+     "marks_each": 15,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khat",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "kahani",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mazmoon",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
   }
  ]
 }
