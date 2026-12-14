@@ -78,6 +78,7 @@ import P6sci from "@/data/banks/pctb-6-science.json";
 import P6math from "@/data/banks/pctb-6-mathematics.json";
 import P6eng from "@/data/banks/pctb-6-english.json";
 import P6urd from "@/data/banks/pctb-6-urdu.json";
+import P7sci from "@/data/banks/pctb-7-science.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
 import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
@@ -121,6 +122,7 @@ const BANKS: Record<string, QuestionBank> = {
   "pctb-6-mathematics": P6math as unknown as QuestionBank,
   "pctb-6-english": P6eng as unknown as QuestionBank,
   "pctb-6-urdu": P6urd as unknown as QuestionBank,
+  "pctb-7-science": P7sci as unknown as QuestionBank,
   "punjab-9-chemistry": chemistry9 as QuestionBank,
   "punjab-9-biology": biology9 as QuestionBank,
   "punjab-9-mathematics": mathematics9 as unknown as QuestionBank,
