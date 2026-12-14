@@ -57,6 +57,7 @@ const BOARD_SLUG: Record<string, string> = {
   punjab: "punjab-board",
   federal: "federal-board",
   sindh: "sindh-board",
+  pctb: "pctb-textbooks",
 };
 const BOARD_ID = Object.fromEntries(Object.entries(BOARD_SLUG).map(([id, s]) => [s, id]));
 
@@ -76,7 +77,7 @@ export function classTitle(cls: number): string {
 }
 export function classContext(cls: number): string {
   return (
-    { 9: "SSC Part 1 (Matric)", 10: "SSC Part 2 (Matric)", 11: "1st Year (HSSC / Inter)", 12: "2nd Year (HSSC / Inter)" }[
+    { 6: "Middle (PCTB)", 7: "Middle (PCTB)", 8: "Middle (PCTB)", 9: "SSC Part 1 (Matric)", 10: "SSC Part 2 (Matric)", 11: "1st Year (HSSC / Inter)", 12: "2nd Year (HSSC / Inter)" }[
       cls
     ] ?? ""
   );

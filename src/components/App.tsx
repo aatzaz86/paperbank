@@ -141,7 +141,7 @@ export function App() {
   if (book && (view === "topics" || view === "questions" || view === "custom")) crumbs.push({ label: "Topics", on: view !== "topics" ? () => go("topics") : undefined });
   if (book && (view === "questions" || view === "custom")) crumbs.push({ label: "Questions", on: view !== "questions" ? () => go("questions") : undefined });
   if (view === "custom") crumbs.push({ label: "Paper" });
-  if (view === "board") crumbs.push({ label: book ? paperNameFor(book.board, book.cls) : bi.paperName });
+  if (view === "board") crumbs.push({ label: book ? paperNameFor(book.board) : bi.paperName });
   if (view === "tests" || view === "test") crumbs.push({ label: "Tests", on: view === "test" ? () => go("tests") : undefined });
   if (view === "test") crumbs.push({ label: testScope === "chapter" ? "Chapter test" : testScope === "half" ? "Half book" : "Full book" });
   if (view === "oldpapers" || view === "oldpaper" || view === "remix") crumbs.push({ label: "Old papers", on: view !== "oldpapers" ? () => go("oldpapers") : undefined });
@@ -203,7 +203,7 @@ export function App() {
         <main className="home">
           <h2 className="steptitle">Choose your class</h2>
           <div className="cards big">
-            {[9, 10, 11, 12].map((c) => {
+            {(board === "pctb" ? [6, 7, 8] : [9, 10, 11, 12]).map((c) => {
               const n = subjects.filter((s) => s.cls === c && s.available).length;
               return (
                 <button key={c} type="button" className={`card${n ? "" : " soon"}`} disabled={!n} onClick={() => setCls(c)}>
@@ -275,8 +275,8 @@ export function App() {
               </button>
             )}
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>
-              <span className="cname">{paperNameFor(book.board, book.cls)}</span>
-              <span className="cmeta">{book.board === "punjab" && book.cls <= 8 ? `A full ${pattern?.total ?? 60}-mark PCTB term paper in the standard school pattern, ready in one tap.` : book.board === "punjab" ? `A full ${pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.` : `A full ${pattern?.total ?? 60}-mark paper in the ${bi.name} pattern (${pattern.source?.split(",")[0] ?? bi.name}), ready in one tap.`}</span>
+              <span className="cname">{paperNameFor(book.board)}</span>
+              <span className="cmeta">{book.board === "pctb" ? `A full ${pattern?.total ?? 60}-mark PCTB term paper in the standard school pattern, ready in one tap.` : book.board === "punjab" ? `A full ${pattern?.total ?? 60}-mark paper in the exact 2027 Punjab pattern, ready in one tap.` : `A full ${pattern?.total ?? 60}-mark paper in the ${bi.name} pattern (${pattern.source?.split(",")[0] ?? bi.name}), ready in one tap.`}</span>
             </button>
             {oldCount > 0 && (
               <button type="button" className="card" onClick={() => go("oldpapers")}>
@@ -411,7 +411,7 @@ export function App() {
       <>
         {header}
         <PaperScreen
-          title={paperNameFor(book.board, book.cls)} subtitle={book.board === "punjab" && book.cls <= 8 ? `Punjab Curriculum & Textbook Board (PCTB) · term paper · ${pattern?.total ?? 60} marks` : book.board === "punjab" ? `Punjab Board · exact 2027 pattern · ${pattern?.total ?? 60} marks` : `${bi.name} · ${pattern.source.split(",")[0]} · ${pattern?.total ?? 60} marks`}
+          title={paperNameFor(book.board)} subtitle={book.board === "pctb" ? `Punjab Curriculum & Textbook Board (PCTB) · term paper · ${pattern?.total ?? 60} marks` : book.board === "punjab" ? `Punjab Board · exact 2027 pattern · ${pattern?.total ?? 60} marks` : `${bi.name} · ${pattern.source.split(",")[0]} · ${pattern?.total ?? 60} marks`}
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("home")} backLabel={book.label}
           onNew={() => setSeed(newSeed())}

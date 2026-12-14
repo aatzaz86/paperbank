@@ -1,4 +1,4 @@
-"""Build PCTB General Science Grade 6 (punjab-6-science) bank, topics and Urdu text from scripts/drafts/mid_sci6.py.
+"""Build PCTB General Science Grade 6 (pctb-6-science) bank, topics and Urdu text from scripts/drafts/mid_sci6.py.
 Standard school term paper (60 marks). Prints in English and Urdu medium. Book: PCTB (SNC) General Science 6."""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
@@ -24,6 +24,6 @@ SECS = {
 }
 
 if __name__ == "__main__":
-    build([a], UNITS, SECS, "punjab-6-science", "P6SC",
+    build([a], UNITS, SECS, "pctb-6-science", "P6SC",
           "PCTB (SNC) General Science Grade 6, Punjab Curriculum and Textbook Board",
           "General Science 6, Punjab Curriculum and Textbook Board", long_marks=6)

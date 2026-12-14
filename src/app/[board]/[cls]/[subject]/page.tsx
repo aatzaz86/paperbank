@@ -35,7 +35,7 @@ export async function generateMetadata({
   const { board, cls, subject } = await params;
   const r = resolve(board, cls, subject);
   if (!r) return {};
-  const bname = boardLabel(r.id, r.n);
+  const bname = boardLabel(r.id);
   const label = r.sub.label;
   return pageMetadata({
     title: `${bname} ${classTitle(r.n)} ${titleLabel(label)} Paper 2027`,
@@ -62,7 +62,7 @@ export default async function SubjectPage({
   if (!r) notFound();
   const { id, n, sub } = r;
   const b = boardInfo(id);
-  const bname = boardLabel(id, n);
+  const bname = boardLabel(id);
   const label = sub.label;
   const pattern = getPattern(subject, n, id);
   const ov = pattern ? paperOverview(pattern) : null;

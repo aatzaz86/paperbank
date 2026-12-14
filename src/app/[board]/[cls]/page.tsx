@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const id = boardIdFromSlug(board);
   const n = classFromSlug(cls);
   if (!id || !n) return {};
-  const bname = boardLabel(id, n);
+  const bname = boardLabel(id);
   return pageMetadata({
     title: `${bname} ${classTitle(n)} Past Papers 2027`,
     description: `${bname} ${classTitle(n)} board-pattern papers, model papers & online tests for all subjects (${classContext(n)}), on the 2027 syllabus. Free.`,
@@ -40,7 +40,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
   const n = classFromSlug(cls);
   if (!id || !n) notFound();
   const b = boardInfo(id);
-  const bname = boardLabel(id, n);
+  const bname = boardLabel(id);
   const klass = seoClasses(id).find((c) => c.cls === n);
   if (!klass) notFound();
 

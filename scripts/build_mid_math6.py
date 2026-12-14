@@ -1,4 +1,4 @@
-"""Build PCTB Mathematics Grade 6 (punjab-6-mathematics) bank, topics and Urdu text from scripts/drafts/mid_math6.py.
+"""Build PCTB Mathematics Grade 6 (pctb-6-mathematics) bank, topics and Urdu text from scripts/drafts/mid_math6.py.
 Standard school term paper (60 marks). Prints in English and Urdu medium. Book: PCTB Mathematics 6."""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
@@ -25,6 +25,6 @@ SECS = {
 }
 
 if __name__ == "__main__":
-    build([a], UNITS, SECS, "punjab-6-mathematics", "P6M",
+    build([a], UNITS, SECS, "pctb-6-mathematics", "P6M",
           "PCTB Mathematics Grade 6, Punjab Curriculum and Textbook Board",
           "Mathematics 6, Punjab Curriculum and Textbook Board", long_marks=6)

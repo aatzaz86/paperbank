@@ -67,7 +67,7 @@ def math6():
 PATTERNS = [sci6(), math6()]
 
 if __name__ == "__main__":
-    out = {"board": "punjab", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}
+    out = {"board": "pctb", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}
     path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-punjab-middle.json")
     json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
     print("ok", os.path.abspath(path), "-", len(PATTERNS), "patterns")

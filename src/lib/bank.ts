@@ -74,8 +74,8 @@ import sdEn12 from "@/data/banks/sindh-12-english.json";
 import sdUr12 from "@/data/banks/sindh-12-urdu.json";
 import sdPs12 from "@/data/banks/sindh-12-pakstudies.json";
 import physics9 from "@/data/banks/punjab-9-physics.json";
-import P6sci from "@/data/banks/punjab-6-science.json";
-import P6math from "@/data/banks/punjab-6-mathematics.json";
+import P6sci from "@/data/banks/pctb-6-science.json";
+import P6math from "@/data/banks/pctb-6-mathematics.json";
 import chemistry9 from "@/data/banks/punjab-9-chemistry.json";
 import biology9 from "@/data/banks/punjab-9-biology.json";
 import mathematics9 from "@/data/banks/punjab-9-mathematics.json";
@@ -115,8 +115,8 @@ import type { AnyQuestion, BoardPattern, QuestionBank, QuestionType } from "./ty
 
 const BANKS: Record<string, QuestionBank> = {
   "punjab-9-physics": physics9 as QuestionBank,
-  "punjab-6-science": P6sci as unknown as QuestionBank,
-  "punjab-6-mathematics": P6math as unknown as QuestionBank,
+  "pctb-6-science": P6sci as unknown as QuestionBank,
+  "pctb-6-mathematics": P6math as unknown as QuestionBank,
   "punjab-9-chemistry": chemistry9 as QuestionBank,
   "punjab-9-biology": biology9 as QuestionBank,
   "punjab-9-mathematics": mathematics9 as unknown as QuestionBank,
@@ -259,32 +259,32 @@ export const BOARDS: BoardInfo[] = [
   { id: "punjab", name: "Punjab Board", full: "Punjab Board (PECTAA)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
   { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
   { id: "sindh", name: "Sindh boards", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board paper 2027", syllabus: "Sindh Textbook Board books; Karachi Board 2026 paper pattern" },
+  { id: "pctb", name: "Punjab Textbook Board (PCTB)", full: "Punjab Curriculum & Textbook Board (PCTB) — classes 6, 7, 8", covers: "Punjab government and private schools using PCTB textbooks for the middle classes (6-8). There is no board examination at this level — schools set their own term papers.", paperName: "PCTB term paper", syllabus: "PCTB middle-school textbooks (Single National Curriculum)" },
 ];
 
 export function boardInfo(id: string): BoardInfo {
   return BOARDS.find((b) => b.id === id) ?? BOARDS[0];
 }
 
-/** Middle school (classes 6-8) has no examination board: these are Punjab
- * Curriculum & Textbook Board (PCTB) textbooks with school term papers.
- * These helpers give the honest label for that level, and the real board
- * name for classes 9-12. */
+/** Middle classes (6-8) have no examination board; they live under their own
+ * "pctb" board (Punjab Curriculum & Textbook Board) with school term papers. */
 export function isMiddle(cls: number): boolean {
   return cls >= 6 && cls <= 8;
 }
-export function boardLabel(id: string, cls: number): string {
-  if (id === "punjab" && isMiddle(cls)) return "Punjab Curriculum & Textbook Board (PCTB)";
+/** The pctb board carries its own honest name and paper label, so these just
+ * read the board; kept as helpers so callers stay class-aware if that changes. */
+export function boardLabel(id: string): string {
   return boardInfo(id).name;
 }
-export function paperLabel(id: string, cls: number): string {
-  if (id === "punjab" && isMiddle(cls)) return "PCTB term paper";
+export function paperLabel(id: string): string {
   return boardInfo(id).paperName;
 }
 
 const PATTERNS: Record<string, BoardPattern[]> = {
-  punjab: [...(patternsFile as { patterns: BoardPattern[] }).patterns, ...(patternsMiddle as unknown as { patterns: BoardPattern[] }).patterns],
+  punjab: (patternsFile as { patterns: BoardPattern[] }).patterns,
   federal: (patternsFederal as unknown as { patterns: BoardPattern[] }).patterns,
   sindh: (patternsSindh as unknown as { patterns: BoardPattern[] }).patterns,
+  pctb: (patternsMiddle as unknown as { patterns: BoardPattern[] }).patterns,
 };
 
 export function listSubjects(): SubjectEntry[] {
