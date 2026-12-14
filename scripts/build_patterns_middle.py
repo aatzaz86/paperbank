@@ -21,6 +21,34 @@ def chapter_paper(subject, label, cls, units, total, mcq, short, short_given, sh
             "choice_groups": {"long": {"attempt": long_attempt, "of": [s["id"] for s in secs if s["type"] == "long"]}}}
 
 
+def task(id_, label, part, base, style, title, marks, given, attempt, pick, head=None):
+    s = {"id": id_, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+         "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in pick]}
+    if head: s["head"] = head
+    return s
+
+
+def en6():
+    """PCTB English 6 term paper (60 marks, task engine, English only). Skill-based; everything is in unit 0
+    (Grammar, Comprehension and Composition). 15 (objective MCQs) + 45 (comprehension, grammar, vocabulary,
+    translation and composition). No board exam at this level."""
+    secs = [
+        task("Q1a", "1. (a)", "objective", "mcq", "mcq", "Choose the correct form of the verb.", 1, 5, 5, [("verb", [0], 5)], "SECTION A (OBJECTIVE)"),
+        task("Q1b", "(b)", "objective", "mcq", "mcq", "Choose the correct meaning of the underlined word.", 1, 5, 5, [("meaning", [0], 5)]),
+        task("Q1c", "(c)", "objective", "mcq", "mcq", "Choose the correct option according to grammar.", 1, 5, 5, [("grammar", [0], 5)]),
+        task("Q2", "2.", "subjective", "short", "passage", "Read the following passage carefully and answer the questions given at the end.", 10, 1, 1, [("passage", [0], 1)], "SECTION B (SUBJECTIVE)"),
+        task("Q3", "3.", "subjective", "short", "list", "Do as directed (attempt any TEN).", 1, 12, 10, [("fsent", [0], 12)]),
+        task("Q4", "4.", "subjective", "short", "grid", "Use any FIVE of the following words / phrases in sentences of your own.", 1, 8, 5, [("word", [0], 8)]),
+        task("Q5", "5.", "subjective", "short", "or", "Translate any ONE of the following paragraphs into Urdu.", 5, 2, 1, [("para", [0], 2)]),
+        task("Q6", "6.", "subjective", "short", "or", "Attempt any ONE of the following.", 15, 3, 1, [("story", [0], 1), ("letter", [0], 1), ("essay10", [0], 1)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 60, sum(x["marks_each"] * x["attempt"] for x in secs)
+    return {"subject": "english", "label": "English", "class": 6, "total": 60, "time": {"objective_min": 15, "subjective_min": 105},
+            "source": "PCTB English Grade 6: standard school term paper (60 marks). No board exam at this level.",
+            "notes": "Skill-based term paper: grammar, comprehension, vocabulary, translation and composition. Unit 0 = Grammar, Comprehension and Composition.",
+            "chapters": [], "sections": secs}
+
+
 def _spread(nums, total):
     """Give `total` questions to the chapters in `nums` as evenly as possible (round-robin)."""
     d = {k: total // len(nums) for k in nums}
@@ -64,7 +92,7 @@ def math6():
                   "PCTB Mathematics Grade 6: standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
 
 
-PATTERNS = [sci6(), math6()]
+PATTERNS = [sci6(), math6(), en6()]
 
 if __name__ == "__main__":
     out = {"board": "pctb", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}

@@ -3,6 +3,8 @@
 import topicsP9 from "@/data/topics-punjab-9-physics.json";
 import topicsP6sci from "@/data/topics-pctb-6-science.json";
 import topicsP6math from "@/data/topics-pctb-6-mathematics.json";
+import topicsP6eng from "@/data/topics-pctb-6-english.json";
+import urP6eng from "@/data/urdu/pctb-6-english.json";
 import urP6math from "@/data/urdu/pctb-6-mathematics.json";
 import urP6sci from "@/data/urdu/pctb-6-science.json";
 import oldP9 from "@/data/oldpapers-punjab-9-physics.json";
@@ -190,6 +192,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsP6math as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urP6math as Record<string, string>,
+  },
+  "pctb-6-english": {
+    topics: (topicsP6eng as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP6eng as Record<string, string>,
   },
   "punjab-9-chemistry": {
     topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,
