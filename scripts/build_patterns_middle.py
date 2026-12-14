@@ -49,6 +49,27 @@ def en6():
             "chapters": [], "sections": secs}
 
 
+def ur6():
+    """PCTB اردو برائے جماعت ششم ٹرم پیپر (60 marks, task engine, prints in Urdu). Skill-based, all in unit 0
+    (قواعد، تفہیم اور انشا). 15 objective MCQs + 45 (مختصر سوالات، تفہیم، درستیِ جملہ، ضرب الامثال، انشا).
+    No board exam at this level."""
+    secs = [
+        task("Q1", "1.", "objective", "mcq", "mcq", "درست جواب کا انتخاب کیجیے۔", 1, 15, 15,
+             [("mcq_g", [0], 3), ("synonym", [0], 3), ("antonym", [0], 3), ("gender", [0], 2), ("number", [0], 2), ("idiom", [0], 2)], "حصہ معروضی"),
+        task("Q2", "2.", "subjective", "short", "list", "درج ذیل میں سے کسی پانچ سوالات کے مختصر جوابات تحریر کیجیے۔", 2, 8, 5, [("sq", [0], 8)], "حصہ انشائی"),
+        task("Q3", "3.", "subjective", "short", "passage", "درج ذیل عبارت کو غور سے پڑھیے اور آخر میں دیے گئے سوالات کے جوابات تحریر کیجیے۔", 10, 1, 1, [("tafheem", [0], 1)]),
+        task("Q4", "4.", "subjective", "short", "list", "درج ذیل میں سے کسی پانچ جملوں کی درستی کیجیے۔", 1, 8, 5, [("durusti", [0], 8)]),
+        task("Q5", "5.", "subjective", "short", "list", "درج ذیل میں سے کوئی پانچ ضرب الامثال مکمل کیجیے۔", 1, 8, 5, [("misal", [0], 8)]),
+        task("Q6", "6.", "subjective", "short", "or", "درج ذیل میں سے کسی ایک پر لکھیے (خط / کہانی / مضمون)۔", 15, 3, 1, [("khat", [0], 1), ("kahani", [0], 1), ("mazmoon", [0], 1)]),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 60, sum(x["marks_each"] * x["attempt"] for x in secs)
+    return {"subject": "urdu", "label": "Urdu", "class": 6, "total": 60, "time": {"objective_min": 15, "subjective_min": 105},
+            "print_lang": "ur",
+            "source": "PCTB اردو برائے جماعت ششم: standard school term paper (60 marks). No board exam at this level.",
+            "notes": "Skill-based term paper: grammar, comprehension, sentence correction, proverbs and composition. Unit 0 = قواعد، تفہیم اور انشا.",
+            "chapters": [], "sections": secs}
+
+
 def _spread(nums, total):
     """Give `total` questions to the chapters in `nums` as evenly as possible (round-robin)."""
     d = {k: total // len(nums) for k in nums}
@@ -92,7 +113,7 @@ def math6():
                   "PCTB Mathematics Grade 6: standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
 
 
-PATTERNS = [sci6(), math6(), en6()]
+PATTERNS = [sci6(), math6(), en6(), ur6()]
 
 if __name__ == "__main__":
     out = {"board": "pctb", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}
