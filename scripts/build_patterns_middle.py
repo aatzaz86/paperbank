@@ -124,7 +124,17 @@ def sci7():
                   "PCTB General Science Grade 7 (2025 edition): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
 
 
-PATTERNS = [sci6(), math6(), en6(), ur6(), sci7()]
+M7_UNITS = [(1, "Sets"), (2, "Rational Numbers"), (3, "Decimals"), (4, "Squares and Square Roots"), (5, "Ratio and Proportion"),
+            (6, "Financial Arithmetic"), (7, "Algebraic Expressions"), (8, "Linear Equations"), (9, "Distance, Time and Speed"),
+            (10, "Angles and Polygons"), (11, "Perimeter and Area"), (12, "Surface Area and Volume"), (13, "Data Handling")]
+
+
+def math7():
+    return term60("mathematics", "Mathematics", 7, M7_UNITS,
+                  "PCTB Mathematics Grade 7 (SNC 2022): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
+
+
+PATTERNS = [sci6(), math6(), en6(), ur6(), sci7(), math7()]
 
 if __name__ == "__main__":
     out = {"board": "pctb", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}
