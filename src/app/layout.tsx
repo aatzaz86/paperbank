@@ -32,6 +32,7 @@ export const metadata: Metadata = {
   creator: SITE.name,
   publisher: SITE.name,
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  verification: { google: "81wBAIQKM5-LC1EoDhx0uGZ3p_4g9w-HdmgaY5t9KaY" },
   openGraph: {
     type: "website",
     siteName: SITE.name,
