@@ -7,6 +7,10 @@ import topicsP6eng from "@/data/topics-pctb-6-english.json";
 import topicsP6urd from "@/data/topics-pctb-6-urdu.json";
 import topicsP7sci from "@/data/topics-pctb-7-science.json";
 import topicsP7math from "@/data/topics-pctb-7-mathematics.json";
+import topicsP7eng from "@/data/topics-pctb-7-english.json";
+import topicsP7urd from "@/data/topics-pctb-7-urdu.json";
+import urP7urd from "@/data/urdu/pctb-7-urdu.json";
+import urP7eng from "@/data/urdu/pctb-7-english.json";
 import urP7math from "@/data/urdu/pctb-7-mathematics.json";
 import urP7sci from "@/data/urdu/pctb-7-science.json";
 import urP6urd from "@/data/urdu/pctb-6-urdu.json";
@@ -218,6 +222,16 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsP7math as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urP7math as Record<string, string>,
+  },
+  "pctb-7-english": {
+    topics: (topicsP7eng as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP7eng as Record<string, string>,
+  },
+  "pctb-7-urdu": {
+    topics: (topicsP7urd as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urP7urd as Record<string, string>,
   },
   "punjab-9-chemistry": {
     topics: (topicsC9 as { chapters: Record<string, Topic[]> }).chapters,

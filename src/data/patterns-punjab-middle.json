@@ -1366,6 +1366,398 @@
      ]
     }
    }
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 7,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "PCTB English Grade 7: standard school term paper (60 marks). No board exam at this level.",
+   "notes": "Skill-based term paper: grammar, comprehension, vocabulary, translation and composition. Unit 0 = Grammar, Comprehension and Composition.",
+   "chapters": [],
+   "sections": [
+    {
+     "id": "Q1a",
+     "label": "1. (a)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct form of the verb.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "verb",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ],
+     "head": "SECTION A (OBJECTIVE)"
+    },
+    {
+     "id": "Q1b",
+     "label": "(b)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct meaning of the underlined word.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "meaning",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q1c",
+     "label": "(c)",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option according to grammar.",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "grammar",
+       "units": [
+        0
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer the questions given at the end.",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "passage",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION B (SUBJECTIVE)"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Do as directed (attempt any TEN).",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "fsent",
+       "units": [
+        0
+       ],
+       "n": 12
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "grid",
+     "title": "Use any FIVE of the following words / phrases in sentences of your own.",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "word",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Translate any ONE of the following paragraphs into Urdu.",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "para",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Attempt any ONE of the following.",
+     "marks_each": 15,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "story",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "letter",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "essay10",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "urdu",
+   "label": "Urdu",
+   "class": 7,
+   "total": 60,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "print_lang": "ur",
+   "source": "PCTB اردو برائے جماعت ہفتم: standard school term paper (60 marks). No board exam at this level.",
+   "notes": "Skill-based term paper: grammar, comprehension, sentence correction, proverbs and composition. Unit 0 = قواعد، تفہیم اور انشا.",
+   "chapters": [],
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "mcq_g",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "synonym",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "antonym",
+       "units": [
+        0
+       ],
+       "n": 3
+      },
+      {
+       "kind": "gender",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "number",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "idiom",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ],
+     "head": "حصہ معروضی"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی پانچ سوالات کے مختصر جوابات تحریر کیجیے۔",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ],
+     "head": "حصہ انشائی"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "درج ذیل عبارت کو غور سے پڑھیے اور آخر میں دیے گئے سوالات کے جوابات تحریر کیجیے۔",
+     "marks_each": 10,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "tafheem",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی پانچ جملوں کی درستی کیجیے۔",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "durusti",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی پانچ ضرب الامثال مکمل کیجیے۔",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "misal",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک پر لکھیے (خط / کہانی / مضمون)۔",
+     "marks_each": 15,
+     "given": 3,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khat",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "kahani",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mazmoon",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ]
   }
  ]
 }

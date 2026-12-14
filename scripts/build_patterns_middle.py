@@ -134,7 +134,21 @@ def math7():
                   "PCTB Mathematics Grade 7 (SNC 2022): standard school term paper (60 marks = 12 MCQ + any 8 of 12 short x 3 + any 4 of 6 long x 6). No board exam at this level.")
 
 
-PATTERNS = [sci6(), math6(), en6(), ur6(), sci7(), math7()]
+def en7():
+    p = en6()
+    p["class"] = 7
+    p["source"] = "PCTB English Grade 7: standard school term paper (60 marks). No board exam at this level."
+    return p
+
+
+def ur7():
+    p = ur6()
+    p["class"] = 7
+    p["source"] = "PCTB اردو برائے جماعت ہفتم: standard school term paper (60 marks). No board exam at this level."
+    return p
+
+
+PATTERNS = [sci6(), math6(), en6(), ur6(), sci7(), math7(), en7(), ur7()]
 
 if __name__ == "__main__":
     out = {"board": "pctb", "exam": "school term (6-8)", "generated": "scripts/build_patterns_middle.py", "patterns": PATTERNS}
