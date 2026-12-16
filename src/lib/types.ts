@@ -223,6 +223,7 @@ export interface QItem {
   qs?: string[];
   diff?: string;
   page?: number;
+  ex?: boolean; // true = this is an actual end-of-chapter exercise question from the textbook
   // board-paper fields
   st?: SyllabusStatus;
   key?: string; // concept label used to count repeats

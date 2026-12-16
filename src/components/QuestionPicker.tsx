@@ -10,7 +10,7 @@ import { rng, shuffle } from "@/lib/generator";
 import type { QItem, QuestionType } from "@/lib/types";
 import { NumberBox } from "./NumberBox";
 
-type Filter = "all" | "repeated" | "board" | "bank" | "selected";
+type Filter = "all" | "repeated" | "board" | "bank" | "exercise" | "selected";
 type Part = "a" | "b";
 
 interface Props {
@@ -97,6 +97,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       if (filter === "all") return true;
       if (filter === "selected") return chosen.has(i.id);
       if (filter === "repeated") return (i.asked ?? 0) >= 2;
+      if (filter === "exercise") return !!i.ex;
       return i.source === filter;
     })
     .filter((i) => !search.trim() || i.q.toLowerCase().includes(search.trim().toLowerCase()))
@@ -160,6 +161,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   };
 
   const repeatedCount = pool.filter((i) => (i.asked ?? 0) >= 2).length;
+  const hasExercise = catalog.items.some((i) => i.ex);
   const total = picks.mcq.length + picks.short.length + picks.long.length;
   const realLong = tab === "long" && !virt;
   const unit = TABS.find((t) => t.type === tab)!;
@@ -178,7 +180,8 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       {i.st === "rem" && <span className="not27">{NOT_2027}</span>}
       {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map(paperLabel).join(", ")})</span>}
       {i.source === "board" && (i.asked ?? 0) < 2 && <span className="board">Board paper {paperLabel(i.papers![0])}</span>}
-      {i.source === "bank" && <span className="bankt">Textbook p. {i.page}</span>}
+      {i.source === "bank" && !i.ex && <span className="bankt">Textbook p. {i.page}</span>}
+      {i.ex && <span className="hot">Exercise · textbook p. {i.page}</span>}
     </span>
   );
 
@@ -244,8 +247,8 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
           </div>
         )}
         <div className="chips" role="group" aria-label="Filter">
-          {([["all", "All"], ["repeated", `Most repeated (${repeatedCount})`], ["board", "Board papers"], ["bank", "Textbook-based"], ["selected", `Selected (${pool.filter((i) => chosen.has(i.id)).length})`]] as [Filter, string][])
-            .filter(([f]) => catalog.oldPapers.length > 0 || (f !== "repeated" && f !== "board"))
+          {([["all", "All"], ["repeated", `Most repeated (${repeatedCount})`], ["board", "Board papers"], ["bank", "Textbook-based"], ["exercise", "Exercise only"], ["selected", `Selected (${pool.filter((i) => chosen.has(i.id)).length})`]] as [Filter, string][])
+            .filter(([f]) => (catalog.oldPapers.length > 0 || (f !== "repeated" && f !== "board")) && (f !== "exercise" || hasExercise))
             .map(([f, l]) => (
             <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l}</button>
           ))}

@@ -136,10 +136,11 @@ def export(name, cfg):
             rng.shuffle(order)
             opts = [q["o"][i] for i in order]
             bank["mcq"].append({"id": nid(q["ch"], "M"), "ch": q["ch"], "sec": q["sec"], "page": q["page"], "diff": q["diff"],
-                                "q": q["q"], "o": opts, "a": order.index(q["a"]), "why": why_override.get(q["q"], q["why"]), "status": "draft"})
+                                "q": q["q"], "o": opts, "a": order.index(q["a"]), "why": why_override.get(q["q"], q["why"]), "status": "draft",
+                                **({"ex": True} if q.get("ex") else {})})
         for q in d["SHORT"]:
             bank["short"].append({"id": nid(q["ch"], "S"), "ch": q["ch"], "sec": q["sec"], "page": q["page"], "diff": q["diff"],
-                                  "q": q["q"], "ans": q["ans"], "status": "draft"})
+                                  "q": q["q"], "ans": q["ans"], "status": "draft", **({"ex": True} if q.get("ex") else {})})
         for part, key in (("a", "LONG_A"), ("b", "LONG_B")):
             for q in d[key]:
                 kind = q.get("kind", cfg["long_kind"][part])
@@ -147,7 +148,7 @@ def export(name, cfg):
                     q = dict(q, q=roman_parts(q["q"]), ans=roman_parts(q["ans"]))
                 bank["long"].append({"id": nid(q["ch"], "L" + part.upper()), "ch": q["ch"], "sec": q["sec"], "page": q["page"],
                                      "diff": q["diff"], "part": part, "marks": cfg["long_marks"][part], "kind": kind, "q": q["q"],
-                                     "ans": q["ans"], "status": "draft"})
+                                     "ans": q["ans"], "status": "draft", **({"ex": True} if q.get("ex") else {})})
     json.dump(bank, open(f"src/data/banks/punjab-{cls}-{subject}.json", "w"), ensure_ascii=False, indent=1)
     print(name, "bank:", {k: len(v) for k, v in bank.items() if isinstance(v, list)}, "answers:", dict(collections.Counter(q["a"] for q in bank["mcq"])))
 
