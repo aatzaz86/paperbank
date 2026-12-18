@@ -79,6 +79,8 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 .desk .paper{border-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.18),0 8px 24px rgba(0,0,0,.08)}
 .swap{flex:none;font:600 13px "Hanken Grotesk",sans-serif;color:#1f6b4f;background:#eef6f1;border:1px solid #cfe3d8;border-radius:8px;min-height:30px;padding:0 9px;cursor:pointer}
 .swap:hover{background:#dcefe4}
+.swap.rm{color:#b4232a;background:#fdecec;border-color:#f3c9cb;font-size:14px;line-height:1;padding:0 10px}
+.swap.rm:hover{background:#f9d9da}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--band);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px)}
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}

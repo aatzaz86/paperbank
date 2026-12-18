@@ -346,6 +346,16 @@ export function App() {
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("questions")} backLabel="Edit questions"
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topics, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          onRemove={(k) => {
+            const id = paper.sections.flatMap((s) => s.slots).find((sl) => sl.key === k)?.pick;
+            if (!id) return;
+            setOverride(null);
+            setPicks((p) => ({
+              mcq: p.mcq.filter((x) => x !== id),
+              short: p.short.filter((x) => x !== id),
+              long: p.long.filter((lp) => lp.a !== id && lp.b !== id),
+            }));
+          }}
           tagFor={pickTag}
           extra={paper.layout === "lang" ? undefined :
             <fieldset>

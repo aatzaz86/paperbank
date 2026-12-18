@@ -24,6 +24,8 @@ interface Props {
   onBack: () => void;
   backLabel: string;
   onSwap?: (slotKey: string) => boolean;
+  /** Remove a question from the paper (custom paper only). */
+  onRemove?: (slotKey: string) => void;
   onNew?: () => void;
   newLabel?: string;
   tagFor?: (item: QItem) => string | null;
@@ -35,7 +37,7 @@ interface Props {
   fullMarks?: number;
 }
 
-export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onNew, newLabel = "New questions", tagFor, notes, extra, actions, fullMarks }: Props) {
+export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onRemove, onNew, newLabel = "New questions", tagFor, notes, extra, actions, fullMarks }: Props) {
   // This screen only appears after a click, never during the static build, so reading saved details here is safe.
   const [school, setSchool] = useState<SchoolDetails>(loadSchool);
   const [set, setSet] = useState(0);
@@ -219,7 +221,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         {notes && !printView && <div className="notes no-print">{notes}</div>}
         <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
-          onSwap={printView ? undefined : swap} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
+          onSwap={printView ? undefined : swap} onRemove={printView ? undefined : onRemove} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
           fit={setup.fit ? { obj: fit.obj, subj: fit.subj } : undefined} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>

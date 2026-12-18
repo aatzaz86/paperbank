@@ -16,6 +16,7 @@ interface Props {
   subjectLabel: string;
   showKey: boolean;
   onSwap?: (slotKey: string) => void;
+  onRemove?: (slotKey: string) => void;
   /** Optional on-screen label for a question (never printed), e.g. "Board 2025 · asked 3×". */
   tagFor?: (item: QItem) => string | null;
   /** Print "Paper A/B/C/D" in the heading (only when the teacher uses sets). */
@@ -45,16 +46,25 @@ function Missing({ slot }: { slot: Slot }) {
   return <span className="missing">Chapter {slot.ch} · {what}: not in the question bank yet</span>;
 }
 
-function SwapButton({ slot, onSwap }: { slot: Slot; onSwap?: (k: string) => void }) {
-  if (!onSwap || !slot.pick) return null;
+function SwapButton({ slot, onSwap, onRemove }: { slot: Slot; onSwap?: (k: string) => void; onRemove?: (k: string) => void }) {
+  if (!slot.pick || (!onSwap && !onRemove)) return null;
   return (
-    <button type="button" className="swap no-print" onClick={() => onSwap(slot.key)} aria-label="Swap this question for another from the same chapter">
-      Swap
-    </button>
+    <>
+      {onSwap && (
+        <button type="button" className="swap no-print" onClick={() => onSwap(slot.key)} aria-label="Swap this question for another from the same chapter">
+          Swap
+        </button>
+      )}
+      {onRemove && (
+        <button type="button" className="swap rm no-print" onClick={() => onRemove(slot.key)} aria-label="Remove this question from the paper" title="Remove this question">
+          ✕
+        </button>
+      )}
+    </>
   );
 }
 
-export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, tagFor, showSet = true, lang = "en", keyLang, ur = () => undefined, teacher = false, fit }: Props) {
+export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, onRemove, tagFor, showSet = true, lang = "en", keyLang, ur = () => undefined, teacher = false, fit }: Props) {
   const get = (id: string | null) => (id ? index.get(id) : undefined);
   const isUr = lang === "ur", isBoth = lang === "both";
   /** A heading or label in the paper's language; "both" puts English and Urdu side by side. */
@@ -149,7 +159,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                     </>
                   ) : <Missing slot={sl} />}
                 </div>
-                <SwapButton slot={sl} onSwap={onSwap} />
+                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
               </div>
             </li>
           );
@@ -169,7 +179,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
               <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
               <div className="row">
                 <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : <Missing slot={sl} />}</div>
-                <SwapButton slot={sl} onSwap={onSwap} />
+                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
               </div>
             </li>
           );
@@ -191,7 +201,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             <span>{s.slots.length > 1 ? `(${partLabel(sl.part)})` : ""}</span>
             <span>{q ? <>{text(q.q)} {tag(q)}</> : <Missing slot={sl} />}</span>
             <span className="mk">({sl.marks})</span>
-            <SwapButton slot={sl} onSwap={onSwap} />
+            <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
           </div>
         );
       })}
@@ -215,7 +225,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
               <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
               <div className="row">
                 <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : sl ? <Missing slot={sl} /> : null}</div>
-                {sl && <SwapButton slot={sl} onSwap={onSwap} />}
+                {sl && <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />}
               </div>
             </li>
           );
@@ -258,7 +268,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                     </>
                   ) : <Missing slot={sl} />}
                 </div>
-                <SwapButton slot={sl} onSwap={onSwap} />
+                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
               </div>
             </li>
           );
@@ -308,7 +318,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                   </>
                 )}
               </div>
-              <SwapButton slot={sl} onSwap={onSwap} />
+              <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
             </div>
           </div>
         );
@@ -321,7 +331,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             <span>({"abcdefgh"[n]})</span>
             <span>{q ? <>{q.q} {tag(q)}</> : <Missing slot={sl} />}</span>
             <span />
-            <SwapButton slot={sl} onSwap={onSwap} />
+            <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
           </div>
         );
       });
@@ -336,7 +346,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                 <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
                 <div className="row">
                   <div className="txt">{q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}</div>
-                  <SwapButton slot={sl} onSwap={onSwap} />
+                  <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
                 </div>
               </li>
             );
@@ -353,7 +363,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             <p className="center"><u><b>Alternate question for Foreign / English-medium candidates</b></u></p>
             <div className="row">
               <div className="txt"><b>{s.label} {s.alt.title}</b> {altQ ? <>“{altQ.q}” {tag(altQ)}</> : <Missing slot={s.alt.slot} />}</div>
-              <SwapButton slot={s.alt.slot} onSwap={onSwap} />
+              <SwapButton slot={s.alt.slot} onSwap={onSwap} onRemove={onRemove} />
             </div>
           </div>
         )}
