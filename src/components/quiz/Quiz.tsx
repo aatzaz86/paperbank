@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import type { QuizQuestion } from "@/lib/quiz";
+import type { QuizQuestion, QuizLang } from "@/lib/quiz";
+import { splitLtr } from "@/lib/paperLang";
 import { recordAttempt, fmtClock, type Attempt } from "@/lib/quizStore";
 import { SITE } from "@/lib/seo";
 
@@ -14,11 +15,35 @@ function fmtText(t: string) {
   );
 }
 
+/** Render Urdu text, keeping ⟨…⟩ segments (formulas, English names) left-to-right. */
+function fmtUrdu(t: string) {
+  return splitLtr(t.replace(/```/g, "")).map((p, i) =>
+    p.ltr ? (
+      <span key={i} dir="ltr" style={{ unicodeBidi: "isolate" }}>{p.t}</span>
+    ) : (
+      <span key={i}>{p.t}</span>
+    ),
+  );
+}
+
+/** Show a question/option in the chosen language: English, Urdu, or both stacked. */
+function Bi({ en, ur, lang }: { en: string; ur?: string; lang: QuizLang }) {
+  if (lang === "en" || !ur) return <>{fmtText(en)}</>;
+  if (lang === "ur") return <span dir="rtl" lang="ur">{fmtUrdu(ur)}</span>;
+  return (
+    <>
+      <span style={{ display: "block" }}>{fmtText(en)}</span>
+      <span style={{ display: "block", direction: "rtl" }} lang="ur">{fmtUrdu(ur)}</span>
+    </>
+  );
+}
+
 export function Quiz({
   questions,
   title,
   subjectKey,
   timedTotal,
+  lang = "en",
   onRestart,
   onRetryWrong,
 }: {
@@ -26,6 +51,7 @@ export function Quiz({
   title: string;
   subjectKey: string;
   timedTotal?: number; // seconds; if set, the test is a countdown and auto-submits at 0
+  lang?: QuizLang;
   onRestart: () => void;
   onRetryWrong?: (qs: QuizQuestion[]) => void;
 }) {
@@ -148,15 +174,15 @@ export function Quiz({
                 <div className="quiz-rev-q">
                   <span className="quiz-rev-ic">{ok ? "✓" : "✗"}</span>
                   <span>
-                    {i + 1}. {fmtText(qq.q)}
+                    {i + 1}. <Bi en={qq.q} ur={qq.q_ur} lang={lang} />
                   </span>
                 </div>
                 <div className="quiz-rev-a">
-                  Correct: <b>{qq.options[qq.answer]}</b>
+                  Correct: <b><Bi en={qq.options[qq.answer]} ur={qq.options_ur?.[qq.answer]} lang={lang} /></b>
                   {p !== null && !ok && (
                     <>
                       {" "}
-                      · You chose: <span className="wrong">{qq.options[p]}</span>
+                      · You chose: <span className="wrong"><Bi en={qq.options[p]} ur={qq.options_ur?.[p]} lang={lang} /></span>
                     </>
                   )}
                   {p === null && <> · Not answered</>}
@@ -189,7 +215,7 @@ export function Quiz({
       </div>
 
       <h2 className="quiz-q" dir="auto">
-        {fmtText(q.q)}
+        <Bi en={q.q} ur={q.q_ur} lang={lang} />
       </h2>
 
       <div className="quiz-opts">
@@ -203,7 +229,7 @@ export function Quiz({
           return (
             <button key={oi} className={cls} onClick={() => choose(oi)} disabled={answered} dir="auto">
               <span className="quiz-opt-l">{LETTERS[oi]}</span>
-              <span className="quiz-opt-t">{fmtText(o)}</span>
+              <span className="quiz-opt-t"><Bi en={o} ur={q.options_ur?.[oi]} lang={lang} /></span>
               {answered && oi === q.answer && <span className="quiz-opt-mk">✓</span>}
               {answered && oi === chosen && oi !== q.answer && <span className="quiz-opt-mk">✗</span>}
             </button>
@@ -213,7 +239,7 @@ export function Quiz({
 
       {answered && (
         <div className="quiz-why">
-          <div className="quiz-why-ans"><b>Correct answer:</b> {LETTERS[q.answer]}. {fmtText(q.options[q.answer])}</div>
+          <div className="quiz-why-ans"><b>Correct answer:</b> {LETTERS[q.answer]}. <Bi en={q.options[q.answer]} ur={q.options_ur?.[q.answer]} lang={lang} /></div>
           {q.why && <div className="quiz-why-txt"><b>Why:</b> {q.why}</div>}
         </div>
       )}

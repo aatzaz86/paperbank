@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, getPattern, listSubjects } from "@/lib/bank";
-import { buildQuiz, quizAvailable, buildDailyChallenge, todayKey, type QuizQuestion } from "@/lib/quiz";
+import { buildQuiz, quizAvailable, buildDailyChallenge, todayKey, quizHasUrdu, type QuizQuestion, type QuizLang } from "@/lib/quiz";
 import { getBest, getRecent, fmtClock } from "@/lib/quizStore";
 import type { Difficulty } from "@/lib/types";
 import { Quiz } from "./Quiz";
@@ -15,6 +15,11 @@ const DIFFS: { id: Difficulty | null; label: string }[] = [
   { id: "medium", label: "Medium" },
   { id: "hard", label: "Hard" },
 ];
+const LANGS: { id: QuizLang; label: string }[] = [
+  { id: "en", label: "English" },
+  { id: "ur", label: "اردو" },
+  { id: "both", label: "Both" },
+];
 
 export function QuizApp() {
   const all = useMemo(() => listSubjects().filter((s) => s.available), []);
@@ -25,6 +30,7 @@ export function QuizApp() {
   const [count, setCount] = useState(15);
   const [timed, setTimed] = useState(false);
   const [difficulty, setDifficulty] = useState<Difficulty | null>(null);
+  const [lang, setLang] = useState<QuizLang>("en");
   const [quiz, setQuiz] = useState<QuizQuestion[] | null>(null);
   const [run, setRun] = useState(0); // bumps on every new test so <Quiz> remounts with fresh state
   const [quizMeta, setQuizMeta] = useState<{ title: string; key: string }>({ title: "", key: "" });
@@ -47,6 +53,7 @@ export function QuizApp() {
 
   const key = board && cls && subject ? `${board}-${cls}-${subject}` : null;
   const entry = key ? all.find((s) => s.key === key) : null;
+  const hasUrdu = key ? quizHasUrdu(key) : false;
   const pattern = entry ? getPattern(subject!, cls!, board!) : null;
   const liveChapters = (pattern?.chapters ?? []).filter((c) => !c.excluded);
   const available = key && entry ? quizAvailable(key, chapters.length ? chapters : null, difficulty) : 0;
@@ -85,6 +92,7 @@ export function QuizApp() {
           title={quizMeta.title}
           subjectKey={quizMeta.key}
           timedTotal={timed && !quizMeta.key.startsWith("daily-") ? quiz.length * SEC_PER_Q : undefined}
+          lang={lang}
           onRestart={() => setQuiz(null)}
           onRetryWrong={(qs) => {
             if (qs.length) {
@@ -220,6 +228,24 @@ export function QuizApp() {
                   onClick={() => setDifficulty(d.id)}
                 >
                   {d.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Language */}
+        {key && hasUrdu && (
+          <div className="quiz-field">
+            <label>Language</label>
+            <div className="quiz-chips">
+              {LANGS.map((l) => (
+                <button
+                  key={l.id}
+                  className={`quiz-chip ${lang === l.id ? "on" : ""}`}
+                  onClick={() => setLang(l.id)}
+                >
+                  {l.label}
                 </button>
               ))}
             </div>

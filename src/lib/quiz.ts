@@ -3,7 +3,10 @@
 
 import { getCatalog, similar } from "./catalog";
 import { listSubjects } from "./bank";
+import { makeUrdu } from "./paperLang";
 import type { Difficulty, QItem } from "./types";
+
+export type QuizLang = "en" | "ur" | "both";
 
 export interface QuizQuestion {
   id: string;
@@ -12,6 +15,14 @@ export interface QuizQuestion {
   options: string[];
   answer: number; // index of the correct option after shuffling
   why: string;
+  q_ur?: string; // Urdu question text (when available)
+  options_ur?: (string | undefined)[]; // Urdu for each option, same order as `options`
+}
+
+/** True when a subject has Urdu translations, so the online test can offer an Urdu / Both view. */
+export function quizHasUrdu(key: string): boolean {
+  const cat = getCatalog(key);
+  return !!cat && Object.keys(cat.urdu).length > 0;
 }
 
 function shuffle<T>(a: T[], rand: () => number = Math.random): T[] {
@@ -81,6 +92,8 @@ export function buildQuiz(
   count: number,
   difficulty?: Difficulty | null,
 ): QuizQuestion[] {
+  const cat = getCatalog(key);
+  const urOf = cat ? makeUrdu(cat.urdu) : () => undefined;
   const chosen = shuffle(mcqPool(key, chapters, difficulty)).slice(0, count);
   return chosen.map((i) => {
     const opts = i.o!.map((text, idx) => ({ text, correct: idx === i.a }));
@@ -92,6 +105,8 @@ export function buildQuiz(
       options: sh.map((o) => o.text),
       answer: sh.findIndex((o) => o.correct),
       why: i.why ?? "",
+      q_ur: urOf(i.q),
+      options_ur: sh.map((o) => urOf(o.text)),
     };
   });
 }
@@ -116,10 +131,12 @@ export function buildDailyChallenge(count = 10): QuizQuestion[] {
   for (const key of pickSubjects) {
     const pool = mcqPool(key, null, null);
     if (!pool.length) continue;
+    const cat = getCatalog(key);
+    const urOf = cat ? makeUrdu(cat.urdu) : () => undefined;
     for (const i of shuffle(pool, rand).slice(0, perSubject)) {
       const opts = i.o!.map((text, idx) => ({ text, correct: idx === i.a }));
       const sh = shuffle(opts, rand);
-      out.push({ id: i.id, ch: i.ch ?? 0, q: i.q, options: sh.map((o) => o.text), answer: sh.findIndex((o) => o.correct), why: i.why ?? "" });
+      out.push({ id: i.id, ch: i.ch ?? 0, q: i.q, options: sh.map((o) => o.text), answer: sh.findIndex((o) => o.correct), why: i.why ?? "", q_ur: urOf(i.q), options_ur: sh.map((o) => urOf(o.text)) });
     }
   }
   return shuffle(out, rand).slice(0, count);
