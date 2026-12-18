@@ -2315,6 +2315,204 @@
    "a": 3,
    "why": "Falsifiability.",
    "status": "draft"
+  },
+  {
+   "id": "P9-C1-M22",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which of the following instruments is most suitable for measuring the thickness of a cardboard?",
+   "o": [
+    "Metre rule",
+    "Vernier Callipers",
+    "Micrometer screw gauge",
+    "Measuring tape"
+   ],
+   "a": 2,
+   "why": "A micrometer screw gauge measures very small thicknesses accurately (to 0.01 mm).",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M23",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 23,
+   "diff": "easy",
+   "q": "One femtometre is equal to:",
+   "o": [
+    "10¹⁵ m",
+    "10⁻⁹ m",
+    "10⁹ m",
+    "10⁻¹⁵ m"
+   ],
+   "a": 3,
+   "why": "femto = 10⁻¹⁵, so 1 fm = 10⁻¹⁵ m.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M24",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 23,
+   "diff": "easy",
+   "q": "A light year is the unit of which quantity?",
+   "o": [
+    "Speed",
+    "Light",
+    "Time",
+    "Distance"
+   ],
+   "a": 3,
+   "why": "A light year is the distance light travels in one year.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M25",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which of the following is a non-physical quantity?",
+   "o": [
+    "Distance",
+    "Temperature",
+    "Colour",
+    "Density"
+   ],
+   "a": 2,
+   "why": "Colour cannot be measured with an instrument; it is a non-physical (qualitative) quantity.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M26",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 23,
+   "diff": "medium",
+   "q": "While measuring with a (graduated) cylinder, which precaution is necessary?",
+   "o": [
+    "Note several readings looking from different directions",
+    "Find the zero error",
+    "The eye should be in line with the lower part of the curved (meniscus) surface",
+    "Read the lower level of the water surface"
+   ],
+   "a": 2,
+   "why": "Keeping the eye level with the bottom of the meniscus avoids parallax error.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M27",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "In which unit is the volume of water you use daily usually measured?",
+   "o": [
+    "Millilitre",
+    "Litre",
+    "Kilogram",
+    "Cubic metre"
+   ],
+   "a": 1,
+   "why": "Everyday volumes of water are commonly measured in litres.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M28",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 24,
+   "diff": "medium",
+   "q": "For what purpose is a displacement can used?",
+   "o": [
+    "Measuring the mass of a solid",
+    "Measuring the volume of a solid body",
+    "Measuring the volume of a liquid",
+    "Measuring the mass of a liquid"
+   ],
+   "a": 1,
+   "why": "A displacement (overflow) can measures the volume of an irregular solid by the water it displaces.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M29",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 24,
+   "diff": "medium",
+   "q": "Two rods of length 12.321 cm and 10.3 cm are placed side by side. What is the difference in their lengths (to the correct number of significant figures)?",
+   "o": [
+    "2.02 cm",
+    "2.021 cm",
+    "2.0 cm",
+    "2 cm"
+   ],
+   "a": 2,
+   "why": "12.321 − 10.3 = 2.021, but 10.3 has one decimal place, so the answer is rounded to 2.0 cm.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M30",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 24,
+   "diff": "medium",
+   "q": "Four students measured the diameter of a cylinder with Vernier Callipers. Which of the readings is correct?",
+   "o": [
+    "3.47 cm",
+    "3.475 cm",
+    "3.5 cm",
+    "3.4 cm"
+   ],
+   "a": 0,
+   "why": "Vernier Callipers read to 0.01 cm (two decimal places), so 3.47 cm is the only valid reading.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M31",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "q": "Which of the following lengths represents the thickness of a page of this book?",
+   "o": [
+    "6 × 10⁻²⁵ cm",
+    "1.2 × 10⁻¹⁵ m",
+    "1 × 10⁻⁴ cm",
+    "4 × 10⁻² m"
+   ],
+   "a": 2,
+   "why": "The others are atomic/nuclear or macroscopic sizes; a thin page is of the order of 10⁻⁴ cm.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-M32",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 24,
+   "diff": "hard",
+   "q": "On a Vernier Callipers, 10 equal Vernier-scale divisions are equal to 9 smallest main-scale divisions. If the smallest main-scale division is 0.5 mm, what is its Vernier constant (least count)?",
+   "o": [
+    "0.5 mm",
+    "0.1 mm",
+    "0.05 mm",
+    "0.001 mm"
+   ],
+   "a": 2,
+   "why": "Least count = smallest main-scale division ÷ number of Vernier divisions = 0.5 mm ÷ 10 = 0.05 mm.",
+   "status": "draft",
+   "ex": true
   }
  ],
  "short": [
@@ -3407,6 +3605,94 @@
    "q": "What is falsifiability?",
    "ans": "A theory is scientific only if it makes predictions that can be tested and could be proven false.",
    "status": "draft"
+  },
+  {
+   "id": "P9-C1-S16",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 24,
+   "diff": "medium",
+   "q": "Can a non-physical quantity be measured? If yes, how?",
+   "ans": "A non-physical quantity (such as intelligence, beauty or love) cannot be measured directly with an instrument in true physical units. It can only be judged or compared qualitatively against an agreed scale or standard (for example, intelligence by a test score), not by a real unit of measurement.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S17",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 24,
+   "diff": "easy",
+   "q": "What is measurement? Name its two parts.",
+   "ans": "Measurement is the process of comparing an unknown quantity with a known standard quantity called a unit. Its two parts are a numerical value (a number) and a unit, e.g. in 5 kg, '5' is the number and 'kg' is the unit.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S18",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "q": "Why is it necessary to fix a unit for measuring a quantity?",
+   "ans": "A fixed, agreed unit lets everyone express and compare a measurement in the same way, so results mean the same thing everywhere. Without a standard unit, a number alone (like '5') gives no definite idea of how large the quantity is.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S19",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "Name three base quantities and three derived quantities.",
+   "ans": "Base quantities: length, mass and time. Derived quantities: area, speed and density (each is obtained from base quantities).",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S20",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "Which SI unit would you use to state the height of your desk?",
+   "ans": "The metre (m), or its sub-multiple the centimetre (cm). A desk's height is about 0.75 m, i.e. 75 cm.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S21",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "easy",
+   "q": "Write the names and symbols of all the base units.",
+   "ans": "metre (m) for length, kilogram (kg) for mass, second (s) for time, ampere (A) for electric current, kelvin (K) for temperature, mole (mol) for amount of substance, and candela (cd) for luminous intensity.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S22",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "q": "Why are prefixes used? Name three multiple and three sub-multiple prefixes.",
+   "ans": "Prefixes are used to write very large or very small quantities briefly instead of long powers of ten. Multiples: kilo (10³), mega (10⁶), giga (10⁹). Sub-multiples: milli (10⁻³), micro (10⁻⁶), nano (10⁻⁹).",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-S23",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "q": "What do the following represent: (a) 5 Pm (b) 15 ns (c) 6 µs (d) 5 fs?",
+   "ans": "(a) 5 Pm = 5 petametre = 5 × 10¹⁵ m. (b) 15 ns = 15 nanosecond = 15 × 10⁻⁹ s. (c) 6 µs = 6 microsecond = 6 × 10⁻⁶ s. (d) 5 fs = 5 femtosecond = 5 × 10⁻¹⁵ s.",
+   "status": "draft",
+   "ex": true
   }
  ],
  "long": [
@@ -4527,6 +4813,118 @@
    "q": "Describe any four interdisciplinary fields of physics with one example of each.",
    "ans": "Biophysics (mechanics of cells), medical physics (X-ray, MRI, radiotherapy), astrophysics (celestial bodies), geophysics (earthquakes, Earth's magnetic field), climate physics (atmosphere, climate change), computational physics.",
    "status": "draft"
+  },
+  {
+   "id": "P9-C1-LA05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 26,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is meant by base quantities and derived quantities? Write the names and symbols of the base units.",
+   "ans": "Base quantities are the seven fundamental quantities that are not defined in terms of other quantities: length, mass, time, electric current, temperature, amount of substance and luminous intensity. Derived quantities are obtained by combining base quantities, e.g. area, volume, speed, density and force. The base units are: metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol) and candela (cd).",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LA06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 26,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Give three examples of derived units in SI and show how each is derived from the base units.",
+   "ans": "Three derived units: (1) Area — square metre (m²), from length × length. (2) Speed — metre per second (m s⁻¹), from length ÷ time. (3) Density — kilogram per cubic metre (kg m⁻³), from mass ÷ volume. Each derived unit is built by multiplying or dividing base units.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LA07",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 26,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the similarities and the differences between the Vernier Callipers and the micrometer screw gauge.",
+   "ans": "Similarities: both are length-measuring instruments more precise than a metre rule, both have a main scale and a second scale, and both can have a zero error that must be allowed for. Differences: the Vernier Callipers has a least count of 0.1 mm (0.01 cm) and measures lengths, internal and external diameters and depths; the micrometer screw gauge has a smaller least count of 0.01 mm and is used for very small thicknesses or diameters such as a wire or a sheet.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LA08",
+   "ch": 1,
+   "sec": "1.11",
+   "page": 26,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is the difference between accurate and precise measurement? Explain with examples.",
+   "ans": "An accurate measurement is one that is very close to the true (actual) value. A precise measurement is one in which repeated readings are very close to one another, whether or not they are close to the true value. For example, if the true length is 10.0 cm and readings are 9.9, 10.0 and 10.1 cm, they are accurate; if readings are 9.5, 9.5 and 9.6 cm they are precise (close together) but not accurate. Good measurement should be both accurate and precise.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LB06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the number of seconds in (a) one day (b) one week (c) one month, and express each answer in scientific notation.",
+   "ans": "(a) 1 day = 24 × 60 × 60 = 86400 s = 8.64 × 10⁴ s. (b) 1 week = 7 × 86400 = 604800 s = 6.048 × 10⁵ s. (c) 1 month (30 days) = 30 × 86400 = 2592000 s = 2.592 × 10⁶ s.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LB07",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Add or subtract the following and give the answer in scientific notation: (a) 4 × 10⁻⁴ kg + 3 × 10⁻⁵ kg  (b) 5.4 × 10⁻⁶ m − 3.2 × 10⁻⁵ m.",
+   "ans": "(a) 4 × 10⁻⁴ + 0.3 × 10⁻⁴ = 4.3 × 10⁻⁴ kg. (b) 0.54 × 10⁻⁵ − 3.2 × 10⁻⁵ = −2.66 × 10⁻⁵ m.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LB08",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 26,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Multiply or divide and give the answer in scientific notation: (a) (5 × 10⁴ m) × (3 × 10⁻² m)  (b) (6 × 10⁸ kg) ÷ (3 × 10⁴ m³).",
+   "ans": "(a) (5 × 3) × (10⁴ × 10⁻²) = 15 × 10² = 1.5 × 10³ m². (b) (6 ÷ 3) × (10⁸ ÷ 10⁴) = 2 × 10⁴ = 2.0 × 10⁴ kg m⁻³.",
+   "status": "draft",
+   "ex": true
+  },
+  {
+   "id": "P9-C1-LB09",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 26,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Solve and give the answer in scientific notation: (3 × 10² kg) × (4.0 km) ÷ (5 × 10² s²).",
+   "ans": "Convert 4.0 km = 4 × 10³ m. Then (3 × 10²)(4 × 10³) ÷ (5 × 10²) = (12 × 10⁵) ÷ (5 × 10²) = 2.4 × 10³ kg m s⁻².",
+   "status": "draft",
+   "ex": true
   }
  ]
 }

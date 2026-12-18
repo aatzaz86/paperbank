@@ -14,7 +14,7 @@ def roman_parts(t):
 
 SUBJECTS = {
     "physics": dict(prefix="P9", textbook="PCTB 2026-27, English medium",
-                    drafts=["scripts/drafts/physics9_ch1_3.py", "scripts/drafts/physics9_ch4_9.py"],
+                    drafts=["scripts/drafts/physics9_ch1_3.py", "scripts/drafts/physics9_ch4_9.py", "scripts/drafts/physics9_exercise.py"],
                     long_marks={"a": 4, "b": 5}, long_kind={"a": "descriptive", "b": "numerical"},
                     oldpapers="scripts/drafts/oldpapers_p9.py",
                     # 2022 was a smart-syllabus year in physics: any 4 of 8 short questions for 10 marks
