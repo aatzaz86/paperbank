@@ -86,8 +86,10 @@ function choose(c: string[], rand: () => number, pref?: Preference): string | nu
 }
 
 const TEXT = new WeakMap<QuestionBank, Map<string, string>>();
+const CONCEPT = new WeakMap<QuestionBank, Map<string, string>>();
 
-/** Leave out questions that ask nearly the same thing as one already in the paper (when anything else is left). */
+/** Leave out questions that ask nearly the same thing (by wording) or cover the same concept
+ *  (same board key, else same textbook section) as one already in the paper, when anything else is left. */
 function unlike(bank: QuestionBank, c: string[], used: Set<string>): string[] {
   if (!used.size) return c;
   let text = TEXT.get(bank);
@@ -95,8 +97,17 @@ function unlike(bank: QuestionBank, c: string[], used: Set<string>): string[] {
     text = new Map([...bank.mcq, ...bank.short, ...bank.long].map((q) => [q.id, q.q]));
     TEXT.set(bank, text);
   }
-  const taken = [...used].map((id) => text.get(id) ?? "");
-  const ok = c.filter((id) => !taken.some((t) => similar(t, text!.get(id) ?? "")));
+  let concept = CONCEPT.get(bank);
+  if (!concept) {
+    concept = new Map([...bank.mcq, ...bank.short, ...bank.long].map((q) => [q.id, q.sec ?? ""]));
+    CONCEPT.set(bank, concept);
+  }
+  const taken = [...used].map((id) => text!.get(id) ?? "");
+  const takenC = new Set([...used].map((id) => concept!.get(id)).filter(Boolean));
+  const ok = c.filter((id) => {
+    const cc = concept!.get(id) ?? "";
+    return !taken.some((t) => similar(t, text!.get(id) ?? "")) && !(cc && takenC.has(cc));
+  });
   return ok.length ? ok : c;
 }
 

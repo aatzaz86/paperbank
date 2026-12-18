@@ -308,6 +308,8 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
   };
   const topicsFor = (t: keyof TypeChapters) => topicsOfChapters(cat, chaptersFor(t));
   const taken: string[] = [];
+  const takenC = new Set<string>();
+  const conceptOf = (i: QItem) => i.key ?? i.sec ?? "";
   const spread = (pool: QItem[], n: number): QItem[] => {
     const byCh = new Map<number, QItem[]>();
     for (const i of shuffle(pool, rand)) byCh.set(i.ch ?? 0, [...(byCh.get(i.ch ?? 0) ?? []), i]);
@@ -317,9 +319,10 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
       for (const ch of order) {
         if (out.length >= n) break;
         const list = byCh.get(ch)!;
-        const k = list.findIndex((i) => !taken.some((t) => similar(t, i.q)));
+        // prefer a question that repeats neither the wording nor the concept (board key, else textbook section)
+        const k = list.findIndex((i) => !taken.some((t) => similar(t, i.q)) && !(conceptOf(i) && takenC.has(conceptOf(i))));
         const pick = k >= 0 ? list.splice(k, 1)[0] : list.shift();
-        if (pick) { out.push(pick); taken.push(pick.q); }
+        if (pick) { out.push(pick); taken.push(pick.q); if (conceptOf(pick)) takenC.add(conceptOf(pick)); }
       }
       order = order.filter((ch) => byCh.get(ch)!.length);
     }
