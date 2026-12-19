@@ -94,7 +94,7 @@ export default async function SubjectPage({
   ];
 
   return (
-    <div className="site">
+    <div className="pbsite">
       <JsonLd data={ld} />
       <SiteHeader />
       <Breadcrumb items={crumbs} />

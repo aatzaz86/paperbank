@@ -20,7 +20,7 @@ export default function ContactPage() {
     { name: "Contact Us", path: "/contact" },
   ];
   return (
-    <div className="site">
+    <div className="pbsite">
       <JsonLd data={breadcrumbLd(crumbs)} />
       <SiteHeader />
       <Breadcrumb items={crumbs} />

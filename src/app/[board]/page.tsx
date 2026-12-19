@@ -5,9 +5,9 @@ import "../site.css";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
-import { Breadcrumb } from "@/components/site/Breadcrumb";
+import { SiteScripts } from "@/components/site/SiteScripts";
 import { JsonLd } from "@/components/JsonLd";
-import { seoBoards, seoClasses, boardIdFromSlug } from "@/lib/seo";
+import { seoBoards, seoClasses, boardIdFromSlug, COMING_SOON_BOARDS } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const b = boardInfo(id);
   return pageMetadata({
     title: `${b.name} Past Papers & Model Papers 2027`,
-    description: `${b.name} board-pattern papers, model papers & online tests — every class (9–12) and subject, on the 2027 syllabus. Free to start on PaperBank.`,
+    description: `${b.name} board-pattern papers, model papers & online tests — every class and subject, on the 2027 syllabus. Free to start on PaperBank.`,
     path: `/${board}`,
     noBrand: true,
     keywords: [`${b.name} past papers`, `${b.name} model papers`, `${b.name} guess papers 2027`, `${b.name} online test`],
@@ -37,6 +37,8 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
   if (!id) notFound();
   const b = boardInfo(id);
   const classes = seoClasses(id);
+  const subjectPaperCount = classes.reduce((n, c) => n + c.subjects.filter((s) => s.available).length, 0);
+  const otherLive = seoBoards().filter((x) => x.id !== id);
 
   const faqs = [
     {
@@ -59,61 +61,136 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
   ];
 
   return (
-    <div className="site">
+    <div className="pbsite no-js">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
-      <SiteHeader />
-      <Breadcrumb items={crumbs} />
+      <SiteHeader variant="hero" />
 
-      <main className="doc doc-wide">
-        <h1>{b.name} Past Papers, Model Papers &amp; Online Tests (2027)</h1>
-        <p className="lede">
-          Generate board-pattern papers, model papers and chapter-wise tests for {b.full}. Every paper is built on the{" "}
-          {b.syllabus} and follows the exact marks distribution of the real examination. Used across {b.covers}.
-        </p>
-
-        {classes.map((c) => (
-          <section key={c.cls}>
-            <h2>
-              <Link href={c.path} className="inline" style={{ textDecoration: "none" }}>
-                {b.name} {c.title}
-              </Link>{" "}
-              <span style={{ fontWeight: 400, color: "var(--muted)", fontSize: 16 }}>— {c.context}</span>
-            </h2>
-            <div className="subj-grid">
-              {c.subjects.map((s) => (
-                <Link key={s.key} href={s.path} className={`subj-card ${s.available ? "" : "soon"}`}>
-                  <span className="t">{s.label}</span>
-                  <span className="m">
-                    {b.name} {c.title}
-                  </span>
-                  <span className="m">{s.available ? "Generate paper →" : "Coming soon"}</span>
-                </Link>
-              ))}
-            </div>
-          </section>
-        ))}
-
-        <div className="cta-box">
-          <h3>Create a {b.name} paper now</h3>
-          <p>Pick a class and subject above, or open the generator directly.</p>
-          <Link href="/generator" className="btn-primary">
-            Open Paper Generator →
-          </Link>
+      <section className="page-hero">
+        <div className="hero-bg" aria-hidden="true">
+          <div className="grid" />
+          <div className="glow g1" />
+          <div className="glow g2" />
         </div>
+        <div className="wrap">
+          <nav className="crumbs" aria-label="Breadcrumb">
+            <ol>
+              {crumbs.map((c, i) => (
+                <li key={c.path}>{i < crumbs.length - 1 ? <Link href={c.path}>{c.name}</Link> : <span>{c.name}</span>}</li>
+              ))}
+            </ol>
+          </nav>
+          <div className="ph-grid">
+            <div>
+              <h1>{b.name} Past Papers, Model Papers &amp; Online Tests (2027)</h1>
+              <p className="lede">
+                Generate board-pattern papers, model papers and chapter-wise tests for {b.full}. Every paper is built on the{" "}
+                {b.syllabus} and follows the exact marks distribution of the real examination.
+              </p>
+              <div className="cta-row">
+                <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
+                <Link href="/online-test" className="btn btn-lg btn-ghost">Student Online Test</Link>
+              </div>
+            </div>
+            <dl className="facts">
+              <div><dt>Classes</dt><dd>{classes.map((c) => c.cls).join(", ")}</dd></div>
+              <div><dt>Subject papers</dt><dd>{subjectPaperCount}+</dd></div>
+              <div><dt>Syllabus</dt><dd>2027</dd></div>
+              <div><dt>Download</dt><dd>PDF &amp; Word</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
 
-        <h2>Frequently Asked Questions</h2>
-        <div className="faq">
-          {faqs.map((f) => (
-            <details key={f.q}>
-              <summary>{f.q}</summary>
-              <div className="ans">{f.a}</div>
-            </details>
+      {/* Sticky class tabs */}
+      <div className="tabs">
+        <div className="wrap">
+          <ul>
+            {classes.map((c) => (
+              <li key={c.cls}><a href={`#cls-${c.cls}`}>{c.title}</a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <main className="classes">
+        <div className="wrap">
+          {classes.map((c) => (
+            <section key={c.cls} id={`cls-${c.cls}`} className="class-block">
+              <div className="class-head">
+                <h2>
+                  <Link href={c.path} style={{ color: "inherit", textDecoration: "none" }}>{b.name} {c.title}</Link>
+                </h2>
+                <p>{c.context} · {c.subjects.filter((s) => s.available).length} subjects</p>
+              </div>
+              <ul className="subj">
+                {c.subjects.map((s) => (
+                  <li key={s.key}>
+                    <Link href={s.path} className={s.available ? "" : "soon"}>
+                      {s.label}
+                      <span>{s.available ? "Generate paper →" : "Coming soon"}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           ))}
         </div>
       </main>
 
+      {/* Other boards */}
+      <section className="others">
+        <div className="wrap">
+          <div className="sec-head">
+            <h2>Other boards &amp; tools</h2>
+            <Link href="/generator" className="link-arrow">Open the generator</Link>
+          </div>
+          <ul className="mini-boards">
+            {otherLive.map((x) => (
+              <li key={x.id}>
+                <Link href={x.path}>{x.name}<span>{x.subjectCount}+ subject papers</span></Link>
+              </li>
+            ))}
+            {COMING_SOON_BOARDS.map((x) => (
+              <li key={x.id}>
+                <Link href={x.path}>{x.name}<span>Coming soon</span></Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* CTA band */}
+      <section className="band">
+        <div className="wrap band-in">
+          <div>
+            <h2>Create a {b.name} paper now</h2>
+            <p>Pick a class and subject above, or open the generator directly.</p>
+          </div>
+          <Link href="/generator" className="btn btn-lg">Open Paper Generator</Link>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="answers">
+        <div className="wrap ans-grid">
+          <div>
+            <p className="kicker">Answers</p>
+            <h2>{b.name} — frequently asked questions</h2>
+          </div>
+          <div className="faq">
+            {faqs.map((f) => (
+              <details key={f.q}>
+                <summary>{f.q}</summary>
+                <div className="ans">{f.a}</div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <SiteFooter />
       <StickyCta href="/generator" label="Create Paper" />
+      <SiteScripts />
     </div>
   );
 }

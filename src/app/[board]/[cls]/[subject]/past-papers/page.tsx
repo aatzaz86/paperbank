@@ -93,7 +93,7 @@ export default async function PastPapersPage({
   ];
 
   return (
-    <div className="site">
+    <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
       <SiteHeader />
       <Breadcrumb items={crumbs} />
