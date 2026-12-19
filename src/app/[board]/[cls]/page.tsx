@@ -66,7 +66,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
   ];
 
   return (
-    <div className="site">
+    <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
       <SiteHeader />
       <Breadcrumb items={crumbs} />

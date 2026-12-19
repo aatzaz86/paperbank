@@ -4,8 +4,9 @@ import "./site.css";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
+import { SiteScripts } from "@/components/site/SiteScripts";
 import { JsonLd } from "@/components/JsonLd";
-import { SITE, seoBoards, COMING_SOON_BOARDS } from "@/lib/seo";
+import { SITE, seoBoards, seoClasses, allSeoSubjects, COMING_SOON_BOARDS, titleLabel } from "@/lib/seo";
 import { pageMetadata, softwareAppLd, faqLd } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
@@ -28,185 +29,385 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FEATURES = [
-  { icon: "📝", title: "Exact Board Pattern", desc: "Every paper matches the real exam — same marks, sections, and pairing scheme from the official 2027 syllabus." },
+  { icon: "📝", title: "Exact Board Pattern", desc: "Every paper matches the real exam — same marks, sections and pairing scheme from the official 2027 syllabus." },
   { icon: "🎲", title: "Unlimited Papers", desc: "Generate a fresh paper on every click. No two papers are ever the same." },
-  { icon: "📚", title: "All Boards & Classes", desc: "Punjab, Federal and Sindh boards — Class 9 to 12, every subject, built on the latest syllabus." },
   { icon: "🖨️", title: "Print-Ready PDF & Word", desc: "Download clean, print-ready papers with proper Urdu fonts — ready for the classroom in seconds." },
-  { icon: "🌙", title: "English, Urdu & Both", desc: "Generate papers in English medium, Urdu medium, or bilingual — whatever your students need." },
-  { icon: "🎯", title: "Chapter-Wise Tests", desc: "Build full board papers, half-book tests, or chapter-wise class tests — one topic at a time." },
+  { icon: "🎯", title: "Chapter-Wise Tests", desc: "Build full board papers, half-book tests or chapter-wise class tests — one topic at a time." },
 ];
 
 const STEPS = [
-  { num: "1", title: "Choose Board, Class & Subject", desc: "Pick your board (Punjab, Federal, Sindh), class and subject from the menu." },
-  { num: "2", title: "Generate Your Paper", desc: "Click generate — a fresh board-pattern paper appears instantly, following the exact marks scheme." },
-  { num: "3", title: "Download & Print", desc: "Save it as a PDF or Word file, print it, or share it. Done in under a minute." },
+  { title: "Choose Board, Class & Subject", desc: "Pick your board, class and subject from the menu — Punjab, Federal, Sindh and PCTB textbooks." },
+  { title: "Generate Your Paper", desc: "Click generate — a fresh board-pattern paper appears instantly, following the exact marks scheme." },
+  { title: "Download & Print", desc: "Save it as a PDF or Word file, print it or share it. Done in under a minute." },
 ];
 
 const PRICING = [
-  { name: "Free", price: "Rs 0", period: "", features: ["1 paper per day", "All boards & subjects", "PDF download", "Chapter-wise tests"], cta: "Start Free", highlight: false },
-  { name: "Teacher", price: "Rs 299", period: "/month", features: ["Unlimited papers", "No watermark", "PDF & Word download", "Paper history", "Priority support"], cta: "Go Pro", highlight: true },
-  { name: "School", price: "Rs 1,499", period: "/month", features: ["Everything in Teacher", "5 teacher accounts", "School branding on papers", "Bulk generation"], cta: "Contact Us", highlight: false },
+  { name: "Free", price: "Rs 0", period: "", features: ["1 paper per day", "All boards & subjects", "PDF download", "Chapter-wise tests"], cta: "Start Free", href: "/generator", highlight: false },
+  { name: "Teacher", price: "Rs 299", period: "/month", features: ["Unlimited papers", "No watermark", "PDF & Word download", "Paper history", "Priority support"], cta: "Go Pro", href: "/generator", highlight: true },
+  { name: "School", price: "Rs 1,499", period: "/month", features: ["Everything in Teacher", "5 teacher accounts", "School branding on papers", "Bulk generation"], cta: "Contact Us", href: "/contact", highlight: false },
 ];
 
 const HOME_FAQS = [
-  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal and Sindh boards from Class 9 to 12, built on the official 2027 syllabus." },
+  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal and Sindh boards from Class 9 to 12, plus PCTB middle-school textbooks, built on the official 2027 syllabus." },
   { q: "Are the papers based on the latest 2027 syllabus?", a: "Yes. Every paper follows the official syllabus — ALP / Smart Syllabus for Punjab, the FBISE Assessment Framework for Federal, and the Sindh Uniform Examination Syllabus. Topics removed from the current syllabus are clearly marked." },
-  { q: "Is PaperBank free?", a: "You can generate your first paper free every day. For unlimited papers, no watermark, and Word downloads, upgrade to the Teacher or School plan." },
-  { q: "Which boards and classes are supported?", a: "PaperBank currently supports Punjab Board, Federal Board (FBISE) and Sindh boards, for Class 9, 10, 11 and 12, across all major subjects. More boards are being added." },
+  { q: "Is PaperBank free?", a: "You can generate your first paper free every day. For unlimited papers, no watermark and Word downloads, upgrade to the Teacher or School plan." },
+  { q: "Which boards and classes are supported?", a: "PaperBank currently supports Punjab Board, Federal Board (FBISE), Sindh boards and PCTB textbooks, for Class 6 to 12 across all major subjects. More boards are being added." },
   { q: "Can I download papers as PDF or Word?", a: "Yes. Every generated paper can be downloaded as a print-ready PDF or an editable Word file, with correct English and Urdu fonts." },
 ];
 
+/** Board → class → [subjectSlug, label] for the illustrative generator demo (real catalog data). */
+function demoSubjects(): Record<string, Record<string, [string, string][]>> {
+  const out: Record<string, Record<string, [string, string][]>> = {};
+  for (const id of ["punjab", "federal", "sindh"]) {
+    const classes = seoClasses(id);
+    if (!classes.length) continue;
+    out[id] = {};
+    for (const c of classes) {
+      out[id][String(c.cls)] = c.subjects.filter((s) => s.available).map((s) => [s.subject, titleLabel(s.label)]);
+    }
+  }
+  return out;
+}
+
 export default function HomePage() {
   const boards = seoBoards();
-  return (
-    <div className="site">
-      <JsonLd data={[softwareAppLd(), faqLd(HOME_FAQS)]} />
-      <SiteHeader />
+  const available = allSeoSubjects().filter((s) => s.available);
+  const classCount = new Set(available.map((s) => s.cls)).size;
+  const subjectPaperCount = available.length;
+  const demo = demoSubjects();
+  const demoBoards = Object.keys(demo);
 
-      <section className="hero">
-        <div className="hero-inner">
-          <div className="hero-badge">🇵🇰 Built for Pakistani Students &amp; Teachers</div>
-          <h1>
-            Board-Pattern Papers,<br />
-            <span className="hero-highlight">Generated in Seconds</span>
+  return (
+    <div className="pbsite no-js">
+      <JsonLd data={[softwareAppLd(), faqLd(HOME_FAQS)]} />
+      <a href="#main" className="skip">Skip to content</a>
+      <SiteHeader variant="hero" />
+
+      {/* Hero + illustrative generator */}
+      <section className="hero" id="main">
+        <div className="hero-bg" aria-hidden="true">
+          <div className="grid" />
+          <div className="glow g1" />
+          <div className="glow g2" />
+          <div className="glow g3" />
+        </div>
+        <div className="wrap hero-inner">
+          <span className="pill in-1">
+            <span className="dot" /> Built for Pakistani Students &amp; Teachers
+          </span>
+          <h1 className="in-2">
+            Board-Pattern Papers, <span className="hl">Generated in Seconds</span>
           </h1>
-          <p className="hero-sub">
+          <p className="lede in-3">
             Create exam papers, model papers and online tests for Punjab, Federal and Sindh boards —
             every class and subject, built on the official 2027 syllabus. Free to start.
           </p>
-          <div className="hero-cta">
-            <Link href="/generator" className="btn-primary btn-lg">
-              Create a Paper — Free →
-            </Link>
-            <Link href="#how" className="btn-ghost">
-              How it works
-            </Link>
+          <div className="cta-row in-4">
+            <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
+            <Link href="#how" className="btn btn-lg btn-ghost">How it works</Link>
           </div>
-          <p className="hero-note">
-            ✓ First paper free &nbsp; ✓ Print-ready PDF &amp; Word &nbsp; ✓ English, Urdu &amp; Both
-          </p>
+          <ul className="ticks in-4">
+            <li>First paper free</li>
+            <li>Print-ready PDF &amp; Word</li>
+            <li>English, Urdu &amp; Both</li>
+          </ul>
+
+          <div className="stage in-5">
+            <div className="app">
+              <div className="app-bar">
+                <i /><i /><i />
+                <span>paperbank.pk/generator</span>
+              </div>
+              <div className="app-body">
+                <form className="gen" id="gen">
+                  <h2>Generate a paper</h2>
+                  <fieldset className="field">
+                    <legend>Board</legend>
+                    <div className="seg-row">
+                      {demoBoards.map((id, i) => (
+                        <span key={id}>
+                          <input type="radio" name="board" id={`b-${id}`} value={id} defaultChecked={i === 0} />
+                          <label htmlFor={`b-${id}`}>{{ punjab: "Punjab", federal: "Federal", sindh: "Sindh" }[id] ?? id}</label>
+                        </span>
+                      ))}
+                    </div>
+                  </fieldset>
+                  <fieldset className="field">
+                    <legend>Class</legend>
+                    <div className="seg-row">
+                      {["9", "10", "11", "12"].map((c, i) => (
+                        <span key={c}>
+                          <input type="radio" name="cls" id={`c-${c}`} value={c} defaultChecked={i === 0} />
+                          <label htmlFor={`c-${c}`}>Class {c}</label>
+                        </span>
+                      ))}
+                    </div>
+                  </fieldset>
+                  <div className="field">
+                    <label htmlFor="subject">Subject</label>
+                    <select id="subject" name="subject" />
+                  </div>
+                  <fieldset className="field">
+                    <legend>Medium</legend>
+                    <div className="seg-row">
+                      <span><input type="radio" name="medium" id="m-en" value="en" defaultChecked /><label htmlFor="m-en">English</label></span>
+                      <span><input type="radio" name="medium" id="m-ur" value="ur" /><label htmlFor="m-ur">Urdu</label></span>
+                      <span><input type="radio" name="medium" id="m-both" value="both" /><label htmlFor="m-both">Both</label></span>
+                    </div>
+                  </fieldset>
+                  <button type="submit" className="btn">Generate paper</button>
+                  <p className="gen-note">
+                    A live preview. <Link href="/generator" id="openReal">Make the real paper →</Link>
+                  </p>
+                </form>
+
+                <div className="sheet-wrap">
+                  <div className="float f1">Marks scheme <b>matched</b></div>
+                  <div className="float f2"><b>PDF</b> + <b>Word</b></div>
+                  <div className="psheet done" id="psheet" aria-hidden="true">
+                    <div className="scan" />
+                    <div className="ph-top">
+                      <p className="ph-board" id="phBoard">Punjab Board · Class 9</p>
+                      <p className="ph-meta" id="phMeta">Subject · English medium</p>
+                    </div>
+                    <div className="ph-lines" id="phLines" />
+                    <span className="stamp">PaperBank · Illustration</span>
+                  </div>
+                  <div className="mini-row">
+                    <div className="mini">
+                      <p className="mini-k">Download</p>
+                      <div className="files"><span className="pdf">PDF</span><span className="doc">DOCX</span></div>
+                    </div>
+                    <div className="mini">
+                      <p className="mini-k">Language</p>
+                      <div className="langs"><span>English</span><span>اردو</span><span>Both</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
+
+      {/* Ticker */}
+      <div className="ticker" aria-hidden="true">
+        <div className="track">
+          {[0, 1].map((n) => (
+            <ul key={n}>
+              <li>Punjab Board</li><li>Federal Board (FBISE)</li><li>Sindh Boards</li><li>PCTB Textbooks</li>
+              <li>Class 6–12</li><li>English · Urdu · Both</li><li>PDF &amp; Word</li><li>2027 Syllabus</li>
+            </ul>
+          ))}
+        </div>
+      </div>
 
       {/* Boards */}
-      <section className="section" id="boards">
-        <h2 className="section-title">Choose Your Board</h2>
-        <p className="section-sub">Every major Pakistani board, with the exact 2027 paper pattern</p>
-        <div className="board-grid">
-          {boards.map((b) => (
-            <Link key={b.id} href={b.path} className="board-card" style={{ textDecoration: "none" }}>
-              <h3>{b.name}</h3>
-              <div className="cmeta">Class {b.classes.join(", ")}</div>
-              <div className="cmeta">{b.subjectCount}+ subject papers</div>
-              <div style={{ marginTop: 12 }}>
-                <span className="btn-secondary btn-sm" style={{ color: "var(--green)", borderColor: "var(--green)" }}>
-                  Explore {b.name} →
-                </span>
-              </div>
-            </Link>
-          ))}
-          {COMING_SOON_BOARDS.map((b) => (
-            <Link key={b.id} href={b.path} className="board-card" style={{ textDecoration: "none", opacity: 0.85 }}>
-              <h3>
-                {b.name} <span style={{ fontSize: 12, color: "var(--gold)", fontWeight: 700 }}>SOON</span>
-              </h3>
-              <div className="cmeta">Class 9, 10, 11, 12</div>
-              <div className="cmeta">Coming soon</div>
-              <div style={{ marginTop: 12 }}>
-                <span className="btn-secondary btn-sm" style={{ color: "var(--muted)", borderColor: "var(--line)" }}>
-                  Learn more →
-                </span>
-              </div>
-            </Link>
-          ))}
+      <section className="boards" id="boards">
+        <div className="wrap">
+          <div className="head-c">
+            <p className="kicker">Choose your board</p>
+            <h2>Every major Pakistani board, on the exact 2027 pattern</h2>
+            <p>Pick a board to see every class and subject we cover.</p>
+          </div>
+          <ul className="board-grid">
+            {boards.map((b) => (
+              <li key={b.id} className="rv">
+                <Link href={b.path} className="board">
+                  <div className="stackp" aria-hidden="true"><i /><i /><i /></div>
+                  <h3>{b.name}</h3>
+                  <span className="cls">Class {b.classes.join(", ")}</span>
+                  <p className="count">{b.subjectCount}+ subject papers</p>
+                  <span className="go">Explore {b.name}</span>
+                </Link>
+              </li>
+            ))}
+            {COMING_SOON_BOARDS.map((b) => (
+              <li key={b.id} className="rv">
+                <Link href={b.path} className="board soon">
+                  <div className="stackp" aria-hidden="true"><i /><i /><i /></div>
+                  <h3>{b.name} <span className="badge">SOON</span></h3>
+                  <span className="cls">Class 9, 10, 11, 12</span>
+                  <p className="count">Coming soon</p>
+                  <span className="go">Learn more</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* Features */}
-      <section className="section-alt">
-        <div className="section-alt-inner">
-          <h2 className="section-title">Why PaperBank?</h2>
-          <p className="section-sub">Built by teachers, for teachers</p>
-          <div className="feature-grid">
+      {/* Features (bento) */}
+      <section className="features">
+        <div className="wrap">
+          <div className="head-c">
+            <p className="kicker">Why PaperBank</p>
+            <h2>Built by teachers, for teachers</h2>
+          </div>
+          <div className="bento">
             {FEATURES.map((f) => (
-              <div key={f.title} className="feature-card">
-                <div className="feature-icon">{f.icon}</div>
+              <div key={f.title} className="card rv">
+                <div className="feat-ic" aria-hidden="true">{f.icon}</div>
                 <h3>{f.title}</h3>
                 <p>{f.desc}</p>
               </div>
             ))}
+            <div className="card rv">
+              <div className="feat-ic" aria-hidden="true">📚</div>
+              <h3>All Boards &amp; Classes</h3>
+              <p>Punjab, Federal, Sindh and PCTB — every subject, on the latest syllabus.</p>
+              <ul className="marks">
+                <li>Full board paper</li>
+                <li>Half-book test</li>
+                <li>Chapter-wise test</li>
+              </ul>
+            </div>
+            <div className="card rv">
+              <div className="feat-ic" aria-hidden="true">🌙</div>
+              <h3>English, Urdu &amp; Both</h3>
+              <p>Generate in any medium — correct Urdu fonts, right-to-left where it belongs.</p>
+              <div className="swap">
+                <span className="u1">Question</span>
+                <span className="arrow">→</span>
+                <span className="u2">سوال</span>
+              </div>
+            </div>
+            <div className="card c-cta c-wide rv">
+              <div>
+                <h3>Your first paper is free</h3>
+                <p>No sign-up required to try. Make a real board-pattern paper right now.</p>
+              </div>
+              <div className="cta-row" style={{ justifyContent: "flex-start", margin: 0 }}>
+                <Link href="/generator" className="btn">Create a Paper, Free</Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
+      {/* Numbers */}
+      <section className="numbers">
+        <div className="wrap nums">
+          <div className="rv"><b data-count={boards.length}>0</b><span>boards supported</span></div>
+          <div className="rv"><b data-count={classCount}>0</b><span>classes (6–12)</span></div>
+          <div className="rv"><b data-count={subjectPaperCount} data-suffix="+">0</b><span>subject papers</span></div>
+          <div className="rv"><b><em>1</em></b><span>free paper a day</span></div>
+        </div>
+      </section>
+
       {/* How it works */}
-      <section className="section" id="how">
-        <h2 className="section-title">How It Works</h2>
-        <p className="section-sub">Three steps — a ready paper in under a minute</p>
-        <div className="steps">
-          {STEPS.map((s) => (
-            <div key={s.num} className="step">
-              <div className="step-num">{s.num}</div>
-              <h3>{s.title}</h3>
-              <p>{s.desc}</p>
+      <section className="how" id="how">
+        <div className="wrap how-grid">
+          <div>
+            <p className="kicker">How it works</p>
+            <h2>A ready paper in under a minute</h2>
+            <ol className="steps">
+              {STEPS.map((s) => (
+                <li key={s.title}>
+                  <h3>{s.title}</h3>
+                  <p>{s.desc}</p>
+                </li>
+              ))}
+            </ol>
+            <Link href="/generator" className="btn">Open the generator</Link>
+          </div>
+          <figure className="sheet rv">
+            <div className="ph-top">
+              <p className="ph-board">Board-Pattern Paper</p>
+              <p className="ph-meta">Objective · Short · Long — marks matched</p>
             </div>
-          ))}
+            <div className="ph-lines">
+              <p className="ph-sec">Objective</p>
+              {[0, 1, 2, 3].map((i) => (
+                <div key={`o${i}`} className="ph-q" style={{ "--i": i } as React.CSSProperties}><b>{i + 1}.</b><i style={{ maxWidth: `${60 + (i * 11) % 30}%` }} /></div>
+              ))}
+              <p className="ph-sec">Short questions</p>
+              {[4, 5, 6].map((i) => (
+                <div key={`s${i}`} className="ph-q" style={{ "--i": i } as React.CSSProperties}><b>{i + 1}.</b><i style={{ maxWidth: `${55 + (i * 13) % 35}%` }} /></div>
+              ))}
+              <p className="ph-sec">Long questions</p>
+              {[7, 8].map((i) => (
+                <div key={`l${i}`} className="ph-q" style={{ "--i": i } as React.CSSProperties}><b>{i + 1}.</b><i style={{ maxWidth: `${70 + (i * 7) % 25}%` }} /></div>
+              ))}
+            </div>
+            <figcaption>Every section carries the official marks and attempt rules.</figcaption>
+          </figure>
         </div>
       </section>
 
       {/* Pricing */}
-      <section className="section-alt" id="pricing">
-        <div className="section-alt-inner">
-          <h2 className="section-title">Simple Pricing</h2>
-          <p className="section-sub">Start free, upgrade when you need more</p>
-          <div className="pricing-grid">
+      <section className="pricing" id="pricing">
+        <div className="wrap">
+          <div className="head-c">
+            <p className="kicker">Pricing</p>
+            <h2>Start free, upgrade when you need more</h2>
+          </div>
+          <div className="plans">
             {PRICING.map((p) => (
-              <div key={p.name} className={`price-card ${p.highlight ? "highlight" : ""}`}>
-                {p.highlight && <div className="price-badge">Most Popular</div>}
+              <div key={p.name} className={`plan rv${p.highlight ? " pop" : ""}`}>
+                {p.highlight && <span className="ribbon">Most Popular</span>}
                 <h3>{p.name}</h3>
-                <div className="price">
-                  {p.price}
-                  <span className="price-period">{p.period}</span>
-                </div>
+                <p className="price">{p.price}<small>{p.period}</small></p>
                 <ul>
-                  {p.features.map((f) => (
-                    <li key={f}>{f}</li>
-                  ))}
+                  {p.features.map((f) => <li key={f}>{f}</li>)}
                 </ul>
-                <Link href="/generator" className={p.highlight ? "btn-primary btn-block" : "btn-secondary btn-block"} style={p.highlight ? {} : { color: "var(--ink)", borderColor: "var(--line)" }}>
-                  {p.cta}
-                </Link>
+                <Link href={p.href} className={`btn${p.highlight ? "" : " btn-line"}`}>{p.cta}</Link>
               </div>
+            ))}
+          </div>
+          <p className="plan-note">Prices in PKR. Teacher and School plans are billed monthly and can be cancelled anytime.</p>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="answers" id="faq">
+        <div className="wrap ans-grid">
+          <div>
+            <p className="kicker">Answers</p>
+            <h2>Frequently asked questions</h2>
+            <p className="sub">Everything you need to know before your first paper.</p>
+          </div>
+          <div className="faq">
+            {HOME_FAQS.map((f) => (
+              <details key={f.q}>
+                <summary>{f.q}</summary>
+                <div className="ans">{f.a}</div>
+              </details>
             ))}
           </div>
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="section" id="faq">
-        <h2 className="section-title">Frequently Asked Questions</h2>
-        <p className="section-sub">Everything you need to know</p>
-        <div className="faq" style={{ maxWidth: 760, margin: "0 auto" }}>
-          {HOME_FAQS.map((f) => (
-            <details key={f.q}>
-              <summary>{f.q}</summary>
-              <div className="ans">{f.a}</div>
-            </details>
-          ))}
+      {/* Closing band + contact */}
+      <section className="closer">
+        <div className="closer-bg" aria-hidden="true"><div className="grid" /></div>
+        <div className="wrap closer-grid">
+          <div>
+            <h2>Ready to save hours every week?</h2>
+            <p>Join Pakistani teachers who create board papers in seconds, not hours. Your first paper is free — no sign-up needed.</p>
+            <div className="cta-row" style={{ justifyContent: "flex-start", margin: 0 }}>
+              <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
+            </div>
+          </div>
+          <div className="talk-card">
+            <h3>Talk to us</h3>
+            <a className="row" href={SITE.whatsapp}>
+              <span className="ic" aria-hidden="true">✆</span>
+              <span>WhatsApp<span>{SITE.whatsappDisplay}</span></span>
+            </a>
+            <a className="row" href={`mailto:${SITE.email}`}>
+              <span className="ic" aria-hidden="true">✉</span>
+              <span>Email<span>{SITE.email}</span></span>
+            </a>
+          </div>
         </div>
-      </section>
-
-      {/* CTA */}
-      <section className="cta-band">
-        <h2>Ready to Save Hours Every Week?</h2>
-        <p>Join Pakistani teachers who create board papers in seconds, not hours.</p>
-        <Link href="/generator" className="btn-primary btn-lg">
-          Create a Paper — Free →
-        </Link>
       </section>
 
       <SiteFooter />
       <StickyCta href="/generator" label="Create Paper" />
+
+      <script id="subjects" type="application/json" dangerouslySetInnerHTML={{ __html: JSON.stringify(demo) }} />
+      <SiteScripts />
     </div>
   );
 }

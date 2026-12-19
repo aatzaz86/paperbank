@@ -95,7 +95,7 @@ export default async function GuessPaperPage({
   ];
 
   return (
-    <div className="site">
+    <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
       <SiteHeader />
       <Breadcrumb items={crumbs} />

@@ -32,7 +32,7 @@ export function ComingSoonBoardPage({ board }: { board: CSB }) {
   ];
 
   return (
-    <div className="site">
+    <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
       <SiteHeader />
       <Breadcrumb items={crumbs} />

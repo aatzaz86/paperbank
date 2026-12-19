@@ -57,6 +57,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"
         />
+        {/* Marketing pages use Geist + Geist Mono (Awl & Edge design); the app keeps Hanken Grotesk. */}
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap"
+        />
         <JsonLd data={[organizationLd(), websiteLd()]} />
       </head>
       <body>{children}</body>
