@@ -403,8 +403,9 @@
      "sec": "4.2",
      "st": "cur",
      "key": "mitosis-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-MUL-G1",
       "2026-G1"
      ]
     },
@@ -1261,8 +1262,9 @@
      "sec": "8.1",
      "st": "cur",
      "key": "atp-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-MUL-G1",
       "2026-GUJ-G1"
      ]
     },
@@ -1345,8 +1347,9 @@
      "sec": "2.1",
      "st": "cur",
      "key": "biodiversity-importance",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -1362,8 +1365,9 @@
      "sec": "3.2",
      "st": "cur",
      "key": "nucleus-note",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -1427,8 +1431,9 @@
      "sec": "10.2",
      "st": "cur",
      "key": "vegetative-propagation-pros",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -1821,8 +1826,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "cell-cycle-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-MUL-G2",
       "2026-FSD-G1"
      ]
     },
@@ -2050,8 +2056,9 @@
      "sec": "2.1",
      "st": "cur",
      "key": "biodiversity-importance",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -2067,8 +2074,9 @@
      "sec": "3.2",
      "st": "cur",
      "key": "nucleus-note",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -2134,8 +2142,709 @@
      "sec": "10.2",
      "st": "cur",
      "key": "vegetative-propagation-pros",
+     "asked": 3,
+     "papers": [
+      "2026-MUL-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-MUL-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Multan",
+   "note": "BISE Multan 2026 1st annual, New Course / ALP (objective paper code 1463).",
+   "items": [
+    {
+     "id": "OP-2026-MUL-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The outermost layer of a root is:",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "root-outer-layer",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Endodermis",
+      "Epidermis",
+      "Pericycle",
+      "Xylem"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The types of reproduction are:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "reproduction-types",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-MUL-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Spores are produced in the:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "spores-in",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Xylem",
+      "Phloem",
+      "Pericycle",
+      "Sporangium"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-MUL-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The study of animals is called:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "zoology-branch",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Zoology",
+      "Botany",
+      "Microbiology",
+      "Anatomy"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-MUL-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Which taxon comes after class?",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "taxon-after-class",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Domain",
+      "Order",
+      "Kingdom",
+      "Phylum"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Which is the basic unit of life?",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "basic-unit-life",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Tissue",
+      "Organ",
+      "System",
+      "Cell"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-MUL-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The cell cycle has phases:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "cell-cycle-phases",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Five",
+      "Four",
+      "Two",
+      "Seven"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-MUL-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The smallest unit of matter is:",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "smallest-matter-unit",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Molecule",
+      "Cell",
+      "Tissue",
+      "Atom"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-MUL-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which is the general formula of carbohydrates?",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "carb-formula",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Cₙ(H₂O)ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-MUL-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The nature of an enzyme is:",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "enzyme-nature",
      "asked": 2,
      "papers": [
+      "2026-MUL-G1",
+      "2023-G1"
+     ],
+     "o": [
+      "Lipid",
+      "Carbohydrate",
+      "Protein",
+      "Vitamin"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-MUL-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The energy currency of a cell is:",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "energy-currency",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Water",
+      "Nucleotide",
+      "Protein",
+      "Lipid"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The process in which energy is used is:",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "energy-using-process",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "Diffusion",
+      "Osmosis",
+      "Facilitated diffusion",
+      "Active transport"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "State the difference between morphology and physiology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "morphology-physiology",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "What do you know about fossils?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "fossils-know",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Write two characteristics of a hypothesis.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "hypothesis-two-char",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Give two examples of a biological law.",
+     "ch": 1,
+     "sec": "1.7",
+     "st": "cur",
+     "key": "biological-law-examples",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write two characteristics of fungi.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "fungi-characteristics",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What do you know about classification?",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "classification-know",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Why are stem cells important for repair?",
+     "ch": 3,
+     "sec": "3.5",
+     "st": "cur",
+     "key": "stem-cells-repair",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What is meant by cytosol?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "cytosol-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What happens in the G-1 phase?",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "g1-phase",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define mitosis.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "mitosis-define",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G1",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Write the role of the lungs in the human body.",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "lungs-role",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What do you know about the shoot system of plants?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "shoot-system",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Differentiate between monosaccharides and disaccharides.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "mono-disaccharide",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is glycerol?",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "glycerol-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Write the names of two organisms that reproduce by binary fission.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "binary-fission-organisms",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "How are microspores produced in the pollen sac?",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "microspore-pollen",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define cofactor. Give an example.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "cofactor-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What is the use of enzymes in the paper-making industry?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "enzyme-paper-industry",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define photosynthesis.",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "photosynthesis-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is ATP?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "atp-define",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G1",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define alcoholic fermentation.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "alcoholic-fermentation",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define source. Give an example.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "source-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Write the reasons that produce a continuous column of water in the xylem.",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "water-column-reasons",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Write the definition of the pressure flow mechanism.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "pressure-flow",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Explain kingdom Protista.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "protista-explain",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-MUL-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write a note on the nucleus.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "nucleus-note",
+     "asked": 3,
+     "papers": [
+      "2026-MUL-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-MUL-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write a note on ribonucleic acid.",
+     "ch": 6,
+     "sec": "6.5",
+     "st": "cur",
+     "key": "rna-note",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-MUL-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Explain the mechanism of enzyme action.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "enzyme-action-mechanism",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-MUL-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Differentiate between xerophyte and halophyte.",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "xerophyte-halophyte",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-MUL-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Compare the advantages and disadvantages of vegetative propagation in plants.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "vegetative-propagation-pros",
+     "asked": 3,
+     "papers": [
+      "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -3511,8 +4220,9 @@
      "sec": "3.4",
      "st": "cur",
      "key": "liver-cell-functions",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-MUL-G2",
       "2026-GUJ-G2"
      ],
      "marks": 5,
@@ -4282,6 +4992,706 @@
    ]
   },
   {
+   "id": "2026-MUL-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Multan",
+   "note": "BISE Multan 2026 1st annual, New Course / ALP (objective paper code 1466).",
+   "items": [
+    {
+     "id": "OP-2026-MUL-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Substances that reduce the activity of an enzyme are:",
+     "ch": 7,
+     "sec": "7.5",
+     "st": "cur",
+     "key": "enzyme-reducers",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Lysozyme",
+      "NAD",
+      "Enzyme inhibitor",
+      "Coenzyme"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-MUL-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The energy released when one high-energy phosphate bond breaks is:",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "phosphate-bond-energy",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "7.3 kcal",
+      "5.3 kcal",
+      "6.3 kcal",
+      "4.3 kcal"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-MUL-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Xylem and phloem are collectively called:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "vascular-bundle-2",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Pericycle",
+      "Epidermis",
+      "Endodermis",
+      "Vascular bundle"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-MUL-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The gas released during respiration is:",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "respiration-gas",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "H₂",
+      "N₂",
+      "CO₂",
+      "O₂"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-MUL-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Reproduction in which the fusion of gametes takes place is:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "gamete-fusion-repro",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Asexual reproduction",
+      "Sexual reproduction",
+      "Cutting",
+      "Grafting"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The outermost whorl of a flower is:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "outermost-whorl",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Corolla",
+      "Calyx",
+      "Stamen",
+      "Carpel"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The study of tissues through a microscope is called:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "histology-study",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Morphology",
+      "Anatomy",
+      "Physiology",
+      "Histology"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-MUL-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Which taxon is divided further into orders?",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "class-into-orders",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Class",
+      "Order",
+      "Genus",
+      "Domain"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-MUL-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which structure holds together the adjacent cells of the primary wall?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "middle-lamella",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Secondary wall",
+      "Protoplasm",
+      "Middle lamella",
+      "Cellulose"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-MUL-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "After the S phase comes:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "after-s-phase",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "G1",
+      "G2",
+      "M",
+      "A"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The heart is an example of a/an:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "heart-example",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Organ",
+      "Cell",
+      "Tissue",
+      "System"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-MUL-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Which of these proteins transports oxygen?",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "oxygen-protein",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Insulin",
+      "Haemoglobin",
+      "Collagen",
+      "Keratin"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "State the difference between zoology and botany.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "zoology-botany",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Define deductions.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "deductions-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "What is meant by qualitative observations?",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "qualitative-observations",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "What is a control group in experiments?",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "control-group",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write two characteristics of kingdom Animalia.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "animalia-characteristics",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What are the bases of the five-kingdom classification system?",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "five-kingdom-bases",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "How do the vacuoles present in plant cells differ from those in animal cells?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "plant-animal-vacuole",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What are mesophyll cells? Write their function.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "mesophyll-cells",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What is synapsis?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "synapsis-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define cell cycle.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "cell-cycle-define",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define tissues and give an example.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "tissues-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Write the role of the stem in plants.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "stem-role",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What are proteins?",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "proteins-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Write two examples of monosaccharides.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "monosaccharide-examples",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Define tuber and give an example.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "tuber-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "How does ginger reproduce?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "ginger-reproduction",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Write two characteristics of enzymes.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "enzyme-two-char",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Define intracellular enzyme.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "intracellular-enzyme",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Write the importance of oxidation-reduction reactions.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "redox-importance",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "How is oxygen produced in photosynthesis?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "oxygen-photosynthesis",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is alcoholic fermentation?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "alcoholic-fermentation-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define nutrients.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "nutrients-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Differentiate between source and sink.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "source-sink",
+     "asked": 4,
+     "papers": [
+      "2026-MUL-G2",
+      "2025-G2",
+      "2025-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define mesophytes and give an example.",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "mesophytes-define",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-MUL-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define biodiversity. Explain its importance.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "biodiversity-importance",
+     "asked": 3,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-MUL-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write the functions of liver cells.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "liver-cell-functions",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-GUJ-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-MUL-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Explain the functions of carbohydrates.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "carbohydrate-functions",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-MUL-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Write a note on metabolism.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "metabolism-note",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-MUL-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "How does the process of exchange of gases occur in plants?",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "gas-exchange-plants",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-MUL-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "How does a bacterium reproduce by binary fission?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "bacteria-binary-fission",
+     "asked": 1,
+     "papers": [
+      "2026-MUL-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
    "id": "2025-G1",
    "year": 2025,
    "group": "I",
@@ -4643,8 +6053,9 @@
      "sec": "9.5",
      "st": "cur",
      "key": "source-sink",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-MUL-G2",
       "2025-G2",
       "2025-G1",
       "2023-G1"
@@ -5410,8 +6821,9 @@
      "sec": "9.5",
      "st": "cur",
      "key": "source-sink",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-MUL-G2",
       "2025-G2",
       "2025-G1",
       "2023-G1"
@@ -7369,8 +8781,9 @@
      "sec": "7.2",
      "st": "cur",
      "key": "enzyme-nature",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-MUL-G1",
       "2023-G1"
      ],
      "o": [
@@ -7889,8 +9302,9 @@
      "sec": "9.5",
      "st": "cur",
      "key": "source-sink",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-MUL-G2",
       "2025-G2",
       "2025-G1",
       "2023-G1"
