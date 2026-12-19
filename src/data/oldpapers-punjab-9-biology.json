@@ -373,8 +373,9 @@
      "sec": "3.2",
      "st": "cur",
      "key": "prokaryote-eukaryote",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-G1"
      ]
@@ -902,8 +903,9 @@
      "sec": "3.2",
      "st": "cur",
      "key": "golgi-apparatus",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -1182,8 +1184,9 @@
      "sec": "6.3",
      "st": "cur",
      "key": "amino-acid-types",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-GUJ-G1"
      ]
     },
@@ -1354,8 +1357,9 @@
      "sec": "2.1",
      "st": "cur",
      "key": "biodiversity-importance",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G1"
@@ -1572,8 +1576,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "lock-key-model",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-FSD-G1"
      ],
      "o": [
@@ -1656,8 +1661,9 @@
      "sec": "3.2",
      "st": "cur",
      "key": "golgi-apparatus",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
      ],
@@ -1894,8 +1900,9 @@
      "sec": "6.1",
      "st": "cur",
      "key": "biomolecules-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-FSD-G1",
       "2024-G1",
       "2022-G1"
@@ -1924,9 +1931,10 @@
      "sec": "10.1",
      "st": "cur",
      "key": "sexual-asexual",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SAH-G1",
+      "2026-RWP-G1",
       "2026-FSD-G1"
      ]
     },
@@ -2040,8 +2048,9 @@
      "sec": "9.3",
      "st": "cur",
      "key": "transpiration-pull-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-FSD-G1"
      ]
     },
@@ -2070,8 +2079,9 @@
      "sec": "2.1",
      "st": "cur",
      "key": "biodiversity-importance",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G1"
@@ -2494,9 +2504,10 @@
      "sec": "2.6",
      "st": "cur",
      "key": "fungi-characteristics",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ]
     },
@@ -2551,8 +2562,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "g1-phase",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1"
      ]
     },
@@ -2827,8 +2839,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "enzyme-action-mechanism",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1"
      ],
      "marks": 4,
@@ -3352,9 +3365,10 @@
      "sec": "10.1",
      "st": "cur",
      "key": "sexual-asexual",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SAH-G1",
+      "2026-RWP-G1",
       "2026-FSD-G1"
      ]
     },
@@ -3915,9 +3929,10 @@
      "sec": "2.6",
      "st": "cur",
      "key": "fungi-characteristics",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ]
     },
@@ -4276,6 +4291,713 @@
      "papers": [
       "2026-SGD-G1",
       "2026-GUJ-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-RWP-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Rawalpindi",
+   "note": "BISE Rawalpindi 2026 1st annual, New Course / ALP (objective paper code 5461).",
+   "items": [
+    {
+     "id": "OP-2026-RWP-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The oldest known fossil is:",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "cur",
+     "key": "oldest-fossil",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Bacteria",
+      "Cyanobacteria",
+      "Archaebacteria",
+      "Amoeba"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Why are fungi classified as heterotrophic organisms?",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "fungi-heterotroph",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "They absorb nutrients",
+      "They cannot make their own food",
+      "They have chitin in the cell wall",
+      "They reproduce by spores"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Which cell organelle is involved in the packaging and modification of proteins?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "golgi-apparatus",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Nucleus",
+      "Mitochondria",
+      "Golgi apparatus",
+      "Endoplasmic reticulum"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The stages of mitosis were discovered by:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "mitosis-stages-discovered",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Walther Flemming",
+      "Oscar Hertwig",
+      "Aristotle",
+      "Carl Linnaeus"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The pancreas produces the hormone:",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "pancreas-hormone",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Amylase",
+      "Lipase",
+      "Trypsin",
+      "Insulin"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Steroid hormones are made from:",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "steroid-source",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Protein",
+      "Carbohydrates",
+      "Lipids",
+      "Vitamins"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The lock and key model was proposed by:",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "lock-key-model",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Daniel Koshland",
+      "Watson",
+      "Emil Fischer",
+      "Crick"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The stages of photosynthesis are:",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "photosynthesis-stages",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "01",
+      "02",
+      "03",
+      "04"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "In which plants is strongly developed supporting (mechanical) tissue present?",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "skeleton-organs",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Xerophytes",
+      "Hydrophytes",
+      "Mesophytes",
+      "Halophytes"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The pores present in the bark of many stems are called:",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "bark-pores-called",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Stomata",
+      "Nuclear pores",
+      "Guard cells",
+      "Lenticels"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The potato reproduces by:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "potato-reproduce",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Stolon",
+      "Tuber",
+      "Rhizome",
+      "Bulb"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Garlic reproduces by:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "garlic-reproduce",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Tuber",
+      "Rhizome",
+      "Bulb",
+      "Corm"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define molecular biology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "molecular-biology-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "What are fossils?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "fossils-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Define pharmacology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "pharmacology-define",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Write the names of the four steps of the scientific method.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "four-steps-method",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Describe the taxonomic ranks.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "taxonomic-ranks-describe",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Define acellular.",
+     "ch": 2,
+     "sec": "2.7",
+     "st": "cur",
+     "key": "acellular-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Why is mitochondria called the powerhouse of the cell?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "mitochondria-powerhouse",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Define turgor pressure.",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "turgor-pressure",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What happens in the G1 phase?",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "g1-phase",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define meiosis.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "meiosis-define-only",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Write two examples of animal tissues.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "animal-tissues",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What are the roles of roots in plants?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "roots-roles",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define biomolecules.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "biomolecules-define",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-FSD-G1",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Differentiate between essential and non-essential amino acids.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "amino-acid-types",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Differentiate between sexual and asexual reproduction.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "sexual-asexual",
+     "asked": 3,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-RWP-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "How does yeast reproduce by budding?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "yeast-budding",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What are ribozymes?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "ribozymes-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Define coenzyme.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "coenzyme-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Write the importance of fermentation.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "fermentation-importance",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is glycolysis?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "glycolysis-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What are pigments?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "pigments-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define transpirational pull.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transpiration-pull-define",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "How do plants release excess carbon dioxide?",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "plants-release-co2",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "How do succulent organs make osmotic adjustments?",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "succulent-osmotic",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Describe kingdom Protista in detail.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "protista-detail",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Define plastids and also describe their types.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "plastids-types",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write the functions of lipids.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "lipid-functions",
+     "asked": 2,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Explain the mechanism of enzyme action.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "enzyme-action-mechanism",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "State the difference between passive and active transport in plants.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "passive-active-transport",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Compare cutting with grafting in plants.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "cutting-grafting",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1"
      ],
      "marks": 4,
      "part": "b"
@@ -5377,8 +6099,9 @@
      "sec": "3.2",
      "st": "cur",
      "key": "prokaryote-eukaryote",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-G1"
      ]
@@ -6292,9 +7015,10 @@
      "sec": "9.8",
      "st": "cur",
      "key": "osmosis-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-FSD-G2"
      ]
     },
@@ -6805,9 +7529,10 @@
      "sec": "4.3",
      "st": "cur",
      "key": "synapsis-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-MUL-G2"
      ]
     },
@@ -7039,8 +7764,9 @@
      "sec": "2.1",
      "st": "cur",
      "key": "biodiversity-importance",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G1"
@@ -7530,9 +8256,10 @@
      "sec": "4.3",
      "st": "cur",
      "key": "synapsis-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-MUL-G2"
      ]
     },
@@ -7704,9 +8431,10 @@
      "sec": "9.8",
      "st": "cur",
      "key": "osmosis-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-FSD-G2"
      ]
     },
@@ -7779,9 +8507,10 @@
      "sec": "6.4",
      "st": "cur",
      "key": "lipid-functions",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SGD-G2"
+      "2026-SGD-G2",
+      "2026-RWP-G1"
      ],
      "marks": 5,
      "part": "a"
@@ -7830,6 +8559,712 @@
      "asked": 1,
      "papers": [
       "2026-SGD-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-RWP-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Rawalpindi",
+   "note": "BISE Rawalpindi 2026 1st annual, New Course / ALP (objective paper code 5466).",
+   "items": [
+    {
+     "id": "OP-2026-RWP-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Ribozymes are basically found in the:",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "ribozymes-location",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Mitochondria",
+      "Ribosome",
+      "Nucleus",
+      "Centriole"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The energy currency of the cell is:",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "energy-currency-atp",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "TTP",
+      "CTP",
+      "GTP",
+      "ATP"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The special pores in bark are called:",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "bark-special-pores",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Stomata",
+      "Lenticels",
+      "Cuticle",
+      "Lacuna"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The evaporation of water from the surface of a plant is called:",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "water-evaporation",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Respiration",
+      "Photosynthesis",
+      "Transpiration",
+      "Transport"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "An example of a tuber is:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "tuber-example",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Potato",
+      "Ginger",
+      "Onion",
+      "Ferns"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The outermost whorl of a flower is:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "outermost-whorl2",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Gynoecium",
+      "Androecium",
+      "Corolla",
+      "Calyx"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The microscopic study of tissues is called:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "histology-micro",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Morphology",
+      "Histology",
+      "Cytology",
+      "Ecology"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Which of the following absorb carbon dioxide?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "co2-absorbers",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Decomposers",
+      "Fungi",
+      "Plants",
+      "Bacteria"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which of the following structures is involved in maintaining the shape of the cell?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "cell-shape-structure",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Centrioles",
+      "Nucleus",
+      "Lysosome",
+      "Cytoskeleton"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "During which phase does the DNA of each chromosome replicate?",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "dna-replication-phase",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "S phase",
+      "G1 phase",
+      "G2 phase",
+      "G0 phase"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The reproductive part of a plant is the:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "plant-reproductive-part",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Roots",
+      "Stem",
+      "Flower",
+      "Leaf"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Which of the following are the units of most lipids?",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "lipid-units",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Amino acids",
+      "Fatty acids and glycerol",
+      "Nucleotides",
+      "Simple sugars"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What is the scientific method?",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "scientific-method-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Define pathology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "pathology-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Define pharmacology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "pharmacology-define",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Differentiate between embryology and molecular biology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "embryology-molecular",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "What are viroids?",
+     "ch": 2,
+     "sec": "2.7",
+     "st": "cur",
+     "key": "viroids-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write two characteristics of kingdom Fungi.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "fungi-characteristics",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "What is cytosol?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "cytosol-what",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "How are prokaryotic cells different from eukaryotic cells?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "prokaryote-eukaryote",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-GUJ-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define synapsis.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "synapsis-define",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G2",
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Briefly describe asexual reproduction in plants.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "asexual-plants",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define mesophyll tissue.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "mesophyll-tissue-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What happens when we do hard work?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "hard-work",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What are the important functions of lipids?",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "lipid-important-functions",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Differentiate between sucrose and maltose.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "sucrose-maltose",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "How does the potato reproduce by tubers?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "potato-tuber",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Define calyx.",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "calyx-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is meant by metabolism?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "metabolism-meant",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Write the difference between intracellular and extracellular enzymes.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "intra-extra-enzyme",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Write the names of the subunits of ATP.",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "atp-subunits-names",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is meant by cellular respiration?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "cellular-respiration-meant",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define lactic acid fermentation.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "lactic-fermentation-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define osmosis.",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "osmosis-define",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G2",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Differentiate between transpiration and guttation.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transpiration-guttation",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Write the function of roots in plants.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "root-function-plants",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define biodiversity and also write its importance.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "biodiversity-importance",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write a note on the cell membrane.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "cell-membrane-note",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Explain the important groups of lipids.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "lipid-groups",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Explain the induced fit model of enzyme action.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "induced-fit-model",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Explain how the translocation of food occurs in plants.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "translocation-food",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Compare cutting and grafting in plants.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "cutting-grafting",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1"
      ],
      "marks": 4,
      "part": "b"
@@ -9616,8 +11051,9 @@
      "sec": "6.1",
      "st": "cur",
      "key": "biomolecules-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-FSD-G1",
       "2024-G1",
       "2022-G1"
@@ -12657,8 +14093,9 @@
      "sec": "6.1",
      "st": "cur",
      "key": "biomolecules-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-FSD-G1",
       "2024-G1",
       "2022-G1"
