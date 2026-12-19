@@ -900,9 +900,10 @@
      "sec": "3.2",
      "st": "cur",
      "key": "golgi-apparatus",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
      ],
      "o": [
       "Nucleus",
@@ -1033,9 +1034,10 @@
      "sec": "1.6",
      "st": "cur",
      "key": "scientific-method",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -1343,9 +1345,10 @@
      "sec": "2.1",
      "st": "cur",
      "key": "biodiversity-importance",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
      ],
      "marks": 4,
      "part": "a"
@@ -1359,9 +1362,10 @@
      "sec": "3.2",
      "st": "cur",
      "key": "nucleus-note",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -1423,11 +1427,719 @@
      "sec": "10.2",
      "st": "cur",
      "key": "vegetative-propagation-pros",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
      ],
      "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-FSD-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Faisalabad",
+   "note": "BISE Faisalabad 2026 1st annual, New Course / ALP (objective paper code 5463).",
+   "items": [
+    {
+     "id": "OP-2026-FSD-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The female reproductive structures of a flower are:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "flower-female-parts",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Petal",
+      "Stamen",
+      "Sepal",
+      "Carpel"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Some bacteria reproduce by:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "bacteria-reproduction",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Endospores",
+      "Budding",
+      "Bulb",
+      "Tuber"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Which epidermal cells contain chloroplasts?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "guard-cells-chloroplast",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Guard cells",
+      "Root hair cells",
+      "Cortex cells",
+      "Endodermal cells"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The tissue responsible for the transport of food in plants is:",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "food-transport-tissue",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Cortex",
+      "Endodermis",
+      "Xylem",
+      "Phloem"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Which wavelength of light does chlorophyll 'a' absorb?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "chlorophyll-absorption",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Green and yellow",
+      "Red and blue",
+      "Only orange",
+      "Only yellow"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The lock and key model was proposed by:",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "lock-key-model",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Robert Brown",
+      "Daniel Koshland",
+      "Emil Fischer",
+      "Ernst Haeckel"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Which protein is involved in the clotting of blood?",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "clotting-protein",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Insulin",
+      "Fibrin",
+      "Glucagon",
+      "Haemoglobin"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The control centre of the human body is the:",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "control-center",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Kidneys",
+      "Brain",
+      "Liver",
+      "Pancreas"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The phase in which sister chromatids separate is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "anaphase-chromatids",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Prophase",
+      "Metaphase",
+      "Telophase",
+      "Anaphase"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Which organelle modifies proteins and wraps them in membranes?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "golgi-apparatus",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Ribosomes",
+      "Nucleus",
+      "Golgi apparatus",
+      "Lysosomes"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Which kingdom contains only autotrophic organisms?",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "autotroph-kingdom",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Protista",
+      "Plantae",
+      "Fungi",
+      "Animalia"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The study of internal structures is:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "anatomy-branch",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Anatomy",
+      "Physiology",
+      "Morphology",
+      "Genetics"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define ecology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "ecology-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Define histology and give an example.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "histology-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Differentiate between theory and law.",
+     "ch": 1,
+     "sec": "1.7",
+     "st": "cur",
+     "key": "theory-law",
+     "asked": 4,
+     "papers": [
+      "2026-FSD-G1",
+      "2025-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Write the characteristics of a hypothesis.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "hypothesis-characteristics",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write the scientific name of the honeybee and the tiger.",
+     "ch": 2,
+     "sec": "2.8",
+     "st": "cur",
+     "key": "scientific-names-animals",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write two characteristics of kingdom Plantae.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "plantae-characteristics",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Write the function of the centriole.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "centriole-function",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "How is the matrix different from the stroma?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "matrix-stroma",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define cell cycle.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "cell-cycle-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "How are spindle fibres formed?",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "spindle-fibers",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "List the levels of organization from atom to cell.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "levels-atom-cell",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What is the role of the brain in humans?",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "brain-role",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What are biomolecules?",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "biomolecules-define",
+     "asked": 3,
+     "papers": [
+      "2026-FSD-G1",
+      "2024-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define amino acid.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "amino-acid-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Differentiate between sexual and asexual reproduction.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "sexual-asexual",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is sporangia?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "sporangia-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Compare prosthetic group and coenzyme.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "prosthetic-coenzyme",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Define the active site of an enzyme.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "active-site-define",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Write the definition of aerobic respiration.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "aerobic-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Where do the light reactions and dark reactions of photosynthesis occur?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "light-dark-reactions",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is meant by pigments?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "pigments-define",
+     "asked": 2,
+     "papers": [
+      "2026-FSD-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What are lenticels? Write their function.",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "lenticels-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Write the definition of transpirational pull.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transpiration-pull-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What is meant by active transport?",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "active-transport",
+     "asked": 2,
+     "papers": [
+      "2026-FSD-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define biodiversity and explain its importance.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "biodiversity-importance",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write a note on the nucleus.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "nucleus-note",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Define ribonucleic acid and describe its types.",
+     "ch": 6,
+     "sec": "6.5",
+     "st": "cur",
+     "key": "rna-types",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Explain enzyme inhibition.",
+     "ch": 7,
+     "sec": "7.5",
+     "st": "cur",
+     "key": "enzyme-inhibition",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Explain how plants transport water.",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "water-transport-explain",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Compare the advantages and disadvantages of vegetative propagation.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "vegetative-propagation-pros",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
      "part": "b"
     }
    ]
@@ -2668,9 +3380,10 @@
      "sec": "7.3",
      "st": "cur",
      "key": "active-site-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -2814,9 +3527,10 @@
      "sec": "6.5",
      "st": "cur",
      "key": "rna-types",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
      ],
      "marks": 4,
      "part": "a"
@@ -2830,9 +3544,10 @@
      "sec": "7.5",
      "st": "cur",
      "key": "enzyme-inhibition",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -2867,6 +3582,701 @@
       "2026-GUJ-G2"
      ],
      "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-FSD-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Faisalabad",
+   "note": "BISE Faisalabad 2026 1st annual, New Course / ALP (objective paper code 5462).",
+   "items": [
+    {
+     "id": "OP-2026-FSD-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The study of microorganisms is called:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "microbiology-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Plants",
+      "Animals",
+      "Microbiology",
+      "Physiology"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The term 'prokaryotic' was proposed by:",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "cur",
+     "key": "prokaryote-term",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "E. Chatton",
+      "Hooke",
+      "Brown",
+      "Darwin"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The protein that makes microtubules is:",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "tubulin-protein",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Actin",
+      "Tubulin",
+      "Haemoglobin",
+      "Keratin"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The phase during which crossing over occurs is:",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "crossing-over-phase",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Telophase-I",
+      "Anaphase-I",
+      "Metaphase-I",
+      "Prophase-I"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Organs combine to make:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "organs-form-system",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "A system",
+      "A tissue",
+      "A cell",
+      "A molecule"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "When two glucose molecules combine, which disaccharide is formed?",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "glucose-maltose",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Sucrose",
+      "Starch",
+      "Maltose",
+      "Glycogen"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The animal whose metabolic rate is high is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "high-metabolism-animal",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Cow",
+      "Hummingbird",
+      "Bull",
+      "Sheep"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "In ATP, the energy is present in:",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "atp-energy-bond",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "C-O",
+      "C-C",
+      "P-O",
+      "P-P"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "In plants, the xylem transports:",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "xylem-transports",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Lipid",
+      "Carbohydrate",
+      "Protein",
+      "Water"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Water enters the plant through the:",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "water-entry",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Root hair",
+      "Cortex",
+      "Xylem",
+      "Epidermis"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Spores are produced by:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "spores-producer",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Plants",
+      "Fungi",
+      "Animals",
+      "Algae"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "A collection of petals is called:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "corolla-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Corolla",
+      "Calyx",
+      "Carpel",
+      "Pistil"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "State the difference between histology and cytology.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "histology-cytology",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "What is meant by quantitative observations?",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "quantitative-observations",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Define the scientific method.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "scientific-method",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Why do scientists conduct experiments?",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "why-experiments",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "What are prions and viroids?",
+     "ch": 2,
+     "sec": "2.7",
+     "st": "cur",
+     "key": "prions-viroids",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write the scientific name of onion and potato.",
+     "ch": 2,
+     "sec": "2.8",
+     "st": "cur",
+     "key": "scientific-names-plants",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "For what function is the smooth endoplasmic reticulum responsible?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "smooth-er",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What are neurons? Write their function.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "neurons-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What are benign tumours?",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "benign-tumors",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "What happens in metaphase-I of meiosis?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "metaphase1",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Write the names of any two tissues of a leaf.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "leaf-tissues",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Write the role of roots in plants.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "roots-role",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Write the general structure of an amino acid.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "amino-general-structure",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What are carbohydrates?",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "carbohydrates-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "How does the gametophyte generation produce gametes?",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "gametophyte-gametes",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "How does a sporophyte form from a seed?",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "sporophyte-seed",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What are enzyme inhibitors?",
+     "ch": 7,
+     "sec": "7.5",
+     "st": "cur",
+     "key": "enzyme-inhibitors",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Define enzyme inhibition.",
+     "ch": 7,
+     "sec": "7.5",
+     "st": "cur",
+     "key": "enzyme-inhibition-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What is meant by redox reactions?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "redox-reactions",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Write the subunits (sub-parts) of an ATP molecule.",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "atp-subunits-write",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is meant by pigments?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "pigments-define",
+     "asked": 2,
+     "papers": [
+      "2026-FSD-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define osmosis.",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "osmosis-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is pericycle?",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "pericycle-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What is meant by transpiration?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transpiration-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Explain kingdom Fungi and kingdom Animalia in domain Eukarya.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "fungi-animalia",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Describe the structure and functions of mitochondria.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "mitochondria-structure",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write the functions of proteins.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "protein-functions",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Explain the different types of metabolism with examples.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "metabolism-types-examples",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "State the difference between mesophytes and hydrophytes.",
+     "ch": 9,
+     "sec": "9.8",
+     "st": "cur",
+     "key": "mesophyte-hydrophyte",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "How does budding occur in yeast?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "yeast-budding",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 4,
      "part": "b"
     }
    ]
@@ -3968,8 +5378,9 @@
      "sec": "1.7",
      "st": "cur",
      "key": "theory-law",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-FSD-G1",
       "2025-G2",
       "2022-G2",
       "2022-G1"
@@ -4647,8 +6058,9 @@
      "sec": "6.1",
      "st": "cur",
      "key": "biomolecules-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-FSD-G1",
       "2024-G1",
       "2022-G1"
      ]
@@ -7008,8 +8420,9 @@
      "sec": "9.4",
      "st": "cur",
      "key": "active-transport",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-FSD-G1",
       "2023-G2"
      ]
     },
@@ -7681,8 +9094,9 @@
      "sec": "6.1",
      "st": "cur",
      "key": "biomolecules-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-FSD-G1",
       "2024-G1",
       "2022-G1"
      ]
@@ -7731,8 +9145,9 @@
      "sec": "1.7",
      "st": "cur",
      "key": "theory-law",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-FSD-G1",
       "2025-G2",
       "2022-G2",
       "2022-G1"
@@ -8505,8 +9920,9 @@
      "sec": "1.7",
      "st": "cur",
      "key": "theory-law",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-FSD-G1",
       "2025-G2",
       "2022-G2",
       "2022-G1"
