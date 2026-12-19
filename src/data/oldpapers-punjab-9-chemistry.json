@@ -229,9 +229,10 @@
      "sec": "3.2",
      "st": "cur",
      "key": "ionic-melting-point",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G1"
+      "2026-G1",
+      "2026-FSD-G1"
      ],
      "o": [
       "KCl",
@@ -343,9 +344,10 @@
      "sec": "4.6",
      "st": "cur",
      "key": "avogadro-number",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-G1",
+      "2026-FSD-G1",
       "2025-G1",
       "2023-G1"
      ]
@@ -388,10 +390,11 @@
      "sec": "5.2",
      "st": "cur",
      "key": "bond-breaking-endothermic",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G2",
-      "2026-G1"
+      "2026-G1",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -504,9 +507,10 @@
      "sec": "9.3",
      "st": "cur",
      "key": "transition-element-properties",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G1"
+      "2026-G1",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -588,9 +592,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "lpg-cng-fullform",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G1"
+      "2026-G1",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -616,10 +621,11 @@
      "sec": "1.1",
      "st": "cur",
      "key": "branches-chemistry",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-G2",
       "2026-G1",
+      "2026-FSD-G1",
       "2022-G2"
      ],
      "marks": 5,
@@ -1095,9 +1101,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "glycogen-role",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -1222,10 +1229,11 @@
      "sec": "9.1",
      "st": "cur",
      "key": "sodium-chlorine-reaction",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G1",
-      "2026-G2"
+      "2026-G2",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -1396,9 +1404,10 @@
      "sec": "8.4",
      "st": "cur",
      "key": "atomic-radius-trend",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
      ],
      "marks": 5,
      "part": "a"
@@ -1415,6 +1424,717 @@
      "asked": 1,
      "papers": [
       "2026-GUJ-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-FSD-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Faisalabad",
+   "note": "BISE Faisalabad 2026 1st annual, New Course / ALP (objective paper code 5487).",
+   "items": [
+    {
+     "id": "OP-2026-FSD-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Which acid is not a food or a component of food?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "acid-not-food",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Formic acid",
+      "Citric acid",
+      "Tartaric acid",
+      "Ascorbic acid"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The horizontal rows present in the periodic table are called:",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "horizontal-rows",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Groups",
+      "Families",
+      "Blocks",
+      "Periods"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Which halogen acid is unstable at ordinary temperature?",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "halogen-acid-stability",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "HF",
+      "HBr",
+      "HCl",
+      "HI"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "People of which age are most affected by the pollution present in air?",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "pollution-age",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Youth",
+      "Middle-aged people",
+      "Children",
+      "Children and elderly people"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Which alkane will release the most heat on burning with oxygen?",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "alkane-combustion-heat",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Ethane",
+      "Propane",
+      "Iso-butane",
+      "Methane"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Which element is considered essential in organic compounds?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "organic-carbon",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "Oxygen",
+      "Nitrogen",
+      "Sulfur",
+      "Carbon"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "When the small visible particles of a substance are mixed in a solvent, what is formed?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "suspension-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "True or pure solution",
+      "Colloid",
+      "Suspension",
+      "Saturated solution"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "How do electrons maintain their existence outside the nucleus?",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "electrons-revolve",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "By keeping themselves stationary",
+      "By revolving around the nucleus",
+      "Because electrons have wave-like properties",
+      "A mechanical field around the nucleus keeps them away"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which ionic compound will have the highest melting point?",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "ionic-melting-point",
+     "asked": 2,
+     "papers": [
+      "2026-G1",
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "NaCl",
+      "KCl",
+      "LiCl",
+      "RbCl"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The molecular formula is equal to:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "molecular-empirical-relation",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "n × (empirical formula)",
+      "(empirical formula) / n",
+      "n + (empirical formula)",
+      "(empirical formula) − n"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The standard enthalpy required for the formation of carbon dioxide is:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "standard-enthalpy-co2",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "+ 420 kJ/mol",
+      "+ 666 kJ/mol",
+      "− 566 kJ/mol",
+      "− 393 kJ/mol"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The colour of CuSO₄·5H₂O is:",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "copper-sulfate-colour",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-FSD-G1"
+     ],
+     "o": [
+      "White",
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define suspension and give an example.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "suspension-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "How many neutrons are present in Bi (²¹⁰₈₃Bi)?",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "neutron-count",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "State the difference between atomic number and mass number.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "atomic-mass-number",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Define the duplet rule and the octet rule.",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "duplet-octet",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Which type of elements easily lose the electrons of their outer shell and which type easily gain them?",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "lose-gain-electrons",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Define empirical formula and give an example.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "empirical-formula-define",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Define molar mass and give an example.",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "molar-mass-define",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What is Avogadro's number? How is it represented?",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "avogadro-number",
+     "asked": 4,
+     "papers": [
+      "2026-G1",
+      "2026-FSD-G1",
+      "2025-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Why is the breaking of a bond an endothermic process?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "bond-breaking-endothermic",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "What is the role of glycogen in our body?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "glycogen-role",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define thermodynamics.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "thermodynamics",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What change occurs when cobalt chloride hexahydrate is heated?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "cobalt-chloride-heat",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "How is water gas converted into methane?",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "water-gas-methane",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What is formed when CaCO₃ reacts with HCl?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "caco3-hcl",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Why are the elements of the first group called electropositive metals?",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "electropositive-metals",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What is formed when sodium reacts with water?",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "sodium-water",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is an oxidizing agent? Give an example.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "oxidizing-agent",
+     "asked": 3,
+     "papers": [
+      "2026-FSD-G1",
+      "2025-G1",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Write the names of four alkali metals.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "alkali-metals-names",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Why is iodine found in the solid state at ordinary temperature?",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "iodine-solid",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Write two harmful effects of sulfur oxides (SOₓ) as pollutants.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "sox-effects",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "How is the excessive use of pesticides dangerous for birds?",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "pesticides-birds",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Write the names of two famous medicines that are in fact organic compounds.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "medicines-organic",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Write the structural formula and the dot-and-cross formula of methane.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "methane-structural-dotcross",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Write the reduction of alkyl halides.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "alkyl-halide-reduction",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define the given branches of chemistry: organic chemistry, inorganic chemistry, physical chemistry, environmental chemistry and biochemistry.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "branches-chemistry",
+     "asked": 4,
+     "papers": [
+      "2026-G2",
+      "2026-G1",
+      "2026-FSD-G1",
+      "2022-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "What is a shell? Explain the different shells and subshells present in an atom.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "shell-subshell",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Define covalent bond and tell the difference between polar and non-polar covalent bonds.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "covalent-polar-nonpolar",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Define Bronsted-Lowry acids and bases. Also give two examples of each.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "bronsted-lowry",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Define atomic radius, give an example, and write its trend in the periodic table.",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "atomic-radius-trend",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Write the harmful effects of: (i) carbon dioxide (ii) carbon monoxide.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "co2-co-effects",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G1"
      ],
      "marks": 4,
      "part": "b"
@@ -1522,9 +2242,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "cng-fullform",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G2"
+      "2026-G2",
+      "2026-FSD-G2"
      ],
      "o": [
       "Liquefied petroleum gas",
@@ -1565,9 +2286,10 @@
      "sec": "9.3",
      "st": "cur",
      "key": "copper-sulfate-colour",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G2"
+      "2026-G2",
+      "2026-FSD-G1"
      ],
      "o": [
       "Red",
@@ -1651,9 +2373,10 @@
      "sec": "8.4",
      "st": "cur",
      "key": "electronegativity-highest",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G2"
+      "2026-G2",
+      "2026-FSD-G2"
      ],
      "o": [
       "Chlorine",
@@ -1834,9 +2557,10 @@
      "sec": "5.2",
      "st": "cur",
      "key": "enthalpy-change",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-G2"
+      "2026-G2",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -1933,10 +2657,11 @@
      "sec": "9.1",
      "st": "cur",
      "key": "sodium-chlorine-reaction",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G1",
-      "2026-G2"
+      "2026-G2",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -2032,10 +2757,11 @@
      "sec": "1.1",
      "st": "cur",
      "key": "branches-chemistry",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-G2",
       "2026-G1",
+      "2026-FSD-G1",
       "2022-G2"
      ],
      "marks": 5,
@@ -2409,9 +3135,11 @@
      "sec": "2.2",
      "st": "cur",
      "key": "neutron-count",
-     "asked": 1,
+     "asked": 3,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G2",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -2483,9 +3211,10 @@
      "sec": "4.2",
      "st": "cur",
      "key": "empirical-formula-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -2513,10 +3242,11 @@
      "sec": "5.2",
      "st": "cur",
      "key": "bond-breaking-endothermic",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G2",
-      "2026-G1"
+      "2026-G1",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -2542,9 +3272,10 @@
      "sec": "5.1",
      "st": "cur",
      "key": "thermodynamics",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
      ]
     },
     {
@@ -2585,9 +3316,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "acid-carbonate-salt",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
      ]
     },
     {
@@ -2763,9 +3495,10 @@
      "sec": "2.1",
      "st": "cur",
      "key": "bohr-model",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
      ],
      "marks": 4,
      "part": "b"
@@ -2831,6 +3564,711 @@
      "asked": 1,
      "papers": [
       "2026-GUJ-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-FSD-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Faisalabad",
+   "note": "BISE Faisalabad 2026 1st annual, New Course / ALP (objective paper code 5484).",
+   "items": [
+    {
+     "id": "OP-2026-FSD-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The simplest alkane is:",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "simplest-alkane",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Methane",
+      "Ethane",
+      "Acetylene",
+      "Butane"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "CNG means:",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "cng-fullform",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Carbon nitrogen gas",
+      "Compressed natural gas",
+      "Combined nitrogen gas",
+      "Chemical neutral gas"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The molecular formula of ozone is:",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "ozone-formula",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "O₂",
+      "O₃",
+      "CO",
+      "CO₂"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The most basic oxide is:",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "basic-oxide",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Na₂O",
+      "Li₂O",
+      "MgO",
+      "CO"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The most reactive electronegative element is:",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "electronegativity-highest",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Oxygen",
+      "Chlorine",
+      "Fluorine",
+      "Nitrogen"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Oxalic acid is found in:",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "oxalic-acid-source",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Tomato",
+      "Orange",
+      "Tamarind",
+      "Spoiled milk"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The colour of CoCl₂·6H₂O is:",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "hydrated-cobalt-colour",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Blue",
+      "White",
+      "Pink",
+      "Green"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-FSD-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Enthalpy change is represented by:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "enthalpy-change-symbol",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "E",
+      "ΔE",
+      "H",
+      "ΔH"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The number of atoms in one gram of water is:",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "atoms-in-water",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "1.002 × 10²³",
+      "6.022 × 10²³",
+      "0.334 × 10²³",
+      "2.004 × 10²³"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The metal whose melting point is the highest is:",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "alkali-melting-point",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Li",
+      "Na",
+      "K",
+      "Rb"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-FSD-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The maximum number of electrons that can be accommodated in the 'd' subshell is:",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "d-subshell",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "02",
+      "06",
+      "08",
+      "10"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-FSD-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The polymer made by man is:",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "synthetic-polymer",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Starch",
+      "Polystyrene",
+      "Protein",
+      "Cellulose"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "To which state of matter do most of the material things present in this world belong?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "matter-state",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Name the scientists who discovered the proton and the neutron.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "proton-neutron-discovery",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "How many neutrons are present in Bi (²¹⁰₈₃Bi)?",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "neutron-count",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Define non-polar covalent bond and give an example.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "nonpolar-covalent",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write the dot-and-cross formula of ethane.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "ethane-dotcross",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Write the formulas of the compounds ammonium carbonate and bismuth sulfate.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "compound-formulas",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "What is the difference between a mole and molar mass?",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "mole-molar-mass",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Find the molar mass of C₁₂H₂₂O₁₁.",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "molar-mass-sucrose",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What is the difference between enthalpy and enthalpy change?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "enthalpy-change",
+     "asked": 2,
+     "papers": [
+      "2026-G2",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "How is the transition state written for a chemical reaction?",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "transition-state-write",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is meant by an endothermic reaction?",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "endothermic-define",
+     "asked": 2,
+     "papers": [
+      "2026-FSD-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define chemical equilibrium.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "chemical-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Write the reaction for the decomposition of CaCO₃.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "caco3-decomposition",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "When hydrochloric acid reacts with BaCO₃, which salt is formed?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "acid-carbonate-salt",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Why was atomic number chosen to arrange the elements in the periodic table?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "atomic-number-arrangement",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Write the reaction of sodium with chlorine.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "sodium-chlorine-reaction",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-G2",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Write two properties of transition elements.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transition-element-properties",
+     "asked": 2,
+     "papers": [
+      "2026-G1",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Write the uses of catalytic converters in vehicles.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "catalytic-converter",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Write the names of four halogen elements.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "halogen-names",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Write the harmful effects of ozone on human health.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "ozone-health",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "When SO₂ and NO₂ dissolve in rain, which acids are formed?",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "acid-rain-formation",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Why does a mixture of natural gas and air explode?",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "natural-gas-explosion",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Define catenation and give an example.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "catenation",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "LPG and CNG are abbreviations of what?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "lpg-cng-fullform",
+     "asked": 2,
+     "papers": [
+      "2026-G1",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-FSD-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define solution. Also briefly explain saturated and unsaturated solutions.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "solution-saturated",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write the important points of Bohr's atomic model.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "bohr-model",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Define intermolecular forces. Also explain the forces of dipole-dipole attraction.",
+     "ch": 3,
+     "sec": "3.7",
+     "st": "cur",
+     "key": "intermolecular-forces",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Write four differences between acids and bases.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "acid-base-difference",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-FSD-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is the modern periodic table? Write four properties of groups.",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "groups-properties",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-FSD-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Write four sources of air pollutants.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "air-pollutant-sources",
+     "asked": 1,
+     "papers": [
+      "2026-FSD-G2"
      ],
      "marks": 4,
      "part": "b"
@@ -3121,9 +4559,10 @@
      "sec": "4.6",
      "st": "cur",
      "key": "avogadro-number",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-G1",
+      "2026-FSD-G1",
       "2025-G1",
       "2023-G1"
      ]
@@ -3355,8 +4794,9 @@
      "sec": null,
      "st": "old",
      "key": "oxidizing-agent",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-FSD-G1",
       "2025-G1",
       "2022-G1"
      ]
@@ -4804,8 +6244,9 @@
      "sec": "5.3",
      "st": "cur",
      "key": "endothermic-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-FSD-G2",
       "2024-G1"
      ]
     },
@@ -6059,9 +7500,10 @@
      "sec": "4.6",
      "st": "cur",
      "key": "avogadro-number",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-G1",
+      "2026-FSD-G1",
       "2025-G1",
       "2023-G1"
      ]
@@ -7865,8 +9307,9 @@
      "sec": null,
      "st": "old",
      "key": "oxidizing-agent",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-FSD-G1",
       "2025-G1",
       "2022-G1"
      ]
@@ -8672,10 +10115,11 @@
      "sec": "1.1",
      "st": "cur",
      "key": "branches-chemistry",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-G2",
       "2026-G1",
+      "2026-FSD-G1",
       "2022-G2"
      ],
      "marks": 4,
