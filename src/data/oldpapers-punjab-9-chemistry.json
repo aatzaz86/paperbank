@@ -299,8 +299,9 @@
      "sec": "3.2.2",
      "st": "cur",
      "key": "coordinate-bond",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-GUJ-G2",
       "2026-G1",
       "2022-G2"
      ]
@@ -387,8 +388,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "bond-breaking-endothermic",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G2",
       "2026-G1"
      ]
     },
@@ -429,8 +431,10 @@
      "sec": "5.1",
      "st": "cur",
      "key": "reactants-products",
-     "asked": 1,
+     "asked": 3,
      "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
       "2026-G1"
      ]
     },
@@ -485,8 +489,9 @@
      "sec": "8.1",
      "st": "cur",
      "key": "periodic-significance",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G2",
       "2026-G1"
      ]
     },
@@ -706,6 +711,717 @@
    ]
   },
   {
+   "id": "2026-GUJ-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Gujranwala",
+   "note": "BISE Gujranwala 2026 1st annual, New Course / ALP (objective paper code 5487).",
+   "items": [
+    {
+     "id": "OP-2026-GUJ-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The empirical formula of acetylene is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "empirical-formula",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-G2"
+     ],
+     "o": [
+      "C₂H₂",
+      "CH",
+      "CH₂",
+      "C₆H₆"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The number of single bonds between carbon and hydrogen in ethane is:",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "ethane-bonds",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Which compound will be coloured?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "coloured-compound",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "KCl",
+      "BaCl₂",
+      "AlCl₃",
+      "NiCl₂"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The gases present in air that react during lightning are:",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "lightning-gases",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "N₂, H₂O",
+      "O₂, CO₂",
+      "N₂, O₂",
+      "O₂, H₂O"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The maximum number of electrons in the 'L' shell is:",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "shell-capacity",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2022-G2"
+     ],
+     "o": [
+      "2",
+      "12",
+      "18",
+      "8"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-GUJ-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "How many electrons can an atom of nitrogen gain to complete its outer shell?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "nitrogen-electrons",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-G2"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-GUJ-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The compound added to the soil to counter the harmful effects of acid rain is:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "acid-rain-neutralize",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "CaO",
+      "NaCl",
+      "CH₃COOH",
+      "H₂SO₄"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-GUJ-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The molecule in which a double covalent bond is found is:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "double-bond-molecule",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "Methane",
+      "Water",
+      "Carbon dioxide",
+      "Chlorine gas"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The natural source of acetic acid is:",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "organic-acid-source",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "Vinegar",
+      "Lemon",
+      "Tomato",
+      "Tamarind"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "A complex organic compound is:",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "complex-organic",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "Methane",
+      "Carbonates",
+      "Diamond",
+      "Protein"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-GUJ-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The reaction with the lowest activation energy is:",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "activation-energy",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "H₂ + ½O₂ → H₂O",
+      "C + O₂ → CO₂",
+      "NaCl + AgNO₃ → AgCl + NaNO₃",
+      "H₂ + I₂ → 2HI"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "Mercury is:",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "element-define",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "An element",
+      "A compound",
+      "A mixture",
+      "A molecule"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "What is meant by a true solution? Give an example.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "true-solution",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Who discovered the proton and the electron?",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "proton-electron-discovery",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "How will you compare the atomic sizes of magnesium (Mg) and chlorine (Cl)?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "atomic-size-compare",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Define double covalent bond and give an example.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "double-covalent-bond",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "How are metals conductors of heat?",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "cur",
+     "key": "metal-conductivity",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What are reactants and products? Give an example.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "reactants-products",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Find the molar mass of H₃PO₄.",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "molar-mass",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Write the chemical formulas of barium nitride and calcium chloride.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "ionic-formula",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What is the role of glycogen in the body?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "glycogen-role",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define aerobic reaction.",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "aerobic-reaction",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is heat content?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "heat-content",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define equilibrium.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "equilibrium-define",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define static equilibrium.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "static-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Prove that HSO₄⁻ is a Bronsted-Lowry acid.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "bronsted-lowry-acid",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Do you expect calcium to be more reactive than sodium?",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "reactivity-compare",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "In the third period, which element has the largest atomic radius and which has the smallest?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "atomic-radius-period",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Which noble gas should have the lowest boiling point and why?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "noble-gas-boiling",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Write the chemical reaction of sodium with chlorine.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "sodium-chlorine-reaction",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What is meant by transition elements?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transition-element-define",
+     "asked": 5,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2025-G2",
+      "2025-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is the most important objective of environmental education?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "environmental-education",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Name two pollutants that are added to the atmosphere by the burning of fossil fuels.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "fossil-fuel-pollutants",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What is a structural formula? Write the structural formula of methane.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "structural-formula",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is the systematic method of naming organic compounds?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "iupac-nomenclature",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What are the names of alkanes containing two and three carbons?",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "alkane-names",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Write five differences between compounds and mixtures.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "compound-vs-mixture",
+     "asked": 4,
+     "papers": [
+      "2026-GUJ-G1",
+      "2025-G1",
+      "2024-G1",
+      "2023-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-GUJ-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write a note on the discovery of the neutron.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "neutron-discovery",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-GUJ-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write any five properties of metals.",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "cur",
+     "key": "metal-properties",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-GUJ-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "How does sulfuric acid react with the following compounds: NH₄Cl, NH₄NO₃, MgO, MgCO₃?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "sulfuric-acid-reactions",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-GUJ-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Define atomic radius. Explain the change in atomic radius across periods and groups.",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "atomic-radius-trend",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-GUJ-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Write the harmful effects of NOₓ and SOₓ.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "nox-sox-effects",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
    "id": "2026-G2",
    "year": 2026,
    "group": "II",
@@ -763,8 +1479,9 @@
      "sec": "4.2",
      "st": "cur",
      "key": "empirical-formula",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G1",
       "2026-G2"
      ],
      "o": [
@@ -826,8 +1543,9 @@
      "sec": "1.3",
      "st": "cur",
      "key": "colloid",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G2",
       "2026-G2"
      ],
      "o": [
@@ -889,8 +1607,10 @@
      "sec": "8.3",
      "st": "cur",
      "key": "nitrogen-electrons",
-     "asked": 1,
+     "asked": 3,
      "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
       "2026-G2"
      ],
      "o": [
@@ -1128,8 +1848,9 @@
      "sec": "6.1",
      "st": "cur",
      "key": "reversible-reaction",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G2",
       "2026-G2"
      ]
     },
@@ -1212,8 +1933,9 @@
      "sec": "9.1",
      "st": "cur",
      "key": "sodium-chlorine-reaction",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G1",
       "2026-G2"
      ]
     },
@@ -1396,6 +2118,719 @@
      "asked": 1,
      "papers": [
       "2026-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-GUJ-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Gujranwala",
+   "note": "BISE Gujranwala 2026 1st annual, New Course / ALP (objective paper code 5488).",
+   "items": [
+    {
+     "id": "OP-2026-GUJ-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "In one gram there are ____ atomic mass units:",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "amu-gram",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "1 amu",
+      "10²³ amu",
+      "6.022 × 10²³ amu",
+      "6.022 × 10²² amu"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "In organic compounds, carbon forms a ____ bond:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "carbon-covalent",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "Ionic bond",
+      "Covalent bond",
+      "Electrostatic",
+      "Metallic bond"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The strongest mutual attraction between atoms is present in:",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "atomic-attraction",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "Mg",
+      "Ca",
+      "Sr",
+      "Ba"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "In the equation NaCl + AgNO₃ → AgCl + NaNO₃, the given reaction is of which type?",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "irreversible-reaction",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "Irreversible",
+      "Reversible",
+      "Cracking",
+      "Addition reaction"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-GUJ-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "In which isotope of oxygen are the numbers of electrons, protons and neutrons equal?",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "isotope-oxygen",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "O¹⁷",
+      "O¹⁸",
+      "O¹⁶",
+      "O¹⁵"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "An atom of nitrogen can gain ____ electrons in its outer shell:",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "nitrogen-electrons",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-G2"
+     ],
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-GUJ-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The pH range of acid rain is:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "acid-rain-ph",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "2.2 - 3",
+      "1.1 - 2",
+      "4.2 - 4.4",
+      "7.5 - 8"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The weakest bond is:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "weakest-bond",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "C - C",
+      "Cl - Cl",
+      "O - O",
+      "F - F"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-GUJ-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "When calcium hydroxide is dissolved in water, how many hydroxyl ions are formed?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "hydroxyl-ions",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "4",
+      "2",
+      "Zero",
+      "3"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-GUJ-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The general formula of an alkene is:",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "alkene-general-formula",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₁",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₂"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-GUJ-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The unit of enthalpy is:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "enthalpy-unit",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "Joule",
+      "Mole",
+      "Kilojoule per mole",
+      "Metre per second"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-GUJ-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "A colloidal solution is:",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "colloid",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-G2"
+     ],
+     "o": [
+      "Milk",
+      "Slaked lime solution",
+      "Vinegar",
+      "Silver chloride mixture in water"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Write the scope of biochemistry.",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "biochemistry-scope",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Find the number of neutrons in bismuth (²¹⁰₈₃Bi).",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "neutron-count",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Why is it said that almost all the mass of an atom is present inside its nucleus?",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "nucleus-mass",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Show the coordinate covalent bond in H₃O⁺.",
+     "ch": 3,
+     "sec": "3.2.2",
+     "st": "cur",
+     "key": "coordinate-bond",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "How can you prove that the covalent bond present in an HCl molecule is polar in nature?",
+     "ch": 3,
+     "sec": "3.2.2",
+     "st": "cur",
+     "key": "polar-covalent",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2025-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is the difference between a mole and Avogadro's number?",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "mole-avogadro",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Define empirical formula and write any one example.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "empirical-formula-define",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What are reactants and products?",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "reactants-products",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Why is the breaking of a bond an endothermic process?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "bond-breaking-endothermic",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define enthalpy and write its units.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "enthalpy-define",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is thermodynamics?",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "thermodynamics",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What is a reversible reaction? Give an example.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "reversible-reaction",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What is the difference between dynamic equilibrium and static equilibrium?",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "dynamic-static-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "When hydrochloric acid (HCl) reacts with barium carbonate (BaCO₃), which salt is formed?",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "acid-carbonate-salt",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "What is the significance of the word 'periodic'?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "periodic-significance",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Why does the size of the atom increase as we move from top to bottom in the periodic table?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "atomic-size-group",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "How is ammonia gas formed?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "ammonia-formation",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What are transition elements?",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "transition-element-define",
+     "asked": 5,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2025-G2",
+      "2025-G1",
+      "2022-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What are halogens?",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "halogens-define",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is the most important objective of environmental education?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "environmental-education",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Which gases play their role in the formation of acid rain?",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "acid-rain-gases",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define hydrocarbons.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "hydrocarbons-define",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Write the structural formula of methane.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "structural-formula",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What is meant by IUPAC nomenclature?",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "iupac-nomenclature",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-GUJ-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "What is a mixture? Write its four properties.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "mixture-properties",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-GUJ-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write a note on Bohr's atomic model.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "bohr-model",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-GUJ-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write five properties of metals.",
+     "ch": 3,
+     "sec": "3.3",
+     "st": "cur",
+     "key": "metal-properties",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-GUJ-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Explain Arrhenius's concept of acids and bases with examples.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "arrhenius-concept",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-GUJ-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is meant by the periodic table? How are the elements divided into blocks in the periodic table?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "periodic-blocks",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-GUJ-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "What is the atmosphere? Write the major and minor components of the atmosphere.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "atmosphere-composition",
+     "asked": 1,
+     "papers": [
+      "2026-GUJ-G2"
      ],
      "marks": 4,
      "part": "b"
@@ -1747,8 +3182,10 @@
      "sec": "9.3",
      "st": "cur",
      "key": "transition-element-define",
-     "asked": 3,
+     "asked": 5,
      "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
       "2025-G2",
       "2025-G1",
       "2022-G2"
@@ -1810,8 +3247,9 @@
      "sec": "3.2.2",
      "st": "cur",
      "key": "polar-covalent",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-GUJ-G2",
       "2025-G1",
       "2022-G2"
      ]
@@ -2045,8 +3483,9 @@
      "sec": "1.5",
      "st": "cur",
      "key": "compound-vs-mixture",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-GUJ-G1",
       "2025-G1",
       "2024-G1",
       "2023-G2"
@@ -2483,8 +3922,10 @@
      "sec": "9.3",
      "st": "cur",
      "key": "transition-element-define",
-     "asked": 3,
+     "asked": 5,
      "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
       "2025-G2",
       "2025-G1",
       "2022-G2"
@@ -3243,8 +4684,9 @@
      "sec": "8.4",
      "st": "cur",
      "key": "atomic-radius-period",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G1",
       "2024-G1"
      ]
     },
@@ -3517,8 +4959,9 @@
      "sec": "1.5",
      "st": "cur",
      "key": "compound-vs-mixture",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-GUJ-G1",
       "2025-G1",
       "2024-G1",
       "2023-G2"
@@ -5727,8 +7170,9 @@
      "sec": "1.5",
      "st": "cur",
      "key": "compound-vs-mixture",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-GUJ-G1",
       "2025-G1",
       "2024-G1",
       "2023-G2"
@@ -6620,8 +8064,9 @@
      "sec": "2.1",
      "st": "cur",
      "key": "shell-capacity",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-GUJ-G1",
       "2022-G2"
      ],
      "o": [
@@ -6941,8 +8386,10 @@
      "sec": "9.3",
      "st": "cur",
      "key": "transition-element-define",
-     "asked": 3,
+     "asked": 5,
      "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
       "2025-G2",
       "2025-G1",
       "2022-G2"
@@ -6957,8 +8404,9 @@
      "sec": "3.2.3",
      "st": "cur",
      "key": "coordinate-bond",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-GUJ-G2",
       "2026-G1",
       "2022-G2"
      ]
@@ -6987,8 +8435,9 @@
      "sec": "3.2.2",
      "st": "cur",
      "key": "polar-covalent",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-GUJ-G2",
       "2025-G1",
       "2022-G2"
      ]
