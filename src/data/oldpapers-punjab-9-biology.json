@@ -281,8 +281,9 @@
      "sec": "1.6",
      "st": "cur",
      "key": "scientific-method-steps",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-SAH-G1",
       "2026-G1",
       "2024-G2",
       "2023-G2"
@@ -1333,8 +1334,9 @@
      "sec": "9.3",
      "st": "cur",
      "key": "stomatal-transpiration",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-SAH-G1",
       "2026-GUJ-G1"
      ]
     },
@@ -1431,8 +1433,9 @@
      "sec": "10.2",
      "st": "cur",
      "key": "vegetative-propagation-pros",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-SAH-G1",
       "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
@@ -1913,8 +1916,9 @@
      "sec": "10.1",
      "st": "cur",
      "key": "sexual-asexual",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-SAH-G1",
       "2026-FSD-G1"
      ]
     },
@@ -1970,8 +1974,9 @@
      "sec": "8.3",
      "st": "cur",
      "key": "aerobic-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-SAH-G1",
       "2026-FSD-G1"
      ]
     },
@@ -2041,8 +2046,9 @@
      "sec": "9.2",
      "st": "cur",
      "key": "active-transport",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-SAH-G1",
       "2026-FSD-G1",
       "2023-G2"
      ]
@@ -2126,8 +2132,9 @@
      "sec": "9.4",
      "st": "cur",
      "key": "water-transport-explain",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-SAH-G1",
       "2026-FSD-G1"
      ],
      "marks": 5,
@@ -2142,8 +2149,9 @@
      "sec": "10.2",
      "st": "cur",
      "key": "vegetative-propagation-pros",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-SAH-G1",
       "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
@@ -2842,8 +2850,714 @@
      "sec": "10.2",
      "st": "cur",
      "key": "vegetative-propagation-pros",
+     "asked": 4,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-MUL-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-SAH-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Sahiwal",
+   "note": "BISE Sahiwal 2026 1st annual, New Course / ALP (objective paper code 5465).",
+   "items": [
+    {
+     "id": "OP-2026-SAH-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "The special pore present in bark is:",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "bark-pore",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Calyx",
+      "Cortex",
+      "Lenticels",
+      "Cuticle"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-SAH-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Hydrated sugars means:",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "hydrated-sugars",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Carbohydrates",
+      "Proteins",
+      "Lipids",
+      "Vitamins"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-SAH-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The induced fit model was proposed by:",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "induced-fit",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Robert Brown",
+      "Emil Fischer",
+      "Darwin",
+      "Daniel Koshland"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-SAH-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "In plants, the pathway for water and salts is the:",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "water-salt-pathway",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Phloem",
+      "Epidermis",
+      "Cortex",
+      "Xylem"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-SAH-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The thin, flexible membrane around the cytoplasm present in all cells is called:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "membrane-cytoplasm",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Cell wall",
+      "Nucleus",
+      "Cell membrane",
+      "Cytoplasm"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-SAH-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The microbiologist who introduced 'domain' above kingdom was:",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "cur",
+     "key": "domain-introducer",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Carl Woese",
+      "Robert",
+      "E. Chatton",
+      "Virchow"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-SAH-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Each homologous pair of chromosomes is called:",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "homologous-pair",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Tetrad",
+      "Chiasmata",
+      "Synapsis",
+      "Diploid"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-SAH-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The tip of the style is called:",
+     "ch": 10,
+     "sec": "10.3",
+     "st": "cur",
+     "key": "style-edge",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Sepals",
+      "Carpels",
+      "Stigma",
+      "Petals"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-SAH-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The study of cells is:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "cytology-branch",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Physiology",
+      "Cytology",
+      "Histology",
+      "Taxonomy"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-SAH-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Tulip, onion and garlic reproduce by:",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "bulb-plants",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Bulbs",
+      "Corms",
+      "Tubers",
+      "Rhizome"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-SAH-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The brain, spinal cord and nerves are included in the:",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "nervous-system",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Nervous system",
+      "Urinary system",
+      "Digestive system",
+      "Skeletal system"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-SAH-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The five-carbon sugar is:",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "five-carbon-sugar",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "o": [
+      "Fructose",
+      "Maltose",
+      "Ribose",
+      "Dextrose"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "In which branch are biomolecules studied?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "biomolecule-branch",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "What do you know about marine biology?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "marine-biology",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Write the names of the different steps of the scientific method.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "scientific-method-steps",
+     "asked": 4,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-G1",
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "State the difference between qualitative and quantitative observations.",
+     "ch": 1,
+     "sec": "1.6",
+     "st": "cur",
+     "key": "qual-quant-obs",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "State the difference between prions and viroids.",
+     "ch": 2,
+     "sec": "2.7",
+     "st": "cur",
+     "key": "prions-viroids-diff",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What is the two-kingdom classification system?",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "two-kingdom-system",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Define stem cell.",
+     "ch": 3,
+     "sec": "3.5",
+     "st": "cur",
+     "key": "stem-cell-define",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Describe the functions of the Golgi apparatus.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "golgi-functions",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define cytokinesis.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "cytokinesis-define",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Describe meiosis.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "meiosis-describe",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Give two examples of plant tissues.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "plant-tissues-examples",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define homeostasis.",
+     "ch": 5,
+     "sec": "5.4",
+     "st": "cur",
+     "key": "homeostasis-define",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What is the structure of lipids?",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "lipids-structure",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define essential amino acids.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "essential-amino",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Compare a bud and budding.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "bud-budding",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Differentiate between sexual and asexual reproduction.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "sexual-asexual",
+     "asked": 2,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Give an example of a competitive inhibitor.",
+     "ch": 7,
+     "sec": "7.5",
+     "st": "cur",
+     "key": "competitive-inhibitor",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What is meant by non-competitive inhibition?",
+     "ch": 7,
+     "sec": "7.5",
+     "st": "cur",
+     "key": "noncompetitive-inhibition",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define aerobic respiration.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "aerobic-define",
+     "asked": 2,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What are anaerobes?",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "anaerobes-define",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define cellular respiration.",
+     "ch": 8,
+     "sec": "8.3",
+     "st": "cur",
+     "key": "cellular-respiration",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Define stomatal transpiration.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "stomatal-transpiration",
+     "asked": 2,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is meant by active transport?",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "active-transport",
      "asked": 3,
      "papers": [
+      "2026-SAH-G1",
+      "2026-FSD-G1",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "What are lenticels?",
+     "ch": 9,
+     "sec": "9.6",
+     "st": "cur",
+     "key": "lenticels-what",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-SAH-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Write about domain Archaea.",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "cur",
+     "key": "archaea-domain",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-SAH-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Describe the cell membrane.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "cell-membrane-describe",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-SAH-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Describe polysaccharides in detail.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "polysaccharides-detail",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-SAH-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Describe in detail how an enzyme works.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "enzyme-working",
+     "asked": 1,
+     "papers": [
+      "2026-SAH-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-SAH-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "How does the transport of water occur in plants? Explain it.",
+     "ch": 9,
+     "sec": "9.4",
+     "st": "cur",
+     "key": "water-transport-explain",
+     "asked": 2,
+     "papers": [
+      "2026-SAH-G1",
+      "2026-FSD-G1"
+     ],
+     "marks": 5,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-SAH-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Compare the advantages and disadvantages of vegetative propagation in plants.",
+     "ch": 10,
+     "sec": "10.2",
+     "st": "cur",
+     "key": "vegetative-propagation-pros",
+     "asked": 4,
+     "papers": [
+      "2026-SAH-G1",
       "2026-MUL-G1",
       "2026-GUJ-G1",
       "2026-FSD-G1"
@@ -8288,8 +9002,9 @@
      "sec": "1.6",
      "st": "cur",
      "key": "scientific-method-steps",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-SAH-G1",
       "2026-G1",
       "2024-G2",
       "2023-G2"
@@ -9767,8 +10482,9 @@
      "sec": "1.6",
      "st": "cur",
      "key": "scientific-method-steps",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-SAH-G1",
       "2026-G1",
       "2024-G2",
       "2023-G2"
@@ -9834,8 +10550,9 @@
      "sec": "9.4",
      "st": "cur",
      "key": "active-transport",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-SAH-G1",
       "2026-FSD-G1",
       "2023-G2"
      ]
