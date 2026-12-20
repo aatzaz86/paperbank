@@ -246,8 +246,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .bookico .pages::before { content: ""; position: absolute; left: 8px; right: 8px; top: 9px; height: 3px; border-radius: 2px; background: var(--line); box-shadow: 0 7px 0 var(--line), 0 14px 0 var(--line); }
 .pbsite .bookico .cover { position: absolute; inset: 0; border-radius: 8px; background: var(--gold); display: grid; place-items: center; box-shadow: 0 3px 10px rgba(0,0,0,.2); transition: transform .45s var(--ease); }
 .pbsite .bookico .cover .cap { width: 26px; height: auto; }
-.pbsite .board:hover .bookico .pages { transform: translate(11px, -9px) rotate(5deg); }
-.pbsite .board:hover .bookico .cover { transform: rotate(-3deg) translateY(1px); }
+.pbsite .board:hover .bookico .pages { transform: translate(9px, -4px) rotate(5deg); }
+.pbsite .board:hover .bookico .cover { transform: translateY(-7px) rotate(-5deg); }
 .pbsite .board.soon .bookico .cover { background: var(--line); }
 .pbsite .board.soon .bookico .cover .cap { opacity: .5; }
 .pbsite .badge { font: 600 11px var(--mono); letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; color: var(--accent-text); background: color-mix(in srgb, var(--gold) 18%, transparent); }
