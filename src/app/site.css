@@ -375,7 +375,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .facts dd { margin: 2px 0 0; font: 600 22px/1.2 var(--sans); color: #fff; letter-spacing: -0.02em; }
 .pbsite .tabs { position: sticky; top: 72px; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .pbsite .tabs ul { display: flex; gap: 6px; list-style: none; margin: 0; padding: 12px 0; overflow-x: auto; }
-.pbsite .tabs a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 15px; box-shadow: 0 0 0 1px var(--line) inset; white-space: nowrap; transition: background .2s, color .2s, box-shadow .2s; }
+.pbsite .tabs a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 15px; box-shadow: 0 0 0 1px var(--line) inset; white-space: nowrap; transition: background .2s, color .2s, box-shadow .2s; }
+.pbsite .tabs ul { -webkit-overflow-scrolling: touch; }
 .pbsite .tabs a:hover, .pbsite .tabs a.on { background: var(--night); color: #fff; box-shadow: none; }
 .pbsite .class-block { padding: 56px 0 8px; scroll-margin-top: 140px; }
 .pbsite .class-block + .class-block { border-top: 1px solid var(--line); }
@@ -478,6 +479,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .faq summary::after { content: "+"; float: right; color: var(--gold-deep); font-weight: 700; }
 .pbsite .faq details[open] summary::after { content: "−"; }
 .pbsite .faq .ans { padding: 0 18px 16px; color: var(--muted); font-size: 15.5px; }
+.pbsite .faq .ans { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 
 /* Scroll reveal */
 .pbsite .rv { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
@@ -525,4 +527,33 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   html { scroll-behavior: auto; }
   .pbsite *, .pbsite *::before, .pbsite *::after { animation: none !important; transition: none !important; }
   .pbsite .rv { opacity: 1; transform: none; }
+}
+
+/* Pairing scheme: readable tables on small screens */
+@media (max-width: 680px) {
+  .pbsite .pair { font-size: 14px; }
+  .pbsite .ptable { font-size: 13px; }
+  .pbsite .ptable th, .pbsite .ptable td { padding: 7px 8px; }
+  .pbsite .faq summary { font-size: 15px; padding: 14px 16px; }
+  .pbsite .faq .ans { padding: 0 14px 14px; }
+}
+
+/* Print / Save-as-PDF: drop the site chrome and lay the scheme out on white paper */
+@media print {
+  .pbsite .top, .pbsite .tabs, .pbsite .foot, .pbsite .fab, .pbsite .band,
+  .pbsite .cta-row, .pbsite .hero-bg, .pbsite .crumbs, .pbsite .skip { display: none !important; }
+  .pbsite, .pbsite .page-hero, .pbsite .classes, .pbsite main { background: #fff !important; color: #000 !important; }
+  .pbsite .page-hero { padding: 0 0 8px !important; }
+  .pbsite .page-hero h1 { color: #000 !important; font-size: 22px; }
+  .pbsite .page-hero .lede { color: #333 !important; font-size: 12.5px; margin-bottom: 8px; }
+  .pbsite .class-block { padding: 10px 0 0; border-top: 1px solid #ccc; }
+  .pbsite .class-head h2 { font-size: 16px; }
+  .pbsite .faq details { box-shadow: none !important; background: #fff !important; border: 1px solid #ccc; margin-bottom: 8px; break-inside: avoid; }
+  .pbsite .faq summary { color: #000; }
+  .pbsite .faq summary::after { display: none; }
+  .pbsite .faq .ans { overflow: visible; color: #000; }
+  .pbsite .pair { font-size: 11.5px; }
+  .pbsite .pair-block h4 { color: #000; }
+  .pbsite .ptable th, .pbsite .ptable td { border-color: #bbb; color: #000; padding: 4px 6px; }
+  .pbsite .ptable th { color: #000; }
 }

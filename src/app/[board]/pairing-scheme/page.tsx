@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { SiteScripts } from "@/components/site/SiteScripts";
 import { PairingScheme } from "@/components/site/PairingScheme";
+import { PrintButton } from "@/components/site/PrintButton";
 import { JsonLd } from "@/components/JsonLd";
 import { seoBoards, boardIdFromSlug } from "@/lib/seo";
 import { boardInfo, listSubjects, getPattern } from "@/lib/bank";
@@ -81,6 +82,7 @@ export default async function PairingSchemePage({ params }: { params: Promise<{ 
           </p>
           <div className="cta-row">
             <Link href="/generator" className="btn btn-lg">Make a paper on this pattern</Link>
+            <PrintButton label="Download PDF" />
           </div>
         </div>
       </section>
