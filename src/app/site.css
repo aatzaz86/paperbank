@@ -240,13 +240,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .board .go { margin-top: auto; padding-top: 14px; font-weight: 600; font-size: 15px; color: var(--ink); }
 .pbsite .board .go::after { content: " →"; color: var(--gold-deep); display: inline-block; transition: transform .25s var(--ease); }
 .pbsite .board:hover .go::after { transform: translateX(4px); }
-/* Branded book icon: closed "PB" gold cover that opens to the right on hover (stays inside the card) */
-.pbsite .bookico { display: inline-block; position: relative; width: 54px; height: 46px; perspective: 560px; }
-.pbsite .bookico .pages { position: absolute; left: 0; top: 2px; right: 8px; bottom: 2px; border-radius: 7px 3px 3px 7px; background: #fff; box-shadow: 0 0 0 1px var(--line) inset; }
-.pbsite .bookico .pages::before { content: ""; position: absolute; left: 8px; right: 9px; top: 10px; height: 3px; border-radius: 2px; background: var(--line); box-shadow: 0 8px 0 var(--line), 0 16px 0 var(--line); }
-.pbsite .bookico .cover { position: absolute; left: 0; top: 0; right: 8px; bottom: 0; border-radius: 7px 3px 3px 7px; background: var(--gold); transform-origin: right center; transform: rotateY(0deg); transition: transform .5s var(--ease); box-shadow: 0 2px 8px rgba(0,0,0,.18); display: grid; place-items: center; backface-visibility: hidden; }
+/* Branded book icon: gold cover with graduation cap; on hover a paper slides out (cap stays visible). */
+.pbsite .bookico { display: inline-block; position: relative; width: 54px; height: 46px; }
+.pbsite .bookico .pages { position: absolute; left: 5px; top: 5px; right: 5px; bottom: 5px; border-radius: 6px; background: #fff; box-shadow: 0 0 0 1px var(--line) inset; transition: transform .45s var(--ease); }
+.pbsite .bookico .pages::before { content: ""; position: absolute; left: 8px; right: 8px; top: 9px; height: 3px; border-radius: 2px; background: var(--line); box-shadow: 0 7px 0 var(--line), 0 14px 0 var(--line); }
+.pbsite .bookico .cover { position: absolute; inset: 0; border-radius: 8px; background: var(--gold); display: grid; place-items: center; box-shadow: 0 3px 10px rgba(0,0,0,.2); transition: transform .45s var(--ease); }
 .pbsite .bookico .cover .cap { width: 26px; height: auto; }
-.pbsite .board:hover .bookico .cover { transform: rotateY(140deg); }
+.pbsite .board:hover .bookico .pages { transform: translate(11px, -9px) rotate(5deg); }
+.pbsite .board:hover .bookico .cover { transform: rotate(-3deg) translateY(1px); }
 .pbsite .board.soon .bookico .cover { background: var(--line); }
 .pbsite .board.soon .bookico .cover .cap { opacity: .5; }
 .pbsite .badge { font: 600 11px var(--mono); letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; color: var(--accent-text); background: color-mix(in srgb, var(--gold) 18%, transparent); }
