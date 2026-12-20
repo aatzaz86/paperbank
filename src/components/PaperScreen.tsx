@@ -125,7 +125,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           </p>
         </fieldset>}
         <fieldset>
-          <legend>Paper heading</legend>
+          <legend>School name &amp; paper heading</legend>
           <label htmlFor="school">School name (English)</label>
           <input id="school" type="text" placeholder="e.g. Govt. High School Model Town, Lahore" value={school.school} onChange={setS("school")} />
           <label className="check"><input type="checkbox" checked={school.urduOn} onChange={(e) => setSchool((s) => ({ ...s, urduOn: e.target.checked }))} /> <span>Also print the name in Urdu</span></label>
@@ -175,7 +175,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
           </div>}
         </fieldset>
         <fieldset>
-          <legend>Page setup</legend>
+          <legend>Page setup — paper size &amp; margins</legend>
           <span className="flabel">Paper size</span>
           <div className="seg three" role="group" aria-label="Paper size">
             {(Object.keys(SIZE_LABEL) as PageSize[]).map((v) => <button key={v} type="button" aria-pressed={setup.size === v} onClick={() => pick("size", v)}>{SIZE_LABEL[v]}</button>)}
