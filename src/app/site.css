@@ -451,6 +451,16 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .iq-opt.right { color: var(--green-text); font-weight: 700; }
 @media (max-width: 520px) { .pbsite .iq-opts { grid-template-columns: 1fr; } }
 
+/* Pairing scheme page */
+.pbsite .pair { font-size: 15.5px; }
+.pbsite .pair-facts { margin: 0 0 14px; color: var(--ink); }
+.pbsite .pair-facts b { color: var(--green-text); }
+.pbsite .pair-block { margin: 0 0 18px; }
+.pbsite .pair-block h4 { margin: 14px 0 8px; font-size: 16px; font-weight: 700; color: var(--ink); }
+.pbsite .pair-note { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+.pbsite .pair-sum { color: var(--green-text); font-weight: 600; font-size: 14px; }
+.pbsite .faq .ans .ptable td[rowspan] { font-weight: 700; vertical-align: top; }
+
 /* Contact page cards */
 .pbsite .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 20px 0 28px; }
 .pbsite .contact-card { display: flex; flex-direction: column; gap: 4px; padding: 22px; border-radius: var(--r); background: var(--surface); box-shadow: 0 0 0 1px var(--line) inset; color: var(--ink); text-decoration: none; transition: transform .35s var(--ease), box-shadow .35s; }

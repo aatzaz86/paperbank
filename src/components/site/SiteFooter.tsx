@@ -32,6 +32,7 @@ export function SiteFooter() {
           <nav>
             <Link href="/generator">Paper Generator</Link>
             <Link href="/online-test">Student Online Test</Link>
+            <Link href="/punjab-board/pairing-scheme">Pairing Scheme 2027</Link>
             <Link href="/#pricing">Pricing</Link>
           </nav>
         </div>

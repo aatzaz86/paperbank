@@ -88,7 +88,7 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
               </p>
               <div className="cta-row">
                 <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
-                <Link href="/online-test" className="btn btn-lg btn-ghost">Student Online Test</Link>
+                <Link href={`/${board}/pairing-scheme`} className="btn btn-lg btn-ghost">Pairing Scheme 2027</Link>
               </div>
             </div>
             <dl className="facts">

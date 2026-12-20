@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const b of seoBoards()) {
     urls.push(entry(b.path, 0.8, "weekly"));
+    urls.push(entry(`${b.path}/pairing-scheme`, 0.7, "monthly"));
     for (const c of seoClasses(b.id)) urls.push(entry(c.path, 0.7, "weekly"));
   }
   for (const s of allSeoSubjects()) urls.push(entry(s.path, 0.8, "weekly"));
