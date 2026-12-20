@@ -414,6 +414,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .doc .lede { font-size: 19px; color: var(--muted); margin-bottom: 24px; }
 .pbsite .doc .inline { color: inherit; }
 .pbsite .doc-updated { color: var(--muted); font-size: 14px; }
+.pbsite .page-hero .doc-updated { color: #9FB0A7; margin-top: 10px; }
 .pbsite .hero-badge { display: inline-block; padding: 6px 14px; border-radius: 999px; font: 600 13px var(--mono); color: var(--accent-text); background: color-mix(in srgb, var(--gold) 16%, transparent); }
 .pbsite .cta-box { margin: 36px 0; padding: 28px; border-radius: var(--r); background: var(--night); color: #F2F5F3; }
 .pbsite .cta-box h3 { color: #fff; margin: 0 0 6px; }
