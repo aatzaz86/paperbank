@@ -16,16 +16,19 @@ import { pageMetadata, breadcrumbLd } from "@/lib/pageMeta";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allSeoSubjects().map((s) => {
-    const [, board, cls, subject] = s.path.split("/");
-    return { board, cls, subject };
-  });
+  // Class 6–8 (PCTB) has no official pairing scheme, so skip those subjects.
+  return allSeoSubjects()
+    .filter((s) => !s.key.startsWith("pctb-"))
+    .map((s) => {
+      const [, board, cls, subject] = s.path.split("/");
+      return { board, cls, subject };
+    });
 }
 
 function resolve(board: string, cls: string, subject: string) {
   const id = boardIdFromSlug(board);
   const n = classFromSlug(cls);
-  if (!id || !n) return null;
+  if (!id || !n || id === "pctb") return null;
   const pattern = getPattern(subject, n, id);
   if (!pattern) return null;
   const label = titleLabel(pattern.label ?? subject);

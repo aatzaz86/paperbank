@@ -16,7 +16,8 @@ import { pageMetadata, breadcrumbLd } from "@/lib/pageMeta";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return seoBoards().map((b) => ({ board: b.slug }));
+  // Class 6–8 (PCTB) has no board exam / official pairing scheme, so skip it.
+  return seoBoards().filter((b) => b.id !== "pctb").map((b) => ({ board: b.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ board: string }> }): Promise<Metadata> {
@@ -36,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
 export default async function PairingSchemePage({ params }: { params: Promise<{ board: string }> }) {
   const { board } = await params;
   const id = boardIdFromSlug(board);
-  if (!id) notFound();
+  if (!id || id === "pctb") notFound();
   const b = boardInfo(id);
 
   // Build classes → subjects (with pattern) for this board, from the real pattern data.

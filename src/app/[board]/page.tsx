@@ -92,7 +92,9 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
               </p>
               <div className="cta-row">
                 <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
-                <Link href={`/${board}/pairing-scheme`} className="btn btn-lg btn-ghost">Pairing Scheme 2027</Link>
+                {id !== "pctb" && (
+                  <Link href={`/${board}/pairing-scheme`} className="btn btn-lg btn-ghost">Pairing Scheme 2027</Link>
+                )}
               </div>
             </div>
             <dl className="facts">
@@ -257,8 +259,8 @@ function boardIntro(
       h2: "About PCTB middle-school papers",
       boards: ["Class 6", "Class 7", "Class 8"],
       paras: [
-        "PaperBank covers Punjab Curriculum & Textbook Board (PCTB) middle-school textbooks for Class 6, 7 and 8. There is no board examination at this level, so these are standard school term papers built directly on the PCTB books.",
-        common(""),
+        "PaperBank covers Punjab Curriculum & Textbook Board (PCTB) middle-school textbooks for Class 6, 7 and 8. There is no board examination or official pairing scheme at this level, so these are standard school term papers built directly on the PCTB books.",
+        `Generate term papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. Each paper uses a consistent term-paper structure and downloads as a print-ready PDF or Word file, in English or Urdu.`,
       ],
     };
   return { h2: `About ${classList}`, boards: [], paras: [common("")] };
