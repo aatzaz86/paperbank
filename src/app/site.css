@@ -346,6 +346,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .talk-card a.row:hover { background: rgba(255,255,255,.1); transform: translateX(4px); }
 .pbsite .talk-card a.row span { display: block; font-size: 13px; color: #9FB0A7; }
 .pbsite .ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--gold); color: #0B1410; flex: none; }
+.pbsite .ic svg { display: block; }
 
 /* Footer */
 .pbsite .foot { background: var(--night); color: #9FB0A7; padding: 64px 0 28px; border-top: 1px solid rgba(255,255,255,.08); font-size: 15px; }

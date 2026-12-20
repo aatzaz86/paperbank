@@ -84,17 +84,7 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: 
                   Auto-builds a full board-pattern paper using past board questions, most repeated first — like a guess paper. You can then swap any question or download it.
                 </span>
               </span>
-              <button
-                type="button"
-                onClick={onMakePaper}
-                style={{
-                  background: "#F2C94C", color: "#0B1410", border: 0, fontWeight: 700,
-                  padding: "14px 26px", borderRadius: "999px", fontSize: "16px", cursor: "pointer",
-                  boxShadow: "0 8px 22px -8px rgba(242,201,76,.75)", whiteSpace: "nowrap",
-                }}
-              >
-                Make paper →
-              </button>
+              <button type="button" className="makepaper" onClick={onMakePaper}>Make paper →</button>
             </div>
           )}
           <div className="toolbar">
@@ -117,7 +107,7 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: 
                     <span className="qmeta">
                       {i.ch != null && (i.ch > 0 || catalog.topics[0]) ? <span>{i.ch ? `Ch ${i.ch} · ` : ""}{(() => { const t = catalog.topics[i.ch!]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span> : <span>Old book only</span>}
                       {i.st !== "cur" && <span className="not27">{NOT_2027}</span>}
-                      <span>{i.papers!.map(paperLabel).join(", ")}</span>
+                      <span className="qpapers">{i.papers!.map((p, k) => <em key={k}>{paperLabel(p)}</em>)}</span>
                     </span>
                   </span>
                 </li>
