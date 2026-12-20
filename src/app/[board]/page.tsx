@@ -39,6 +39,10 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
   const classes = seoClasses(id);
   const subjectPaperCount = classes.reduce((n, c) => n + c.subjects.filter((s) => s.available).length, 0);
   const otherLive = seoBoards().filter((x) => x.id !== id);
+  const classList = classes.map((c) => c.cls).join(", ");
+  const subjectNames = [...new Set(classes.flatMap((c) => c.subjects.filter((s) => s.available).map((s) => s.label)))];
+  const subjList = subjectNames.slice(0, 8).join(", ");
+  const intro = boardIntro(id, classList, subjList);
 
   const faqs = [
     {
@@ -98,6 +102,23 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
               <div><dt>Download</dt><dd>PDF &amp; Word</dd></div>
             </dl>
           </div>
+        </div>
+      </section>
+
+      {/* SEO intro — which boards this covers */}
+      <section className="board-intro">
+        <div className="wrap">
+          <h2>{intro.h2}</h2>
+          {intro.paras.map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+          {intro.boards.length > 0 && (
+            <ul className="chips" aria-label="Boards covered">
+              {intro.boards.map((name) => (
+                <li key={name} className="chip">{name}</li>
+              ))}
+            </ul>
+          )}
         </div>
       </section>
 
@@ -193,4 +214,52 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
       <SiteScripts />
     </div>
   );
+}
+
+/** Entity-rich, SEO-friendly intro per board: which boards it covers + what PaperBank offers. */
+function boardIntro(
+  id: string,
+  classList: string,
+  subjList: string,
+): { h2: string; paras: string[]; boards: string[] } {
+  const common = (what: string) =>
+    `Generate model papers, guess papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. ${what} Every paper follows the exact marks distribution and pairing scheme of the real examination and downloads as a print-ready PDF or Word file, in English or Urdu.`;
+
+  if (id === "punjab")
+    return {
+      h2: "Which Punjab boards does this cover?",
+      boards: ["Lahore", "Gujranwala", "Faisalabad", "Multan", "Rawalpindi", "Sargodha", "Sahiwal", "Dera Ghazi Khan", "Bahawalpur"],
+      paras: [
+        "PaperBank covers every Punjab board (BISE) in one place — the Lahore Board, Gujranwala Board, Faisalabad Board, Multan Board, Rawalpindi Board, Sargodha Board, Sahiwal Board, Dera Ghazi Khan Board and Bahawalpur Board. Because all Punjab boards use the same Punjab Curriculum & Textbook Board (PCTB) textbooks and the 2027 ALP (Smart Syllabus), a single board-pattern paper works for every district.",
+        common("Past papers from 2022 to 2026 are included for the main subjects, and you can remix any old paper into a fresh 2027-pattern paper."),
+      ],
+    };
+  if (id === "federal")
+    return {
+      h2: "Who is the Federal Board (FBISE) for?",
+      boards: ["Islamabad (ICT)", "Cantonment & garrison schools", "Model colleges", "Overseas Pakistani schools"],
+      paras: [
+        "PaperBank covers the Federal Board of Intermediate and Secondary Education (FBISE), Islamabad — the examination board for federal government schools, cantonment and garrison schools across Pakistan, model colleges, and many overseas Pakistani schools.",
+        "Papers follow the FBISE Assessment Framework and the National Book Foundation (NBF) curriculum, including the 50% MCQ model paper with SRQ and ERQ sections. " + common(""),
+      ],
+    };
+  if (id === "sindh")
+    return {
+      h2: "Which Sindh boards does this cover?",
+      boards: ["Karachi (BSEK)", "Hyderabad", "Sukkur", "Larkana", "Mirpurkhas", "Shaheed Benazirabad"],
+      paras: [
+        "PaperBank covers the Sindh boards — the Karachi Board (BSEK), Hyderabad Board, Sukkur Board, Larkana Board, Mirpurkhas Board and Shaheed Benazirabad (Nawabshah) Board. All Sindh boards set Class IX–X papers on one Sindh Uniform Examination Syllabus, so a single board-pattern paper fits every Sindh district, in English or Urdu medium.",
+        common("Papers match the Karachi Board 2026 pattern used across the province."),
+      ],
+    };
+  if (id === "pctb")
+    return {
+      h2: "About PCTB middle-school papers",
+      boards: ["Class 6", "Class 7", "Class 8"],
+      paras: [
+        "PaperBank covers Punjab Curriculum & Textbook Board (PCTB) middle-school textbooks for Class 6, 7 and 8. There is no board examination at this level, so these are standard school term papers built directly on the PCTB books.",
+        common(""),
+      ],
+    };
+  return { h2: `About ${classList}`, boards: [], paras: [common("")] };
 }

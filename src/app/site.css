@@ -395,6 +395,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .subj a.soon { background: var(--soft); color: var(--muted); }
 .pbsite .subj a.soon:hover { transform: none; background: var(--soft); color: var(--muted); box-shadow: 0 0 0 1px var(--line) inset; }
 .pbsite .subj a.soon span { color: var(--muted); }
+.pbsite .board-intro { padding: 44px 0 4px; }
+.pbsite .board-intro h2 { font-size: clamp(22px, 3vw, 30px); margin-bottom: 14px; }
+.pbsite .board-intro p { color: var(--muted); font-size: 16.5px; line-height: 1.7; max-width: 80ch; margin: 0 0 12px; }
+.pbsite .board-intro .chips { list-style: none; padding: 0; margin: 16px 0 0; }
 .pbsite .classes { padding: 10px 0 24px; }
 .pbsite .others { border-top: 1px solid var(--line); padding: 56px 0; }
 .pbsite .mini-boards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; list-style: none; padding: 0; margin: 0; }
