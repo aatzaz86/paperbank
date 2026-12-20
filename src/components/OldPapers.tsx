@@ -10,6 +10,7 @@ interface Props {
   bookLabel: string;
   onOpen: (paperId: string) => void;
   onRemix: (paperId: string) => void;
+  onMakePaper?: () => void;
 }
 
 const TYPES: { type: QuestionType; label: string }[] = [
@@ -18,7 +19,7 @@ const TYPES: { type: QuestionType; label: string }[] = [
   { type: "long", label: "Long questions" },
 ];
 
-export function OldPapers({ catalog, bookLabel, onOpen, onRemix }: Props) {
+export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: Props) {
   const [tab, setTab] = useState<"papers" | "repeated">("papers");
   const [type, setType] = useState<QuestionType>("short");
   const [all, setAll] = useState(false);
@@ -68,6 +69,24 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix }: Props) {
         </div>
       ) : (
         <>
+          {onMakePaper && (
+            <div
+              style={{
+                display: "flex", alignItems: "center", justifyContent: "space-between", gap: "16px",
+                flexWrap: "wrap", margin: "0 0 18px", padding: "16px 18px",
+                border: "1px solid var(--line)", borderRadius: "14px", background: "var(--panel, #fff)",
+              }}
+            >
+              <span style={{ fontSize: "15px", lineHeight: 1.4 }}>
+                <b>Make a paper from the most repeated questions</b>
+                <br />
+                <span style={{ color: "var(--muted)" }}>
+                  Auto-builds a full board-pattern paper using past board questions, most repeated first — like a guess paper. You can then swap any question or download it.
+                </span>
+              </span>
+              <button type="button" className="btn" onClick={onMakePaper}>Make paper →</button>
+            </div>
+          )}
           <div className="toolbar">
             <div className="chips" role="group" aria-label="Question type">
               {TYPES.filter((t) => catalog.items.some((i) => i.source === "board" && i.type === t.type)).map((t) => (

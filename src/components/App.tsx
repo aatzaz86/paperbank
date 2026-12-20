@@ -322,7 +322,7 @@ export function App() {
     return (
       <>
         {header}
-        <OldPapers catalog={catalog} bookLabel={book.label} onOpen={(id) => { setOldId(id); go("oldpaper"); }} onRemix={(id) => { setOldId(id); setSeed(newSeed()); go("remix"); }} />
+        <OldPapers catalog={catalog} bookLabel={book.label} onOpen={(id) => { setOldId(id); go("oldpaper"); }} onRemix={(id) => { setOldId(id); setSeed(newSeed()); go("remix"); }} onMakePaper={() => { setBoardSrc("board"); setSeed(newSeed()); go("board"); }} />
       </>
     );
 
