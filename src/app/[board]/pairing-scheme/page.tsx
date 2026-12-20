@@ -113,9 +113,9 @@ export default async function PairingSchemePage({ params }: { params: Promise<{ 
                     </summary>
                     <div className="ans">
                       <PairingScheme pattern={s.pattern} />
-                      <p className="pair-note">
-                        <Link className="inline" href={`${s.path}/pairing-scheme`}>
-                          Open {s.label} pairing scheme &amp; download PDF →
+                      <p className="pair-dl">
+                        <Link className="btn btn-sm" href={`${s.path}/pairing-scheme?print=1`}>
+                          Download {s.label} PDF ↓
                         </Link>
                       </p>
                     </div>

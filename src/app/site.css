@@ -93,7 +93,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .top.scrolled { box-shadow: 0 1px 0 rgba(255,255,255,.08); }
 /* Solid, in-flow header for pages without a dark hero (doc, about, contact, app pages). */
 .pbsite .top.stick { position: sticky; inset: auto; top: 0; background: var(--night); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
-.pbsite .bar { display: flex; align-items: center; gap: 28px; min-height: 72px; color: #F2F5F3; }
+.pbsite .bar { display: flex; align-items: center; gap: 28px; min-height: 58px; color: #F2F5F3; }
 .pbsite .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; flex: none; }
 /* Brand wordmark (gold cap + white PaperBank + gold .pk) — reads cleanly on the dark bar. */
 .pbsite .brandmark { display: inline-flex; align-items: center; gap: 9px; }
@@ -240,12 +240,15 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .board .go { margin-top: auto; padding-top: 14px; font-weight: 600; font-size: 15px; color: var(--ink); }
 .pbsite .board .go::after { content: " →"; color: var(--gold-deep); display: inline-block; transition: transform .25s var(--ease); }
 .pbsite .board:hover .go::after { transform: translateX(4px); }
-.pbsite .stackp { position: relative; width: 52px; height: 44px; }
-.pbsite .stackp i { position: absolute; inset: 0 8px 6px 0; border-radius: 6px; background: var(--soft); box-shadow: 0 0 0 1px var(--line) inset; transition: transform .45s var(--ease); }
-.pbsite .stackp i:nth-child(2) { transform: translate(5px, 3px); }
-.pbsite .stackp i:nth-child(3) { transform: translate(10px, 6px); background: var(--gold); box-shadow: none; }
-.pbsite .board:hover .stackp i:nth-child(2) { transform: translate(8px, -3px) rotate(4deg); }
-.pbsite .board:hover .stackp i:nth-child(3) { transform: translate(14px, -6px) rotate(8deg); }
+/* Book icon that opens on hover (replaces the old stacked-folder motif) */
+.pbsite .bookico { position: relative; width: 54px; height: 46px; perspective: 520px; }
+.pbsite .bookico .pages { position: absolute; left: 8px; top: 2px; right: 0; bottom: 2px; border-radius: 3px 7px 7px 3px; background: #fff; box-shadow: 0 0 0 1px var(--line) inset; }
+.pbsite .bookico .pages::before { content: ""; position: absolute; left: 11px; right: 8px; top: 10px; height: 3px; border-radius: 2px; background: var(--line); box-shadow: 0 8px 0 var(--line), 0 16px 0 var(--line); }
+.pbsite .bookico .cover { position: absolute; left: 8px; top: 0; right: -2px; bottom: 0; border-radius: 3px 7px 7px 3px; background: var(--gold); transform-origin: left center; transform: rotateY(0deg); transition: transform .5s var(--ease); box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.pbsite .bookico .cover::after { content: ""; position: absolute; left: 10px; right: 8px; top: 15px; height: 3px; border-radius: 2px; background: rgba(11,20,16,.3); box-shadow: 0 8px 0 rgba(11,20,16,.22); }
+.pbsite .board:hover .bookico .cover { transform: rotateY(-138deg); }
+.pbsite .board.soon .bookico .cover { background: var(--line); }
+.pbsite .board.soon .bookico .cover::after { background: rgba(11,20,16,.12); box-shadow: 0 8px 0 rgba(11,20,16,.1); }
 .pbsite .badge { font: 600 11px var(--mono); letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; color: var(--accent-text); background: color-mix(in srgb, var(--gold) 18%, transparent); }
 .pbsite .board.soon { background: var(--soft); }
 .pbsite .board.soon .stackp i:nth-child(3) { background: var(--line); }
@@ -373,7 +376,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .facts div { padding: 16px 18px; border-radius: 14px; background: rgba(255,255,255,.05); box-shadow: 0 0 0 1px rgba(255,255,255,.1) inset; }
 .pbsite .facts dt { font-size: 13px; color: #8DA096; }
 .pbsite .facts dd { margin: 2px 0 0; font: 600 22px/1.2 var(--sans); color: #fff; letter-spacing: -0.02em; }
-.pbsite .tabs { position: sticky; top: 72px; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.pbsite .tabs { position: sticky; top: 58px; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .pbsite .tabs ul { display: flex; gap: 6px; list-style: none; margin: 0; padding: 12px 0; overflow-x: auto; }
 .pbsite .tabs a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 15px; box-shadow: 0 0 0 1px var(--line) inset; white-space: nowrap; transition: background .2s, color .2s, box-shadow .2s; }
 .pbsite .tabs ul { -webkit-overflow-scrolling: touch; }
@@ -436,7 +439,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .ptable th, .pbsite .ptable td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); }
 .pbsite .ptable th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .03em; }
 .pbsite .ptable td { color: var(--ink); }
-.pbsite .ptable td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.pbsite .ptable td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.pbsite .ptable th.num { white-space: nowrap; }
 .pbsite .ptable tr.total td { border-top: 2px solid var(--line); border-bottom: 0; font-weight: 800; padding-top: 12px; }
 .pbsite .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; margin: 18px 0 10px; }
 .pbsite .stat { background: var(--surface); box-shadow: 0 0 0 1px var(--line) inset; border-radius: 14px; padding: 16px 18px; }
@@ -461,6 +465,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .pair-note { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
 .pbsite .pair-sum { color: var(--green-text); font-weight: 600; font-size: 14px; }
 .pbsite .pair-single { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.pbsite .pair-dl { margin: 16px 0 2px; }
 .pbsite .faq .ans .ptable td[rowspan] { font-weight: 700; vertical-align: top; }
 
 /* Contact page cards */

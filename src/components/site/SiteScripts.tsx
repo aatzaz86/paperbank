@@ -11,6 +11,12 @@ export function SiteScripts() {
   useEffect(() => {
     const root = document.documentElement;
     document.querySelectorAll(".pbsite.no-js").forEach((el) => el.classList.remove("no-js"));
+
+    // Auto-open the print / Save-as-PDF dialog when arriving with ?print=1 (from a "Download PDF" link).
+    if (/[?&]print=1\b/.test(window.location.search)) {
+      document.querySelectorAll<HTMLDetailsElement>(".pbsite details").forEach((d) => (d.open = true));
+      setTimeout(() => window.print(), 700);
+    }
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const $ = <T extends Element = Element>(s: string, el: ParentNode = document) => el.querySelector<T>(s);
     const $$ = <T extends Element = Element>(s: string, el: ParentNode = document) => [...el.querySelectorAll<T>(s)];

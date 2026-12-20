@@ -214,7 +214,7 @@ export default function HomePage() {
             {boards.map((b) => (
               <li key={b.id} className="rv">
                 <Link href={b.path} className="board">
-                  <div className="stackp" aria-hidden="true"><i /><i /><i /></div>
+                  <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover" /></span>
                   <h3>{b.name}</h3>
                   <span className="cls">Class {b.classes.join(", ")}</span>
                   <p className="count">{b.subjectCount}+ subject papers</p>
@@ -225,7 +225,7 @@ export default function HomePage() {
             {COMING_SOON_BOARDS.map((b) => (
               <li key={b.id} className="rv">
                 <Link href={b.path} className="board soon">
-                  <div className="stackp" aria-hidden="true"><i /><i /><i /></div>
+                  <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover" /></span>
                   <h3>{b.name} <span className="badge">SOON</span></h3>
                   <span className="cls">Class 9, 10, 11, 12</span>
                   <p className="count">Coming soon</p>
