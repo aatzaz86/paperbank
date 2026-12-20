@@ -1,0 +1,130 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import "../../../../site.css";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { SiteFooter } from "@/components/site/SiteFooter";
+import { StickyCta } from "@/components/site/StickyCta";
+import { SiteScripts } from "@/components/site/SiteScripts";
+import { PairingScheme } from "@/components/site/PairingScheme";
+import { PrintButton } from "@/components/site/PrintButton";
+import { JsonLd } from "@/components/JsonLd";
+import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
+import { boardInfo, getPattern } from "@/lib/bank";
+import { pageMetadata, breadcrumbLd } from "@/lib/pageMeta";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return allSeoSubjects().map((s) => {
+    const [, board, cls, subject] = s.path.split("/");
+    return { board, cls, subject };
+  });
+}
+
+function resolve(board: string, cls: string, subject: string) {
+  const id = boardIdFromSlug(board);
+  const n = classFromSlug(cls);
+  if (!id || !n) return null;
+  const pattern = getPattern(subject, n, id);
+  if (!pattern) return null;
+  const label = titleLabel(pattern.label ?? subject);
+  return { id, n, subject, pattern, label };
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ board: string; cls: string; subject: string }>;
+}): Promise<Metadata> {
+  const { board, cls, subject } = await params;
+  const r = resolve(board, cls, subject);
+  if (!r) return {};
+  const b = boardInfo(r.id);
+  return pageMetadata({
+    title: `${b.name} ${classTitle(r.n)} ${r.label} Pairing Scheme 2027 (Paper Pattern)`,
+    description: `${b.name} ${classTitle(r.n)} ${r.label} pairing scheme / paper pattern 2027 — total marks, time and which chapters each question comes from. Download PDF free on PaperBank.`,
+    path: `/${board}/${cls}/${subject}/pairing-scheme`,
+    noBrand: true,
+    keywords: [
+      `${b.name} ${classTitle(r.n)} ${r.label} pairing scheme 2027`,
+      `${classTitle(r.n)} ${r.label} paper pattern`,
+      `${r.label} paper scheme ${classTitle(r.n)}`,
+    ],
+  });
+}
+
+export default async function SubjectPairingPage({
+  params,
+}: {
+  params: Promise<{ board: string; cls: string; subject: string }>;
+}) {
+  const { board, cls, subject } = await params;
+  const r = resolve(board, cls, subject);
+  if (!r) notFound();
+  const { id, n, pattern, label } = r;
+  const b = boardInfo(id);
+  const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}&view=board&src=board`;
+
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: b.name, path: `/${board}` },
+    { name: classTitle(n), path: `/${board}/${cls}` },
+    { name: label, path: `/${board}/${cls}/${subject}` },
+    { name: "Pairing Scheme", path: `/${board}/${cls}/${subject}/pairing-scheme` },
+  ];
+
+  return (
+    <div className="pbsite no-js">
+      <JsonLd data={breadcrumbLd(crumbs)} />
+      <SiteHeader variant="hero" />
+
+      <section className="page-hero">
+        <div className="hero-bg" aria-hidden="true">
+          <div className="grid" />
+          <div className="glow g1" />
+          <div className="glow g2" />
+        </div>
+        <div className="wrap">
+          <nav className="crumbs" aria-label="Breadcrumb">
+            <ol>
+              {crumbs.map((c, i) => (
+                <li key={c.path}>{i < crumbs.length - 1 ? <Link href={c.path}>{c.name}</Link> : <span>{c.name}</span>}</li>
+              ))}
+            </ol>
+          </nav>
+          <h1>{b.name} {classTitle(n)} {label} — Pairing Scheme 2027</h1>
+          <p className="lede">
+            The official paper pattern for {label}: total marks, time, and exactly which chapters each question comes from.
+            Based on the {b.syllabus}.
+          </p>
+          <div className="cta-row">
+            <Link href={genHref} className="btn btn-lg">Make a {label} paper</Link>
+            <PrintButton label="Download PDF" />
+          </div>
+        </div>
+      </section>
+
+      <main className="doc doc-wide">
+        <div className="pair-block pair-single">
+          <PairingScheme pattern={pattern} />
+        </div>
+
+        <div className="cta-box">
+          <h3>Generate a full {label} paper on this pattern</h3>
+          <p>PaperBank builds a complete model paper that follows this exact scheme — fresh every time.</p>
+          <Link href={genHref} className="btn-primary btn-lg">Create {label} Paper →</Link>
+        </div>
+
+        <p className="pair-note">
+          See the full{" "}
+          <Link className="inline" href={`/${board}/pairing-scheme`}>{b.name} pairing scheme (all subjects)</Link>.
+        </p>
+      </main>
+
+      <SiteFooter />
+      <StickyCta href={genHref} label={`${label} Paper`} />
+      <SiteScripts />
+    </div>
+  );
+}

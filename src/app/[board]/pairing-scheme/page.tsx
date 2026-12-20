@@ -9,8 +9,8 @@ import { SiteScripts } from "@/components/site/SiteScripts";
 import { PairingScheme } from "@/components/site/PairingScheme";
 import { PrintButton } from "@/components/site/PrintButton";
 import { JsonLd } from "@/components/JsonLd";
-import { seoBoards, boardIdFromSlug } from "@/lib/seo";
-import { boardInfo, listSubjects, getPattern } from "@/lib/bank";
+import { seoBoards, boardIdFromSlug, allSeoSubjects } from "@/lib/seo";
+import { boardInfo, getPattern } from "@/lib/bank";
 import { pageMetadata, breadcrumbLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -40,14 +40,14 @@ export default async function PairingSchemePage({ params }: { params: Promise<{ 
   const b = boardInfo(id);
 
   // Build classes → subjects (with pattern) for this board, from the real pattern data.
-  const subs = listSubjects().filter((s) => s.board === id);
+  const subs = allSeoSubjects().filter((s) => s.path.startsWith(`/${board}/`));
   const classes = [...new Set(subs.map((s) => s.cls))].sort((a, b) => a - b);
   const byClass = classes.map((cls) => ({
     cls,
     subjects: subs
       .filter((s) => s.cls === cls)
-      .map((s) => ({ label: s.label, pattern: getPattern(s.subject, s.cls, id) }))
-      .filter((s): s is { label: string; pattern: NonNullable<ReturnType<typeof getPattern>> } => Boolean(s.pattern)),
+      .map((s) => ({ label: s.label, path: s.path, pattern: getPattern(s.subject, s.cls, id) }))
+      .filter((s): s is { label: string; path: string; pattern: NonNullable<ReturnType<typeof getPattern>> } => Boolean(s.pattern)),
   }));
 
   const crumbs = [
@@ -113,6 +113,11 @@ export default async function PairingSchemePage({ params }: { params: Promise<{ 
                     </summary>
                     <div className="ans">
                       <PairingScheme pattern={s.pattern} />
+                      <p className="pair-note">
+                        <Link className="inline" href={`${s.path}/pairing-scheme`}>
+                          Open {s.label} pairing scheme &amp; download PDF →
+                        </Link>
+                      </p>
                     </div>
                   </details>
                 ))}
