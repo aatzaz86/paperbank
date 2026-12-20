@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SITE } from "@/lib/seo";
+import { BrandMark } from "./BrandMark";
 
 /**
  * Top bar in the Awl & Edge style. Wrapped in `.pbsite` so its design-system styles apply even on
@@ -30,8 +31,7 @@ export function SiteHeader({ variant = "solid" }: { variant?: "hero" | "solid" }
       <header id="top" className={cls}>
         <div className="wrap bar">
           <Link href="/" className="brand" aria-label={`${SITE.name} home`}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo.png" alt={`${SITE.name} — Smart Exam Paper Generator`} className="logo-img" width={150} height={40} />
+            <BrandMark />
           </Link>
           <nav id="nav" className={open ? "open" : ""} aria-label="Primary" onClick={() => setOpen(false)}>
             <Link href="/punjab-board">Punjab Board</Link>

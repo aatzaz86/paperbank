@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE, seoBoards, COMING_SOON_BOARDS } from "@/lib/seo";
+import { BrandMark } from "./BrandMark";
 
 export function SiteFooter() {
   const boards = seoBoards();
@@ -8,8 +9,7 @@ export function SiteFooter() {
     <footer className="foot">
       <div className="wrap foot-grid">
         <div className="foot-brand">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.png" alt={SITE.name} className="logo-img" width={150} height={38} />
+          <BrandMark />
           <p>Board-pattern exam papers, model papers and online tests for Pakistani students and teachers.</p>
         </div>
         <div>

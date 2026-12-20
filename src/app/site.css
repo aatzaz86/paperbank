@@ -95,8 +95,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .top.stick { position: sticky; inset: auto; top: 0; background: var(--night); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
 .pbsite .bar { display: flex; align-items: center; gap: 28px; min-height: 72px; color: #F2F5F3; }
 .pbsite .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; flex: none; }
-/* The brand logo is drawn for a light background, so give it a soft white chip on the dark bar. */
-.pbsite .logo-img { height: 34px; width: auto; display: block; background: #fff; padding: 5px 11px; border-radius: 9px; box-sizing: content-box; box-shadow: 0 1px 0 rgba(0,0,0,.05); }
+/* Brand wordmark (gold cap + white PaperBank + gold .pk) — reads cleanly on the dark bar. */
+.pbsite .brandmark { display: inline-flex; align-items: center; gap: 9px; }
+.pbsite .brand-ic { width: 30px; height: 30px; flex: none; }
+.pbsite .brand-tx { font: 800 21px/1 var(--sans); letter-spacing: -0.02em; color: #fff; }
+.pbsite .brand-dot { color: var(--gold); }
+.pbsite .foot-brand .brand-tx { font-size: 20px; }
+.pbsite .foot-brand .brandmark { margin-bottom: 12px; }
+.pbsite .logo-img { height: 34px; width: auto; display: block; }
 .pbsite #nav { display: flex; gap: 2px; }
 .pbsite #nav a { color: #CFD8D3; text-decoration: none; font-size: 15px; font-weight: 500; padding: 0 12px; min-height: 44px; display: flex; align-items: center; border-radius: 999px; transition: color .2s, background .2s; white-space: nowrap; }
 .pbsite #nav a:hover, .pbsite #nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.08); }
@@ -109,7 +115,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .menu-btn[aria-expanded="true"] i:last-of-type { transform: translateY(-3.5px) rotate(-45deg); }
 
 /* Hero */
-.pbsite .hero { position: relative; overflow: hidden; background: var(--night); color: #F2F5F3; padding: 148px 0 0; isolation: isolate; }
+.pbsite .hero { position: relative; overflow: hidden; background: var(--night); color: #F2F5F3; padding: 164px 0 0; isolation: isolate; }
 .pbsite .hero-bg, .pbsite .closer-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .pbsite .grid {
   position: absolute; inset: -60px;
@@ -353,7 +359,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .fab.show { transform: none; opacity: 1; visibility: visible; }
 
 /* Board page */
-.pbsite .page-hero { position: relative; overflow: hidden; isolation: isolate; background: var(--night); color: #F2F5F3; padding: 140px 0 72px; }
+.pbsite .page-hero { position: relative; overflow: hidden; isolation: isolate; background: var(--night); color: #F2F5F3; padding: 150px 0 72px; }
 .pbsite .crumbs { font-size: 14px; color: #8DA096; margin-bottom: 22px; }
 .pbsite .crumbs ol { list-style: none; display: flex; gap: 8px; margin: 0; padding: 0; flex-wrap: wrap; }
 .pbsite .crumbs li + li::before { content: "/"; margin-right: 8px; color: #4F6158; }
@@ -490,7 +496,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 }
 @media (max-width: 680px) {
   .pbsite { font-size: 16px; }
-  .pbsite .hero { padding-top: 118px; }
+  .pbsite .hero { padding-top: 132px; }
   .pbsite .login { display: none; }
   .pbsite .bar .btn-sm { display: none; }
   .pbsite .board-grid, .pbsite .bento, .pbsite .plans, .pbsite .qa-list { grid-template-columns: 1fr; }
@@ -500,7 +506,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .pbsite .gen { padding: 16px; }
   .pbsite .app-bar span { display: none; }
   .pbsite .foot-grid { grid-template-columns: 1fr 1fr; }
-  .pbsite .page-hero { padding-top: 112px; }
+  .pbsite .page-hero { padding-top: 124px; }
   .pbsite .facts dd { font-size: 19px; }
   .pbsite .subj-grid { grid-template-columns: 1fr; }
 }
