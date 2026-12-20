@@ -84,7 +84,17 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: 
                   Auto-builds a full board-pattern paper using past board questions, most repeated first — like a guess paper. You can then swap any question or download it.
                 </span>
               </span>
-              <button type="button" className="btn" onClick={onMakePaper}>Make paper →</button>
+              <button
+                type="button"
+                onClick={onMakePaper}
+                style={{
+                  background: "#F2C94C", color: "#0B1410", border: 0, fontWeight: 700,
+                  padding: "14px 26px", borderRadius: "999px", fontSize: "16px", cursor: "pointer",
+                  boxShadow: "0 8px 22px -8px rgba(242,201,76,.75)", whiteSpace: "nowrap",
+                }}
+              >
+                Make paper →
+              </button>
             </div>
           )}
           <div className="toolbar">
