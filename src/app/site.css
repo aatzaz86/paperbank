@@ -245,10 +245,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .bookico .pages { position: absolute; left: 0; top: 2px; right: 8px; bottom: 2px; border-radius: 7px 3px 3px 7px; background: #fff; box-shadow: 0 0 0 1px var(--line) inset; }
 .pbsite .bookico .pages::before { content: ""; position: absolute; left: 8px; right: 9px; top: 10px; height: 3px; border-radius: 2px; background: var(--line); box-shadow: 0 8px 0 var(--line), 0 16px 0 var(--line); }
 .pbsite .bookico .cover { position: absolute; left: 0; top: 0; right: 8px; bottom: 0; border-radius: 7px 3px 3px 7px; background: var(--gold); transform-origin: right center; transform: rotateY(0deg); transition: transform .5s var(--ease); box-shadow: 0 2px 8px rgba(0,0,0,.18); display: grid; place-items: center; backface-visibility: hidden; }
-.pbsite .bookico .cover .mono { font: 800 16px var(--sans); color: #0B1410; letter-spacing: .02em; }
+.pbsite .bookico .cover .cap { width: 26px; height: auto; }
 .pbsite .board:hover .bookico .cover { transform: rotateY(140deg); }
 .pbsite .board.soon .bookico .cover { background: var(--line); }
-.pbsite .board.soon .bookico .cover .mono { color: var(--muted); }
+.pbsite .board.soon .bookico .cover .cap { opacity: .5; }
 .pbsite .badge { font: 600 11px var(--mono); letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; color: var(--accent-text); background: color-mix(in srgb, var(--gold) 18%, transparent); }
 .pbsite .board.soon { background: var(--soft); }
 .pbsite .board.soon .stackp i:nth-child(3) { background: var(--line); }

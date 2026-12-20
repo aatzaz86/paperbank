@@ -214,7 +214,7 @@ export default function HomePage() {
             {boards.map((b) => (
               <li key={b.id} className="rv">
                 <Link href={b.path} className="board">
-                  <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover"><span className="mono">PB</span></span></span>
+                  <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover"><svg className="cap" viewBox="0 0 36 32" fill="none" aria-hidden="true"><path d="M18 5 L34 12 L18 19 L2 12 Z" fill="#0B1410" /><path d="M8 15.2 V21 C8 23.2 12.5 25 18 25 C23.5 25 28 23.2 28 21 V15.2 L18 19.6 Z" fill="#0B1410" opacity="0.5" /><path d="M34 12 V20" stroke="#0B1410" strokeWidth="1.6" strokeLinecap="round" /><circle cx="34" cy="21.6" r="1.9" fill="#0B1410" /></svg></span></span>
                   <h3>{b.name}</h3>
                   <span className="cls">Class {b.classes.join(", ")}</span>
                   <p className="count">{b.subjectCount}+ subject papers</p>
@@ -225,7 +225,7 @@ export default function HomePage() {
             {COMING_SOON_BOARDS.map((b) => (
               <li key={b.id} className="rv">
                 <Link href={b.path} className="board soon">
-                  <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover"><span className="mono">PB</span></span></span>
+                  <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover"><svg className="cap" viewBox="0 0 36 32" fill="none" aria-hidden="true"><path d="M18 5 L34 12 L18 19 L2 12 Z" fill="#0B1410" /><path d="M8 15.2 V21 C8 23.2 12.5 25 18 25 C23.5 25 28 23.2 28 21 V15.2 L18 19.6 Z" fill="#0B1410" opacity="0.5" /><path d="M34 12 V20" stroke="#0B1410" strokeWidth="1.6" strokeLinecap="round" /><circle cx="34" cy="21.6" r="1.9" fill="#0B1410" /></svg></span></span>
                   <h3>{b.name} <span className="badge">SOON</span></h3>
                   <span className="cls">Class 9, 10, 11, 12</span>
                   <p className="count">Coming soon</p>
