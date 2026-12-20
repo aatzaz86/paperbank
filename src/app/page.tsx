@@ -155,7 +155,7 @@ export default function HomePage() {
                       <span><input type="radio" name="medium" id="m-both" value="both" /><label htmlFor="m-both">Both</label></span>
                     </div>
                   </fieldset>
-                  <button type="submit" className="btn">Generate paper</button>
+                  <Link href="/generator" className="btn">Generate paper →</Link>
                   <p className="gen-note">
                     A live preview. <Link href="/generator" id="openReal">Make the real paper →</Link>
                   </p>

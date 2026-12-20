@@ -88,13 +88,15 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .link-arrow:hover::after { transform: translateX(4px); }
 
 /* Header */
-.pbsite .top { position: fixed; inset: 0 0 auto; z-index: 40; transition: background .3s, box-shadow .3s, backdrop-filter .3s; }
-.pbsite .top.scrolled { background: rgba(6,20,14,.8); backdrop-filter: saturate(160%) blur(14px); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
+/* Header always uses the same night-green as the hero so the two read as one block (no seam on mobile). */
+.pbsite .top { position: fixed; inset: 0 0 auto; z-index: 40; background: var(--night); transition: box-shadow .3s; }
+.pbsite .top.scrolled { box-shadow: 0 1px 0 rgba(255,255,255,.08); }
 /* Solid, in-flow header for pages without a dark hero (doc, about, contact, app pages). */
 .pbsite .top.stick { position: sticky; inset: auto; top: 0; background: var(--night); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
 .pbsite .bar { display: flex; align-items: center; gap: 28px; min-height: 72px; color: #F2F5F3; }
 .pbsite .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; flex: none; }
-.pbsite .logo-img { height: 40px; width: auto; display: block; }
+/* The brand logo is drawn for a light background, so give it a soft white chip on the dark bar. */
+.pbsite .logo-img { height: 34px; width: auto; display: block; background: #fff; padding: 5px 11px; border-radius: 9px; box-sizing: content-box; box-shadow: 0 1px 0 rgba(0,0,0,.05); }
 .pbsite #nav { display: flex; gap: 2px; }
 .pbsite #nav a { color: #CFD8D3; text-decoration: none; font-size: 15px; font-weight: 500; padding: 0 12px; min-height: 44px; display: flex; align-items: center; border-radius: 999px; transition: color .2s, background .2s; white-space: nowrap; }
 .pbsite #nav a:hover, .pbsite #nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.08); }
@@ -470,7 +472,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .pbsite #nav a { padding: 0 9px; font-size: 14.5px; }
 }
 @media (max-width: 1020px) {
-  .pbsite #nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 10px 20px 20px; background: rgba(6,20,14,.97); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.08); }
+  .pbsite #nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 10px 20px 20px; background: var(--night); border-bottom: 1px solid rgba(255,255,255,.08); }
   .pbsite #nav.open { display: flex; }
   .pbsite #nav a { border-radius: 10px; }
   .pbsite .menu-btn { display: grid; }
