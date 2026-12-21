@@ -401,8 +401,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .board-intro { padding: 48px 0 8px; }
 .pbsite .intro-card { background: var(--soft); border: 1px solid var(--line); border-radius: 20px; padding: clamp(24px, 3.5vw, 44px); }
 .pbsite .intro-card .kicker { margin-bottom: 10px; }
-.pbsite .intro-card h2 { font-size: clamp(22px, 3vw, 32px); margin-bottom: 18px; max-width: 24ch; }
-.pbsite .intro-body { max-width: 68ch; }
+.pbsite .intro-card h2 { font-size: clamp(22px, 3vw, 32px); margin-bottom: 18px; }
+.pbsite .intro-body { max-width: none; }
 .pbsite .intro-body p { color: var(--muted); font-size: 16.5px; line-height: 1.75; margin: 0 0 14px; }
 .pbsite .intro-body p:last-child { margin-bottom: 0; }
 .pbsite .intro-boards { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
