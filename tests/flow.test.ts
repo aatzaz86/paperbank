@@ -200,7 +200,7 @@ for (const op of cat.oldPapers) {
     assert.equal(mcqs, 12);
   }
   assert.ok(pp.sections.filter((s) => s.type === "short").reduce((n, s) => n + s.slots.length, 0) >= (computer ? 18 : 24));
-  assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), maths ? 9 : computer ? 3 : 6, op.id);
+  assert.equal(pp.sections.filter((s) => s.type === "long").reduce((n, s) => n + s.slots.length, 0), maths ? (op.year === 2026 ? 10 : 9) : computer ? 3 : 6, op.id);
   for (const s of pp.sections) for (const sl of s.slots) assert.ok(cat.byId.has(sl.pick!));
 }
 // every question and option has its Urdu, with formulas marked left-to-right in pairs (class 11 prints in English only for now)

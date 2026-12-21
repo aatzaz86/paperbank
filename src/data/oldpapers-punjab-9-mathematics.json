@@ -5,6 +5,1846 @@
  "about": "Annual board papers typed from scans (physics, chemistry, biology, maths: 2022-2025, old textbook; computer: 2026 only). st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
  "papers": [
   {
+   "id": "2026L-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "BISE Lahore, Paper Code 5197/5196 (objective), new-course ALP annual 2026",
+   "items": [
+    {
+     "id": "OP-2026L-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "H.C.F. of 9xy² and 6x²y is:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-monomials",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "3xy",
+      "3x²y",
+      "3xy²",
+      "3x²y²"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "If the sum of two angles of a triangle is less than 90°, then the triangle is:",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "triangle-angle-type",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "Obtuse-angled",
+      "Isosceles",
+      "Acute-angled",
+      "Right-angled"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The equation of a straight line in point-slope form is:",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "point-slope-form",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "y = m(x + c)",
+      "y − y₁ = m(x − x₁)",
+      "y = c + mx",
+      "ax + by + c = 0"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026L-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "When four dice are thrown, the total number of elements in the sample space is:",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sample-space",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "6²",
+      "6³",
+      "6⁴",
+      "6⁶"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "π and e are:",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "real-irrational",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "Integers",
+      "Natural numbers",
+      "Rational numbers",
+      "Irrational numbers"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Which one of the following is a linear equation?",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "linear-equation-define",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "2x + 1 = 1",
+      "4x − 2 < 1",
+      "5x > 1",
+      "3 + 1 = 4"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The y-intercept of the line y = −2x − 1 is:",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "y-intercept",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "−1",
+      "2",
+      "−2",
+      "1"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The product of two polynomials is equal to the ______ of their L.C.M. and H.C.F.:",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "lcm-hcf-product",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "Sum",
+      "Difference",
+      "Product",
+      "Quotient"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "A frequency polygon is drawn by using:",
+     "ch": 12,
+     "sec": "12.1",
+     "st": "cur",
+     "key": "frequency-polygon",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "Bar graph",
+      "Histogram",
+      "Class boundaries",
+      "Class marks"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "5π/24 radians = ______ degrees:",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "radian-to-degree",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "30°",
+      "37.5°",
+      "45°",
+      "52.5°"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026L-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "If A ⊆ B and B − A ≠ φ, then n(B − A) =:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-difference-count",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "0",
+      "n(A)",
+      "n(B)",
+      "n(B) − n(A)"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "If A = {2,4,6,8,10} and B = {1,2,3,4,5}, then A − B =:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-difference",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "{1,2,3}",
+      "{6,8,10}",
+      "{3,4,5}",
+      "{4,5,6}"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026L-G1-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "sec θ =:",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "sec-ratio",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "1/sin θ",
+      "1/tan θ",
+      "1/cot θ",
+      "1/cos θ"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G1-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "If Log 2 = 0.3010, then Log 200 =:",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "log-compute",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "1.3010",
+      "0.6010",
+      "2.3010",
+      "2.6010"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G1-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "If the volumes of two similar solids are 125 cm³ and 27 cm³, then the ratio of their heights is:",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "similar-volume-ratio",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "o": [
+      "2 : 3",
+      "3 : 3",
+      "5 : 3",
+      "4 : 4"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define the associative property of real numbers with respect to addition.",
+     "ch": 1,
+     "sec": "1.1.5",
+     "st": "cur",
+     "key": "assoc-property-add",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Simplify: (64)^(4/3).",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-simplify",
+     "asked": 7,
+     "papers": [
+      "2026L-G1",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Write 8.04 × 10³ in ordinary notation.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "scientific-notation",
+     "asked": 3,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "If log₄ x = 3/2, find the value of x.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 8,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write the set {x | x = 2m + 1, m ∈ N} in tabular form.",
+     "ch": 3,
+     "sec": "3.1.1",
+     "st": "cur",
+     "key": "set-builder-tabular",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "If A = {1,2,3} and B = {2,3,4}, find A − B.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-difference",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Factorize: x² − 6x + 8.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-trinomial",
+     "asked": 3,
+     "papers": [
+      "2026L-G1",
+      "2024-G2",
+      "2023-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Find the H.C.F. of x³ − 1 and x² + x + 1.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-expressions",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-2.ix",
+     "type": "short",
+     "no": "2.ix",
+     "q": "Solve: (x + 5)/3 = 1 − x.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "equation-fractions",
+     "asked": 4,
+     "papers": [
+      "2026L-G1",
+      "2025-G2",
+      "2024-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Convert 11π/6 radians into degrees.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "radian-to-degree",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Find the length of the arc of a circle if the radius is 10 cm and the central angle θ = 60°.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "arc-length",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Prove that: cos θ / sin θ = 1 / tan θ.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "trig-identity-cot",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define the ordinate of a point.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "ordinate-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Find the distance between the points A(6, 1) and B(3, −9).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 10,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Find the midpoint of the line segment joining A(−√5, −1/3) and B(−3√5, 5).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 3,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Find the unknown quantities in the given similar triangles.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "similar-unknowns",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "The ratio of the corresponding sides of two similar polygons is 3/5. If the area of the smaller polygon is 54 cm², find the area of the larger polygon.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "similar-area",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Define a polygon.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "polygon-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Write the standard form of a reciprocal (inverse variation) function.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "reciprocal-function-form",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Draw the graph of the linear function y = 3x − 5.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "graph-linear",
+     "asked": 4,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define the median of a triangle.",
+     "ch": 11,
+     "sec": "11.4",
+     "st": "cur",
+     "key": "median-define",
+     "asked": 2,
+     "papers": [
+      "2026L-G1",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Construct a triangle ABC with mAB = 4 cm, mBC = 6 cm and mAC = 7 cm.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 9,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define a frequency polygon.",
+     "ch": 12,
+     "sec": "12.1",
+     "st": "cur",
+     "key": "frequency-polygon-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Find the mode of the data: 1, 4, 9, 0, 6, 1.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "mode-find",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the range of the data: 9, 115, 120, 127, 118.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "range-find",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define sample space.",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sample-space-define",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "A bag contains 5 blue balls and 8 green balls. Find the probability of selecting a green ball.",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "probability-ball",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Simplify: √[ (216)^(2/3) × (25)^(1/2) ÷ (0.04)^(−3/2) ].",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 9,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "If log x = −1.5726, find the value of x.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "antilog",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "If C = {1,3,5,7,9}, A = {2,4,6,8,10} and U = {1,2,3,……,10}, find A′ ∪ C′.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-complement-union",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Find the H.C.F. by factorization: t² + 3t − 4, t² + 5t + 4, t² − 1.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-factorize",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Show the solution region of the inequalities 2x − 3y ≤ 6 and 2x + 3y ≤ 12 by shading.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-region",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "If sin θ = 2/3 and θ lies in the first quadrant, find the remaining trigonometric ratios of θ.",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "trig-ratios-find",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G1-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Two pairs of points are given. Determine whether the lines formed by these points are parallel: (−8, 2), (4, 1) and (2, 4), (1, −2).",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "lines-parallel",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G1-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Two similar bottles are such that the height of one is twice that of the other. Find the ratio of their capacities.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "similar-volume",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G1-9a",
+     "type": "long",
+     "no": "9a",
+     "q": "The marks obtained by students in English are given below; find their arithmetic mean by the direct method. Classes 15−19, 20−24, 25−29, 30−34, 35−39 with frequencies 9, 18, 35, 17, 5.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "mean-grouped",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G1-9b",
+     "type": "long",
+     "no": "9b",
+     "q": "Verify that the bisectors of the angles of ΔABC are concurrent, where mAB = 4.5 cm, m∠A = 45° and mAC = 5.3 cm.",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisectors-concurrent",
+     "asked": 1,
+     "papers": [
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
+   "id": "2026L-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "BISE Lahore, new-course ALP annual 2026, Group II",
+   "items": [
+    {
+     "id": "OP-2026L-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "If A and B are overlapping sets, then n(A − B) =:",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-difference-count",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "n(A)",
+      "n(B)",
+      "A ∩ B",
+      "n(A) − n(A ∩ B)"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The midpoint of the line segment whose end points are (−2, 4) and (6, −2) is:",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 6,
+     "papers": [
+      "2026L-G2",
+      "2025-G2",
+      "2024-G2",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "o": [
+      "(4, 2)",
+      "(2, 1)",
+      "(1, 1)",
+      "(0, 0)"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026L-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Which data takes only specific (particular) values?",
+     "ch": 12,
+     "sec": "12.1",
+     "st": "cur",
+     "key": "data-discrete",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "Continuous data",
+      "Discrete data",
+      "Grouped data",
+      "Ungrouped data"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026L-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Which one is a reciprocal (inverse variation) function?",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "reciprocal-function",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "y = 7",
+      "y = 2/x",
+      "y = 2x²",
+      "y = 5x³"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026L-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "log 10,000 =:",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "log-compute",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "6",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The formula for the volumes of two similar solids is:",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "similar-volume-formula",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "A₁/A₂ = ℓ₁/ℓ₂",
+      "V₁/V₂ = ℓ₁/ℓ₂",
+      "V₁/V₂ = (ℓ₁/ℓ₂)³",
+      "V₁/V₂ = (ℓ₁/ℓ₂)²"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "When four dice are thrown, the total number of elements in the sample space is:",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sample-space",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "6²",
+      "6³",
+      "6⁴",
+      "6⁶"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "If A = φ, then P(A) =:",
+     "ch": 3,
+     "sec": "3.1.1",
+     "st": "cur",
+     "key": "power-set-empty",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "{ }",
+      "{1}",
+      "φ",
+      "{φ}"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The factorization of 12x + 36 is:",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-common",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "12(x + 3)",
+      "12(3x)",
+      "12(3x + 1)",
+      "x(12 + 36x)"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "If 2^x × 8^x = 64, then x =:",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-solve",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "3/2",
+      "3/4",
+      "5/6",
+      "2/3"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "292.5° = ______ radians:",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "degree-to-radian",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "17π/6",
+      "17π/4",
+      "1.6π",
+      "1.625π"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026L-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The locus of points equidistant from two intersecting lines is called a:",
+     "ch": 11,
+     "sec": "11.3",
+     "st": "cur",
+     "key": "angle-bisector-locus",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "Circle",
+      "Perpendicular bisector",
+      "Angle bisector",
+      "Pair of parallel lines"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G2-13",
+     "type": "mcq",
+     "no": "13",
+     "q": "If 7x + 4 < 6x + 6, then the solution set of x is:",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-solve",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2023-G1"
+     ],
+     "o": [
+      "(2, ∞)",
+      "[2, ∞)",
+      "(−∞, 2)",
+      "(−∞, 2]"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026L-G2-14",
+     "type": "mcq",
+     "no": "14",
+     "q": "Which one of the following is a linear equation?",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "linear-equation-define",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "o": [
+      "2x + 1 = 1",
+      "4x − 2 < 1",
+      "5x > 7",
+      "3 + 1 = 4"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G2-15",
+     "type": "mcq",
+     "no": "15",
+     "q": "tan 45° =:",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "trig-special-value",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "o": [
+      "1",
+      "1/2",
+      "√3/2",
+      "1/√3"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026L-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define a surd and give an example.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "surd-define",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Write 8.04 × 10³ in ordinary notation.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "scientific-notation",
+     "asked": 3,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "If log₂ 1024 = x, find the value of x.",
+     "ch": 2,
+     "sec": "2.2",
+     "st": "cur",
+     "key": "log-find-value",
+     "asked": 8,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Define the characteristic of a logarithm and give an example.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "characteristic-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Write the names of any two types of sets.",
+     "ch": 3,
+     "sec": "3.1.1",
+     "st": "cur",
+     "key": "set-types",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Find A ∪ B if A = {1,2,3} and B = {0,2,4,6}.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-union",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Find the H.C.F. of 4x² − 9y² and 2x² − 3xy.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "hcf-expressions",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Factorize: x³y³ − 8.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-cubes",
+     "asked": 4,
+     "papers": [
+      "2026L-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Find the length of the arc of a circle if the central angle θ = 60° and the radius r = 10 cm.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "arc-length",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Prove that: (sec² θ − 1) cos² θ = sin² θ.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "trig-identity-sec",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Convert 123.456° into degrees, minutes and seconds.",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "dms-convert",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Define the abscissa of a point.",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "abscissa-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Find the distance between the points A(3, 1) and B(−2, −4).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "distance",
+     "asked": 10,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G2",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Find the midpoint of the line segment joining A(−8, 3) and B(2, −1).",
+     "ch": 7,
+     "sec": "7.1",
+     "st": "cur",
+     "key": "midpoint",
+     "asked": 3,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2024-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "The perimeter of a regular octagon is 48 cm. The sides of a second regular octagon are 1.5 times the sides of the first. Find the length of a side of the second octagon.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "similar-polygon-side",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Find the ratio of the areas of two similar figures if the ratio of their corresponding lengths is 2 : 7.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "similar-area-ratio",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-3.ix",
+     "type": "short",
+     "no": "3.ix",
+     "q": "Find the area of the given parallelogram (base 7 cm, height 3 cm).",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "area-parallelogram",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Define a cubic function.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "cubic-function-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Draw the graph of y = 2x − 1.",
+     "ch": 10,
+     "sec": "10.1",
+     "st": "cur",
+     "key": "graph-linear",
+     "asked": 4,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2024-G2",
+      "2024-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define a circle.",
+     "ch": 11,
+     "sec": "11.5",
+     "st": "cur",
+     "key": "circle-define",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Construct a triangle ABC with mAB = 3 cm, mBC = 4 cm and mAC = 5 cm.",
+     "ch": 11,
+     "sec": "11.1",
+     "st": "cur",
+     "key": "construct-triangle",
+     "asked": 9,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G2",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Find the median of the data: 90, 87, 81, 75, 64.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "median-find",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "Find the arithmetic mean of the data: 23, 15, 35, 48, 41, 5, 8, 9, 11, 51.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "mean-find",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Find the mode of the data: 75, 76, 80, 80, 82, 82, 82, 85.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "mode-find",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Define sample space.",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "sample-space-define",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-4.ix",
+     "type": "short",
+     "no": "4.ix",
+     "q": "A letter is selected at random from the word \"MATHEMATICS\". Find the probability that the selected letter is 'E'.",
+     "ch": 13,
+     "sec": "13.1",
+     "st": "cur",
+     "key": "probability-letter",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ]
+    },
+    {
+     "id": "OP-2026L-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Simplify: [ (25)^(3/2) × (243)^(3/5) ] ÷ [ (16)^(5/4) × (8)^(4/3) ].",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "indices-long",
+     "asked": 9,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1",
+      "2025-G1",
+      "2024-G2",
+      "2024-G1",
+      "2023-G2",
+      "2023-G1",
+      "2022-G2",
+      "2022-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "If log x = −3.5280, find the value of x.",
+     "ch": 2,
+     "sec": "2.3",
+     "st": "cur",
+     "key": "antilog",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Verify that A ∪ (B ∪ C) = (A ∪ B) ∪ C, where A = { }, B = {0} and C = {0,1,2}.",
+     "ch": 3,
+     "sec": "3.2",
+     "st": "cur",
+     "key": "set-union-associative",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "Factorize: x⁴ − 14x² + 1.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "factorize-perfect-square",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Show the solution region of the inequality x + y ≥ 5 by shading.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "inequality-region",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "Solve the right triangle ΔABC in which m∠B = 90°, a = 12 cm and c = 6 cm.",
+     "ch": 6,
+     "sec": "6.5",
+     "st": "cur",
+     "key": "solve-right-triangle",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G2-8a",
+     "type": "long",
+     "no": "8a",
+     "q": "Find the equation of the line passing through (−5, 11) that is parallel to the line whose slope is −2/4.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "line-parallel-slope",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G2-8b",
+     "type": "long",
+     "no": "8b",
+     "q": "Three similar jugs have heights 8 cm, 12 cm and 16 cm. If the capacity of the smallest jug is 1/2 litre, find the capacities of the other two jugs.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "similar-volume-jugs",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026L-G2-9a",
+     "type": "long",
+     "no": "9a",
+     "q": "In an examination, the marks obtained (out of 100) by 100 students are given below; find their arithmetic mean. Classes 30−35, 35−40, 40−45, 45−50, 50−55, 55−60 with frequencies 14, 16, 18, 23, 18, 11.",
+     "ch": 12,
+     "sec": "12.2",
+     "st": "cur",
+     "key": "mean-grouped",
+     "asked": 2,
+     "papers": [
+      "2026L-G2",
+      "2026L-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026L-G2-9b",
+     "type": "long",
+     "no": "9b",
+     "q": "Construct ΔABC from the given measurements and verify that its perpendicular bisectors are concurrent: mAB = 5 cm, mBC = 6 cm, mAC = 7 cm.",
+     "ch": 11,
+     "sec": "11.2",
+     "st": "cur",
+     "key": "perp-bisectors-concurrent",
+     "asked": 1,
+     "papers": [
+      "2026L-G2"
+     ],
+     "marks": 4,
+     "part": "b"
+    }
+   ],
+   "shortAttempt": 6,
+   "shortMarks": 2,
+   "longAttempt": 3,
+   "longNote": "Attempt any 3 questions; question 9 is compulsory."
+  },
+  {
    "id": "2025-G1",
    "year": 2025,
    "group": "I",
@@ -374,8 +2214,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -426,8 +2267,10 @@
      "sec": "2.2",
      "st": "cur",
      "key": "log-find-value",
-     "asked": 6,
+     "asked": 8,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -460,8 +2303,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "surd-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026L-G2",
       "2025-G1"
      ]
     },
@@ -584,8 +2428,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -816,8 +2662,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -1171,8 +3019,9 @@
      "sec": "7.1",
      "st": "cur",
      "key": "midpoint",
-     "asked": 5,
+     "asked": 6,
      "papers": [
+      "2026L-G2",
       "2025-G2",
       "2024-G2",
       "2023-G2",
@@ -1386,8 +3235,10 @@
      "sec": "2.1",
      "st": "cur",
      "key": "scientific-notation",
-     "asked": 1,
+     "asked": 3,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2"
      ]
     },
@@ -1488,8 +3339,9 @@
      "sec": "5.1",
      "st": "cur",
      "key": "equation-fractions",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2022-G1"
@@ -1551,8 +3403,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -1744,8 +3598,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -2316,8 +4172,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -2335,8 +4192,10 @@
      "sec": "2.2",
      "st": "cur",
      "key": "log-find-value",
-     "asked": 6,
+     "asked": 8,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -2416,8 +4275,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "factorize-cubes",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026L-G2",
       "2024-G2",
       "2024-G1",
       "2023-G1"
@@ -2497,8 +4357,10 @@
      "sec": "10.1",
      "st": "cur",
      "key": "graph-linear",
-     "asked": 2,
+     "asked": 4,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2024-G2",
       "2024-G1"
      ]
@@ -2526,8 +4388,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -2702,8 +4566,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -2722,8 +4588,9 @@
      "sec": "11.4",
      "st": "cur",
      "key": "median-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026L-G1",
       "2024-G1"
      ]
     },
@@ -2758,8 +4625,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -2976,8 +4845,9 @@
      "sec": "7.1",
      "st": "cur",
      "key": "midpoint",
-     "asked": 5,
+     "asked": 6,
      "papers": [
+      "2026L-G2",
       "2025-G2",
       "2024-G2",
       "2023-G2",
@@ -3278,8 +5148,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -3311,8 +5182,10 @@
      "sec": "2.2",
      "st": "cur",
      "key": "log-find-value",
-     "asked": 6,
+     "asked": 8,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -3375,8 +5248,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "factorize-trinomial",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026L-G1",
       "2024-G2",
       "2023-G2"
      ]
@@ -3390,8 +5264,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "factorize-cubes",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026L-G2",
       "2024-G2",
       "2024-G1",
       "2023-G1"
@@ -3437,8 +5312,9 @@
      "sec": "5.1",
      "st": "cur",
      "key": "equation-fractions",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2022-G1"
@@ -3470,8 +5346,10 @@
      "sec": "10.1",
      "st": "cur",
      "key": "graph-linear",
-     "asked": 2,
+     "asked": 4,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2024-G2",
       "2024-G1"
      ]
@@ -3485,8 +5363,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -3506,8 +5386,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "midpoint",
-     "asked": 1,
+     "asked": 3,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2024-G2"
      ]
     },
@@ -3690,8 +5572,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -3732,8 +5616,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -4039,8 +5925,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "inequality-solve",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026L-G2",
       "2023-G1"
      ],
      "o": [
@@ -4264,8 +6151,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -4365,8 +6253,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "factorize-cubes",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026L-G2",
       "2024-G2",
       "2024-G1",
       "2023-G1"
@@ -4463,8 +6352,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -4671,8 +6562,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -4713,8 +6606,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -5111,8 +7006,9 @@
      "sec": "7.1",
      "st": "cur",
      "key": "midpoint",
-     "asked": 5,
+     "asked": 6,
      "papers": [
+      "2026L-G2",
       "2025-G2",
       "2024-G2",
       "2023-G2",
@@ -5293,8 +7189,10 @@
      "sec": "2.2",
      "st": "cur",
      "key": "log-find-value",
-     "asked": 6,
+     "asked": 8,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -5344,8 +7242,9 @@
      "sec": "4.1",
      "st": "cur",
      "key": "factorize-trinomial",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026L-G1",
       "2024-G2",
       "2023-G2"
      ]
@@ -5436,8 +7335,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -5638,8 +7539,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -5680,8 +7583,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -5986,8 +7891,9 @@
      "sec": "7.1",
      "st": "cur",
      "key": "midpoint",
-     "asked": 5,
+     "asked": 6,
      "papers": [
+      "2026L-G2",
       "2025-G2",
       "2024-G2",
       "2023-G2",
@@ -6171,8 +8077,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -6207,8 +8114,10 @@
      "sec": "2.2",
      "st": "cur",
      "key": "log-find-value",
-     "asked": 6,
+     "asked": 8,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -6307,8 +8216,9 @@
      "sec": "5.1",
      "st": "cur",
      "key": "equation-fractions",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2022-G1"
@@ -6389,8 +8299,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -6564,8 +8476,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -6623,8 +8537,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -7013,8 +8929,9 @@
      "sec": "7.1",
      "st": "cur",
      "key": "midpoint",
-     "asked": 5,
+     "asked": 6,
      "papers": [
+      "2026L-G2",
       "2025-G2",
       "2024-G2",
       "2023-G2",
@@ -7158,8 +9075,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -7177,8 +9095,9 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-simplify",
-     "asked": 6,
+     "asked": 7,
      "papers": [
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -7196,8 +9115,10 @@
      "sec": "2.2",
      "st": "cur",
      "key": "log-find-value",
-     "asked": 6,
+     "asked": 8,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
@@ -7373,8 +9294,10 @@
      "sec": "7.1",
      "st": "cur",
      "key": "distance",
-     "asked": 8,
+     "asked": 10,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2025-G1",
       "2024-G2",
@@ -7562,8 +9485,10 @@
      "sec": "11.1",
      "st": "cur",
      "key": "construct-triangle",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G2",
       "2024-G2",
       "2024-G1",
@@ -7598,8 +9523,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "indices-long",
-     "asked": 7,
+     "asked": 9,
      "papers": [
+      "2026L-G2",
+      "2026L-G1",
       "2025-G1",
       "2024-G2",
       "2024-G1",
