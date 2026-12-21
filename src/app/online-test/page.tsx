@@ -34,7 +34,7 @@ const FAQS = [
 export default function OnlineTestPage() {
   const crumbs = [{ name: "Home", path: "/" }, { name: "Online Test", path: "/online-test" }];
   return (
-    <div className="site">
+    <div className="pbsite no-js">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(FAQS)]} />
       <SiteHeader variant="hero" />
 

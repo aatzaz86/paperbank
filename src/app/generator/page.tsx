@@ -33,7 +33,7 @@ const FAQS = [
 export default function GeneratorPage() {
   const crumbs = [{ name: "Home", path: "/" }, { name: "Paper Generator", path: "/generator" }];
   return (
-    <div className="site">
+    <div className="pbsite no-js">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(FAQS)]} />
       <SiteHeader variant="hero" />
 
