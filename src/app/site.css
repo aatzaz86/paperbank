@@ -373,8 +373,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .page-hero { position: relative; overflow: hidden; isolation: isolate; background: var(--night); color: #F2F5F3; padding: 150px 0 72px; }
 .pbsite .crumbs { font-size: 14px; color: #8DA096; margin-bottom: 22px; }
 .pbsite .crumbs ol { list-style: none; display: flex; gap: 8px; margin: 0; padding: 0; flex-wrap: wrap; }
-.pbsite .page-hero .crumbs { text-align: center; }
-.pbsite .page-hero .crumbs ol { display: inline-flex; justify-content: center; }
+.pbsite .page-hero .crumbs { display: flex; justify-content: center; text-align: center; }
+.pbsite .page-hero .crumbs ol { justify-content: center; }
 .pbsite .crumbs li + li::before { content: "/"; margin-right: 8px; color: #4F6158; }
 .pbsite .crumbs a { color: #CFD8D3; text-decoration: none; }
 .pbsite .crumbs a:hover { color: var(--gold); }
