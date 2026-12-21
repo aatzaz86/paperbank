@@ -93,6 +93,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .top.scrolled { box-shadow: 0 1px 0 rgba(255,255,255,.08); }
 /* Solid, in-flow header for pages without a dark hero (doc, about, contact, app pages). */
 .pbsite .top.stick { position: sticky; inset: auto; top: 0; background: var(--night); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
+/* The embedded generator app renders its own breadcrumb header (header.top.small).
+   That reuses the .top class, which here is the fixed marketing navbar — so reset it
+   back to a normal in-flow bar so it sits below the hero instead of pinning to the top. */
+.pbsite .top.small { position: static; inset: auto; z-index: auto; background: var(--band); box-shadow: none; }
 .pbsite .bar { display: flex; align-items: center; gap: 28px; min-height: 58px; color: #F2F5F3; }
 .pbsite .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; flex: none; }
 /* Brand wordmark (gold cap + white PaperBank + gold .pk) — reads cleanly on the dark bar. */
