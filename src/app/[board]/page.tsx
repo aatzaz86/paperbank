@@ -110,17 +110,25 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
       {/* SEO intro — which boards this covers */}
       <section className="board-intro">
         <div className="wrap">
-          <h2>{intro.h2}</h2>
-          {intro.paras.map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-          {intro.boards.length > 0 && (
-            <ul className="chips" aria-label="Boards covered">
-              {intro.boards.map((name) => (
-                <li key={name} className="chip">{name}</li>
+          <div className="intro-card">
+            <p className="kicker">Coverage</p>
+            <h2>{intro.h2}</h2>
+            <div className="intro-body">
+              {intro.paras.map((p, i) => (
+                <p key={i}>{p}</p>
               ))}
-            </ul>
-          )}
+            </div>
+            {intro.boards.length > 0 && (
+              <div className="intro-boards">
+                <span className="intro-boards-label">Boards covered</span>
+                <ul className="chips" aria-label="Boards covered">
+                  {intro.boards.map((name) => (
+                    <li key={name} className="chip">{name}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
         </div>
       </section>
 
