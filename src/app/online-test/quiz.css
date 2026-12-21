@@ -3,6 +3,7 @@
 
 /* Setup */
 .quiz-setup h1{font-size:clamp(28px,4.5vw,40px);margin:6px 0 10px;color:var(--ink);letter-spacing:-.02em}
+.quiz-setup-h2{font-size:clamp(22px,3vw,28px);font-weight:800;margin:4px 0 20px;color:var(--ink);letter-spacing:-.02em}
 .quiz-intro{color:var(--muted);font-size:17px;line-height:1.6;margin:0 0 24px}
 /* Daily Challenge card */
 .quiz-daily{display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;background:linear-gradient(135deg,#17362c,#1f4f3d);border:0;border-radius:14px;padding:16px 18px;margin:0 0 24px;color:#fff;transition:transform .1s,box-shadow .15s}

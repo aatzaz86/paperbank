@@ -21,7 +21,7 @@ const LANGS: { id: QuizLang; label: string }[] = [
   { id: "both", label: "Both" },
 ];
 
-export function QuizApp() {
+export function QuizApp({ embedded = false }: { embedded?: boolean }) {
   const all = useMemo(() => listSubjects().filter((s) => s.available), []);
   const [board, setBoard] = useState<string | null>(null);
   const [cls, setCls] = useState<number | null>(null);
@@ -113,11 +113,17 @@ export function QuizApp() {
   return (
     <div className="quiz-wrap">
       <div className="quiz-setup">
-        <h1>Student Online Test</h1>
-        <p className="quiz-intro">
-          Free MCQ tests for Punjab, Federal and Sindh boards. Pick your subject, answer the questions, and get your
-          score instantly with the correct answers and explanations.
-        </p>
+        {embedded ? (
+          <h2 className="quiz-setup-h2">Build your test</h2>
+        ) : (
+          <>
+            <h1>Student Online Test</h1>
+            <p className="quiz-intro">
+              Free MCQ tests for Punjab, Federal and Sindh boards. Pick your subject, answer the questions, and get your
+              score instantly with the correct answers and explanations.
+            </p>
+          </>
+        )}
 
         {/* Daily Challenge */}
         <button className="quiz-daily" onClick={startDaily}>
