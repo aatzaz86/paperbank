@@ -26,6 +26,12 @@ SECS = {
     # Unit 3
     "3.1": "Force and inertia", "3.2": "Newton's laws of motion", "3.3": "Momentum",
     "3.4": "Mass and weight", "3.5": "Collision and explosion", "3.6": "Friction", "3.7": "Uniform circular motion",
+    # Unit 4
+    "4.1": "Parallel forces", "4.2": "Addition of forces", "4.3": "Resolution of forces", "4.4": "Moment of a force",
+    "4.5": "Principle of moments", "4.6": "Centre of mass and centre of gravity", "4.7": "Couple", "4.8": "Equilibrium and stability",
+    # Unit 5
+    "5.1": "Law of gravitation", "5.2": "Mass of the Earth", "5.3": "Gravitational field and g",
+    "5.4": "Variation of g", "5.5": "Artificial satellites",
 }
 
 

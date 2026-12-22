@@ -768,6 +768,516 @@
    "a": 3,
    "why": "It describes inertia — a body keeps its state of rest or uniform motion unless a net force acts.",
    "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M01",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "By convention, an anti-clockwise torque is taken as:",
+   "o": [
+    "parallel",
+    "positive",
+    "negative",
+    "zero"
+   ],
+   "a": 1,
+   "why": "Anti-clockwise moments are taken positive, clockwise negative.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A door needs a minimum torque of 80 N m to open. If the handle is pulled with a force no greater than 100 N, the minimum distance of the handle from the hinges is:",
+   "o": [
+    "0.4 m",
+    "0.8 m",
+    "1 m",
+    "0.6 m"
+   ],
+   "a": 1,
+   "why": "d = τ/F = 80/100 = 0.8 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M03",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two children balance on opposite sides of a seesaw. If one child leans inward toward the pivot, her side will:",
+   "o": [
+    "fall",
+    "neither rise nor fall",
+    "lean further",
+    "rise"
+   ],
+   "a": 3,
+   "why": "Leaning inward shortens her moment arm, so her moment decreases and her side rises.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M04",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body in equilibrium must NOT be:",
+   "o": [
+    "moving",
+    "accelerating",
+    "at rest",
+    "rotating uniformly"
+   ],
+   "a": 1,
+   "why": "Equilibrium means zero net force (and torque), so there is no acceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The net torque on a fan rotating uniformly with blades of length 0.5 m is:",
+   "o": [
+    "0 N m",
+    "−0.5 N m",
+    "0.5 N m",
+    "2 N m"
+   ],
+   "a": 0,
+   "why": "Uniform rotation means no angular acceleration, so the net torque is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A force of 100 N is applied perpendicularly at 0.5 m to turn the nut of a bus wheel. The torque is:",
+   "o": [
+    "5 N m",
+    "500 N m",
+    "50 N m",
+    "0.005 N m"
+   ],
+   "a": 2,
+   "why": "τ = F × d = 100 × 0.5 = 50 N m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M07",
+   "ch": 4,
+   "sec": "4.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "The shortest (perpendicular) distance between the two forces of a couple is called the:",
+   "o": [
+    "couple arm",
+    "moment arm",
+    "double moment",
+    "radius"
+   ],
+   "a": 0,
+   "why": "The perpendicular distance between the two equal, opposite forces is the couple arm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A girl pushes a door perpendicularly with a force of 25 N at 0.6 m from the hinge. The torque is:",
+   "o": [
+    "41.6 N m",
+    "25.6 N m",
+    "0 N m",
+    "15 N m"
+   ],
+   "a": 3,
+   "why": "τ = F × d = 25 × 0.6 = 15 N m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M09",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The angle at which the x and y rectangular components of a force are equal is:",
+   "o": [
+    "60°",
+    "45°",
+    "0°",
+    "30°"
+   ],
+   "a": 1,
+   "why": "F cosθ = F sinθ when tanθ = 1, i.e. θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M10",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centre of mass is different from the centre of gravity when the body is in a non-uniform:",
+   "o": [
+    "gravitational field",
+    "shape",
+    "none of these",
+    "mass"
+   ],
+   "a": 0,
+   "why": "In a uniform gravity field CM and CG coincide; they differ only in a non-uniform gravitational field.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M11",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of the moment of a force (torque) is:",
+   "o": [
+    "J",
+    "N m",
+    "N",
+    "N m⁻¹"
+   ],
+   "a": 1,
+   "why": "Torque = force × distance = newton metre (N m).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M12",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two parallel forces acting in the same direction are called:",
+   "o": [
+    "a couple",
+    "concurrent forces",
+    "unlike parallel forces",
+    "like parallel forces"
+   ],
+   "a": 3,
+   "why": "Parallel forces in the same direction are like parallel forces.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M13",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The single point at which the whole weight of a body appears to act is its:",
+   "o": [
+    "centre of gravity",
+    "centre of mass",
+    "moment arm",
+    "pivot"
+   ],
+   "a": 0,
+   "why": "The centre of gravity is where the whole weight of the body acts.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M14",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The moment of a force is equal to:",
+   "o": [
+    "force × perpendicular distance from the pivot",
+    "force × time",
+    "force × velocity",
+    "force ÷ distance"
+   ],
+   "a": 0,
+   "why": "Moment (torque) = force × moment arm (perpendicular distance).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-M15",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 0,
+   "diff": "easy",
+   "q": "A body that returns to its original position after being slightly displaced is in:",
+   "o": [
+    "unstable equilibrium",
+    "stable equilibrium",
+    "no equilibrium",
+    "neutral equilibrium"
+   ],
+   "a": 1,
+   "why": "Returning to the original position on slight displacement defines stable equilibrium.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two masses are separated by a distance r. If both masses are doubled, the force of gravitation between them changes by a factor of:",
+   "o": [
+    "1/2",
+    "1/4",
+    "4",
+    "2"
+   ],
+   "a": 2,
+   "why": "F = Gm₁m₂/r²; doubling both masses multiplies the force by 2 × 2 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of the gravitational constant G is:",
+   "o": [
+    "N m² kg²",
+    "N m⁻² kg²",
+    "N kg²",
+    "N m² kg⁻²"
+   ],
+   "a": 3,
+   "why": "From F = Gm₁m₂/r², G = Fr²/(m₁m₂) has unit N m² kg⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The approximate radius of the Earth is:",
+   "o": [
+    "6.4 × 10⁶ m",
+    "9.8 m",
+    "6 × 10²⁴ m",
+    "6.67 × 10⁻¹¹ m"
+   ],
+   "a": 0,
+   "why": "The Earth's mean radius is about 6.4 × 10⁶ m (6400 km).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "An object weighs 800 N on the Earth (g = 10 m s⁻²). Its mass on the Moon will be:",
+   "o": [
+    "more information needed",
+    "8 kg",
+    "80 kg",
+    "800 kg"
+   ],
+   "a": 2,
+   "why": "Mass = W/g = 800/10 = 80 kg, and mass does not change with place, so it is 80 kg on the Moon too.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M05",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "A satellite orbits a planet with orbital speed v. If the planet's mass is increased 4 times and the radius stays the same, the orbital speed changes by a factor of:",
+   "o": [
+    "1/2",
+    "2",
+    "4",
+    "1/4"
+   ],
+   "a": 1,
+   "why": "v = √(GM/r); if M becomes 4M then v becomes √4 = 2 times.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of g at the surface of the Moon is about:",
+   "o": [
+    "4.9 m s⁻²",
+    "8.9 m s⁻²",
+    "9.8 m s⁻²",
+    "1.63 m s⁻²"
+   ],
+   "a": 3,
+   "why": "The Moon's gravity is about one-sixth of the Earth's, roughly 1.63 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M07",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of g ________ with increasing altitude.",
+   "o": [
+    "increases",
+    "remains the same",
+    "decreases",
+    "becomes zero at once"
+   ],
+   "a": 2,
+   "why": "g = GM/(R+h)² decreases as the height h increases.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "When a body is carried from sea level to the top of a mountain, there is a change in its:",
+   "o": [
+    "mass",
+    "neither mass nor weight",
+    "both mass and weight",
+    "weight"
+   ],
+   "a": 3,
+   "why": "Weight = mg changes because g is smaller at height; mass stays the same.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Compared with its value at the poles, the value of g at the equator is:",
+   "o": [
+    "smaller",
+    "the same",
+    "zero",
+    "larger"
+   ],
+   "a": 0,
+   "why": "The Earth bulges at the equator (larger radius), so g is smaller there and larger at the poles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The gravitational force between two bodies is directly proportional to:",
+   "o": [
+    "the distance between them",
+    "the sum of their masses",
+    "the product of their masses",
+    "the square of the distance between them"
+   ],
+   "a": 2,
+   "why": "F ∝ m₁m₂.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M11",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The gravitational force between two bodies is inversely proportional to:",
+   "o": [
+    "the product of their masses",
+    "the sum of their masses",
+    "the square of the distance between them",
+    "the distance between them"
+   ],
+   "a": 2,
+   "why": "F ∝ 1/r².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M12",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The approximate value of the gravitational constant G is:",
+   "o": [
+    "9.8 N m² kg⁻²",
+    "6.4 × 10⁶ N m² kg⁻²",
+    "6 × 10²⁴ N m² kg⁻²",
+    "6.67 × 10⁻¹¹ N m² kg⁻²"
+   ],
+   "a": 3,
+   "why": "G ≈ 6.67 × 10⁻¹¹ N m² kg⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M13",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "An artificial satellite is kept moving in its circular orbit around the Earth by:",
+   "o": [
+    "the push of its engines",
+    "magnetic force",
+    "air resistance",
+    "the gravitational force of the Earth"
+   ],
+   "a": 3,
+   "why": "Gravity provides the centripetal force that keeps the satellite in orbit.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M14",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The weight of a body at the centre of the Earth is:",
+   "o": [
+    "maximum",
+    "the same as at the surface",
+    "infinite",
+    "zero"
+   ],
+   "a": 3,
+   "why": "At the centre g = 0, so weight = mg = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-M15",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The force of gravitation between two bodies is always:",
+   "o": [
+    "attractive",
+    "repulsive",
+    "zero",
+    "sometimes attractive, sometimes repulsive"
+   ],
+   "a": 0,
+   "why": "Gravitation is always an attractive force.",
+   "status": "draft"
   }
  ],
  "short": [
@@ -1070,6 +1580,206 @@
    "q": "A net force of 20 N acts on a body of mass 4 kg. Find the acceleration produced.",
    "ans": "a = F/m = 20 / 4 = 5 m s⁻².",
    "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can a rectangular component of a vector be greater than the vector itself? Explain.",
+   "ans": "No. A component equals F cosθ or F sinθ, and both cosθ and sinθ are never greater than 1, so a component can at most equal the vector but never exceed it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain why the handle of a door is fixed far from the hinges.",
+   "ans": "Torque = force × distance from the hinges (pivot). Placing the handle far from the hinges gives a large moment arm, so even a small force produces enough torque to open the door easily.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is it easier to loosen a rusty nut with a long spanner than with a short one?",
+   "ans": "A long spanner gives a greater moment arm, so for the same force it produces a larger torque, which makes it easier to turn the stiff nut.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can a small force exert a greater torque than a larger force? Explain.",
+   "ans": "Yes. Torque depends on both force and the moment arm. A small force applied at a large distance from the pivot can give more torque than a larger force applied close to the pivot.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The gravitational force on a satellite is always directed towards the centre of the Earth. Does this force exert a torque on the satellite? Why?",
+   "ans": "No. Its line of action passes through the centre (the axis of rotation), so the moment arm is zero; hence it produces no torque, only a centripetal pull.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S06",
+   "ch": 4,
+   "sec": "4.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can a body fail to be in equilibrium even when the net force on it is zero? Give an example.",
+   "ans": "Yes. If a couple acts on it — two equal, opposite, parallel forces along different lines — the net force is zero but there is a net torque, so the body rotates and is not in equilibrium (e.g. turning a steering wheel with both hands).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S07",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why do tightrope walkers carry a long, narrow rod?",
+   "ans": "The rod lowers and widens the distribution of their mass, keeping the centre of gravity close to the line of support. This increases stability and helps the walker keep balance.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S08",
+   "ch": 4,
+   "sec": "4.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a couple and give one everyday example.",
+   "ans": "A couple is a pair of two equal, opposite and parallel forces acting along different lines; it produces only rotation. Example: the two forces of the hands turning a steering wheel or a water tap.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S09",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the principle of moments.",
+   "ans": "For a body in equilibrium, the sum of the clockwise moments about any pivot is equal to the sum of the anti-clockwise moments about the same pivot.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-S10",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A force of 100 N is applied perpendicularly at a distance of 0.5 m from a pivot. Find the torque produced.",
+   "ans": "τ = F × d = 100 × 0.5 = 50 N m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If there is an attractive force between all objects, why do we not feel ourselves being pulled toward nearby massive buildings?",
+   "ans": "Because the gravitational force depends on mass, and even a large building has a tiny mass compared with the Earth. The force between us and a building is far too small to feel, while the Earth's huge mass produces a force (our weight) that we do feel.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Does the Sun exert a larger force on the Earth than the Earth exerts on the Sun? Explain.",
+   "ans": "No. By Newton's third law (and the law of gravitation) the two forces are equal in magnitude and opposite in direction. The Sun pulls the Earth with the same force with which the Earth pulls the Sun.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the importance of the gravitational constant G, and why is it difficult to measure?",
+   "ans": "G links the masses and distance to the force in the law of gravitation (F = Gm₁m₂/r²); without it the force cannot be calculated. It is hard to measure because its value is extremely small, so the gravitational force between ordinary laboratory masses is tiny and needs very sensitive apparatus.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the Earth somehow expanded to a larger radius with no change in its mass, how would your weight be affected? What if it shrank?",
+   "ans": "Weight depends on g = GM/R². If the Earth expanded (larger R), g would decrease, so your weight would decrease. If it shrank (smaller R), g would increase, so your weight would increase.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What would happen to your weight on the Earth if the mass of the Earth doubled but its radius stayed the same?",
+   "ans": "Since g = GM/R² is directly proportional to M, doubling the mass would double g, so your weight would also become double.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why do a light object and a heavy object fall toward the Earth at the same rate (in the absence of air resistance)?",
+   "ans": "The gravitational force on a heavier body is larger, but its mass (inertia) is larger in the same proportion. The acceleration a = F/m = g is the same for all bodies, so they fall at the same rate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The Moon is attracted by the Earth, so why does it not fall onto the Earth?",
+   "ans": "The Moon is moving with a large speed along its orbit. The Earth's gravity acts as the centripetal force that keeps bending the Moon's path into a circle; the Moon keeps 'falling' toward the Earth but its forward motion keeps it in orbit instead of hitting the Earth.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S08",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why does the value of g decrease as we go to higher altitudes?",
+   "ans": "g = GM/(R + h)². As the height h above the surface increases, the distance from the Earth's centre increases, so g decreases.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of g changes with location, yet we use g = 9.8 m s⁻² for ordinary calculations. Why?",
+   "ans": "The change in g from place to place on the Earth's surface is very small, so for ordinary calculations its average value of about 9.8 m s⁻² is accurate enough.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-S10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the gravitational force between two 10 kg masses placed 2 m apart. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "ans": "F = Gm₁m₂/r² = (6.67 × 10⁻¹¹ × 10 × 10)/2² = (6.67 × 10⁻⁹)/4 ≈ 1.67 × 10⁻⁹ N.",
+   "status": "draft"
   }
  ],
  "long": [
@@ -1344,6 +2054,188 @@
    "kind": "descriptive",
    "q": "A 1580 kg car is moving at 15 m s⁻¹ and is brought uniformly to rest in 50 m. Find (a) its acceleration (retardation) and (b) the magnitude of the net force needed.",
    "ans": "Given v_i = 15 m s⁻¹, v_f = 0, S = 50 m. (a) Using 2aS = v_f² − v_i²: a = (0 − 15²)/(2 × 50) = −225/100 = −2.25 m s⁻² (a retardation of 2.25 m s⁻²). (b) F = ma = 1580 × 2.25 = 3555 N.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What are parallel forces? Define like and unlike parallel forces with an example of each.",
+   "ans": "Parallel forces are forces whose lines of action are parallel to one another. Like parallel forces act in the same direction, e.g. two people carrying a load on a rod and lifting upward together. Unlike parallel forces act in opposite directions, e.g. the two forces on the ends of a beam balanced on a support. The resultant of like parallel forces is their sum; of unlike parallel forces, their difference.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the addition of forces using the head-to-tail rule.",
+   "ans": "To add two or more forces (vectors) by the head-to-tail rule: choose a suitable scale and draw the first force as an arrow. From the head (tip) of the first, draw the second force to the same scale, and so on. The single arrow drawn from the tail of the first force to the head of the last force gives the resultant force, both in magnitude (by its length) and in direction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define the moment of a force (torque). Give its mathematical form and state the factors on which it depends.",
+   "ans": "The moment of a force (torque) is the turning effect of a force about a pivot. Mathematically, torque τ = F × d, where F is the force and d is the perpendicular distance (moment arm) from the pivot to the line of action of the force; its SI unit is N m. It depends on (i) the magnitude of the force and (ii) the perpendicular distance of the force from the pivot — the larger either is, the greater the torque.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is resolution of a force? Explain, with a diagram in words, how a force is resolved into its rectangular components.",
+   "ans": "Resolution of a force is the process of splitting a single force into two or more components. A force F making an angle θ with the x-axis is resolved into two perpendicular (rectangular) components: the horizontal component Fx = F cosθ and the vertical component Fy = F sinθ. These two components together produce the same effect as the original force, and F = √(Fx² + Fy²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L05",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "State and explain the principle of moments, and describe how it applies to a balanced seesaw.",
+   "ans": "The principle of moments states that when a body is in equilibrium, the sum of the clockwise moments about a pivot equals the sum of the anti-clockwise moments about the same pivot. On a seesaw, a child of weight W₁ at distance d₁ on one side balances a child of weight W₂ at distance d₂ on the other when W₁ × d₁ = W₂ × d₂. If one child moves closer to the pivot, that moment decreases and the other side goes down.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L06",
+   "ch": 4,
+   "sec": "4.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is a couple? Explain with examples and give the moment of a couple.",
+   "ans": "A couple is a pair of two equal, opposite and parallel forces whose lines of action are different; it produces pure rotation and no translation. Examples: turning a steering wheel with both hands, opening a water tap, winding a clock. The moment (torque) of a couple = one of the forces × the perpendicular distance between them (the couple arm), i.e. τ = F × couple arm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C4-L07",
+   "ch": 4,
+   "sec": "4.8",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define equilibrium and state its two conditions. Explain stable, unstable and neutral equilibrium with an example of each.",
+   "ans": "A body is in equilibrium when it is at rest or in uniform motion. First condition: the sum of all forces on it is zero (ΣF = 0). Second condition: the sum of all torques about any point is zero (Στ = 0). Stable equilibrium: on slight displacement the body returns to its original position, because its centre of gravity rises (e.g. a cone resting on its base). Unstable equilibrium: on slight displacement it moves further away, its centre of gravity falls (e.g. a cone balanced on its tip). Neutral equilibrium: on displacement it stays in the new position, its centre of gravity stays at the same height (e.g. a ball or a cone lying on its side).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "State and explain Newton's law of universal gravitation. Show that it is consistent with Newton's third law of motion.",
+   "ans": "The law of universal gravitation states that every body in the universe attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres: F = Gm₁m₂/r², where G = 6.67 × 10⁻¹¹ N m² kg⁻². It obeys Newton's third law because the force with which the first body attracts the second is equal in magnitude and opposite in direction to the force with which the second attracts the first — they act on different bodies and form an action–reaction pair.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain how the mass of the Earth is determined using the law of gravitation.",
+   "ans": "For a body of mass m on the Earth's surface, its weight equals the gravitational force: mg = GMm/R², where M is the mass of the Earth and R its radius. The mass m cancels, giving M = gR²/G. Putting g = 9.8 m s⁻², R = 6.4 × 10⁶ m and G = 6.67 × 10⁻¹¹, we get M ≈ 6 × 10²⁴ kg.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is a gravitational field and gravitational field strength? Show that the weight of an object changes with location.",
+   "ans": "The region around a body in which it exerts a gravitational force on other bodies is its gravitational field. The gravitational field strength is the force per unit mass at a point, g = F/m, equal to the acceleration due to gravity (unit N kg⁻¹ or m s⁻²). Since weight W = mg and g = GM/R² varies from place to place (it is smaller at high altitude and at the equator, larger at the poles and sea level), the weight of the same object changes with location while its mass stays constant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L04",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "How does the value of g change with altitude? Write and explain the relevant formula.",
+   "ans": "At a height h above the Earth's surface the acceleration due to gravity is g_h = GM/(R + h)², where M is the Earth's mass and R its radius. As h increases, the denominator (R + h)² increases, so g_h decreases. Thus g is greatest at the surface and keeps decreasing as we rise higher above the Earth.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L05",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Derive the formula for the orbital speed of an artificial satellite moving around the Earth.",
+   "ans": "For a satellite of mass m moving in a circular orbit of radius r around the Earth (mass M), the gravitational force provides the centripetal force: GMm/r² = mv²/r. Cancelling m and one r gives v² = GM/r, so the orbital speed v = √(GM/r). Since GM = gR² (g and R at the surface), this can also be written v = R√(g/r). The orbital speed does not depend on the satellite's own mass, so larger and smaller satellites at the same height have the same speed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define mass and weight, and explain why the weight of a body is slightly different at the poles and at the equator.",
+   "ans": "Mass is the quantity of matter in a body (scalar, unit kg) and is the same everywhere. Weight is the gravitational force on the body, W = mg (vector, unit N). Because the Earth is not a perfect sphere — it is slightly flattened, so its radius is a little smaller at the poles and larger at the equator — g = GM/R² is larger at the poles and smaller at the equator. Hence the same body weighs a little more at the poles than at the equator.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C5-L07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "State the law of gravitation and use it to calculate the force between two 100 kg masses placed 1 m apart. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "ans": "The law of gravitation states F = Gm₁m₂/r². Here m₁ = m₂ = 100 kg and r = 1 m, so F = (6.67 × 10⁻¹¹ × 100 × 100)/1² = 6.67 × 10⁻⁷ N. The very small value shows why we do not notice gravitational attraction between ordinary objects.",
    "status": "draft"
   }
  ]
