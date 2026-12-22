@@ -129,7 +129,13 @@ export function App() {
   const go = (v: View) => {
     setOverride(null);
     setView(v);
-    window.scrollTo?.(0, 0);
+    // Scroll to the top of the paper tool (not the whole page), so the generator page's
+    // marketing hero above the app doesn't grab the view on every step change.
+    if (typeof document !== "undefined") {
+      const el = document.getElementById("pk-top");
+      if (el) el.scrollIntoView({ block: "start" });
+      else window.scrollTo?.(0, 0);
+    }
   };
   const reset = () => { setBook(null); setView("home"); setTopics(new Set()); setPicks(EMPTY); setOverride(null); setExerciseMode(false); };
 
@@ -149,7 +155,7 @@ export function App() {
   if (view === "remix") crumbs.push({ label: "Remix" });
 
   const header = (
-    <header className={`top no-print small`}>
+    <header className={`top no-print small`} id="pk-top">
       <nav aria-label="Steps" className="crumbs">
         <span>
           <Link href="/" className="crumb-home">

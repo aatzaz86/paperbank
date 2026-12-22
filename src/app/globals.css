@@ -86,6 +86,8 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
    them. Keep these buttons at their normal small size. */
 .pbsite button.swap{display:inline-flex;align-items:center;gap:0;margin-top:0;font:600 13px "Hanken Grotesk",sans-serif;letter-spacing:0;line-height:1.2;flex:none}
 .pbsite button.swap.rm{font-size:14px}
+/* When the paper tool scrolls its top into view on a step change, keep it below the sticky site header. */
+.pbsite #pk-top{scroll-margin-top:90px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--band);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px)}
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
