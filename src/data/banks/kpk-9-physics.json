@@ -1,0 +1,458 @@
+{
+ "board": "kpk",
+ "class": 9,
+ "subject": "physics",
+ "textbook": "Physics 9, Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar",
+ "mcq": [
+  {
+   "id": "KP9PH-C1-M01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "How many millimetres are there in 10 cm?",
+   "o": [
+    "50 mm",
+    "10 mm",
+    "200 mm",
+    "100 mm"
+   ],
+   "a": 3,
+   "why": "1 cm = 10 mm, so 10 cm = 100 mm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M02",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The thickness of a thin metal wire is measured most accurately with a:",
+   "o": [
+    "Metre rule",
+    "Vernier callipers",
+    "Screw gauge",
+    "Measuring tape"
+   ],
+   "a": 2,
+   "why": "Screw gauge least count 0.01 mm, the smallest.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M03",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The best instrument to measure the internal diameter of a pipe is the:",
+   "o": [
+    "Screw gauge",
+    "Vernier callipers",
+    "Measuring tape",
+    "Metre rule"
+   ],
+   "a": 1,
+   "why": "Its upper (inner) jaws measure internal diameters.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following prefixes represents the largest value?",
+   "o": [
+    "peta",
+    "exa",
+    "mega",
+    "giga"
+   ],
+   "a": 1,
+   "why": "exa = 10¹⁸, the largest of these.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M05",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is the smallest prefix?",
+   "o": [
+    "pico",
+    "atto",
+    "femto",
+    "nano"
+   ],
+   "a": 1,
+   "why": "atto = 10⁻¹⁸, the smallest of these.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M06",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The prefix 'micro' stands for:",
+   "o": [
+    "10⁻⁹",
+    "10⁶",
+    "10⁻³",
+    "10⁻⁶"
+   ],
+   "a": 3,
+   "why": "μ (micro) = 10⁻⁶.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M07",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following numbers has only one significant figure?",
+   "o": [
+    "6.0",
+    "7.1",
+    "1.1",
+    "6 × 10²"
+   ],
+   "a": 3,
+   "why": "6 × 10² has a single significant digit, 6.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M08",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following numbers has four significant figures?",
+   "o": [
+    "4",
+    "0.0002",
+    "900.8",
+    "5174.00"
+   ],
+   "a": 2,
+   "why": "9, 0, 0, 8 — four significant figures.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M09",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "A light year is about 9.460 × 10¹⁵ m. The number of significant figures in this value is:",
+   "o": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "a": 0,
+   "why": "9, 4, 6, 0 — the trailing zero after the decimal counts.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M10",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "0.2 mm expressed in metres is:",
+   "o": [
+    "2 × 10⁻⁶ m",
+    "2 × 10⁻³ m",
+    "2 × 10⁻⁴ m",
+    "2 × 10⁻² m"
+   ],
+   "a": 2,
+   "why": "0.2 mm = 0.0002 m = 2 × 10⁻⁴ m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a base quantity?",
+   "o": [
+    "Force",
+    "Mass",
+    "Area",
+    "Speed"
+   ],
+   "a": 1,
+   "why": "Mass is a base quantity; force, area and speed are derived.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a derived quantity?",
+   "o": [
+    "Force",
+    "Mass",
+    "Length",
+    "Time"
+   ],
+   "a": 0,
+   "why": "Force = mass × acceleration, so it is derived.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M13",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI base unit of mass is the:",
+   "o": [
+    "newton",
+    "kilogram",
+    "gram",
+    "pound"
+   ],
+   "a": 1,
+   "why": "kg is the SI base unit of mass.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M14",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The least count of an ordinary vernier callipers is:",
+   "o": [
+    "1 mm",
+    "1 cm",
+    "0.01 mm",
+    "0.1 mm"
+   ],
+   "a": 3,
+   "why": "1 mm ÷ 10 vernier divisions = 0.1 mm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-M15",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "'Kitab-ul-Manazir', a famous book on optics, was written by:",
+   "o": [
+    "Al-Khwarizmi",
+    "Al-Beruni",
+    "Ibn al-Haitham",
+    "Yaqub Kindi"
+   ],
+   "a": 2,
+   "why": "Ibn al-Haitham wrote Kitab-ul-Manazir.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "KP9PH-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define physics and name any three of its branches.",
+   "ans": "Physics is the branch of science that studies matter, energy and their mutual interactions. Branches: mechanics, heat and thermodynamics, optics, electricity and magnetism, atomic physics (any three).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between base and derived quantities with one example of each.",
+   "ans": "Base quantities are a minimum set of quantities defined on their own, e.g. length, mass, time. Derived quantities are expressed in terms of base quantities, e.g. speed (length/time), force, area.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why is area called a derived quantity?",
+   "ans": "Because area = length × length; it is obtained from the base quantity length (unit m²), so it is derived.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are prefixes? Why are they used? Give two examples.",
+   "ans": "Prefixes are words placed before a unit to show a power of ten, used to write very large or very small quantities briefly. Examples: kilo (10³) as in km, milli (10⁻³) as in mm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why do we use scientific notation in physics? Write 384000 km in scientific notation.",
+   "ans": "To write very large or very small numbers in a short, clear form with one non-zero digit before the decimal. 384000 km = 3.84 × 10⁵ km.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S06",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define least count. How is the least count of a vernier callipers found?",
+   "ans": "Least count is the smallest length an instrument can measure. For vernier callipers, least count = one main-scale division ÷ number of vernier-scale divisions = 1 mm ÷ 10 = 0.1 mm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S07",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "How can the volume of a small pebble be found using a measuring cylinder?",
+   "ans": "Pour water into the measuring cylinder and note the level V₁. Lower the pebble gently with a thread and note the new level V₂. Volume of the pebble = V₂ − V₁.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the International System of Units (SI)? Name any four base quantities with their units.",
+   "ans": "SI is the internationally agreed system of units. Base quantities and units: length (metre, m), mass (kilogram, kg), time (second, s), temperature (kelvin, K) — also electric current (ampere, A).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S09",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are significant figures? How many significant figures are there in 0.0540?",
+   "ans": "Significant figures are the accurately known digits of a measurement together with the first doubtful digit. 0.0540 has three significant figures (5, 4 and the trailing 0).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-S10",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the instrument used to measure: (a) the thickness of a wire (b) the internal diameter of a pipe (c) the time of a swing.",
+   "ans": "(a) Screw gauge (b) Vernier callipers (c) Stopwatch.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "KP9PH-C1-L01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define physics. Explain its role in science, technology and society with examples.",
+   "ans": "Physics is the study of matter, energy and their interactions. In science it is the basis of chemistry, biology and astronomy. In technology it has given us electricity, engines, computers, mobile phones, lasers and X-rays. In society it improves transport, communication, medicine, energy production and daily comfort, though it must be used responsibly.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-L02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is the International System of Units? Name the seven SI base quantities and their units.",
+   "ans": "SI is the worldwide standard system of measurement based on seven base quantities. They are: length — metre (m); mass — kilogram (kg); time — second (s); electric current — ampere (A); temperature — kelvin (K); amount of substance — mole (mol); luminous intensity — candela (cd).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-L03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What are physical quantities? Distinguish between base and derived physical quantities with examples.",
+   "ans": "Physical quantities are quantities that can be measured, e.g. length, mass, time, force. Base quantities are a minimum set defined independently (length, mass, time, etc.) with base units. Derived quantities are defined in terms of base quantities, e.g. area = length², speed = length/time, force = mass × acceleration, with derived units (m², m s⁻¹, N).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-L04",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is scientific notation (standard form)? State its rule and write three numbers in it.",
+   "ans": "Scientific notation writes a number as a × 10ⁿ, where 1 ≤ a < 10 and n is an integer. It is used for very large or very small numbers. Examples: 384000 = 3.84 × 10⁵; 0.00072 = 7.2 × 10⁻⁴; 6400000 = 6.4 × 10⁶.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-L05",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What are prefixes? Explain with examples how they are used with SI units.",
+   "ans": "Prefixes are symbols placed before a unit to multiply it by a power of ten, so large and small quantities can be written briefly. Examples: kilo (10³) → 1 km = 10³ m; mega (10⁶) → 1 MW = 10⁶ W; milli (10⁻³) → 1 mm = 10⁻³ m; micro (10⁻⁶) → 1 μs = 10⁻⁶ s; nano (10⁻⁹).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-L06",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe the construction of a vernier callipers. How are its least count and zero error found?",
+   "ans": "A vernier callipers has a main scale marked in mm with a fixed jaw, and a sliding vernier scale (10 divisions equal to 9 mm) with a movable jaw, plus inner jaws for internal diameters and a depth rod. Least count = one main-scale division ÷ number of vernier divisions = 1 mm ÷ 10 = 0.1 mm. Zero error: close the jaws; if the vernier zero lies to the right of the main-scale zero the error is positive (subtract it), if to the left it is negative (add it).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C1-L07",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What are significant figures? State the rules for determining them, with examples.",
+   "ans": "Significant figures are the reliably known digits plus the first doubtful digit of a measurement. Rules: (1) all non-zero digits are significant (47.73 → 4); (2) zeros between non-zero digits are significant (32.50063 → 7); (3) zeros to the left of the first non-zero digit are not significant (0.00467 → 3); (4) trailing zeros after the decimal point are significant (0.0540 → 3).",
+   "status": "draft"
+  }
+ ]
+}
