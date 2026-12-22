@@ -5,6 +5,7 @@ import patternsFile from "@/data/patterns.json";
 import patternsFederal from "@/data/patterns-federal.json";
 import patternsSindh from "@/data/patterns-sindh.json";
 import patternsMiddle from "@/data/patterns-punjab-middle.json";
+import patternsKpk from "@/data/patterns-kpk.json";
 import fedComputer9 from "@/data/banks/federal-9-computer.json";
 import fedPhysics9 from "@/data/banks/federal-9-physics.json";
 import fedMaths9 from "@/data/banks/federal-9-mathematics.json";
@@ -42,6 +43,7 @@ import fedUrdu10 from "@/data/banks/federal-10-urdu.json";
 import fedPakstudies10 from "@/data/banks/federal-10-pakstudies.json";
 import fedTarjuma10 from "@/data/banks/federal-10-tarjuma.json";
 import sdPh9 from "@/data/banks/sindh-9-physics.json";
+import kpPh9 from "@/data/banks/kpk-9-physics.json";
 import sdCh9 from "@/data/banks/sindh-9-chemistry.json";
 import sdBio9 from "@/data/banks/sindh-9-biology.json";
 import sdM9 from "@/data/banks/sindh-9-mathematics.json";
@@ -209,6 +211,7 @@ const BANKS: Record<string, QuestionBank> = {
   "federal-10-pakstudies": fedPakstudies10 as unknown as QuestionBank,
   "federal-10-tarjuma": fedTarjuma10 as unknown as QuestionBank,
   "sindh-9-physics": sdPh9 as unknown as QuestionBank,
+  "kpk-9-physics": kpPh9 as unknown as QuestionBank,
   "sindh-9-chemistry": sdCh9 as unknown as QuestionBank,
   "sindh-9-biology": sdBio9 as unknown as QuestionBank,
   "sindh-9-mathematics": sdM9 as unknown as QuestionBank,
@@ -279,6 +282,7 @@ export const BOARDS: BoardInfo[] = [
   { id: "punjab", name: "Punjab Board", full: "Punjab Board (PECTAA)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board Model Paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
   { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
   { id: "sindh", name: "Sindh boards", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board Model Paper 2027", syllabus: "Sindh Textbook Board books; Karachi Board 2026 paper pattern" },
+  { id: "kpk", name: "KPK boards", full: "Khyber Pakhtunkhwa boards (BISE)", covers: "All KP boards: Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan and Malakand", paperName: "Board Model Paper 2027", syllabus: "Khyber Pakhtunkhwa Textbook Board (KPTBB) books; KP boards SSC assessment" },
   { id: "pctb", name: "Punjab Textbook Board (PCTB)", full: "Punjab Curriculum & Textbook Board (PCTB) — classes 6, 7, 8", covers: "Punjab government and private schools using PCTB textbooks for the middle classes (6-8). There is no board examination at this level — schools set their own term papers.", paperName: "PCTB term paper", syllabus: "PCTB middle-school textbooks (Single National Curriculum)" },
 ];
 
@@ -305,6 +309,7 @@ const PATTERNS: Record<string, BoardPattern[]> = {
   federal: (patternsFederal as unknown as { patterns: BoardPattern[] }).patterns,
   sindh: (patternsSindh as unknown as { patterns: BoardPattern[] }).patterns,
   pctb: (patternsMiddle as unknown as { patterns: BoardPattern[] }).patterns,
+  kpk: (patternsKpk as unknown as { patterns: BoardPattern[] }).patterns,
 };
 
 export function listSubjects(): SubjectEntry[] {

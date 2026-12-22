@@ -35,6 +35,17 @@ SECS = {
     # Unit 6
     "6.1": "Work", "6.2": "Energy and its units", "6.3": "Kinetic energy", "6.4": "Potential energy",
     "6.5": "Interconversion and conservation of energy", "6.6": "Sources of energy", "6.7": "Efficiency", "6.8": "Power",
+    # Unit 7
+    "7.1": "States of matter (kinetic molecular model)", "7.2": "Density", "7.3": "Pressure", "7.4": "Pressure in liquids",
+    "7.5": "Atmospheric pressure", "7.6": "Pascal's law", "7.7": "Upthrust and Archimedes' principle",
+    "7.8": "Principle of floatation", "7.9": "Elasticity",
+    # Unit 8
+    "8.1": "Temperature and heat", "8.2": "Internal energy", "8.3": "Thermometer and temperature scales",
+    "8.4": "Thermal expansion of solids", "8.5": "Thermal expansion of liquids",
+    "8.6": "Heat capacity and specific heat capacity", "8.7": "Change of state and latent heat", "8.8": "Evaporation",
+    # Unit 9
+    "9.1": "Transfer of heat", "9.2": "Conduction", "9.3": "Convection", "9.4": "Radiation",
+    "9.5": "Applications of heat transfer", "9.6": "Greenhouse effect and global warming",
 }
 
 

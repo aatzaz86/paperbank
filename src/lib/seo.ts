@@ -31,15 +31,6 @@ export interface ComingSoonBoard {
 
 export const COMING_SOON_BOARDS: ComingSoonBoard[] = [
   {
-    id: "kpk",
-    name: "KPK Boards",
-    full: "Khyber Pakhtunkhwa Boards (BISE Peshawar, Mardan, Abbottabad, Swat, Bannu, D.I. Khan, Kohat, Malakand)",
-    covers: "All Khyber Pakhtunkhwa boards: Peshawar, Mardan, Abbottabad, Swat, Bannu, Dera Ismail Khan, Kohat and Malakand",
-    syllabus: "KPTBB textbooks and the KP boards’ paper pattern",
-    slug: "kpk-board",
-    path: "/kpk-board",
-  },
-  {
     id: "balochistan",
     name: "Balochistan Board",
     full: "Balochistan Board (BISE Quetta / BBISE)",
@@ -57,6 +48,7 @@ const BOARD_SLUG: Record<string, string> = {
   punjab: "punjab-board",
   federal: "federal-board",
   sindh: "sindh-board",
+  kpk: "kpk-board",
   pctb: "pctb-textbooks",
 };
 const BOARD_ID = Object.fromEntries(Object.entries(BOARD_SLUG).map(([id, s]) => [s, id]));

@@ -43,7 +43,8 @@ def ph9():
 def build():
     patterns = [ph9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
-    json.dump(patterns, open(out, "w"), indent=1, ensure_ascii=False)
+    data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
+    json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
     for p in patterns:
         print(p["subject"], p["class"], p["total"], "marks;", len(p["sections"]), "sections")
 
