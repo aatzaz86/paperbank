@@ -258,6 +258,516 @@
    "a": 2,
    "why": "Ibn al-Haitham wrote Kitab-ul-Manazir.",
    "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M01",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The average speed of a bus is 20 m s⁻¹. How far does it travel in 10 s?",
+   "o": [
+    "200 m",
+    "100 m",
+    "150 m",
+    "250 m"
+   ],
+   "a": 0,
+   "why": "S = v × t = 20 × 10 = 200 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A truck speeds up uniformly from 15 m s⁻¹ to 20 m s⁻¹ in 5 s. Its acceleration is:",
+   "o": [
+    "1 m s⁻²",
+    "2 m s⁻²",
+    "2.5 m s⁻²",
+    "1.5 m s⁻²"
+   ],
+   "a": 0,
+   "why": "a = (v_f − v_i)/t = (20 − 15)/5 = 1 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car moving at 20 m s⁻¹ accelerates at 4 m s⁻². After 2 s its speed is:",
+   "o": [
+    "8 m s⁻¹",
+    "28 m s⁻¹",
+    "12 m s⁻¹",
+    "16 m s⁻¹"
+   ],
+   "a": 1,
+   "why": "v_f = v_i + at = 20 + 4 × 2 = 28 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A bird accelerates at a constant 0.3 m s⁻² for 3 s. Its change in velocity is:",
+   "o": [
+    "0.9 m s⁻¹",
+    "1.5 m s⁻¹",
+    "2.4 m s⁻¹",
+    "1.95 m s⁻¹"
+   ],
+   "a": 0,
+   "why": "Δv = a × t = 0.3 × 3 = 0.9 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "A car moves backward at 5 m s⁻¹. After 10 s of uniform acceleration it moves forward at 10 m s⁻¹. Its acceleration is:",
+   "o": [
+    "0.5 m s⁻²",
+    "0.75 m s⁻²",
+    "5 m s⁻²",
+    "1.5 m s⁻²"
+   ],
+   "a": 3,
+   "why": "Taking forward positive, Δv = 10 − (−5) = 15 m s⁻¹; a = 15/10 = 1.5 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The slope of a distance–time graph represents:",
+   "o": [
+    "Speed",
+    "Distance",
+    "Acceleration",
+    "Change in acceleration"
+   ],
+   "a": 0,
+   "why": "Slope = distance/time = speed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M07",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The area under a speed–time graph represents:",
+   "o": [
+    "Acceleration",
+    "Distance",
+    "Velocity",
+    "Change in acceleration"
+   ],
+   "a": 1,
+   "why": "Area = speed × time = distance covered.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M08",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A rock is dropped from a bridge. When it has fallen 4 m, a second rock is dropped. As they fall, their separation:",
+   "o": [
+    "Decreases",
+    "Increases",
+    "Stays the same",
+    "Becomes zero"
+   ],
+   "a": 1,
+   "why": "The first rock is always faster, so the gap keeps growing.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a vector quantity?",
+   "o": [
+    "Distance",
+    "Speed",
+    "Time",
+    "Velocity"
+   ],
+   "a": 3,
+   "why": "Velocity has both magnitude and direction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M10",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a scalar quantity?",
+   "o": [
+    "Velocity",
+    "Distance",
+    "Acceleration",
+    "Displacement"
+   ],
+   "a": 1,
+   "why": "Distance has magnitude only.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M11",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The shortest distance between the initial and final positions of a body is called its:",
+   "o": [
+    "Distance",
+    "Displacement",
+    "Path length",
+    "Speed"
+   ],
+   "a": 1,
+   "why": "Displacement is the shortest (straight-line) distance with direction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M12",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The motion of a spinning wheel about its axis is an example of:",
+   "o": [
+    "Vibratory motion",
+    "Random motion",
+    "Rotatory motion",
+    "Translatory motion"
+   ],
+   "a": 2,
+   "why": "Rotation of a body about a fixed axis is rotatory motion.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M13",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The to-and-fro motion of the pendulum of a clock is an example of:",
+   "o": [
+    "Vibratory motion",
+    "Circular motion",
+    "Rotatory motion",
+    "Translatory motion"
+   ],
+   "a": 0,
+   "why": "To-and-fro motion about a mean position is vibratory motion.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M14",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A body is said to be in motion if it changes its position with respect to:",
+   "o": [
+    "another moving body only",
+    "an observer",
+    "the Sun only",
+    "the Earth only"
+   ],
+   "a": 1,
+   "why": "Rest and motion are relative to an observer.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-M15",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of acceleration is:",
+   "o": [
+    "m s⁻¹",
+    "m s",
+    "m² s⁻¹",
+    "m s⁻²"
+   ],
+   "a": 3,
+   "why": "Acceleration = change in velocity ÷ time = m s⁻¹ ÷ s = m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M01",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A 30 kg object hangs from a rope so that the tension equals its weight. Taking g = 10 m s⁻², the weight of the object is:",
+   "o": [
+    "30 kg",
+    "30 N",
+    "3 N",
+    "300 N"
+   ],
+   "a": 3,
+   "why": "W = mg = 30 × 10 = 300 N.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The force needed to produce an acceleration of 10 m s⁻² in a ball of mass 0.5 kg is:",
+   "o": [
+    "10.5 N",
+    "5 N",
+    "20 N",
+    "9.5 N"
+   ],
+   "a": 1,
+   "why": "F = ma = 0.5 × 10 = 5 N.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A moving ball A collides with a stationary ball B. After the collision, which of the following is NOT possible?",
+   "o": [
+    "Ball A stops and ball B moves",
+    "Both balls remain at rest",
+    "Both balls move in the same direction",
+    "Both balls move in opposite directions"
+   ],
+   "a": 1,
+   "why": "Both at rest would mean zero momentum after collision, violating conservation of momentum.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car has a momentum of 22000 kg m s⁻¹ while moving at 20 m s⁻¹. Its mass is:",
+   "o": [
+    "21980 kg",
+    "440000 kg",
+    "1100 kg",
+    "22020 kg"
+   ],
+   "a": 2,
+   "why": "m = p/v = 22000 / 20 = 1100 kg.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "When an object is taken from the Earth to the Moon, it will have:",
+   "o": [
+    "same mass but less weight",
+    "less mass but same weight",
+    "less mass but less weight",
+    "same mass but more weight"
+   ],
+   "a": 0,
+   "why": "Mass is constant; weight = mg decreases as the Moon's g is smaller.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M06",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The coefficient of friction has:",
+   "o": [
+    "no units",
+    "the unit m s⁻²",
+    "the unit kilogram",
+    "the unit newton"
+   ],
+   "a": 0,
+   "why": "μ = F/R is a ratio of two forces, so it is unitless.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M07",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centripetal acceleration of a 1 kg object moving at 6 m s⁻¹ in a circle of radius 3 m is:",
+   "o": [
+    "2 m s⁻²",
+    "12 m s⁻²",
+    "10 m s⁻²",
+    "18 m s⁻²"
+   ],
+   "a": 1,
+   "why": "a = v²/r = 6²/3 = 36/3 = 12 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M08",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the mass of a body moving with uniform speed in a circle is doubled, the centripetal force becomes:",
+   "o": [
+    "eight times",
+    "two times",
+    "four times",
+    "six times"
+   ],
+   "a": 1,
+   "why": "F = mv²/r is directly proportional to mass, so doubling m doubles F.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M09",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following can act as a centripetal force?",
+   "o": [
+    "All of these",
+    "Tension",
+    "Gravitational force",
+    "Friction"
+   ],
+   "a": 0,
+   "why": "Any force directed towards the centre (tension, friction or gravity) can serve as the centripetal force.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M10",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "An empty suitcase lies on the floor of a bus moving at high speed. When the bus brakes suddenly, the suitcase slides:",
+   "o": [
+    "backward",
+    "it stays in place",
+    "forward",
+    "upward"
+   ],
+   "a": 2,
+   "why": "By inertia the suitcase keeps moving forward while the bus slows down.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M11",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In Newton's third law the action and reaction forces do not cancel each other because they:",
+   "o": [
+    "produce friction",
+    "act on the same body",
+    "act on different bodies",
+    "act on a third body"
+   ],
+   "a": 2,
+   "why": "Equal and opposite forces on two different bodies cannot cancel.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M12",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of force is the:",
+   "o": [
+    "newton",
+    "joule",
+    "kilogram",
+    "pascal"
+   ],
+   "a": 0,
+   "why": "1 N = 1 kg m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M13",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The momentum of a body is equal to:",
+   "o": [
+    "mass × acceleration",
+    "mass × velocity",
+    "mass ÷ velocity",
+    "force × time"
+   ],
+   "a": 1,
+   "why": "p = mv, with unit kg m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M14",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The friction that acts on a body before it just begins to move is called:",
+   "o": [
+    "rolling friction",
+    "static friction",
+    "fluid friction",
+    "kinetic friction"
+   ],
+   "a": 1,
+   "why": "Limiting (maximum static) friction acts just before motion starts.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-M15",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Newton's first law of motion is also called the law of:",
+   "o": [
+    "gravitation",
+    "momentum",
+    "friction",
+    "inertia"
+   ],
+   "a": 3,
+   "why": "It describes inertia — a body keeps its state of rest or uniform motion unless a net force acts.",
+   "status": "draft"
   }
  ],
  "short": [
@@ -360,6 +870,206 @@
    "q": "Name the instrument used to measure: (a) the thickness of a wire (b) the internal diameter of a pipe (c) the time of a swing.",
    "ans": "(a) Screw gauge (b) Vernier callipers (c) Stopwatch.",
    "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can the displacement of a body be zero while the distance is not? Under what condition are the two equal?",
+   "ans": "Yes — if a body returns to its starting point, displacement is zero but distance (total path) is not. They are equal when the body moves along a straight line in one direction only.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Does a speedometer of a car show its speed or its velocity? Give a reason.",
+   "ans": "It shows speed, because it gives only the magnitude (how fast) and not the direction of motion.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can a body be momentarily at rest yet have acceleration? Give an example.",
+   "ans": "Yes. A ball thrown straight up is momentarily at rest at its highest point, but it still has the downward acceleration due to gravity (g).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can a body have zero acceleration and a non-zero velocity at the same time? Give an example.",
+   "ans": "Yes. A body moving with uniform (constant) velocity in a straight line has non-zero velocity but zero acceleration, e.g. a car on a motorway at a steady 100 km h⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Give a situation in which the speed of a body is constant but its velocity keeps changing.",
+   "ans": "A body moving along a circular path (or any curved path) at constant speed: its direction changes continuously, so its velocity changes even though the speed stays the same.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S06",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ball is thrown straight up with a speed of 5 m s⁻¹. What is its speed when it returns to the point of projection? (ignore air resistance)",
+   "ans": "The same, 5 m s⁻¹ (downward). In the absence of air resistance the up and down journeys are symmetric, so it returns with the same speed it was thrown.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define rest and motion. Why are they said to be relative?",
+   "ans": "A body is at rest if it does not change its position with respect to an observer, and in motion if it does. They are relative because the same body may be at rest for one observer and in motion for another (e.g. a passenger sitting in a moving bus).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S08",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the three main types of motion and give one example of each.",
+   "ans": "Translatory motion — a car moving on a road; rotatory motion — a spinning wheel; vibratory motion — the pendulum of a clock.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S09",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define speed, velocity and acceleration, giving the SI unit of each.",
+   "ans": "Speed = distance covered per unit time (m s⁻¹), a scalar. Velocity = displacement per unit time (m s⁻¹), a vector. Acceleration = rate of change of velocity (m s⁻²), a vector.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-S10",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car starts from rest and reaches 20 m s⁻¹ in 8 s. Find its acceleration and the distance covered.",
+   "ans": "a = (v_f − v_i)/t = (20 − 0)/8 = 2.5 m s⁻². Distance s = v_i t + ½at² = 0 + ½ × 2.5 × 8² = 80 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why does dust fly off when a hanging carpet is beaten with a stick?",
+   "ans": "By inertia of rest, the dust particles tend to stay at rest while the carpet is suddenly set into motion by the stroke, so the carpet moves away from the dust and the dust falls off.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why does a balloon move forward when the air filled in it is released?",
+   "ans": "The balloon pushes the air out backward (action); by Newton's third law the escaping air pushes the balloon forward with an equal and opposite reaction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why does a hose pipe tend to move backward when a fireman directs a powerful stream of water forward?",
+   "ans": "The water gains forward momentum; to conserve momentum the pipe gains an equal backward momentum, so it recoils backward (Newton's third law).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S04",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "How does friction help us to walk? Is it static or kinetic friction?",
+   "ans": "When we push our foot backward on the ground, friction pushes us forward, letting us walk. It is static friction, because the foot does not slip on the ground at the moment of push.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S05",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why is the surface of a conveyor belt made rough?",
+   "ans": "A rough surface increases friction so that the objects placed on the belt grip it and are carried along without slipping.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S06",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "In uniform circular motion, is the velocity constant? Is the acceleration constant? Explain briefly.",
+   "ans": "The speed is constant, but the velocity is not, because its direction changes continuously. The magnitude of the (centripetal) acceleration is constant, but its direction also changes continuously (always towards the centre), so the acceleration is not constant as a vector.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S07",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "You whirl a stone tied to a string in a horizontal circle. Describe the path of the stone just after you let go of the string.",
+   "ans": "It flies off along the tangent to the circle at the point of release and then moves in a straight line, because once the centripetal (string) force is removed no force pulls it towards the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "An object has the same mass but less weight on the Moon than on the Earth. Why?",
+   "ans": "Mass is the quantity of matter and does not change with place. Weight = mg, and the Moon's gravitational acceleration g is about one-sixth of the Earth's, so the weight becomes less.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S09",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car is stuck in wet mud. Why does it help if some people sit on the trunk of the car over the driving wheels?",
+   "ans": "Their weight increases the normal (pressing) force on the driving wheels, which increases the friction (grip) between the tyres and the ground, so the wheels can push the car out instead of slipping.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-S10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A net force of 20 N acts on a body of mass 4 kg. Find the acceleration produced.",
+   "ans": "a = F/m = 20 / 4 = 5 m s⁻².",
+   "status": "draft"
   }
  ],
  "long": [
@@ -452,6 +1162,188 @@
    "kind": "descriptive",
    "q": "What are significant figures? State the rules for determining them, with examples.",
    "ans": "Significant figures are the reliably known digits plus the first doubtful digit of a measurement. Rules: (1) all non-zero digits are significant (47.73 → 4); (2) zeros between non-zero digits are significant (32.50063 → 7); (3) zeros to the left of the first non-zero digit are not significant (0.00467 → 3); (4) trailing zeros after the decimal point are significant (0.0540 → 3).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is motion? Explain that motion is relative, showing how two observers in relative motion can describe the same body differently.",
+   "ans": "Motion is the change of position of a body with respect to an observer with the passage of time. Motion is relative because it depends on the observer's own state. For example, a passenger sitting in a moving bus is at rest with respect to the bus and its other passengers, but is in motion with respect to a person standing on the road. Thus the same body can be in motion for one observer and at rest for another.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the different types of motion with one example of each.",
+   "ans": "Translatory motion — every part of the body moves the same distance in the same time; it may be rectilinear (car on a straight road), curvilinear (car on a curved road) or random (motion of a gas molecule or a flying insect). Rotatory motion — a body spins about a fixed axis, e.g. a spinning wheel or an electric fan. Vibratory motion — a body moves to and fro about a mean position, e.g. the pendulum of a clock or the string of a guitar.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define scalar and vector quantities. How is a vector represented graphically? Give two examples of each.",
+   "ans": "A scalar quantity is completely described by magnitude with a proper unit, e.g. mass, time, distance, speed. A vector quantity needs both magnitude and direction, e.g. displacement, velocity, force, acceleration. A vector is represented graphically by an arrow (a directed line segment): its length drawn to a scale shows the magnitude, and the arrow head shows the direction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define distance, displacement, speed, velocity and acceleration, giving the unit of each.",
+   "ans": "Distance — the total length of the path travelled (m), a scalar. Displacement — the shortest distance from the initial to the final position, with direction (m), a vector. Speed — distance covered per unit time (m s⁻¹), a scalar. Velocity — displacement per unit time (m s⁻¹), a vector. Acceleration — the rate of change of velocity (m s⁻²), a vector.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Derive the three equations of motion for a body moving with uniform acceleration in a straight line, using a velocity–time graph.",
+   "ans": "For uniform acceleration the velocity–time graph is a straight line rising from v_i to v_f in time t. (1) Slope = a = (v_f − v_i)/t, so v_f = v_i + at. (2) Distance = area under the graph = area of rectangle + triangle = v_i t + ½(v_f − v_i)t = v_i t + ½at², so S = v_i t + ½at². (3) Distance = area of a trapezium = ½(v_i + v_f)t; substituting t = (v_f − v_i)/a gives 2aS = v_f² − v_i².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "How are a distance–time graph and a speed–time graph interpreted? State what the slope and the area give in each.",
+   "ans": "On a distance–time graph, the slope gives the speed: a horizontal line means the body is at rest, a straight slanting line means constant speed, and a curve of increasing slope means increasing speed. On a speed–time graph, the slope gives the acceleration (a horizontal line means constant speed, i.e. zero acceleration), and the area under the graph gives the distance covered by the body.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C2-L07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "A stone is dropped from a bridge and reaches the water after 4 s. Taking g = 10 m s⁻², find (a) the height of the bridge above the water and (b) the velocity of the stone when it strikes the water.",
+   "ans": "Given v_i = 0, t = 4 s, g = 10 m s⁻². (a) Height h = v_i t + ½gt² = 0 + ½ × 10 × 4² = 80 m. (b) Final velocity v_f = v_i + gt = 0 + 10 × 4 = 40 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is force? Give its SI unit. Distinguish between contact and non-contact forces with examples.",
+   "ans": "Force is an agency that changes or tends to change the state of rest or uniform motion of a body, or its shape; its SI unit is the newton (N). A contact force acts only when two bodies touch, e.g. friction, tension, normal force, push or pull. A non-contact (field) force acts without contact, e.g. gravitational force, electrostatic force and magnetic force.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "State and explain Newton's three laws of motion, giving one example of each.",
+   "ans": "First law (law of inertia): a body stays at rest or in uniform motion in a straight line unless a net force acts on it — e.g. passengers jerk forward when a bus brakes. Second law: the net force equals the rate of change of momentum, F = ma — e.g. a greater force gives a trolley a greater acceleration. Third law: to every action there is an equal and opposite reaction acting on a different body — e.g. a swimmer pushes water back and is pushed forward.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define momentum. State and explain the law of conservation of momentum with an example.",
+   "ans": "Momentum p = mass × velocity (unit kg m s⁻¹), a vector. The law of conservation of momentum states that the total momentum of an isolated system (no external force) stays constant. Example: when a gun is fired, the forward momentum of the bullet equals the backward momentum of the gun, so the gun recoils; the total momentum before and after firing is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is weight? Differentiate between mass and weight.",
+   "ans": "Weight is the force with which the Earth attracts a body, W = mg (a vector, unit newton). Mass is the quantity of matter in a body (a scalar, unit kilogram) and is constant everywhere; weight depends on g and changes from place to place. Mass is measured by a physical balance, weight by a spring balance.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L05",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is friction? Explain its advantages and disadvantages, and give methods to reduce it.",
+   "ans": "Friction is the force that opposes the relative motion between two surfaces in contact. Advantages: it lets us walk, run and grip; it lets vehicles move and stop; writing and nails holding depend on it. Disadvantages: it wastes energy as heat, wears out machine parts and reduces efficiency. It can be reduced by polishing surfaces, using lubricants (oil, grease), using ball or roller bearings and by giving bodies a streamlined shape.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L06",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Differentiate between static and kinetic friction, and define the coefficient of friction.",
+   "ans": "Static friction acts between two surfaces at rest and prevents motion; its maximum value (limiting friction) is reached just as motion begins. Kinetic (sliding) friction acts when one surface actually slides over the other and is a little less than the limiting friction. The coefficient of friction μ is the ratio of the force of friction F to the normal reaction R, μ = F/R; it has no units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9PH-C3-L07",
+   "ch": 3,
+   "sec": "3.7",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "A 1580 kg car is moving at 15 m s⁻¹ and is brought uniformly to rest in 50 m. Find (a) its acceleration (retardation) and (b) the magnitude of the net force needed.",
+   "ans": "Given v_i = 15 m s⁻¹, v_f = 0, S = 50 m. (a) Using 2aS = v_f² − v_i²: a = (0 − 15²)/(2 × 50) = −225/100 = −2.25 m s⁻² (a retardation of 2.25 m s⁻²). (b) F = ma = 1580 × 2.25 = 3555 N.",
    "status": "draft"
   }
  ]

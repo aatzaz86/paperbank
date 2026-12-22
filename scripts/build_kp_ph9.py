@@ -20,6 +20,12 @@ SECS = {
     # Unit 1
     "1.1": "Physics", "1.2": "Physical quantities", "1.3": "International System of Units",
     "1.4": "Scientific notation", "1.5": "Prefixes", "1.6": "Measuring instruments", "1.7": "Significant figures",
+    # Unit 2
+    "2.1": "Rest and motion", "2.2": "Types of motion", "2.3": "Scalars and vectors",
+    "2.4": "Graphs and equations of motion", "2.5": "Motion due to gravity",
+    # Unit 3
+    "3.1": "Force and inertia", "3.2": "Newton's laws of motion", "3.3": "Momentum",
+    "3.4": "Mass and weight", "3.5": "Collision and explosion", "3.6": "Friction", "3.7": "Uniform circular motion",
 }
 
 
