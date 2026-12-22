@@ -1,22 +1,17 @@
 """KP (Khyber Pakhtunkhwa) boards paper patterns -> src/data/patterns-kpk.json.
-
-The eight KP boards (BISE Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan, Malakand) set SSC papers on a
-common SLO-based assessment framework. Physics 9 (65 marks) follows the KP boards' Table of Specification / model paper:
-  Section A: 12 MCQs x 1                                  = 12
-  Section B (RRQs, short): attempt 8 of 11, each 4 marks  = 32
-  Section C (ERQs, long):  attempt 3 of 4, each 7 marks   = 21  (whole questions, no a/b split)
-  Total                                                   = 65
-Books are the KP Textbook Board (KPTBB), Peshawar editions; papers print in English (Urdu text carried for the app's
-Both/Urdu modes). Question-to-chapter mapping comes from the BISE Abbottabad TOS for Physics Grade 9.
-"""
+KP boards (BISE Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan, Malakand) set SSC papers on a shared
+SLO-based assessment framework. Books are KPTBB (Khyber Pakhtunkhwa Textbook Board, Peshawar). Pattern follows the
+KP boards' Table of Specification + model papers: MCQs (12), RRQs/short (attempt 8 of 11 x 4), ERQs/long
+(attempt 3 of 4 x 7, whole questions). Each paper prints in English and Urdu medium, so banks carry Urdu text."""
 import json, os
 
 
 def chapter_paper(subject, label, cls, units, total, mcq, short, short_given, short_attempt, short_mark,
-                  long_groups, long_attempt, long_mark, source, time=(15, 160)):
-    """MCQs from chapters; one block of short (RRQ) questions (attempt some); whole long (ERQ) questions, attempt some."""
-    assert sum(mcq.values()) * 1 + short_attempt * short_mark + long_attempt * long_mark == total, "marks mismatch"
-    assert sum(short.values()) == short_given, "short count != given"
+                  long_groups, long_attempt, long_mark, source, time=(20, 160)):
+    """MCQs from chapters; one block of short questions (attempt some of given); whole long questions, attempt some of given."""
+    assert sum(mcq.values()) * 1 + short_attempt * short_mark + long_attempt * long_mark == total, "marks do not add up"
+    assert sum(short.values()) == short_given, "short counts != given"
+    assert len(long_groups) >= long_attempt
     secs = [{"id": "Q1", "part": "objective", "type": "mcq", "marks_each": 1, "given": sum(mcq.values()), "attempt": sum(mcq.values()),
              "from_chapters": {str(k): v for k, v in mcq.items() if v}},
             {"id": "Q2", "part": "subjective", "type": "short", "marks_each": short_mark, "given": short_given, "attempt": short_attempt,
@@ -35,25 +30,23 @@ PH9_UNITS = [(1, "Physical Quantities and Measurement"), (2, "Kinematics"), (3, 
 
 
 def ph9():
-    # BISE (KP) Physics 9: 65 marks. A: 12 MCQs. B: any 8 of 11 short x 4. C: any 3 of 4 long x 7 (whole questions).
-    # Abbottabad TOS mapping: MCQ ch1-1,2-1,3-2,4-2,5-1,6-2,7-1,8-1,9-1 ; RRQ ch1-1,2-1,3-2,4-2,5-1,6-2,7-1,9-1 ; ERQ ch2,5,7,8.
+    # KP SSC Physics 9: 65 marks. A: 12 MCQs (1 each). B: any 8 of 11 RRQs (4 each) = 32. C: any 3 of 4 ERQs (7 each) = 21.
+    # TOS (BISE Abbottabad): MCQ per chapter {1:1,2:1,3:2,4:2,5:1,6:2,7:1,8:1,9:1}; RRQ {1:1,2:1,3:2,4:2,5:1,6:2,7:1,9:1} (ch8 none);
+    # ERQ (whole 7-mark) from chapters 2, 5, 7, 8 (attempt 3 of 4).
     mcq = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 2, 7: 1, 8: 1, 9: 1}
-    short = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 2, 7: 1, 9: 1}
+    short = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 2, 7: 1, 8: 0, 9: 1}
     return chapter_paper("physics", "Physics", 9, PH9_UNITS, 65, mcq, short, 11, 8, 4,
                          [[2], [5], [7], [8]], 3, 7,
-                         "KP boards (BISE Peshawar/Abbottabad/Mardan ...) SSC Physics Grade-9 Table of Specification & model paper; KPTBB textbook. 12 MCQ x1 + 8 of 11 RRQ x4 + 3 of 4 ERQ x7 = 65.")
+                         "KP boards SSC Physics Grade-9 Table of Specification and model paper (BISE Abbottabad/Malakand); KPTBB Physics 9")
 
 
-def main():
-    patterns = {"physics": {"9": ph9()}}
+def build():
+    patterns = [ph9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
-    with open(out, "w", encoding="utf-8") as f:
-        json.dump(patterns, f, ensure_ascii=False, indent=1)
-    print("wrote", os.path.relpath(out))
-    for subj, byc in patterns.items():
-        for c, p in byc.items():
-            print(f"  {subj} {c}: total {p['total']}, {len(p['sections'])} sections, {len(p['chapters'])} chapters")
+    json.dump(patterns, open(out, "w"), indent=1, ensure_ascii=False)
+    for p in patterns:
+        print(p["subject"], p["class"], p["total"], "marks;", len(p["sections"]), "sections")
 
 
 if __name__ == "__main__":
-    main()
+    build()

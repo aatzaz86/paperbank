@@ -1,5 +1,80 @@
 # -*- coding: utf-8 -*-
 """KP (Khyber Pakhtunkhwa) Physics 9 — KPTBB Peshawar book, units 6-9 (Work and Energy, Properties of Matter,
-Thermal Properties of Matter, Transfer of Heat). Same item format as kp_ph9_a.py. Filled chapter by chapter."""
+Thermal Properties of Matter, Transfer of Heat). Same item format as kp_ph9_a.py. Filled chapter by chapter.
+Questions written in our own words from the KPTBB Physics 9 textbook (book uses g = 9.8 m s⁻²).
+  MCQ:   (sec, diff, q, q_ur, [correct, w, w, w], [ur_correct, ur_w, ur_w, ur_w], why)
+  SHORT: (sec, diff, q, q_ur, ans)        # 4-mark RRQ
+  LONG:  (sec, diff, q, q_ur, ans)        # 7-mark ERQ, whole question
+Ch6 sections: 6.1 Work, 6.2 Energy and its units, 6.3 Kinetic energy, 6.4 Potential energy,
+              6.5 Interconversion and conservation of energy, 6.6 Sources of energy, 6.7 Efficiency, 6.8 Power."""
 
 U = {}
+
+U[6] = dict(MCQ=[
+("6.1", "easy", "Work done is zero when the angle between the force and the displacement is:", "کام صفر ہوتا ہے جب قوت اور ہٹاؤ کے درمیان زاویہ ہو:",
+ ["90°", "0°", "45°", "60°"], ["⟨90°⟩", "⟨0°⟩", "⟨45°⟩", "⟨60°⟩"], "W = F s cosθ and cos 90° = 0."),
+("6.1", "easy", "A 30 N force moves a trolley 5 m in the direction of the force. The work done is:", "⟨30 N⟩ قوت ایک ٹرالی کو قوت کی سمت میں ⟨5 m⟩ حرکت دیتی ہے۔ کیا جانے والا کام ہے:",
+ ["150 J", "6 J", "25 J", "35 J"], ["⟨150 J⟩", "⟨6 J⟩", "⟨25 J⟩", "⟨35 J⟩"], "W = F × s = 30 × 5 = 150 J."),
+("6.3", "medium", "If the speed of a car becomes half, its kinetic energy changes by a factor of:", "اگر گاڑی کی رفتار آدھی ہو جائے تو اس کی حرکی توانائی کتنے گنا ہو جاتی ہے:",
+ ["1/4", "1/2", "2", "4"], ["⟨1/4⟩", "⟨1/2⟩", "⟨2⟩", "⟨4⟩"], "KE ∝ v²; halving v gives (1/2)² = 1/4."),
+("6.4", "medium", "An object of mass 10 kg is lifted vertically through 5 m. The gravitational potential energy gained is:", "⟨10 kg⟩ کمیت والے جسم کو عمودی طور پر ⟨5 m⟩ اوپر اٹھایا جاتا ہے۔ حاصل ہونے والی ثقلی وضعی توانائی ہے:",
+ ["490 J", "50 J", "2 J", "0.5 J"], ["⟨490 J⟩", "⟨50 J⟩", "⟨2 J⟩", "⟨0.5 J⟩"], "PE = mgh = 10 × 9.8 × 5 = 490 J."),
+("6.7", "medium", "If an engine does 20 J of useful work for every 100 J of energy supplied, its efficiency is:", "اگر انجن ہر ⟨100 J⟩ فراہم کردہ توانائی پر ⟨20 J⟩ مفید کام کرے تو اس کی استعدادِ کار ہے:",
+ ["20%", "40%", "60%", "80%"], ["⟨20%⟩", "⟨40%⟩", "⟨60%⟩", "⟨80%⟩"], "η = (20/100) × 100 = 20%."),
+("6.2", "easy", "The kilowatt-hour (kWh) is a unit of:", "کلو واٹ آور ⟨(kWh)⟩ کس چیز کا یونٹ ہے:",
+ ["Energy", "Power", "Force", "Efficiency"], ["توانائی", "طاقت", "قوت", "استعدادِ کار"], "1 kWh = power × time = energy."),
+("6.8", "easy", "One horsepower (1 hp) is equal to:", "ایک ہارس پاور ⟨(1 hp)⟩ برابر ہے:",
+ ["746 W", "550 W", "476 W", "100 W"], ["⟨746 W⟩", "⟨550 W⟩", "⟨476 W⟩", "⟨100 W⟩"], "1 hp = 746 watt."),
+("6.8", "hard", "Hira weighing 500 N takes 90 s to reach the top of a hill 18 m high. Her average power is:", "⟨500 N⟩ وزن والی ہیرا ⟨18 m⟩ اونچی پہاڑی کی چوٹی پر پہنچنے میں ⟨90 s⟩ لیتی ہے۔ اس کی اوسط طاقت ہے:",
+ ["100 W", "2500 W", "32.8 W", "3.24 W"], ["⟨100 W⟩", "⟨2500 W⟩", "⟨32.8 W⟩", "⟨3.24 W⟩"], "P = (F × h)/t = (500 × 18)/90 = 100 W."),
+("6.8", "hard", "A machine lifts 200 N of concrete to a height of 30 m in 50 s. Its average power is:", "ایک مشین ⟨200 N⟩ کنکریٹ کو ⟨50 s⟩ میں ⟨30 m⟩ اونچا اٹھاتی ہے۔ اس کی اوسط طاقت ہے:",
+ ["120 W", "60 W", "6000 W", "1.33 W"], ["⟨120 W⟩", "⟨60 W⟩", "⟨6000 W⟩", "⟨1.33 W⟩"], "P = (200 × 30)/50 = 120 W."),
+("6.1", "easy", "The SI unit of work is the:", "کام کا ایس آئی یونٹ ہے:",
+ ["Joule", "Newton", "Watt", "Pascal"], ["جول", "نیوٹن", "واٹ", "پاسکل"], "Work is measured in joules (1 J = 1 N m)."),
+("6.1", "medium", "One joule is equal to:", "ایک جول برابر ہے:",
+ ["1 N m", "1 N m⁻¹", "1 kg m⁻¹", "1 N s⁻¹"], ["⟨1 N m⟩", "⟨1 N m⁻¹⟩", "⟨1 kg m⁻¹⟩", "⟨1 N s⁻¹⟩"], "1 J = (1 newton) × (1 metre)."),
+("6.3", "easy", "The energy possessed by a body because of its motion is called:", "حرکت کی وجہ سے کسی جسم میں موجود توانائی کہلاتی ہے:",
+ ["Kinetic energy", "Potential energy", "Heat energy", "Chemical energy"], ["حرکی توانائی", "وضعی توانائی", "حرارتی توانائی", "کیمیائی توانائی"], "Energy due to motion is kinetic energy."),
+("6.3", "easy", "The kinetic energy of a body of mass m moving with speed v is given by:", "⟨m⟩ کمیت والے جسم کی رفتار ⟨v⟩ پر حرکی توانائی ہے:",
+ ["½ m v²", "m g h", "m v", "F d"], ["⟨½ m v²⟩", "⟨m g h⟩", "⟨m v⟩", "⟨F d⟩"], "KE = ½ m v²."),
+("6.6", "easy", "Which one of the following is a renewable source of energy?", "درج ذیل میں سے کون سی توانائی کا قابلِ تجدید ذریعہ ہے؟",
+ ["Solar energy", "Coal", "Petroleum", "Natural gas"], ["شمسی توانائی", "کوئلہ", "پٹرولیم", "قدرتی گیس"], "Sunlight is continuously available; coal, oil and gas are fossil fuels (non-renewable)."),
+("6.8", "easy", "The SI unit of power is the:", "طاقت کا ایس آئی یونٹ ہے:",
+ ["Watt", "Joule", "Newton", "Kilowatt-hour"], ["واٹ", "جول", "نیوٹن", "کلو واٹ آور"], "Power is measured in watts (1 W = 1 J s⁻¹)."),
+], SHORT=[
+("6.1", "medium", "Can a centripetal force ever do work on an object? Explain.", "کیا مرکز مائل قوت کسی جسم پر کام کر سکتی ہے؟ وضاحت کیجیے۔",
+ "In uniform circular motion the centripetal force is always directed towards the centre, at right angles (90°) to the displacement. Since W = F s cosθ and cos 90° = 0, it does no work on the object."),
+("6.3", "easy", "What happens to the kinetic energy of a bullet when it penetrates a sand bag?", "جب گولی ریت کی بوری میں گھستی ہے تو اس کی حرکی توانائی کا کیا بنتا ہے؟",
+ "The bullet is stopped by friction, so its kinetic energy is changed mostly into heat (with a little sound and work done in deforming the sand). Energy is not destroyed, only converted to other forms."),
+("6.3", "easy", "A meteor enters the Earth's atmosphere and burns up. What happens to its kinetic energy?", "ایک شہابیہ زمین کی فضا میں داخل ہو کر جل جاتا ہے۔ اس کی حرکی توانائی کا کیا بنتا ہے؟",
+ "Friction with the air converts its kinetic energy into heat and light, so the meteor becomes very hot, glows and burns up."),
+("6.3", "hard", "Two bullets are fired with the same kinetic energy, but one has twice the mass of the other. Which is faster and by what factor?", "دو گولیاں یکساں حرکی توانائی کے ساتھ چلائی جاتی ہیں مگر ایک کی کمیت دوسری سے دگنی ہے۔ کون سی تیز ہے اور کتنے گنا؟",
+ "Since KE = ½ m v² is the same, v ∝ 1/√m, so the lighter bullet is faster. Its mass is half, so its speed is √2 ≈ 1.41 times that of the heavier one. Both have equal kinetic energy, so both can do the same amount of work."),
+("6.4", "medium", "Can a body have different values of gravitational potential energy at the same height? Explain.", "کیا کوئی جسم ایک ہی اونچائی پر مختلف ثقلی وضعی توانائی رکھ سکتا ہے؟ وضاحت کیجیے۔",
+ "Yes. Gravitational PE = mgh is measured from a chosen reference level, so for different reference levels the same body at the same place has different PE values. It also depends on the body's mass."),
+("6.1", "medium", "Why do roads leading to the top of a mountain wind back and forth instead of going straight up?", "پہاڑ کی چوٹی کی طرف جانے والی سڑکیں سیدھی اوپر جانے کے بجائے بل کھا کر کیوں بنائی جاتی ہیں؟",
+ "Winding reduces the slope, so a smaller force is needed to climb. The same work (mgh) is done but over a longer distance, which makes the climb easier for vehicles."),
+("6.3", "medium", "Which has a greater effect on the kinetic energy of a body: doubling its mass or doubling its velocity?", "کسی جسم کی حرکی توانائی پر زیادہ اثر کس چیز کا ہوتا ہے: کمیت دگنی کرنے کا یا رفتار دگنی کرنے کا؟",
+ "Doubling the velocity, because KE = ½ m v² depends on the square of velocity. Doubling the mass makes KE 2 times, but doubling the velocity makes KE 2² = 4 times."),
+("6.3", "easy", "If the speed of a particle triples, by what factor does its kinetic energy increase?", "اگر کسی ذرے کی رفتار تگنی ہو جائے تو اس کی حرکی توانائی کتنے گنا بڑھ جاتی ہے؟",
+ "Nine times, because KE ∝ v² and 3² = 9."),
+("6.8", "hard", "A crane motor uses power P to lift a steel beam. By what factor must the power increase to lift the beam twice as high in half the time?", "ایک کرین کا موٹر ⟨P⟩ طاقت سے فولادی شہتیر اٹھاتا ہے۔ اسی شہتیر کو آدھے وقت میں دگنی اونچائی تک اٹھانے کے لیے طاقت کتنے گنا بڑھانی ہوگی؟",
+ "Four times. Power = work/time. Lifting twice as high doubles the work (W = mg × 2h), and doing it in half the time divides by ½, so new power = 2 ÷ (1/2) = 4P."),
+("6.1", "easy", "Define work and write its SI unit.", "کام کی تعریف کیجیے اور اس کا ایس آئی یونٹ لکھیے۔",
+ "Work is done when a force moves a body in the direction of the force; W = F × s. Its SI unit is the joule (1 J = 1 N m)."),
+], LONG=[
+("6.1", "medium", "Define work. Explain how work is calculated when the force is applied at an angle to the displacement.", "کام کی تعریف کیجیے۔ وضاحت کیجیے کہ جب قوت ہٹاؤ کے ساتھ زاویہ بناتے ہوئے لگائی جائے تو کام کیسے معلوم کیا جاتا ہے۔",
+ "Work is done when a force moves a body in the direction of the force. If the force F acts along the displacement s, then W = F s. When the force makes an angle θ with the displacement, only the component of force along the displacement, F cosθ, does the work, so W = F s cosθ. If θ = 0°, W = F s (maximum); if θ = 90°, W = 0; if θ = 180°, the work is negative. The SI unit of work is the joule (1 J = 1 N m)."),
+("6.3", "medium", "Define kinetic energy and derive the expression for the kinetic energy of a moving body.", "حرکی توانائی کی تعریف کیجیے اور حرکت کرتے ہوئے جسم کی حرکی توانائی کا کلیہ اخذ کیجیے۔",
+ "Kinetic energy is the energy a body possesses because of its motion. Consider a body of mass m at rest. A constant force F acts on it and moves it a distance s, giving it speed v. The work done is W = F s. By Newton's second law F = m a, and from the equation of motion v² = 2 a s we get a = v²/(2s). So W = m a s = m × (v²/2s) × s = ½ m v². This work is stored in the body as kinetic energy, so KE = ½ m v²."),
+("6.4", "medium", "What is potential energy? Prove that the gravitational potential energy of a body of mass m raised to a height h is mgh.", "وضعی توانائی کیا ہے؟ ثابت کیجیے کہ ⟨m⟩ کمیت والے جسم کو ⟨h⟩ اونچائی تک اٹھانے پر اس کی ثقلی وضعی توانائی ⟨mgh⟩ ہوتی ہے۔",
+ "Potential energy is the energy stored in a body because of its position or state. To raise a body of mass m slowly through a height h, the applied force must balance its weight, so F = mg. The work done against gravity = force × height = mg × h. This work is stored in the body as gravitational potential energy, so PE = mgh (taking g = 9.8 m s⁻²)."),
+("6.5", "medium", "State the law of conservation of energy and write Einstein's mass–energy relation.", "توانائی کی بقا کا قانون بیان کیجیے اور آئن سٹائن کا کمیت-توانائی تعلق لکھیے۔",
+ "Law of conservation of energy: energy can neither be created nor destroyed; it only changes from one form into another, and the total energy of an isolated system remains constant. For example, a falling body's potential energy changes into kinetic energy, but the sum stays the same. Einstein showed that mass itself is a form of energy, given by the mass–energy relation E = m c², where c = 3 × 10⁸ m s⁻¹ is the speed of light; a small mass can therefore change into a very large amount of energy."),
+("6.6", "medium", "Explain briefly the major sources of energy: fossil fuels, wind, solar, biomass, nuclear and geothermal energy.", "توانائی کے بڑے ذرائع مختصراً بیان کیجیے: حجری ایندھن، ہوا، شمسی، حیاتی مادہ، نیوکلیائی اور ارضی حرارت۔",
+ "Fossil fuels (coal, oil and natural gas) are burned to release heat; they are non-renewable. Wind energy turns the blades of windmills and wind turbines to generate electricity. Solar energy comes from the Sun and is used by solar cells and solar heaters. Biomass energy is obtained from plant and animal waste, for example biogas. Nuclear energy is released by the fission of heavy nuclei such as uranium. Geothermal (thermal) energy comes from the heat inside the Earth. Wind, solar, biomass and geothermal are renewable sources."),
+("6.7", "medium", "Define efficiency. Explain why the efficiency of a machine is always less than 100%.", "استعدادِ کار کی تعریف کیجیے۔ وضاحت کیجیے کہ کسی مشین کی استعدادِ کار ہمیشہ ⟨100%⟩ سے کم کیوں ہوتی ہے۔",
+ "Efficiency is the ratio of the useful output energy (or work) to the total input energy, usually expressed as a percentage: η = (useful output / total input) × 100%. No machine is perfect: part of the input energy is always wasted as heat, sound and in overcoming friction. Because the useful output is therefore always less than the input, the efficiency is always less than 100%. For example, if a machine gives 20 J of useful work for 100 J supplied, its efficiency is 20%."),
+("6.8", "medium", "Define power. Explain it and give its units, with an example.", "طاقت کی تعریف کیجیے۔ اس کی وضاحت کیجیے اور اس کے یونٹ ایک مثال کے ساتھ لکھیے۔",
+ "Power is the rate of doing work, or the rate at which energy is transferred: P = W/t (also P = E/t). A machine that does the same work in less time is more powerful. The SI unit of power is the watt (1 W = 1 J s⁻¹); larger units are the kilowatt (1 kW = 1000 W) and the horsepower (1 hp = 746 W). For example, if a motor does 1000 J of work in 10 s, its power is 1000 ÷ 10 = 100 W."),
+])

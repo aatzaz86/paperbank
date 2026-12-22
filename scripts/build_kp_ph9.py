@@ -32,6 +32,9 @@ SECS = {
     # Unit 5
     "5.1": "Law of gravitation", "5.2": "Mass of the Earth", "5.3": "Gravitational field and g",
     "5.4": "Variation of g", "5.5": "Artificial satellites",
+    # Unit 6
+    "6.1": "Work", "6.2": "Energy and its units", "6.3": "Kinetic energy", "6.4": "Potential energy",
+    "6.5": "Interconversion and conservation of energy", "6.6": "Sources of energy", "6.7": "Efficiency", "6.8": "Power",
 }
 
 
