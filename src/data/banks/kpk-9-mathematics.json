@@ -1,0 +1,6226 @@
+{
+ "board": "kpk",
+ "class": 9,
+ "subject": "mathematics",
+ "textbook": "Mathematics IX, Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar",
+ "mcq": [
+  {
+   "id": "KP9M-C1-M01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The matrix [0 0; 0 0] is:",
+   "o": [
+    "An identity matrix with respect to addition",
+    "A column matrix",
+    "An identity matrix with respect to multiplication",
+    "A row matrix"
+   ],
+   "a": 0,
+   "why": "A matrix whose all elements are zero is the null matrix, the additive identity.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The matrix [4 0; 0 −12] is a:",
+   "o": [
+    "Scalar matrix",
+    "Row matrix",
+    "Diagonal matrix",
+    "2 × 3 matrix"
+   ],
+   "a": 2,
+   "why": "A square matrix with all off-diagonal elements zero is a diagonal matrix (its diagonal entries differ, so not scalar).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M03",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [−1 −2; 3 1], then adj A is equal to:",
+   "o": [
+    "[1 −2; 3 1]",
+    "[−1 −2; 3 1]",
+    "[1 2; −3 −1]",
+    "[−1 2; 3 1]"
+   ],
+   "a": 2,
+   "why": "For [a b; c d], adj = [d −b; −c a]; so adj = [1 2; −3 −1].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M04",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [2 3; 3 4], then A⁻¹ equals:",
+   "o": [
+    "[4 −3; −3 2]",
+    "[4 3; −3 2]",
+    "[−2 3; 3 −4]",
+    "[−4 3; 3 −2]"
+   ],
+   "a": 3,
+   "why": "det A = 8 − 9 = −1; A⁻¹ = (1/det) adj A = (1/−1)[4 −3; −3 2] = [−4 3; 3 −2].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M05",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "For what value of d is the 2 × 2 matrix [5 1.5; 2 d] NOT invertible?",
+   "o": [
+    "−0.6",
+    "3",
+    "0.6",
+    "0"
+   ],
+   "a": 2,
+   "why": "A matrix is not invertible when its determinant is 0: 5d − (1.5)(2) = 0 gives d = 0.6.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The order of the matrix [1 2 3; 4 5 6] is:",
+   "o": [
+    "3 × 3",
+    "2 × 3",
+    "2 × 2",
+    "3 × 2"
+   ],
+   "a": 1,
+   "why": "Order = (number of rows) × (number of columns) = 2 × 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M07",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A matrix that has only one row is called a:",
+   "o": [
+    "Null matrix",
+    "Square matrix",
+    "Column matrix",
+    "Row matrix"
+   ],
+   "a": 3,
+   "why": "A matrix with a single row is a row matrix.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M08",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The transpose of the matrix [1 2; 3 4] is:",
+   "o": [
+    "[4 3; 2 1]",
+    "[1 3; 2 4]",
+    "[1 2; 3 4]",
+    "[2 1; 4 3]"
+   ],
+   "a": 1,
+   "why": "The transpose is formed by interchanging rows and columns.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M09",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "The determinant of [1 2; 3 4] is:",
+   "o": [
+    "10",
+    "−2",
+    "2",
+    "−10"
+   ],
+   "a": 1,
+   "why": "det = (1)(4) − (2)(3) = 4 − 6 = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M10",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two matrices A and B are conformable for the product AB only if the number of columns of A is equal to the number of:",
+   "o": [
+    "Elements of B",
+    "Rows of B",
+    "Rows of A",
+    "Columns of B"
+   ],
+   "a": 1,
+   "why": "AB is defined only when columns of A = rows of B.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M11",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two matrices are conformable for addition if they have the:",
+   "o": [
+    "Same order",
+    "Different order",
+    "Same first element",
+    "Same determinant"
+   ],
+   "a": 0,
+   "why": "Matrices can be added or subtracted only when they are of the same order.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-M12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A square matrix A for which A = Aᵗ is called a:",
+   "o": [
+    "Symmetric matrix",
+    "Skew-symmetric matrix",
+    "Scalar matrix",
+    "Null matrix"
+   ],
+   "a": 0,
+   "why": "If A equals its own transpose, A is symmetric; if Aᵗ = −A it is skew-symmetric.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M01",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "For i = √(−1), if 3i(2 + 5i) = x + 6i, then x is:",
+   "o": [
+    "−15",
+    "5i",
+    "15i",
+    "5"
+   ],
+   "a": 0,
+   "why": "3i(2 + 5i) = 6i + 15i² = 6i − 15 = −15 + 6i, so x = −15.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "√0 is equal to:",
+   "o": [
+    "Not defined",
+    "1",
+    "−1",
+    "0"
+   ],
+   "a": 3,
+   "why": "The square root of 0 is 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "√(−(−9)²) is equal to:",
+   "o": [
+    "9",
+    "9 − i",
+    "9i",
+    "9 + i"
+   ],
+   "a": 2,
+   "why": "(−9)² = 81, so √(−81) = √81 · √(−1) = 9i.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The set of rational numbers is denoted by:",
+   "o": [
+    "N",
+    "R",
+    "Z",
+    "Q"
+   ],
+   "a": 3,
+   "why": "Rational numbers are written Q = {p/q : p, q ∈ Z, q ≠ 0}.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number √2 is:",
+   "o": [
+    "A natural number",
+    "An irrational number",
+    "A rational number",
+    "An integer"
+   ],
+   "a": 1,
+   "why": "√2 cannot be written as p/q, so it is irrational.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of aᵐ · aⁿ is:",
+   "o": [
+    "aᵐ⁻ⁿ",
+    "aᵐ⁺ⁿ",
+    "aᵐⁿ",
+    "aⁿ⁻ᵐ"
+   ],
+   "a": 1,
+   "why": "When multiplying powers of the same base, add the exponents: aᵐ · aⁿ = aᵐ⁺ⁿ.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M07",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "For a ≠ 0, the value of a⁰ is:",
+   "o": [
+    "0",
+    "1",
+    "Undefined",
+    "a"
+   ],
+   "a": 1,
+   "why": "Any non-zero number raised to the power 0 equals 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M08",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of i² is:",
+   "o": [
+    "0",
+    "i",
+    "−1",
+    "1"
+   ],
+   "a": 2,
+   "why": "By definition i = √(−1), so i² = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M09",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The conjugate of the complex number 5 − 7i is:",
+   "o": [
+    "−5 − 7i",
+    "7 − 5i",
+    "5 + 7i",
+    "−5 + 7i"
+   ],
+   "a": 2,
+   "why": "The conjugate of a + bi is a − bi, so the conjugate of 5 − 7i is 5 + 7i.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M10",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The property shown by a + b = b + a is the:",
+   "o": [
+    "Associative property of addition",
+    "Commutative property of addition",
+    "Distributive property",
+    "Closure property"
+   ],
+   "a": 1,
+   "why": "Changing the order of the addends without changing the sum is the commutative property.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M11",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The real number that is the multiplicative identity is:",
+   "o": [
+    "−1",
+    "10",
+    "0",
+    "1"
+   ],
+   "a": 3,
+   "why": "For every real number a, a · 1 = a, so 1 is the multiplicative identity.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-M12",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "After simplification, −3√48 is equal to:",
+   "o": [
+    "−3√3",
+    "−12√3",
+    "−12√48",
+    "−48√3"
+   ],
+   "a": 1,
+   "why": "√48 = √(16·3) = 4√3, so −3√48 = −3(4√3) = −12√3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M01",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "log m + log n is equal to:",
+   "o": [
+    "log (m/n)",
+    "log mn",
+    "log m · log n",
+    "log m − log n"
+   ],
+   "a": 1,
+   "why": "The product law of logarithms states log m + log n = log(mn).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "0.069 written in scientific notation is:",
+   "o": [
+    "0.69 × 10³",
+    "6.9 × 10⁻²",
+    "6.9 × 10³",
+    "69 × 10²"
+   ],
+   "a": 1,
+   "why": "Move the point two places right to get 6.9, so 0.069 = 6.9 × 10⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M03",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "ln x − 2 ln y is equal to:",
+   "o": [
+    "ln (x/y²)",
+    "ln (x²/y)",
+    "ln (x/y)",
+    "ln (xy²)"
+   ],
+   "a": 0,
+   "why": "2 ln y = ln y², and ln x − ln y² = ln(x/y²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The logarithmic form of 3⁻³ = 1/27 is:",
+   "o": [
+    "log₃ (1/27) = −3",
+    "log₃ (1/27) = 3",
+    "log₍₁/₂₇₎ 3 = −3",
+    "log₃ 27 = −3"
+   ],
+   "a": 0,
+   "why": "If aᵇ = c then log_a c = b; here 3⁻³ = 1/27 gives log₃(1/27) = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If log₄ 16 = x, then x is:",
+   "o": [
+    "8",
+    "1/2",
+    "2",
+    "4"
+   ],
+   "a": 2,
+   "why": "log₄ 16 = x means 4ˣ = 16 = 4², so x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The base of the common logarithm is:",
+   "o": [
+    "10",
+    "1",
+    "2",
+    "e"
+   ],
+   "a": 0,
+   "why": "Common logarithm is log to base 10, written simply as log.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The base of the natural logarithm (ln) is:",
+   "o": [
+    "10",
+    "e",
+    "1",
+    "0"
+   ],
+   "a": 1,
+   "why": "The natural logarithm ln uses the base e ≈ 2.718.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of log_a 1 (for a > 0, a ≠ 1) is:",
+   "o": [
+    "10",
+    "1",
+    "0",
+    "a"
+   ],
+   "a": 2,
+   "why": "Since a⁰ = 1, log_a 1 = 0 for any valid base a.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "log mⁿ is equal to:",
+   "o": [
+    "log m + log n",
+    "m log n",
+    "(log m)ⁿ",
+    "n log m"
+   ],
+   "a": 3,
+   "why": "The power law of logarithms states log mⁿ = n log m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M10",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The characteristic of the common logarithm of 324 is:",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "why": "324 has 3 digits before the point, so the characteristic = 3 − 1 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M11",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "9.4732 × 10³ written in standard (ordinary) notation is:",
+   "o": [
+    "9473.2",
+    "94.732",
+    "94732",
+    "947.32"
+   ],
+   "a": 0,
+   "why": "Multiplying 9.4732 by 10³ moves the point three places right: 9473.2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-M12",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The exponential form of log₅ 1 = 0 is:",
+   "o": [
+    "1⁵ = 0",
+    "5⁰ = 1",
+    "0⁵ = 1",
+    "5¹ = 1"
+   ],
+   "a": 1,
+   "why": "log₅ 1 = 0 means 5⁰ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "mr² + 3mr² − 5mr² is equal to:",
+   "o": [
+    "mr²",
+    "−mr²",
+    "−mr",
+    "mr"
+   ],
+   "a": 1,
+   "why": "Add the like terms: (1 + 3 − 5)mr² = −mr².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "(x³y²)(x²y³) is equal to:",
+   "o": [
+    "x⁵y⁵",
+    "x⁵y⁴",
+    "x⁴y⁴",
+    "x⁴y⁵"
+   ],
+   "a": 0,
+   "why": "Add exponents of like bases: x³⁺² y²⁺³ = x⁵y⁵.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "(4xy⁴)³ is equal to:",
+   "o": [
+    "64x³y⁷",
+    "64x³y⁸",
+    "64x³y¹²",
+    "12x³y¹²"
+   ],
+   "a": 2,
+   "why": "(4)³ = 64, (x)³ = x³, (y⁴)³ = y¹²; so (4xy⁴)³ = 64x³y¹².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "(7x + 4y) − (3x − 6y) is equal to:",
+   "o": [
+    "4x + y",
+    "4x + 10y",
+    "3x",
+    "2x + 10y"
+   ],
+   "a": 1,
+   "why": "Remove the bracket: 7x + 4y − 3x + 6y = 4x + 10y.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "(a + b)² − (a − b)² is equal to:",
+   "o": [
+    "a² − 4ab + 2b²",
+    "2(a² + b²)",
+    "4ab",
+    "a⁴ − b⁴"
+   ],
+   "a": 2,
+   "why": "(a+b)² = a²+2ab+b² and (a−b)² = a²−2ab+b²; their difference is 4ab.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "(a + b + c)² is equal to:",
+   "o": [
+    "a² + b² + c² + 2(a + b + c)",
+    "a² + b² + c²",
+    "a + b + c + 2(ab + bc + ca)",
+    "a² + b² + c² + 2(ab + bc + ca)"
+   ],
+   "a": 3,
+   "why": "The square of a trinomial is the sum of squares plus twice each product: a²+b²+c²+2(ab+bc+ca).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M07",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "a³ + b³ is equal to:",
+   "o": [
+    "(a − b)(a² − ab + b²)",
+    "(a + b)³ − 2ab(a + b)",
+    "(a + b)(a² + ab + b²)",
+    "(a + b)(a² − ab + b²)"
+   ],
+   "a": 3,
+   "why": "The sum of cubes factorises as a³ + b³ = (a + b)(a² − ab + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M08",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The conjugate of 3 − √5 is:",
+   "o": [
+    "√3 + √5",
+    "3 + √5",
+    "−3 + √5",
+    "−3 − √5"
+   ],
+   "a": 1,
+   "why": "The conjugate of a binomial surd a − √b is a + √b, so it is 3 + √5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M09",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "(a − b)² is equal to:",
+   "o": [
+    "a² + b²",
+    "a² − 2ab + b²",
+    "a² + 2ab + b²",
+    "a² − b²"
+   ],
+   "a": 1,
+   "why": "(a − b)² = a² − 2ab + b².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M10",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "a² − b² is equal to:",
+   "o": [
+    "(a − b)²",
+    "(a − b)(a − b)",
+    "(a + b)(a − b)",
+    "(a + b)(a + b)"
+   ],
+   "a": 2,
+   "why": "The difference of two squares factorises as (a + b)(a − b).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M11",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a + 1/a = 3, then a² + 1/a² is:",
+   "o": [
+    "11",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 2,
+   "why": "a² + 1/a² = (a + 1/a)² − 2 = 3² − 2 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-M12",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "(a + b)³ is equal to:",
+   "o": [
+    "a³ + 3ab + b³",
+    "a³ + b³",
+    "a³ + 3a²b + 3ab² + b³",
+    "a³ − 3a²b + 3ab² − b³"
+   ],
+   "a": 2,
+   "why": "(a + b)³ = a³ + 3a²b + 3ab² + b³.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The factors of 8y³ − z³ are:",
+   "o": [
+    "2y − z, 4y² − 2yz − z²",
+    "2y − z, 2y − z, 2y − z",
+    "2y − z, 4y² − 2yz + z²",
+    "2y − z, 4y² + 2yz + z²"
+   ],
+   "a": 3,
+   "why": "a³ − b³ = (a − b)(a² + ab + b²); with a = 2y, b = z this gives (2y − z)(4y² + 2yz + z²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In simplified form, 1/(a + b) + b/(a² − b²) is equal to:",
+   "o": [
+    "(b + a)/(a² − b²)",
+    "b/(a² − b²)",
+    "(b + 1)/(a² − b²)",
+    "a/(a² − b²)"
+   ],
+   "a": 3,
+   "why": "The common denominator is a² − b² = (a + b)(a − b); so [(a − b) + b]/(a² − b²) = a/(a² − b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The factorization of a² − b² + 10b − 25 is:",
+   "o": [
+    "(a + b − 5)(a − b − 5)",
+    "(a + b − 5)(a − b + 5)",
+    "(a − b + 5)(a − b + 5)",
+    "(a + b − 5)(a + b − 5)"
+   ],
+   "a": 1,
+   "why": "Group as a² − (b² − 10b + 25) = a² − (b − 5)², a difference of squares = (a + b − 5)(a − b + 5).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The complete factorization of 16x⁴ − 81 is:",
+   "o": [
+    "(2x − 3)(2x + 3)(2x − 3)",
+    "(4x² − 9)(2x − 3)(2x + 3)",
+    "(2x − 3)(2x + 3)(4x² + 9)",
+    "(4x² − 9)(4x² + 9)"
+   ],
+   "a": 2,
+   "why": "16x⁴ − 81 = (4x² − 9)(4x² + 9) = (2x − 3)(2x + 3)(4x² + 9).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The factors of x² + 5x + 6 are:",
+   "o": [
+    "(x + 2)(x − 3)",
+    "(x + 2)(x + 3)",
+    "(x + 1)(x + 6)",
+    "(x − 2)(x − 3)"
+   ],
+   "a": 1,
+   "why": "Two numbers with sum 5 and product 6 are 2 and 3, so x² + 5x + 6 = (x + 2)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "By the remainder theorem, the remainder when x³ + 2x² − 3x + 1 is divided by (x − 1) is:",
+   "o": [
+    "7",
+    "1",
+    "3",
+    "0"
+   ],
+   "a": 1,
+   "why": "Remainder = f(1) = 1 + 2 − 3 + 1 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M07",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "If (x − 2) is a factor of a polynomial f(x), then:",
+   "o": [
+    "f(−2) = 0",
+    "f(2) = 2",
+    "f(0) = 2",
+    "f(2) = 0"
+   ],
+   "a": 3,
+   "why": "By the factor theorem, (x − a) is a factor of f(x) if and only if f(a) = 0, so f(2) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The factorization of a³ + b³ is:",
+   "o": [
+    "(a + b)(a² + ab + b²)",
+    "(a + b)(a² + b²)",
+    "(a − b)(a² + ab + b²)",
+    "(a + b)(a² − ab + b²)"
+   ],
+   "a": 3,
+   "why": "The sum of cubes factorises as (a + b)(a² − ab + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M09",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The remainder theorem gives the remainder of f(x) ÷ (x − a) as:",
+   "o": [
+    "f(a)",
+    "a",
+    "f(−a)",
+    "f(0)"
+   ],
+   "a": 0,
+   "why": "By the remainder theorem, the remainder when f(x) is divided by (x − a) is f(a).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The common factor of 3x³ − 3x² − 18x taken out first is:",
+   "o": [
+    "3x",
+    "x",
+    "3",
+    "3x²"
+   ],
+   "a": 0,
+   "why": "Each term has 3 and x, so 3x is the common factor: 3x³ − 3x² − 18x = 3x(x² − x − 6).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The factorization of a⁴ + a²b² + b⁴ is:",
+   "o": [
+    "(a² − b²)(a² + b²)",
+    "(a² + b²)(a² + b²)",
+    "(a² + ab + b²)(a² + ab + b²)",
+    "(a² + ab + b²)(a² − ab + b²)"
+   ],
+   "a": 3,
+   "why": "Add and subtract a²b²: a⁴ + 2a²b² + b⁴ − a²b² = (a² + b²)² − (ab)² = (a² + ab + b²)(a² − ab + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-M12",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The factors of 6x² + 11x − 10 are:",
+   "o": [
+    "(2x − 5)(3x + 2)",
+    "(6x + 5)(x − 2)",
+    "(3x + 5)(2x − 2)",
+    "(2x + 5)(3x − 2)"
+   ],
+   "a": 3,
+   "why": "Split 11x as 15x − 4x: 6x² + 15x − 4x − 10 = 3x(2x + 5) − 2(2x + 5) = (2x + 5)(3x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In simplified form, (x² − 2x − 3)/(3x² + x − 2) is:",
+   "o": [
+    "(x − 3)/(3x − 2)",
+    "(x − 3)/(3x + 2)",
+    "(−2x − 3)/(3x − 2)",
+    "(−2x − 2)/(x + 1)"
+   ],
+   "a": 0,
+   "why": "Factorise: (x − 3)(x + 1) / [(3x − 2)(x + 1)]; cancel (x + 1) to get (x − 3)/(3x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The relationship between LCM and HCF of two polynomials A and B is LCM =",
+   "o": [
+    "HCF/(A × B)",
+    "B/HCF",
+    "A/HCF",
+    "(A × B)/HCF"
+   ],
+   "a": 3,
+   "why": "For two polynomials, HCF × LCM = A × B, so LCM = (A × B)/HCF.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The LCM of a² − a + 1 and a³ + 1 is:",
+   "o": [
+    "a + 1",
+    "a³ + 1",
+    "a² − a + 1",
+    "a² + a + 1"
+   ],
+   "a": 1,
+   "why": "Since a³ + 1 = (a + 1)(a² − a + 1), it already contains a² − a + 1, so the LCM is a³ + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The square root of 4x² − 12x + 9 is:",
+   "o": [
+    "2x + 3",
+    "2x − 3",
+    "4x − 3",
+    "2x − 9"
+   ],
+   "a": 1,
+   "why": "4x² − 12x + 9 = (2x − 3)², so its square root is 2x − 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The HCF of 6x²y and 8xy² is:",
+   "o": [
+    "xy",
+    "48xy",
+    "2xy",
+    "24x²y²"
+   ],
+   "a": 2,
+   "why": "Common numerical factor 2, common letters x and y (lowest powers): 2xy.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the HCF of two polynomials is (x + 1) and their product is (x + 1)²(x − 2), then their LCM is:",
+   "o": [
+    "(x + 1)",
+    "(x − 2)",
+    "(x + 1)²(x − 2)",
+    "(x + 1)(x − 2)"
+   ],
+   "a": 3,
+   "why": "LCM = product / HCF = (x + 1)²(x − 2) / (x + 1) = (x + 1)(x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The simplest form of (x² − 9)/(x + 3) is:",
+   "o": [
+    "x − 9",
+    "x − 3",
+    "3 − x",
+    "x + 3"
+   ],
+   "a": 1,
+   "why": "x² − 9 = (x + 3)(x − 3); cancel (x + 3) to get x − 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M08",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The HCF of two or more polynomials is the common factor of the:",
+   "o": [
+    "Lowest degree",
+    "Highest degree",
+    "Highest coefficient",
+    "Degree zero"
+   ],
+   "a": 1,
+   "why": "The HCF is the common factor of the highest possible degree that divides each polynomial exactly.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M09",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The square root of x⁴ + 4x³ + 6x² + 4x + 1 is:",
+   "o": [
+    "x² + 2x + 1",
+    "x² + x + 1",
+    "x² − 2x + 1",
+    "x² + 4x + 1"
+   ],
+   "a": 0,
+   "why": "x⁴ + 4x³ + 6x² + 4x + 1 = (x + 1)⁴ = ((x + 1)²)², so its square root is (x + 1)² = x² + 2x + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M10",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The simplified form of (a² − b²)/(a + b) is:",
+   "o": [
+    "a² + b²",
+    "a + b",
+    "a − b",
+    "1"
+   ],
+   "a": 2,
+   "why": "a² − b² = (a + b)(a − b); cancel (a + b) to get a − b.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M11",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "For two polynomials A and B, HCF × LCM is equal to:",
+   "o": [
+    "A + B",
+    "A/B",
+    "A × B",
+    "A − B"
+   ],
+   "a": 2,
+   "why": "The product of the HCF and LCM of two polynomials equals the product of the polynomials.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-M12",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The HCF of x² − 1 and x² + 2x + 1 is:",
+   "o": [
+    "x − 1",
+    "x + 1",
+    "(x + 1)²",
+    "x² − 1"
+   ],
+   "a": 1,
+   "why": "x² − 1 = (x − 1)(x + 1) and x² + 2x + 1 = (x + 1)²; the common factor is (x + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of √(5x + 3) + 2 = 4 is:",
+   "o": [
+    "{2}",
+    "{1/5}",
+    "{1}",
+    "{−1/5}"
+   ],
+   "a": 1,
+   "why": "√(5x + 3) = 2, so 5x + 3 = 4, giving 5x = 1 and x = 1/5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of |5x/3| = 5 is:",
+   "o": [
+    "{3, −3}",
+    "{3}",
+    "{−3}",
+    "{5, −5}"
+   ],
+   "a": 0,
+   "why": "|5x/3| = 5 gives 5x/3 = 5 or 5x/3 = −5, so x = 3 or x = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The solution set of |−x| = 0 is:",
+   "o": [
+    "{1}",
+    "{0}",
+    "{ }",
+    "{−1}"
+   ],
+   "a": 1,
+   "why": "|−x| = 0 only when −x = 0, i.e. x = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "The solution set of (x + 2)/(x − 2) > 0 is:",
+   "o": [
+    "(−2, ∞) ∪ (2, ∞)",
+    "(−2, ∞)",
+    "(−2, 2)",
+    "(−∞, −2) ∪ (2, ∞)"
+   ],
+   "a": 3,
+   "why": "The fraction is positive when both parts are positive (x > 2) or both negative (x < −2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The solution of 3x − 5 = 7 is:",
+   "o": [
+    "x = 12",
+    "x = 4",
+    "x = −4",
+    "x = 2"
+   ],
+   "a": 1,
+   "why": "3x = 12, so x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of |2x + 7| = 9 is:",
+   "o": [
+    "{1, −8}",
+    "{−1, 8}",
+    "{1, 8}",
+    "{1}"
+   ],
+   "a": 0,
+   "why": "2x + 7 = 9 gives x = 1; 2x + 7 = −9 gives x = −8.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M07",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If x > 3, then multiplying both sides by −1 gives:",
+   "o": [
+    "−x < −3",
+    "−x < 3",
+    "−x > 3",
+    "−x > −3"
+   ],
+   "a": 0,
+   "why": "Multiplying (or dividing) an inequality by a negative number reverses the inequality sign.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M08",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A statement of equality that holds for a particular value of the variable is called:",
+   "o": [
+    "An equation",
+    "An identity",
+    "An inequality",
+    "A constant"
+   ],
+   "a": 0,
+   "why": "An equation is true only for certain value(s) of the variable, unlike an identity which is true for all values.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M09",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The symbol used for 'greater than or equal to' is:",
+   "o": [
+    "≤",
+    ">",
+    "<",
+    "≥"
+   ],
+   "a": 3,
+   "why": "The symbol ≥ means greater than or equal to.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M10",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of |x − 4| = 6 is:",
+   "o": [
+    "{−10, 2}",
+    "{10, 2}",
+    "{6}",
+    "{10, −2}"
+   ],
+   "a": 3,
+   "why": "x − 4 = 6 gives x = 10; x − 4 = −6 gives x = −2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M11",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The degree of a linear equation in one variable is:",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3"
+   ],
+   "a": 2,
+   "why": "A linear equation has the variable to the first power, so its degree is 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-M12",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of 7 < −3x + 1 ≤ 13 is:",
+   "o": [
+    "−4 ≤ x < −2",
+    "−4 < x ≤ −2",
+    "−2 ≤ x < 4",
+    "2 < x ≤ 4"
+   ],
+   "a": 0,
+   "why": "Subtract 1: 6 < −3x ≤ 12; divide by −3 and reverse: −4 ≤ x < −2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point (5, −2) is located in:",
+   "o": [
+    "Quadrant I",
+    "Quadrant IV",
+    "Quadrant II",
+    "Quadrant III"
+   ],
+   "a": 1,
+   "why": "x is positive and y is negative, which is the fourth quadrant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The two coordinate axes intersect at an angle of:",
+   "o": [
+    "30°",
+    "60°",
+    "90°",
+    "45°"
+   ],
+   "a": 2,
+   "why": "The x-axis and y-axis are perpendicular, so they meet at 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point (−3, 8) is located in:",
+   "o": [
+    "Quadrant I",
+    "Quadrant III",
+    "Quadrant II",
+    "Quadrant IV"
+   ],
+   "a": 2,
+   "why": "x is negative and y is positive, which is the second quadrant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The lines represented by x + y = 1 and x + y = 4 are:",
+   "o": [
+    "Parallel",
+    "Intersecting",
+    "Perpendicular",
+    "Inclined"
+   ],
+   "a": 0,
+   "why": "Both lines have the same slope (−1) but different intercepts, so they never meet; they are parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M05",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point (−6, −6) is located in:",
+   "o": [
+    "Quadrant IV",
+    "Quadrant II",
+    "Quadrant III",
+    "Quadrant I"
+   ],
+   "a": 2,
+   "why": "Both coordinates are negative, which is the third quadrant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The line x = a (where a is a real number) is parallel to:",
+   "o": [
+    "Both x-axis and y-axis",
+    "x-axis",
+    "Neither axis",
+    "y-axis"
+   ],
+   "a": 3,
+   "why": "x = a is a vertical line, which is parallel to the y-axis.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M07",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point (2, 11) is located in:",
+   "o": [
+    "Quadrant III",
+    "Quadrant IV",
+    "Quadrant II",
+    "Quadrant I"
+   ],
+   "a": 3,
+   "why": "Both coordinates are positive, which is the first quadrant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M08",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of the lines y = 2 and y = 3 is:",
+   "o": [
+    "{(4, 0)}",
+    "{(5, 3)}",
+    "{(0, 0)}",
+    "{ }"
+   ],
+   "a": 3,
+   "why": "y = 2 and y = 3 are parallel horizontal lines that never meet, so the solution set is empty.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The line y = 5 is parallel to:",
+   "o": [
+    "y-axis",
+    "x-axis",
+    "Neither axis",
+    "Both x-axis and y-axis"
+   ],
+   "a": 1,
+   "why": "y = 5 is a horizontal line, which is parallel to the x-axis.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M10",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution of the simultaneous equations y = x + 1 and y = 2x − 2 is:",
+   "o": [
+    "x = 4, y = 3",
+    "x = 2, y = 4",
+    "x = 3, y = 4",
+    "x = 5, y = 6"
+   ],
+   "a": 2,
+   "why": "Setting x + 1 = 2x − 2 gives x = 3, then y = 3 + 1 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M11",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A point lying on the x-axis has its y-coordinate equal to:",
+   "o": [
+    "−1",
+    "1",
+    "x",
+    "0"
+   ],
+   "a": 3,
+   "why": "Every point on the x-axis has the form (x, 0), so its y-coordinate is 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-M12",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The coordinates of the origin are:",
+   "o": [
+    "(1, 0)",
+    "(1, 1)",
+    "(0, 1)",
+    "(0, 0)"
+   ],
+   "a": 3,
+   "why": "The origin is the intersection of the axes, with both coordinates zero: (0, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The distance between the points (1, −5) and (−5, 7) is:",
+   "o": [
+    "6",
+    "6√5",
+    "180",
+    "√5"
+   ],
+   "a": 1,
+   "why": "d = √[(−5 − 1)² + (7 + 5)²] = √(36 + 144) = √180 = 6√5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The midpoint of the segment joining (15, 22) and (−5, 14) is:",
+   "o": [
+    "(5, 8)",
+    "(20, 8)",
+    "(5, 18)",
+    "(10, 36)"
+   ],
+   "a": 2,
+   "why": "Midpoint = ((15 + (−5))/2, (22 + 14)/2) = (5, 18).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The distance of the point (3, 4) from the origin is:",
+   "o": [
+    "7",
+    "25",
+    "√7",
+    "5"
+   ],
+   "a": 3,
+   "why": "d = √(3² + 4²) = √(9 + 16) = √25 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M04",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A triangle whose all three sides are of different lengths is called:",
+   "o": [
+    "Isosceles",
+    "Scalene",
+    "Right-angled",
+    "Equilateral"
+   ],
+   "a": 1,
+   "why": "A scalene triangle has all three sides of different lengths.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The midpoint formula for points (x₁, y₁) and (x₂, y₂) is:",
+   "o": [
+    "((x₁x₂)/2, (y₁y₂)/2)",
+    "(x₁ + x₂, y₁ + y₂)",
+    "((x₁ − x₂)/2, (y₁ − y₂)/2)",
+    "((x₁ + x₂)/2, (y₁ + y₂)/2)"
+   ],
+   "a": 3,
+   "why": "The midpoint is the average of the coordinates: ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M06",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The triangle with vertices (6, 5), (2, −4) and (5, −1) is:",
+   "o": [
+    "Scalene",
+    "Isosceles",
+    "Equilateral",
+    "Right-angled isosceles"
+   ],
+   "a": 0,
+   "why": "The three sides are √97, 3√2 and √37, all different, so the triangle is scalene.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The distance formula between (x₁, y₁) and (x₂, y₂) is:",
+   "o": [
+    "|x₂ − x₁| + |y₂ − y₁|",
+    "√[(x₂ − x₁) + (y₂ − y₁)]",
+    "(x₂ − x₁)² + (y₂ − y₁)²",
+    "√[(x₂ − x₁)² + (y₂ − y₁)²]"
+   ],
+   "a": 3,
+   "why": "The distance is √[(x₂ − x₁)² + (y₂ − y₁)²].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M08",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two sides of a triangle are equal in length, the triangle is:",
+   "o": [
+    "Right-angled",
+    "Equilateral",
+    "Isosceles",
+    "Scalene"
+   ],
+   "a": 2,
+   "why": "A triangle with exactly two equal sides is isosceles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M09",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A quadrilateral whose all four sides are equal and diagonals are equal is a:",
+   "o": [
+    "Trapezium",
+    "Square",
+    "Parallelogram",
+    "Rectangle"
+   ],
+   "a": 1,
+   "why": "Equal sides make it a rhombus, and equal diagonals make its angles right angles, so it is a square.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Three points A, B, C are collinear if:",
+   "o": [
+    "|AB| + |BC| = |AC|",
+    "|AB| + |BC| > |AC|",
+    "|AB| = |AC|",
+    "|AB| = |BC| = |AC|"
+   ],
+   "a": 0,
+   "why": "Points are collinear when the sum of two shorter distances equals the longest, so they lie on one line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M11",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The distance between A(−4) and B(6) on the number line is:",
+   "o": [
+    "24",
+    "−10",
+    "2",
+    "10"
+   ],
+   "a": 3,
+   "why": "Distance = |6 − (−4)| = |10| = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-M12",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the midpoint of a segment is (5, 18) and one endpoint is (15, 22), the other endpoint is:",
+   "o": [
+    "(−5, 14)",
+    "(25, 26)",
+    "(−5, 26)",
+    "(10, 20)"
+   ],
+   "a": 0,
+   "why": "If (5, 18) = ((15 + x)/2, (22 + y)/2), then x = 2(5) − 15 = −5 and y = 2(18) − 22 = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "When two geometric figures can be placed exactly on top of each other, they are called:",
+   "o": [
+    "Parallel",
+    "Congruent",
+    "Equal in area only",
+    "Similar"
+   ],
+   "a": 1,
+   "why": "Figures that coincide exactly, having the same size and shape, are congruent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A triangle has how many elements (sides and angles) in total?",
+   "o": [
+    "6",
+    "3",
+    "9",
+    "4"
+   ],
+   "a": 0,
+   "why": "A triangle has three sides and three angles, making six elements.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "CPCTC stands for:",
+   "o": [
+    "Congruent parts of complete triangles are complete",
+    "Common parts of congruent triangles are congruent",
+    "Corresponding parts of complete triangles are congruent",
+    "Corresponding parts of congruent triangles are congruent"
+   ],
+   "a": 3,
+   "why": "CPCTC means Corresponding Parts of Congruent Triangles are Congruent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two sides and the included angle of one triangle equal two sides and the included angle of another, the triangles are congruent by:",
+   "o": [
+    "H.S",
+    "S.A.S",
+    "A.S.A",
+    "S.S.S"
+   ],
+   "a": 1,
+   "why": "Two sides and the included angle equal means the Side-Angle-Side (S.A.S) postulate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two angles and the included side of one triangle equal the corresponding parts of another, the triangles are congruent by:",
+   "o": [
+    "S.S.S",
+    "A.S.A",
+    "H.S",
+    "S.A.S"
+   ],
+   "a": 1,
+   "why": "Two angles and the included side correspond to the Angle-Side-Angle (A.S.A) postulate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M06",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the three sides of one triangle equal the three sides of another, they are congruent by:",
+   "o": [
+    "S.S.S",
+    "H.S",
+    "S.A.S",
+    "A.S.A"
+   ],
+   "a": 0,
+   "why": "Three equal sides correspond to the Side-Side-Side (S.S.S) postulate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M07",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two right-angled triangles are congruent if the hypotenuse and one leg of one equal the hypotenuse and corresponding leg of the other. This is the:",
+   "o": [
+    "S.A.S postulate",
+    "A.S.A postulate",
+    "H.S postulate",
+    "A.A.A postulate"
+   ],
+   "a": 2,
+   "why": "Hypotenuse-Side (H.S, also called R.H.S) applies to right-angled triangles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M08",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an isosceles triangle, the angles opposite the two equal sides are:",
+   "o": [
+    "Complementary",
+    "Equal",
+    "Right angles",
+    "Supplementary"
+   ],
+   "a": 1,
+   "why": "The base angles of an isosceles triangle (opposite the equal sides) are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M09",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two angles of a triangle are congruent, then the sides opposite them are:",
+   "o": [
+    "Congruent",
+    "Perpendicular",
+    "Unequal",
+    "Parallel"
+   ],
+   "a": 0,
+   "why": "The converse of the isosceles triangle theorem: equal angles have equal opposite sides.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M10",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A triangle in which all three sides and all three angles are equal is called:",
+   "o": [
+    "Equilateral",
+    "Right-angled",
+    "Isosceles",
+    "Scalene"
+   ],
+   "a": 0,
+   "why": "An equilateral triangle has all sides and all angles (each 60°) equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M11",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The symbol used for congruence is:",
+   "o": [
+    "≅",
+    "=",
+    "∥",
+    "∼"
+   ],
+   "a": 0,
+   "why": "The symbol ≅ denotes that two figures are congruent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-M12",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In congruent triangles, equal sides lie opposite:",
+   "o": [
+    "Equal angles",
+    "The hypotenuse only",
+    "Right angles",
+    "Unequal angles"
+   ],
+   "a": 0,
+   "why": "In congruent (and in any) triangles, equal sides are opposite equal angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M01",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centroid of a triangle is the point of concurrency of its:",
+   "o": [
+    "Perpendicular bisectors",
+    "Angle bisectors",
+    "Medians",
+    "Altitudes"
+   ],
+   "a": 2,
+   "why": "The three medians of a triangle meet at a single point called the centroid.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the sum of ∠A and ∠C of parallelogram ABCD is 120°, then m∠B is:",
+   "o": [
+    "65°",
+    "50°",
+    "25°",
+    "120°"
+   ],
+   "a": 3,
+   "why": "Opposite angles are equal, so ∠A = ∠C = 60°; ∠B is adjacent, so ∠B = 180° − 60° = 120°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The diagonals of a square are ______ to each other.",
+   "o": [
+    "Perpendicular",
+    "Congruent only",
+    "Not congruent",
+    "Parallel"
+   ],
+   "a": 0,
+   "why": "The diagonals of a square bisect each other at right angles, so they are perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The sum of the measures of the interior angles of a quadrilateral is:",
+   "o": [
+    "3 right angles",
+    "1 right angle",
+    "4 right angles",
+    "2 right angles"
+   ],
+   "a": 2,
+   "why": "The interior angles of a quadrilateral add up to 360° = 4 × 90° = 4 right angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M05",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a parallelogram, the opposite sides are:",
+   "o": [
+    "Perpendicular",
+    "Parallel but not equal",
+    "Equal and parallel",
+    "Equal but not parallel"
+   ],
+   "a": 2,
+   "why": "A defining property of a parallelogram is that both pairs of opposite sides are equal and parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a parallelogram, the diagonals:",
+   "o": [
+    "Are always equal",
+    "Do not intersect",
+    "Bisect each other",
+    "Are perpendicular"
+   ],
+   "a": 2,
+   "why": "The diagonals of a parallelogram always bisect each other (but are not necessarily equal).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M07",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The line segment joining the midpoints of two sides of a triangle is parallel to the third side and equal to:",
+   "o": [
+    "One third of it",
+    "Half of it",
+    "Twice of it",
+    "The whole of it"
+   ],
+   "a": 1,
+   "why": "By the midpoint theorem, that segment is parallel to the third side and half its length.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M08",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In rhombus MNOP, if m∠N = 70°, then m∠O is:",
+   "o": [
+    "110°",
+    "20°",
+    "140°",
+    "70°"
+   ],
+   "a": 0,
+   "why": "∠N and ∠O are consecutive angles of a rhombus, so they are supplementary: ∠O = 180° − 70° = 110°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M09",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A parallelogram whose all sides are equal is called a:",
+   "o": [
+    "Trapezium",
+    "Rectangle",
+    "Rhombus",
+    "Kite"
+   ],
+   "a": 2,
+   "why": "A parallelogram with all four sides equal is a rhombus.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M10",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centroid divides each median in the ratio:",
+   "o": [
+    "2 : 1",
+    "1 : 1",
+    "3 : 1",
+    "1 : 3"
+   ],
+   "a": 0,
+   "why": "The centroid divides each median in the ratio 2 : 1 from the vertex to the midpoint.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M11",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a parallelogram, the opposite angles are:",
+   "o": [
+    "Supplementary",
+    "Right angles",
+    "Equal",
+    "Complementary"
+   ],
+   "a": 2,
+   "why": "Opposite angles of a parallelogram are equal, while consecutive angles are supplementary.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-M12",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A rectangle is a parallelogram in which:",
+   "o": [
+    "All sides are equal",
+    "Only one angle is 90°",
+    "Diagonals are perpendicular",
+    "Each angle is a right angle"
+   ],
+   "a": 3,
+   "why": "A rectangle is a parallelogram with all four angles equal to 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The angle bisectors of a triangle meet at a point which is equidistant from the ______ of the triangle.",
+   "o": [
+    "Sides",
+    "Altitudes",
+    "Midpoints of the sides",
+    "Vertices"
+   ],
+   "a": 0,
+   "why": "The angle bisectors meet at the incentre, which is equidistant from the three sides.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an equilateral triangle, all the perpendicular bisectors are also:",
+   "o": [
+    "Congruent only",
+    "Parallel",
+    "The angle bisectors",
+    "Unrelated to the angles"
+   ],
+   "a": 2,
+   "why": "In an equilateral triangle the perpendicular bisectors, angle bisectors, medians and altitudes all coincide.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The perpendicular bisectors of the sides of a triangle meet at a point equidistant from the:",
+   "o": [
+    "Vertices",
+    "Sides",
+    "Angles",
+    "Midpoints of the sides"
+   ],
+   "a": 0,
+   "why": "The perpendicular bisectors meet at the circumcentre, which is equidistant from the three vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Any point on the perpendicular bisector of a segment is equidistant from its:",
+   "o": [
+    "Two endpoints",
+    "Perpendicular foot",
+    "Midpoint only",
+    "One endpoint"
+   ],
+   "a": 0,
+   "why": "Every point on the perpendicular bisector of a segment is equally distant from the two endpoints.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Any point on the bisector of an angle is equidistant from the:",
+   "o": [
+    "Two arms of the angle",
+    "Vertex only",
+    "Two vertices",
+    "Opposite side"
+   ],
+   "a": 0,
+   "why": "Each point on an angle bisector is equidistant from the two arms (sides) of the angle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M06",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point where the angle bisectors of a triangle meet is called the:",
+   "o": [
+    "Circumcentre",
+    "Orthocentre",
+    "Centroid",
+    "Incentre"
+   ],
+   "a": 3,
+   "why": "The angle bisectors meet at the incentre, the centre of the inscribed circle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M07",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point where the perpendicular bisectors of the sides of a triangle meet is called the:",
+   "o": [
+    "Orthocentre",
+    "Circumcentre",
+    "Centroid",
+    "Incentre"
+   ],
+   "a": 1,
+   "why": "The perpendicular bisectors meet at the circumcentre, the centre of the circumscribed circle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M08",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The right bisector of a segment makes with it an angle of:",
+   "o": [
+    "60°",
+    "90°",
+    "45°",
+    "180°"
+   ],
+   "a": 1,
+   "why": "A perpendicular (right) bisector cuts the segment at its midpoint at 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M09",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "An angle bisector divides an angle into two angles that are:",
+   "o": [
+    "Equal",
+    "Supplementary",
+    "Complementary",
+    "Right angles"
+   ],
+   "a": 0,
+   "why": "The bisector splits an angle into two equal parts.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M10",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The incentre of a triangle is equidistant from the triangle's:",
+   "o": [
+    "Altitudes",
+    "Three vertices",
+    "Three sides",
+    "Midpoints"
+   ],
+   "a": 2,
+   "why": "The incentre is equidistant from the three sides (it is the centre of the inscribed circle).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The perpendicular bisector of a segment passes through its:",
+   "o": [
+    "One endpoint",
+    "Midpoint",
+    "Both endpoints",
+    "None of the points"
+   ],
+   "a": 1,
+   "why": "By definition a perpendicular bisector passes through the midpoint of the segment at right angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-M12",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The circumcentre of a triangle is equidistant from the triangle's:",
+   "o": [
+    "Three sides",
+    "Angle bisectors",
+    "Midpoints of sides",
+    "Three vertices"
+   ],
+   "a": 3,
+   "why": "The circumcentre is equidistant from the three vertices (it is the centre of the circumscribed circle).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M01",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "An exterior angle of a triangle measures 120°. If one of its remote interior angles is 40°, the second remote interior angle is:",
+   "o": [
+    "40°",
+    "120°",
+    "80°",
+    "70°"
+   ],
+   "a": 2,
+   "why": "An exterior angle equals the sum of the two remote interior angles, so the second = 120° − 40° = 80°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In △ABC, m∠A = 90°, m∠B = 53° and m∠C = 37°. The correct order of the sides is:",
+   "o": [
+    "AB < BC < CA",
+    "BC < AC < AB",
+    "AC < BC < AB",
+    "AB < AC < BC"
+   ],
+   "a": 3,
+   "why": "The larger angle has the longer opposite side: C(37°)→AB smallest, B(53°)→AC, A(90°)→BC largest.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "P lies outside line AB. PR is the shortest distance from P to AB if m∠PRA is:",
+   "o": [
+    "180°",
+    "45°",
+    "100°",
+    "90°"
+   ],
+   "a": 3,
+   "why": "The shortest distance from a point to a line is the perpendicular segment, so m∠PRA = 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M04",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two sides of a triangle measure 10 and 14. Which can be its third side?",
+   "o": [
+    "4",
+    "2",
+    "22",
+    "24"
+   ],
+   "a": 2,
+   "why": "The third side must lie between 14 − 10 = 4 and 14 + 10 = 24 (exclusive), so 22 works.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M05",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In △ABC, m∠A = 50° and m∠B = 30°. Which statement is correct?",
+   "o": [
+    "mAB < mCA",
+    "mBC > mAB",
+    "mAB > mCA",
+    "mBC < mCA"
+   ],
+   "a": 2,
+   "why": "∠C = 100° is largest, so its opposite side AB is longest; ∠B = 30° is smallest, so CA is shortest, giving mAB > mCA.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M06",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a triangle, the greater angle has the ______ side opposite to it.",
+   "o": [
+    "Equal",
+    "Shorter",
+    "Longer",
+    "Perpendicular"
+   ],
+   "a": 2,
+   "why": "In any triangle, the side opposite the greater angle is longer.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M07",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The sum of the lengths of any two sides of a triangle is always ______ the third side.",
+   "o": [
+    "Half of",
+    "Greater than",
+    "Less than",
+    "Equal to"
+   ],
+   "a": 1,
+   "why": "By the triangle inequality, the sum of any two sides is greater than the third side.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M08",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the figure, K lies outside line XY and the perpendicular from K meets XY at B. The shortest distance from K to XY is:",
+   "o": [
+    "mKB",
+    "mKD",
+    "mKA",
+    "mKC"
+   ],
+   "a": 0,
+   "why": "KB is perpendicular to XY (90°), and the perpendicular is the shortest distance from a point to a line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M09",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a triangle, the longer side has the ______ angle opposite to it.",
+   "o": [
+    "Right",
+    "Smaller",
+    "Equal",
+    "Greater"
+   ],
+   "a": 3,
+   "why": "The converse relation: the angle opposite the longer side is greater.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M10",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "An exterior angle of a triangle is equal to the sum of its:",
+   "o": [
+    "Three interior angles",
+    "Adjacent interior angle",
+    "Two exterior angles",
+    "Two remote interior angles"
+   ],
+   "a": 3,
+   "why": "The exterior angle theorem: an exterior angle equals the sum of the two remote (non-adjacent) interior angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M11",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which set of lengths can form a triangle?",
+   "o": [
+    "1, 2, 3",
+    "5, 6, 9",
+    "4, 5, 10",
+    "2, 3, 7"
+   ],
+   "a": 1,
+   "why": "For 5, 6, 9 the sum of any two exceeds the third (5 + 6 > 9); the others fail the triangle inequality.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-M12",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The shortest distance from a point to a line is measured along the:",
+   "o": [
+    "Parallel line",
+    "Longest line",
+    "Perpendicular",
+    "Any slanting line"
+   ],
+   "a": 2,
+   "why": "The perpendicular segment is the shortest distance from a point to a line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M01",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a triangle a line is drawn parallel to the base, cutting the two sides into parts 6 & x and 4 & 2. The value of x is:",
+   "o": [
+    "9",
+    "2",
+    "3",
+    "7"
+   ],
+   "a": 2,
+   "why": "By the basic proportionality theorem 6/x = 4/2, so x = (6 × 2)/4 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M02",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is NOT a valid criterion for proving triangles similar?",
+   "o": [
+    "SAS",
+    "SSA",
+    "SSS",
+    "AA"
+   ],
+   "a": 1,
+   "why": "SSS, AA and SAS prove similarity; SSA is not a valid similarity (or congruence) criterion.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M03",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a class of 32 students the ratio of girls to boys is 5 : 3. How many more girls are there than boys?",
+   "o": [
+    "20",
+    "2",
+    "12",
+    "8"
+   ],
+   "a": 3,
+   "why": "Total parts = 5 + 3 = 8; each part = 32 ÷ 8 = 4. Girls = 20, boys = 12, difference = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M04",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A segment joining the midpoints of AB and AC of △ABC is 3.5 cm. Then mBC is:",
+   "o": [
+    "5.5 cm",
+    "7 cm",
+    "4.5 cm",
+    "6 cm"
+   ],
+   "a": 1,
+   "why": "The midsegment is half the third side, so BC = 2 × 3.5 = 7 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M05",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the figure AB ∥ CD, and AD and BC intersect at O. Then △AOB and △DOC are:",
+   "o": [
+    "Similar",
+    "Congruent",
+    "None of these",
+    "Not similar"
+   ],
+   "a": 0,
+   "why": "AB ∥ CD gives equal alternate angles and equal vertical angles at O, so by AA the triangles are similar.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M06",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A proportion is a statement that two ratios are:",
+   "o": [
+    "Unequal",
+    "Zero",
+    "Equal",
+    "Reciprocal"
+   ],
+   "a": 2,
+   "why": "A proportion states that two ratios are equal, e.g. a : b = c : d.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M07",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the proportion a : b = c : d, the product of the extremes equals the product of the means, i.e.:",
+   "o": [
+    "ad = bc",
+    "ab = cd",
+    "a + d = b + c",
+    "ac = bd"
+   ],
+   "a": 0,
+   "why": "In a : b = c : d, a and d are the extremes and b, c the means, so ad = bc.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M08",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A line parallel to one side of a triangle divides the other two sides in:",
+   "o": [
+    "The same ratio",
+    "The ratio 2 : 1",
+    "No fixed ratio",
+    "Equal halves always"
+   ],
+   "a": 0,
+   "why": "By the basic proportionality theorem, such a line cuts the other two sides in the same ratio.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M09",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In two similar triangles, the corresponding sides are:",
+   "o": [
+    "Perpendicular",
+    "Equal",
+    "Proportional",
+    "Unrelated"
+   ],
+   "a": 2,
+   "why": "Similar triangles have equal corresponding angles and proportional corresponding sides.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M10",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The third proportional to 4 and 8 is:",
+   "o": [
+    "2",
+    "16",
+    "32",
+    "12"
+   ],
+   "a": 1,
+   "why": "If 4 : 8 = 8 : x then 4x = 64, so x = 16.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M11",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two triangles are similar if their corresponding angles are:",
+   "o": [
+    "Right angles",
+    "Supplementary",
+    "Complementary",
+    "Equal"
+   ],
+   "a": 3,
+   "why": "Equal corresponding angles (AA) make triangles similar.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-M12",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The mean proportional between 9 and 16 is:",
+   "o": [
+    "12",
+    "144",
+    "25",
+    "7"
+   ],
+   "a": 0,
+   "why": "The mean proportional between a and b is √(ab) = √(9 × 16) = √144 = 12.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M01",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a right-angled triangle with legs 12 cm and 5 cm, the hypotenuse is:",
+   "o": [
+    "17 cm",
+    "60 cm",
+    "7 cm",
+    "13 cm"
+   ],
+   "a": 3,
+   "why": "Hypotenuse = √(12² + 5²) = √(144 + 25) = √169 = 13 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M02",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The hypotenuse of a right triangle with legs 15 cm and 8 cm is:",
+   "o": [
+    "23 cm",
+    "13 cm",
+    "17 cm",
+    "120 cm"
+   ],
+   "a": 2,
+   "why": "√(15² + 8²) = √(225 + 64) = √289 = 17 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M03",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following side lengths forms a right-angled triangle?",
+   "o": [
+    "10, 12, 20",
+    "9, 10, 15",
+    "5, 6, 8",
+    "9, 12, 15"
+   ],
+   "a": 3,
+   "why": "9² + 12² = 81 + 144 = 225 = 15², so by the converse of the Pythagoras theorem it is right-angled.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M04",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The diagonal of a rectangle whose sides are 7.2 m and 3 m is:",
+   "o": [
+    "6.5 m",
+    "7.8 m",
+    "10.2 m",
+    "8.4 m"
+   ],
+   "a": 1,
+   "why": "Diagonal = √(7.2² + 3²) = √(51.84 + 9) = √60.84 = 7.8 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M05",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the:",
+   "o": [
+    "Other two sides",
+    "Base only",
+    "Perpendicular only",
+    "Two acute angles"
+   ],
+   "a": 0,
+   "why": "Pythagoras theorem: hypotenuse² = base² + perpendicular² (the other two sides).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M06",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ladder whose foot is 2.5 m from a wall reaches a window 6 m above the ground. The length of the ladder is:",
+   "o": [
+    "5.5 m",
+    "6.5 m",
+    "4 m",
+    "8.5 m"
+   ],
+   "a": 1,
+   "why": "Length = √(2.5² + 6²) = √(6.25 + 36) = √42.25 = 6.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M07",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The converse of the Pythagoras theorem is used to check whether a triangle is:",
+   "o": [
+    "Scalene",
+    "Equilateral",
+    "Isosceles",
+    "Right-angled"
+   ],
+   "a": 3,
+   "why": "If the square of the longest side equals the sum of squares of the other two, the triangle is right-angled.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M08",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ladder 2.9 m long reaches the top of a wall 2.1 m high. The foot of the ladder is away from the wall by:",
+   "o": [
+    "2 m",
+    "5 m",
+    "0.8 m",
+    "3 m"
+   ],
+   "a": 0,
+   "why": "Distance = √(2.9² − 2.1²) = √(8.41 − 4.41) = √4 = 2 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M09",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a right triangle with legs a = 7 cm and hypotenuse c = 25 cm, the other leg b is:",
+   "o": [
+    "24 cm",
+    "26 cm",
+    "32 cm",
+    "18 cm"
+   ],
+   "a": 0,
+   "why": "b = √(25² − 7²) = √(625 − 49) = √576 = 24 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M10",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The numbers 3, 4, 5 are an example of a:",
+   "o": [
+    "Proportion",
+    "Pythagorean triple",
+    "Prime triple",
+    "Geometric ratio"
+   ],
+   "a": 1,
+   "why": "Since 3² + 4² = 5², the set (3, 4, 5) is a Pythagorean triple.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M11",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a right-angled triangle, the side opposite the right angle is called the:",
+   "o": [
+    "Base",
+    "Median",
+    "Perpendicular",
+    "Hypotenuse"
+   ],
+   "a": 3,
+   "why": "The longest side, opposite the right angle, is the hypotenuse.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-M12",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The length between the opposite corners of a rectangular pool 50 m by 30 m is:",
+   "o": [
+    "40 m",
+    "80 m",
+    "10√34 m",
+    "√80 m"
+   ],
+   "a": 2,
+   "why": "Diagonal = √(50² + 30²) = √(2500 + 900) = √3400 = 10√34 m (≈ 58.3 m).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M01",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If the perpendicular distance between two lines is everywhere the same, the lines are:",
+   "o": [
+    "Parallel to each other",
+    "Intersecting",
+    "Perpendicular to each other",
+    "None of these"
+   ],
+   "a": 0,
+   "why": "Lines everywhere the same perpendicular distance apart never meet, so they are parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M02",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two triangles have equal areas, then they will ______ be congruent.",
+   "o": [
+    "Not necessarily",
+    "Always",
+    "Necessarily",
+    "Definitely"
+   ],
+   "a": 0,
+   "why": "Equal area does not force equal shape, so equal-area triangles are not necessarily congruent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M03",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The perpendicular from a vertex of a triangle to its opposite side is called the:",
+   "o": [
+    "Altitude",
+    "Median",
+    "Perpendicular bisector",
+    "Angle bisector"
+   ],
+   "a": 0,
+   "why": "The perpendicular segment from a vertex to the opposite side (or its line) is the altitude.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M04",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Parallelograms on the same base and having the same altitude are:",
+   "o": [
+    "Similar",
+    "Unequal in area",
+    "Equal in area",
+    "Congruent"
+   ],
+   "a": 2,
+   "why": "Parallelograms on the same base and between the same parallels have equal areas.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M05",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two parallelograms have equal bases. They will have the same area if:",
+   "o": [
+    "Their angles are right angles",
+    "Their diagonals are equal",
+    "Their bases are coloured the same",
+    "Their altitudes are equal"
+   ],
+   "a": 3,
+   "why": "Area = base × altitude; with equal bases, equal altitudes give equal areas.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M06",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The area of a parallelogram is equal to:",
+   "o": [
+    "Base × base",
+    "Base × height",
+    "Base + height",
+    "½ × base × height"
+   ],
+   "a": 1,
+   "why": "The area of a parallelogram equals the product of its base and its corresponding height.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M07",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The area of a triangle is equal to:",
+   "o": [
+    "Base + height",
+    "Base × height",
+    "2 × base × height",
+    "½ × base × height"
+   ],
+   "a": 3,
+   "why": "The area of a triangle is half the product of its base and height.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M08",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Triangles on the same base and between the same parallel lines are:",
+   "o": [
+    "Unequal in area",
+    "Congruent",
+    "Similar only",
+    "Equal in area"
+   ],
+   "a": 3,
+   "why": "Triangles on the same base and between the same parallels have equal areas (same base, same height).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M09",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A median of a triangle divides it into two triangles that are:",
+   "o": [
+    "Equal in area",
+    "Congruent only",
+    "Similar",
+    "Unequal in area"
+   ],
+   "a": 0,
+   "why": "A median splits a triangle into two triangles of equal area (equal bases, same height).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M10",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A diagonal of a parallelogram divides it into two triangles that are:",
+   "o": [
+    "Neither congruent nor equal",
+    "Equal in area but not congruent",
+    "Congruent and equal in area",
+    "Similar only"
+   ],
+   "a": 2,
+   "why": "A diagonal of a parallelogram makes two congruent triangles, which are therefore also equal in area.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M11",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A triangle and a parallelogram on the same base and between the same parallels: the area of the triangle is:",
+   "o": [
+    "One third of the parallelogram",
+    "Twice the parallelogram",
+    "Half of the parallelogram",
+    "Equal to the parallelogram"
+   ],
+   "a": 2,
+   "why": "On the same base and between the same parallels, the triangle's area is half that of the parallelogram.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-M12",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two 8-inch square tiles cover 128 square inches. The number of such tiles needed to pave 18 ft × 30 ft is:",
+   "o": [
+    "77760",
+    "2430",
+    "1215",
+    "540"
+   ],
+   "a": 2,
+   "why": "Area = 18 × 30 = 540 ft² = 77760 in²; each tile = 64 in²; number = 77760 ÷ 64 = 1215.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M01",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The altitudes of a triangle are:",
+   "o": [
+    "Concurrent",
+    "Equidistant from the vertices",
+    "Equal in length",
+    "Perpendicular bisectors"
+   ],
+   "a": 0,
+   "why": "The three altitudes of a triangle meet at a single point (the orthocentre), so they are concurrent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M02",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the measures of the three angles of a triangle are known, how many triangles can be constructed?",
+   "o": [
+    "Infinitely many",
+    "Two",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "why": "Angles fix only the shape, not the size, so infinitely many (similar) triangles can be drawn.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M03",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The point of intersection of the perpendicular bisectors of the sides of a triangle is equidistant from the triangle's:",
+   "o": [
+    "Vertices",
+    "Medians",
+    "Sides",
+    "Altitudes"
+   ],
+   "a": 0,
+   "why": "The perpendicular bisectors meet at the circumcentre, which is equidistant from the three vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M04",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The geometrical instruments used to construct a triangle accurately are a ruler and a:",
+   "o": [
+    "Eraser",
+    "Clock",
+    "Calculator",
+    "Compass"
+   ],
+   "a": 3,
+   "why": "A ruler (straightedge) and a compass (pair of compasses) are the basic tools of construction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M05",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A triangle can be constructed with sides of lengths:",
+   "o": [
+    "3 cm, 4 cm, 5 cm",
+    "2 cm, 2 cm, 9 cm",
+    "1 cm, 2 cm, 5 cm",
+    "2 cm, 3 cm, 7 cm"
+   ],
+   "a": 0,
+   "why": "The sum of any two sides must exceed the third; 3 + 4 > 5 holds, while the others fail.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M06",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The medians of a triangle meet at a point called the:",
+   "o": [
+    "Centroid",
+    "Circumcentre",
+    "Orthocentre",
+    "Incentre"
+   ],
+   "a": 0,
+   "why": "The three medians are concurrent at the centroid.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M07",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The angle bisectors of a triangle are concurrent at the:",
+   "o": [
+    "Circumcentre",
+    "Orthocentre",
+    "Centroid",
+    "Incentre"
+   ],
+   "a": 3,
+   "why": "The angle bisectors meet at the incentre, the centre of the inscribed circle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M08",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "To construct a triangle given two sides and the included angle, we use the construction based on:",
+   "o": [
+    "S.S.A",
+    "A.A.A",
+    "Angle sum only",
+    "S.A.S"
+   ],
+   "a": 3,
+   "why": "Two sides with the included angle is the S.A.S data, which determines a unique triangle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M09",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The point where the altitudes of a triangle meet is called the:",
+   "o": [
+    "Centroid",
+    "Circumcentre",
+    "Incentre",
+    "Orthocentre"
+   ],
+   "a": 3,
+   "why": "The three altitudes are concurrent at the orthocentre.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M10",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "To construct a triangle, at least how many independent measurements are needed?",
+   "o": [
+    "Four",
+    "Two",
+    "Three",
+    "One"
+   ],
+   "a": 2,
+   "why": "A triangle is determined by three suitable measurements (e.g. SSS, SAS or ASA).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M11",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "To construct an equilateral triangle on a given side, each arc is drawn with a radius equal to the:",
+   "o": [
+    "Half the side",
+    "Given side",
+    "Twice the side",
+    "Any length"
+   ],
+   "a": 1,
+   "why": "For an equilateral triangle, all sides are equal, so each arc uses a radius equal to the given side.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-M12",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The centroid divides each median of a triangle in the ratio:",
+   "o": [
+    "2 : 1",
+    "1 : 2",
+    "1 : 1",
+    "3 : 1"
+   ],
+   "a": 0,
+   "why": "The centroid divides each median in the ratio 2 : 1 measured from the vertex.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "KP9M-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the order of a matrix. Write the order of [2 −1 0; 3 5 7].",
+   "ans": "The order of a matrix is written as (number of rows) × (number of columns). The given matrix has 2 rows and 3 columns, so its order is 2 × 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [1 2; 3 4] and B = [5 6; 7 8], find A + B.",
+   "ans": "Add corresponding elements: A + B = [1+5  2+6; 3+7  4+8] = [6 8; 10 12].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [1 2; 3 4], find 2A.",
+   "ans": "Multiply every element by 2: 2A = [2 4; 6 8].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [1 2; 3 4] and B = [5 6; 7 8], find AB.",
+   "ans": "AB = [(1·5+2·7)  (1·6+2·8); (3·5+4·7)  (3·6+4·8)] = [19 22; 43 50].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S05",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the transpose of A = [1 2; 3 4].",
+   "ans": "Interchange rows and columns: Aᵗ = [1 3; 2 4].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S06",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the determinant of A = [2 3; 3 4].",
+   "ans": "det A = (2)(4) − (3)(3) = 8 − 9 = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S07",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the inverse of A = [1 2; 3 4].",
+   "ans": "det A = (1)(4) − (2)(3) = −2 ≠ 0. adj A = [4 −2; −3 1]. So A⁻¹ = (1/−2)[4 −2; −3 1] = [−2 1; 1.5 −0.5].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S08",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a scalar matrix and an identity matrix.",
+   "ans": "A scalar matrix is a diagonal matrix whose all diagonal elements are equal. An identity matrix is a scalar matrix whose each diagonal element is 1, e.g. [1 0; 0 1].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-S09",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find adj A if A = [2 1; 4 3].",
+   "ans": "For [a b; c d], adj = [d −b; −c a]. So adj A = [3 −1; −4 2].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define rational and irrational numbers with one example of each.",
+   "ans": "A rational number can be written as p/q where p and q are integers and q ≠ 0, e.g. 3/4. An irrational number cannot be written in that form, e.g. √2 or π.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify (−2/3)³.",
+   "ans": "(−2/3)³ = (−2)³/(3)³ = −8/27.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate (−2)³ · (3)².",
+   "ans": "(−2)³ = −8 and (3)² = 9, so (−2)³ · (3)² = (−8)(9) = −72.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify −3√48.",
+   "ans": "√48 = √(16 × 3) = 4√3. So −3√48 = −3 × 4√3 = −12√3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S05",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Multiply 8i and −8i.",
+   "ans": "(8i)(−8i) = −64i² = −64(−1) = 64.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S06",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Add the complex numbers (3 + 2i) and (1 − 5i).",
+   "ans": "Add real parts and imaginary parts separately: (3 + 1) + (2 − 5)i = 4 − 3i.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S07",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Multiply (2 + 3i) and (4 − i).",
+   "ans": "(2 + 3i)(4 − i) = 8 − 2i + 12i − 3i² = 8 + 10i + 3 = 11 + 10i.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S08",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the property used in 7 × (1/7) = (1/7) × 7 = 1.",
+   "ans": "This shows the multiplicative inverse property: 1/7 is the multiplicative inverse of 7, and their product is the identity 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-S09",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write √(−25) in terms of i.",
+   "ans": "√(−25) = √25 · √(−1) = 5i.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write 9473.2 in scientific notation.",
+   "ans": "Place the point after the first non-zero digit and count the shift: 9473.2 = 9.4732 × 10³.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write 5.4 × 10⁶ in standard (ordinary) notation.",
+   "ans": "Move the point 6 places to the right: 5.4 × 10⁶ = 5,400,000.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write 3⁻³ = 1/27 in logarithmic form.",
+   "ans": "If aᵇ = c then log_a c = b. So 3⁻³ = 1/27 becomes log₃(1/27) = −3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write log₅ 1 = 0 in exponential form.",
+   "ans": "log₅ 1 = 0 means 5⁰ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve for x: log₄ 16 = x.",
+   "ans": "log₄ 16 = x means 4ˣ = 16. Since 16 = 4², x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S06",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the characteristic of the common logarithm of 0.0083.",
+   "ans": "0.0083 = 8.3 × 10⁻³, so the characteristic is −3 (written 3̄).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S07",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find log 12.4 (common logarithm, correct to four decimal places).",
+   "ans": "The characteristic is 1 (12.4 has 2 digits before the point). From the log table the mantissa of 124 is 0.0934, so log 12.4 = 1.0934.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of a if log_√5 3a = log_√5 9 + log_√5 2 − log_√5 3.",
+   "ans": "The right side = log_√5 (9 × 2 / 3) = log_√5 6. So log_√5 3a = log_√5 6, which gives 3a = 6, hence a = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-S09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Using the laws of logarithm, write log(x²y/z) as a sum and difference of logarithms.",
+   "ans": "log(x²y/z) = log(x²y) − log z = log x² + log y − log z = 2 log x + log y − log z.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Simplify (7x + 4y) − (3x − 6y).",
+   "ans": "Remove the bracket and collect like terms: 7x + 4y − 3x + 6y = 4x + 10y.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Expand (2a + 3b)².",
+   "ans": "Using (x + y)² = x² + 2xy + y²: (2a)² + 2(2a)(3b) + (3b)² = 4a² + 12ab + 9b².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that (a + b)² − (a − b)² = 4ab.",
+   "ans": "(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b². Subtracting: (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Expand (x − 2)³.",
+   "ans": "Using (a − b)³ = a³ − 3a²b + 3ab² − b³: x³ − 3x²(2) + 3x(4) − 8 = x³ − 6x² + 12x − 8.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Factorise a³ + b³.",
+   "ans": "a³ + b³ = (a + b)(a² − ab + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S06",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Rationalise the denominator of 1/(3 − √5).",
+   "ans": "Multiply numerator and denominator by the conjugate 3 + √5: (3 + √5)/[(3 − √5)(3 + √5)] = (3 + √5)/(9 − 5) = (3 + √5)/4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S07",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a + 1/a = 3, find a² + 1/a².",
+   "ans": "Square both sides: (a + 1/a)² = a² + 2 + 1/a² = 9. So a² + 1/a² = 9 − 2 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S08",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the product (x + 7)(x − 7).",
+   "ans": "This is the difference of two squares: (x)² − (7)² = x² − 49.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-S09",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a polynomial and state the degree of 5x³ − 2x² + 7.",
+   "ans": "A polynomial is an algebraic expression in which the powers of the variable are non-negative integers. The degree is the highest power of the variable, so the degree of 5x³ − 2x² + 7 is 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Factorize 3x³ − 3x² − 18x.",
+   "ans": "Take out 3x: 3x(x² − x − 6) = 3x(x − 3)(x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Factorize 64y³ + 27.",
+   "ans": "This is (4y)³ + (3)³. Using a³ + b³ = (a + b)(a² − ab + b²): (4y + 3)(16y² − 12y + 9).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Factorize a² − b² + 10b − 25.",
+   "ans": "Group: a² − (b² − 10b + 25) = a² − (b − 5)² = (a + b − 5)(a − b + 5).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Completely factorize 16x⁴ − 81.",
+   "ans": "16x⁴ − 81 = (4x²)² − (9)² = (4x² − 9)(4x² + 9) = (2x − 3)(2x + 3)(4x² + 9).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Factorize x² + 5x + 6.",
+   "ans": "Find two numbers with sum 5 and product 6: 2 and 3. So x² + 5x + 6 = (x + 2)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the remainder when x³ + 2x² − 3x + 1 is divided by (x + 2).",
+   "ans": "By the remainder theorem remainder = f(−2) = (−8) + 2(4) − 3(−2) + 1 = −8 + 8 + 6 + 1 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S07",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that (x − 1) is a factor of x³ − 6x² + 11x − 6.",
+   "ans": "By the factor theorem, (x − 1) is a factor if f(1) = 0. f(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S08",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify 1/(a + b) + b/(a² − b²).",
+   "ans": "a² − b² = (a + b)(a − b) is the common denominator: [(a − b) + b]/(a² − b²) = a/(a² − b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-S09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Factorize a⁴ + a²b² + b⁴.",
+   "ans": "Add and subtract a²b²: (a⁴ + 2a²b² + b⁴) − a²b² = (a² + b²)² − (ab)² = (a² + ab + b²)(a² − ab + b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify (x² − 2x − 3)/(3x² + x − 2).",
+   "ans": "Factorise top and bottom: (x − 3)(x + 1) / [(3x − 2)(x + 1)]. Cancel (x + 1): (x − 3)/(3x − 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the HCF of 6x²y and 8xy².",
+   "ans": "Common numerical factor is 2; the common letters at their lowest powers are x and y. So HCF = 2xy.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the LCM of a² − a + 1 and a³ + 1.",
+   "ans": "Since a³ + 1 = (a + 1)(a² − a + 1), it already contains a² − a + 1, so the LCM = a³ + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the square root of 4x² − 12x + 9.",
+   "ans": "4x² − 12x + 9 = (2x)² − 2(2x)(3) + (3)² = (2x − 3)². So the square root is 2x − 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The HCF of two polynomials is (x − 2) and their product is (x − 2)²(x + 5). Find their LCM.",
+   "ans": "LCM = (product)/(HCF) = (x − 2)²(x + 5)/(x − 2) = (x − 2)(x + 5).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify (x² − 4)/(xy²) × (2xy)/(x² − 4x + 4).",
+   "ans": "Factorise: [(x − 2)(x + 2)/(xy²)] × [2xy/(x − 2)²]. Cancel x, one (x − 2) and one y: 2(x + 2)/[y(x − 2)].",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S07",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the HCF of x² − 1 and x² + 2x + 1.",
+   "ans": "x² − 1 = (x − 1)(x + 1) and x² + 2x + 1 = (x + 1)². The common factor is (x + 1), so HCF = x + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-S08",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the square root of x⁴ + 4x³ + 6x² + 4x + 1.",
+   "ans": "The expression equals (x + 1)⁴. So its square root is (x + 1)² = x² + 2x + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve for x: 5(3x + 1) = 2(x − 4).",
+   "ans": "15x + 5 = 2x − 8, so 13x = −13, giving x = −1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve for x: (x − 8)/3 + (x − 3)/2 = 0.",
+   "ans": "Multiply by 6: 2(x − 8) + 3(x − 3) = 0, so 2x − 16 + 3x − 9 = 0, 5x = 25, x = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve for x: √(2(5x − 1)) = √(2x + 14).",
+   "ans": "Square both sides: 2(5x − 1) = 2x + 14, so 10x − 2 = 2x + 14, 8x = 16, x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve |2x + 7| = 9.",
+   "ans": "2x + 7 = 9 gives x = 1; 2x + 7 = −9 gives x = −8. Solution set = {1, −8}.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S05",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve and graph on the number line: 7 < −3x + 1 ≤ 13.",
+   "ans": "Subtract 1: 6 < −3x ≤ 12. Divide by −3 and reverse the signs: −4 ≤ x < −2. On the number line, a filled dot at −4, an open dot at −2, and the segment between them shaded.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve √(5x + 3) + 2 = 4.",
+   "ans": "√(5x + 3) = 2, so 5x + 3 = 4, giving x = 1/5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S07",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve and graph: −1 < (x − 3)/2 < 0.",
+   "ans": "Multiply all parts by 2: −2 < x − 3 < 0. Add 3: 1 < x < 3. On the number line, open dots at 1 and 3 with the segment between them shaded.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve |5x/3| = 5.",
+   "ans": "5x/3 = 5 gives x = 3; 5x/3 = −5 gives x = −3. Solution set = {3, −3}.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-S09",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A father is 4 times as old as his son. In 20 years he will be twice as old as his son. Find their present ages.",
+   "ans": "Let the son's age be x; the father's age is 4x. In 20 years: 4x + 20 = 2(x + 20), so 4x + 20 = 2x + 40, 2x = 20, x = 10. The son is 10 years and the father is 40 years old.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In which quadrant does each point lie: (2, 3), (−4, 5), (−6, −6)?",
+   "ans": "(2, 3): both positive → Quadrant I. (−4, 5): x negative, y positive → Quadrant II. (−6, −6): both negative → Quadrant III.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the x-coordinate and y-coordinate of the point (−4, 5) and name its quadrant.",
+   "ans": "The x-coordinate is −4 and the y-coordinate is 5. Since x is negative and y is positive, it lies in Quadrant II.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe the graphs of the lines x = 3 and y = −2.",
+   "ans": "x = 3 is a vertical line parallel to the y-axis, 3 units to the right of it. y = −2 is a horizontal line parallel to the x-axis, 2 units below it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the x-intercept and y-intercept of the line 2x + 3y = 6.",
+   "ans": "For the x-intercept put y = 0: 2x = 6, x = 3, so (3, 0). For the y-intercept put x = 0: 3y = 6, y = 2, so (0, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S05",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve graphically (state the point of intersection): y = x + 1 and y = 2x − 2.",
+   "ans": "The two straight lines meet where x + 1 = 2x − 2, i.e. x = 3 and y = 4. So the graphs intersect at (3, 4), which is the solution.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Make a table of values for y = 2x + 1 using x = −1, 0, 1 for drawing its graph.",
+   "ans": "For x = −1: y = 2(−1) + 1 = −1. For x = 0: y = 1. For x = 1: y = 3. So the points are (−1, −1), (0, 1) and (1, 3).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S07",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the Cartesian plane and name its four regions.",
+   "ans": "The Cartesian plane is formed by two perpendicular number lines, the x-axis and the y-axis, meeting at the origin. The axes divide it into four regions called Quadrant I, II, III and IV.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-S08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why do the lines x + y = 1 and x + y = 4 never meet?",
+   "ans": "Both lines have the same slope (−1) but different y-intercepts, so they are parallel and never intersect.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the distance between the points (1, −5) and (−5, 7).",
+   "ans": "d = √[(−5 − 1)² + (7 − (−5))²] = √[(−6)² + (12)²] = √(36 + 144) = √180 = 6√5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the distance between A(−4) and B(6) on the number line.",
+   "ans": "On a number line the distance is the absolute difference: |6 − (−4)| = 10 units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A segment has one endpoint at (15, 22) and midpoint at (5, 18). Find the other endpoint.",
+   "ans": "If (x, y) is the other endpoint: x = 2(5) − 15 = −5 and y = 2(18) − 22 = 14. So the other endpoint is (−5, 14).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the distance of the point (3, 4) from the origin.",
+   "ans": "d = √(3² + 4²) = √(9 + 16) = √25 = 5 units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the midpoint of the segment joining A(−2, 5) and B(4, −1).",
+   "ans": "Midpoint = ((−2 + 4)/2, (5 + (−1))/2) = (1, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S06",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show whether the triangle with vertices (6, 5), (2, −4) and (5, −1) is isosceles.",
+   "ans": "Sides: AB = √[(2−6)²+(−4−5)²] = √97; BC = √[(5−2)²+(−1+4)²] = √18 = 3√2; CA = √[(6−5)²+(5+1)²] = √37. All three are different, so the triangle is scalene, not isosceles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S07",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the point on the x-axis which is equidistant from (0, 1) and (3, 3).",
+   "ans": "Let the point be (x, 0). Then x² + 1² = (x − 3)² + 3², so x² + 1 = x² − 6x + 18, giving 6x = 17, x = 17/6. The point is (17/6, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-S08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Using the distance formula, test whether (4, −3), (2, 0) and (−2, 6) are collinear.",
+   "ans": "AB = √[(2−4)²+(0+3)²] = √13; BC = √[(−2−2)²+(6−0)²] = √52 = 2√13; AC = √[(−2−4)²+(6+3)²] = √117 = 3√13. Since AB + BC = √13 + 2√13 = 3√13 = AC, the points are collinear.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define congruent triangles and state what CPCTC means.",
+   "ans": "Two triangles are congruent if one can be placed exactly on the other, so all corresponding sides and angles are equal. CPCTC means 'Corresponding Parts of Congruent Triangles are Congruent' — once triangles are proved congruent, their matching parts are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the S.A.S and A.S.A congruence postulates.",
+   "ans": "S.A.S: if two sides and the included angle of one triangle are equal to the corresponding two sides and included angle of another, the triangles are congruent. A.S.A: if two angles and the included side of one triangle equal the corresponding parts of another, the triangles are congruent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S03",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the S.S.S and H.S congruence postulates.",
+   "ans": "S.S.S: if the three sides of one triangle are equal to the three sides of another, the triangles are congruent. H.S: in two right-angled triangles, if the hypotenuse and one leg of one equal the hypotenuse and corresponding leg of the other, the triangles are congruent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S04",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the isosceles triangle theorem and its converse.",
+   "ans": "Theorem: if two sides of a triangle are equal, then the angles opposite them are equal. Converse: if two angles of a triangle are equal, then the sides opposite them are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "List the six elements of a triangle.",
+   "ans": "A triangle has six elements: three sides and three angles. In triangle ABC these are the sides AB, BC, CA and the angles A, B, C.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is A.A.A not a valid congruence postulate, although it makes triangles similar?",
+   "ans": "Equal angles fix only the shape, not the size: two triangles can have the same three angles but different side lengths (one larger than the other). Such triangles are similar but not congruent, so A.A.A cannot prove congruence.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S07",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "In triangle ABC, AB = AC and angle B = 50°. Find angle C and angle A.",
+   "ans": "Since AB = AC, the base angles are equal, so angle C = angle B = 50°. The angles of a triangle sum to 180°, so angle A = 180° − 50° − 50° = 80°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-S08",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In triangles ABC and DEF, AB = DE, BC = EF and CA = FD. Name the postulate that proves them congruent and write the congruence statement.",
+   "ans": "All three pairs of sides are equal, so by the S.S.S postulate the triangles are congruent. The statement is △ABC ≅ △DEF.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "One angle of a parallelogram is 60°. Find the measures of the remaining angles.",
+   "ans": "The opposite angle is also 60°. The two consecutive angles are each 180° − 60° = 120°. So the angles are 60°, 120°, 60°, 120°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "One exterior angle of a parallelogram is 130°. Find all its interior angles.",
+   "ans": "The interior angle at that vertex = 180° − 130° = 50°. So the interior angles are 50°, 130°, 50°, 130° (opposite angles equal, consecutive supplementary).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "In rhombus MNOP, m∠N = 70°. Find m∠O.",
+   "ans": "∠N and ∠O are consecutive angles, so they are supplementary: m∠O = 180° − 70° = 110°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "One angle of a parallelogram is 50°. Find the remaining angles.",
+   "ans": "The opposite angle is 50°, and the two consecutive angles are each 180° − 50° = 130°. So the angles are 50°, 130°, 50°, 130°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S05",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State any three properties of a parallelogram.",
+   "ans": "(1) Opposite sides are equal and parallel. (2) Opposite angles are equal and consecutive angles are supplementary. (3) The diagonals bisect each other.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S06",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the midpoint theorem for a triangle.",
+   "ans": "The line segment joining the midpoints of any two sides of a triangle is parallel to the third side and equal to half of its length.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S07",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the median and the centroid of a triangle.",
+   "ans": "A median is the segment joining a vertex to the midpoint of the opposite side. The centroid is the point where the three medians meet; it divides each median in the ratio 2 : 1 from the vertex.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-S08",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "How is a square different from a rhombus?",
+   "ans": "Both have all four sides equal, but a square also has all four angles equal to 90° (and equal diagonals), whereas a rhombus has equal sides but its angles need not be right angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the theorem about any point on the right bisector of a segment.",
+   "ans": "Any point on the right (perpendicular) bisector of a segment is equidistant from the two endpoints of that segment.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the theorem about any point on the bisector of an angle.",
+   "ans": "Any point lying on the bisector of an angle is equidistant from the two arms (sides) of that angle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S03",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the incentre and circumcentre of a triangle and state what each is equidistant from.",
+   "ans": "The incentre is the meeting point of the angle bisectors and is equidistant from the three sides. The circumcentre is the meeting point of the perpendicular bisectors of the sides and is equidistant from the three vertices.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S04",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why do the perpendicular bisectors, angle bisectors, medians and altitudes coincide in an equilateral triangle?",
+   "ans": "Because all three sides are equal and all three angles are 60°, the symmetry makes the perpendicular bisector of each side also bisect the opposite angle and pass through the midpoint as an altitude, so all four lines from each vertex coincide.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A point P lies on the right bisector of segment AB. If PA = 5 cm, find PB.",
+   "ans": "Any point on the right bisector is equidistant from the endpoints, so PB = PA = 5 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A point lies on the bisector of angle ABC. If its distance from arm BA is 3 cm, what is its distance from arm BC?",
+   "ans": "A point on an angle bisector is equidistant from both arms, so its distance from BC is also 3 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S07",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the right bisector of a line segment.",
+   "ans": "The right bisector of a segment is the line that passes through the midpoint of the segment and is perpendicular (at 90°) to it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-S08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the bisector of an angle.",
+   "ans": "The bisector of an angle is the ray from the vertex that divides the angle into two equal angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S01",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "An exterior angle of a triangle is 120° and one remote interior angle is 40°. Find the other remote interior angle.",
+   "ans": "An exterior angle equals the sum of the two remote interior angles, so the other = 120° − 40° = 80°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two sides of a triangle are 10 cm and 14 cm. Between what limits must the third side lie?",
+   "ans": "By the triangle inequality the third side must be greater than 14 − 10 = 4 cm and less than 14 + 10 = 24 cm; that is, between 4 cm and 24 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S03",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In △ABC, m∠A = 90°, m∠B = 53°, m∠C = 37°. Arrange the sides in increasing order.",
+   "ans": "The side opposite the smaller angle is shorter: opposite C(37°) is AB, opposite B(53°) is AC, opposite A(90°) is BC. So AB < AC < BC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S04",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why is the perpendicular the shortest distance from a point to a line?",
+   "ans": "Any other segment from the point to the line is the hypotenuse of a right triangle whose one leg is the perpendicular. Since the hypotenuse is always longer than a leg, the perpendicular is the shortest distance.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S05",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In △ABC, m∠A = 50° and m∠B = 30°. Compare the sides AB and CA.",
+   "ans": "m∠C = 180° − 50° − 30° = 100°. AB is opposite the largest angle C (100°) and CA is opposite the smallest angle B (30°), so AB > CA.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S06",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Can a triangle have sides 2 cm, 3 cm and 7 cm? Give a reason.",
+   "ans": "No. The sum of the two shorter sides 2 + 3 = 5 cm is less than the third side 7 cm, which violates the triangle inequality, so such a triangle cannot be formed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S07",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the relationship between the sides and angles of a triangle.",
+   "ans": "In a triangle, the larger angle has the longer side opposite to it, and conversely the longer side has the larger angle opposite to it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-S08",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sides of a triangle are 7 cm, 9 cm and x cm. Write the possible range of x.",
+   "ans": "x must be greater than 9 − 7 = 2 cm and less than 9 + 7 = 16 cm, so 2 cm < x < 16 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S01",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a triangle a line parallel to the base cuts the two sides into 6, x and 4, 2. Find x.",
+   "ans": "By the basic proportionality theorem, 6/x = 4/2. So 4x = 12, giving x = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a class of 32 students the ratio of girls to boys is 5 : 3. Find the number of girls and boys.",
+   "ans": "Total parts = 5 + 3 = 8, and each part = 32 ÷ 8 = 4. So girls = 5 × 4 = 20 and boys = 3 × 4 = 12.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S03",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the mean proportional between 9 and 16.",
+   "ans": "The mean proportional between a and b is √(ab) = √(9 × 16) = √144 = 12.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S04",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the fourth proportional to 3, 6 and 5.",
+   "ans": "If 3 : 6 = 5 : x, then 3x = 30, so x = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S05",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In △ABC, DE ∥ AB with BE = 4.1 cm, EC = 12.3 cm and DC = 16.5 cm. Find AD.",
+   "ans": "By the basic proportionality theorem AD/DC = BE/EC, so AD = DC × BE/EC = 16.5 × 4.1/12.3 = 5.5 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S06",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the three criteria for similarity of triangles.",
+   "ans": "Triangles are similar by: (1) AA — two angles of one equal two angles of the other; (2) SSS — corresponding sides proportional; (3) SAS — two sides proportional and the included angles equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S07",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Divide Rs. 60 between two people in the ratio 2 : 3.",
+   "ans": "Total parts = 2 + 3 = 5, each part = 60 ÷ 5 = 12. So the shares are 2 × 12 = Rs. 24 and 3 × 12 = Rs. 36.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-S08",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why are △AOB and △DOC similar when AB ∥ CD and AD, BC meet at O?",
+   "ans": "Because AB ∥ CD, angle OAB = angle ODC and angle OBA = angle OCD (alternate angles), and angle AOB = angle DOC (vertically opposite). With two pairs of equal angles, by AA the triangles are similar.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S01",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the hypotenuse of a right triangle whose legs are 12 cm and 5 cm.",
+   "ans": "Hypotenuse = √(12² + 5²) = √(144 + 25) = √169 = 13 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S02",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the diagonal of a rectangular field whose sides are 15.6 m and 6.5 m.",
+   "ans": "Diagonal = √(15.6² + 6.5²) = √(243.36 + 42.25) = √285.61 = 16.9 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S03",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ladder whose foot is 2.5 m from a house reaches a window 6 m above the ground. Find the length of the ladder.",
+   "ans": "Length = √(2.5² + 6²) = √(6.25 + 36) = √42.25 = 6.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S04",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ladder 2.9 m long just reaches the top of a wall 2.1 m high. How far is the foot of the ladder from the wall?",
+   "ans": "Distance = √(2.9² − 2.1²) = √(8.41 − 4.41) = √4 = 2 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S05",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a right triangle with legs a = 4 cm and b = 7 cm, find the hypotenuse c.",
+   "ans": "c = √(4² + 7²) = √(16 + 49) = √65 cm (≈ 8.06 cm).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S06",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Verify whether a triangle with sides 9, 12 and 15 is right-angled.",
+   "ans": "Check the longest side: 9² + 12² = 81 + 144 = 225 and 15² = 225. Since they are equal, by the converse of the Pythagoras theorem the triangle is right-angled.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S07",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sides of a rectangular swimming pool are 50 m and 30 m. Find the length between opposite corners.",
+   "ans": "Diagonal = √(50² + 30²) = √(2500 + 900) = √3400 = 10√34 ≈ 58.3 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-S08",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the Pythagoras theorem.",
+   "ans": "In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides: c² = a² + b².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the formula for the area of a parallelogram and of a triangle.",
+   "ans": "Area of a parallelogram = base × height. Area of a triangle = ½ × base × height.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S02",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the theorem about parallelograms on the same base and between the same parallels.",
+   "ans": "Parallelograms that stand on the same base and lie between the same pair of parallel lines are equal in area.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S03",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many tiles, each 8 inches square, are required to pave a rectangular space 18 ft × 30 ft?",
+   "ans": "Space area = 18 × 30 = 540 ft² = 540 × 144 = 77760 in². Each tile = 8 × 8 = 64 in². Number of tiles = 77760 ÷ 64 = 1215.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S04",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A parallelogram has base 8 cm and height 5 cm. Find its area.",
+   "ans": "Area = base × height = 8 × 5 = 40 cm².",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S05",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why do triangles on the same base and between the same parallels have equal areas?",
+   "ans": "Because they have the same base and, being between the same parallels, the same height. Since area = ½ × base × height, equal bases and equal heights give equal areas.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S06",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that a median of a triangle divides it into two triangles of equal area.",
+   "ans": "The median from a vertex to the midpoint of the opposite side gives two triangles with equal bases (the two halves of that side) and the same height (the perpendicular from the vertex). Since area = ½ × base × height, the two areas are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S07",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the altitude of a triangle?",
+   "ans": "The altitude is the perpendicular segment drawn from a vertex of the triangle to its opposite side (or to the line containing it).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-S08",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "PQRS is a parallelogram and A, B are the midpoints of PQ and PS. What fraction of the parallelogram's area is triangle PAB?",
+   "ans": "Triangle PAB has legs PA = ½PQ and PB = ½PS about angle P. Its area is ½·PA·PB·sinP = ½·(½PQ)(½PS)sinP = (1/8)(PQ·PS·sinP). The parallelogram's area is PQ·PS·sinP, so triangle PAB is 1/8 of it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S01",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the steps to construct △ABC with mAB = 3.7 cm, mBC = 2.5 cm and m∠B = 60°.",
+   "ans": "(1) Draw BC = 2.5 cm. (2) At B construct an angle of 60° with the help of a compass/protractor. (3) Along this ray cut off BA = 3.7 cm. (4) Join A to C. Then △ABC is the required triangle (S.A.S construction).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S02",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "List the steps to construct △ABC with mBC = 5.8 cm, m∠A = 30° and m∠B = 45°.",
+   "ans": "First find ∠C = 180° − 30° − 45° = 105°. (1) Draw BC = 5.8 cm. (2) At B make an angle of 45°. (3) At C make an angle of 105°. (4) The two rays meet at A, giving the required triangle (A.S.A construction).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S03",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the four points of concurrency in a triangle and the lines that form each.",
+   "ans": "Centroid — meeting of the medians; incentre — meeting of the angle bisectors; circumcentre — meeting of the perpendicular bisectors of the sides; orthocentre — meeting of the altitudes.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S04",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Can a triangle be constructed with sides 2 cm, 3 cm and 7 cm? Give a reason.",
+   "ans": "No. For a triangle the sum of any two sides must be greater than the third, but 2 + 3 = 5 cm is less than 7 cm, so the construction is impossible.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S05",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe how to construct an equilateral triangle on a base of 4 cm.",
+   "ans": "(1) Draw BC = 4 cm. (2) With centre B and radius 4 cm draw an arc above BC. (3) With centre C and the same radius 4 cm draw another arc cutting the first at A. (4) Join AB and AC. Then △ABC is equilateral with each side 4 cm and each angle 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S06",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the orthocentre of a triangle, and which lines form it?",
+   "ans": "The orthocentre is the single point where the three altitudes of a triangle meet; it is the point of concurrency of the altitudes.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S07",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the data needed to construct a triangle by the S.S.S method, and give one example of valid side lengths.",
+   "ans": "The S.S.S method needs the lengths of all three sides, which must satisfy the triangle inequality (the sum of any two greater than the third). For example 4 cm, 5 cm and 7 cm form a valid triangle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-S08",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe how to construct a square equal in area to a given rectangle (in brief).",
+   "ans": "If the rectangle has sides a and b, the side of the equal square is the mean proportional √(ab). Construct this length geometrically (as the altitude of a right triangle on the hypotenuse a + b), then draw a square on that length; its area a × b equals the rectangle's area.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "KP9M-C1-L01",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the system of equations 2x + 3y = 13 and x + y = 5 by the matrix inversion method.",
+   "ans": "Write as AX = B, where A = [2 3; 1 1], X = [x; y], B = [13; 5]. det A = (2)(1) − (3)(1) = −1 ≠ 0, so A⁻¹ exists. adj A = [1 −3; −1 2], so A⁻¹ = (1/−1)[1 −3; −1 2] = [−1 3; 1 −2]. Then X = A⁻¹B = [(−1)(13)+(3)(5); (1)(13)+(−2)(5)] = [−13+15; 13−10] = [2; 3]. So x = 2 and y = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-L02",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the system 2x + 3y = 13 and x + y = 5 by Cramer's rule.",
+   "ans": "Here A = [2 3; 1 1], so D = |2 3; 1 1| = 2 − 3 = −1. Dx = |13 3; 5 1| = 13 − 15 = −2, and Dy = |2 13; 1 5| = 10 − 13 = −3. By Cramer's rule x = Dx/D = −2/−1 = 2 and y = Dy/D = −3/−1 = 3. So x = 2, y = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-L03",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If A = [2 3; 3 4], find A⁻¹ and verify that A·A⁻¹ = I.",
+   "ans": "det A = (2)(4) − (3)(3) = −1 ≠ 0. adj A = [4 −3; −3 2], so A⁻¹ = (1/−1)[4 −3; −3 2] = [−4 3; 3 −2]. Verify: A·A⁻¹ = [2 3; 3 4][−4 3; 3 −2] = [(−8+9)(6−6); (−12+12)(9−8)] = [1 0; 0 1] = I. Hence verified.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-L04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If A = [1 2; 3 4] and B = [2 0; 1 3], find AB and BA, and show that AB ≠ BA.",
+   "ans": "AB = [(1·2+2·1)(1·0+2·3); (3·2+4·1)(3·0+4·3)] = [4 6; 10 12]. BA = [(2·1+0·3)(2·2+0·4); (1·1+3·3)(1·2+3·4)] = [2 4; 10 14]. Since AB = [4 6; 10 12] and BA = [2 4; 10 14] are not equal, AB ≠ BA; so matrix multiplication is not commutative.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-L05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If A = [1 2; 3 4], B = [5 6; 7 8], find (a) A + B (b) A − B (c) verify (A + B)ᵗ = Aᵗ + Bᵗ.",
+   "ans": "(a) A + B = [6 8; 10 12]. (b) A − B = [−4 −4; −4 −4]. (c) (A + B)ᵗ = [6 10; 8 12]. Also Aᵗ = [1 3; 2 4], Bᵗ = [5 7; 6 8], so Aᵗ + Bᵗ = [6 10; 8 12]. Both sides are equal, so (A + B)ᵗ = Aᵗ + Bᵗ is verified.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C1-L06",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define determinant, singular and non-singular matrices, and state when a matrix has an inverse.",
+   "ans": "The determinant of a square matrix [a b; c d] is the number ad − bc, written |a b; c d|. A square matrix is singular if its determinant is zero, and non-singular if its determinant is not zero. A matrix has a (multiplicative) inverse only if it is non-singular, i.e. its determinant is not zero; for a 2 × 2 matrix A⁻¹ = (1/det A) adj A.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-L01",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Divide 2 − 5i by 1 − 6i and write the answer in the form a + bi.",
+   "ans": "Multiply numerator and denominator by the conjugate of the denominator, 1 + 6i: (2 − 5i)(1 + 6i) / [(1 − 6i)(1 + 6i)]. Numerator = 2 + 12i − 5i − 30i² = 2 + 7i + 30 = 32 + 7i. Denominator = 1² + 6² = 1 + 36 = 37. So the result is 32/37 + (7/37)i.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-L02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Use the laws of exponents to simplify [(81)ⁿ · 3⁵ + (3)⁴ⁿ⁻¹(243)] / [(9²ⁿ)(3³)].",
+   "ans": "Write every base as a power of 3: 81 = 3⁴ so (81)ⁿ = 3⁴ⁿ; 243 = 3⁵; 9²ⁿ = (3²)²ⁿ = 3⁴ⁿ. Numerator = 3⁴ⁿ·3⁵ + 3⁴ⁿ⁻¹·3⁵ = 3⁴ⁿ⁺⁵ + 3⁴ⁿ⁺⁴ = 3⁴ⁿ⁺⁴(3 + 1) = 4·3⁴ⁿ⁺⁴. Denominator = 3⁴ⁿ·3³ = 3⁴ⁿ⁺³. Dividing: 4·3⁴ⁿ⁺⁴ / 3⁴ⁿ⁺³ = 4·3^(1) = 12.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-L03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State and illustrate, with one example each, the closure, commutative, associative and distributive properties of real numbers under addition and multiplication.",
+   "ans": "Closure: the sum and product of two real numbers is a real number, e.g. 2 + 3 = 5 and 2 × 3 = 6. Commutative: a + b = b + a and ab = ba, e.g. 4 + 5 = 5 + 4 and 4 × 5 = 5 × 4. Associative: (a + b) + c = a + (b + c) and (ab)c = a(bc), e.g. (1 + 2) + 3 = 1 + (2 + 3). Distributive: a(b + c) = ab + ac, e.g. 2(3 + 4) = 2×3 + 2×4 = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-L04",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If Z = 2 + 3i, find (a) its conjugate Z̄ (b) Z + Z̄ (c) Z · Z̄, and state what you notice about Z + Z̄ and Z · Z̄.",
+   "ans": "(a) Z̄ = 2 − 3i. (b) Z + Z̄ = (2 + 3i) + (2 − 3i) = 4. (c) Z · Z̄ = (2 + 3i)(2 − 3i) = 4 − 9i² = 4 + 9 = 13. Both Z + Z̄ = 4 and Z · Z̄ = 13 are real numbers; the sum and the product of a complex number and its conjugate are always real.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-L05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify (a) √45 + √20 (b) √75 − √12, writing each answer in simplest radical form.",
+   "ans": "(a) √45 = √(9·5) = 3√5 and √20 = √(4·5) = 2√5, so √45 + √20 = 3√5 + 2√5 = 5√5. (b) √75 = √(25·3) = 5√3 and √12 = √(4·3) = 2√3, so √75 − √12 = 5√3 − 2√3 = 3√3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C2-L06",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify the powers of i: find (a) i³ (b) i⁴ (c) i¹⁰, and hence state the value of i⁴ᵏ for any whole number k.",
+   "ans": "Since i² = −1: (a) i³ = i²·i = −i. (b) i⁴ = (i²)² = (−1)² = 1. (c) i¹⁰ = (i⁴)²·i² = (1)²·(−1) = −1. Because i⁴ = 1, any power i⁴ᵏ = (i⁴)ᵏ = 1ᵏ = 1 for every whole number k.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-L01",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using logarithms, evaluate [(63.28)³ (0.00843)² (0.4623)] / [(412.3)(2.184)⁵].",
+   "ans": "Let x = the expression. Then log x = 3 log 63.28 + 2 log 0.00843 + log 0.4623 − log 412.3 − 5 log 2.184. Using log tables: log 63.28 = 1.8012, log 0.00843 = 3̄.9258 (= −2.0742), log 0.4623 = 1̄.6650 (= −0.3350), log 412.3 = 2.6153, log 2.184 = 0.3393. So log x = 3(1.8012) + 2(−2.0742) + (−0.3350) − 2.6153 − 5(0.3393) = 5.4036 − 4.1484 − 0.3350 − 2.6153 − 1.6965 = −3.3916 = 4̄.6084. Taking antilog, x = antilog(4̄.6084) ≈ 4.059 × 10⁻⁴.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-L02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State the three laws of logarithm (product, quotient and power) and use them to simplify log 8 + log 25 − log 2 (common logarithm).",
+   "ans": "The laws are: (i) product: log(mn) = log m + log n, (ii) quotient: log(m/n) = log m − log n, (iii) power: log mⁿ = n log m. Now log 8 + log 25 − log 2 = log(8 × 25 / 2) = log 100 = log 10² = 2 log 10 = 2 (since log 10 = 1).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-L03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define logarithm. Convert each to the other form: (a) 2⁵ = 32 to logarithmic form (b) log₃ 81 = 4 to exponential form, and find the value of log₂ 64.",
+   "ans": "If aᵇ = c (a > 0, a ≠ 1), then log_a c = b; the logarithm is the power to which the base is raised to get the number. (a) 2⁵ = 32 becomes log₂ 32 = 5. (b) log₃ 81 = 4 becomes 3⁴ = 81. For log₂ 64: 64 = 2⁶, so log₂ 64 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-L04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If log 2 = 0.3010 and log 3 = 0.4771, find (a) log 6 (b) log 12 (c) log 1.5.",
+   "ans": "(a) log 6 = log(2×3) = log 2 + log 3 = 0.3010 + 0.4771 = 0.7781. (b) log 12 = log(2²×3) = 2 log 2 + log 3 = 0.6020 + 0.4771 = 1.0791. (c) log 1.5 = log(3/2) = log 3 − log 2 = 0.4771 − 0.3010 = 0.1761.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-L05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the terms characteristic and mantissa of a common logarithm. Write the characteristic of each: (a) 5362 (b) 53.62 (c) 0.05362.",
+   "ans": "The characteristic is the integral part of a common logarithm and the mantissa is its positive decimal part read from the log table. For a number greater than 1 with n digits before the point, characteristic = n − 1; for a number less than 1 it is negative. (a) 5362 has 4 digits, characteristic = 3. (b) 53.62 has 2 digits before the point, characteristic = 1. (c) 0.05362 = 5.362 × 10⁻², characteristic = −2 (written 2̄). The mantissa (0.7293) is the same for all three because they have the same digits.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C3-L06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove the quotient law log_a(m/n) = log_a m − log_a n, and use it to show log 1000 − log 10 = 2.",
+   "ans": "Let log_a m = x and log_a n = y, so m = aˣ and n = aʸ. Then m/n = aˣ/aʸ = aˣ⁻ʸ. Writing this in logarithmic form, log_a(m/n) = x − y = log_a m − log_a n. Using it: log 1000 − log 10 = log(1000/10) = log 100 = log 10² = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-L01",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If a + 1/a = 3, find (a) a² + 1/a² (b) a³ + 1/a³.",
+   "ans": "(a) Squaring: (a + 1/a)² = a² + 2 + 1/a² = 9, so a² + 1/a² = 7. (b) Cubing: (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a) = 27. So a³ + 1/a³ = 27 − 3(3) = 27 − 9 = 18.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-L02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Expand (a + b + c)² and hence find the value of (2 + 3 + 4)² using the formula; verify by direct calculation.",
+   "ans": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca). Taking a = 2, b = 3, c = 4: squares = 4 + 9 + 16 = 29; products ab + bc + ca = 6 + 12 + 8 = 26, twice = 52. Sum = 29 + 52 = 81. Direct check: (2 + 3 + 4)² = 9² = 81. Both agree.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-L03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that a³ − b³ = (a − b)(a² + ab + b²) and use it to factorise 8x³ − 27.",
+   "ans": "Expand the right side: (a − b)(a² + ab + b²) = a³ + a²b + ab² − a²b − ab² − b³ = a³ − b³. So the identity holds. Now 8x³ − 27 = (2x)³ − (3)³, so with a = 2x, b = 3: 8x³ − 27 = (2x − 3)((2x)² + (2x)(3) + 3²) = (2x − 3)(4x² + 6x + 9).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-L04",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify by rationalising: (√5 + √3)/(√5 − √3).",
+   "ans": "Multiply numerator and denominator by the conjugate √5 + √3: numerator = (√5 + √3)² = 5 + 2√15 + 3 = 8 + 2√15; denominator = (√5 − √3)(√5 + √3) = 5 − 3 = 2. So the result = (8 + 2√15)/2 = 4 + √15.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-L05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using algebraic formulas, evaluate (a) 103 × 97 (b) (101)².",
+   "ans": "(a) 103 × 97 = (100 + 3)(100 − 3) = (100)² − (3)² = 10000 − 9 = 9991. (b) (101)² = (100 + 1)² = (100)² + 2(100)(1) + (1)² = 10000 + 200 + 1 = 10201.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C4-L06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If x − 1/x = 4, find (a) x² + 1/x² (b) x³ − 1/x³.",
+   "ans": "(a) Squaring: (x − 1/x)² = x² − 2 + 1/x² = 16, so x² + 1/x² = 18. (b) Cubing: (x − 1/x)³ = x³ − 1/x³ − 3(x − 1/x) = 64. So x³ − 1/x³ = 64 + 3(4) = 64 + 12 = 76.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-L01",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using the factor theorem, factorize completely x³ − 6x² + 11x − 6.",
+   "ans": "Let f(x) = x³ − 6x² + 11x − 6. Test x = 1: f(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. Dividing f(x) by (x − 1) gives x² − 5x + 6. Factorise it: x² − 5x + 6 = (x − 2)(x − 3). Hence x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-L02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "By the long division method, find the quotient and remainder when (2x³ + 4x² − 6) is divided by (x + 3), and verify the remainder using the remainder theorem.",
+   "ans": "Dividing 2x³ + 4x² + 0x − 6 by x + 3: 2x³ ÷ x = 2x²; 2x²(x + 3) = 2x³ + 6x², subtract → −2x² + 0x. −2x² ÷ x = −2x; −2x(x + 3) = −2x² − 6x, subtract → 6x − 6. 6x ÷ x = 6; 6(x + 3) = 6x + 18, subtract → −24. So quotient = 2x² − 2x + 6 and remainder = −24. Check by remainder theorem: f(−3) = 2(−27) + 4(9) − 6 = −54 + 36 − 6 = −24. Verified.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-L03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Factorize completely (a) x⁶ − y⁶ (b) 343a³ − 125b³.",
+   "ans": "(a) x⁶ − y⁶ = (x³)² − (y³)² = (x³ − y³)(x³ + y³) = (x − y)(x² + xy + y²)(x + y)(x² − xy + y²). (b) 343a³ − 125b³ = (7a)³ − (5b)³ = (7a − 5b)(49a² + 35ab + 25b²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-L04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Factorize (x + 1)(x + 2)(x + 3)(x + 4) − 120.",
+   "ans": "Pair the factors: (x + 1)(x + 4) = x² + 5x + 4 and (x + 2)(x + 3) = x² + 5x + 6. Let y = x² + 5x. Then the product is (y + 4)(y + 6) − 120 = y² + 10y + 24 − 120 = y² + 10y − 96 = (y + 16)(y − 6). Substituting back: (x² + 5x + 16)(x² + 5x − 6) = (x² + 5x + 16)(x + 6)(x − 1).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-L05",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the remainder when x³ + 2x² − 3x + 1 is divided by (a) x − 1 (b) x + 2, using the remainder theorem.",
+   "ans": "Let f(x) = x³ + 2x² − 3x + 1. (a) Remainder = f(1) = 1 + 2 − 3 + 1 = 1. (b) Remainder = f(−2) = (−8) + 2(4) − 3(−2) + 1 = −8 + 8 + 6 + 1 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C5-L06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Factorize 8y³ − z³ and a² − b² + 10b − 25, stating the formula used in each.",
+   "ans": "For 8y³ − z³ use a³ − b³ = (a − b)(a² + ab + b²) with a = 2y, b = z: (2y − z)(4y² + 2yz + z²). For a² − b² + 10b − 25, group the last three terms as a perfect square: a² − (b² − 10b + 25) = a² − (b − 5)², then use a² − c² = (a + c)(a − c): (a + b − 5)(a − b + 5).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-L01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the LCM of x³ − 6x² + 11x − 6 and x² − 4x + 3 by factorisation.",
+   "ans": "Factorise each: x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3) and x² − 4x + 3 = (x − 1)(x − 3). The LCM takes every factor to its highest power: (x − 1)(x − 2)(x − 3). (Here it equals the first polynomial, since the second divides it.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-L02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the HCF and LCM of x² − 1 and x² + 2x + 1, and verify that HCF × LCM = product of the two polynomials.",
+   "ans": "x² − 1 = (x − 1)(x + 1) and x² + 2x + 1 = (x + 1)². HCF = (x + 1) (common factor), and LCM = (x − 1)(x + 1)² (all factors, highest powers). Check: HCF × LCM = (x + 1) · (x − 1)(x + 1)² = (x − 1)(x + 1)³. Product = (x² − 1)(x² + 2x + 1) = (x − 1)(x + 1)·(x + 1)² = (x − 1)(x + 1)³. Both are equal, so the relation holds.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-L03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify a/[(c − a)(a − b)] + b/[(a − b)(b − c)] + c/[(b − c)(c − a)].",
+   "ans": "The common denominator is (a − b)(b − c)(c − a). The numerators become a(b − c), b(c − a), c(a − b). Their sum = ab − ac + bc − ab + ac − bc = 0. So the whole expression simplifies to 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-L04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the square root of x⁴ − 4x³ + 8x² − 8x + 4 by the factorisation (perfect-square) method.",
+   "ans": "Try (x² + ax + b)². Expanding: x⁴ + 2ax³ + (a² + 2b)x² + 2abx + b². Matching: 2a = −4 → a = −2; b² = 4 → b = 2 (take +2); check a² + 2b = 4 + 4 = 8 ✓ and 2ab = 2(−2)(2) = −8 ✓. So the expression = (x² − 2x + 2)² and its square root is x² − 2x + 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-L05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify (a³ − b³)/(a⁴ − b⁴) ÷ (a² + ab + b²)/(a² + b²).",
+   "ans": "Division becomes multiplication by the reciprocal: [(a³ − b³)/(a⁴ − b⁴)] × [(a² + b²)/(a² + ab + b²)]. Now a³ − b³ = (a − b)(a² + ab + b²) and a⁴ − b⁴ = (a² − b²)(a² + b²) = (a − b)(a + b)(a² + b²). Substituting and cancelling (a − b), (a² + ab + b²) and (a² + b²): the result is 1/(a + b).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C6-L06",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the HCF of the polynomials 6x²y and 8xy², and also their LCM, then state the relation between them and the product.",
+   "ans": "6x²y = 2·3·x²·y and 8xy² = 2³·x·y². HCF = 2xy (lowest powers of common factors); LCM = 24x²y² (highest powers). Check: HCF × LCM = (2xy)(24x²y²) = 48x³y³, and the product = (6x²y)(8xy²) = 48x³y³. So HCF × LCM = product, as required.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-L01",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the inequality −1 < (x − 3)/2 < 0 and show its solution on the number line.",
+   "ans": "Multiply every part by 2: −2 < x − 3 < 0. Add 3 to each part: 1 < x < 3. So the solution set is {x : 1 < x < 3}, the open interval (1, 3). On the number line draw open circles at 1 and 3 (not included) and shade the portion between them.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-L02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the absolute-value equation |3x − 1| = 2x + 4 and check your answers.",
+   "ans": "Case 1: 3x − 1 = 2x + 4 gives x = 5. Case 2: 3x − 1 = −(2x + 4) = −2x − 4 gives 5x = −3, x = −3/5. Check x = 5: |15 − 1| = 14 and 2(5) + 4 = 14 ✓. Check x = −3/5: |−9/5 − 1| = |−14/5| = 14/5 and 2(−3/5) + 4 = 14/5 ✓. Both are valid, so the solution set is {5, −3/5}.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-L03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The sum of three consecutive even numbers is 72. Form a linear equation and find the numbers.",
+   "ans": "Let the numbers be x, x + 2 and x + 4. Then x + (x + 2) + (x + 4) = 72, so 3x + 6 = 72, 3x = 66, x = 22. The numbers are 22, 24 and 26.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-L04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the inequality 2(x − 3) + 5 ≤ 3x − 4 and write the solution set, then graph it on the number line.",
+   "ans": "Expand: 2x − 6 + 5 ≤ 3x − 4, so 2x − 1 ≤ 3x − 4. Bring terms together: −1 + 4 ≤ 3x − 2x, giving 3 ≤ x, i.e. x ≥ 3. Solution set = {x : x ≥ 3} = [3, ∞). On the number line put a filled dot at 3 and shade to the right.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-L05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the radical equation √(x + 7) = x + 1 and reject any extraneous root.",
+   "ans": "Square both sides: x + 7 = (x + 1)² = x² + 2x + 1. So x² + x − 6 = 0, which gives (x + 3)(x − 2) = 0, x = −3 or x = 2. Check x = 2: √9 = 3 and 2 + 1 = 3 ✓. Check x = −3: √4 = 2 but −3 + 1 = −2 ✗ (reject). So the only solution is x = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C7-L06",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A father is 4 times as old as his son. In 20 years he will be twice as old as his son. Set up and solve an equation to find their present ages, and state the father's age when he is three times the son's age.",
+   "ans": "Let the son be x years, so the father is 4x. In 20 years: 4x + 20 = 2(x + 20), giving 2x = 20, x = 10. So the son is 10 and the father is 40 now. For the father to be three times the son's age after t years: 40 + t = 3(10 + t), so 40 + t = 30 + 3t, 10 = 2t, t = 5; then the father will be 45 and the son 15 (indeed 45 = 3 × 15).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-L01",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the simultaneous equations x + y = 6 and x − y = 2 graphically, and verify the solution by substitution.",
+   "ans": "For x + y = 6: when x = 0, y = 6; when y = 0, x = 6; so plot (0, 6) and (6, 0). For x − y = 2: when x = 0, y = −2; when y = 0, x = 2; so plot (0, −2) and (2, 0). The two lines cross at (4, 2). Verify: 4 + 2 = 6 ✓ and 4 − 2 = 2 ✓. So x = 4, y = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-L02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw the graph of 2x + y = 5 by finding its intercepts, and use the graph to read the value of y when x = 1.",
+   "ans": "y-intercept: x = 0 gives y = 5, so (0, 5). x-intercept: y = 0 gives 2x = 5, x = 2.5, so (2.5, 0). Join these two points to draw the line. When x = 1, 2(1) + y = 5, so y = 3; the graph passes through (1, 3).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-L03",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve graphically y = 2 and x = 3, and state the coordinates of the point where the two lines meet.",
+   "ans": "y = 2 is a horizontal line 2 units above the x-axis; x = 3 is a vertical line 3 units right of the y-axis. A horizontal and a vertical line always meet at exactly one point. Here they meet at (3, 2), which is the solution.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-L04",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A taxi charges a fixed Rs. 50 plus Rs. 20 per kilometre. Write the linear equation for the fare y for x kilometres, make a table for x = 0, 1, 2, 3, and describe the graph.",
+   "ans": "The fare equation is y = 50 + 20x. Table: x = 0 → y = 50; x = 1 → y = 70; x = 2 → y = 90; x = 3 → y = 110. Plotting (0, 50), (1, 70), (2, 90), (3, 110) gives points on a straight line that rises to the right, starting at 50 on the y-axis (the fixed charge) with a slope of 20 (the rate per kilometre).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-L05",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Plot the points A(2, 3), B(−4, 5), C(4, 0) and D(0, −3), naming the quadrant or axis on which each lies.",
+   "ans": "A(2, 3): both positive → Quadrant I. B(−4, 5): x negative, y positive → Quadrant II. C(4, 0): y = 0 → on the positive x-axis. D(0, −3): x = 0 → on the negative y-axis. Mark each by moving the stated distance along the x-axis then the y-axis from the origin.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C8-L06",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the simultaneous equations 2x + y = 5 and x − y = 1 graphically and verify the result.",
+   "ans": "For 2x + y = 5: (0, 5) and (2.5, 0). For x − y = 1: (0, −1) and (1, 0). The two lines intersect at (2, 1). Verify: 2(2) + 1 = 5 ✓ and 2 − 1 = 1 ✓. So x = 2, y = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using the distance formula, show that the points (4, −3), (2, 0) and (−2, 6) are collinear.",
+   "ans": "Let A(4, −3), B(2, 0), C(−2, 6). AB = √[(2−4)²+(0+3)²] = √(4+9) = √13. BC = √[(−2−2)²+(6−0)²] = √(16+36) = √52 = 2√13. AC = √[(−2−4)²+(6+3)²] = √(36+81) = √117 = 3√13. Since AB + BC = √13 + 2√13 = 3√13 = AC, the three points lie on a straight line and are therefore collinear.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-L02",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that A(−1, 0), B(3, 3), C(6, −1) and D(2, −4) are the vertices of a square.",
+   "ans": "Find the four sides: AB = √[(3+1)²+(3−0)²] = √(16+9) = 5; BC = √[(6−3)²+(−1−3)²] = √(9+16) = 5; CD = √[(2−6)²+(−4+1)²] = √(16+9) = 5; DA = √[(−1−2)²+(0+4)²] = √(9+16) = 5. All four sides are equal (= 5). Now the diagonals: AC = √[(6+1)²+(−1−0)²] = √(49+1) = √50 = 5√2; BD = √[(2−3)²+(−4−3)²] = √(1+49) = 5√2. The diagonals are also equal. Equal sides and equal diagonals mean the figure is a square.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-L03",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that (2, 1), (0, 0), (−1, 2) and (1, 3) are the vertices of a rectangle.",
+   "ans": "Take A(2, 1), B(0, 0), C(−1, 2), D(1, 3) in order. Sides: AB = √[(0−2)²+(0−1)²] = √5; BC = √[(−1−0)²+(2−0)²] = √5; CD = √[(1+1)²+(3−2)²] = √5; DA = √[(2−1)²+(1−3)²] = √5. Opposite sides are equal, so ABCD is a parallelogram. Diagonals: AC = √[(−1−2)²+(2−1)²] = √10; BD = √[(1−0)²+(3−0)²] = √10. The diagonals are equal, which makes the angles right angles, so ABCD is a rectangle. (In fact all four sides are also equal, so it is a square, which is a special rectangle.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-L04",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Determine the kind of triangle (by sides) with vertices A(1, 1), B(4, 1) and C(1, 5).",
+   "ans": "AB = √[(4−1)²+(1−1)²] = 3; AC = √[(1−1)²+(5−1)²] = 4; BC = √[(4−1)²+(1−5)²] = √(9+16) = 5. The three sides are 3, 4 and 5, all different, so the triangle is scalene. Moreover 3² + 4² = 9 + 16 = 25 = 5², so by the converse of the Pythagoras theorem it is also a right-angled triangle (right angle at A).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-L05",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A quadrilateral has vertices A(0, 0), B(9, 0), C(2, 4) and D(6, 4). Find the midpoints of its diagonals AC and BD, and state whether the diagonals bisect each other.",
+   "ans": "Midpoint of AC = ((0+2)/2, (0+4)/2) = (1, 2). Midpoint of BD = ((9+6)/2, (0+4)/2) = (7.5, 2). The two midpoints are different, so the diagonals do not meet at a common midpoint; they do not bisect each other, and therefore the quadrilateral is not a parallelogram.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C9-L06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the value of k if the distance between the points (2, −3) and (10, k) is 10 units.",
+   "ans": "By the distance formula: √[(10 − 2)² + (k + 3)²] = 10. Squaring: 64 + (k + 3)² = 100, so (k + 3)² = 36, giving k + 3 = ±6. Thus k = 3 or k = −9.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-L01",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the base angles of an isosceles triangle are equal (if AB = AC in triangle ABC, then angle B = angle C).",
+   "ans": "Given: Triangle ABC with AB = AC. To prove: angle B = angle C. Construction: Draw AD bisecting angle A, meeting BC at D. Proof: In triangles ABD and ACD — AB = AC (given), angle BAD = angle CAD (AD bisects angle A), and AD = AD (common). So by the S.A.S postulate, △ABD ≅ △ACD. Hence by CPCTC, angle B = angle C. Therefore the base angles opposite the equal sides are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-L02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "In the figure, AB = AC and AD bisects angle A, meeting BC at D. Prove that BD = DC and AD ⊥ BC.",
+   "ans": "Given: AB = AC and angle BAD = angle CAD. To prove: BD = DC and AD ⊥ BC. Proof: In triangles ABD and ACD — AB = AC (given), angle BAD = angle CAD (given), AD = AD (common). By S.A.S, △ABD ≅ △ACD. By CPCTC, BD = DC, so D is the midpoint of BC. Also by CPCTC, angle ADB = angle ADC. But angle ADB + angle ADC = 180° (angles on a straight line), so each is 90°. Hence AD ⊥ BC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-L03",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that if two angles of a triangle are equal, then the sides opposite to them are equal (converse of the isosceles triangle theorem).",
+   "ans": "Given: Triangle ABC with angle B = angle C. To prove: AB = AC. Construction: Draw AD bisecting angle A, meeting BC at D. Proof: In triangles ABD and ACD — angle B = angle C (given), angle BAD = angle CAD (construction), AD = AD (common). By the A.A.S (two angles and a non-included side), △ABD ≅ △ACD. Hence by CPCTC, AB = AC. So the sides opposite the equal angles are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-L04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Two line segments AB and CD bisect each other at O. Prove that AC = BD.",
+   "ans": "Given: AB and CD bisect each other at O, so AO = OB and CO = OD. To prove: AC = BD. Proof: In triangles AOC and BOD — AO = OB (given), CO = OD (given), and angle AOC = angle BOD (vertically opposite angles). By the S.A.S postulate, △AOC ≅ △BOD. Hence by CPCTC, AC = BD.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-L05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "In triangle ABC, AB = AC. The bisectors of angles B and C meet the opposite sides at E and F. Prove that BE = CF.",
+   "ans": "Given: AB = AC, BE bisects angle B, CF bisects angle C. To prove: BE = CF. Proof: Since AB = AC, angle B = angle C (base angles of isosceles triangle), so their halves are equal: angle EBC = angle FCB. Now in triangles BEC and CFB — angle EBC = angle FCB (halves of equal angles), BC = CB (common), and angle ECB = angle FBC (= angle C and angle B which are equal). By A.S.A, △BEC ≅ △CFB. Hence by CPCTC, BE = CF.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C10-L06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain, with the congruence postulate used, why two triangles with sides 5 cm, 6 cm, 7 cm and 5 cm, 6 cm, 7 cm are congruent, and why knowing only the three angles would not be enough.",
+   "ans": "The two triangles have all three pairs of sides equal (5 = 5, 6 = 6, 7 = 7), so by the S.S.S postulate they are congruent — same size and shape. Knowing only the three angles (A.A.A) fixes the shape but not the size: many triangles can share the same three angles while being larger or smaller. Those triangles are similar but not necessarily congruent, so equal angles alone cannot guarantee congruence.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-L01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the opposite sides of a parallelogram are equal.",
+   "ans": "Given: Parallelogram ABCD with AB ∥ DC and AD ∥ BC. To prove: AB = DC and AD = BC. Construction: Draw the diagonal AC. Proof: In triangles ABC and CDA — angle BAC = angle DCA (alternate angles, AB ∥ DC), angle BCA = angle DAC (alternate angles, AD ∥ BC), and AC = CA (common side). So by the A.S.A postulate, △ABC ≅ △CDA. Hence by CPCTC, AB = DC and BC = DA. Therefore the opposite sides of a parallelogram are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-L02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the diagonals of a parallelogram bisect each other.",
+   "ans": "Given: Parallelogram ABCD whose diagonals AC and BD meet at O. To prove: AO = OC and BO = OD. Proof: In triangles AOB and COD — AB = DC (opposite sides of a parallelogram), angle OAB = angle OCD (alternate angles, AB ∥ DC), angle OBA = angle ODC (alternate angles). By A.S.A, △AOB ≅ △COD. Hence by CPCTC, AO = OC and BO = OD. So the diagonals bisect each other.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-L03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the line segment joining the midpoints of two sides of a triangle is parallel to the third side and equal to half of it.",
+   "ans": "Given: Triangle ABC with D the midpoint of AB and E the midpoint of AC. To prove: DE ∥ BC and DE = ½BC. Construction: Produce DE to F so that DE = EF, and join FC. Proof: In triangles AED and CEF — AE = EC (E is midpoint), DE = EF (construction), angle AED = angle CEF (vertically opposite). By S.A.S, △AED ≅ △CEF, so by CPCTC AD = CF and angle ADE = angle CFE. Since angle ADE = angle CFE are alternate angles, AD ∥ CF, i.e. BD ∥ CF. As AD = BD = CF, BDFC has one pair of sides equal and parallel, so it is a parallelogram. Hence DF ∥ BC and DF = BC. But DE = ½DF, so DE ∥ BC and DE = ½BC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-L04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "One exterior angle of a parallelogram is 130°. Find all four interior angles, giving reasons.",
+   "ans": "An exterior angle and its interior angle form a straight line, so the interior angle at that vertex = 180° − 130° = 50°. In a parallelogram opposite angles are equal, so the angle opposite is also 50°. The remaining two angles are consecutive to a 50° angle, and consecutive angles are supplementary, so each = 180° − 50° = 130°. Therefore the four interior angles are 50°, 130°, 50° and 130°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-L05",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the diagonals of a rhombus bisect each other at right angles.",
+   "ans": "Given: Rhombus ABCD whose diagonals AC and BD meet at O. To prove: AO = OC, BO = OD and AC ⊥ BD. Proof: A rhombus is a parallelogram, so its diagonals bisect each other: AO = OC and BO = OD. Now in triangles AOB and AOD — AB = AD (all sides of a rhombus are equal), AO = AO (common), BO = OD (just proved). By S.S.S, △AOB ≅ △AOD. Hence angle AOB = angle AOD (CPCTC). But angle AOB + angle AOD = 180° (straight line), so each is 90°. Therefore the diagonals bisect each other at right angles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C11-L06",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the segments joining the midpoints of the sides of a quadrilateral, taken in order, form a parallelogram.",
+   "ans": "Given: Quadrilateral ABCD with P, Q, R, S the midpoints of AB, BC, CD, DA. To prove: PQRS is a parallelogram. Construction: Draw the diagonal AC. Proof: In triangle ABC, P and Q are midpoints of AB and BC, so by the midpoint theorem PQ ∥ AC and PQ = ½AC. In triangle ACD, S and R are midpoints of AD and CD, so SR ∥ AC and SR = ½AC. Therefore PQ ∥ SR and PQ = SR. A quadrilateral with one pair of opposite sides equal and parallel is a parallelogram, so PQRS is a parallelogram.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-L01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that any point on the right bisector of a segment is equidistant from its endpoints.",
+   "ans": "Given: Segment AB with M its midpoint, and line ℓ through M perpendicular to AB; let P be any point on ℓ. To prove: PA = PB. Proof: In triangles PMA and PMB — AM = MB (M is the midpoint), angle PMA = angle PMB = 90° (ℓ ⊥ AB), and PM = PM (common). By the S.A.S postulate, △PMA ≅ △PMB. Hence by CPCTC, PA = PB. So P is equidistant from the endpoints.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-L02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that any point on the bisector of an angle is equidistant from the arms of the angle.",
+   "ans": "Given: Angle ABC with BD its bisector, and P any point on BD. From P draw PM ⊥ BA and PN ⊥ BC. To prove: PM = PN. Proof: In triangles PMB and PNB — angle PBM = angle PBN (BD bisects the angle), angle PMB = angle PNB = 90° (construction), and PB = PB (common). By the A.A.S criterion, △PMB ≅ △PNB. Hence by CPCTC, PM = PN. So P is equidistant from the two arms.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-L03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "In the figure, AB ≅ AD and BC ≅ DC, and AC meets BD at E. Prove that AC ⊥ BD and BE ≅ DE.",
+   "ans": "Given: AB = AD and CB = CD (a kite). To prove: AC ⊥ BD and BE = DE. Proof: Since AB = AD, A is equidistant from B and D, so A lies on the right bisector of BD. Since CB = CD, C is also equidistant from B and D, so C lies on the right bisector of BD too. Two points determine a line, so AC is the right bisector of BD. Therefore AC passes through the midpoint of BD and is perpendicular to it: BE = DE and AC ⊥ BD.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-L04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the diagonals of a rhombus are the right bisectors of each other.",
+   "ans": "Given: Rhombus ABCD with diagonals AC and BD meeting at O. To prove: each diagonal is the right bisector of the other. Proof: A rhombus is a parallelogram, so its diagonals bisect each other: AO = OC and BO = OD. Since all sides are equal, AB = AD, so A is equidistant from B and D and lies on the right bisector of BD; similarly C is equidistant from B and D. Hence AC is the right bisector of BD, so AC ⊥ BD and it bisects BD. In the same way BD is the right bisector of AC. Therefore the diagonals are the right bisectors of each other.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-L05",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the bisectors of the base angles of an isosceles triangle meet on the right bisector of the base.",
+   "ans": "Given: Isosceles triangle ABC with AB = AC; the bisectors of base angles B and C meet at O. To prove: O lies on the right bisector of BC. Proof: Since AB = AC, the base angles are equal: angle B = angle C, so their halves are equal: angle OBC = angle OCB. Therefore in triangle OBC the base angles are equal, so OB = OC (sides opposite equal angles). Thus O is equidistant from B and C, which means O lies on the right bisector of BC. Hence the two base-angle bisectors meet on the right bisector of the base.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C12-L06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the bisector of the vertex angle of an isosceles triangle is the right bisector of the base.",
+   "ans": "Given: Isosceles triangle ABC with AB = AC; AD bisects angle A, meeting BC at D. To prove: AD is the right bisector of BC, i.e. BD = DC and AD ⊥ BC. Proof: In triangles ABD and ACD — AB = AC (given), angle BAD = angle CAD (AD bisects angle A), AD = AD (common). By S.A.S, △ABD ≅ △ACD. By CPCTC, BD = DC (so D is the midpoint) and angle ADB = angle ADC; since these add to 180°, each is 90°, so AD ⊥ BC. Hence AD is the right bisector of the base BC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-L01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that in a triangle, the angle opposite the longer side is greater (if in △ABC, mAC > mAB, then m∠B > m∠C).",
+   "ans": "Given: Triangle ABC with AC > AB. To prove: m∠B > m∠C. Construction: On AC mark a point D so that AD = AB, and join BD. Proof: In triangle ABD, AD = AB, so it is isosceles and angle ABD = angle ADB. Now angle ADB is an exterior angle of triangle BDC, so angle ADB > angle C. Also angle ABC = angle ABD + angle DBC > angle ABD = angle ADB. Combining, angle ABC > angle ADB > angle C, hence m∠B > m∠C. So the angle opposite the longer side is greater.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-L02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the sum of the lengths of any two sides of a triangle is greater than the third side.",
+   "ans": "Given: Triangle ABC. To prove: AB + AC > BC. Construction: Produce BA to D so that AD = AC, and join DC. Proof: In triangle ADC, AD = AC, so angle ADC = angle ACD. Now angle BCD = angle ACB + angle ACD > angle ACD = angle ADC = angle BDC. In triangle BDC, the side opposite the greater angle is longer, so BD > BC. But BD = BA + AD = BA + AC. Therefore BA + AC > BC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-L03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the perpendicular is the shortest distance from a point to a line.",
+   "ans": "Given: A line ℓ, a point P not on ℓ; PM ⊥ ℓ at M, and PN is any other segment from P to a point N on ℓ. To prove: PM < PN. Proof: In triangle PMN, angle PMN = 90° (PM ⊥ ℓ). The angles of a triangle sum to 180°, so angle PNM < 90°, which means angle PNM < angle PMN. The side opposite the greater angle is longer, so the side opposite the 90° angle (PN, the hypotenuse) is greater than PM. Hence PM < PN, so the perpendicular PM is the shortest distance.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-L04",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the measure of an exterior angle of a triangle is greater than either of its remote interior angles.",
+   "ans": "Given: Triangle ABC with side BC produced to D, forming exterior angle ACD. To prove: angle ACD > angle A and angle ACD > angle B. Proof: The exterior angle equals the sum of the two remote interior angles, so angle ACD = angle A + angle B. Since angle A and angle B are each positive, angle ACD is greater than angle A (by the amount angle B) and greater than angle B (by the amount angle A). Hence an exterior angle is greater than either remote interior angle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-L05",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The two sides of a triangle are 8 cm and 5 cm. Find the range of the third side and check whether sides 8, 5 and 12 can form a triangle.",
+   "ans": "By the triangle inequality the third side x satisfies 8 − 5 < x < 8 + 5, that is 3 cm < x < 13 cm. Since 12 lies between 3 and 13, check all three: 8 + 5 = 13 > 12, 8 + 12 = 20 > 5, 5 + 12 = 17 > 8. All hold, so 8 cm, 5 cm and 12 cm can form a triangle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C13-L06",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "In △PQR, m∠P = 80°, m∠Q = 60° and m∠R = 40°. Arrange the sides in order of length, giving reasons.",
+   "ans": "The side opposite the larger angle is longer. Opposite ∠P(80°) is QR, opposite ∠Q(60°) is PR, opposite ∠R(40°) is PQ. Since 80° > 60° > 40°, the sides satisfy QR > PR > PQ. So the shortest is PQ and the longest is QR.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-L01",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove the basic proportionality theorem: a line parallel to one side of a triangle divides the other two sides in the same ratio.",
+   "ans": "Given: Triangle ABC with a line DE ∥ BC, D on AB and E on AC. To prove: AD/DB = AE/EC. Construction: Join BE and CD, and draw EM ⊥ AB and DN ⊥ AC. Proof: Area of △ADE / area of △BDE = AD/DB (same height EM, bases AD and DB). Likewise area of △ADE / area of △CDE = AE/EC (same height DN). But △BDE and △CDE are on the same base DE and between the same parallels DE and BC, so they have equal areas. Hence area △ADE/area △BDE = area △ADE/area △CDE, which gives AD/DB = AE/EC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-L02",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that a line through the midpoint of one side of a triangle, parallel to a second side, bisects the third side.",
+   "ans": "Given: Triangle ABC with D the midpoint of AB, and DE ∥ BC meeting AC at E. To prove: E is the midpoint of AC, i.e. AE = EC. Proof: Since DE ∥ BC, by the basic proportionality theorem AD/DB = AE/EC. But D is the midpoint of AB, so AD = DB and therefore AD/DB = 1. Hence AE/EC = 1, which gives AE = EC. So the line bisects the third side AC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-L03",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "In the figure AB ∥ DE, with BE = 4.1 cm, EC = 12.3 cm and DC = 16.5 cm. Find AC.",
+   "ans": "Since DE ∥ AB in triangle ABC (D on AC, E on BC), by the basic proportionality theorem AD/DC = BE/EC. So AD = DC × BE/EC = 16.5 × (4.1/12.3) = 16.5 × (1/3) = 5.5 cm. Then AC = AD + DC = 5.5 + 16.5 = 22 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-L04",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Let PQ and RS intersect at O such that mPO/mOQ = mRO/mOS. Prove that △OPR ~ △OQS.",
+   "ans": "Given: PQ and RS meet at O with PO/OQ = RO/OS. To prove: △OPR ~ △OQS. Proof: In triangles OPR and OQS, angle POR = angle QOS (vertically opposite angles). Also the sides about these equal angles are proportional: PO/OQ = RO/OS (given). By the SAS similarity criterion (two pairs of sides proportional with the included angles equal), △OPR ~ △OQS.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-L05",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Divide Rs. 1200 among A, B and C in the ratio 2 : 3 : 5, and find each share.",
+   "ans": "Total parts = 2 + 3 + 5 = 10. Each part = 1200 ÷ 10 = Rs. 120. So A gets 2 × 120 = Rs. 240, B gets 3 × 120 = Rs. 360, and C gets 5 × 120 = Rs. 600. (Check: 240 + 360 + 600 = 1200.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C14-L06",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The sides of a triangle are 4 cm, 6 cm and 8 cm. A similar triangle has its shortest side 6 cm. Find the other two sides.",
+   "ans": "In similar triangles corresponding sides are proportional. The shortest side 4 cm corresponds to 6 cm, so the scale factor is 6/4 = 3/2. The other sides become 6 × 3/2 = 9 cm and 8 × 3/2 = 12 cm. So the similar triangle has sides 6 cm, 9 cm and 12 cm.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-L01",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State and prove the Pythagoras theorem.",
+   "ans": "Statement: In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. Given: Right triangle ABC with the right angle at C; AB = c (hypotenuse), BC = a, CA = b. Construction: Draw CD ⊥ AB meeting AB at D. Proof: Triangles ACD and ABC are similar (both have a right angle and share angle A), so AC/AB = AD/AC, giving AC² = AB·AD, i.e. b² = c·AD. Similarly triangles BCD and BAC are similar, so BC² = AB·BD, i.e. a² = c·BD. Adding: a² + b² = c·BD + c·AD = c(BD + AD) = c·AB = c·c = c². Hence c² = a² + b², which proves the theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-L02",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State and prove the converse of the Pythagoras theorem.",
+   "ans": "Statement: If in a triangle the square of one side equals the sum of the squares of the other two sides, then the angle opposite the first side is a right angle. Given: Triangle ABC with AB² = BC² + CA². To prove: angle C = 90°. Construction: Draw a triangle DEF right-angled at F with EF = BC and FD = CA. Proof: By the Pythagoras theorem in DEF, DE² = EF² + FD² = BC² + CA². But AB² = BC² + CA² (given), so AB² = DE², hence AB = DE. Now in triangles ABC and DEF — BC = EF, CA = FD and AB = DE, so by S.S.S they are congruent. Therefore angle C = angle F = 90°. So the triangle is right-angled at C.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-L03",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A ladder 13 m long rests against a vertical wall with its foot 5 m from the wall. (a) How high up the wall does it reach? (b) If the foot is pulled 2 m further out, find the new height, correct to two decimals.",
+   "ans": "(a) Height = √(13² − 5²) = √(169 − 25) = √144 = 12 m. (b) New foot distance = 5 + 2 = 7 m, so new height = √(13² − 7²) = √(169 − 49) = √120 ≈ 10.95 m. So the ladder slips down from 12 m to about 10.95 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-L04",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Verify which of the following are right-angled triangles: (a) 9, 10, 15 (b) 36, 48, 60.",
+   "ans": "(a) Longest side 15: 9² + 10² = 81 + 100 = 181, but 15² = 225. Since 181 ≠ 225, it is NOT right-angled. (b) Longest side 60: 36² + 48² = 1296 + 2304 = 3600 and 60² = 3600. Since they are equal, (36, 48, 60) IS a right-angled triangle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-L05",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The hypotenuse of a right triangle is 1 cm more than twice the shorter leg, and the longer leg is 7 cm more than the shorter leg. Find all three sides.",
+   "ans": "Let the shorter leg be x. Then the longer leg = x + 7 and the hypotenuse = 2x + 1. By the Pythagoras theorem: x² + (x + 7)² = (2x + 1)². Expand: x² + x² + 14x + 49 = 4x² + 4x + 1, so 2x² + 14x + 49 = 4x² + 4x + 1, giving 2x² − 10x − 48 = 0, i.e. x² − 5x − 24 = 0, (x − 8)(x + 3) = 0. Taking x = 8: the sides are 8 cm, 15 cm and 17 cm. (Check: 8² + 15² = 64 + 225 = 289 = 17².)",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C15-L06",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The foot of a 10 m ladder is 6 m from a wall. A second, 15 m ladder leans on the opposite wall of an alley from the same point. Find the height each ladder reaches.",
+   "ans": "First ladder: height = √(10² − 6²) = √(100 − 36) = √64 = 8 m. Second ladder (foot 9 m from the opposite wall): height = √(15² − 9²) = √(225 − 81) = √144 = 12 m. So the ladders reach 8 m and 12 m up the two walls.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-L01",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that parallelograms on the same base and between the same parallel lines are equal in area.",
+   "ans": "Given: Parallelograms ABCD and ABEF on the same base AB and between the same parallels AB and FC. To prove: area(ABCD) = area(ABEF). Proof: In triangles ADF and BCE — AD = BC (opposite sides of parallelogram ABCD), AF = BE (opposite sides of parallelogram ABEF), and angle DAF = angle CBE (corresponding angles, AD ∥ BC and AF ∥ BE). By S.A.S, △ADF ≅ △BCE, so they have equal areas. Now area(ABCD) = area(ABED) + area(BCE) and area(ABEF) = area(ABED) + area(ADF). Since area(ADF) = area(BCE), the two parallelograms have equal areas.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-L02",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that triangles on the same base and between the same parallel lines are equal in area.",
+   "ans": "Given: Triangles ABC and ABD on the same base AB and between the same parallels AB and a line through C and D. To prove: area(△ABC) = area(△ABD). Proof: Both triangles have the same base AB. Since C and D lie on a line parallel to AB, the perpendicular distance (height) from that line to AB is the same for both triangles. Using area = ½ × base × height, each area = ½ × AB × h. As the base and height are the same, area(△ABC) = area(△ABD).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-L03",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that a parallelogram and a triangle on the same base and between the same parallels have the triangle's area equal to half the parallelogram's area.",
+   "ans": "Given: Parallelogram ABCD and triangle ABP on the same base AB and between the same parallels AB and DC. To prove: area(△ABP) = ½ area(ABCD). Proof: The parallelogram has area = AB × h, where h is the distance between the parallels. The triangle has the same base AB and the same height h (its apex P lies on DC), so its area = ½ × AB × h. Comparing, area(△ABP) = ½ (AB × h) = ½ area(ABCD).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-L04",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "ABCD is a quadrilateral whose diagonals AC and BD meet at E. If area(△ABE) = area(△CDE), prove that AD ∥ BC.",
+   "ans": "Given: Quadrilateral ABCD, diagonals meeting at E, with area(△ABE) = area(△CDE). To prove: AD ∥ BC. Proof: Add area(△BEC) to both equal areas: area(△ABE) + area(△BEC) = area(△CDE) + area(△BEC), that is area(△ABC) = area(△DBC). These two triangles stand on the same base BC. Triangles of equal area on the same base lie between the same parallels, so their apexes A and D are equidistant from BC, which means AD ∥ BC.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-L05",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The area of a triangle is 48 cm² and its base is 16 cm. Find its height. Also find the area of a parallelogram on the same base with the same height.",
+   "ans": "Area of triangle = ½ × base × height, so 48 = ½ × 16 × h, giving 48 = 8h and h = 6 cm. A parallelogram on the same base (16 cm) with the same height (6 cm) has area = base × height = 16 × 6 = 96 cm², which is twice the triangle's area.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C16-L06",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "In △ABC, PQ is drawn parallel to BC, cutting AB at P and AC at Q; BQ and CP meet at R. Prove that area(△PBC) = area(△QBC) and hence area(△BRP) = area(△CRQ).",
+   "ans": "Given: PQ ∥ BC in △ABC. To prove: area(△PBC) = area(△QBC) and area(△BRP) = area(△CRQ). Proof: Triangles PBC and QBC stand on the same base BC and lie between the same parallels PQ and BC, so they have equal areas: area(△PBC) = area(△QBC). Both of these triangles contain the common triangle RBC. Subtracting area(△RBC) from each equal area: area(△PBC) − area(△RBC) = area(△QBC) − area(△RBC), that is area(△BRP) = area(△CRQ).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-L01",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Construct △ABC with mAC = 4.5 cm, mBC = 4.1 cm and m∠B = 75°. Write the full steps of construction.",
+   "ans": "This is an S.S.A situation, so we construct carefully. (1) Draw BC = 4.1 cm. (2) At B draw a ray making an angle of 75° with BC. (3) With centre C and radius 4.5 cm (= AC) draw an arc to cut the ray from B at A. (4) Join CA. Then △ABC with BC = 4.1 cm, ∠B = 75° and AC = 4.5 cm is the required triangle. (If the arc cuts the ray at two points, both give valid triangles.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-L02",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Construct △ABC with mAB = 5.3 cm, m∠A = 45° and m∠B = 45°, draw its angle bisectors and verify that they are concurrent.",
+   "ans": "(1) Draw AB = 5.3 cm. (2) At A make a 45° angle and at B make a 45° angle; their rays meet at C (∠C = 90°). (3) Bisect each of the angles A, B and C with a compass. (4) The three angle bisectors all pass through one point I, the incentre. This confirms that the angle bisectors are concurrent, and I is equidistant from the three sides (draw a circle with centre I touching all three sides to check).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-L03",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Construct △PQR with mPR = 5.8 cm, m∠P = 45° and m∠Q = 105°, draw its altitudes and verify their concurrency.",
+   "ans": "First ∠R = 180° − 45° − 105° = 30°. (1) Draw PR = 5.8 cm. (2) At P make 45° and at R make 30°; the rays meet at Q. (3) From each vertex drop a perpendicular (altitude) to the opposite side using a set square or compass. (4) The three altitudes meet at a single point, the orthocentre, which verifies that the altitudes of a triangle are concurrent.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-L04",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Construct △XYZ with mZX = 6 cm, m∠Y = 60° and m∠Z = 75°, draw its medians and verify their concurrency.",
+   "ans": "First ∠X = 180° − 60° − 75° = 45°. (1) Draw ZX = 6 cm. (2) At Z make 75° and at X make 45°; the rays meet at Y. (3) Mark the midpoints of the three sides and join each midpoint to the opposite vertex to draw the three medians. (4) The medians meet at one point G, the centroid, confirming their concurrency; G divides each median in the ratio 2 : 1 from the vertex.",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-L05",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw △PQR with mPQ = 5.6 cm, mQR = 4.5 cm and mRP = 3.4 cm, after checking that it is possible. Write the steps.",
+   "ans": "Check the triangle inequality: 3.4 + 4.5 = 7.9 > 5.6, 5.6 + 3.4 = 9.0 > 4.5, 5.6 + 4.5 = 10.1 > 3.4 — all hold, so the triangle is possible. (1) Draw PQ = 5.6 cm. (2) With centre P and radius 3.4 cm (= RP) draw an arc. (3) With centre Q and radius 4.5 cm (= QR) draw another arc to cut the first at R. (4) Join PR and QR. Then △PQR is the required triangle (S.S.S construction).",
+   "status": "draft"
+  },
+  {
+   "id": "KP9M-C17-L06",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Construct a rectangle whose adjacent sides are 2.5 cm and 5 cm, and explain how to transform it into a square of equal area.",
+   "ans": "(1) Draw the rectangle ABCD with AB = 5 cm and BC = 2.5 cm (each angle 90°). Its area = 5 × 2.5 = 12.5 cm². (2) The side of an equal square is the mean proportional between 5 and 2.5, that is √(5 × 2.5) = √12.5 ≈ 3.54 cm. (3) To construct it: on a line mark segment of length 5 cm then 2.5 cm end to end (total 7.5 cm); draw a semicircle on this whole segment as diameter; erect a perpendicular at the join of the two parts to meet the semicircle at a point — its length is √12.5 cm. (4) Draw a square on that length. The square's area equals the rectangle's area, 12.5 cm².",
+   "status": "draft"
+  }
+ ]
+}

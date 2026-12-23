@@ -72,8 +72,28 @@ def bio9():
                          "KP boards SSC Biology Grade-9 Table of Specification and model paper (BISE Malakand); KPTBB Biology 9")
 
 
+M9_UNITS = [(1, "Matrices"), (2, "Real and Complex Numbers"), (3, "Logarithm"),
+            (4, "Algebraic Expressions and Formulas"), (5, "Factorization"), (6, "Algebraic Manipulation"),
+            (7, "Linear Equations and Inequalities"), (8, "Linear Graphs and Their Applications"),
+            (9, "Introduction to Coordinate Geometry"), (10, "Congruent Triangles"), (11, "Parallelograms and Triangles"),
+            (12, "Line Bisectors and Angle Bisectors"), (13, "Sides and Angles of a Triangle"), (14, "Ratio and Proportion"),
+            (15, "Pythagoras Theorem"), (16, "Theorems Related with Area"), (17, "Practical Geometry Triangles")]
+
+
+def math9():
+    # KP SSC Mathematics 9: 75 marks. A: 15 MCQs (1 each). B: any 9 of 12 RRQs (4 each) = 36. C: any 4 of 6 ERQs (6 each) = 24.
+    # TOS header: MCQ=1, RRQ=4, ERQ=6 (BISE Malakand Elective Maths 9). Per-chapter allocation spread by chapter weight.
+    # ERQ (whole 6-mark) from chapters 1, 4, 5, 7, 11, 17 (attempt 4 of 6).
+    mcq = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1}
+    short = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 9: 1, 13: 1, 14: 1, 15: 1, 16: 1}
+    return chapter_paper("mathematics", "Mathematics", 9, M9_UNITS, 75, mcq, short, 12, 9, 4,
+                         [[1], [4], [5], [7], [11], [17]], 4, 6,
+                         "KP boards SSC Mathematics Grade-9 Table of Specification and model paper (BISE Malakand); KPTBB Mathematics 9",
+                         time=(25, 155))
+
+
 def build():
-    patterns = [ph9(), ch9(), bio9()]
+    patterns = [ph9(), ch9(), bio9(), math9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
