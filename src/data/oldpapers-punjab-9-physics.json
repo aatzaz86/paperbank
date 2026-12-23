@@ -5,6 +5,700 @@
  "about": "Annual board papers typed from scans (physics, chemistry, biology, maths: 2022-2025, old textbook; computer: 2026 only). st: cur = topic in the 2026-27 syllabus, rem = topic removed by ALP 2026-27, old = not in the new book.",
  "papers": [
   {
+   "id": "2026-LHR-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-LHR-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "What is heat?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "heat-define",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Total kinetic energy of the molecules",
+      "Internal energy",
+      "Work done by the molecules",
+      "Energy in the process of transfer"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-LHR-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "The SI unit of force is newton, which is equal to",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "newton-unit",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "1 kg m/s",
+      "1 kg m/s²",
+      "1 kg m⁻¹ s",
+      "1 kg m s²"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-LHR-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "When we kick a stone with our foot, we get hurt. The reason is",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "kick-stone-reaction",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Inertia",
+      "Elasticity",
+      "Momentum",
+      "Reaction"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-LHR-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "Automobile technology is based on",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "automobile-thermodynamics",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Acoustics",
+      "Electro-mechanism",
+      "Thermodynamics",
+      "Optics"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-LHR-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The unit of pressure is pascal, and one pascal is equal to",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "pascal-unit",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "1 Nm⁻²",
+      "1 Nm²",
+      "10 Nm²",
+      "10² Nm²"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "A displacement can is used to measure the",
+     "ch": 1,
+     "sec": "1.8",
+     "st": "cur",
+     "key": "displacement-can-use",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Mass of a solid body",
+      "Volume of a solid body",
+      "Mass of a liquid",
+      "Volume of a liquid"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-LHR-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "A hydraulic press is based on the principle of",
+     "ch": 6,
+     "sec": "6.9",
+     "st": "cur",
+     "key": "hydraulic-press-principle",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Hooke's law",
+      "Pascal's law",
+      "Conservation of energy",
+      "Conservation of momentum"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-LHR-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The ratio of the numerical values of displacement and distance is",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "cur",
+     "key": "displacement-distance-ratio",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Always less than one",
+      "Always equal to one",
+      "Equal to or less than one",
+      "Always greater than one"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-LHR-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which one of the following is not a magnetic material?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "non-magnetic-material",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Cobalt",
+      "Aluminium",
+      "Iron",
+      "Nickel"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-LHR-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "A bullet of mass 0.05 kg has a speed of 300 m/s. How much is its kinetic energy?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "bullet-ke-2250",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "2250 J",
+      "4500 J",
+      "1500 J",
+      "1125 J"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "A force F makes an angle of 60° with the x-axis. Its Y-component will be",
+     "ch": 4,
+     "sec": "4.4",
+     "st": "cur",
+     "key": "y-component-60",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "F sin 60°",
+      "F cos 60°",
+      "F tan 60°",
+      "F"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The value of the density of water is",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "water-density-value",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "920 kg/m³",
+      "4200 kg/m³",
+      "1000 kg/m³",
+      "2500 kg/m³"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Why do we keep a body close to the measuring scale while measuring its length?",
+     "ch": 1,
+     "sec": "1.5",
+     "st": "cur",
+     "key": "scale-close-parallax",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Why is a standard unit necessary for the correct measurement of a quantity?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "standard-unit-need",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "What is meant by measurement? Name its two parts.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "measurement-two-parts",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "State the head-to-tail rule for the addition of vectors.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "head-to-tail-rule",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "What are a distance-time graph and a speed-time graph?",
+     "ch": 2,
+     "sec": "2.7",
+     "st": "cur",
+     "key": "distance-speed-time-graph",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "A 10 kg block is moving with an acceleration of 2 ms⁻² on a frictionless horizontal surface. Find the force acting on the block.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "force-10kg-2ms2",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Give five examples of contact forces.",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "contact-forces-examples",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Why do we pack delicate articles in soft material?",
+     "ch": 3,
+     "sec": "3.9",
+     "st": "cur",
+     "key": "delicate-soft-packing",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "A 25 cm long wrench is used to open a bolt. If a force of 400 N is applied at the other end of the wrench, how much torque acts on the bolt?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "wrench-torque-100",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Why can a body moving with acceleration not be said to be in a state of equilibrium?",
+     "ch": 4,
+     "sec": "4.8",
+     "st": "cur",
+     "key": "accelerating-not-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Define like and unlike parallel forces.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "like-unlike-parallel",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "Find the work done when a force of 65 N drags a suitcase through 20 metres.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "work-65N-20m",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What are the renewable sources of energy?",
+     "ch": 5,
+     "sec": "5.5",
+     "st": "cur",
+     "key": "renewable-sources",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define potential energy and write its formula.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "pe-define",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G1",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Why are springs made of steel instead of iron?",
+     "ch": 6,
+     "sec": "6.2",
+     "st": "cur",
+     "key": "spring-steel-not-iron",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Differentiate between force and pressure.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "force-vs-pressure",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "Why are the walls of a thermometer bulb thin?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "thermometer-thin-walls",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Convert 5 °F into the Kelvin scale of temperature.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "5f-to-kelvin",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Define heat and write its unit.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "heat-define-unit",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Draw a diagram of magnetic field lines.",
+     "ch": 8,
+     "sec": "8.5",
+     "st": "cur",
+     "key": "field-lines-diagram",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "State some uses of electromagnets.",
+     "ch": 8,
+     "sec": "8.7",
+     "st": "cur",
+     "key": "electromagnet-uses",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What is a circuit breaker?",
+     "ch": 8,
+     "sec": "8.7",
+     "st": "cur",
+     "key": "circuit-breaker",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is a hypothesis? Give one example.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "hypothesis-define",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Is a scientific theory an absolute truth? Explain briefly.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "theory-absolute-truth",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Write down the methods of reducing friction.",
+     "ch": 3,
+     "sec": "3.8",
+     "st": "cur",
+     "key": "reduce-friction",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-LHR-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A car crosses the green signal of moving traffic with a velocity of 5 ms⁻¹. Then it starts moving with an acceleration of 1.5 ms⁻². What will be the velocity of the car after 5 seconds?",
+     "ch": 2,
+     "sec": "2.12",
+     "st": "cur",
+     "key": "car-velocity-5s",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-LHR-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "State the first condition of equilibrium and explain it.",
+     "ch": 4,
+     "sec": "4.9",
+     "st": "cur",
+     "key": "first-condition-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-LHR-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A ball of 0.14 kg is thrown vertically upward with an initial velocity of 35 m/s. How high will this ball go up?",
+     "ch": 2,
+     "sec": "2.13",
+     "st": "cur",
+     "key": "ball-height-61",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-LHR-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is the scientific method? Explain any three of its steps with an example.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "scientific-method-steps",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-LHR-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "What will the temperatures equal to 25 °C be on the Fahrenheit and Kelvin scales?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "25c-to-f-k",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
    "id": "2025-G1",
    "year": 2025,
    "group": "I",
@@ -564,8 +1258,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "pe-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G1",
       "2025-G1"
      ]
     },

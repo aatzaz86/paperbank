@@ -380,3 +380,53 @@ paper("2022-G2", 2022, "II", "BISE Lahore", [
  L("7a", "State Pascal's law and explain hydraulic press.", 4, 6, "6.9", "cur", "pascal-hydraulic"),
  L("7b", "A brass rod is 1 m long at 0 °C. Find its length at 30 °C. (Coefficient of linear expansion of brass is 1.9 × 10⁻⁵ K⁻¹)", 5, None, None, "old", "linear-expansion-numerical"),
 ])
+
+# ===================== 2026 annual papers (NEW book, Urdu-medium scans) — all 9 Punjab boards =====================
+# Translated to English (bank is English-primary); authentic Urdu added to src/data/urdu via a merge dict.
+# New book => almost all items st="cur".
+
+# ---------------- 2026 Group I — BISE Lahore (code 5477)
+paper("2026-LHR-G1", 2026, "I", "BISE Lahore", [
+ M("1", "What is heat?", ["Total kinetic energy of the molecules", "Internal energy", "Work done by the molecules", "Energy in the process of transfer"], 3, 7, "7.2", "cur", "heat-define"),
+ M("2", "The SI unit of force is newton, which is equal to", ["1 kg m/s", "1 kg m/s²", "1 kg m⁻¹ s", "1 kg m s²"], 1, 3, "3.4", "cur", "newton-unit"),
+ M("3", "When we kick a stone with our foot, we get hurt. The reason is", ["Inertia", "Elasticity", "Momentum", "Reaction"], 3, 3, "3.4", "cur", "kick-stone-reaction"),
+ M("4", "Automobile technology is based on", ["Acoustics", "Electro-mechanism", "Thermodynamics", "Optics"], 2, 9, "9.3", "cur", "automobile-thermodynamics"),
+ M("5", "The unit of pressure is pascal, and one pascal is equal to", ["1 Nm⁻²", "1 Nm²", "10 Nm²", "10² Nm²"], 0, 6, "6.4", "cur", "pascal-unit"),
+ M("6", "A displacement can is used to measure the", ["Mass of a solid body", "Volume of a solid body", "Mass of a liquid", "Volume of a liquid"], 1, 1, "1.8", "cur", "displacement-can-use"),
+ M("7", "A hydraulic press is based on the principle of", ["Hooke's law", "Pascal's law", "Conservation of energy", "Conservation of momentum"], 1, 6, "6.9", "cur", "hydraulic-press-principle"),
+ M("8", "The ratio of the numerical values of displacement and distance is", ["Always less than one", "Always equal to one", "Equal to or less than one", "Always greater than one"], 2, 2, "2.4", "cur", "displacement-distance-ratio"),
+ M("9", "Which one of the following is not a magnetic material?", ["Cobalt", "Aluminium", "Iron", "Nickel"], 1, 8, "8.1", "cur", "non-magnetic-material"),
+ M("10", "A bullet of mass 0.05 kg has a speed of 300 m/s. How much is its kinetic energy?", ["2250 J", "4500 J", "1500 J", "1125 J"], 0, 5, "5.2", "cur", "bullet-ke-2250"),
+ M("11", "A force F makes an angle of 60° with the x-axis. Its Y-component will be", ["F sin 60°", "F cos 60°", "F tan 60°", "F"], 0, 4, "4.4", "cur", "y-component-60"),
+ M("12", "The value of the density of water is", ["920 kg/m³", "4200 kg/m³", "1000 kg/m³", "2500 kg/m³"], 2, 6, "6.3", "cur", "water-density-value"),
+ S("2.i", "Why do we keep a body close to the measuring scale while measuring its length?", 1, "1.5", "cur", "scale-close-parallax"),
+ S("2.ii", "Why is a standard unit necessary for the correct measurement of a quantity?", 1, "1.3", "cur", "standard-unit-need"),
+ S("2.iii", "What is meant by measurement? Name its two parts.", 1, "1.3", "cur", "measurement-two-parts"),
+ S("2.iv", "State the head-to-tail rule for the addition of vectors.", 4, "4.2", "cur", "head-to-tail-rule"),
+ S("2.v", "What are a distance-time graph and a speed-time graph?", 2, "2.7", "cur", "distance-speed-time-graph"),
+ S("2.vi", "A 10 kg block is moving with an acceleration of 2 ms⁻² on a frictionless horizontal surface. Find the force acting on the block.", 3, "3.4", "cur", "force-10kg-2ms2"),
+ S("2.vii", "Give five examples of contact forces.", 3, "3.1", "cur", "contact-forces-examples"),
+ S("2.viii", "Why do we pack delicate articles in soft material?", 3, "3.9", "cur", "delicate-soft-packing"),
+ S("3.i", "A 25 cm long wrench is used to open a bolt. If a force of 400 N is applied at the other end of the wrench, how much torque acts on the bolt?", 4, "4.3", "cur", "wrench-torque-100"),
+ S("3.ii", "Why can a body moving with acceleration not be said to be in a state of equilibrium?", 4, "4.8", "cur", "accelerating-not-equilibrium"),
+ S("3.iii", "Define like and unlike parallel forces.", 4, "4.1", "cur", "like-unlike-parallel"),
+ S("3.iv", "Find the work done when a force of 65 N drags a suitcase through 20 metres.", 5, "5.1", "cur", "work-65N-20m"),
+ S("3.v", "What are the renewable sources of energy?", 5, "5.5", "cur", "renewable-sources"),
+ S("3.vi", "Define potential energy and write its formula.", 5, "5.2", "cur", "pe-define"),
+ S("3.vii", "Why are springs made of steel instead of iron?", 6, "6.2", "cur", "spring-steel-not-iron"),
+ S("3.viii", "Differentiate between force and pressure.", 6, "6.4", "cur", "force-vs-pressure"),
+ S("4.i", "Why are the walls of a thermometer bulb thin?", 7, "7.3", "cur", "thermometer-thin-walls"),
+ S("4.ii", "Convert 5 °F into the Kelvin scale of temperature.", 7, "7.3", "cur", "5f-to-kelvin"),
+ S("4.iii", "Define heat and write its unit.", 7, "7.2", "cur", "heat-define-unit"),
+ S("4.iv", "Draw a diagram of magnetic field lines.", 8, "8.5", "cur", "field-lines-diagram"),
+ S("4.v", "State some uses of electromagnets.", 8, "8.7", "cur", "electromagnet-uses"),
+ S("4.vi", "What is a circuit breaker?", 8, "8.7", "cur", "circuit-breaker"),
+ S("4.vii", "What is a hypothesis? Give one example.", 9, "9.5", "cur", "hypothesis-define"),
+ S("4.viii", "Is a scientific theory an absolute truth? Explain briefly.", 9, "9.5", "cur", "theory-absolute-truth"),
+ L("5a", "Write down the methods of reducing friction.", 4, 3, "3.8", "cur", "reduce-friction"),
+ L("5b", "A car crosses the green signal of moving traffic with a velocity of 5 ms⁻¹. Then it starts moving with an acceleration of 1.5 ms⁻². What will be the velocity of the car after 5 seconds?", 5, 2, "2.12", "cur", "car-velocity-5s"),
+ L("6a", "State the first condition of equilibrium and explain it.", 4, 4, "4.9", "cur", "first-condition-equilibrium"),
+ L("6b", "A ball of 0.14 kg is thrown vertically upward with an initial velocity of 35 m/s. How high will this ball go up?", 5, 2, "2.13", "cur", "ball-height-61"),
+ L("7a", "What is the scientific method? Explain any three of its steps with an example.", 4, 9, "9.5", "cur", "scientific-method-steps"),
+ L("7b", "What will the temperatures equal to 25 °C be on the Fahrenheit and Kelvin scales?", 5, 7, "7.3", "cur", "25c-to-f-k"),
+])
