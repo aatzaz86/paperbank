@@ -92,8 +92,65 @@ def math9():
                          time=(25, 155))
 
 
+EN9_UNITS = [
+    (0, "Grammar and Composition"),
+    (1, "Prophet Muhammad (PBUH) the Model of Tolerance"),
+    (2, "Iqbal's Message to Youth"),
+    (3, "Quaid \u2013 A Great Leader"),
+    (4, "The Daffodils (poem)"),
+    (5, "The Madina Charter"),
+    (6, "Nasiruddin"),
+    (7, "The Two Bargains"),
+]
+
+
+def en9():
+    """KP boards SSC English 9 (75 marks), textbook-based (KPTBB English Grade 9).
+    A: 15 MCQs x1. B (36): any 6 of 8 lesson/grammar short Qs x3 = 18, paraphrase a stanza (5),
+    poem stanza with 4 questions (8), unseen comprehension passage of 5 questions (5).
+    C (24): translate English->Urdu (6), application or letter (6), story from an outline (6),
+    translate Urdu->English (6). Pattern from KP boards' English 9 model paper (BISE); prints English only."""
+    def sec(id, label, pick, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": pick}
+        if head: d["head"] = head
+        return d
+    lessons = [1, 2, 3, 4, 5, 6, 7]
+    poems = [4]
+    secs = [
+        sec("Q1a", "1. (a)", [{"kind": "grammar", "units": [0], "n": 5}], 1, 5, 5, "mcq",
+            "Choose the correct option according to grammar.", "SECTION \u2013 A", "objective", "mcq"),
+        sec("Q1b", "(b)", [{"kind": "meaning", "units": lessons, "n": 5}], 1, 5, 5, "mcq",
+            "Choose the correct meaning of the word.", None, "objective", "mcq"),
+        sec("Q1c", "(c)", [{"kind": "verb", "units": [0], "n": 5}], 1, 5, 5, "mcq",
+            "Choose the correct form of the verb.", None, "objective", "mcq"),
+        sec("Q2", "2.", [{"kind": "qa", "units": lessons, "n": 8}], 3, 8, 6, "list",
+            "Answer any SIX of the following questions. Each question carries 3 marks.", "SECTION \u2013 B"),
+        sec("Q3", "3.", [{"kind": "stanza", "units": poems, "n": 2}], 5, 2, 1, "or",
+            "Paraphrase any ONE of the following stanzas."),
+        sec("Q4", "4.", [{"kind": "poemq", "units": poems, "n": 2}], 8, 2, 1, "or",
+            "Read ONE of the following stanzas and answer the questions given at the end (2 marks each)."),
+        sec("Q5", "5.", [{"kind": "passage", "units": [0], "n": 1}], 5, 1, 1, "passage",
+            "Read the following passage carefully and answer the questions given at the end (1 mark each)."),
+        sec("Q6", "6.", [{"kind": "trans_eu", "units": [0], "n": 6}], 1, 6, 6, "list",
+            "Translate the following sentences into Urdu.", "SECTION \u2013 C"),
+        sec("Q7", "7.", [{"kind": "letter", "units": [0], "n": 2}], 6, 2, 1, "or",
+            "Write an application or a letter on ONE of the following."),
+        sec("Q8", "8.", [{"kind": "story", "units": [0], "n": 2}], 6, 2, 1, "or",
+            "Write a story on ONE of the following outlines and give its moral."),
+        sec("Q9", "9.", [{"kind": "urdu", "units": [0], "n": 6}], 1, 6, 6, "list",
+            "Translate the following sentences into English."),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75, "marks do not add up"
+    return {"subject": "english", "label": "English", "class": 9, "total": 75, "print_lang": "en",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "KP boards SSC English Grade 9 model paper (BISE Peshawar/Malakand); KPTBB A Textbook of English Grade 9",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs,
+            "notes": "Total 75 marks. Section A: 15 MCQs (grammar, word meaning, synonyms), 20 minutes. Section B (36): any six of eight short questions on the lessons and grammar (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24): translation of English sentences into Urdu (6), an application or letter (6), a story from an outline with its moral (6), translation of Urdu sentences into English (6). 2 hours 40 minutes. Textbook-based; the comprehension passage is unseen. The paper is set in English medium only."}
+
+
 def build():
-    patterns = [ph9(), ch9(), bio9(), math9()]
+    patterns = [ph9(), ch9(), bio9(), math9(), en9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
