@@ -40,8 +40,24 @@ def ph9():
                          "KP boards SSC Physics Grade-9 Table of Specification and model paper (BISE Abbottabad/Malakand); KPTBB Physics 9")
 
 
+CH9_UNITS = [(1, "Fundamentals of Chemistry"), (2, "Structure of Atom"), (3, "Periodic Table and Periodicity of Properties"),
+             (4, "Structure of Molecules"), (5, "Physical States of Matter"), (6, "Solutions"),
+             (7, "Electrochemistry"), (8, "Chemical Reactivity")]
+
+
+def ch9():
+    # KP SSC Chemistry 9: 65 marks. A: 12 MCQs (1 each). B: any 8 of 11 RRQs (4 each) = 32. C: any 3 of 4 ERQs (7 each) = 21.
+    # TOS (BISE Malakand SLOs & ToS Chemistry 9): MCQ {1:2,2:1,3:1,4:2,5:1,6:2,7:2,8:1}; RRQ {1:1,2:1,3:2,4:2,5:1,6:2,7:1,8:1};
+    # ERQ (whole 7-mark) from chapters 2, 4, 6, 7 (attempt 3 of 4).
+    mcq = {1: 2, 2: 1, 3: 1, 4: 2, 5: 1, 6: 2, 7: 2, 8: 1}
+    short = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 2, 7: 1, 8: 1}
+    return chapter_paper("chemistry", "Chemistry", 9, CH9_UNITS, 65, mcq, short, 11, 8, 4,
+                         [[2], [4], [6], [7]], 3, 7,
+                         "KP boards SSC Chemistry Grade-9 Table of Specification and model paper (BISE Malakand); KPTBB Chemistry 9")
+
+
 def build():
-    patterns = [ph9()]
+    patterns = [ph9(), ch9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
