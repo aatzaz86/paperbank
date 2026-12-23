@@ -62,8 +62,9 @@
      "sec": "3.4",
      "st": "cur",
      "key": "kick-stone-reaction",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G2",
       "2026-LHR-G1"
      ],
      "o": [
@@ -188,8 +189,9 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G2",
       "2026-LHR-G1"
      ],
      "o": [
@@ -286,8 +288,9 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G2",
       "2026-LHR-G1"
      ]
     },
@@ -342,8 +345,9 @@
      "sec": "3.4",
      "st": "cur",
      "key": "force-10kg-2ms2",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G2",
       "2026-LHR-G1"
      ]
     },
@@ -595,8 +599,9 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G2",
       "2026-LHR-G1"
      ]
     },
@@ -625,8 +630,9 @@
      "sec": "2.12",
      "st": "cur",
      "key": "car-velocity-5s",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-LHR-G2",
       "2026-LHR-G1"
      ],
      "marks": 5,
@@ -692,6 +698,705 @@
      "asked": 1,
      "papers": [
       "2026-LHR-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-LHR-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Lahore",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-LHR-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "Which one of the following is a non-contact force?",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "non-contact-force",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "Friction",
+      "Air resistance",
+      "Electrostatic force",
+      "Tension in a string"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-LHR-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "At which temperature are the Celsius and Fahrenheit scales the same?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "celsius-fahrenheit-equal",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "-45°",
+      "+45°",
+      "45°",
+      "-40°"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-LHR-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Maximum work is done when the angle between force F and displacement d is",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "max-work-angle",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "90°",
+      "30°",
+      "60°",
+      "0°"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-LHR-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "A ball is dropped from a height. The distance covered by it in the first one second will be",
+     "ch": 2,
+     "sec": "2.13",
+     "st": "cur",
+     "key": "free-fall-first-second",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "2 m",
+      "16 m",
+      "5 m",
+      "1 m"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-LHR-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "The density of aluminium is",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "aluminium-density",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "2700 kgm⁻³",
+      "2420 kgm⁻³",
+      "1000 kgm⁻³",
+      "800 kgm⁻³"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Force is studied in which branch of science?",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "force-branch",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "Physical science",
+      "Life science",
+      "Social science",
+      "Biological science"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "When we kick a stone with our foot, we get hurt. The reason is",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "kick-stone-reaction",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Inertia",
+      "Elasticity",
+      "Momentum",
+      "Reaction"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-LHR-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Two forces of 3 N and 4 N act on a particle at the same time. The resultant force on the particle will be",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "resultant-3-4",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "1 N",
+      "Between 1 N and 7 N",
+      "5 N",
+      "7 N"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-LHR-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "The value of sin 90° is",
+     "ch": 4,
+     "sec": "4.4",
+     "st": "cur",
+     "key": "sin-90",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "1",
+      "0",
+      "0.866",
+      "0.5"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Which one of the following is not a magnetic material?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "non-magnetic-material",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Aluminium",
+      "Cobalt",
+      "Nickel",
+      "Iron"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-LHR-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Which of the given lengths represents the thickness of a page of this book?",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "cur",
+     "key": "page-thickness",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "6 × 10⁻²⁵ m",
+      "1 × 10⁻⁴ m",
+      "1.2 × 10⁻¹⁵ m",
+      "4 × 10⁻² m"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-LHR-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The value of pressure at the centre of the sun is",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "sun-centre-pressure",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "3 × 10¹⁶ Pa",
+      "2 × 10¹⁸ Pa",
+      "2 × 10¹⁶ Pa",
+      "3 × 10¹⁸ Pa"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Write the uses of a measuring tape and a metre rule.",
+     "ch": 1,
+     "sec": "1.5",
+     "st": "cur",
+     "key": "tape-metre-rule-use",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Why is a standard unit necessary for the correct measurement of a quantity?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "standard-unit-need",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Why is it necessary to fix a unit for measuring a quantity?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "fix-unit-need",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Give five examples each of scalar and vector quantities.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "scalar-vector-examples",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Is it possible that the velocity of a body is zero at some instant but its acceleration is not zero? If yes, give one such situation.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "zero-velocity-nonzero-accel",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Why is Newton's first law of motion not verified on the earth?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "first-law-not-verified-earth",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "You are sitting in a car; when it suddenly starts moving from rest, you are pressed back towards the back of the seat. Why?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "car-start-pushed-back",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "A 10 kg block is moving with an acceleration of 2 ms⁻² on a frictionless horizontal surface. Find the force acting on the block.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "force-10kg-2ms2",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define moment of force. Prove that τ = r F sin θ, where θ is the angle between r and F.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "moment-prove-formula",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "What is the line of action of a force?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "line-of-action",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "A car passes through two turns of different radii at the same speed. On the turn of which radius does a greater centripetal force act on it? Prove your answer.",
+     "ch": 4,
+     "sec": "4.13",
+     "st": "cur",
+     "key": "centripetal-radius-compare",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "A truck of 3000 kg is moving on a road with a uniform velocity of 54 km h⁻¹. Find its kinetic energy.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "truck-ke-337500",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What is meant by the efficiency of a working system? Why can the efficiency of a system not be 100 percent?",
+     "ch": 5,
+     "sec": "5.8",
+     "st": "cur",
+     "key": "efficiency-not-100",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "A car is moving with a uniform speed on a circular road. Is its kinetic energy changing?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "circular-uniform-ke",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "What is the relation between the pressure of a liquid and the depth of the liquid?",
+     "ch": 6,
+     "sec": "6.5",
+     "st": "cur",
+     "key": "pressure-depth-relation",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "What do you mean by the elasticity of a solid object?",
+     "ch": 6,
+     "sec": "6.1",
+     "st": "cur",
+     "key": "elasticity-solid",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is meant by absolute zero?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "absolute-zero",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Which thermometric property is used in a gas thermometer?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "gas-thermometer-property",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "What will a temperature of 30 °C be on the Fahrenheit scale?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "30c-to-fahrenheit",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What is meant by magnetisation?",
+     "ch": 8,
+     "sec": "8.9",
+     "st": "cur",
+     "key": "magnetisation-define",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "What is the correct test to identify a magnet?",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "magnet-identify-test",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What is meant by temporary and permanent magnets?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "temporary-permanent-magnet",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "State three tasks in which science is used.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "science-uses-three",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Is a scientific theory an absolute truth? Explain briefly.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "theory-absolute-truth",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-LHR-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define impulse. Derive the relation between momentum and impulse.",
+     "ch": 3,
+     "sec": "3.9",
+     "st": "cur",
+     "key": "impulse-momentum-relation",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-LHR-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A car crosses the green signal of moving traffic with a velocity of 5 ms⁻¹. Then it starts moving with an acceleration of 1.5 ms⁻². What will be the velocity of the car after 5 seconds?",
+     "ch": 2,
+     "sec": "2.12",
+     "st": "cur",
+     "key": "car-velocity-5s",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-LHR-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Write a detailed note on the hydraulic press.",
+     "ch": 6,
+     "sec": "6.9",
+     "st": "cur",
+     "key": "hydraulic-press-note",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-LHR-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A 10 kg box is pushed through 15 m up a ramp (slope) by applying a force of 80 N. If the box gains a height of 5 m during this, what will be the efficiency of the system?",
+     "ch": 5,
+     "sec": "5.8",
+     "st": "cur",
+     "key": "ramp-efficiency",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-LHR-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is the scope of physics?",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "scope-of-physics",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-LHR-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "The temperature of a normal human body on the Fahrenheit scale is 98.6 °F. Convert it into the Celsius and Kelvin scales.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "body-temp-convert",
+     "asked": 1,
+     "papers": [
+      "2026-LHR-G2"
      ],
      "marks": 5,
      "part": "b"
