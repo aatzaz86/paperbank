@@ -23,7 +23,7 @@ def build(subject, papers):
             d["key"] = key(d)
             seen.setdefault(d["key"], []).append(pid)
             items.append(d)
-        year, g = pid.split("-")
+        parts = pid.split("-"); year = parts[0]; g = parts[-1]
         if subject == "islamiat":
             # the 2026 papers had 20 MCQs in 30 minutes; same tasks as 2027
             pass
