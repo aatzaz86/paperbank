@@ -20,12 +20,13 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-define",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-LHR-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Total kinetic energy of the molecules",
@@ -66,12 +67,13 @@
      "sec": "3.4",
      "st": "cur",
      "key": "kick-stone-reaction",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-MUL-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Inertia",
@@ -159,11 +161,12 @@
      "sec": "6.9",
      "st": "cur",
      "key": "hydraulic-press-principle",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Hooke's law",
@@ -182,13 +185,14 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Always less than one",
@@ -207,7 +211,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -216,7 +220,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Cobalt",
@@ -318,12 +324,13 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -368,11 +375,12 @@
      "sec": "2.7",
      "st": "cur",
      "key": "distance-speed-time-graph",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -448,13 +456,14 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -562,10 +571,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "thermometer-thin-walls",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-LHR-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -664,12 +674,13 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-RWP-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -716,10 +727,11 @@
      "sec": "4.9",
      "st": "cur",
      "key": "first-condition-equilibrium",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ],
      "marks": 4,
      "part": "a"
@@ -765,10 +777,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "25c-to-f-k",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-RWP-G1",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G2"
      ],
      "marks": 5,
      "part": "b"
@@ -791,12 +804,13 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-define",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-LHR-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Total kinetic energy of the molecules",
@@ -815,14 +829,15 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "mv²/r",
@@ -841,7 +856,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -850,7 +865,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Cobalt",
@@ -911,10 +928,11 @@
      "sec": "1.3",
      "st": "cur",
      "key": "femtometre",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "10⁻⁹ m",
@@ -954,10 +972,11 @@
      "sec": "4.10",
      "st": "cur",
      "key": "stable-cg-lowest",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-MUL-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G2"
      ],
      "o": [
       "Lowest position",
@@ -1085,10 +1104,11 @@
      "sec": "1.8",
      "st": "cur",
      "key": "wide-vessel-meniscus",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -1115,11 +1135,12 @@
      "sec": "2.7",
      "st": "cur",
      "key": "distance-speed-time-graph",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -1164,11 +1185,12 @@
      "sec": "3.8",
      "st": "cur",
      "key": "terminal-velocity",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-RWP-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -1231,13 +1253,14 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -1278,9 +1301,10 @@
      "sec": "5.3",
      "st": "cur",
      "key": "energy-conversion-ball-window",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -1369,11 +1393,12 @@
      "sec": "8.1",
      "st": "cur",
      "key": "magnetic-materials-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-GUJ-G2",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -1444,9 +1469,10 @@
      "sec": "3.10",
      "st": "cur",
      "key": "momentum-conservation-explain",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G1",
+      "2026-DGK-G2",
       "2025-G1"
      ],
      "marks": 4,
@@ -1686,11 +1712,12 @@
      "sec": "9.5",
      "st": "cur",
      "key": "scientific-method-final-truth",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Law",
@@ -1709,7 +1736,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -1718,7 +1745,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Cobalt",
@@ -1737,12 +1766,13 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-define",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-LHR-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Total kinetic energy of the molecules",
@@ -1838,10 +1868,11 @@
      "sec": "1.8",
      "st": "cur",
      "key": "wide-vessel-meniscus",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -1899,12 +1930,13 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -1948,12 +1980,13 @@
      "sec": "4.3",
      "st": "cur",
      "key": "line-of-action",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -2023,9 +2056,10 @@
      "sec": "5.8",
      "st": "cur",
      "key": "ideal-machine",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -2097,10 +2131,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "thermometer-thin-walls",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-LHR-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -2129,10 +2164,11 @@
      "sec": "8.6",
      "st": "cur",
      "key": "permanent-electromagnet-uses",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -2144,11 +2180,12 @@
      "sec": "8.1",
      "st": "cur",
      "key": "magnetic-materials-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-GUJ-G2",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -2371,10 +2408,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "ice-melting-kelvin",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-MUL-G1"
+      "2026-MUL-G1",
+      "2026-DGK-G2"
      ],
      "o": [
       "-273",
@@ -2393,7 +2431,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -2402,7 +2440,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Cobalt",
@@ -2467,11 +2507,12 @@
      "sec": "2.13",
      "st": "cur",
      "key": "free-fall-first-second",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-RWP-G1",
       "2026-MUL-G1",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "5 m",
@@ -2490,12 +2531,13 @@
      "sec": "3.4",
      "st": "cur",
      "key": "kick-stone-reaction",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-MUL-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Inertia",
@@ -2535,14 +2577,15 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "rF",
@@ -2561,9 +2604,10 @@
      "sec": "4.4",
      "st": "cur",
      "key": "sin-30",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-MUL-G1"
+      "2026-MUL-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "0.5",
@@ -2599,9 +2643,10 @@
      "sec": "1.5",
      "st": "cur",
      "key": "broken-scale-end",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-MUL-G1"
+      "2026-MUL-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -2818,11 +2863,12 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-vs-internal-energy",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-RWP-G1",
       "2026-MUL-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -2849,10 +2895,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "kelvin-no-negative",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-MUL-G1"
+      "2026-MUL-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -3051,10 +3098,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "ice-melting-kelvin",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-MUL-G1"
+      "2026-MUL-G1",
+      "2026-DGK-G2"
      ],
      "o": [
       "Zero",
@@ -3186,12 +3234,13 @@
      "sec": "3.4",
      "st": "cur",
      "key": "kick-stone-reaction",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-MUL-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Inertia",
@@ -3231,11 +3280,12 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-quantity",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Distance",
@@ -3277,14 +3327,15 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "rF",
@@ -3303,12 +3354,13 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Kinetic",
@@ -3327,10 +3379,11 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-measure",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -3422,12 +3475,13 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -3580,10 +3634,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "kelvin-no-negative",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-MUL-G1"
+      "2026-MUL-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -3595,10 +3650,11 @@
      "sec": "9.3",
      "st": "cur",
      "key": "sun-matter-same",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-RWP-G2"
+      "2026-RWP-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -3712,11 +3768,13 @@
      "sec": "2.6",
      "st": "cur",
      "key": "truck-accel-50s",
-     "asked": 3,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -3871,13 +3929,14 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Always less than one",
@@ -3941,11 +4000,12 @@
      "sec": "5.1",
      "st": "cur",
      "key": "max-work-angle",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "0°",
@@ -4034,7 +4094,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -4043,7 +4103,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Cobalt",
@@ -4062,11 +4124,12 @@
      "sec": "9.5",
      "st": "cur",
      "key": "scientific-method-final-truth",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Hypothesis",
@@ -4225,12 +4288,13 @@
      "sec": "4.3",
      "st": "cur",
      "key": "line-of-action",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -4299,13 +4363,14 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -4375,14 +4440,15 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -4394,10 +4460,11 @@
      "sec": "8.5",
      "st": "cur",
      "key": "magnetic-field-of-magnet",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G1",
-      "2026-RWP-G2"
+      "2026-RWP-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -4691,11 +4758,12 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-quantity",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Distance",
@@ -4714,11 +4782,12 @@
      "sec": "2.13",
      "st": "cur",
      "key": "free-fall-first-second",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-RWP-G1",
       "2026-MUL-G1",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "5 m",
@@ -4805,12 +4874,13 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Kinetic",
@@ -5081,10 +5151,11 @@
      "sec": "7.2",
      "st": "cur",
      "key": "liquid-temp-increase-effect",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-RWP-G1",
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -5096,11 +5167,12 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-vs-internal-energy",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-RWP-G1",
       "2026-MUL-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -5159,12 +5231,13 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-RWP-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -5208,11 +5281,13 @@
      "sec": "2.6",
      "st": "cur",
      "key": "truck-accel-50s",
-     "asked": 3,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -5277,10 +5352,797 @@
      "sec": "7.3",
      "st": "cur",
      "key": "25c-to-f-k",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-RWP-G1",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-DGK-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Dera Ghazi Khan",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-DGK-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "On what does inertia depend?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "inertia-depends-on",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Force",
+      "Net force",
+      "Mass",
+      "Velocity"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-DGK-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Centripetal force is",
+     "ch": 4,
+     "sec": "4.13",
+     "st": "cur",
+     "key": "centripetal-formula",
+     "asked": 7,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-MUL-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G2",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "rF",
+      "rF cos θ",
+      "mv²/r",
+      "mv/r²"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-DGK-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "sin 30° will be equal to",
+     "ch": 4,
+     "sec": "4.4",
+     "st": "cur",
+     "key": "sin-30",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G1",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "0.866",
+      "0.5",
+      "0",
+      "1"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The SI unit of power is",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "cur",
+     "key": "power-unit",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Watt",
+      "Joule",
+      "Second",
+      "Newton"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-DGK-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "When a spring is compressed, which type of energy is stored in it?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "spring-compressed-energy",
+     "asked": 5,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-SGD-G2",
+      "2026-RWP-G1",
+      "2026-FSD-G2",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Kinetic",
+      "Potential",
+      "Internal",
+      "Thermal"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The density of air in kgm⁻³ is",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "air-density",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "1.3",
+      "800",
+      "2700",
+      "1000"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-DGK-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "What is heat?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "heat-define",
+     "asked": 5,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G1",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Total kinetic energy of the molecules",
+      "Energy in the process of transfer",
+      "Internal energy",
+      "Work done by the molecules"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "Which one of the following is not a magnetic material?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "non-magnetic-material",
+     "asked": 10,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-MUL-G1",
+      "2026-LHR-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G2",
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Cobalt",
+      "Iron",
+      "Aluminium",
+      "Nickel"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-DGK-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "What is the final truth of the scientific method?",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "scientific-method-final-truth",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-FSD-G2",
+      "2026-FSD-G1",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Hypothesis",
+      "Experiment",
+      "Theory",
+      "Law"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-DGK-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "One femtometre is equal to",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "femtometre",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "10⁻⁹ m",
+      "10⁻¹⁵ m",
+      "10⁹ m",
+      "10¹⁵ m"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "The ratio of the numerical values of displacement and distance is",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "cur",
+     "key": "displacement-distance-ratio",
+     "asked": 6,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Always less than one",
+      "Always equal to one",
+      "Always greater than one",
+      "Equal to or less than one"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-DGK-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "When we kick a stone with our foot, we get hurt. What is the reason for it?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "kick-stone-reaction",
+     "asked": 5,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-MUL-G1",
+      "2026-LHR-G2",
+      "2026-LHR-G1",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Inertia",
+      "Elasticity",
+      "Momentum",
+      "Reaction"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Can a non-physical quantity be measured? If yes, how?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "non-physical-measure",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-MUL-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Name three base quantities and three derived quantities.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "three-base-three-derived",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "The end of a metre scale is broken. Where will you place it to measure the length of a pencil?",
+     "ch": 1,
+     "sec": "1.5",
+     "st": "cur",
+     "key": "broken-scale-end",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "Give five examples each of scalar and vector quantities.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "scalar-vector-examples",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "What are a distance-time graph and a speed-time graph?",
+     "ch": 2,
+     "sec": "2.7",
+     "st": "cur",
+     "key": "distance-speed-time-graph",
+     "asked": 4,
+     "papers": [
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "What changes can a force bring about in motion?",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "force-changes-motion",
+     "asked": 5,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-GUJ-G2",
+      "2026-FSD-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Define friction.",
+     "ch": 3,
+     "sec": "3.8",
+     "st": "cur",
+     "key": "friction-define",
+     "asked": 2,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "Define the terminal velocity of an object.",
+     "ch": 3,
+     "sec": "3.8",
+     "st": "cur",
+     "key": "terminal-velocity",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G2",
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "A force of 160 N acts on a wooden box at an angle of 60° with the horizontal direction. Find its x-component.",
+     "ch": 4,
+     "sec": "4.4",
+     "st": "cur",
+     "key": "force-160N-xcomponent",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "What is the line of action of a force?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "line-of-action",
+     "asked": 5,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-FSD-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Why can a body moving with acceleration not be said to be in a state of equilibrium?",
+     "ch": 4,
+     "sec": "4.8",
+     "st": "cur",
+     "key": "accelerating-not-equilibrium",
+     "asked": 6,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "What is meant by power? Define its SI unit.",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "cur",
+     "key": "power-meaning-si-unit",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "What is meant by chemical potential energy?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "chemical-potential-energy",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "While playing cricket in the street, a ball strikes a window and breaks the glass. Describe the change of energy into its different forms in this event.",
+     "ch": 5,
+     "sec": "5.3",
+     "st": "cur",
+     "key": "energy-conversion-ball-window",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Which liquids form layers when mixed together?",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "liquids-layers",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Why do we not feel atmospheric pressure?",
+     "ch": 6,
+     "sec": "6.6",
+     "st": "cur",
+     "key": "not-feel-atm-pressure",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "If the expansion of glass is more than that of mercury, can we make a mercury thermometer?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "glass-expansion-mercury",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What effect does increasing the temperature of a liquid have on it?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "liquid-temp-increase-effect",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Why is there no negative number (temperature) on the Kelvin scale?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "kelvin-no-negative",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-MUL-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "Define magnetic materials.",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "magnetic-materials-define",
+     "asked": 4,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "How many poles does a magnet have? Write their names.",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "magnet-poles-count-names",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What are temporary and permanent magnets?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "temporary-permanent-magnet",
+     "asked": 7,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Explain in your own words what science is.",
+     "ch": 9,
+     "sec": "9.1",
+     "st": "cur",
+     "key": "science-define-own-words",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Is a scientific theory an absolute truth? Explain briefly.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "theory-absolute-truth",
+     "asked": 5,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
+      "2026-LHR-G2",
+      "2026-LHR-G1",
+      "2026-DGK-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Write four examples of contact forces in detail.",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "contact-forces-four-examples",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-DGK-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A truck starts moving from rest. It attains a velocity of 90 km h⁻¹ in 50 seconds. Find its average acceleration.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "truck-accel-50s",
+     "asked": 5,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1",
+      "2026-GUJ-G2",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-DGK-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "State the first condition of equilibrium and explain it.",
+     "ch": 4,
+     "sec": "4.9",
+     "st": "cur",
+     "key": "first-condition-equilibrium",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-LHR-G1",
+      "2026-DGK-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-DGK-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "An engine lifts 100 kg of water to a height of 80 metres in 25 seconds. What will be the power of the engine?",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "cur",
+     "key": "engine-power-100kg",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-DGK-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-DGK-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Write any four uses of permanent magnets.",
+     "ch": 8,
+     "sec": "8.6",
+     "st": "cur",
+     "key": "permanent-magnet-four-uses",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-DGK-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "The temperature of a normal human body on the Fahrenheit scale is 98.6 °F. Convert it into the Celsius and Kelvin scales.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "body-temp-convert",
+     "asked": 4,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -5303,10 +6165,11 @@
      "sec": "3.1",
      "st": "cur",
      "key": "non-contact-force",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Friction",
@@ -5347,11 +6210,12 @@
      "sec": "5.1",
      "st": "cur",
      "key": "max-work-angle",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "90°",
@@ -5370,11 +6234,12 @@
      "sec": "2.13",
      "st": "cur",
      "key": "free-fall-first-second",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-RWP-G1",
       "2026-MUL-G1",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "2 m",
@@ -5436,12 +6301,13 @@
      "sec": "3.4",
      "st": "cur",
      "key": "kick-stone-reaction",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-MUL-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Inertia",
@@ -5483,9 +6349,10 @@
      "sec": "4.4",
      "st": "cur",
      "key": "sin-90",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "1",
@@ -5504,7 +6371,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -5513,7 +6380,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Aluminium",
@@ -5588,12 +6457,13 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -5620,9 +6490,10 @@
      "sec": "2.1",
      "st": "cur",
      "key": "scalar-vector-examples",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -5648,10 +6519,11 @@
      "sec": "3.4",
      "st": "cur",
      "key": "first-law-not-verified-earth",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -5663,9 +6535,10 @@
      "sec": "3.4",
      "st": "cur",
      "key": "car-start-pushed-back",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -5709,12 +6582,13 @@
      "sec": "4.3",
      "st": "cur",
      "key": "line-of-action",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -5770,11 +6644,12 @@
      "sec": "5.2",
      "st": "cur",
      "key": "circular-uniform-ke",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -5892,14 +6767,15 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -5927,12 +6803,13 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-RWP-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6026,11 +6903,12 @@
      "sec": "7.3",
      "st": "cur",
      "key": "body-temp-convert",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -6120,7 +6998,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -6129,7 +7007,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Iron",
@@ -6148,10 +7028,11 @@
      "sec": "1.3",
      "st": "cur",
      "key": "femtometre",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "10⁻⁹ m",
@@ -6170,11 +7051,12 @@
      "sec": "6.9",
      "st": "cur",
      "key": "hydraulic-press-principle",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Hooke's law",
@@ -6237,9 +7119,10 @@
      "sec": "5.7",
      "st": "cur",
      "key": "power-unit",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Joule",
@@ -6258,13 +7141,14 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Always less than one",
@@ -6329,9 +7213,10 @@
      "sec": "1.2",
      "st": "cur",
      "key": "three-base-three-derived",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6372,11 +7257,12 @@
      "sec": "2.7",
      "st": "cur",
      "key": "distance-speed-time-graph",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6402,12 +7288,13 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6486,13 +7373,14 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6519,12 +7407,13 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -6626,11 +7515,12 @@
      "sec": "8.1",
      "st": "cur",
      "key": "magnetic-materials-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-GUJ-G2",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6642,14 +7532,15 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -6690,9 +7581,10 @@
      "sec": "9.2",
      "st": "cur",
      "key": "science-define-two-groups",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -6721,11 +7613,13 @@
      "sec": "2.6",
      "st": "cur",
      "key": "truck-accel-50s",
-     "asked": 3,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -6813,11 +7707,12 @@
      "sec": "9.5",
      "st": "cur",
      "key": "scientific-method-final-truth",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Hypothesis",
@@ -6836,7 +7731,7 @@
      "sec": "8.1",
      "st": "cur",
      "key": "non-magnetic-material",
-     "asked": 8,
+     "asked": 10,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G1",
@@ -6845,7 +7740,9 @@
       "2026-GUJ-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Cobalt",
@@ -6909,12 +7806,13 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Kinetic",
@@ -6978,14 +7876,15 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "rF",
@@ -7073,11 +7972,12 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-quantity",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Distance",
@@ -7268,12 +8168,13 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -7299,11 +8200,12 @@
      "sec": "5.2",
      "st": "cur",
      "key": "circular-uniform-ke",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -7376,11 +8278,12 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-vs-internal-energy",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-RWP-G1",
       "2026-MUL-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -7547,11 +8450,12 @@
      "sec": "7.3",
      "st": "cur",
      "key": "body-temp-convert",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -7665,10 +8569,11 @@
      "sec": "4.10",
      "st": "cur",
      "key": "stable-cg-lowest",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-MUL-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G2"
      ],
      "o": [
       "Highest position",
@@ -7687,14 +8592,15 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "F = ma",
@@ -7737,11 +8643,12 @@
      "sec": "6.9",
      "st": "cur",
      "key": "hydraulic-press-principle",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Pascal's law",
@@ -7825,9 +8732,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "graph-data-analysis",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Collecting data",
@@ -7860,12 +8768,13 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -7877,10 +8786,11 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-measure",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -7937,10 +8847,11 @@
      "sec": "3.9",
      "st": "cur",
      "key": "impulse-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-RWP-G2",
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -7988,12 +8899,13 @@
      "sec": "4.3",
      "st": "cur",
      "key": "line-of-action",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8020,11 +8932,12 @@
      "sec": "5.2",
      "st": "cur",
      "key": "circular-uniform-ke",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -8036,12 +8949,13 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -8099,10 +9013,11 @@
      "sec": "7.2",
      "st": "cur",
      "key": "liquid-temp-increase-effect",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-RWP-G1",
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8147,14 +9062,15 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8198,9 +9114,10 @@
      "sec": "9.1",
      "st": "cur",
      "key": "science-define-own-words",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8309,11 +9226,12 @@
      "sec": "7.3",
      "st": "cur",
      "key": "body-temp-convert",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -8359,11 +9277,12 @@
      "sec": "5.1",
      "st": "cur",
      "key": "max-work-angle",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "0°",
@@ -8382,12 +9301,13 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
       "2026-RWP-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Kinetic",
@@ -8533,13 +9453,14 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Always less than one",
@@ -8558,10 +9479,11 @@
      "sec": "3.1",
      "st": "cur",
      "key": "non-contact-force",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ],
      "o": [
       "Friction",
@@ -8580,12 +9502,13 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-define",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-LHR-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ],
      "o": [
       "Total kinetic energy of the molecules",
@@ -8677,10 +9600,11 @@
      "sec": "3.4",
      "st": "cur",
      "key": "first-law-not-verified-earth",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-LHR-G2"
+      "2026-LHR-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -8692,9 +9616,10 @@
      "sec": "3.8",
      "st": "cur",
      "key": "friction-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SGD-G2"
+      "2026-SGD-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8706,11 +9631,12 @@
      "sec": "3.8",
      "st": "cur",
      "key": "terminal-velocity",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-RWP-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8905,10 +9831,11 @@
      "sec": "8.6",
      "st": "cur",
      "key": "permanent-electromagnet-uses",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -8920,14 +9847,15 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -8956,9 +9884,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "untestable-hypothesis",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SGD-G2"
+      "2026-SGD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9005,10 +9934,11 @@
      "sec": "4.9",
      "st": "cur",
      "key": "first-condition-equilibrium",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ],
      "marks": 4,
      "part": "a"
@@ -9245,13 +10175,14 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "Always less than one",
@@ -9314,14 +10245,15 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G1"
      ],
      "o": [
       "rF",
@@ -9392,12 +10324,13 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9440,11 +10373,12 @@
      "sec": "3.8",
      "st": "cur",
      "key": "terminal-velocity",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-RWP-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -9456,10 +10390,11 @@
      "sec": "3.9",
      "st": "cur",
      "key": "impulse-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-RWP-G2",
-      "2026-MUL-G2"
+      "2026-MUL-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9471,12 +10406,13 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SWL-G1",
       "2026-RWP-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G1"
+      "2026-FSD-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -9523,13 +10459,14 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
-      "2026-GUJ-G1"
+      "2026-GUJ-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -9541,12 +10478,13 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
-      "2026-FSD-G2"
+      "2026-FSD-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9634,10 +10572,11 @@
      "sec": "9.3",
      "st": "cur",
      "key": "sun-matter-same",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-RWP-G2"
+      "2026-RWP-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9664,14 +10603,15 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 6,
+     "asked": 7,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
-      "2026-GUJ-G2"
+      "2026-GUJ-G2",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -9683,10 +10623,11 @@
      "sec": "8.5",
      "st": "cur",
      "key": "magnetic-field-of-magnet",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G1",
-      "2026-RWP-G2"
+      "2026-RWP-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9698,9 +10639,10 @@
      "sec": "8.7",
      "st": "cur",
      "key": "circuit-breaker-purpose",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-RWP-G2"
+      "2026-RWP-G2",
+      "2026-DGK-G2"
      ]
     },
     {
@@ -9729,12 +10671,13 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-RWP-G2",
       "2026-RWP-G1",
       "2026-LHR-G2",
-      "2026-LHR-G1"
+      "2026-LHR-G1",
+      "2026-DGK-G1"
      ]
     },
     {
@@ -9794,9 +10737,10 @@
      "sec": "5.7",
      "st": "cur",
      "key": "engine-power-100kg",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-RWP-G2"
+      "2026-RWP-G2",
+      "2026-DGK-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -9833,6 +10777,771 @@
       "2026-SGD-G1",
       "2026-RWP-G2",
       "2026-MUL-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-DGK-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Dera Ghazi Khan",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-DGK-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "A hydraulic press is based on the principle of",
+     "ch": 6,
+     "sec": "6.9",
+     "st": "cur",
+     "key": "hydraulic-press-principle",
+     "asked": 4,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "Pascal's law",
+      "Hooke's law",
+      "Conservation of energy",
+      "Conservation of momentum"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-DGK-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "A motor tyre has a pressure (in pascal) of",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "tyre-pressure",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "2 × 10¹⁶",
+      "2 × 10⁵",
+      "2 × 10¹¹",
+      "4 × 10⁴"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "Maximum work is done when the angle between force F and displacement d is",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "max-work-angle",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-SGD-G1",
+      "2026-LHR-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "30°",
+      "60°",
+      "0°",
+      "90°"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-DGK-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "In stable equilibrium, the centre of gravity of a body is at the",
+     "ch": 4,
+     "sec": "4.10",
+     "st": "cur",
+     "key": "stable-cg-lowest",
+     "asked": 3,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-GUJ-G1",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "Lowest position",
+      "Highest position",
+      "Any position",
+      "Outside the body"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-DGK-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "Sin 90° is equal to",
+     "ch": 4,
+     "sec": "4.4",
+     "st": "cur",
+     "key": "sin-90",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "0",
+      "1/2",
+      "1/√2",
+      "1"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-DGK-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Which one of the following is a non-contact force?",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "non-contact-force",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-LHR-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "Electrostatic force",
+      "Air resistance",
+      "Friction",
+      "Tension in a string"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-DGK-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "The unit of momentum is",
+     "ch": 3,
+     "sec": "3.9",
+     "st": "cur",
+     "key": "momentum-unit",
+     "asked": 3,
+     "papers": [
+      "2026-DGK-G2",
+      "2024-G2",
+      "2022-G2"
+     ],
+     "o": [
+      "Newton metre",
+      "Newton second",
+      "Newton kilogram metre per second",
+      "Newton metre per second"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "A ball is dropped from a tower. The distance covered by it in the first one second will be",
+     "ch": 2,
+     "sec": "2.13",
+     "st": "cur",
+     "key": "free-fall-first-second",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1",
+      "2026-LHR-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "10 m",
+      "50 m",
+      "5 m",
+      "100 m"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-DGK-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "Which of the following quantities is a non-physical quantity?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "non-physical-quantity",
+     "asked": 4,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1",
+      "2026-FSD-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "Distance",
+      "Density",
+      "Temperature",
+      "Colour"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-DGK-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "A graph of organised data is an example of",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "graph-data-analysis",
+     "asked": 2,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "Collecting data",
+      "Establishing a hypothesis",
+      "Asking a question",
+      "Analysing data"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-DGK-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Which one of the following is not a magnetic material?",
+     "ch": 8,
+     "sec": "8.1",
+     "st": "cur",
+     "key": "non-magnetic-material",
+     "asked": 10,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-MUL-G1",
+      "2026-LHR-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G2",
+      "2026-FSD-G1",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
+     ],
+     "o": [
+      "Cobalt",
+      "Iron",
+      "Aluminium",
+      "Nickel"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-DGK-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "On the Kelvin scale, the melting-point temperature of ice is",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "ice-melting-kelvin",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-MUL-G1",
+      "2026-DGK-G2"
+     ],
+     "o": [
+      "Zero",
+      "+273",
+      "32",
+      "-273"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Write the following in scientific notation: (a) 0.00534 m (b) 18600 s",
+     "ch": 1,
+     "sec": "1.4",
+     "st": "cur",
+     "key": "sci-notation-write2",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Why is a standard unit necessary for the correct measurement of a quantity?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "standard-unit-need",
+     "asked": 5,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-LHR-G1",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Why is it difficult to observe the curved surface (meniscus) of water present in a wide vessel?",
+     "ch": 1,
+     "sec": "1.8",
+     "st": "cur",
+     "key": "wide-vessel-meniscus",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-FSD-G1",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "A bus is moving at a speed of 30 metres per second. It stops in 6 seconds. Find its acceleration.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "bus-decel-30ms-6s",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Give three examples each of scalar and vector quantities.",
+     "ch": 2,
+     "sec": "2.1",
+     "st": "cur",
+     "key": "scalar-vector-three-examples",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Define the impulse of a force.",
+     "ch": 3,
+     "sec": "3.9",
+     "st": "cur",
+     "key": "impulse-define",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Why is Newton's first law of motion not verified on the earth?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "first-law-not-verified-earth",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-LHR-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "You are sitting in a car; when it suddenly starts moving from rest, you are pressed back towards the back of the seat. Why?",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "car-start-pushed-back",
+     "asked": 2,
+     "papers": [
+      "2026-LHR-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "What is the difference between stable equilibrium and unstable equilibrium?",
+     "ch": 4,
+     "sec": "4.10",
+     "st": "cur",
+     "key": "stable-unstable-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define centripetal force and write its formula.",
+     "ch": 4,
+     "sec": "4.13",
+     "st": "cur",
+     "key": "centripetal-define-formula",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "What is meant by a rigid body?",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "rigid-body-meaning",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "A person does 200 J of work to push a body through 5 metres. Find the force applied by him.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "work-200J-5m-force",
+     "asked": 5,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-GUJ-G2",
+      "2026-FSD-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "A car is moving with a uniform speed on a circular road. Is its kinetic energy changing?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "circular-uniform-ke",
+     "asked": 4,
+     "papers": [
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-FSD-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "What do you know about an ideal machine?",
+     "ch": 5,
+     "sec": "5.8",
+     "st": "cur",
+     "key": "ideal-machine",
+     "asked": 2,
+     "papers": [
+      "2026-FSD-G1",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "If an object is lighter than a liquid, how will you find its volume?",
+     "ch": 1,
+     "sec": "1.8",
+     "st": "cur",
+     "key": "lighter-object-volume",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Define the density of a liquid.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "liquid-density-define",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is the difference between heat and internal energy?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "heat-vs-internal-energy",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1",
+      "2026-FSD-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Discuss whether the sun is made of the same matter as the earth.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "sun-matter-same",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Why are the walls of a thermometer bulb thin?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "thermometer-thin-walls",
+     "asked": 3,
+     "papers": [
+      "2026-LHR-G1",
+      "2026-FSD-G1",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "State some uses of permanent magnets and electromagnets.",
+     "ch": 8,
+     "sec": "8.6",
+     "st": "cur",
+     "key": "permanent-electromagnet-uses",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-FSD-G1",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define the magnetic field of a magnet.",
+     "ch": 8,
+     "sec": "8.5",
+     "st": "cur",
+     "key": "magnetic-field-of-magnet",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "For what purpose is a circuit breaker used?",
+     "ch": 8,
+     "sec": "8.7",
+     "st": "cur",
+     "key": "circuit-breaker-purpose",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Explain in your own words what science is. Name its two basic groups.",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "science-define-two-groups",
+     "asked": 2,
+     "papers": [
+      "2026-GUJ-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "If a hypothesis cannot be tested, is that hypothesis wrong? Explain.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "untestable-hypothesis",
+     "asked": 2,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-DGK-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-DGK-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "State and explain the principle of conservation of momentum.",
+     "ch": 3,
+     "sec": "3.10",
+     "st": "cur",
+     "key": "momentum-conservation-explain",
+     "asked": 3,
+     "papers": [
+      "2026-GUJ-G1",
+      "2026-DGK-G2",
+      "2025-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-DGK-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A truck starts moving from rest. It attains a velocity of 90 km h⁻¹ in 50 seconds. Find its average acceleration.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "truck-accel-50s",
+     "asked": 5,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1",
+      "2026-GUJ-G2",
+      "2026-DGK-G2",
+      "2026-DGK-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-DGK-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "What is meant by kinetic energy? Derive its formula.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "ke-meaning-derive",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-DGK-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "The dimensions of a brick are 20 cm × 10 cm × 5 cm. If its mass is 5 kg, find the maximum and minimum pressure that the brick can exert on a horizontal surface.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "brick-pressure-max-min",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-DGK-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "What is a magnetic field? Explain it with the help of magnetic field lines and also draw its diagram.",
+     "ch": 8,
+     "sec": "8.5",
+     "st": "cur",
+     "key": "magnetic-field-explain-diagram",
+     "asked": 1,
+     "papers": [
+      "2026-DGK-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-DGK-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "What will the temperatures equal to 25 °C be on the Fahrenheit and Kelvin scales?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "25c-to-f-k",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-LHR-G1",
+      "2026-DGK-G2"
      ],
      "marks": 5,
      "part": "b"
@@ -10540,9 +12249,10 @@
      "sec": "3.10",
      "st": "cur",
      "key": "momentum-conservation-explain",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-GUJ-G1",
+      "2026-DGK-G2",
       "2025-G1"
      ],
      "marks": 4,
@@ -12219,8 +13929,9 @@
      "sec": "3.9",
      "st": "cur",
      "key": "momentum-unit",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-DGK-G2",
       "2024-G2",
       "2022-G2"
      ],
@@ -15030,8 +16741,9 @@
      "sec": "3.9",
      "st": "cur",
      "key": "momentum-unit",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-DGK-G2",
       "2024-G2",
       "2022-G2"
      ],
