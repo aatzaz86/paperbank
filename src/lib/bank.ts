@@ -45,6 +45,7 @@ import fedTarjuma10 from "@/data/banks/federal-10-tarjuma.json";
 import sdPh9 from "@/data/banks/sindh-9-physics.json";
 import kpPh9 from "@/data/banks/kpk-9-physics.json";
 import kpCh9 from "@/data/banks/kpk-9-chemistry.json";
+import kpBio9 from "@/data/banks/kpk-9-biology.json";
 import sdCh9 from "@/data/banks/sindh-9-chemistry.json";
 import sdBio9 from "@/data/banks/sindh-9-biology.json";
 import sdM9 from "@/data/banks/sindh-9-mathematics.json";
@@ -214,6 +215,7 @@ const BANKS: Record<string, QuestionBank> = {
   "sindh-9-physics": sdPh9 as unknown as QuestionBank,
   "kpk-9-physics": kpPh9 as unknown as QuestionBank,
   "kpk-9-chemistry": kpCh9 as unknown as QuestionBank,
+  "kpk-9-biology": kpBio9 as unknown as QuestionBank,
   "sindh-9-chemistry": sdCh9 as unknown as QuestionBank,
   "sindh-9-biology": sdBio9 as unknown as QuestionBank,
   "sindh-9-mathematics": sdM9 as unknown as QuestionBank,

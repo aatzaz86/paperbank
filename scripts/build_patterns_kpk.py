@@ -56,8 +56,24 @@ def ch9():
                          "KP boards SSC Chemistry Grade-9 Table of Specification and model paper (BISE Malakand); KPTBB Chemistry 9")
 
 
+BIO9_UNITS = [(1, "Introduction to Biology"), (2, "Solving a Biological Problem"), (3, "Biodiversity"),
+              (4, "Cells and Tissues"), (5, "Cell Cycle"), (6, "Enzymes"), (7, "Bioenergetics"),
+              (8, "Nutrition"), (9, "Transport")]
+
+
+def bio9():
+    # KP SSC Biology 9: 65 marks. A: 12 MCQs (1 each). B: any 8 of 11 RRQs (4 each) = 32. C: any 3 of 4 ERQs (7 each) = 21.
+    # TOS (KP boards SSC Biology Grade-9 model paper / BISE Malakand); per-chapter allocation spread by chapter weight.
+    # ERQ (whole 7-mark) from chapters 4, 7, 8, 9 (attempt 3 of 4).
+    mcq = {1: 1, 2: 1, 3: 1, 4: 2, 5: 1, 6: 1, 7: 2, 8: 2, 9: 1}
+    short = {1: 1, 2: 1, 3: 1, 4: 2, 5: 1, 6: 1, 7: 1, 8: 2, 9: 1}
+    return chapter_paper("biology", "Biology", 9, BIO9_UNITS, 65, mcq, short, 11, 8, 4,
+                         [[4], [7], [8], [9]], 3, 7,
+                         "KP boards SSC Biology Grade-9 Table of Specification and model paper (BISE Malakand); KPTBB Biology 9")
+
+
 def build():
-    patterns = [ph9(), ch9()]
+    patterns = [ph9(), ch9(), bio9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
