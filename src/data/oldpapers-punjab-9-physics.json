@@ -135,9 +135,10 @@
      "sec": "1.8",
      "st": "cur",
      "key": "displacement-can-use",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ],
@@ -181,10 +182,11 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2"
      ],
@@ -233,8 +235,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "bullet-ke-2250",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2026-LHR-G1"
      ],
      "o": [
@@ -298,9 +301,10 @@
      "sec": "1.5",
      "st": "cur",
      "key": "scale-close-parallax",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-FSD-G1"
      ]
@@ -314,8 +318,9 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-LHR-G1"
@@ -347,8 +352,9 @@
      "sec": "4.2",
      "st": "cur",
      "key": "head-to-tail-rule",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ]
@@ -442,9 +448,10 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
       "2026-GUJ-G1"
@@ -459,10 +466,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -537,8 +545,10 @@
      "sec": "6.4",
      "st": "cur",
      "key": "force-vs-pressure",
-     "asked": 2,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ]
@@ -637,9 +647,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "hypothesis-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-FSD-G1"
      ]
@@ -653,8 +664,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 2,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
       "2026-LHR-G2",
       "2026-LHR-G1"
      ]
@@ -668,8 +681,9 @@
      "sec": "3.8",
      "st": "cur",
      "key": "reduce-friction",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-LHR-G1"
      ],
      "marks": 4,
@@ -751,8 +765,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "25c-to-f-k",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-LHR-G1"
      ],
      "marks": 5,
@@ -800,9 +815,10 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
@@ -960,8 +976,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "ke-velocity-double",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2"
@@ -1029,8 +1046,9 @@
      "sec": "3.10",
      "st": "cur",
      "key": "elastic-equal-mass-first-velocity",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-GUJ-G1"
      ],
      "o": [
@@ -1146,9 +1164,10 @@
      "sec": "3.8",
      "st": "cur",
      "key": "terminal-velocity",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-GUJ-G1"
      ]
     },
@@ -1176,10 +1195,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -1211,9 +1231,10 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
       "2026-GUJ-G1"
@@ -1331,8 +1352,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "30c-to-fahrenheit",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G1"
@@ -1363,8 +1385,9 @@
      "sec": "8.9",
      "st": "cur",
      "key": "magnetisation-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-LHR-G2",
       "2026-GUJ-G1"
      ]
@@ -1486,8 +1509,9 @@
      "sec": "8.2",
      "st": "cur",
      "key": "magnet-properties-two",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-GUJ-G1"
      ],
@@ -1829,9 +1853,10 @@
      "sec": "1.5",
      "st": "cur",
      "key": "scale-close-parallax",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-FSD-G1"
      ]
@@ -1874,9 +1899,10 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-FSD-G1"
      ]
@@ -2039,9 +2065,10 @@
      "sec": "7.2",
      "st": "cur",
      "key": "temperature-of-object-meaning",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-FSD-G1"
      ]
     },
@@ -2085,8 +2112,9 @@
      "sec": "8.5",
      "st": "cur",
      "key": "magnetic-lines-force",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-FSD-G1"
@@ -2132,9 +2160,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "hypothesis-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-FSD-G1"
      ]
@@ -2148,8 +2177,9 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-rejected-modified",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-FSD-G1"
      ]
     },
@@ -2317,10 +2347,11 @@
      "sec": "6.5",
      "st": "cur",
      "key": "pressure-same-depth-ratio",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ],
      "o": [
@@ -2436,8 +2467,9 @@
      "sec": "2.13",
      "st": "cur",
      "key": "free-fall-first-second",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1",
       "2026-LHR-G2"
      ],
@@ -2503,9 +2535,10 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
@@ -2696,8 +2729,9 @@
      "sec": "4.6",
      "st": "cur",
      "key": "principle-moments-state",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1"
      ]
     },
@@ -2755,8 +2789,9 @@
      "sec": "6.3",
      "st": "cur",
      "key": "iron-density-94g-12cm3",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ]
     },
@@ -2783,8 +2818,9 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-vs-internal-energy",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1",
       "2026-FSD-G2"
      ]
@@ -2842,8 +2878,9 @@
      "sec": "8.5",
      "st": "cur",
      "key": "magnetic-lines-force",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-FSD-G1"
@@ -2986,10 +3023,11 @@
      "sec": "7.3",
      "st": "cur",
      "key": "celsius-fahrenheit-equal-prove",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ],
      "marks": 5,
@@ -3035,9 +3073,10 @@
      "sec": "4.3",
      "st": "cur",
      "key": "moment-of-force-torque",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SWL-G1"
+      "2026-SWL-G1",
+      "2026-RWP-G1"
      ],
      "o": [
       "Moment arm",
@@ -3076,10 +3115,11 @@
      "sec": "6.5",
      "st": "cur",
      "key": "pressure-same-depth-ratio",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ],
      "o": [
@@ -3191,9 +3231,10 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-quantity",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-FSD-G2"
      ],
      "o": [
@@ -3213,9 +3254,10 @@
      "sec": "8.9",
      "st": "cur",
      "key": "magnetise-common-method",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2"
      ],
      "o": [
@@ -3235,9 +3277,10 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
@@ -3260,10 +3303,11 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
+      "2026-RWP-G1",
       "2026-FSD-G2"
      ],
      "o": [
@@ -3298,9 +3342,10 @@
      "sec": "1.5",
      "st": "cur",
      "key": "scale-close-parallax",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-FSD-G1"
      ]
@@ -3343,10 +3388,11 @@
      "sec": "2.6",
      "st": "cur",
      "key": "acceleration-define-unit",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-SGD-G2"
+      "2026-SGD-G2",
+      "2026-RWP-G1"
      ]
     },
     {
@@ -3376,9 +3422,10 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-FSD-G1"
      ]
@@ -3392,9 +3439,10 @@
      "sec": "3.10",
      "st": "cur",
      "key": "boat-jump-fall",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-GUJ-G2",
       "2026-FSD-G2"
      ]
@@ -3422,10 +3470,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -3487,9 +3536,10 @@
      "sec": "5.2",
      "st": "cur",
      "key": "car-vs-motorcycle-ke",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SWL-G1"
+      "2026-SWL-G1",
+      "2026-RWP-G1"
      ]
     },
     {
@@ -3545,9 +3595,10 @@
      "sec": "9.3",
      "st": "cur",
      "key": "sun-matter-same",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SWL-G1"
+      "2026-SWL-G1",
+      "2026-RWP-G2"
      ]
     },
     {
@@ -3661,9 +3712,10 @@
      "sec": "2.6",
      "st": "cur",
      "key": "truck-accel-50s",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-GUJ-G2"
      ],
      "marks": 5,
@@ -3711,9 +3763,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "scientific-method-steps-note",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SWL-G1"
+      "2026-SWL-G1",
+      "2026-RWP-G2"
      ],
      "marks": 4,
      "part": "a"
@@ -3794,9 +3847,10 @@
      "sec": "1.8",
      "st": "cur",
      "key": "displacement-can-use",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ],
@@ -3817,10 +3871,11 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2"
      ],
@@ -3931,10 +3986,11 @@
      "sec": "6.5",
      "st": "cur",
      "key": "pressure-same-depth-ratio",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ],
      "o": [
@@ -3954,9 +4010,10 @@
      "sec": "7.2",
      "st": "cur",
      "key": "temperature-meaning",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-FSD-G2"
      ],
@@ -4147,10 +4204,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -4241,9 +4299,10 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
       "2026-GUJ-G1"
@@ -4286,9 +4345,10 @@
      "sec": "7.2",
      "st": "cur",
      "key": "temperature-of-object-meaning",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-FSD-G1"
      ]
     },
@@ -4315,10 +4375,11 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G2"
@@ -4333,9 +4394,10 @@
      "sec": "8.5",
      "st": "cur",
      "key": "magnetic-field-of-magnet",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SGD-G1"
+      "2026-SGD-G1",
+      "2026-RWP-G2"
      ]
     },
     {
@@ -4473,11 +4535,752 @@
      "sec": "7.3",
      "st": "cur",
      "key": "celsius-fahrenheit-equal-prove",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-RWP-G1",
+   "year": 2026,
+   "group": "I",
+   "board": "BISE Rawalpindi",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-RWP-G1-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "At which temperature are the Celsius and Fahrenheit scales the same?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "celsius-fahrenheit-equal",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "-40",
+      "+40",
+      "-45",
+      "+45"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G1-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Magnetic lines of force",
+     "ch": 8,
+     "sec": "8.5",
+     "st": "cur",
+     "key": "field-lines-south-pole",
+     "asked": 2,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Enter the south pole",
+      "Intersect each other",
+      "Enter the north pole",
+      "Are always in straight lines"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G1-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "A hypothesis",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "hypothesis-is",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Is meant to be tested or not tested",
+      "Is based on proof",
+      "Is a possible answer to a question",
+      "All of these"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "An example of a contact force is",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "contact-force-example",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Gravitational force",
+      "Normal force",
+      "Electrostatic force",
+      "Magnetic force"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "A parachutist (falling at constant velocity) is in ___ equilibrium.",
+     "ch": 4,
+     "sec": "4.8",
+     "st": "cur",
+     "key": "parachutist-equilibrium",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Static",
+      "Dynamic",
+      "Neutral",
+      "Unbalanced"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "The SI unit of pressure is",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "pressure-unit-joule-watt",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G1-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "Which of the following quantities is a non-physical quantity?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "non-physical-quantity",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Distance",
+      "Density",
+      "Colour",
+      "Temperature"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "A ball is dropped from a tower. The distance covered by it in the first one second will be",
+     "ch": 2,
+     "sec": "2.13",
+     "st": "cur",
+     "key": "free-fall-first-second",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1",
+      "2026-LHR-G2"
+     ],
+     "o": [
+      "5 m",
+      "10 m",
+      "50 m",
+      "100 m"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G1-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "A particle of mass 'm' moving with velocity 'v' collides with another stationary particle of the same mass. After the collision, the velocity of the first particle will be",
+     "ch": 3,
+     "sec": "3.10",
+     "st": "cur",
+     "key": "elastic-equal-mass-first-velocity",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-GUJ-G1"
+     ],
+     "o": [
+      "v",
+      "-v",
+      "0",
+      "-½"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G1-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "The moment of force is also called",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "moment-of-force-torque",
+     "asked": 2,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1"
+     ],
+     "o": [
+      "Moment arm",
+      "Couple",
+      "Couple arm",
+      "Torque"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G1-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "If the velocity of a body becomes double, its kinetic energy will become",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "ke-velocity-double",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "The same",
+      "Double",
+      "Three times",
+      "Four times"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G1-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "When a spring is compressed, which type of energy is stored in it?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "spring-compressed-energy",
+     "asked": 4,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-SGD-G2",
+      "2026-RWP-G1",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "Kinetic",
+      "Potential",
+      "Internal",
+      "Thermal"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Define derived quantities and give an example.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "derived-quantities-define-example",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Write the difference between base and derived quantities.",
+     "ch": 1,
+     "sec": "1.2",
+     "st": "cur",
+     "key": "base-derived-difference",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Define prefix and give an example.",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "prefix-define-example",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "What is meant by variable velocity? Give its example.",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "cur",
+     "key": "variable-velocity",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "Define acceleration and write its SI unit.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "acceleration-define-unit",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-SGD-G2",
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "When a person jumps from a small boat towards the river bank, why does the person who jumps often fall into the water? Explain.",
+     "ch": 3,
+     "sec": "3.10",
+     "st": "cur",
+     "key": "boat-jump-fall",
+     "asked": 4,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1",
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Define inertia.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "inertia-define",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2025-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "State Newton's third law of motion.",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "newton-third-law",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "Define torque and write its formula.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "torque-define-formula",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "State the formula for finding the kinetic energy of a moving body.",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "ke-formula",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "The kinetic energy of a slowly moving car is greater than that of a fast-moving motorcycle. How is this possible?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "car-vs-motorcycle-ke",
+     "asked": 2,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "State the principle of moments.",
+     "ch": 4,
+     "sec": "4.6",
+     "st": "cur",
+     "key": "principle-moments-state",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Differentiate between force and pressure.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "force-vs-pressure",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "State the basic principle used in the hydraulic brake system of vehicles.",
+     "ch": 6,
+     "sec": "6.9",
+     "st": "cur",
+     "key": "hydraulic-brake-principle",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Write the formula for efficiency.",
+     "ch": 5,
+     "sec": "5.8",
+     "st": "cur",
+     "key": "efficiency-formula",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "Define axis of rotation.",
+     "ch": 4,
+     "sec": "4.3",
+     "st": "cur",
+     "key": "axis-of-rotation",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What will 30 °C temperature be on the Fahrenheit scale?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "30c-to-fahrenheit",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "What effect does increasing the temperature of a liquid have on it?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "liquid-temp-increase-effect",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Differentiate between heat and internal energy.",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "heat-vs-internal-energy",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G1",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What are magnetic lines of force?",
+     "ch": 8,
+     "sec": "8.5",
+     "st": "cur",
+     "key": "magnetic-lines-force",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-MUL-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Briefly explain magnetic poles.",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "magnetic-poles-explain",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "What is meant by magnetisation?",
+     "ch": 8,
+     "sec": "8.9",
+     "st": "cur",
+     "key": "magnetisation-define",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-LHR-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "Is a scientific theory an absolute truth? Explain briefly.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "theory-absolute-truth",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "When is a theory rejected and when is it modified?",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "theory-rejected-modified",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G1-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Write down the methods of reducing friction.",
+     "ch": 3,
+     "sec": "3.8",
+     "st": "cur",
+     "key": "reduce-friction",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-LHR-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G1-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "A truck starts moving from rest. It attains a velocity of 90 km h⁻¹ in 50 seconds. Find its average acceleration.",
+     "ch": 2,
+     "sec": "2.6",
+     "st": "cur",
+     "key": "truck-accel-50s",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G1",
+      "2026-GUJ-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G1-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "Define kinetic energy. Prove that K.E = ½mv².",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "ke-define-prove",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G1-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "A force of 200 N makes an angle of 30° with the horizontal direction on a handcart. Find the x and y components of the force.",
+     "ch": 4,
+     "sec": "4.4",
+     "st": "cur",
+     "key": "force-components-200N-30-horizontal",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G1-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Explain any two properties of magnets.",
+     "ch": 8,
+     "sec": "8.2",
+     "st": "cur",
+     "key": "magnet-properties-two",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-GUJ-G1"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G1-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "What will the temperatures equal to 25 °C be on the Fahrenheit and Kelvin scales?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "25c-to-f-k",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G1",
+      "2026-LHR-G1"
      ],
      "marks": 5,
      "part": "b"
@@ -4522,8 +5325,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "celsius-fahrenheit-equal",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-LHR-G2"
      ],
      "o": [
@@ -4566,8 +5370,9 @@
      "sec": "2.13",
      "st": "cur",
      "key": "free-fall-first-second",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1",
       "2026-LHR-G2"
      ],
@@ -4783,8 +5588,9 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-LHR-G1"
@@ -5038,8 +5844,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "30c-to-fahrenheit",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G1"
@@ -5054,8 +5861,9 @@
      "sec": "8.9",
      "st": "cur",
      "key": "magnetisation-define",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-LHR-G2",
       "2026-GUJ-G1"
      ]
@@ -5084,10 +5892,11 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G2"
@@ -5118,8 +5927,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "theory-absolute-truth",
-     "asked": 2,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
       "2026-LHR-G2",
       "2026-LHR-G1"
      ]
@@ -5263,8 +6074,9 @@
      "sec": "3.4",
      "st": "cur",
      "key": "uniform-accel-until-force-zero",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2026-GUJ-G2"
      ],
      "o": [
@@ -5446,10 +6258,11 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2"
      ],
@@ -5492,9 +6305,10 @@
      "sec": "7.2",
      "st": "cur",
      "key": "temperature-meaning",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-FSD-G2"
      ],
@@ -5588,9 +6402,10 @@
      "sec": "3.1",
      "st": "cur",
      "key": "force-changes-motion",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-FSD-G1"
      ]
@@ -5604,9 +6419,10 @@
      "sec": "3.10",
      "st": "cur",
      "key": "boat-jump-fall",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-GUJ-G2",
       "2026-FSD-G2"
      ]
@@ -5649,10 +6465,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -5669,9 +6486,10 @@
      "sec": "4.8",
      "st": "cur",
      "key": "accelerating-not-equilibrium",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
       "2026-GUJ-G1"
@@ -5701,8 +6519,9 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
       "2026-FSD-G2"
@@ -5762,8 +6581,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "thermometer-narrow-bore",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2026-GUJ-G2"
      ]
     },
@@ -5822,10 +6642,11 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G2"
@@ -5900,9 +6721,10 @@
      "sec": "2.6",
      "st": "cur",
      "key": "truck-accel-50s",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-GUJ-G2"
      ],
      "marks": 5,
@@ -6042,9 +6864,10 @@
      "sec": "7.2",
      "st": "cur",
      "key": "temperature-meaning",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-GUJ-G2",
       "2026-FSD-G2"
      ],
@@ -6086,10 +6909,11 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
+      "2026-RWP-G1",
       "2026-FSD-G2"
      ],
      "o": [
@@ -6109,8 +6933,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "ke-velocity-double",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2"
@@ -6153,9 +6978,10 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
@@ -6247,9 +7073,10 @@
      "sec": "1.1",
      "st": "cur",
      "key": "non-physical-quantity",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-FSD-G2"
      ],
      "o": [
@@ -6373,9 +7200,10 @@
      "sec": "3.10",
      "st": "cur",
      "key": "boat-jump-fall",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G1",
       "2026-GUJ-G2",
       "2026-FSD-G2"
      ]
@@ -6403,10 +7231,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -6439,8 +7268,9 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
       "2026-FSD-G2"
@@ -6546,8 +7376,9 @@
      "sec": "7.2",
      "st": "cur",
      "key": "heat-vs-internal-energy",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G1",
       "2026-FSD-G2"
      ]
@@ -6743,9 +7574,10 @@
      "sec": "1.8",
      "st": "cur",
      "key": "displacement-can-use",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ],
@@ -6855,9 +7687,10 @@
      "sec": "4.13",
      "st": "cur",
      "key": "centripetal-formula",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-GUJ-G1",
@@ -6880,8 +7713,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "ke-velocity-double",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-GUJ-G1",
       "2026-FSD-G2"
@@ -6968,9 +7802,10 @@
      "sec": "8.9",
      "st": "cur",
      "key": "magnetise-common-method",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2"
      ],
      "o": [
@@ -7025,8 +7860,9 @@
      "sec": "1.3",
      "st": "cur",
      "key": "standard-unit-need",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-LHR-G1"
@@ -7056,8 +7892,9 @@
      "sec": "2.5",
      "st": "cur",
      "key": "car-distance-20ms-10s",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2"
      ]
     },
@@ -7070,8 +7907,9 @@
      "sec": "4.2",
      "st": "cur",
      "key": "head-to-tail-rule",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ]
@@ -7099,8 +7937,9 @@
      "sec": "3.9",
      "st": "cur",
      "key": "impulse-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2"
      ]
     },
@@ -7128,10 +7967,11 @@
      "sec": "4.1",
      "st": "cur",
      "key": "like-unlike-parallel",
-     "asked": 7,
+     "asked": 8,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2",
@@ -7196,8 +8036,9 @@
      "sec": "5.1",
      "st": "cur",
      "key": "work-200J-5m-force",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-GUJ-G2",
       "2026-FSD-G2"
@@ -7226,8 +8067,10 @@
      "sec": "6.4",
      "st": "cur",
      "key": "force-vs-pressure",
-     "asked": 2,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-LHR-G1"
      ]
@@ -7256,8 +8099,9 @@
      "sec": "7.2",
      "st": "cur",
      "key": "liquid-temp-increase-effect",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2"
      ]
     },
@@ -7286,8 +8130,9 @@
      "sec": "7.3",
      "st": "cur",
      "key": "30c-to-fahrenheit",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G1"
@@ -7302,10 +8147,11 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G2"
@@ -7335,8 +8181,9 @@
      "sec": "8.5",
      "st": "cur",
      "key": "magnetic-lines-force",
-     "asked": 3,
+     "asked": 4,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-MUL-G1",
       "2026-FSD-G1"
@@ -7411,8 +8258,9 @@
      "sec": "5.2",
      "st": "cur",
      "key": "ke-define-prove",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2"
      ],
      "marks": 4,
@@ -7443,8 +8291,9 @@
      "sec": "8.2",
      "st": "cur",
      "key": "magnet-properties-two",
-     "asked": 2,
+     "asked": 3,
      "papers": [
+      "2026-RWP-G1",
       "2026-MUL-G2",
       "2026-GUJ-G1"
      ],
@@ -7533,10 +8382,11 @@
      "sec": "5.2",
      "st": "cur",
      "key": "spring-compressed-energy",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SWL-G1",
       "2026-SGD-G2",
+      "2026-RWP-G1",
       "2026-FSD-G2"
      ],
      "o": [
@@ -7619,9 +8469,10 @@
      "sec": "8.5",
      "st": "cur",
      "key": "field-lines-south-pole",
-     "asked": 1,
+     "asked": 2,
      "papers": [
-      "2026-SGD-G2"
+      "2026-SGD-G2",
+      "2026-RWP-G1"
      ],
      "o": [
       "Are always in straight lines",
@@ -7682,10 +8533,11 @@
      "sec": "2.4",
      "st": "cur",
      "key": "displacement-distance-ratio",
-     "asked": 4,
+     "asked": 5,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-GUJ-G2"
      ],
@@ -7781,10 +8633,11 @@
      "sec": "2.6",
      "st": "cur",
      "key": "acceleration-define-unit",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SWL-G1",
-      "2026-SGD-G2"
+      "2026-SGD-G2",
+      "2026-RWP-G1"
      ]
     },
     {
@@ -7853,9 +8706,10 @@
      "sec": "3.8",
      "st": "cur",
      "key": "terminal-velocity",
-     "asked": 2,
+     "asked": 3,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-GUJ-G1"
      ]
     },
@@ -8066,10 +8920,11 @@
      "sec": "8.4",
      "st": "cur",
      "key": "temporary-permanent-magnet",
-     "asked": 5,
+     "asked": 6,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G2",
       "2026-LHR-G2",
       "2026-GUJ-G2"
@@ -8084,9 +8939,10 @@
      "sec": "9.5",
      "st": "cur",
      "key": "hypothesis-define",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
+      "2026-RWP-G2",
       "2026-LHR-G1",
       "2026-FSD-G1"
      ]
@@ -8202,10 +9058,780 @@
      "sec": "7.3",
      "st": "cur",
      "key": "celsius-fahrenheit-equal-prove",
-     "asked": 3,
+     "asked": 4,
      "papers": [
       "2026-SGD-G2",
       "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G1"
+     ],
+     "marks": 5,
+     "part": "b"
+    }
+   ]
+  },
+  {
+   "id": "2026-RWP-G2",
+   "year": 2026,
+   "group": "II",
+   "board": "BISE Rawalpindi",
+   "note": "",
+   "items": [
+    {
+     "id": "OP-2026-RWP-G2-1",
+     "type": "mcq",
+     "no": "1",
+     "q": "A bullet of mass 0.05 kg has a speed of 300 ms⁻¹. How much is its kinetic energy?",
+     "ch": 5,
+     "sec": "5.2",
+     "st": "cur",
+     "key": "bullet-ke-2250",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "4500 J",
+      "2250 J",
+      "1500 J",
+      "1125 J"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-2",
+     "type": "mcq",
+     "no": "2",
+     "q": "Two metal plates of area 2 and 3 square metres are placed at the same depth inside a liquid. The ratio of pressure on the two plates will be",
+     "ch": 6,
+     "sec": "6.5",
+     "st": "cur",
+     "key": "pressure-same-depth-ratio",
+     "asked": 4,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G1"
+     ],
+     "o": [
+      "1 : 1",
+      "√2 : √3",
+      "2 : 3",
+      "4 : 9"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G2-3",
+     "type": "mcq",
+     "no": "3",
+     "q": "The value of pressure on Mars is",
+     "ch": 6,
+     "sec": "6.6",
+     "st": "cur",
+     "key": "mars-pressure",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "7 × 10² pascal",
+      "4 × 10⁴ pascal",
+      "1.6 × 10⁴ pascal",
+      "2 × 10⁵ pascal"
+     ],
+     "a": 0
+    },
+    {
+     "id": "OP-2026-RWP-G2-4",
+     "type": "mcq",
+     "no": "4",
+     "q": "The temperature of an object means",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "temperature-meaning",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "The total amount of heat in it",
+      "The degree of its hotness or coldness",
+      "The total number of molecules in it",
+      "It depends on the distance between the molecules"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-5",
+     "type": "mcq",
+     "no": "5",
+     "q": "A common method of making a material a magnet is",
+     "ch": 8,
+     "sec": "8.9",
+     "st": "cur",
+     "key": "magnetise-common-method",
+     "asked": 3,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2"
+     ],
+     "o": [
+      "Striking",
+      "Heating",
+      "Rubbing (stroking)",
+      "Placing it inside a solenoid through which AC current is passing"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G2-6",
+     "type": "mcq",
+     "no": "6",
+     "q": "Physics is a branch of",
+     "ch": 9,
+     "sec": "9.2",
+     "st": "cur",
+     "key": "physics-branch-of",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "Social science",
+      "Life science",
+      "Biological science",
+      "Physical science"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-7",
+     "type": "mcq",
+     "no": "7",
+     "q": "A displacement can is used to measure the",
+     "ch": 1,
+     "sec": "1.8",
+     "st": "cur",
+     "key": "displacement-can-use",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G1"
+     ],
+     "o": [
+      "Mass of a liquid",
+      "Volume of a liquid",
+      "Mass of a solid body",
+      "Volume of a solid body"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-8",
+     "type": "mcq",
+     "no": "8",
+     "q": "The ratio of the numerical values of displacement and distance is",
+     "ch": 2,
+     "sec": "2.4",
+     "st": "cur",
+     "key": "displacement-distance-ratio",
+     "asked": 5,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "Always less than one",
+      "Equal to or less than one",
+      "Always equal to one",
+      "Always greater than one"
+     ],
+     "a": 1
+    },
+    {
+     "id": "OP-2026-RWP-G2-9",
+     "type": "mcq",
+     "no": "9",
+     "q": "A body will continue its motion with uniform acceleration until, on it, the",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "uniform-accel-until-force-zero",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-GUJ-G2"
+     ],
+     "o": [
+      "Resultant force starts to decrease",
+      "Resultant force starts to increase",
+      "Resultant force becomes zero",
+      "Resultant force becomes perpendicular to its velocity"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G2-10",
+     "type": "mcq",
+     "no": "10",
+     "q": "Inertia depends on",
+     "ch": 3,
+     "sec": "3.4",
+     "st": "cur",
+     "key": "inertia-depends-mass",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2023-G2"
+     ],
+     "o": [
+      "Velocity",
+      "Acceleration",
+      "Force",
+      "Mass"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-11",
+     "type": "mcq",
+     "no": "11",
+     "q": "Centripetal force is",
+     "ch": 4,
+     "sec": "4.13",
+     "st": "cur",
+     "key": "centripetal-formula",
+     "asked": 6,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-MUL-G1",
+      "2026-GUJ-G1",
+      "2026-FSD-G2"
+     ],
+     "o": [
+      "rF",
+      "rF cos θ",
+      "mv/r²",
+      "mv²/r"
+     ],
+     "a": 3
+    },
+    {
+     "id": "OP-2026-RWP-G2-12",
+     "type": "mcq",
+     "no": "12",
+     "q": "The first condition of equilibrium is",
+     "ch": 4,
+     "sec": "4.9",
+     "st": "cur",
+     "key": "first-condition-equilibrium-mcq",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "o": [
+      "ΣFy = 0",
+      "ΣFx = 0",
+      "ΣF = 0",
+      "Στ = 0"
+     ],
+     "a": 2
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.i",
+     "type": "short",
+     "no": "2.i",
+     "q": "Does a non-physical quantity have a dimension?",
+     "ch": 1,
+     "sec": "1.1",
+     "st": "cur",
+     "key": "non-physical-dimension",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.ii",
+     "type": "short",
+     "no": "2.ii",
+     "q": "Why do we keep a body close to the measuring scale while measuring its length?",
+     "ch": 1,
+     "sec": "1.5",
+     "st": "cur",
+     "key": "scale-close-parallax",
+     "asked": 4,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-LHR-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.iii",
+     "type": "short",
+     "no": "2.iii",
+     "q": "Why is a standard unit necessary for the correct measurement of a quantity?",
+     "ch": 1,
+     "sec": "1.3",
+     "st": "cur",
+     "key": "standard-unit-need",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.iv",
+     "type": "short",
+     "no": "2.iv",
+     "q": "A car covers a distance in 10 seconds at a speed of 20 m/s. Find the distance covered by it.",
+     "ch": 2,
+     "sec": "2.5",
+     "st": "cur",
+     "key": "car-distance-20ms-10s",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.v",
+     "type": "short",
+     "no": "2.v",
+     "q": "State the head-to-tail rule for the addition of vectors.",
+     "ch": 4,
+     "sec": "4.2",
+     "st": "cur",
+     "key": "head-to-tail-rule",
+     "asked": 3,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.vi",
+     "type": "short",
+     "no": "2.vi",
+     "q": "Define the terminal velocity of an object.",
+     "ch": 3,
+     "sec": "3.8",
+     "st": "cur",
+     "key": "terminal-velocity",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.vii",
+     "type": "short",
+     "no": "2.vii",
+     "q": "Define the impulse of a force.",
+     "ch": 3,
+     "sec": "3.9",
+     "st": "cur",
+     "key": "impulse-define",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-2.viii",
+     "type": "short",
+     "no": "2.viii",
+     "q": "What changes can a force bring about in motion?",
+     "ch": 3,
+     "sec": "3.1",
+     "st": "cur",
+     "key": "force-changes-motion",
+     "asked": 4,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2",
+      "2026-GUJ-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.i",
+     "type": "short",
+     "no": "3.i",
+     "q": "How does a person walking on a tight rope maintain their balance?",
+     "ch": 4,
+     "sec": "4.8",
+     "st": "cur",
+     "key": "tightrope-balance",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.ii",
+     "type": "short",
+     "no": "3.ii",
+     "q": "Define like and unlike parallel forces.",
+     "ch": 4,
+     "sec": "4.1",
+     "st": "cur",
+     "key": "like-unlike-parallel",
+     "asked": 8,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-GUJ-G1",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.iii",
+     "type": "short",
+     "no": "3.iii",
+     "q": "Why can a body moving with acceleration not be said to be in a state of equilibrium?",
+     "ch": 4,
+     "sec": "4.8",
+     "st": "cur",
+     "key": "accelerating-not-equilibrium",
+     "asked": 5,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-LHR-G1",
+      "2026-GUJ-G2",
+      "2026-GUJ-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.iv",
+     "type": "short",
+     "no": "3.iv",
+     "q": "A person does 200 J of work to push a body through 5 metres. Find the force applied by him.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "work-200J-5m-force",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-GUJ-G2",
+      "2026-FSD-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.v",
+     "type": "short",
+     "no": "3.v",
+     "q": "Define the unit of work.",
+     "ch": 5,
+     "sec": "5.1",
+     "st": "cur",
+     "key": "work-unit-define",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.vi",
+     "type": "short",
+     "no": "3.vi",
+     "q": "Define power and also write its unit.",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "cur",
+     "key": "power-define-unit",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.vii",
+     "type": "short",
+     "no": "3.vii",
+     "q": "Differentiate between force and pressure.",
+     "ch": 6,
+     "sec": "6.4",
+     "st": "cur",
+     "key": "force-vs-pressure",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
+      "2026-MUL-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-3.viii",
+     "type": "short",
+     "no": "3.viii",
+     "q": "The volume of an iron block is 12 cm³. If the mass of the block is 94 g, find the density of iron.",
+     "ch": 6,
+     "sec": "6.3",
+     "st": "cur",
+     "key": "iron-density-94g-12cm3",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-MUL-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.i",
+     "type": "short",
+     "no": "4.i",
+     "q": "What is meant by the temperature of an object?",
+     "ch": 7,
+     "sec": "7.2",
+     "st": "cur",
+     "key": "temperature-of-object-meaning",
+     "asked": 3,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.ii",
+     "type": "short",
+     "no": "4.ii",
+     "q": "Discuss whether the sun is made of the same matter as the earth.",
+     "ch": 9,
+     "sec": "9.3",
+     "st": "cur",
+     "key": "sun-matter-same",
+     "asked": 2,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.iii",
+     "type": "short",
+     "no": "4.iii",
+     "q": "Why is the inner bore of a thermometer narrow?",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "thermometer-narrow-bore",
+     "asked": 2,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.iv",
+     "type": "short",
+     "no": "4.iv",
+     "q": "What are temporary and permanent magnets?",
+     "ch": 8,
+     "sec": "8.4",
+     "st": "cur",
+     "key": "temporary-permanent-magnet",
+     "asked": 6,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
+      "2026-MUL-G2",
+      "2026-LHR-G2",
+      "2026-GUJ-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.v",
+     "type": "short",
+     "no": "4.v",
+     "q": "Define the magnetic field of a magnet.",
+     "ch": 8,
+     "sec": "8.5",
+     "st": "cur",
+     "key": "magnetic-field-of-magnet",
+     "asked": 2,
+     "papers": [
+      "2026-SGD-G1",
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.vi",
+     "type": "short",
+     "no": "4.vi",
+     "q": "For what purpose is a circuit breaker used?",
+     "ch": 8,
+     "sec": "8.7",
+     "st": "cur",
+     "key": "circuit-breaker-purpose",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.vii",
+     "type": "short",
+     "no": "4.vii",
+     "q": "What is a hypothesis? Give one example.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "hypothesis-define",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-RWP-G2",
+      "2026-LHR-G1",
+      "2026-FSD-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-4.viii",
+     "type": "short",
+     "no": "4.viii",
+     "q": "Is a scientific theory an absolute truth? Explain briefly.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "theory-absolute-truth",
+     "asked": 4,
+     "papers": [
+      "2026-RWP-G2",
+      "2026-RWP-G1",
+      "2026-LHR-G2",
+      "2026-LHR-G1"
+     ]
+    },
+    {
+     "id": "OP-2026-RWP-G2-5a",
+     "type": "long",
+     "no": "5a",
+     "q": "Define momentum and prove that the rate of change of momentum of a body is equal to the force acting on it.",
+     "ch": 3,
+     "sec": "3.9",
+     "st": "cur",
+     "key": "momentum-rate-force-prove",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G2-5b",
+     "type": "long",
+     "no": "5b",
+     "q": "Write the number of significant figures in the following measurements: (i) 0.0045 m (ii) 2.047 m (iii) 3.40 m (iv) 3.420 × 10⁴ m",
+     "ch": 1,
+     "sec": "1.11",
+     "st": "cur",
+     "key": "sig-figs-count",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G2-6a",
+     "type": "long",
+     "no": "6a",
+     "q": "State Pascal's law. Explain it with the example of a hydraulic press.",
+     "ch": 6,
+     "sec": "6.9",
+     "st": "cur",
+     "key": "pascal-law-hydraulic-explain",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G2-6b",
+     "type": "long",
+     "no": "6b",
+     "q": "An engine lifts 100 kg of water to a height of 80 metres in 25 seconds. What will be the power of the engine?",
+     "ch": 5,
+     "sec": "5.7",
+     "st": "cur",
+     "key": "engine-power-100kg",
+     "asked": 1,
+     "papers": [
+      "2026-RWP-G2"
+     ],
+     "marks": 5,
+     "part": "b"
+    },
+    {
+     "id": "OP-2026-RWP-G2-7a",
+     "type": "long",
+     "no": "7a",
+     "q": "Write the different steps of the scientific method and write a note on any two of them.",
+     "ch": 9,
+     "sec": "9.5",
+     "st": "cur",
+     "key": "scientific-method-steps-note",
+     "asked": 2,
+     "papers": [
+      "2026-SWL-G1",
+      "2026-RWP-G2"
+     ],
+     "marks": 4,
+     "part": "a"
+    },
+    {
+     "id": "OP-2026-RWP-G2-7b",
+     "type": "long",
+     "no": "7b",
+     "q": "At what temperature will the reading on the Celsius and Fahrenheit scales be the same? Prove it.",
+     "ch": 7,
+     "sec": "7.3",
+     "st": "cur",
+     "key": "celsius-fahrenheit-equal-prove",
+     "asked": 4,
+     "papers": [
+      "2026-SGD-G2",
+      "2026-SGD-G1",
+      "2026-RWP-G2",
       "2026-MUL-G1"
      ],
      "marks": 5,
@@ -8833,8 +10459,9 @@
      "sec": "3.4",
      "st": "cur",
      "key": "inertia-define",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G1",
       "2025-G1"
      ]
     },
@@ -11822,8 +13449,9 @@
      "sec": "3.4",
      "st": "cur",
      "key": "inertia-depends-mass",
-     "asked": 1,
+     "asked": 2,
      "papers": [
+      "2026-RWP-G2",
       "2023-G2"
      ],
      "o": [
