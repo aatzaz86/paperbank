@@ -205,7 +205,7 @@ export function QuizApp({ embedded = false }: { embedded?: boolean }) {
         {/* Chapters (optional) */}
         {key && liveChapters.length > 0 && (
           <div className="quiz-field">
-            <label>Chapters (optional — leave empty for whole book)</label>
+            <label>Chapters (optional, leave empty for whole book)</label>
             <div className="quiz-chips">
               {liveChapters.map((c) => (
                 <button

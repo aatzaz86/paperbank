@@ -38,7 +38,7 @@ export default function PrivacyPage() {
 
       <h2>How we use information</h2>
       <p>
-        We use information to provide and improve PaperBank, to respond to your messages, and — once available — to
+        We use information to provide and improve PaperBank, to respond to your messages, and, once available, to
         operate accounts and process payments. We do not sell your personal information to anyone.
       </p>
 

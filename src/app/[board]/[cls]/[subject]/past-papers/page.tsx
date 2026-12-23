@@ -42,7 +42,7 @@ export async function generateMetadata({
   const range = `${Math.min(...yrs)}–${Math.max(...yrs)}`;
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${titleLabel(r.sub.label)} Past Papers`,
-    description: `${b.name} ${classTitle(r.n)} ${r.sub.label} past papers (${range}). Practise real board papers or remix them for the 2027 syllabus — free on PaperBank.`,
+    description: `${b.name} ${classTitle(r.n)} ${r.sub.label} past papers (${range}). Practise real board papers or remix them for the 2027 syllabus. Free on PaperBank.`,
     path: `${r.sub.path}/past-papers`,
     noBrand: true,
     keywords: [
@@ -104,12 +104,12 @@ export default async function PastPapersPage({
         </h1>
         <p className="lede">
           Practise real {b.name} {classTitle(n)} {label} board papers from {range}. Print any paper as it was, or remix
-          it into a fresh paper that follows the current 2027 syllabus — with a new set of questions each time.
+          it into a fresh paper that follows the current 2027 syllabus, with a new set of questions each time.
         </p>
 
         <div className="cta-box">
           <h3>Solve or remix a past paper</h3>
-          <p>Open the past papers in the generator — print as-is or remix for 2027.</p>
+          <p>Open the past papers in the generator: print as-is or remix for 2027.</p>
           <Link href={genHref} className="btn-primary btn-lg">
             Open {label} Past Papers →
           </Link>

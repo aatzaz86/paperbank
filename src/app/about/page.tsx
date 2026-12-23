@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
   title: "About Us",
-  description: `About ${SITE.name} — a free platform that generates board-pattern exam papers, model papers and online tests for Pakistani students and teachers.`,
+  description: `About ${SITE.name}, a free platform that generates board-pattern exam papers, model papers and online tests for Pakistani students and teachers.`,
   path: "/about",
 });
 
@@ -16,7 +16,7 @@ export default function AboutPage() {
     <DocPage
       title="About PaperBank"
       path="/about"
-      lede="PaperBank helps Pakistani teachers and students create board-pattern exam papers, model papers and online tests in seconds — built on the official 2027 syllabus."
+      lede="PaperBank helps Pakistani teachers and students create board-pattern exam papers, model papers and online tests in seconds, all on the official 2027 syllabus."
     >
       <h2>What we do</h2>
       <p>

@@ -46,7 +46,7 @@ export async function generateMetadata({
   const b = boardInfo(r.id);
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${titleLabel(r.sub.label)} Guess Paper 2027`,
-    description: `Most important & most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions from past board papers — the 2027 guess paper. Practise free on PaperBank.`,
+    description: `Most important & most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions from past board papers, the 2027 guess paper. Practise free on PaperBank.`,
     path: `${r.sub.path}/guess-paper`,
     noBrand: true,
     keywords: [
@@ -82,7 +82,7 @@ export default async function GuessPaperPage({
     },
     {
       q: `Can I generate a full ${label} guess paper?`,
-      a: `Yes. Use the generator with the "Board" question source to build a complete paper made mostly of the most repeated questions — a fresh guess paper every time.`,
+      a: `Yes. Use the generator with the "Board" question source to build a complete paper made mostly of the most repeated questions, giving a fresh guess paper every time.`,
     },
   ];
 
@@ -102,16 +102,16 @@ export default async function GuessPaperPage({
 
       <main className="doc">
         <h1>
-          {b.name} {classTitle(n)} {label} Guess Paper 2027 — Most Important Questions
+          {b.name} {classTitle(n)} {label} Guess Paper 2027: Most Important Questions
         </h1>
         <p className="lede">
-          These are the most repeated {b.name} {classTitle(n)} {label} questions, taken from past board papers — the ones
+          These are the most repeated {b.name} {classTitle(n)} {label} questions, taken from past board papers, the ones
           most worth preparing first. Study them below, then generate unlimited full guess papers and tests for free.
         </p>
 
         <div className="cta-box">
           <h3>Generate a full {label} guess paper</h3>
-          <p>A complete paper built from the most repeated questions — fresh every time.</p>
+          <p>A complete paper built from the most repeated questions, fresh every time.</p>
           <Link href={genHref} className="btn-primary btn-lg">
             Create {label} Guess Paper →
           </Link>

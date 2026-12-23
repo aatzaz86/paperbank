@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const b = boardInfo(id);
   return pageMetadata({
     title: `${b.name} Pairing Scheme 2027 (Paper Pattern, All Classes)`,
-    description: `Complete ${b.name} pairing scheme / paper pattern for 2027 — marks, time and which chapters each question comes from, for every class and subject. Free on PaperBank.`,
+    description: `Complete ${b.name} pairing scheme / paper pattern for 2027: marks, time and which chapters each question comes from, for every class and subject. Free on PaperBank.`,
     path: `/${board}/pairing-scheme`,
     noBrand: true,
     keywords: [`${b.name} pairing scheme 2027`, `${b.name} paper pattern`, `${b.name} paper scheme`, "pairing scheme 9th 10th 11th 12th"],
@@ -78,7 +78,7 @@ export default async function PairingSchemePage({ params }: { params: Promise<{ 
           </nav>
           <h1>{b.name} Pairing Scheme 2027</h1>
           <p className="lede">
-            The official paper pattern for every class and subject — total marks, time, and exactly which chapters each
+            The official paper pattern for every class and subject: total marks, time, and exactly which chapters each
             question comes from. Tap a subject to open its scheme. Based on the {b.syllabus}.
           </p>
           <div className="cta-row">
@@ -103,7 +103,7 @@ export default async function PairingSchemePage({ params }: { params: Promise<{ 
           {byClass.map((c) => (
             <section key={c.cls} id={`cls-${c.cls}`} className="class-block">
               <div className="class-head">
-                <h2>{b.name} Class {c.cls} — Pairing Scheme</h2>
+                <h2>{b.name} Class {c.cls}: Pairing Scheme</h2>
                 <p>{c.subjects.length} subjects</p>
               </div>
               <div className="faq">

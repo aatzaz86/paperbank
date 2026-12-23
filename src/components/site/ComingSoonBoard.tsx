@@ -19,7 +19,7 @@ export function ComingSoonBoardPage({ board }: { board: CSB }) {
     },
     {
       q: `Which classes and subjects will ${board.name} cover?`,
-      a: `We plan to cover ${CLASSES.join(", ")} across all major subjects — ${SUBJECTS.join(", ")} — built on the ${board.syllabus}.`,
+      a: `We plan to cover ${CLASSES.join(", ")} across all major subjects (${SUBJECTS.join(", ")}), following the ${board.syllabus}.`,
     },
     {
       q: `Will ${board.name} papers follow the real board pattern?`,

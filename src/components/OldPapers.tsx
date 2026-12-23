@@ -24,7 +24,11 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: 
   const [type, setType] = useState<QuestionType>("short");
   const [all, setAll] = useState(false);
   const years = [...new Set(catalog.oldPapers.map((p) => p.year))];
-  const boards = new Set(catalog.oldPapers.map((p) => p.board)).size;
+  const boardNames = [...new Set(catalog.oldPapers.map((p) => p.board.replace("BISE ", "")))];
+  const boards = boardNames.length;
+  const boardList = boardNames.length > 1
+    ? boardNames.slice(0, -1).join(", ") + " and " + boardNames[boardNames.length - 1]
+    : boardNames[0];
   const rep = mostRepeated(catalog, type, all);
 
   return (
@@ -32,7 +36,7 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: 
       <div className="stephead">
         <h2>Old board papers</h2>
         <p>
-          Annual papers {yearsLabel(catalog.oldPapers).replace("–", " to ")} ({[...new Set(catalog.oldPapers.map((p) => p.board.replace("BISE ", "")))].join(" and ")} {boards === 1 ? "board" : "boards"}).{" "}
+          Annual papers {yearsLabel(catalog.oldPapers).replace("–", " to ")} ({boardList} {boards === 1 ? "board" : "boards"}).{" "}
           {years.length === 1
             ? `The ${bookLabel} book changed completely in 2025-26, so only the papers set on the new book are here. Topics removed for 2027 are marked “${NOT_2027}”.`
             : `They follow the old ${bookLabel} book, so questions outside the 2027 syllabus are marked “${NOT_2027}”.`}{" "}
@@ -81,7 +85,7 @@ export function OldPapers({ catalog, bookLabel, onOpen, onRemix, onMakePaper }: 
                 <b>Make a paper from the most repeated questions</b>
                 <br />
                 <span style={{ color: "var(--muted)" }}>
-                  Auto-builds a full board-pattern paper using past board questions, most repeated first — like a guess paper. You can then swap any question or download it.
+                  Auto-builds a full board-pattern paper using past board questions, most repeated first, like a guess paper. You can then swap any question or download it.
                 </span>
               </span>
               <button type="button" className="makepaper" onClick={onMakePaper}>Make paper →</button>

@@ -91,9 +91,9 @@ export function subjectIntro(boardId: string, cls: number, label: string, ov: Pa
   return (
     `Prepare for your ${b.name} ${classTitle(cls)} ${label} examination with PaperBank. ` +
     `Generate unlimited board-pattern papers, model papers and chapter-wise tests for ${label} ` +
-    `(${classContext(cls)}), built on the official ${b.syllabus}. ` +
-    `Each paper carries the full ${ov.totalMarks} marks and follows the exact marks distribution and ` +
-    `pairing scheme of the real ${b.name} examination — ready to download, print or solve online.`
+    `(${classContext(cls)}), all set to the ${b.syllabus}. ` +
+    `Each paper carries the full ${ov.totalMarks} marks and uses the same marks distribution and ` +
+    `pairing scheme as the real ${b.name} exam, ready to download, print or solve online.`
   );
 }
 
@@ -125,7 +125,7 @@ export function subjectFaqs(
 
   faqs.push({
     q: `Are these ${label} papers based on the latest 2027 syllabus?`,
-    a: `Yes. Every ${label} paper is built on the ${b.syllabus}. Topics removed from the current syllabus are ` +
+    a: `Yes. Every ${label} paper follows the ${b.syllabus}. Topics that have been removed are ` +
       `clearly marked, so your papers only cover what is examinable.`,
   });
 

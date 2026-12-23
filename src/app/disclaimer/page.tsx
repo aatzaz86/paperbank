@@ -39,7 +39,7 @@ export default function DisclaimerPage() {
       <p>
         PaperBank is a practice and preparation aid. We do not guarantee any particular examination result or that the
         questions generated will appear in a real board examination. &quot;Guess papers&quot; show the most repeated
-        past questions and are for practice only — they are predictions, not leaks.
+        past questions and are for practice only. They are predictions, not leaks.
       </p>
 
       <h2>External links</h2>

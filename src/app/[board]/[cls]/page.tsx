@@ -55,7 +55,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
     },
     {
       q: `Are ${classTitle(n)} papers based on the 2027 syllabus?`,
-      a: `Yes — every paper follows the ${b.syllabus}. Topics removed from the current syllabus are marked, so papers only cover examinable content.`,
+      a: `Yes. Every paper follows the ${b.syllabus}. Topics removed from the current syllabus are marked, so papers only cover examinable content.`,
     },
   ];
 

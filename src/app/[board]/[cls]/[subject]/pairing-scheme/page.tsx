@@ -46,7 +46,7 @@ export async function generateMetadata({
   const b = boardInfo(r.id);
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${r.label} Pairing Scheme 2027 (Paper Pattern)`,
-    description: `${b.name} ${classTitle(r.n)} ${r.label} pairing scheme / paper pattern 2027 — total marks, time and which chapters each question comes from. Download PDF free on PaperBank.`,
+    description: `${b.name} ${classTitle(r.n)} ${r.label} pairing scheme / paper pattern 2027: total marks, time and which chapters each question comes from. Download PDF free on PaperBank.`,
     path: `/${board}/${cls}/${subject}/pairing-scheme`,
     noBrand: true,
     keywords: [
@@ -96,7 +96,7 @@ export default async function SubjectPairingPage({
               ))}
             </ol>
           </nav>
-          <h1>{b.name} {classTitle(n)} {label} — Pairing Scheme 2027</h1>
+          <h1>{b.name} {classTitle(n)} {label}: Pairing Scheme 2027</h1>
           <p className="lede">
             The official paper pattern for {label}: total marks, time, and exactly which chapters each question comes from.
             Based on the {b.syllabus}.
@@ -115,7 +115,7 @@ export default async function SubjectPairingPage({
 
         <div className="cta-box">
           <h3>Generate a full {label} paper on this pattern</h3>
-          <p>PaperBank builds a complete model paper that follows this exact scheme — fresh every time.</p>
+          <p>PaperBank builds a complete model paper that follows this exact scheme, fresh every time.</p>
           <Link href={genHref} className="btn-primary btn-lg">Create {label} Paper →</Link>
         </div>
 

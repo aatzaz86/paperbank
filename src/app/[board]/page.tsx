@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const b = boardInfo(id);
   return pageMetadata({
     title: `${b.name} Past Papers & Model Papers 2027`,
-    description: `${b.name} board-pattern papers, model papers & online tests — every class and subject, on the 2027 syllabus. Free to start on PaperBank.`,
+    description: `${b.name} board-pattern papers, model papers and online tests for every class and subject, on the 2027 syllabus. Free to start on PaperBank.`,
     path: `/${board}`,
     noBrand: true,
     keywords: [`${b.name} past papers`, `${b.name} model papers`, `${b.name} guess papers 2027`, `${b.name} online test`],
@@ -206,7 +206,7 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
         <div className="wrap ans-grid">
           <div>
             <p className="kicker">Answers</p>
-            <h2>{b.name} — frequently asked questions</h2>
+            <h2>{b.name}: frequently asked questions</h2>
           </div>
           <div className="faq">
             {faqs.map((f) => (
@@ -240,7 +240,7 @@ function boardIntro(
       h2: "Which Punjab boards does this cover?",
       boards: ["Lahore", "Gujranwala", "Faisalabad", "Multan", "Rawalpindi", "Sargodha", "Sahiwal", "Dera Ghazi Khan", "Bahawalpur"],
       paras: [
-        "PaperBank covers every Punjab board (BISE) in one place — the Lahore Board, Gujranwala Board, Faisalabad Board, Multan Board, Rawalpindi Board, Sargodha Board, Sahiwal Board, Dera Ghazi Khan Board and Bahawalpur Board. Because all Punjab boards use the same Punjab Curriculum & Textbook Board (PCTB) textbooks and the 2027 ALP (Smart Syllabus), a single board-pattern paper works for every district.",
+        "PaperBank covers every Punjab board (BISE) in one place: the Lahore Board, Gujranwala Board, Faisalabad Board, Multan Board, Rawalpindi Board, Sargodha Board, Sahiwal Board, Dera Ghazi Khan Board and Bahawalpur Board. Because all Punjab boards use the same Punjab Curriculum & Textbook Board (PCTB) textbooks and the 2027 ALP (Smart Syllabus), a single board-pattern paper works for every district.",
         common("Past papers from 2022 to 2026 are included for the main subjects, and you can remix any old paper into a fresh 2027-pattern paper."),
       ],
     };
@@ -249,7 +249,7 @@ function boardIntro(
       h2: "Who is the Federal Board (FBISE) for?",
       boards: ["Islamabad (ICT)", "Cantonment & garrison schools", "Model colleges", "Overseas Pakistani schools"],
       paras: [
-        "PaperBank covers the Federal Board of Intermediate and Secondary Education (FBISE), Islamabad — the examination board for federal government schools, cantonment and garrison schools across Pakistan, model colleges, and many overseas Pakistani schools.",
+        "PaperBank covers the Federal Board of Intermediate and Secondary Education (FBISE), Islamabad: the examination board for federal government schools, cantonment and garrison schools across Pakistan, model colleges, and many overseas Pakistani schools.",
         "Papers follow the FBISE Assessment Framework and the National Book Foundation (NBF) curriculum, including the 50% MCQ model paper with SRQ and ERQ sections. " + common(""),
       ],
     };
@@ -258,7 +258,7 @@ function boardIntro(
       h2: "Which Sindh boards does this cover?",
       boards: ["Karachi (BSEK)", "Hyderabad", "Sukkur", "Larkana", "Mirpurkhas", "Shaheed Benazirabad"],
       paras: [
-        "PaperBank covers the Sindh boards — the Karachi Board (BSEK), Hyderabad Board, Sukkur Board, Larkana Board, Mirpurkhas Board and Shaheed Benazirabad (Nawabshah) Board. All Sindh boards set Class IX–X papers on one Sindh Uniform Examination Syllabus, so a single board-pattern paper fits every Sindh district, in English or Urdu medium.",
+        "PaperBank covers the Sindh boards: the Karachi Board (BSEK), Hyderabad Board, Sukkur Board, Larkana Board, Mirpurkhas Board and Shaheed Benazirabad (Nawabshah) Board. All Sindh boards set Class IX–X papers on one Sindh Uniform Examination Syllabus, so a single board-pattern paper fits every Sindh district, in English or Urdu medium.",
         common("Papers match the Karachi Board 2026 pattern used across the province."),
       ],
     };

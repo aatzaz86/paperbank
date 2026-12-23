@@ -31,7 +31,7 @@ export function PairingScheme({ pattern }: { pattern: BoardPattern }) {
         const total = Object.values(s.from_chapters).reduce((a, b) => a + b, 0) || s.given;
         return (
           <div key={s.id} className="pair-block">
-            <h4>Objective — {total} MCQs ({s.marks_each} mark each, attempt all)</h4>
+            <h4>Objective: {total} MCQs ({s.marks_each} mark each, attempt all)</h4>
             <table className="ptable">
               <thead>
                 <tr><th>Chapter</th><th className="num">MCQs</th></tr>
@@ -136,7 +136,7 @@ export function PairingScheme({ pattern }: { pattern: BoardPattern }) {
               ))}
             </tbody>
           </table>
-          <p className="pair-note">This is a language/task paper — open the generator for the full breakdown.</p>
+          <p className="pair-note">This is a language or task paper. Open the generator for the full breakdown.</p>
         </div>
       )}
 

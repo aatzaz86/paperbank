@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
   title: "Terms of Service",
-  description: `The terms for using ${SITE.name} — a free platform for generating board-pattern papers and tests.`,
+  description: `The terms for using ${SITE.name}, a free platform for generating board-pattern papers and tests.`,
   path: "/terms",
 });
 

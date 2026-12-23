@@ -29,15 +29,15 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FEATURES = [
-  { icon: "📝", title: "Exact Board Pattern", desc: "Every paper matches the real exam — same marks, sections and pairing scheme from the official 2027 syllabus." },
+  { icon: "📝", title: "Exact Board Pattern", desc: "Every paper matches the real exam: the same marks, sections and pairing scheme used by the board." },
   { icon: "🎲", title: "Unlimited Papers", desc: "Generate a fresh paper on every click. No two papers are ever the same." },
-  { icon: "🖨️", title: "Print-Ready PDF & Word", desc: "Download clean, print-ready papers with proper Urdu fonts — ready for the classroom in seconds." },
-  { icon: "🎯", title: "Chapter-Wise Tests", desc: "Build full board papers, half-book tests or chapter-wise class tests — one topic at a time." },
+  { icon: "🖨️", title: "Print-Ready PDF & Word", desc: "Download clean, print-ready papers with proper Urdu fonts, ready for the classroom in seconds." },
+  { icon: "🎯", title: "Chapter-Wise Tests", desc: "Build full board papers, half-book tests or short chapter-wise class tests, one topic at a time." },
 ];
 
 const STEPS = [
-  { title: "Choose Board, Class & Subject", desc: "Pick your board, class and subject from the menu — Punjab, Federal, Sindh and PCTB textbooks." },
-  { title: "Generate Your Paper", desc: "Click generate — a fresh board-pattern paper appears instantly, following the exact marks scheme." },
+  { title: "Choose Board, Class & Subject", desc: "Pick your board, class and subject from the menu: Punjab, Federal, Sindh or PCTB textbooks." },
+  { title: "Generate Your Paper", desc: "Click generate, and a fresh board-pattern paper appears instantly, following the exact marks scheme." },
   { title: "Download & Print", desc: "Save it as a PDF or Word file, print it or share it. Done in under a minute." },
 ];
 
@@ -48,8 +48,8 @@ const PRICING = [
 ];
 
 const HOME_FAQS = [
-  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal and Sindh boards from Class 9 to 12, plus PCTB middle-school textbooks, built on the official 2027 syllabus." },
-  { q: "Are the papers based on the latest 2027 syllabus?", a: "Yes. Every paper follows the official syllabus — ALP / Smart Syllabus for Punjab, the FBISE Assessment Framework for Federal, and the Sindh Uniform Examination Syllabus. Topics removed from the current syllabus are clearly marked." },
+  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal and Sindh boards from Class 9 to 12, along with PCTB middle-school textbooks, all on the current 2027 course." },
+  { q: "Are the papers based on the latest 2027 syllabus?", a: "Yes. Every paper follows the official syllabus for its board: the ALP / Smart Syllabus for Punjab, the FBISE Assessment Framework for Federal, and the Sindh Uniform Examination Syllabus. Topics that have been removed are clearly marked." },
   { q: "Is PaperBank free?", a: "You can generate your first paper free every day. For unlimited papers, no watermark and Word downloads, upgrade to the Teacher or School plan." },
   { q: "Which boards and classes are supported?", a: "PaperBank currently supports Punjab Board, Federal Board (FBISE), Sindh boards and PCTB textbooks, for Class 6 to 12 across all major subjects. More boards are being added." },
   { q: "Can I download papers as PDF or Word?", a: "Yes. Every generated paper can be downloaded as a print-ready PDF or an editable Word file, with correct English and Urdu fonts." },
@@ -99,8 +99,8 @@ export default function HomePage() {
             Board-Pattern Papers, <span className="hl">Generated in Seconds</span>
           </h1>
           <p className="lede in-3">
-            Create exam papers, model papers and online tests for Punjab, Federal and Sindh boards —
-            every class and subject, built on the official 2027 syllabus. Free to start.
+            Create exam papers, model papers and online tests for Punjab, Federal and Sindh boards.
+            Every class and every subject, on the current 2027 syllabus. Free to start.
           </p>
           <div className="cta-row in-4">
             <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
@@ -255,7 +255,7 @@ export default function HomePage() {
             <div className="card rv">
               <div className="feat-ic" aria-hidden="true">📚</div>
               <h3>All Boards &amp; Classes</h3>
-              <p>Punjab, Federal, Sindh and PCTB — every subject, on the latest syllabus.</p>
+              <p>Punjab, Federal, Sindh and PCTB. Every subject, on the latest syllabus.</p>
               <ul className="marks">
                 <li>Full board paper</li>
                 <li>Half-book test</li>
@@ -265,7 +265,7 @@ export default function HomePage() {
             <div className="card rv">
               <div className="feat-ic" aria-hidden="true">🌙</div>
               <h3>English, Urdu &amp; Both</h3>
-              <p>Generate in any medium — correct Urdu fonts, right-to-left where it belongs.</p>
+              <p>Generate in any medium, with correct Urdu fonts and right-to-left layout where it belongs.</p>
               <div className="swap">
                 <span className="u1">Question</span>
                 <span className="arrow">→</span>
@@ -314,7 +314,7 @@ export default function HomePage() {
           <figure className="sheet rv">
             <div className="ph-top">
               <p className="ph-board">Board-Pattern Paper</p>
-              <p className="ph-meta">Objective · Short · Long — marks matched</p>
+              <p className="ph-meta">Objective · Short · Long, marks matched</p>
             </div>
             <div className="ph-lines">
               <p className="ph-sec">Objective</p>
@@ -384,7 +384,7 @@ export default function HomePage() {
         <div className="wrap closer-grid">
           <div>
             <h2>Ready to save hours every week?</h2>
-            <p>Join Pakistani teachers who create board papers in seconds, not hours. Your first paper is free — no sign-up needed.</p>
+            <p>Join Pakistani teachers who create board papers in seconds, not hours. Your first paper is free, with no sign-up needed.</p>
             <div className="cta-row" style={{ justifyContent: "flex-start", margin: 0 }}>
               <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
             </div>

@@ -9,9 +9,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Paper Generator — Create Board-Pattern Papers Free (2027)",
+  title: "Paper Generator: Create Board-Pattern Papers Free (2027)",
   description:
-    "Free online paper generator for Punjab, Federal and Sindh boards. Create board-pattern exam papers, model papers and chapter-wise tests for Class 6 to 12, then download as PDF or Word — on the 2027 syllabus.",
+    "Free online paper generator for Punjab, Federal and Sindh boards. Create board-pattern exam papers, model papers and chapter-wise tests for Class 6 to 12, then download as PDF or Word, all on the 2027 syllabus.",
   path: "/generator",
   keywords: [
     "paper generator", "online paper generator", "test paper maker", "board paper generator",
@@ -23,7 +23,7 @@ export const metadata: Metadata = pageMetadata({
 
 const FAQS = [
   { q: "Is the paper generator free?", a: "Yes. You can build a full board-pattern paper for any board, class and subject and preview it for free. One paper a day is free to download as PDF or Word." },
-  { q: "Which boards, classes and subjects are supported?", a: "Punjab, Federal and Sindh boards plus PCTB middle school — Class 6 to 12 across all major subjects, each built on the official 2027 syllabus and the real marks distribution." },
+  { q: "Which boards, classes and subjects are supported?", a: "Punjab, Federal and Sindh boards plus PCTB middle school, covering Class 6 to 12 across all major subjects, each following the official 2027 syllabus and the real marks distribution." },
   { q: "Can I make my own paper and a chapter test?", a: "Yes. Choose whole-book, selected chapters or specific topics, and the generator builds a board-pattern paper, a model paper, or a chapter-wise or half-book test with the correct marks." },
   { q: "Where do the questions come from?", a: "Questions are written in our own words from the official textbooks, and old board questions are typed from the printed past papers. Nothing is copied from other websites." },
   { q: "Can I download the paper as PDF or Word?", a: "Yes. Every paper can be saved as a PDF or an editable Word file, with your school name and paper details, ready to print or edit." },
@@ -54,11 +54,11 @@ export default function GeneratorPage() {
           </nav>
           <div className="ph-grid">
             <div>
-              <h1>Paper Generator — Create Board-Pattern Papers, Free (2027)</h1>
+              <h1>Paper Generator: Create Board-Pattern Papers, Free (2027)</h1>
               <p className="lede">
                 Build an exam paper, a model paper, or a chapter-wise test for Punjab, Federal and Sindh boards in
                 seconds. Pick a class and subject below, choose whole-book or specific chapters, and download as PDF or
-                Word — every paper follows the exact 2027 pattern.
+                Word. Every paper follows the exact 2027 pattern.
               </p>
             </div>
             <dl className="facts">
@@ -82,15 +82,15 @@ export default function GeneratorPage() {
             <div className="intro-body">
               <p>
                 The generator turns the official 2027 syllabus into a finished paper. Choose a board, class and subject,
-                then decide how wide to go — the whole book for an annual paper, a few chapters for a monthly test, or a
-                single topic for a quick class quiz. The engine follows the real marks distribution: the right number of
-                MCQs, short questions and long questions, with the attempt rules and pairing scheme of the actual exam.
+                then decide how wide to go: the whole book for an annual paper, a few chapters for a monthly test, or a
+                single topic for a quick class quiz. The engine follows the real marks distribution, with the right number of
+                MCQs, short questions and long questions, and the attempt rules and pairing scheme of the actual exam.
               </p>
               <p>
                 Every paper is yours to finish. Add your school name and paper title, shuffle to a fresh set, switch the
                 language between English, Urdu or both, and download a clean PDF or an editable Word file that is ready
                 to print. Questions are written in our own words from the textbooks, while old board questions are typed
-                from the printed past papers — so the paper on your desk matches the one in the examination hall. Prefer
+                from the printed past papers, so the paper on your desk matches the one in the examination hall. Prefer
                 to practise instead? Take the same questions as a{" "}
                 <Link href="/online-test" className="ilink">free online test</Link>.
               </p>
@@ -104,7 +104,7 @@ export default function GeneratorPage() {
         <div className="wrap ans-grid">
           <div>
             <p className="kicker">Answers</p>
-            <h2>Paper generator — frequently asked questions</h2>
+            <h2>Paper generator: frequently asked questions</h2>
           </div>
           <div className="faq">
             {FAQS.map((f) => (

@@ -15,7 +15,7 @@ export default function ContactPage() {
     <DocPage
       title="Contact Us"
       path="/contact"
-      lede="We'd love to hear from you — whether it's a question, feedback, a bug, or a board or subject you want us to add."
+      lede="We'd love to hear from you, whether it's a question, feedback, a bug, or a board or subject you want us to add."
     >
       <div className="contact-cards">
         <a className="contact-card" href={SITE.whatsapp}>

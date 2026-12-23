@@ -39,7 +39,7 @@ export async function generateMetadata({
   const label = r.sub.label;
   return pageMetadata({
     title: `${bname} ${classTitle(r.n)} ${titleLabel(label)} Paper 2027`,
-    description: `${bname} ${classTitle(r.n)} ${label} board-pattern papers, model papers & online tests for 2027 — on the official syllabus, with free PDF download.`,
+    description: `${bname} ${classTitle(r.n)} ${label} board-pattern papers, model papers & online tests for 2027, on the official syllabus, with free PDF download.`,
     path: r.sub.path,
     noBrand: true,
     keywords: [
@@ -87,7 +87,7 @@ export default async function SubjectPage({
     faqLd(faqs),
     courseLd({
       name: `${bname} ${classTitle(n)} ${label}`,
-      description: `Board-pattern papers, model papers and tests for ${bname} ${classTitle(n)} ${label}, built on the ${b.syllabus}.`,
+      description: `Board-pattern papers, model papers and tests for ${bname} ${classTitle(n)} ${label}, following the ${b.syllabus}.`,
       path: sub.path,
       subject: label,
     }),
@@ -101,7 +101,7 @@ export default async function SubjectPage({
 
       <main className="doc">
         <h1>
-          {bname} {classTitle(n)} {label} — Model Paper &amp; Online Test (2027)
+          {bname} {classTitle(n)} {label}: Model Paper &amp; Online Test (2027)
         </h1>
         <p className="lede">{subjectIntro(id, n, label, ov ?? { totalMarks: 0, timeMin: 0, mcqCount: 0, chapterCount: chapters.length, rows: [], isChapterPaper: false })}</p>
 
@@ -183,7 +183,7 @@ export default async function SubjectPage({
         {chapters.length > 0 && (
           <>
             <h2>
-              {label} Syllabus — {classTitle(n)} ({bname})
+              {label} Syllabus for {classTitle(n)} ({bname})
             </h2>
             <p>
               Papers are generated from the following chapters. Chapters removed from the 2027 syllabus are marked and
@@ -201,7 +201,7 @@ export default async function SubjectPage({
 
         <h2>What you can create</h2>
         <p>
-          With PaperBank you can build a full {label} board paper, a half-book test, or a chapter-wise class test — in
+          With PaperBank you can build a full {label} board paper, a half-book test, or a chapter-wise class test, in
           English medium, Urdu medium, or both. Every paper can be downloaded as a print-ready PDF or an editable Word
           file, and the answer key is generated alongside.
         </p>
@@ -239,7 +239,7 @@ export default async function SubjectPage({
             Create your {bname} {classTitle(n)} {label} paper in seconds.
           </p>
           <Link href={genHref} className="btn-primary btn-lg">
-            Create {label} Paper — Free →
+            Create {label} Paper, Free →
           </Link>
         </div>
 
