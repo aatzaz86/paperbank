@@ -151,9 +151,10 @@ def ur7():
 SCI8_UNITS = [(1, "Ecology"), (2, "Human Nervous System"), (3, "Variations, Heredity and Cell Division"), (4, "Biotechnology"),
               (5, "Periodic Table"), (6, "Chemical Reactions"), (7, "Acids, Bases and Salts"), (8, "Force and Pressure"),
               (9, "Reflection and Refraction of Light"), (10, "Electricity and Magnetism"), (11, "Technology in Everyday Life"), (12, "Our Universe")]
-M8_UNITS = [(1, "Operations on Sets"), (2, "Real Numbers"), (3, "Number Systems and Exponents"), (4, "Financial Arithmetic"),
-            (5, "Polynomials"), (6, "Factorization"), (7, "Simultaneous Linear Equations"), (8, "Fundamentals of Geometry"),
-            (9, "Practical Geometry"), (10, "Perimeter, Area and Volume"), (11, "Pythagoras Theorem"), (12, "Data Handling")]
+M8_UNITS = [(1, "Real Numbers"), (2, "Estimation and Approximation"), (3, "Square Roots and Cube Roots"), (4, "Sets"),
+            (5, "Ratio, Rate and Proportion"), (6, "Percentage and Financial Arithmetic"), (7, "Number Sequence and Patterns"),
+            (8, "Expansion and Factorization"), (9, "Linear Equations and Inequalities"), (10, "Mensuration"),
+            (11, "Congruency, Similarity and Transformation"), (12, "Information Handling"), (13, "Probability")]
 
 
 def sci8():

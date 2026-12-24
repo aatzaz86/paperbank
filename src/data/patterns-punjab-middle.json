@@ -2012,62 +2012,67 @@
    "chapters": [
     {
      "no": 1,
-     "name": "Operations on Sets",
-     "excluded": false
-    },
-    {
-     "no": 2,
      "name": "Real Numbers",
      "excluded": false
     },
     {
+     "no": 2,
+     "name": "Estimation and Approximation",
+     "excluded": false
+    },
+    {
      "no": 3,
-     "name": "Number Systems and Exponents",
+     "name": "Square Roots and Cube Roots",
      "excluded": false
     },
     {
      "no": 4,
-     "name": "Financial Arithmetic",
+     "name": "Sets",
      "excluded": false
     },
     {
      "no": 5,
-     "name": "Polynomials",
+     "name": "Ratio, Rate and Proportion",
      "excluded": false
     },
     {
      "no": 6,
-     "name": "Factorization",
+     "name": "Percentage and Financial Arithmetic",
      "excluded": false
     },
     {
      "no": 7,
-     "name": "Simultaneous Linear Equations",
+     "name": "Number Sequence and Patterns",
      "excluded": false
     },
     {
      "no": 8,
-     "name": "Fundamentals of Geometry",
+     "name": "Expansion and Factorization",
      "excluded": false
     },
     {
      "no": 9,
-     "name": "Practical Geometry",
+     "name": "Linear Equations and Inequalities",
      "excluded": false
     },
     {
      "no": 10,
-     "name": "Perimeter, Area and Volume",
+     "name": "Mensuration",
      "excluded": false
     },
     {
      "no": 11,
-     "name": "Pythagoras Theorem",
+     "name": "Congruency, Similarity and Transformation",
      "excluded": false
     },
     {
      "no": 12,
-     "name": "Data Handling",
+     "name": "Information Handling",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Probability",
      "excluded": false
     }
    ],
@@ -2126,7 +2131,8 @@
        "label": "a",
        "chapters": [
         1,
-        7
+        7,
+        13
        ],
        "marks": 6
       }

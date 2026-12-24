@@ -2,7 +2,7 @@
  "board": "pctb",
  "class": 8,
  "subject": "mathematics",
- "textbook": "PCTB Mathematics Grade 8 (SNC 2022); standard school term paper, no board exam at this level",
+ "textbook": "PCTB Mathematics Grade 8 (Single National Curriculum); standard school term paper",
  "mcq": [
   {
    "id": "P8M-C1-M01",
@@ -10,15 +10,15 @@
    "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "The set of elements in A but not in B is called:",
+   "q": "Which of the following is an irrational number?",
    "o": [
-    "A − B (difference)",
-    "A ∪ B",
-    "A ∩ B",
-    "complement of A"
+    "2/3",
+    "√3",
+    "0.5",
+    "7"
    ],
-   "a": 0,
-   "why": "A − B is the set of elements in A that are not in B.",
+   "a": 1,
+   "why": "√3 cannot be written as a simple fraction, so it is irrational.",
    "status": "draft"
   },
   {
@@ -27,15 +27,15 @@
    "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "If U = {1,2,3,4,5} and A = {1,2}, the complement of A is:",
+   "q": "The set of real numbers is denoted by:",
    "o": [
-    "{1,2}",
-    "{ }",
-    "{3,4,5}",
-    "{1,2,3,4,5}"
+    "ℕ",
+    "ℤ",
+    "ℚ",
+    "ℝ"
    ],
-   "a": 2,
-   "why": "The complement is the universal set minus A: {3,4,5}.",
+   "a": 3,
+   "why": "Real numbers are denoted by ℝ.",
    "status": "draft"
   },
   {
@@ -43,16 +43,16 @@
    "ch": 1,
    "sec": "1.2",
    "page": 0,
-   "diff": "medium",
-   "q": "Sets with no common element are called:",
+   "diff": "easy",
+   "q": "The absolute value |−6| equals:",
    "o": [
-    "disjoint sets",
-    "universal sets",
-    "power sets",
-    "equal sets"
+    "−6",
+    "0",
+    "6",
+    "12"
    ],
-   "a": 0,
-   "why": "Disjoint sets have no element in common.",
+   "a": 2,
+   "why": "Absolute value is the distance from zero, so |−6| = 6.",
    "status": "draft"
   },
   {
@@ -61,15 +61,15 @@
    "sec": "1.2",
    "page": 0,
    "diff": "medium",
-   "q": "If A = {1,2,3} and B = {2,3,4}, then A − B is:",
+   "q": "0.75 written as a fraction in lowest terms is:",
    "o": [
-    "{4}",
-    "{1}",
-    "{1,2,3,4}",
-    "{2,3}"
+    "7/5",
+    "5/7",
+    "3/4",
+    "4/3"
    ],
-   "a": 1,
-   "why": "A − B keeps elements of A not in B: only 1.",
+   "a": 2,
+   "why": "0.75 = 75/100 = 3/4.",
    "status": "draft"
   },
   {
@@ -78,15 +78,15 @@
    "sec": "2.1",
    "page": 0,
    "diff": "easy",
-   "q": "A number that cannot be written as a simple fraction is called:",
+   "q": "Rounding 4.678 to two decimal places gives:",
    "o": [
-    "irrational number",
-    "rational number",
-    "even number",
-    "whole number"
+    "4.68",
+    "4.6",
+    "4.7",
+    "4.67"
    ],
    "a": 0,
-   "why": "An irrational number cannot be written as a simple fraction, e.g. √2.",
+   "why": "The third decimal is 8, so the second decimal rounds up: 4.68.",
    "status": "draft"
   },
   {
@@ -94,16 +94,16 @@
    "ch": 2,
    "sec": "2.1",
    "page": 0,
-   "diff": "easy",
-   "q": "Which of the following is an irrational number?",
+   "diff": "medium",
+   "q": "The number of significant figures in 0.00450 is:",
    "o": [
+    "2",
     "3",
-    "√2",
-    "1/2",
-    "0.25"
+    "6",
+    "5"
    ],
    "a": 1,
-   "why": "√2 cannot be written as a fraction, so it is irrational.",
+   "why": "The significant figures are 4, 5 and the final 0, so there are 3.",
    "status": "draft"
   },
   {
@@ -112,15 +112,15 @@
    "sec": "2.2",
    "page": 0,
    "diff": "medium",
-   "q": "The set of rational and irrational numbers together forms the:",
+   "q": "Estimating 48 × 21 by rounding each to the nearest ten gives:",
    "o": [
-    "whole numbers",
-    "real numbers",
-    "even numbers",
-    "prime numbers"
+    "800",
+    "900",
+    "1050",
+    "1000"
    ],
-   "a": 1,
-   "why": "Rational and irrational numbers together make the real numbers.",
+   "a": 3,
+   "why": "48 ≈ 50 and 21 ≈ 20, so 50 × 20 = 1000.",
    "status": "draft"
   },
   {
@@ -128,16 +128,16 @@
    "ch": 2,
    "sec": "2.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The value of √2 × √8 is:",
+   "diff": "easy",
+   "q": "3.146 rounded to the nearest whole number is:",
    "o": [
+    "3.15",
     "4",
-    "10",
-    "2",
-    "16"
+    "3.1",
+    "3"
    ],
-   "a": 0,
-   "why": "√2 × √8 = √16 = 4.",
+   "a": 3,
+   "why": "The first decimal is 1 (less than 5), so it rounds down to 3.",
    "status": "draft"
   },
   {
@@ -146,15 +146,15 @@
    "sec": "3.1",
    "page": 0,
    "diff": "easy",
-   "q": "The value of 2³ × 2² is:",
+   "q": "√144 =",
    "o": [
-    "64",
-    "16",
-    "32",
-    "10"
+    "12",
+    "24",
+    "72",
+    "14"
    ],
-   "a": 2,
-   "why": "Add exponents: 2³⁺² = 2⁵ = 32.",
+   "a": 0,
+   "why": "12 × 12 = 144, so √144 = 12.",
    "status": "draft"
   },
   {
@@ -162,16 +162,16 @@
    "ch": 3,
    "sec": "3.1",
    "page": 0,
-   "diff": "easy",
-   "q": "The value of 5⁰ is:",
+   "diff": "medium",
+   "q": "The square of 1.1 is:",
    "o": [
-    "5",
-    "1",
-    "0",
-    "50"
+    "1.1",
+    "2.2",
+    "0.121",
+    "1.21"
    ],
-   "a": 1,
-   "why": "Any non-zero number to the power 0 is 1.",
+   "a": 3,
+   "why": "1.1 × 1.1 = 1.21.",
    "status": "draft"
   },
   {
@@ -179,16 +179,16 @@
    "ch": 3,
    "sec": "3.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The value of (3²)³ is:",
+   "diff": "easy",
+   "q": "∛27 =",
    "o": [
-    "18",
-    "243",
-    "729",
-    "27"
+    "27",
+    "9",
+    "6",
+    "3"
    ],
-   "a": 2,
-   "why": "Multiply exponents: 3^(2×3) = 3⁶ = 729.",
+   "a": 3,
+   "why": "3 × 3 × 3 = 27, so ∛27 = 3.",
    "status": "draft"
   },
   {
@@ -197,15 +197,15 @@
    "sec": "3.2",
    "page": 0,
    "diff": "medium",
-   "q": "2⁵ ÷ 2³ equals:",
+   "q": "∛64 =",
    "o": [
-    "2",
     "8",
-    "16",
-    "4"
+    "4",
+    "2",
+    "16"
    ],
-   "a": 3,
-   "why": "Subtract exponents: 2⁵⁻³ = 2² = 4.",
+   "a": 1,
+   "why": "4 × 4 × 4 = 64, so ∛64 = 4.",
    "status": "draft"
   },
   {
@@ -214,15 +214,15 @@
    "sec": "4.1",
    "page": 0,
    "diff": "easy",
-   "q": "Zakat is paid at the rate of:",
+   "q": "If A = {1,2,3} and B = {3,4}, then A ∪ B is:",
    "o": [
-    "25%",
-    "5%",
-    "10%",
-    "2.5%"
+    "{3}",
+    "{1,2}",
+    "{4}",
+    "{1,2,3,4}"
    ],
    "a": 3,
-   "why": "Zakat is paid at 2.5% of eligible wealth.",
+   "why": "The union collects every element in A or B: {1,2,3,4}.",
    "status": "draft"
   },
   {
@@ -231,15 +231,15 @@
    "sec": "4.1",
    "page": 0,
    "diff": "easy",
-   "q": "Zakat on 80,000 rupees is:",
+   "q": "For A = {1,2,3} and B = {3,4}, A ∩ B is:",
    "o": [
-    "800 rupees",
-    "4000 rupees",
-    "20000 rupees",
-    "2000 rupees"
+    "{1,2}",
+    "{3}",
+    "{1,2,3,4}",
+    "{ }"
    ],
-   "a": 3,
-   "why": "2.5% of 80000 = 80000 × 2.5/100 = 2000.",
+   "a": 1,
+   "why": "The intersection keeps the common element: {3}.",
    "status": "draft"
   },
   {
@@ -248,15 +248,15 @@
    "sec": "4.2",
    "page": 0,
    "diff": "medium",
-   "q": "The extra amount added to the cost price to fix the selling price is called:",
+   "q": "The complement A′ means:",
    "o": [
-    "mark-up / profit",
-    "discount",
-    "loss",
-    "zakat"
+    "the elements of U not in A",
+    "the empty set",
+    "the elements in both A and B",
+    "the elements in A"
    ],
    "a": 0,
-   "why": "The amount added to cost to make the selling price is the mark-up (profit).",
+   "why": "The complement of A is the universal set minus A.",
    "status": "draft"
   },
   {
@@ -265,15 +265,15 @@
    "sec": "4.2",
    "page": 0,
    "diff": "medium",
-   "q": "If marked price = 1000 and discount = 10%, the sale price is:",
+   "q": "The law (A ∪ B)′ = A′ ∩ B′ is called:",
    "o": [
-    "990 rupees",
-    "100 rupees",
-    "900 rupees",
-    "1100 rupees"
+    "associative law",
+    "commutative law",
+    "distributive law",
+    "De Morgan's law"
    ],
-   "a": 2,
-   "why": "Discount = 100; sale price = 1000 − 100 = 900.",
+   "a": 3,
+   "why": "This is one of De Morgan's laws.",
    "status": "draft"
   },
   {
@@ -282,15 +282,15 @@
    "sec": "5.1",
    "page": 0,
    "diff": "easy",
-   "q": "An algebraic expression with one or more terms and whole-number powers is a:",
+   "q": "If 4 pens cost Rs 60, the cost of 1 pen is:",
    "o": [
-    "equation",
-    "ratio",
-    "polynomial",
-    "set"
+    "Rs 20",
+    "Rs 15",
+    "Rs 12",
+    "Rs 240"
    ],
-   "a": 2,
-   "why": "A polynomial is an expression with terms having whole-number powers of the variable.",
+   "a": 1,
+   "why": "60 ÷ 4 = Rs 15 per pen.",
    "status": "draft"
   },
   {
@@ -299,15 +299,15 @@
    "sec": "5.1",
    "page": 0,
    "diff": "easy",
-   "q": "The degree of the polynomial 3x² + 2x + 1 is:",
+   "q": "The ratio 15 : 25 in simplest form is:",
    "o": [
-    "6",
-    "1",
-    "3",
-    "2"
+    "1 : 2",
+    "15 : 25",
+    "3 : 5",
+    "5 : 3"
    ],
-   "a": 3,
-   "why": "The degree is the highest power of the variable, which is 2.",
+   "a": 2,
+   "why": "Dividing both by 5 gives 3 : 5.",
    "status": "draft"
   },
   {
@@ -316,15 +316,15 @@
    "sec": "5.2",
    "page": 0,
    "diff": "medium",
-   "q": "The sum of (2x + 3) and (3x − 1) is:",
+   "q": "If y is inversely proportional to x and y = 6 when x = 4, then y when x = 8 is:",
    "o": [
-    "5x − 2",
-    "6x + 2",
-    "5x + 2",
-    "5x + 4"
+    "3",
+    "48",
+    "2",
+    "12"
    ],
-   "a": 2,
-   "why": "Add like terms: 2x+3x=5x and 3−1=2, giving 5x+2.",
+   "a": 0,
+   "why": "In inverse proportion xy is constant: 4 × 6 = 24, so at x = 8, y = 24 ÷ 8 = 3.",
    "status": "draft"
   },
   {
@@ -333,15 +333,15 @@
    "sec": "5.2",
    "page": 0,
    "diff": "medium",
-   "q": "A polynomial with two terms is called a:",
+   "q": "In direct proportion, if 2 kg cost Rs 50, then 5 kg cost:",
    "o": [
-    "binomial",
-    "trinomial",
-    "monomial",
-    "constant"
+    "Rs 100",
+    "Rs 125",
+    "Rs 250",
+    "Rs 20"
    ],
-   "a": 0,
-   "why": "A polynomial with two terms is a binomial.",
+   "a": 1,
+   "why": "Rate = 50 ÷ 2 = Rs 25 per kg, so 5 kg cost 25 × 5 = Rs 125.",
    "status": "draft"
   },
   {
@@ -350,15 +350,15 @@
    "sec": "6.1",
    "page": 0,
    "diff": "easy",
-   "q": "The factorization of x² − y² is:",
+   "q": "25% of Rs 800 is:",
    "o": [
-    "(x + y)²",
-    "x(x − y)",
-    "(x − y)²",
-    "(x − y)(x + y)"
+    "Rs 250",
+    "Rs 200",
+    "Rs 400",
+    "Rs 100"
    ],
-   "a": 3,
-   "why": "Difference of two squares: x² − y² = (x − y)(x + y).",
+   "a": 1,
+   "why": "25% of 800 = (25/100) × 800 = 200.",
    "status": "draft"
   },
   {
@@ -367,15 +367,15 @@
    "sec": "6.1",
    "page": 0,
    "diff": "easy",
-   "q": "The common factor of 4x and 6x² is:",
+   "q": "Zakat is paid at the rate of:",
    "o": [
-    "2x",
-    "12x",
-    "2",
-    "x²"
+    "1%",
+    "5%",
+    "10%",
+    "2.5%"
    ],
-   "a": 0,
-   "why": "HCF of 4 and 6 is 2, and of x and x² is x, so 2x.",
+   "a": 3,
+   "why": "Zakat is paid at 2.5% of savings.",
    "status": "draft"
   },
   {
@@ -384,15 +384,15 @@
    "sec": "6.2",
    "page": 0,
    "diff": "medium",
-   "q": "The expansion of (x + 3)² is:",
+   "q": "An article bought for Rs 500 and sold for Rs 600 gives a profit of:",
    "o": [
-    "x² + 6x + 6",
-    "x² + 9",
-    "x² + 6x + 9",
-    "x² + 3x + 9"
+    "20%",
+    "100%",
+    "16.7%",
+    "10%"
    ],
-   "a": 2,
-   "why": "(x+3)² = x² + 2(3)x + 9 = x² + 6x + 9.",
+   "a": 0,
+   "why": "Profit = 100; profit% = (100/500) × 100 = 20%.",
    "status": "draft"
   },
   {
@@ -400,16 +400,16 @@
    "ch": 6,
    "sec": "6.2",
    "page": 0,
-   "diff": "medium",
-   "q": "Factorize: x² + 5x + 6.",
+   "diff": "easy",
+   "q": "A discount of 10% on Rs 2000 is:",
    "o": [
-    "(x + 1)(x + 6)",
-    "(x + 5)(x + 6)",
-    "(x + 2)(x + 3)",
-    "(x − 2)(x − 3)"
+    "Rs 200",
+    "Rs 180",
+    "Rs 20",
+    "Rs 2000"
    ],
-   "a": 2,
-   "why": "Two numbers that multiply to 6 and add to 5 are 2 and 3.",
+   "a": 0,
+   "why": "10% of 2000 = 200.",
    "status": "draft"
   },
   {
@@ -418,15 +418,15 @@
    "sec": "7.1",
    "page": 0,
    "diff": "easy",
-   "q": "Two linear equations in two variables solved together are called:",
+   "q": "In the arithmetic sequence 3, 7, 11, 15, …, the common difference is:",
    "o": [
-    "ratios",
-    "quadratic equations",
-    "identities",
-    "simultaneous equations"
+    "2",
+    "4",
+    "3",
+    "7"
    ],
-   "a": 3,
-   "why": "Two linear equations solved together are simultaneous equations.",
+   "a": 1,
+   "why": "Each term increases by 4, so the common difference is 4.",
    "status": "draft"
   },
   {
@@ -435,15 +435,15 @@
    "sec": "7.1",
    "page": 0,
    "diff": "easy",
-   "q": "If x + y = 10 and x − y = 4, then x is:",
+   "q": "The next term of 2, 4, 8, 16, … is:",
    "o": [
-    "3",
-    "7",
-    "6",
-    "10"
+    "18",
+    "32",
+    "24",
+    "20"
    ],
    "a": 1,
-   "why": "Adding the equations: 2x = 14, so x = 7.",
+   "why": "Each term is doubled (common ratio 2), so after 16 comes 32.",
    "status": "draft"
   },
   {
@@ -452,15 +452,15 @@
    "sec": "7.2",
    "page": 0,
    "diff": "medium",
-   "q": "If x + y = 10 and x − y = 4, then y is:",
+   "q": "The 5th term of an arithmetic sequence with a₁ = 2 and d = 3 is:",
    "o": [
-    "7",
-    "3",
-    "4",
-    "5"
+    "17",
+    "15",
+    "14",
+    "11"
    ],
-   "a": 1,
-   "why": "With x = 7, from x + y = 10 we get y = 3.",
+   "a": 2,
+   "why": "aₙ = a₁ + (n−1)d, so a₅ = 2 + 4 × 3 = 14.",
    "status": "draft"
   },
   {
@@ -469,15 +469,15 @@
    "sec": "7.2",
    "page": 0,
    "diff": "medium",
-   "q": "The point where the two lines of a pair of simultaneous equations meet gives the:",
+   "q": "The common ratio of 5, 15, 45, … is:",
    "o": [
-    "slope",
-    "area",
-    "perimeter",
-    "solution"
+    "2",
+    "10",
+    "5",
+    "3"
    ],
    "a": 3,
-   "why": "The meeting point of the two lines is the solution.",
+   "why": "15 ÷ 5 = 3 and 45 ÷ 15 = 3, so the common ratio is 3.",
    "status": "draft"
   },
   {
@@ -486,15 +486,15 @@
    "sec": "8.1",
    "page": 0,
    "diff": "easy",
-   "q": "When two straight lines cross, the opposite angles formed are:",
+   "q": "(a + b)² =",
    "o": [
-    "supplementary",
-    "always 60°",
-    "always 90°",
-    "equal (vertical angles)"
+    "a² + ab + b²",
+    "a² + b²",
+    "a² − 2ab + b²",
+    "a² + 2ab + b²"
    ],
    "a": 3,
-   "why": "Vertically opposite angles are equal.",
+   "why": "(a + b)² = a² + 2ab + b².",
    "status": "draft"
   },
   {
@@ -502,16 +502,16 @@
    "ch": 8,
    "sec": "8.1",
    "page": 0,
-   "diff": "easy",
-   "q": "The angles on a straight line add up to:",
+   "diff": "medium",
+   "q": "(x + 5)(x − 5) =",
    "o": [
-    "360°",
-    "270°",
-    "180°",
-    "90°"
+    "x² + 25",
+    "x² − 10x + 25",
+    "x² − 25",
+    "x² − 5"
    ],
    "a": 2,
-   "why": "Angles on a straight line add up to 180°.",
+   "why": "This is a difference of squares: x² − 5² = x² − 25.",
    "status": "draft"
   },
   {
@@ -520,15 +520,15 @@
    "sec": "8.2",
    "page": 0,
    "diff": "medium",
-   "q": "When a transversal cuts two parallel lines, the corresponding angles are:",
+   "q": "Factorise x² − 9:",
    "o": [
-    "always right angles",
-    "zero",
-    "equal",
-    "supplementary only"
+    "(x − 3)(x + 3)",
+    "(x − 9)(x + 1)",
+    "(x − 3)²",
+    "(x + 9)(x − 1)"
    ],
-   "a": 2,
-   "why": "Corresponding angles formed by a transversal with parallel lines are equal.",
+   "a": 0,
+   "why": "x² − 9 = x² − 3² = (x − 3)(x + 3).",
    "status": "draft"
   },
   {
@@ -537,15 +537,15 @@
    "sec": "8.2",
    "page": 0,
    "diff": "medium",
-   "q": "If one angle at a point on a straight line is 110°, the other is:",
+   "q": "Factorise x² + 7x + 12:",
    "o": [
-    "70°",
-    "110°",
-    "180°",
-    "90°"
+    "(x + 1)(x + 12)",
+    "(x + 2)(x + 6)",
+    "(x − 3)(x − 4)",
+    "(x + 3)(x + 4)"
    ],
-   "a": 0,
-   "why": "Angles on a straight line sum to 180°: 180 − 110 = 70°.",
+   "a": 3,
+   "why": "3 + 4 = 7 and 3 × 4 = 12, so it factors as (x + 3)(x + 4).",
    "status": "draft"
   },
   {
@@ -554,15 +554,15 @@
    "sec": "9.1",
    "page": 0,
    "diff": "easy",
-   "q": "The instrument used to draw and measure angles is the:",
+   "q": "The solution of 2x + 3 = 11 is:",
    "o": [
-    "protractor",
-    "pencil only",
-    "eraser",
-    "ruler"
+    "x = 4",
+    "x = 8",
+    "x = 7",
+    "x = 5"
    ],
    "a": 0,
-   "why": "A protractor is used to draw and measure angles.",
+   "why": "2x = 11 − 3 = 8, so x = 4.",
    "status": "draft"
   },
   {
@@ -571,15 +571,15 @@
    "sec": "9.1",
    "page": 0,
    "diff": "easy",
-   "q": "A quadrilateral with all sides equal and all angles right angles is a:",
+   "q": "If 3x = 15, then x =",
    "o": [
-    "square",
-    "kite",
-    "trapezium",
-    "rectangle"
+    "5",
+    "12",
+    "45",
+    "18"
    ],
    "a": 0,
-   "why": "A square has equal sides and right angles.",
+   "why": "x = 15 ÷ 3 = 5.",
    "status": "draft"
   },
   {
@@ -588,15 +588,15 @@
    "sec": "9.2",
    "page": 0,
    "diff": "medium",
-   "q": "To bisect a line segment means to divide it into:",
+   "q": "The solution of x − 4 > 2 is:",
    "o": [
-    "three parts",
-    "two equal parts",
-    "four parts",
-    "unequal parts"
+    "x > 6",
+    "x < 6",
+    "x > 2",
+    "x < 2"
    ],
-   "a": 1,
-   "why": "To bisect means to divide into two equal parts.",
+   "a": 0,
+   "why": "Adding 4 to both sides gives x > 6.",
    "status": "draft"
   },
   {
@@ -605,15 +605,15 @@
    "sec": "9.2",
    "page": 0,
    "diff": "medium",
-   "q": "The sum of all four angles of a quadrilateral is:",
+   "q": "Which value satisfies 2x ≤ 10?",
    "o": [
-    "180°",
-    "90°",
-    "360°",
-    "720°"
+    "x = 7",
+    "x = 6",
+    "x = 8",
+    "x = 5"
    ],
-   "a": 2,
-   "why": "A quadrilateral's angles add up to 360°.",
+   "a": 3,
+   "why": "At x = 5, 2x = 10 ≤ 10; the larger values give 2x > 10.",
    "status": "draft"
   },
   {
@@ -622,15 +622,15 @@
    "sec": "10.1",
    "page": 0,
    "diff": "easy",
-   "q": "The area of a circle of radius 7 cm (π = 22/7) is:",
+   "q": "The area of a rectangle 8 cm by 5 cm is:",
    "o": [
-    "49 cm²",
-    "22 cm²",
-    "154 cm²",
-    "44 cm²"
+    "80 cm²",
+    "40 cm²",
+    "26 cm²",
+    "13 cm²"
    ],
-   "a": 2,
-   "why": "Area = πr² = 22/7 × 49 = 154 cm².",
+   "a": 1,
+   "why": "Area = length × width = 8 × 5 = 40 cm².",
    "status": "draft"
   },
   {
@@ -639,15 +639,15 @@
    "sec": "10.1",
    "page": 0,
    "diff": "easy",
-   "q": "The volume of a cube of edge 5 cm is:",
+   "q": "The volume of a cube of side 3 cm is:",
    "o": [
-    "125 cm³",
-    "75 cm³",
-    "25 cm³",
-    "15 cm³"
+    "18 cm³",
+    "54 cm²",
+    "27 cm³",
+    "9 cm³"
    ],
-   "a": 0,
-   "why": "Volume of a cube = edge³ = 5³ = 125 cm³.",
+   "a": 2,
+   "why": "Volume = side³ = 3³ = 27 cm³.",
    "status": "draft"
   },
   {
@@ -656,15 +656,15 @@
    "sec": "10.2",
    "page": 0,
    "diff": "medium",
-   "q": "The volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7) is:",
+   "q": "The volume of a cylinder of radius r and height h is:",
    "o": [
-    "154 cm³",
-    "1540 cm³",
-    "440 cm³",
-    "220 cm³"
+    "πr²h",
+    "(4/3)πr³",
+    "πr²",
+    "2πrh"
    ],
-   "a": 1,
-   "why": "Volume of a cylinder = πr²h = 22/7 × 49 × 10 = 1540 cm³.",
+   "a": 0,
+   "why": "The volume of a cylinder is πr²h.",
    "status": "draft"
   },
   {
@@ -673,15 +673,15 @@
    "sec": "10.2",
    "page": 0,
    "diff": "medium",
-   "q": "The area of a triangle with base 8 cm and height 5 cm is:",
+   "q": "By the Pythagoras theorem, in a right triangle with legs 3 and 4 the hypotenuse is:",
    "o": [
-    "13 cm²",
-    "20 cm²",
-    "26 cm²",
-    "40 cm²"
+    "6",
+    "7",
+    "5",
+    "25"
    ],
-   "a": 1,
-   "why": "Area of a triangle = ½ × base × height = ½ × 8 × 5 = 20 cm².",
+   "a": 2,
+   "why": "Hypotenuse = √(3² + 4²) = √25 = 5.",
    "status": "draft"
   },
   {
@@ -690,15 +690,15 @@
    "sec": "11.1",
    "page": 0,
    "diff": "easy",
-   "q": "Pythagoras theorem applies to a:",
+   "q": "Two figures that have the same shape and the same size are called:",
    "o": [
-    "square",
-    "right-angled triangle",
-    "equilateral triangle",
-    "circle"
+    "similar",
+    "parallel",
+    "equal in area only",
+    "congruent"
    ],
-   "a": 1,
-   "why": "Pythagoras theorem applies to a right-angled triangle.",
+   "a": 3,
+   "why": "Figures with the same shape and size are congruent.",
    "status": "draft"
   },
   {
@@ -707,15 +707,15 @@
    "sec": "11.1",
    "page": 0,
    "diff": "easy",
-   "q": "In a right triangle the longest side (opposite the right angle) is the:",
+   "q": "Two figures with the same shape but different size are called:",
    "o": [
-    "median",
-    "hypotenuse",
-    "base",
-    "altitude"
+    "congruent",
+    "similar",
+    "equal",
+    "disjoint"
    ],
    "a": 1,
-   "why": "The side opposite the right angle is the hypotenuse, the longest side.",
+   "why": "Same shape but different size means the figures are similar.",
    "status": "draft"
   },
   {
@@ -724,15 +724,15 @@
    "sec": "11.2",
    "page": 0,
    "diff": "medium",
-   "q": "In a right triangle with legs 6 and 8, the hypotenuse is:",
+   "q": "A transformation that produces a mirror image is called:",
    "o": [
-    "12",
-    "48",
-    "10",
-    "14"
+    "rotation",
+    "reflection",
+    "translation",
+    "enlargement"
    ],
-   "a": 2,
-   "why": "By Pythagoras: √(6² + 8²) = √(36+64) = √100 = 10.",
+   "a": 1,
+   "why": "A reflection flips a figure to its mirror image.",
    "status": "draft"
   },
   {
@@ -740,16 +740,16 @@
    "ch": 11,
    "sec": "11.2",
    "page": 0,
-   "diff": "medium",
-   "q": "If the legs are 5 and 12, the hypotenuse is:",
+   "diff": "easy",
+   "q": "Sliding a figure without turning it is called:",
    "o": [
-    "7",
-    "60",
-    "13",
-    "17"
+    "reflection",
+    "similarity",
+    "translation",
+    "rotation"
    ],
    "a": 2,
-   "why": "√(5² + 12²) = √(25+144) = √169 = 13.",
+   "why": "A translation slides a figure in a straight direction without turning.",
    "status": "draft"
   },
   {
@@ -758,15 +758,15 @@
    "sec": "12.1",
    "page": 0,
    "diff": "easy",
-   "q": "The mean of 10, 20, 30 and 40 is:",
+   "q": "The mean of 4, 6, 8 and 10 is:",
    "o": [
-    "30",
-    "100",
-    "25",
-    "20"
+    "6",
+    "7",
+    "8",
+    "28"
    ],
-   "a": 2,
-   "why": "Mean = (10+20+30+40) ÷ 4 = 100 ÷ 4 = 25.",
+   "a": 1,
+   "why": "Mean = (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7.",
    "status": "draft"
   },
   {
@@ -775,15 +775,15 @@
    "sec": "12.1",
    "page": 0,
    "diff": "easy",
-   "q": "The middle value of an ordered data set is the:",
+   "q": "The median of 3, 5, 7, 9, 11 is:",
    "o": [
-    "range",
-    "mode",
-    "median",
-    "mean"
+    "6",
+    "5",
+    "7",
+    "9"
    ],
    "a": 2,
-   "why": "The median is the middle value of ordered data.",
+   "why": "With five ordered values the middle one is 7.",
    "status": "draft"
   },
   {
@@ -791,16 +791,16 @@
    "ch": 12,
    "sec": "12.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The probability of getting a 3 when a fair die is rolled is:",
+   "diff": "easy",
+   "q": "The value that occurs most often in a data set is the:",
    "o": [
-    "1/3",
-    "1/6",
-    "1/2",
-    "3/6"
+    "range",
+    "median",
+    "mean",
+    "mode"
    ],
-   "a": 1,
-   "why": "One favourable outcome out of 6, so 1/6.",
+   "a": 3,
+   "why": "The most frequent value is the mode.",
    "status": "draft"
   },
   {
@@ -809,15 +809,83 @@
    "sec": "12.2",
    "page": 0,
    "diff": "medium",
-   "q": "A chart that shows parts of a whole as slices of a circle is a:",
+   "q": "A pie chart represents data using:",
    "o": [
-    "table",
-    "line graph",
-    "bar graph",
-    "pie chart"
+    "points",
+    "lines",
+    "sectors of a circle",
+    "bars"
    ],
-   "a": 3,
-   "why": "A pie chart shows parts of a whole as slices of a circle.",
+   "a": 2,
+   "why": "A pie chart uses sectors of a circle to compare values.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-M01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The probability of a certain event is:",
+   "o": [
+    "1/2",
+    "0",
+    "1",
+    "2"
+   ],
+   "a": 2,
+   "why": "A certain event is sure to happen, so its probability is 1.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-M02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The probability of getting a head when a fair coin is tossed is:",
+   "o": [
+    "1/2",
+    "1/4",
+    "1",
+    "0"
+   ],
+   "a": 0,
+   "why": "There are two equally likely outcomes, so P(head) = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-M03",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A fair die is rolled. The probability of getting a 3 is:",
+   "o": [
+    "1/6",
+    "1/2",
+    "3",
+    "1/3"
+   ],
+   "a": 0,
+   "why": "One favourable outcome out of six, so P(3) = 1/6.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-M04",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A fair die is rolled. The probability of getting an even number is:",
+   "o": [
+    "1/4",
+    "1/6",
+    "1/2",
+    "2"
+   ],
+   "a": 2,
+   "why": "Even numbers are 2, 4, 6, so P = 3/6 = 1/2.",
    "status": "draft"
   }
  ],
@@ -827,9 +895,9 @@
    "ch": 1,
    "sec": "1.1",
    "page": 0,
-   "diff": "easy",
-   "q": "If A = {1,2,3,4} and B = {3,4,5}, find A − B and B − A.",
-   "ans": "A − B keeps the elements of A that are not in B: {1, 2}. B − A keeps the elements of B that are not in A: {5}.",
+   "diff": "medium",
+   "q": "Write the recurring decimal 0.6̄ (0.666…) as a fraction in lowest terms.",
+   "ans": "Let x = 0.666…, then 10x = 6.666… Subtracting, 9x = 6, so x = 6/9 = 2/3.",
    "status": "draft"
   },
   {
@@ -838,8 +906,8 @@
    "sec": "1.2",
    "page": 0,
    "diff": "medium",
-   "q": "If U = {1,2,3,4,5,6} and A = {2,4,6}, find the complement of A.",
-   "ans": "The complement of A is the universal set minus A, i.e. the elements of U not in A. So A′ = {1, 3, 5}.",
+   "q": "Arrange in ascending order: −2, 3/2, −0.5, √4.",
+   "ans": "√4 = 2 and 3/2 = 1.5. Comparing −2, −0.5, 1.5 and 2 gives the order −2 < −0.5 < 3/2 < √4.",
    "status": "draft"
   },
   {
@@ -848,8 +916,8 @@
    "sec": "2.1",
    "page": 0,
    "diff": "easy",
-   "q": "What is the difference between a rational and an irrational number? Give one example of each.",
-   "ans": "A rational number can be written as a fraction p/q (q ≠ 0), for example 3/4 or 5. An irrational number cannot be written as a simple fraction and its decimal neither ends nor repeats, for example √2 or π.",
+   "q": "Round 2567 to (a) the nearest hundred and (b) the nearest thousand.",
+   "ans": "(a) The tens digit is 6, so 2567 rounds up to 2600. (b) The hundreds digit is 5, so 2567 rounds up to 3000.",
    "status": "draft"
   },
   {
@@ -858,8 +926,8 @@
    "sec": "2.2",
    "page": 0,
    "diff": "medium",
-   "q": "Simplify √2 × √18.",
-   "ans": "√2 × √18 = √(2 × 18) = √36 = 6. So the answer is 6.",
+   "q": "Estimate the cost of 29 books at Rs 198 each by rounding each number.",
+   "ans": "Round 29 to 30 and Rs 198 to Rs 200. The estimated cost is 30 × 200 = Rs 6000 (the exact cost is Rs 5742).",
    "status": "draft"
   },
   {
@@ -867,9 +935,9 @@
    "ch": 3,
    "sec": "3.1",
    "page": 0,
-   "diff": "easy",
-   "q": "State the product and quotient laws of exponents with an example.",
-   "ans": "Product law: aᵐ × aⁿ = aᵐ⁺ⁿ (add the powers), e.g. 2² × 2³ = 2⁵. Quotient law: aᵐ ÷ aⁿ = aᵐ⁻ⁿ (subtract the powers), e.g. 2⁵ ÷ 2² = 2³.",
+   "diff": "medium",
+   "q": "Find √1764 by prime factorisation.",
+   "ans": "1764 = 2² × 3² × 7². Taking one factor from each pair, √1764 = 2 × 3 × 7 = 42.",
    "status": "draft"
   },
   {
@@ -878,8 +946,8 @@
    "sec": "3.2",
    "page": 0,
    "diff": "medium",
-   "q": "Simplify: (2³ × 2⁴) ÷ 2⁵.",
-   "ans": "First 2³ × 2⁴ = 2³⁺⁴ = 2⁷. Then 2⁷ ÷ 2⁵ = 2⁷⁻⁵ = 2² = 4. So the answer is 4.",
+   "q": "Find ∛3375 by prime factorisation.",
+   "ans": "3375 = 3³ × 5³. Taking one factor from each triple, ∛3375 = 3 × 5 = 15.",
    "status": "draft"
   },
   {
@@ -888,8 +956,8 @@
    "sec": "4.1",
    "page": 0,
    "diff": "easy",
-   "q": "Find the zakat payable on 120,000 rupees of savings (rate 2.5%).",
-   "ans": "Zakat = 2.5% of 120000 = 120000 × 2.5 ÷ 100 = 3000 rupees. So the zakat payable is 3000 rupees.",
+   "q": "If U = {1,2,3,4,5,6,7,8}, A = {2,4,6,8} and B = {1,2,3,4}, find A ∪ B and A ∩ B.",
+   "ans": "A ∪ B is every element in A or B: {1,2,3,4,6,8}. A ∩ B is the common elements: {2,4}.",
    "status": "draft"
   },
   {
@@ -898,8 +966,8 @@
    "sec": "4.2",
    "page": 0,
    "diff": "medium",
-   "q": "A trader buys goods for 5000 rupees and sells them at a mark-up of 18%. Find the selling price.",
-   "ans": "Mark-up = 18% of 5000 = 5000 × 18 ÷ 100 = 900 rupees. Selling price = cost + mark-up = 5000 + 900 = 5900 rupees.",
+   "q": "In a class of 30 students, 18 play cricket, 15 play hockey and 8 play both. How many play at least one game?",
+   "ans": "Using n(C ∪ H) = n(C) + n(H) − n(C ∩ H) = 18 + 15 − 8 = 25 students play at least one game.",
    "status": "draft"
   },
   {
@@ -907,9 +975,9 @@
    "ch": 5,
    "sec": "5.1",
    "page": 0,
-   "diff": "easy",
-   "q": "What is the degree of a polynomial? Find the degree of 5x³ − 2x² + 7.",
-   "ans": "The degree of a polynomial is the highest power of the variable in it. In 5x³ − 2x² + 7, the highest power is 3, so the degree is 3.",
+   "diff": "medium",
+   "q": "If 15 men build a wall in 8 days, how many days will 10 men take to build the same wall?",
+   "ans": "This is inverse proportion. Total work = 15 × 8 = 120 man-days. So 10 men take 120 ÷ 10 = 12 days.",
    "status": "draft"
   },
   {
@@ -917,9 +985,9 @@
    "ch": 5,
    "sec": "5.2",
    "page": 0,
-   "diff": "medium",
-   "q": "Add the polynomials (3x² + 2x − 1) and (x² − 3x + 4).",
-   "ans": "Add like terms. x² terms: 3x² + x² = 4x². x terms: 2x − 3x = −x. Constants: −1 + 4 = 3. So the sum is 4x² − x + 3.",
+   "diff": "easy",
+   "q": "A car travels 240 km in 4 hours. Find its speed and the distance it covers in 7 hours at the same speed.",
+   "ans": "Speed = distance ÷ time = 240 ÷ 4 = 60 km/h. Distance in 7 hours = 60 × 7 = 420 km.",
    "status": "draft"
   },
   {
@@ -928,8 +996,8 @@
    "sec": "6.1",
    "page": 0,
    "diff": "easy",
-   "q": "Factorize: 6x² + 9x.",
-   "ans": "Take out the common factor. The HCF of 6x² and 9x is 3x. So 6x² + 9x = 3x(2x + 3).",
+   "q": "Find the Zakat payable on savings of Rs 240,000 at 2.5%.",
+   "ans": "Zakat = 2.5% of 240000 = (2.5/100) × 240000 = Rs 6000.",
    "status": "draft"
   },
   {
@@ -938,8 +1006,8 @@
    "sec": "6.2",
    "page": 0,
    "diff": "medium",
-   "q": "Factorize: x² − 16.",
-   "ans": "This is a difference of two squares, since 16 = 4². Using a² − b² = (a − b)(a + b): x² − 16 = (x − 4)(x + 4).",
+   "q": "A shirt marked at Rs 1200 is sold at a 15% discount. Find its selling price.",
+   "ans": "Discount = 15% of 1200 = 180. Selling price = 1200 − 180 = Rs 1020.",
    "status": "draft"
   },
   {
@@ -947,9 +1015,9 @@
    "ch": 7,
    "sec": "7.1",
    "page": 0,
-   "diff": "easy",
-   "q": "Solve: x + y = 12 and x − y = 2.",
-   "ans": "Add the two equations: (x + y) + (x − y) = 12 + 2, so 2x = 14 and x = 7. Put x = 7 in x + y = 12: y = 5. So x = 7 and y = 5.",
+   "diff": "medium",
+   "q": "Find the 10th term of the arithmetic sequence 5, 8, 11, …",
+   "ans": "Here a₁ = 5 and d = 3. Using aₙ = a₁ + (n−1)d, a₁₀ = 5 + 9 × 3 = 5 + 27 = 32.",
    "status": "draft"
   },
   {
@@ -958,8 +1026,8 @@
    "sec": "7.2",
    "page": 0,
    "diff": "medium",
-   "q": "Solve: 2x + y = 11 and x = 3.",
-   "ans": "Put x = 3 in 2x + y = 11: 2(3) + y = 11, so 6 + y = 11 and y = 5. So x = 3 and y = 5.",
+   "q": "Find the 4th term of the geometric sequence 2, 6, 18, …",
+   "ans": "The common ratio r = 6 ÷ 2 = 3. Using aₙ = a₁ rⁿ⁻¹, a₄ = 2 × 3³ = 2 × 27 = 54.",
    "status": "draft"
   },
   {
@@ -968,8 +1036,8 @@
    "sec": "8.1",
    "page": 0,
    "diff": "easy",
-   "q": "What are vertically opposite angles? State their property.",
-   "ans": "When two straight lines cross each other, they form two pairs of opposite angles called vertically opposite angles. Their property is that vertically opposite angles are always equal to each other.",
+   "q": "Expand (2x + 3)².",
+   "ans": "Using (a + b)² = a² + 2ab + b²: (2x)² + 2(2x)(3) + 3² = 4x² + 12x + 9.",
    "status": "draft"
   },
   {
@@ -978,8 +1046,8 @@
    "sec": "8.2",
    "page": 0,
    "diff": "medium",
-   "q": "Two angles on a straight line are (2x) and (x + 30). Find x.",
-   "ans": "Angles on a straight line add up to 180°. So 2x + (x + 30) = 180, which gives 3x + 30 = 180, so 3x = 150 and x = 50.",
+   "q": "Factorise 4x² − 25.",
+   "ans": "This is a difference of squares: (2x)² − 5² = (2x − 5)(2x + 5).",
    "status": "draft"
   },
   {
@@ -987,9 +1055,9 @@
    "ch": 9,
    "sec": "9.1",
    "page": 0,
-   "diff": "easy",
-   "q": "Name the instruments in a geometry box used for drawing and measuring.",
-   "ans": "A geometry box contains a ruler (to draw and measure straight lines), a pair of compasses (to draw circles and arcs), a protractor (to draw and measure angles), a divider, and set squares (to draw parallel and perpendicular lines).",
+   "diff": "medium",
+   "q": "Solve: 5x − 7 = 2x + 8.",
+   "ans": "Bring like terms together: 5x − 2x = 8 + 7 → 3x = 15 → x = 5.",
    "status": "draft"
   },
   {
@@ -998,8 +1066,8 @@
    "sec": "9.2",
    "page": 0,
    "diff": "medium",
-   "q": "Describe how to bisect a given angle using a compass.",
-   "ans": "Place the compass at the vertex of the angle and draw an arc that cuts both arms. From these two points, draw two arcs of equal radius that cross each other inside the angle. Join the vertex to this crossing point with a straight line; this line bisects the angle into two equal parts.",
+   "q": "Solve the inequality 3x + 2 < 14 and state the greatest integer solution.",
+   "ans": "3x < 14 − 2 = 12, so x < 4. The greatest integer less than 4 is 3.",
    "status": "draft"
   },
   {
@@ -1008,8 +1076,8 @@
    "sec": "10.1",
    "page": 0,
    "diff": "easy",
-   "q": "Find the circumference of a circle of radius 14 cm (π = 22/7).",
-   "ans": "Circumference = 2πr = 2 × 22/7 × 14 = 2 × 22 × 2 = 88 cm. So the circumference is 88 centimetres.",
+   "q": "Find the volume of a cuboid of length 10 cm, width 4 cm and height 3 cm.",
+   "ans": "Volume = length × width × height = 10 × 4 × 3 = 120 cm³.",
    "status": "draft"
   },
   {
@@ -1018,8 +1086,8 @@
    "sec": "10.2",
    "page": 0,
    "diff": "medium",
-   "q": "Find the volume of a cylinder with radius 7 cm and height 20 cm (π = 22/7).",
-   "ans": "Volume of a cylinder = π × r² × h = 22/7 × 7 × 7 × 20 = 22 × 7 × 20 = 3080 cm³. So the volume is 3080 cubic centimetres.",
+   "q": "Find the volume of a sphere of radius 3 cm. (Use π = 3.14.)",
+   "ans": "Volume = (4/3)πr³ = (4/3)(3.14)(3³) = (4/3)(3.14)(27) = 36 × 3.14 = 113.04 cm³.",
    "status": "draft"
   },
   {
@@ -1027,9 +1095,9 @@
    "ch": 11,
    "sec": "11.1",
    "page": 0,
-   "diff": "easy",
-   "q": "State Pythagoras theorem.",
-   "ans": "Pythagoras theorem states that in a right-angled triangle, the square of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the other two sides. In symbols, c² = a² + b².",
+   "diff": "medium",
+   "q": "State any two conditions (rules) for two triangles to be congruent.",
+   "ans": "Two triangles are congruent if, for example, their three sides are equal (SSS) or two sides and the included angle are equal (SAS). Other rules are ASA and RHS.",
    "status": "draft"
   },
   {
@@ -1037,9 +1105,9 @@
    "ch": 11,
    "sec": "11.2",
    "page": 0,
-   "diff": "medium",
-   "q": "A right triangle has legs of 9 cm and 12 cm. Find the hypotenuse.",
-   "ans": "By Pythagoras theorem, hypotenuse² = 9² + 12² = 81 + 144 = 225. So the hypotenuse = √225 = 15 cm.",
+   "diff": "easy",
+   "q": "Name the three basic rigid transformations and say what each one does.",
+   "ans": "Translation slides a figure, reflection flips it to a mirror image across a line, and rotation turns it about a fixed point. Each keeps the shape and size unchanged.",
    "status": "draft"
   },
   {
@@ -1047,9 +1115,9 @@
    "ch": 12,
    "sec": "12.1",
    "page": 0,
-   "diff": "easy",
-   "q": "Find the mean, median and mode of 4, 7, 7, 9, 13.",
-   "ans": "Mean = (4 + 7 + 7 + 9 + 13) ÷ 5 = 40 ÷ 5 = 8. The data is already in order, so the median (middle value) is 7. The mode (most frequent value) is 7. So mean = 8, median = 7 and mode = 7.",
+   "diff": "medium",
+   "q": "Find the mean, median and mode of 2, 4, 4, 6, 9.",
+   "ans": "Mean = (2 + 4 + 4 + 6 + 9) ÷ 5 = 25 ÷ 5 = 5. The ordered middle value is the median = 4. The value occurring most often is the mode = 4.",
    "status": "draft"
   },
   {
@@ -1057,9 +1125,29 @@
    "ch": 12,
    "sec": "12.2",
    "page": 0,
+   "diff": "easy",
+   "q": "The marks of six students are 10, 15, 15, 20, 25 and 35. Find the range and the mean.",
+   "ans": "Range = highest − lowest = 35 − 10 = 25. Mean = (10 + 15 + 15 + 20 + 25 + 35) ÷ 6 = 120 ÷ 6 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-S01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
    "diff": "medium",
-   "q": "A bag has 3 red and 2 green balls. What is the probability of drawing a red ball?",
-   "ans": "Total balls = 3 + 2 = 5. Favourable outcomes (red) = 3. Probability = favourable ÷ total = 3/5. So the probability of drawing a red ball is 3/5.",
+   "q": "A fair die is rolled once. Find the probability of getting (a) a number greater than 4 and (b) an odd number.",
+   "ans": "(a) Numbers greater than 4 are 5 and 6, so P = 2/6 = 1/3. (b) Odd numbers are 1, 3 and 5, so P = 3/6 = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-S02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A bag contains 3 red and 5 green balls. One ball is drawn at random. Find the probability that it is red.",
+   "ans": "Total balls = 3 + 5 = 8 and favourable (red) = 3, so P(red) = 3/8.",
    "status": "draft"
   }
  ],
@@ -1073,21 +1161,21 @@
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "If U = {1,2,3,4,5,6,7,8}, A = {1,2,3,4} and B = {3,4,5,6}, find A ∪ B, A ∩ B, A − B and the complement of A.",
-   "ans": "A ∪ B is all elements in A or B: {1, 2, 3, 4, 5, 6}. A ∩ B is the elements common to both: {3, 4}. A − B is the elements of A not in B: {1, 2}. The complement of A (A′) is the universal set minus A: {5, 6, 7, 8}. These show the four main set operations on the given sets.",
+   "q": "From the numbers 5, √7, 0.25, π and 3/8, list the rational and the irrational numbers, and explain how you decided.",
+   "ans": "A rational number can be written as a fraction p/q with q ≠ 0, and its decimal either ends or repeats. Rational: 5 (= 5/1), 0.25 (= 1/4) and 3/8. An irrational number cannot be written as a simple fraction and its decimal neither ends nor repeats. Irrational: √7 and π.",
    "status": "draft"
   },
   {
    "id": "P8M-C2-L01",
    "ch": 2,
-   "sec": "2.2",
+   "sec": "2.1",
    "page": 0,
    "diff": "medium",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "Define real numbers. Explain rational and irrational numbers with two examples each, and state whether √9 and √5 are rational or irrational.",
-   "ans": "Real numbers are all the numbers that can be placed on the number line; they are made up of rational and irrational numbers together. A rational number can be written as a fraction p/q where p and q are integers and q ≠ 0; its decimal form either ends or repeats. Examples are 1/2 and 7. An irrational number cannot be written as a simple fraction, and its decimal neither ends nor repeats. Examples are √2 and π. Now √9 = 3, which is a whole number and can be written as 3/1, so √9 is rational. But √5 cannot be written as an exact fraction (its value is 2.2360…, non-ending and non-repeating), so √5 is irrational.",
+   "q": "Write 0.008362 to (a) 2 significant figures and (b) 3 significant figures, and round 45.678 to (c) 1 decimal place and (d) the nearest whole number.",
+   "ans": "(a) 0.008362 to 2 s.f. is 0.0084 (the next digit 6 rounds the 3 up to 4). (b) to 3 s.f. is 0.00836. (c) 45.678 to 1 decimal place is 45.7 (the next digit 7 rounds up). (d) to the nearest whole number is 46.",
    "status": "draft"
   },
   {
@@ -1095,38 +1183,38 @@
    "ch": 3,
    "sec": "3.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "State the laws of exponents (product, quotient, power and zero), and use them to simplify (2⁴ × 3² × 2²) ÷ (2³ × 3).",
-   "ans": "The laws of exponents are: product law aᵐ × aⁿ = aᵐ⁺ⁿ; quotient law aᵐ ÷ aⁿ = aᵐ⁻ⁿ; power law (aᵐ)ⁿ = aᵐⁿ; and zero law a⁰ = 1 (for a ≠ 0). To simplify (2⁴ × 3² × 2²) ÷ (2³ × 3): group the same bases on top: 2⁴ × 2² = 2⁶ and 3². So the top is 2⁶ × 3². The bottom is 2³ × 3¹. Dividing, for base 2: 2⁶⁻³ = 2³; for base 3: 3²⁻¹ = 3¹. So the result is 2³ × 3 = 8 × 3 = 24.",
+   "q": "Using prime factorisation, find √5184 and ∛2744.",
+   "ans": "5184 = 2⁶ × 3⁴, so √5184 = 2³ × 3² = 8 × 9 = 72 (and 72² = 5184). 2744 = 2³ × 7³, so ∛2744 = 2 × 7 = 14 (and 14³ = 2744).",
    "status": "draft"
   },
   {
    "id": "P8M-C4-L01",
    "ch": 4,
-   "sec": "4.2",
+   "sec": "4.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "A shopkeeper buys an article for 2500 rupees and marks it up by 20%. He then gives a 10% discount on the marked price. Find the marked price, the sale price, and whether he made a profit or loss.",
-   "ans": "Cost price = 2500 rupees. Mark-up = 20% of 2500 = 500, so the marked price = 2500 + 500 = 3000 rupees. Discount = 10% of the marked price = 10% of 3000 = 300 rupees. Sale price = marked price − discount = 3000 − 300 = 2700 rupees. Since the sale price (2700) is more than the cost price (2500), the shopkeeper makes a profit of 2700 − 2500 = 200 rupees. So the marked price is 3000 rupees, the sale price is 2700 rupees, and there is a profit of 200 rupees.",
+   "q": "If U = {1,2,…,10}, A = {1,3,5,7,9} and B = {2,3,5,7}, find A ∪ B, A ∩ B, A − B and A′, and verify (A ∪ B)′ = A′ ∩ B′.",
+   "ans": "A ∪ B = {1,2,3,5,7,9}; A ∩ B = {3,5,7}; A − B = {1,9}; A′ = {2,4,6,8,10}. Now (A ∪ B)′ = U − {1,2,3,5,7,9} = {4,6,8,10}. Also B′ = {1,4,6,8,9,10}, so A′ ∩ B′ = {4,6,8,10}. Both sides are equal, verifying De Morgan's law.",
    "status": "draft"
   },
   {
    "id": "P8M-C5-L01",
    "ch": 5,
-   "sec": "5.2",
+   "sec": "5.1",
    "page": 0,
    "diff": "medium",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "Add (2x² + 3x − 5) and (x² − x + 2), then subtract (x² + 2x − 1) from the result.",
-   "ans": "First add the two polynomials. x² terms: 2x² + x² = 3x². x terms: 3x − x = 2x. Constants: −5 + 2 = −3. So the sum is 3x² + 2x − 3. Now subtract (x² + 2x − 1) from this sum: change the signs of the second polynomial and add: (3x² + 2x − 3) − (x² + 2x − 1) = 3x² − x² + 2x − 2x − 3 + 1 = 2x² + 0x − 2 = 2x² − 2. So the final answer is 2x² − 2.",
+   "q": "A motorbike needs 20 litres of petrol to travel 160 km. (a) How much petrol is needed for 360 km? (b) How far can it travel on 25 litres?",
+   "ans": "The rate is 160 ÷ 20 = 8 km per litre (direct proportion). (a) For 360 km, petrol = 360 ÷ 8 = 45 litres. (b) On 25 litres, distance = 25 × 8 = 200 km.",
    "status": "draft"
   },
   {
@@ -1134,12 +1222,12 @@
    "ch": 6,
    "sec": "6.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "Factorize completely: (a) x² − 9  (b) x² + 7x + 12  (c) 2x² + 8x.",
-   "ans": "(a) x² − 9 is a difference of two squares (9 = 3²), so x² − 9 = (x − 3)(x + 3). (b) For x² + 7x + 12, find two numbers that multiply to 12 and add to 7; these are 3 and 4, so x² + 7x + 12 = (x + 3)(x + 4). (c) For 2x² + 8x, take out the common factor 2x: 2x² + 8x = 2x(x + 4). So the three factorizations are (x − 3)(x + 3), (x + 3)(x + 4) and 2x(x + 4).",
+   "q": "A trader buys an article for Rs 4000, marks it 25% above cost and then allows a 10% discount. Find the marked price, the selling price and the profit percent.",
+   "ans": "Marked price = 4000 + 25% of 4000 = 4000 × 1.25 = Rs 5000. Discount = 10% of 5000 = 500, so selling price = 5000 − 500 = Rs 4500. Profit = 4500 − 4000 = Rs 500, and profit% = (500/4000) × 100 = 12.5%.",
    "status": "draft"
   },
   {
@@ -1147,12 +1235,12 @@
    "ch": 7,
    "sec": "7.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "Solve the simultaneous equations 3x + 2y = 16 and x − y = 2 by the elimination (or substitution) method, and check your answer.",
-   "ans": "From the second equation, x − y = 2, we get x = y + 2. Substitute this into the first equation: 3(y + 2) + 2y = 16, so 3y + 6 + 2y = 16, which gives 5y + 6 = 16, so 5y = 10 and y = 2. Then x = y + 2 = 2 + 2 = 4. Check by putting x = 4, y = 2 into both equations: 3(4) + 2(2) = 12 + 4 = 16 ✓, and 4 − 2 = 2 ✓. So the solution is x = 4 and y = 2.",
+   "q": "For the arithmetic sequence 7, 10, 13, 16, … find (a) the common difference, (b) the 15th term, and (c) which term equals 52.",
+   "ans": "(a) The common difference d = 10 − 7 = 3. (b) a₁₅ = a₁ + 14d = 7 + 14 × 3 = 7 + 42 = 49. (c) Set aₙ = 52: 7 + (n−1)3 = 52 → (n−1)3 = 45 → n − 1 = 15 → n = 16, so the 16th term equals 52.",
    "status": "draft"
   },
   {
@@ -1160,12 +1248,12 @@
    "ch": 8,
    "sec": "8.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "When a transversal cuts two parallel lines, name and describe three pairs of equal or supplementary angles that are formed.",
-   "ans": "When a transversal (a line) crosses two parallel lines, several pairs of angles are formed with special relationships. First, corresponding angles (angles in the same position at each crossing) are equal. Second, alternate angles (angles on opposite sides of the transversal, between the two lines) are equal. Third, co-interior (allied) angles (angles on the same side of the transversal, between the two lines) are supplementary, that is they add up to 180°. Also, at each point the vertically opposite angles are equal. These angle relationships let us find unknown angles when two lines are parallel.",
+   "q": "Factorise completely: (a) x² − 10x + 21, (b) 9x² − 16, (c) x² + 5x.",
+   "ans": "(a) We need two numbers with product 21 and sum −10: −3 and −7, so x² − 10x + 21 = (x − 3)(x − 7). (b) Difference of squares: (3x)² − 4² = (3x − 4)(3x + 4). (c) Take the common factor x: x² + 5x = x(x + 5).",
    "status": "draft"
   },
   {
@@ -1177,8 +1265,8 @@
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "Describe the steps to construct a right angle (90°) at a point on a line using a compass and ruler.",
-   "ans": "To construct a 90° angle at a point P on a line: First, place the compass at P and draw an arc that cuts the line on both sides of P, giving two points, say A and B, at equal distances from P. Next, open the compass to a larger radius; place it at A and draw an arc above the line, then place it at B with the same radius and draw another arc so that the two arcs cross at a point, say C. Finally, join P to C with a straight line using the ruler. The angle between PC and the line is 90°. Using a compass and ruler in this way gives an exact right angle without a protractor.",
+   "q": "Solve the simultaneous equations x + y = 10 and x − y = 4.",
+   "ans": "Adding the two equations: 2x = 14, so x = 7. Substituting in x + y = 10 gives y = 3. Check: 7 + 3 = 10 and 7 − 3 = 4, so x = 7 and y = 3.",
    "status": "draft"
   },
   {
@@ -1186,25 +1274,25 @@
    "ch": 10,
    "sec": "10.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "A cylindrical water tank has radius 7 m and height 5 m. Using π = 22/7, find its volume in cubic metres and the litres of water it can hold (1 m³ = 1000 litres).",
-   "ans": "The volume of a cylinder is V = π × r² × h. Here r = 7 m and h = 5 m. So V = 22/7 × 7 × 7 × 5 = 22 × 7 × 5 = 770 m³. Since 1 cubic metre holds 1000 litres, the tank can hold 770 × 1000 = 770000 litres. So the volume is 770 m³ and the tank holds 770,000 litres of water.",
+   "q": "A cylinder has radius 7 cm and height 10 cm. Find (a) its volume and (b) its curved surface area. (Use π = 22/7.)",
+   "ans": "(a) Volume = πr²h = (22/7)(7²)(10) = (22/7)(49)(10) = 22 × 7 × 10 = 1540 cm³. (b) Curved surface area = 2πrh = 2(22/7)(7)(10) = 2 × 22 × 10 = 440 cm².",
    "status": "draft"
   },
   {
    "id": "P8M-C11-L01",
    "ch": 11,
-   "sec": "11.2",
+   "sec": "11.1",
    "page": 0,
    "diff": "medium",
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "State Pythagoras theorem and use it to find the hypotenuse of a right triangle whose legs are 8 cm and 15 cm. Then check whether a triangle with sides 7, 24 and 25 is right-angled.",
-   "ans": "Pythagoras theorem states that in a right-angled triangle the square of the hypotenuse equals the sum of the squares of the other two sides (c² = a² + b²). For the triangle with legs 8 cm and 15 cm: hypotenuse² = 8² + 15² = 64 + 225 = 289, so the hypotenuse = √289 = 17 cm. To check the triangle with sides 7, 24 and 25, test whether the square of the longest side equals the sum of the squares of the other two: 25² = 625, and 7² + 24² = 49 + 576 = 625. Since 625 = 625, the theorem holds, so the triangle with sides 7, 24 and 25 is right-angled.",
+   "q": "Triangles ABC and DEF are similar with AB = 4 cm and DE = 6 cm. If BC = 5 cm, find EF and explain why the triangles are similar.",
+   "ans": "In similar triangles corresponding sides are in the same ratio: AB/DE = BC/EF, so 4/6 = 5/EF, giving EF = (5 × 6) ÷ 4 = 7.5 cm. The triangles are similar because their corresponding angles are equal and their corresponding sides are proportional.",
    "status": "draft"
   },
   {
@@ -1216,8 +1304,21 @@
    "part": "a",
    "marks": 6,
    "kind": "descriptive",
-   "q": "The runs scored by a player in 6 matches are 20, 35, 40, 35, 50 and 30. Find the mean, median, mode and range.",
-   "ans": "Mean: add all runs and divide by 6. Sum = 20 + 35 + 40 + 35 + 50 + 30 = 210, so mean = 210 ÷ 6 = 35. Median: arrange in order — 20, 30, 35, 35, 40, 50. With 6 values, the median is the average of the 3rd and 4th values = (35 + 35) ÷ 2 = 35. Mode: the value that occurs most often is 35 (it appears twice). Range: highest − lowest = 50 − 20 = 30. So the mean is 35, the median is 35, the mode is 35 and the range is 30.",
+   "q": "For the data 5, 8, 8, 10, 14 find (a) the mean, (b) the median, (c) the mode and (d) the range.",
+   "ans": "(a) Mean = (5 + 8 + 8 + 10 + 14) ÷ 5 = 45 ÷ 5 = 9. (b) The middle of the five ordered values is the median = 8. (c) The most frequent value is the mode = 8. (d) Range = 14 − 5 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "P8M-C13-L01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A box contains 4 red, 3 blue and 5 yellow balls. One ball is drawn at random. Find the probability that it is (a) red, (b) blue and (c) not yellow.",
+   "ans": "Total balls = 4 + 3 + 5 = 12. (a) P(red) = 4/12 = 1/3. (b) P(blue) = 3/12 = 1/4. (c) Not yellow means the 4 red and 3 blue, i.e. 7 balls, so P(not yellow) = 7/12.",
    "status": "draft"
   }
  ]
