@@ -129,6 +129,7 @@ import topicsKpBio9 from "@/data/topics-kpk-9-biology.json";
 import topicsKpMath9 from "@/data/topics-kpk-9-mathematics.json";
 import topicsKpEn9 from "@/data/topics-kpk-9-english.json";
 import topicsKpUr9 from "@/data/topics-kpk-9-urdu.json";
+import topicsKpMq9 from "@/data/topics-kpk-9-mutalea-quran.json";
 import topicsSdCh9 from "@/data/topics-sindh-9-chemistry.json";
 import topicsSdBio9 from "@/data/topics-sindh-9-biology.json";
 import topicsSdM9 from "@/data/topics-sindh-9-mathematics.json";
@@ -198,6 +199,7 @@ import urKpBio9 from "@/data/urdu/kpk-9-biology.json";
 import urKpMath9 from "@/data/urdu/kpk-9-mathematics.json";
 import urKpEn9 from "@/data/urdu/kpk-9-english.json";
 import urKpUr9 from "@/data/urdu/kpk-9-urdu.json";
+import urKpMq9 from "@/data/urdu/kpk-9-mutalea-quran.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -599,6 +601,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsKpUr9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urKpUr9 as Record<string, string>,
+  },
+  "kpk-9-mutalea-quran": {
+    topics: (topicsKpMq9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpMq9 as Record<string, string>,
   },
   "sindh-9-chemistry": {
     topics: (topicsSdCh9 as { chapters: Record<string, Topic[]> }).chapters,

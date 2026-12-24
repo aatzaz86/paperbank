@@ -49,6 +49,7 @@ import kpBio9 from "@/data/banks/kpk-9-biology.json";
 import kpMath9 from "@/data/banks/kpk-9-mathematics.json";
 import kpEng9 from "@/data/banks/kpk-9-english.json";
 import kpUrd9 from "@/data/banks/kpk-9-urdu.json";
+import kpMq9 from "@/data/banks/kpk-9-mutalea-quran.json";
 import sdCh9 from "@/data/banks/sindh-9-chemistry.json";
 import sdBio9 from "@/data/banks/sindh-9-biology.json";
 import sdM9 from "@/data/banks/sindh-9-mathematics.json";
@@ -222,6 +223,7 @@ const BANKS: Record<string, QuestionBank> = {
   "kpk-9-mathematics": kpMath9 as unknown as QuestionBank,
   "kpk-9-english": kpEng9 as unknown as QuestionBank,
   "kpk-9-urdu": kpUrd9 as unknown as QuestionBank,
+  "kpk-9-mutalea-quran": kpMq9 as unknown as QuestionBank,
   "sindh-9-chemistry": sdCh9 as unknown as QuestionBank,
   "sindh-9-biology": sdBio9 as unknown as QuestionBank,
   "sindh-9-mathematics": sdM9 as unknown as QuestionBank,
@@ -275,6 +277,7 @@ const LABELS: Record<string, string> = {
   urdu: "Urdu",
   islamiat: "Islamiat",
   tarjuma: "Tarjuma-tul-Quran",
+  "mutalea-quran": "مطالعہ قرآن حکیم",
   pakstudies: "Pakistan Studies",
 };
 

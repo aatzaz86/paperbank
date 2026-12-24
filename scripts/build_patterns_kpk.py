@@ -208,8 +208,56 @@ def ur9():
             "notes": "کل 75 نمبر۔ حصہ معروضی: 15 معروضی سوالات (نثر، نظم، غزل، مترادف، متضاد، محاورہ)۔ حصہ انشائی (36): کسی آٹھ مختصر سوالات (16)، کسی ایک سبق کا خلاصہ (5)، کسی ایک نظم کا مرکزی خیال (5)، کسی پانچ الفاظ کا استعمال (10)۔ حصہ انشائی (24): فہمِ عبارت (6)، نظم کے اشعار کی تشریح (6)، غزل کے اشعار کی تشریح (6)، تخلیقی تحریر: روداد/آپ بیتی/مکالمہ/خط (6)۔ نصاب: KPTBB اردو جماعت نہم۔"}
 
 
+MQ9_UNITS = [
+    (1, "قصہ حضرت زکریا علیہ السلام"), (2, "قصہ حضرت مریم علیہا السلام"), (3, "قصہ حضرت عیسیٰ علیہ السلام"),
+    (4, "سورۃ مریم"), (5, "سورۃ طٰہٰ"), (6, "سورۃ الانبیاء"), (7, "سورۃ الحج"), (8, "سورۃ الفرقان"),
+    (9, "قصہ حضرت لوط علیہ السلام"), (10, "سورۃ الشعراء"), (11, "قصہ حضرت سلیمان علیہ السلام"),
+    (12, "سورۃ النمل"), (13, "سورۃ القصص"), (14, "سورۃ العنکبوت"), (15, "سورۃ الروم"), (16, "سورۃ لقمان"),
+    (17, "سورۃ السجدہ"), (18, "سورۃ سبا"), (19, "سورۃ فاطر"), (20, "سورۃ یٰسٓ"), (21, "سورۃ صٓ"), (22, "سورۃ الاحقاف"),
+]
+
+
+def mq9():
+    """KP boards SSC مطالعہ قرآن حکیم (Mutalea-e-Quran) Grade 9, 50 marks, prints in Urdu.
+    The KPTBB Class 9 book (حصہ چہارم) has 22 lessons: five prophet stories (قصے) and 17 surahs
+    (Maryam to Al-Ahqاف). 50-mark paper (owner-confirmed total): Section A 10 MCQs x1 = 10;
+    Section B کسی چھ مختصر سوالات (2) = 12، کسی چھ قرآنی الفاظ کے معانی (1) = 6، کسی تین آیات کا ترجمہ (2) = 6؛
+    Section C کسی دو تفصیلی سوالات (8) = 16. Word meanings and ayat come from the 17 surahs; MCQ, short and
+    detailed questions cover both the قصے and the surahs. The exact KP Table of Specification for this
+    subject is published only as an image we could not retrieve, so the section split follows the common
+    50-mark Quran-study scheme and may be adjusted if the official ToS differs."""
+    all_ = [n for n, _ in MQ9_UNITS]
+    surahs = [4, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+
+    def sec(id, label, pick, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": pick}
+        if head:
+            d["head"] = head
+        return d
+
+    secs = [
+        sec("A", "1.", [{"kind": "tmcq", "units": all_, "n": 10}], 1, 10, 10, "mcq",
+            "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ معروضی", "objective", "mcq"),
+        sec("Q2", "2.", [{"kind": "tsq", "units": all_, "n": 9}], 2, 9, 6, "list",
+            "درج ذیل میں سے کسی چھ سوالوں کے مختصر جواب تحریر کیجیے۔", "حصہ انشائی"),
+        sec("Q3", "3.", [{"kind": "tlafz", "units": surahs, "n": 8}], 1, 8, 6, "list",
+            "درج ذیل میں سے کسی چھ قرآنی الفاظ کے معانی لکھیے۔"),
+        sec("Q4", "4.", [{"kind": "tayat", "units": surahs, "n": 5}], 2, 5, 3, "list",
+            "درج ذیل میں سے کسی تین آیات کا ترجمہ کیجیے۔"),
+        sec("Q5", "5.", [{"kind": "terq", "units": all_, "n": 4}], 8, 4, 2, "or",
+            "درج ذیل میں سے کسی دو سوالوں کے تفصیلی جواب تحریر کیجیے۔", "حصہ تفصیلی"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50, sum(x["marks_each"] * x["attempt"] for x in secs)
+    return {"subject": "mutalea-quran", "label": "مطالعہ قرآن حکیم", "class": 9, "total": 50, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 135},
+            "source": "KPTBB مطالعہ قرآن حکیم (حصہ چہارم)، جماعت نہم؛ KP boards SSC assessment (50 marks)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in MQ9_UNITS], "sections": secs,
+            "notes": "کل 50 نمبر۔ حصہ معروضی: 10 معروضی سوالات۔ حصہ انشائی: کسی چھ مختصر سوالات (12)، کسی چھ قرآنی الفاظ کے معانی (6)، کسی تین آیات کا ترجمہ (6)۔ حصہ تفصیلی: کسی دو تفصیلی سوالات (16)۔ کتاب میں پانچ انبیائے کرامؑ کے قصے اور 17 سورتیں (سورۃ مریم تا سورۃ الاحقاف) شامل ہیں۔ قرآنی الفاظ اور آیات کا ترجمہ سورتوں سے آتا ہے۔ نصاب: KPTBB مطالعہ قرآن حکیم جماعت نہم۔ اس مضمون کی تفصیلی تقسیمِ نمبرات صرف تصویری شکل میں دستیاب ہے، اس لیے یہ خاکہ عام 50 نمبر کے خاکے پر مبنی ہے۔"}
+
+
 def build():
-    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9()]
+    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
