@@ -1090,6 +1090,415 @@
     }
    ],
    "notes": "Total 75 marks. Section A: 15 MCQs (grammar, word meaning, synonyms), 20 minutes. Section B (36): any six of eight short questions on the lessons and grammar (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24): translation of English sentences into Urdu (6), an application or letter (6), a story from an outline with its moral (6), translation of Urdu sentences into English (6). 2 hours 40 minutes. Textbook-based; the comprehension passage is unseen. The paper is set in English medium only."
+  },
+  {
+   "subject": "urdu",
+   "label": "Urdu",
+   "class": 9,
+   "total": 75,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "KP boards SSC Urdu Grade 9 Table of Specification (BISE Malakand/Peshawar); KPTBB اردو جماعت نہم",
+   "chapters": [
+    {
+     "no": 0,
+     "name": "اردو قواعد و انشا",
+     "excluded": false
+    },
+    {
+     "no": 1,
+     "name": "اخلاقِ نبویؐ",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "اسلام میں گدا گری کی مذمت",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "قومی اتفاق",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "انسان کسی حال میں خوش نہیں رہتا",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "نصوح کا خواب",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "حج اکبر",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "دستک",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "غلام",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "آرام و سکون",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "نیلی جھیل",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "سفارش طلب",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "حمد",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "نعت",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "برسات کی بہاریں",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "طلوعِ اسلام",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "غزل: میر تقی میر",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "غزل: حیدر علی آتش",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "غزل: مرزا غالب",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "غزل: بہادر شاہ ظفر",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "mcq_n",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 6
+      },
+      {
+       "kind": "mcq_p",
+       "units": [
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 2
+      },
+      {
+       "kind": "mcq_g",
+       "units": [
+        16,
+        17,
+        18,
+        19
+       ],
+       "n": 2
+      },
+      {
+       "kind": "synonym",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "antonym",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "idiom",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ معروضی"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی آٹھ سوالوں کے مختصر جواب تحریر کیجیے۔",
+     "marks_each": 2,
+     "given": 12,
+     "attempt": 8,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 12
+      }
+     ],
+     "head": "حصہ انشائی"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک سبق کا خلاصہ تحریر کیجیے۔",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khulasa",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4",
+     "label": "4.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک نظم کا مرکزی خیال تحریر کیجیے۔",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "markazi",
+       "units": [
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کسی پانچ الفاظ کو اپنے جملوں میں استعمال کیجیے۔",
+     "marks_each": 2,
+     "given": 8,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "word",
+       "units": [
+        0
+       ],
+       "n": 8
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "درج ذیل عبارت کو غور سے پڑھ کر آخر میں دیے گئے سوالوں کے جواب تحریر کیجیے۔",
+     "marks_each": 6,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "tafheem",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q7",
+     "label": "7.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک نظم کے اشعار کی تشریح کیجیے۔",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "sher",
+       "units": [
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q8",
+     "label": "8.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک غزل کے اشعار کی تشریح کیجیے۔",
+     "marks_each": 6,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "sher_g",
+       "units": [
+        16,
+        17,
+        18,
+        19
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q9",
+     "label": "9.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک پر لکھیے (روداد / آپ بیتی / مکالمہ / خط)۔",
+     "marks_each": 6,
+     "given": 4,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "roodad",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "aapbeeti",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "mukalma",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "khat",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "notes": "کل 75 نمبر۔ حصہ معروضی: 15 معروضی سوالات (نثر، نظم، غزل، مترادف، متضاد، محاورہ)۔ حصہ انشائی (36): کسی آٹھ مختصر سوالات (16)، کسی ایک سبق کا خلاصہ (5)، کسی ایک نظم کا مرکزی خیال (5)، کسی پانچ الفاظ کا استعمال (10)۔ حصہ انشائی (24): فہمِ عبارت (6)، نظم کے اشعار کی تشریح (6)، غزل کے اشعار کی تشریح (6)، تخلیقی تحریر: روداد/آپ بیتی/مکالمہ/خط (6)۔ نصاب: KPTBB اردو جماعت نہم۔"
   }
  ]
 }

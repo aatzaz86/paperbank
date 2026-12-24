@@ -149,8 +149,67 @@ def en9():
             "notes": "Total 75 marks. Section A: 15 MCQs (grammar, word meaning, synonyms), 20 minutes. Section B (36): any six of eight short questions on the lessons and grammar (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24): translation of English sentences into Urdu (6), an application or letter (6), a story from an outline with its moral (6), translation of Urdu sentences into English (6). 2 hours 40 minutes. Textbook-based; the comprehension passage is unseen. The paper is set in English medium only."}
 
 
+UR9_UNITS = [
+    (0, "اردو قواعد و انشا"),
+    (1, "اخلاقِ نبویؐ"), (2, "اسلام میں گدا گری کی مذمت"), (3, "قومی اتفاق"),
+    (4, "انسان کسی حال میں خوش نہیں رہتا"), (5, "نصوح کا خواب"), (6, "حج اکبر"),
+    (7, "دستک"), (8, "غلام"), (9, "آرام و سکون"), (10, "نیلی جھیل"), (11, "سفارش طلب"),
+    (12, "حمد"), (13, "نعت"), (14, "برسات کی بہاریں"), (15, "طلوعِ اسلام"),
+    (16, "غزل: میر تقی میر"), (17, "غزل: حیدر علی آتش"), (18, "غزل: مرزا غالب"), (19, "غزل: بہادر شاہ ظفر"),
+]
+
+
+def ur9():
+    """KP boards SSC Urdu 9 (75 marks), textbook-based (KPTBB Urdu Grade 9), prints in Urdu.
+    Pattern from the KP boards' Urdu 9 Table of Specification (BISE Malakand): MCQs 15x1 = 15;
+    CRQs 36 (نثر کے مختصر سوالات 8x2=16، خلاصہ/مرکزی خیال 2x5=10، الفاظ 5x2=10);
+    ERQs 24 (فہمِ عبارت 6، نظم 6، غزل 6، تخلیقی تحریر 6). Units: 0 قواعد و انشا; 1-11 نثر; 12-15 نظم; 16-19 غزل."""
+    prose = list(range(1, 12))
+    poems = [12, 13, 14, 15]
+    ghazals = [16, 17, 18, 19]
+
+    def sec(id, label, pick, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": pick}
+        if head:
+            d["head"] = head
+        return d
+
+    secs = [
+        sec("Q1", "1.", [
+            {"kind": "mcq_n", "units": prose, "n": 6}, {"kind": "mcq_p", "units": poems, "n": 2},
+            {"kind": "mcq_g", "units": ghazals, "n": 2}, {"kind": "synonym", "units": [0], "n": 2},
+            {"kind": "antonym", "units": [0], "n": 2}, {"kind": "idiom", "units": [0], "n": 1},
+        ], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔", "حصہ معروضی", "objective", "mcq"),
+        sec("Q2", "2.", [{"kind": "sq", "units": prose, "n": 12}], 2, 12, 8, "list",
+            "درج ذیل میں سے کسی آٹھ سوالوں کے مختصر جواب تحریر کیجیے۔", "حصہ انشائی"),
+        sec("Q3", "3.", [{"kind": "khulasa", "units": prose, "n": 2}], 5, 2, 1, "or",
+            "درج ذیل میں سے کسی ایک سبق کا خلاصہ تحریر کیجیے۔"),
+        sec("Q4", "4.", [{"kind": "markazi", "units": poems, "n": 2}], 5, 2, 1, "or",
+            "درج ذیل میں سے کسی ایک نظم کا مرکزی خیال تحریر کیجیے۔"),
+        sec("Q5", "5.", [{"kind": "word", "units": [0], "n": 8}], 2, 8, 5, "list",
+            "درج ذیل میں سے کسی پانچ الفاظ کو اپنے جملوں میں استعمال کیجیے۔"),
+        sec("Q6", "6.", [{"kind": "tafheem", "units": [0], "n": 1}], 6, 1, 1, "passage",
+            "درج ذیل عبارت کو غور سے پڑھ کر آخر میں دیے گئے سوالوں کے جواب تحریر کیجیے۔"),
+        sec("Q7", "7.", [{"kind": "sher", "units": poems, "n": 2}], 6, 2, 1, "or",
+            "درج ذیل میں سے کسی ایک نظم کے اشعار کی تشریح کیجیے۔"),
+        sec("Q8", "8.", [{"kind": "sher_g", "units": ghazals, "n": 2}], 6, 2, 1, "or",
+            "درج ذیل میں سے کسی ایک غزل کے اشعار کی تشریح کیجیے۔"),
+        sec("Q9", "9.", [
+            {"kind": "roodad", "units": [0], "n": 1}, {"kind": "aapbeeti", "units": [0], "n": 1},
+            {"kind": "mukalma", "units": [0], "n": 1}, {"kind": "khat", "units": [0], "n": 1},
+        ], 6, 4, 1, "or", "درج ذیل میں سے کسی ایک پر لکھیے (روداد / آپ بیتی / مکالمہ / خط)۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75, sum(x["marks_each"] * x["attempt"] for x in secs)
+    return {"subject": "urdu", "label": "Urdu", "class": 9, "total": 75, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "KP boards SSC Urdu Grade 9 Table of Specification (BISE Malakand/Peshawar); KPTBB اردو جماعت نہم",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR9_UNITS], "sections": secs,
+            "notes": "کل 75 نمبر۔ حصہ معروضی: 15 معروضی سوالات (نثر، نظم، غزل، مترادف، متضاد، محاورہ)۔ حصہ انشائی (36): کسی آٹھ مختصر سوالات (16)، کسی ایک سبق کا خلاصہ (5)، کسی ایک نظم کا مرکزی خیال (5)، کسی پانچ الفاظ کا استعمال (10)۔ حصہ انشائی (24): فہمِ عبارت (6)، نظم کے اشعار کی تشریح (6)، غزل کے اشعار کی تشریح (6)، تخلیقی تحریر: روداد/آپ بیتی/مکالمہ/خط (6)۔ نصاب: KPTBB اردو جماعت نہم۔"}
+
+
 def build():
-    patterns = [ph9(), ch9(), bio9(), math9(), en9()]
+    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
