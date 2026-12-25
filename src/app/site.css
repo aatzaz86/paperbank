@@ -112,6 +112,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite #nav a:hover, .pbsite #nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.08); }
 /* Boards dropdown in the top nav (scales as more boards are added). */
 .pbsite .navdrop { position: relative; display: flex; }
+/* Transparent bridge over the gap between button and menu so the dropdown
+   doesn't close while the mouse crosses from the button down to the menu. */
+.pbsite .navdrop::after { content: ""; position: absolute; top: 100%; left: 0; right: 0; height: 12px; display: none; }
+.pbsite .navdrop:hover::after { display: block; }
 .pbsite .navdrop-btn { font: inherit; color: #CFD8D3; background: none; border: 0; cursor: pointer; font-size: 15px; font-weight: 500; padding: 0 12px; min-height: 44px; display: flex; align-items: center; gap: 7px; border-radius: 999px; transition: color .2s, background .2s; white-space: nowrap; }
 .pbsite .navdrop-btn:hover, .pbsite .navdrop.open .navdrop-btn { color: #fff; background: rgba(255,255,255,.08); }
 .pbsite .navdrop .caret { width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
@@ -538,6 +542,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .pbsite .navdrop { flex-direction: column; align-items: stretch; }
   .pbsite .navdrop-btn { width: 100%; justify-content: space-between; padding: 0 12px; min-height: 44px; }
   .pbsite .navdrop:hover .navdrop-menu { display: none; }
+  .pbsite .navdrop::after, .pbsite .navdrop:hover::after { display: none; }
   .pbsite .navdrop.open .navdrop-menu { display: flex; position: static; min-width: 0; margin: 2px 0 6px; padding: 2px 0 2px 10px; background: none; border-radius: 0; box-shadow: none; }
   .pbsite .menu-btn { display: grid; }
   .pbsite .board-grid, .pbsite .bento, .pbsite .plans { grid-template-columns: 1fr 1fr; }
