@@ -2,10 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../../site.css";
-import { SiteHeader } from "@/components/site/SiteHeader";
+import { PageHero } from "@/components/site/PageHero";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
-import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
 import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, boardLabel, getPattern } from "@/lib/bank";
@@ -96,15 +95,13 @@ export default async function SubjectPage({
   return (
     <div className="pbsite">
       <JsonLd data={ld} />
-      <SiteHeader />
-      <Breadcrumb items={crumbs} />
+      <PageHero
+        crumbs={crumbs}
+        title={<>{bname} {classTitle(n)} {label}: Model Paper &amp; Online Test (2027)</>}
+        lede={subjectIntro(id, n, label, ov ?? { totalMarks: 0, timeMin: 0, mcqCount: 0, chapterCount: chapters.length, rows: [], isChapterPaper: false })}
+      />
 
       <main className="doc">
-        <h1>
-          {bname} {classTitle(n)} {label}: Model Paper &amp; Online Test (2027)
-        </h1>
-        <p className="lede">{subjectIntro(id, n, label, ov ?? { totalMarks: 0, timeMin: 0, mcqCount: 0, chapterCount: chapters.length, rows: [], isChapterPaper: false })}</p>
-
         <div className="cta-box">
           <h3>
             Generate a {label} paper now

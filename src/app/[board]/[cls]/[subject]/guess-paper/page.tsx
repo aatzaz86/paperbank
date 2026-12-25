@@ -2,10 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../../../site.css";
-import { SiteHeader } from "@/components/site/SiteHeader";
+import { PageHero } from "@/components/site/PageHero";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
-import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
@@ -97,18 +96,16 @@ export default async function GuessPaperPage({
   return (
     <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
-      <SiteHeader />
-      <Breadcrumb items={crumbs} />
-
-      <main className="doc">
-        <h1>
-          {b.name} {classTitle(n)} {label} Guess Paper 2027: Most Important Questions
-        </h1>
-        <p className="lede">
+      <PageHero
+        crumbs={crumbs}
+        title={<>{b.name} {classTitle(n)} {label} Guess Paper 2027: Most Important Questions</>}
+        lede={<>
           These are the most repeated {b.name} {classTitle(n)} {label} questions, taken from past board papers, the ones
           most worth preparing first. Study them below, then generate unlimited full guess papers and tests for free.
-        </p>
+        </>}
+      />
 
+      <main className="doc">
         <div className="cta-box">
           <h3>Generate a full {label} guess paper</h3>
           <p>A complete paper built from the most repeated questions, fresh every time.</p>

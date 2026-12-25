@@ -2,10 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../../../site.css";
-import { SiteHeader } from "@/components/site/SiteHeader";
+import { PageHero } from "@/components/site/PageHero";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
-import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
@@ -95,18 +94,16 @@ export default async function PastPapersPage({
   return (
     <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
-      <SiteHeader />
-      <Breadcrumb items={crumbs} />
-
-      <main className="doc">
-        <h1>
-          {b.name} {classTitle(n)} {label} Past Papers ({range})
-        </h1>
-        <p className="lede">
+      <PageHero
+        crumbs={crumbs}
+        title={<>{b.name} {classTitle(n)} {label} Past Papers ({range})</>}
+        lede={<>
           Practise real {b.name} {classTitle(n)} {label} board papers from {range}. Print any paper as it was, or remix
           it into a fresh paper that follows the current 2027 syllabus, with a new set of questions each time.
-        </p>
+        </>}
+      />
 
+      <main className="doc">
         <div className="cta-box">
           <h3>Solve or remix a past paper</h3>
           <p>Open the past papers in the generator: print as-is or remix for 2027.</p>

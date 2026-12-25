@@ -2,10 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../site.css";
-import { SiteHeader } from "@/components/site/SiteHeader";
+import { PageHero } from "@/components/site/PageHero";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
-import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { JsonLd } from "@/components/JsonLd";
 import { seoBoards, seoClasses, boardIdFromSlug, classFromSlug, classTitle, classContext } from "@/lib/seo";
 import { boardInfo, boardLabel } from "@/lib/bank";
@@ -68,19 +67,17 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
   return (
     <div className="pbsite">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs)]} />
-      <SiteHeader />
-      <Breadcrumb items={crumbs} />
-
-      <main className="doc doc-wide">
-        <h1>
-          {bname} {classTitle(n)} Past Papers &amp; Model Papers (2027)
-        </h1>
-        <p className="lede">
+      <PageHero
+        crumbs={crumbs}
+        title={<>{bname} {classTitle(n)} Past Papers &amp; Model Papers (2027)</>}
+        lede={<>
           Generate board-pattern papers, model papers and chapter-wise tests for {bname} {classTitle(n)} (
           {classContext(n)}). Every paper is built on the {b.syllabus} and follows the exact marks distribution of the
           real examination.
-        </p>
+        </>}
+      />
 
+      <main className="doc doc-wide">
         <h2>Choose a subject</h2>
         <div className="subj-grid">
           {klass.subjects.map((s) => (
