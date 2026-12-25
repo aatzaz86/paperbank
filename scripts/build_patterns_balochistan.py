@@ -209,8 +209,21 @@ def chem10():
                          "BBISE Quetta SSC-II model paper; BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)")
 
 
+PS10_UNITS = [(1, "History of Pakistan (Period-II)"), (2, "Pakistan in World Affairs"), (3, "Economic Developments (Part-I)"),
+              (4, "Economic Developments (Part-II)"), (5, "Population, Society and Culture")]
+
+
+def ps10():
+    # BBISE Quetta SSC-II Pakistan Studies: 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30. C: any 3 of 6 long x6 = 18.
+    mcq = {1: 3, 2: 3, 3: 2, 4: 2, 5: 2}
+    short = {1: 3, 2: 3, 3: 2, 4: 2, 5: 2}
+    return chapter_paper("pakstudies", "Pakistan Studies", 10, PS10_UNITS, 60, mcq, short, 12, 10, 3,
+                         [[1], [2], [3], [4], [5], [1]], 3, 6,
+                         "BBISE Quetta SSC-II model paper; BTBB Pakistan Studies 10 (National Curriculum 2006 edition, currently prescribed)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
