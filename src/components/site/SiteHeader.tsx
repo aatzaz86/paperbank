@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { SITE } from "@/lib/seo";
+import { SITE, boardSlug } from "@/lib/seo";
+import { BOARDS } from "@/lib/bank";
 import { BrandMark } from "./BrandMark";
 
 /**
@@ -14,6 +15,7 @@ import { BrandMark } from "./BrandMark";
  */
 export function SiteHeader({ variant = "solid" }: { variant?: "hero" | "solid" }) {
   const [open, setOpen] = useState(false);
+  const [boardsOpen, setBoardsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -23,6 +25,23 @@ export function SiteHeader({ variant = "solid" }: { variant?: "hero" | "solid" }
     onScroll();
     return () => window.removeEventListener("scroll", onScroll);
   }, [variant]);
+
+  // Close the Boards dropdown on any click outside it, and on Escape.
+  useEffect(() => {
+    if (!boardsOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (!(e.target as HTMLElement).closest(".navdrop")) setBoardsOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setBoardsOpen(false);
+    };
+    document.addEventListener("click", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("click", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [boardsOpen]);
 
   const cls = variant === "hero" ? `top${scrolled ? " scrolled" : ""}` : "top stick";
 
@@ -34,9 +53,27 @@ export function SiteHeader({ variant = "solid" }: { variant?: "hero" | "solid" }
             <BrandMark />
           </Link>
           <nav id="nav" className={open ? "open" : ""} aria-label="Primary" onClick={() => setOpen(false)}>
-            <Link href="/punjab-board">Punjab Board</Link>
-            <Link href="/federal-board">Federal Board</Link>
-            <Link href="/sindh-board">Sindh Board</Link>
+            <div className={`navdrop${boardsOpen ? " open" : ""}`}>
+              <button
+                type="button"
+                className="navdrop-btn"
+                aria-expanded={boardsOpen}
+                aria-haspopup="true"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setBoardsOpen((v) => !v);
+                }}
+              >
+                Boards <span className="caret" aria-hidden="true" />
+              </button>
+              <div className="navdrop-menu" onClick={() => setBoardsOpen(false)}>
+                {BOARDS.map((b) => (
+                  <Link key={b.id} href={`/${boardSlug(b.id)}`}>
+                    {b.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
             <Link href="/punjab-board/pairing-scheme">Pairing Scheme</Link>
             <Link href="/online-test">Online Test</Link>
             <Link href="/generator">Paper Generator</Link>
