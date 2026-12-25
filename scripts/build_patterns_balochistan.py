@@ -386,8 +386,37 @@ def phys11():
                          "BBISE Quetta HSSC-I model paper; BTBB Physics Grade 11 (National Curriculum 2022-23)")
 
 
+UR11_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+
+
+def urdu11():
+    # BBISE Quetta HSSC-I Urdu: 100 marks, task paper printed in Urdu (curriculum-based, unseen texts).
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: s["head"] = head
+        return s
+    secs = [
+        sec("A", "۱۔", [("umcq", [3], 20)], 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 20, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔"),
+        sec("Q2c", "(ج)", [("ugram", [3], 5)], 2, 5, 5, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
+        sec("Q3", "۳۔", [("unasr", [1], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
+        sec("Q4", "۴۔", [("unazm", [2], 2)], 5, 2, 1, "or", "درج ذیل نظمیہ اشعار میں سے کسی ایک کی تشریح کریں۔"),
+        sec("Q5", "۵۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔"),
+        sec("Q6", "۶۔", [("aapbeeti", [4], 1), ("roodad", [4], 1)], 10, 2, 1, "or", ""),
+        sec("Q7", "۷۔", [("umazmoon", [4], 1), ("email", [4], 1)], 15, 2, 1, "or", ""),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "urdu", "label": "Urdu", "class": 11, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BBISE Quetta HSSC-I Urdu; BTBB Urdu Grade 11 (National Curriculum 2022-23); unseen texts",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR11_UNITS], "sections": secs,
+            "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"}
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
