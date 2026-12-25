@@ -38,8 +38,40 @@ def math9():
                          "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Mathematics 9 (National Curriculum 2022-23)")
 
 
+CH9_UNITS = [(1, "Nature of Science in Chemistry"), (2, "Matter"), (3, "Atomic Structure"), (4, "Chemical Bonding"),
+             (5, "Stoichiometry"), (6, "Electrochemistry"), (7, "Chemical Energetics"), (8, "Chemical Equilibrium"),
+             (9, "Acids and Bases"), (10, "Periodic Table and Group Properties"), (11, "Environmental Chemistry"),
+             (12, "Organic Chemistry"), (13, "Biochemistry"), (14, "Empirical Data Collection and Analysis"),
+             (15, "Separation Techniques"), (16, "Qualitative Analysis")]
+
+
+def chem9():
+    # BBISE Quetta SSC-I Chemistry: 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30.
+    # C: any 3 of 6 long (whole 6-mark questions) = 18.
+    mcq = {2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 15: 1}
+    short = {2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 15: 1}
+    return chapter_paper("chemistry", "Chemistry", 9, CH9_UNITS, 60, mcq, short, 12, 10, 3,
+                         [[3], [4], [5], [9], [10], [7]], 3, 6,
+                         "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Chemistry 9 (National Curriculum 2022-23)")
+
+
+BIO9_UNITS = [(1, "Nature of Science in Biology"), (2, "Molecular Biology"), (3, "Cell and Subcellular Organelles"),
+              (4, "Tissues, Organs and Systems"), (5, "Metabolism"), (6, "Biodiversity"),
+              (7, "Form and Function in Plants"), (8, "Evolution and Natural Selection")]
+
+
+def bio9():
+    # BBISE Quetta SSC-I Biology: 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30.
+    # C: any 3 of 6 long (whole 6-mark questions) = 18.
+    mcq = {1: 1, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 2, 8: 2}
+    short = {1: 1, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 2, 8: 2}
+    return chapter_paper("biology", "Biology", 9, BIO9_UNITS, 60, mcq, short, 12, 10, 3,
+                         [[2], [3], [4], [5], [7], [8]], 3, 6,
+                         "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Biology 9 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9(), math9()]
+    patterns = [ph9(), math9(), chem9(), bio9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
