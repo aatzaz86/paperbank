@@ -252,8 +252,35 @@ def isl10():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: ۱۲ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: ۳ تفصیلی سوالات (ہر ایک میں انتخاب، ۱۰ نمبر)۔ حصہ چہارم: دو احادیث۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
+def eng10():
+    # BBISE Quetta SSC-II English: 75 marks, task paper (curriculum-based, unseen texts). Same layout as eng9().
+    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
+        if head: s["head"] = head
+        return s
+    secs = [
+        sec("A", "1.", "fmcq", [3], 15, 1, 15, 15, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        sec("Q2", "2.", "fpassage", [1], 1, 18, 1, 1, "passage", "Read the following passage carefully and answer any FIVE questions including Question No. (i). Question (i) carries 6 marks (summary 5 + title 1); the rest carry 3 marks each.", "SECTION – B"),
+        sec("Q3a", "3. (a)", "fstanza", [2], 2, 3, 2, 1, "or", "Paraphrase any ONE of the following stanzas:"),
+        sec("Q3b", "(b)", "fpoemq", [2], 2, 6, 2, 1, "or", "Read the following stanza carefully and answer the questions given at the end (2 marks each):"),
+        sec("Q4a", "4. (a)", "ftrans", [3], 1, 4, 1, 1, "list", "Fill any FOUR of the blanks in the passage using appropriate transitional devices given in the bar."),
+        sec("Q4b", "(b)", "fsent", [3], 8, 1, 8, 6, "list", "Attempt any SIX of the given sentences as per the direction given in the bracket."),
+        sec("Q4c", "(c)", "punct", [3], 1, 3, 1, 1, "list", "Punctuate the following para/line(s). Spot at least six mistakes and rewrite after correcting them."),
+        sec("Q5", "5.", "letter", [4], 2, 8, 2, 1, "or", "Write a letter/application on ONE of the following:", "SECTION – C"),
+        sec("Q6", "6.", "paragraph", [4], 2, 6, 2, 1, "or", "Write a paragraph of about 100 words on any ONE of the following topics:"),
+        sec("Q7", "7.", "dialogue", [4], 2, 6, 2, 1, "or", "Write a dialogue on ONE of the following (at least six sets of conversation; setting in brackets):"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "english", "label": "English", "class": 10, "total": 75, "strict_units": True,
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BBISE Quetta SSC-II English; BTBB English 10 (National Curriculum 2006 edition, currently prescribed); unseen texts",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs,
+            "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based: passages and stanzas are unseen."}
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
