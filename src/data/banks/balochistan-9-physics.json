@@ -2,7 +2,7 @@
  "board": "balochistan",
  "class": 9,
  "subject": "physics",
- "textbook": "Physics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta — units 1-11",
+ "textbook": "Physics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
  "mcq": [
   {
    "id": "BQ9PH-C1-M01",
@@ -972,6 +972,176 @@
    "a": 2,
    "why": "The density of water is about 1000 kg/m³ (1 g/cm³).",
    "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-M01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which state of matter has a fixed volume but takes the shape of its container?",
+   "o": [
+    "Solid",
+    "Gas",
+    "Liquid",
+    "Plasma"
+   ],
+   "a": 2,
+   "why": "A liquid has a fixed volume but no fixed shape.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-M02",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The fourth state of matter, made of ions and free electrons, is:",
+   "o": [
+    "Solid",
+    "Liquid",
+    "Gas",
+    "Plasma"
+   ],
+   "a": 3,
+   "why": "Plasma, found in stars and neon lights, is the fourth state of matter.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-M03",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The lowest possible temperature, called absolute zero, is approximately:",
+   "o": [
+    "100 °C",
+    "−273 °C",
+    "−100 °C",
+    "0 °C"
+   ],
+   "a": 1,
+   "why": "Absolute zero is about −273 °C (0 K), where particles have least kinetic energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-M04",
+   "ch": 12,
+   "sec": "12.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "As the temperature of an object rises, the average kinetic energy of its particles:",
+   "o": [
+    "Increases",
+    "Becomes zero",
+    "Decreases",
+    "Stays the same"
+   ],
+   "a": 0,
+   "why": "Higher temperature means greater average kinetic energy of particles.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-M05",
+   "ch": 12,
+   "sec": "12.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "The two fixed points used to calibrate a Celsius thermometer are the ice point and the:",
+   "o": [
+    "Body temperature",
+    "Room temperature",
+    "Boiling point of oil",
+    "Steam point"
+   ],
+   "a": 3,
+   "why": "The lower fixed point is the ice point (0 °C) and the upper is the steam point (100 °C).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-M01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A freely suspended bar magnet always comes to rest pointing:",
+   "o": [
+    "Up–down",
+    "East–west",
+    "North–south",
+    "Any direction"
+   ],
+   "a": 2,
+   "why": "A freely suspended magnet aligns itself in the north–south direction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-M02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a magnetic material?",
+   "o": [
+    "Copper",
+    "Wood",
+    "Iron",
+    "Plastic"
+   ],
+   "a": 2,
+   "why": "Iron (like nickel and cobalt) is attracted by a magnet; wood, plastic and copper are non-magnetic.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-M03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "When the like poles of two magnets are brought close, they:",
+   "o": [
+    "Attract each other",
+    "Join together",
+    "Do nothing",
+    "Repel each other"
+   ],
+   "a": 3,
+   "why": "Like poles repel; unlike poles attract.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-M04",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A magnet that keeps its magnetism for a long time is called a:",
+   "o": [
+    "Weak magnet",
+    "Electromagnet",
+    "Permanent magnet",
+    "Temporary magnet"
+   ],
+   "a": 2,
+   "why": "A permanent magnet (e.g. steel) retains its magnetism, unlike a temporary one (soft iron).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-M05",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The region around a magnet where its force can be detected is called the:",
+   "o": [
+    "Magnetic pole",
+    "Magnetic field",
+    "Neutral point",
+    "Axis"
+   ],
+   "a": 1,
+   "why": "The magnetic field is the region where a magnet's force acts.",
+   "status": "draft"
   }
  ],
  "short": [
@@ -1484,6 +1654,76 @@
    "q": "Why does a piece of ice float on water?",
    "ans": "The density of ice is less than that of water, so the upthrust is enough to support it and it floats.",
    "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-S01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the main ideas of the particle theory of matter.",
+   "ans": "Matter is made of tiny particles; these particles are in constant motion; they attract one another; and the spacing and motion of the particles differ in solids, liquids and gases.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-S02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between the arrangement of particles in a solid and a gas.",
+   "ans": "In a solid the particles are closely packed in a regular pattern, vibrate about fixed positions and have strong forces between them; in a gas the particles are far apart, move freely and fast in all directions, and have very weak forces between them.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-S03",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is absolute zero?",
+   "ans": "Absolute zero is the lowest possible temperature, about −273 °C (0 on the Kelvin scale), at which the particles of matter have the least possible kinetic energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-S04",
+   "ch": 12,
+   "sec": "12.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by the ice point and the steam point of a thermometer?",
+   "ans": "The ice point is the temperature of pure melting ice (0 °C) and the steam point is the temperature of steam from water boiling at standard pressure (100 °C); these are the two fixed points used to mark a Celsius thermometer.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-S01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between magnetic and non-magnetic materials with one example of each.",
+   "ans": "Magnetic materials are attracted by a magnet, e.g. iron; non-magnetic materials are not attracted by a magnet, e.g. wood or plastic.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-S02",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is induced magnetism?",
+   "ans": "Induced magnetism is the temporary magnetism produced in a magnetic material (such as a piece of soft iron) when it is brought near or placed in contact with a magnet; it is lost when the magnet is removed.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-S03",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a temporary and a permanent magnet.",
+   "ans": "A temporary magnet (e.g. soft iron) is easy to magnetise but loses its magnetism quickly; a permanent magnet (e.g. steel) is harder to magnetise but keeps its magnetism for a long time.",
+   "status": "draft"
   }
  ],
  "long": [
@@ -1758,6 +1998,45 @@
    "kind": "descriptive",
    "q": "The side of an iron cube is 20 cm and the density of iron is 7900 kg/m³ (g = 9.8 m/s²). Find (a) the volume and (b) the mass of the cube.",
    "ans": "(a) Side = 0.2 m; volume V = (0.2)³ = 8×10⁻³ m³. (b) Mass m = ρ V = 7900 × 8×10⁻³ = 63.2 kg.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-L01",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The temperature of a body is 27 °C. Convert it to the Kelvin (absolute) scale, and also convert 373 K back to the Celsius scale.",
+   "ans": "Kelvin = Celsius + 273, so 27 °C = 27 + 273 = 300 K. And Celsius = Kelvin − 273, so 373 K = 373 − 273 = 100 °C.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C12-L02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using the particle theory, explain the three states of matter (solid, liquid and gas).",
+   "ans": "In a solid the particles are tightly packed in a fixed, regular arrangement with strong forces; they only vibrate in place, so a solid has a fixed shape and volume. In a liquid the particles are close but not fixed, with weaker forces; they can slide past one another, so a liquid keeps its volume but takes the shape of its container. In a gas the particles are far apart with very weak forces and move rapidly in all directions, so a gas has neither a fixed shape nor a fixed volume and fills its container.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9PH-C13-L01",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is a magnetic field? Describe the properties of magnetic field lines.",
+   "ans": "A magnetic field is the region around a magnet in which its magnetic force can be felt by another magnet or magnetic material. Its direction and strength are shown by magnetic field lines, which have these properties: they run from the north pole to the south pole outside the magnet; they never cross one another; they are closer together where the field is stronger (near the poles) and farther apart where it is weaker; and each line forms a closed loop.",
    "status": "draft"
   }
  ]

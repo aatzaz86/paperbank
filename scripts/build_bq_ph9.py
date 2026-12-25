@@ -12,7 +12,7 @@ from build_sd_ph9 import build
 KEY, PRE = "balochistan-9-physics", "BQ9PH"
 UNITS = {1: "Introduction", 2: "Physical Quantities", 3: "Kinematics", 4: "Dynamics and Forces",
          5: "Momentum", 6: "Turning Effect of Forces", 7: "Centripetal Force", 8: "Work, Energy and Power",
-         9: "Pressure", 10: "Deformation of Solids", 11: "Density"}
+         9: "Pressure", 10: "Deformation of Solids", 11: "Density", 12: "Particle Theory of Matter", 13: "Magnetism"}
 SECS = {
  "1.1": "What is Science?", "1.2": "Introduction to Physics", "1.3": "Importance of Physics", "1.4": "Who is a Physicist?",
  "1.5": "Hypothesis, Theory and Law", "1.6": "Falsifiability of a Theory", "1.7": "Science, Technology and Engineering",
@@ -36,10 +36,15 @@ SECS = {
  "9.5": "Pressure in liquids", "9.6": "Manometer", "9.7": "Pascal's law", "9.8": "Applications of Pascal's law",
  "10.1": "Deformation of solids", "10.2": "Hooke's law", "10.3": "Load-extension graph", "10.4": "Applications of Hooke's law",
  "11.1": "Density", "11.2": "Density of a regular solid", "11.3": "Density of an irregular solid", "11.4": "Density of a liquid",
+ "12.1": "Introduction", "12.2": "Particle theory of matter", "12.3": "Solid, liquid and gas", "12.4": "Plasma",
+ "12.5": "Motion of particles and temperature", "12.6": "Temperature and heat", "12.7": "Thermometer",
+ "12.8": "Scales of temperature", "12.9": "Sensitivity, range and linearity",
+ "13.1": "The magnet", "13.2": "Magnetic and non-magnetic materials", "13.3": "Forces between poles", "13.4": "Induced magnetism",
+ "13.5": "Temporary and permanent magnets", "13.6": "Magnetic field", "13.7": "Magnetic field lines",
 }
 
 if __name__ == "__main__":
     os.chdir(os.path.join(os.path.dirname(__file__), ".."))
     build([d], UNITS, SECS, KEY, PRE,
-          "Physics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta — units 1-11",
+          "Physics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
           "Physics 9, Balochistan Textbook Board (BTBB), Quetta", long_marks=6)

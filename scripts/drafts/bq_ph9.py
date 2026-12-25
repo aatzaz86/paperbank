@@ -330,3 +330,59 @@ U[11] = dict(MCQ=[
  ("11.1", "medium", "The side of an iron cube is 20 cm and the density of iron is 7900 kg/m³ (g = 9.8 m/s²). Find (a) the volume and (b) the mass of the cube.", "لوہے کے مکعب کا ضلع ⟨20 cm⟩ اور لوہے کی کثافت ⟨7900 kg/m³⟩ ہے (⟨g = 9.8 m/s²⟩)۔ معلوم کیجیے: (a) مکعب کا حجم، (b) مکعب کی کمیت۔",
   "(a) Side = 0.2 m; volume V = (0.2)³ = 8×10⁻³ m³. (b) Mass m = ρ V = 7900 × 8×10⁻³ = 63.2 kg."),
 ])
+
+# ───────── Unit 12: Particle Theory of Matter ─────────
+# Built from the National Curriculum 2022-23 SLOs and the BTBB book's own contents (sections 12.1-12.9);
+# the uploaded/official PDF is cut off after p235, so the full prose of this unit was not available.
+U[12] = dict(MCQ=[
+ ("12.3", "easy", "Which state of matter has a fixed volume but takes the shape of its container?", "مادے کی کون سی حالت کا حجم مقرر ہوتا ہے مگر وہ اپنے برتن کی شکل اختیار کر لیتی ہے؟",
+  ["Liquid", "Solid", "Gas", "Plasma"], ["مائع", "ٹھوس", "گیس", "پلازما"], "A liquid has a fixed volume but no fixed shape."),
+ ("12.4", "medium", "The fourth state of matter, made of ions and free electrons, is:", "مادے کی چوتھی حالت، جو آئنوں اور آزاد الیکٹرانوں پر مشتمل ہے:",
+  ["Plasma", "Solid", "Liquid", "Gas"], ["پلازما", "ٹھوس", "مائع", "گیس"], "Plasma, found in stars and neon lights, is the fourth state of matter."),
+ ("12.5", "medium", "The lowest possible temperature, called absolute zero, is approximately:", "ممکنہ کم ترین درجہ حرارت، جسے مطلق صفر کہتے ہیں، تقریباً ہے:",
+  ["−273 °C", "0 °C", "100 °C", "−100 °C"], ["⟨−273 °C⟩", "⟨0 °C⟩", "⟨100 °C⟩", "⟨−100 °C⟩"], "Absolute zero is about −273 °C (0 K), where particles have least kinetic energy."),
+ ("12.6", "medium", "As the temperature of an object rises, the average kinetic energy of its particles:", "جب کسی جسم کا درجہ حرارت بڑھتا ہے تو اس کے ذرات کی اوسط حرکی توانائی:",
+  ["Increases", "Decreases", "Stays the same", "Becomes zero"], ["بڑھتی ہے", "گھٹتی ہے", "ایک جیسی رہتی ہے", "صفر ہو جاتی ہے"], "Higher temperature means greater average kinetic energy of particles."),
+ ("12.7", "medium", "The two fixed points used to calibrate a Celsius thermometer are the ice point and the:", "سینٹی گریڈ ترمامیٹر کی درجہ بندی کے لیے دو مقررہ نقاط نقطۂ انجماد اور ... ہیں:",
+  ["Steam point", "Boiling point of oil", "Room temperature", "Body temperature"], ["نقطۂ بخارات (steam point)", "تیل کا نقطۂ ابال", "کمرے کا درجہ حرارت", "جسم کا درجہ حرارت"], "The lower fixed point is the ice point (0 °C) and the upper is the steam point (100 °C)."),
+], SHORT=[
+ ("12.2", "easy", "State the main ideas of the particle theory of matter.", "مادے کے ذراتی نظریے کے بنیادی نکات بیان کیجیے۔",
+  "Matter is made of tiny particles; these particles are in constant motion; they attract one another; and the spacing and motion of the particles differ in solids, liquids and gases."),
+ ("12.3", "medium", "Differentiate between the arrangement of particles in a solid and a gas.", "ٹھوس اور گیس میں ذرات کی ترتیب میں فرق واضح کیجیے۔",
+  "In a solid the particles are closely packed in a regular pattern, vibrate about fixed positions and have strong forces between them; in a gas the particles are far apart, move freely and fast in all directions, and have very weak forces between them."),
+ ("12.5", "medium", "What is absolute zero?", "مطلق صفر (absolute zero) کیا ہے؟",
+  "Absolute zero is the lowest possible temperature, about −273 °C (0 on the Kelvin scale), at which the particles of matter have the least possible kinetic energy."),
+ ("12.7", "medium", "What is meant by the ice point and the steam point of a thermometer?", "ترمامیٹر کے نقطۂ انجماد اور نقطۂ بخارات سے کیا مراد ہے؟",
+  "The ice point is the temperature of pure melting ice (0 °C) and the steam point is the temperature of steam from water boiling at standard pressure (100 °C); these are the two fixed points used to mark a Celsius thermometer."),
+], LONG=[
+ ("12.5", "hard", "The temperature of a body is 27 °C. Convert it to the Kelvin (absolute) scale, and also convert 373 K back to the Celsius scale.", "ایک جسم کا درجہ حرارت ⟨27 °C⟩ ہے۔ اسے کیلون (مطلق) پیمانے میں تبدیل کیجیے، اور ⟨373 K⟩ کو واپس سینٹی گریڈ پیمانے میں تبدیل کیجیے۔",
+  "Kelvin = Celsius + 273, so 27 °C = 27 + 273 = 300 K. And Celsius = Kelvin − 273, so 373 K = 373 − 273 = 100 °C."),
+ ("12.3", "medium", "Using the particle theory, explain the three states of matter (solid, liquid and gas).", "ذراتی نظریے کی مدد سے مادے کی تین حالتوں (ٹھوس، مائع اور گیس) کی وضاحت کیجیے۔",
+  "In a solid the particles are tightly packed in a fixed, regular arrangement with strong forces; they only vibrate in place, so a solid has a fixed shape and volume. In a liquid the particles are close but not fixed, with weaker forces; they can slide past one another, so a liquid keeps its volume but takes the shape of its container. In a gas the particles are far apart with very weak forces and move rapidly in all directions, so a gas has neither a fixed shape nor a fixed volume and fills its container."),
+])
+
+# ───────── Unit 13: Magnetism ─────────
+# Built from the National Curriculum 2022-23 SLOs and the BTBB book's own contents (sections 13.1-13.7);
+# this unit begins on book page 250, which is beyond the end of the available PDF, so the book prose was not available.
+U[13] = dict(MCQ=[
+ ("13.1", "easy", "A freely suspended bar magnet always comes to rest pointing:", "آزادانہ لٹکا ہوا سلاخی مقناطیس ہمیشہ کس سمت ٹھہرتا ہے؟",
+  ["North–south", "East–west", "Up–down", "Any direction"], ["شمالاً جنوباً", "مشرقاً مغرباً", "اوپر نیچے", "کسی بھی سمت"], "A freely suspended magnet aligns itself in the north–south direction."),
+ ("13.2", "easy", "Which of the following is a magnetic material?", "درج ذیل میں سے کون سا مقناطیسی مادہ ہے؟",
+  ["Iron", "Wood", "Plastic", "Copper"], ["لوہا", "لکڑی", "پلاسٹک", "تانبا"], "Iron (like nickel and cobalt) is attracted by a magnet; wood, plastic and copper are non-magnetic."),
+ ("13.3", "medium", "When the like poles of two magnets are brought close, they:", "جب دو مقناطیسوں کے ہم نام قطب قریب لائے جائیں تو وہ:",
+  ["Repel each other", "Attract each other", "Do nothing", "Join together"], ["ایک دوسرے کو دفع کرتے ہیں", "ایک دوسرے کو کھینچتے ہیں", "کچھ نہیں کرتے", "جڑ جاتے ہیں"], "Like poles repel; unlike poles attract."),
+ ("13.5", "medium", "A magnet that keeps its magnetism for a long time is called a:", "وہ مقناطیس جو اپنی مقناطیسیت دیر تک برقرار رکھے، کہلاتا ہے:",
+  ["Permanent magnet", "Temporary magnet", "Electromagnet", "Weak magnet"], ["مستقل مقناطیس", "عارضی مقناطیس", "برقی مقناطیس", "کمزور مقناطیس"], "A permanent magnet (e.g. steel) retains its magnetism, unlike a temporary one (soft iron)."),
+ ("13.6", "medium", "The region around a magnet where its force can be detected is called the:", "مقناطیس کے گرد وہ خطہ جہاں اس کی قوت محسوس کی جا سکے، کہلاتا ہے:",
+  ["Magnetic field", "Magnetic pole", "Neutral point", "Axis"], ["مقناطیسی میدان", "مقناطیسی قطب", "نیوٹرل نقطہ", "محور"], "The magnetic field is the region where a magnet's force acts."),
+], SHORT=[
+ ("13.2", "easy", "Differentiate between magnetic and non-magnetic materials with one example of each.", "مقناطیسی اور غیر مقناطیسی مادوں میں فرق ایک ایک مثال سمیت واضح کیجیے۔",
+  "Magnetic materials are attracted by a magnet, e.g. iron; non-magnetic materials are not attracted by a magnet, e.g. wood or plastic."),
+ ("13.4", "medium", "What is induced magnetism?", "القائی مقناطیسیت (induced magnetism) کیا ہے؟",
+  "Induced magnetism is the temporary magnetism produced in a magnetic material (such as a piece of soft iron) when it is brought near or placed in contact with a magnet; it is lost when the magnet is removed."),
+ ("13.5", "medium", "Differentiate between a temporary and a permanent magnet.", "عارضی اور مستقل مقناطیس میں فرق واضح کیجیے۔",
+  "A temporary magnet (e.g. soft iron) is easy to magnetise but loses its magnetism quickly; a permanent magnet (e.g. steel) is harder to magnetise but keeps its magnetism for a long time."),
+], LONG=[
+ ("13.6", "medium", "What is a magnetic field? Describe the properties of magnetic field lines.", "مقناطیسی میدان کیا ہے؟ مقناطیسی میدانی خطوط کی خصوصیات بیان کیجیے۔",
+  "A magnetic field is the region around a magnet in which its magnetic force can be felt by another magnet or magnetic material. Its direction and strength are shown by magnetic field lines, which have these properties: they run from the north pole to the south pole outside the magnet; they never cross one another; they are closer together where the field is stronger (near the poles) and farther apart where it is weaker; and each line forms a closed loop."),
+])

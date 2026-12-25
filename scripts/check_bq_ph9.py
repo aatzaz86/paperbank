@@ -24,6 +24,9 @@ checks = {
     "U10 spring k = 2000 N/m": 10 / 0.005 == 2000,
     "U11 cooking oil density = 0.718 g/cm^3 (718 kg/m^3)": round((222.5 - 150.7) / 100, 3) == 0.718,
     "U11 iron cube V = 8e-3 m^3, m = 63.2 kg": round(0.2 ** 3, 4) == 0.008 and round(7900 * 0.008, 1) == 63.2,
+    "U12 27 C -> 300 K": 27 + 273 == 300,
+    "U12 373 K -> 100 C": 373 - 273 == 100,
+    "U12 absolute zero": 0 - 273 == -273,
 }
 
 bad = [k for k, v in checks.items() if not v]

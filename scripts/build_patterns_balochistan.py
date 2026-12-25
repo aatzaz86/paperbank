@@ -9,16 +9,17 @@ from build_patterns_kpk import chapter_paper
 
 PH9_UNITS = [(1, "Introduction"), (2, "Physical Quantities"), (3, "Kinematics"), (4, "Dynamics and Forces"),
              (5, "Momentum"), (6, "Turning Effect of Forces"), (7, "Centripetal Force"), (8, "Work, Energy and Power"),
-             (9, "Pressure"), (10, "Deformation of Solids"), (11, "Density")]
+             (9, "Pressure"), (10, "Deformation of Solids"), (11, "Density"), (12, "Particle Theory of Matter"),
+             (13, "Magnetism")]
 
 
 def ph9():
     # BBISE Quetta SSC-I Physics: 60 marks. A: 12 MCQs (1 each). B: any 10 of 12 short (RRQ) x3 = 30.
-    # C: any 3 of 6 long (ERQ, whole 6-mark questions) = 18. (Units 12-13 pending a complete book PDF.)
-    mcq = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 0, 11: 1}
-    short = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 0, 8: 2, 9: 1, 10: 0, 11: 1}
+    # C: any 3 of 6 long (ERQ, whole 6-mark questions) = 18. All 13 units covered.
+    mcq = {1: 1, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 0, 8: 1, 9: 1, 10: 0, 11: 1, 12: 1, 13: 0}
+    short = {1: 1, 2: 1, 3: 1, 4: 2, 5: 1, 6: 1, 7: 0, 8: 1, 9: 1, 10: 0, 11: 1, 12: 1, 13: 1}
     return chapter_paper("physics", "Physics", 9, PH9_UNITS, 60, mcq, short, 12, 10, 3,
-                         [[3], [4], [8], [9], [2], [6]], 3, 6,
+                         [[3], [4], [8], [12], [11], [13]], 3, 6,
                          "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Physics 9 (National Curriculum 2022-23)")
 
 
