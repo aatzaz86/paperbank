@@ -29,17 +29,7 @@ export interface ComingSoonBoard {
   path: string;
 }
 
-export const COMING_SOON_BOARDS: ComingSoonBoard[] = [
-  {
-    id: "balochistan",
-    name: "Balochistan Board",
-    full: "Balochistan Board (BISE Quetta / BBISE)",
-    covers: "Balochistan: BISE Quetta (BBISE) and other Balochistan boards",
-    syllabus: "Balochistan Textbook Board books and the BBISE paper pattern",
-    slug: "balochistan-board",
-    path: "/balochistan-board",
-  },
-];
+export const COMING_SOON_BOARDS: ComingSoonBoard[] = [];
 
 export const comingSoonBoard = (slug: string) => COMING_SOON_BOARDS.find((b) => b.slug === slug) ?? null;
 
@@ -49,6 +39,7 @@ const BOARD_SLUG: Record<string, string> = {
   federal: "federal-board",
   sindh: "sindh-board",
   kpk: "kpk-board",
+  balochistan: "balochistan-board",
   pctb: "pctb-textbooks",
 };
 const BOARD_ID = Object.fromEntries(Object.entries(BOARD_SLUG).map(([id, s]) => [s, id]));

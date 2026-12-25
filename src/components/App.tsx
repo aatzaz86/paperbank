@@ -189,12 +189,6 @@ export function App() {
                 </button>
               );
             })}
-            {["Balochistan Board"].map((n) => (
-              <button key={n} type="button" className="card soon" disabled>
-                <span className="cname">{n}</span>
-                <span className="cmeta">Coming soon</span>
-              </button>
-            ))}
           </div>
           <p className="foot">Each board has its own books, paper pattern and syllabus. Not affiliated with any board.</p>
         </main>
