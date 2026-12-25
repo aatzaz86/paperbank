@@ -124,6 +124,12 @@ import topicsF10S from "@/data/topics-federal-10-pakstudies.json";
 import topicsF10Q from "@/data/topics-federal-10-tarjuma.json";
 import topicsSdPh9 from "@/data/topics-sindh-9-physics.json";
 import topicsKpPh9 from "@/data/topics-kpk-9-physics.json";
+import topicsKpPh10 from "@/data/topics-kpk-10-physics.json";
+import topicsKpCh10 from "@/data/topics-kpk-10-chemistry.json";
+import topicsKpBio10 from "@/data/topics-kpk-10-biology.json";
+import topicsKpEng10 from "@/data/topics-kpk-10-english.json";
+import topicsKpPs9 from "@/data/topics-kpk-9-pakstudies.json";
+import topicsKpPs10 from "@/data/topics-kpk-10-pakstudies.json";
 import topicsKpCh9 from "@/data/topics-kpk-9-chemistry.json";
 import topicsKpBio9 from "@/data/topics-kpk-9-biology.json";
 import topicsKpMath9 from "@/data/topics-kpk-9-mathematics.json";
@@ -219,6 +225,11 @@ import urSdBio9 from "@/data/urdu/sindh-9-biology.json";
 import urSdCh9 from "@/data/urdu/sindh-9-chemistry.json";
 import urSdPh9 from "@/data/urdu/sindh-9-physics.json";
 import urKpPh9 from "@/data/urdu/kpk-9-physics.json";
+import urKpPh10 from "@/data/urdu/kpk-10-physics.json";
+import urKpCh10 from "@/data/urdu/kpk-10-chemistry.json";
+import urKpBio10 from "@/data/urdu/kpk-10-biology.json";
+import urKpPs9 from "@/data/urdu/kpk-9-pakstudies.json";
+import urKpPs10 from "@/data/urdu/kpk-10-pakstudies.json";
 import urKpCh9 from "@/data/urdu/kpk-9-chemistry.json";
 import urKpBio9 from "@/data/urdu/kpk-9-biology.json";
 import urKpMath9 from "@/data/urdu/kpk-9-mathematics.json";
@@ -609,6 +620,36 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsKpPh9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urKpPh9 as Record<string, string>,
+  },
+  "kpk-10-physics": {
+    topics: (topicsKpPh10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpPh10 as Record<string, string>,
+  },
+  "kpk-10-chemistry": {
+    topics: (topicsKpCh10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpCh10 as Record<string, string>,
+  },
+  "kpk-10-biology": {
+    topics: (topicsKpBio10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpBio10 as Record<string, string>,
+  },
+  "kpk-10-english": {
+    topics: (topicsKpEng10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-9-pakstudies": {
+    topics: (topicsKpPs9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpPs9 as Record<string, string>,
+  },
+  "kpk-10-pakstudies": {
+    topics: (topicsKpPs10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpPs10 as Record<string, string>,
   },
   "kpk-9-chemistry": {
     topics: (topicsKpCh9 as { chapters: Record<string, Topic[]> }).chapters,

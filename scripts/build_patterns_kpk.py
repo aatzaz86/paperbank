@@ -256,8 +256,132 @@ def mq9():
             "notes": "کل 50 نمبر۔ حصہ معروضی: 10 معروضی سوالات۔ حصہ انشائی: کسی چھ مختصر سوالات (12)، کسی چھ قرآنی الفاظ کے معانی (6)، کسی تین آیات کا ترجمہ (6)۔ حصہ تفصیلی: کسی دو تفصیلی سوالات (16)۔ کتاب میں پانچ انبیائے کرامؑ کے قصے اور 17 سورتیں (سورۃ مریم تا سورۃ الاحقاف) شامل ہیں۔ قرآنی الفاظ اور آیات کا ترجمہ سورتوں سے آتا ہے۔ نصاب: KPTBB مطالعہ قرآن حکیم جماعت نہم۔ اس مضمون کی تفصیلی تقسیمِ نمبرات صرف تصویری شکل میں دستیاب ہے، اس لیے یہ خاکہ عام 50 نمبر کے خاکے پر مبنی ہے۔"}
 
 
+PH10_UNITS = [(10, "Simple Harmonic Motion and Waves"), (11, "Sound"), (12, "Geometrical Optics"), (13, "Electrostatics"),
+              (14, "Current Electricity"), (15, "Electromagnetism"), (16, "Introductory Electronics"),
+              (17, "Information and Communication Technology"), (18, "Radioactivity")]
+
+
+def ph10():
+    # KP SSC Physics 10: 65 marks. A: 12 MCQs. B: any 8 of 11 RRQs x4 = 32. C: any 3 of 4 ERQs x7 = 21.
+    mcq = {10: 1, 11: 2, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1, 17: 1, 18: 1}
+    short = {10: 1, 11: 1, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1, 17: 1, 18: 1}
+    return chapter_paper("physics", "Physics", 10, PH10_UNITS, 65, mcq, short, 11, 8, 4,
+                         [[12], [13], [14], [15]], 3, 7,
+                         "KP boards SSC Physics Grade-10 Table of Specification and model paper (BISE Abbottabad/Malakand); KPTBB Physics 10 (National Curriculum 2006)")
+
+
+CH10_UNITS = [(9, "Chemical Equilibrium"), (10, "Acids, Bases and Salts"), (11, "Organic Chemistry"), (12, "Hydrocarbons"),
+              (13, "Biochemistry"), (14, "Environmental Chemistry I (The Atmosphere)"), (15, "Environmental Chemistry II (Water)"),
+              (16, "Chemical Industries")]
+
+
+def ch10():
+    # KP SSC Chemistry 10: 65 marks. A: 12 MCQs. B: any 8 of 11 RRQs x4 = 32. C: any 3 of 4 ERQs x7 = 21.
+    mcq = {9: 2, 10: 2, 11: 1, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1}
+    short = {9: 2, 10: 2, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 2}
+    return chapter_paper("chemistry", "Chemistry", 10, CH10_UNITS, 65, mcq, short, 11, 8, 4,
+                         [[9], [10], [12], [16]], 3, 7,
+                         "KP boards SSC Chemistry Grade-10 Table of Specification and model paper (BISE Malakand); KPTBB Chemistry 10 (National Curriculum 2006)")
+
+
+BIO10_UNITS = [(10, "Gaseous Exchange"), (11, "Homeostasis"), (12, "Coordination and Control"), (13, "Support and Movement"),
+               (14, "Reproduction"), (15, "Inheritance"), (16, "Man and His Environment"), (17, "Biotechnology"), (18, "Pharmacology")]
+
+
+def bio10():
+    # KP SSC Biology 10: 65 marks. A: 12 MCQs. B: any 8 of 11 RRQs x4 = 32. C: any 3 of 4 ERQs x7 = 21.
+    mcq = {10: 2, 11: 1, 12: 2, 13: 1, 14: 1, 15: 2, 16: 1, 17: 1, 18: 1}
+    short = {10: 2, 11: 1, 12: 1, 13: 1, 14: 1, 15: 2, 16: 1, 17: 1, 18: 1}
+    return chapter_paper("biology", "Biology", 10, BIO10_UNITS, 65, mcq, short, 11, 8, 4,
+                         [[10], [12], [14], [15]], 3, 7,
+                         "KP boards SSC Biology Grade-10 Table of Specification and model paper (BISE Malakand); KPTBB Biology 10 (National Curriculum 2006)")
+
+
+EN10_UNITS = [
+    (0, "Grammar and Composition"),
+    (1, "Simplicity and Humility of Hazrat Muhammad (PBUH)"),
+    (2, "The Champions"),
+    (3, "Dreams"),
+    (4, "Population Growth and its Impact on Environment"),
+    (5, "The Great Masjid of Cordoba and Iqbal"),
+    (6, "In Spite of War"),
+    (7, "The Aged Mother"),
+    (8, "Women's Role in the Pakistan Movement"),
+    (9, "Poetry (selected poems)"),
+]
+
+
+def en10():
+    """KP boards SSC English 10 (75 marks), textbook-based (KPTBB English Grade 10, National Curriculum 2006).
+    Same structure as English 9; lessons are units 1-8 and the poetry section (units 9) uses a public-domain poem.
+    Prints English only."""
+    def sec(id, label, pick, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": pick}
+        if head:
+            d["head"] = head
+        return d
+    lessons = [1, 2, 3, 4, 5, 6, 7, 8]
+    poems = [9]
+    secs = [
+        sec("Q1a", "1. (a)", [{"kind": "grammar", "units": [0], "n": 5}], 1, 5, 5, "mcq",
+            "Choose the correct option according to grammar.", "SECTION \u2013 A", "objective", "mcq"),
+        sec("Q1b", "(b)", [{"kind": "meaning", "units": lessons, "n": 5}], 1, 5, 5, "mcq",
+            "Choose the correct meaning of the word.", None, "objective", "mcq"),
+        sec("Q1c", "(c)", [{"kind": "verb", "units": [0], "n": 5}], 1, 5, 5, "mcq",
+            "Choose the correct form of the verb.", None, "objective", "mcq"),
+        sec("Q2", "2.", [{"kind": "qa", "units": lessons, "n": 8}], 3, 8, 6, "list",
+            "Answer any SIX of the following questions. Each question carries 3 marks.", "SECTION \u2013 B"),
+        sec("Q3", "3.", [{"kind": "stanza", "units": poems, "n": 2}], 5, 2, 1, "or",
+            "Paraphrase any ONE of the following stanzas."),
+        sec("Q4", "4.", [{"kind": "poemq", "units": poems, "n": 2}], 8, 2, 1, "or",
+            "Read ONE of the following stanzas and answer the questions given at the end (2 marks each)."),
+        sec("Q5", "5.", [{"kind": "passage", "units": [0], "n": 1}], 5, 1, 1, "passage",
+            "Read the following passage carefully and answer the questions given at the end (1 mark each)."),
+        sec("Q6", "6.", [{"kind": "trans_eu", "units": [0], "n": 6}], 1, 6, 6, "list",
+            "Translate the following sentences into Urdu.", "SECTION \u2013 C"),
+        sec("Q7", "7.", [{"kind": "letter", "units": [0], "n": 2}], 6, 2, 1, "or",
+            "Write an application or a letter on ONE of the following."),
+        sec("Q8", "8.", [{"kind": "story", "units": [0], "n": 2}], 6, 2, 1, "or",
+            "Write a story on ONE of the following outlines and give its moral."),
+        sec("Q9", "9.", [{"kind": "urdu", "units": [0], "n": 6}], 1, 6, 6, "list",
+            "Translate the following sentences into English."),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75, "marks do not add up"
+    return {"subject": "english", "label": "English", "class": 10, "total": 75, "print_lang": "en",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "KP boards SSC English Grade 10 model paper (BISE Peshawar/Malakand); KPTBB A Textbook of English Grade 10 (National Curriculum 2006)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN10_UNITS], "sections": secs,
+            "notes": "Total 75 marks. Section A: 15 MCQs (grammar, word meaning, verb forms), 20 minutes. Section B (36): any six of eight short questions on the lessons (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24): translation of English sentences into Urdu (6), an application or letter (6), a story from an outline with its moral (6), translation of Urdu sentences into English (6). 2 hours 40 minutes. Textbook-based; the comprehension passage and poetry section use unseen/public-domain texts. The paper is set in English medium only."}
+
+
+PS9_UNITS = [(1, "Ideological Basis of Pakistan"), (2, "Creation of Pakistan"), (3, "Land of Pakistan"), (4, "History of Pakistan")]
+
+
+def ps9():
+    # KP SSC Pakistan Studies 9: 50 marks. A: 10 MCQs. B: any 6 of 9 RRQs x4 = 24. C: any 2 of 4 ERQs x8 = 16.
+    mcq = {1: 3, 2: 3, 3: 2, 4: 2}
+    short = {1: 3, 2: 2, 3: 2, 4: 2}
+    return chapter_paper("pakstudies", "Pakistan Studies", 9, PS9_UNITS, 50, mcq, short, 9, 6, 4,
+                         [[1], [2], [3], [4]], 2, 8,
+                         "KP boards SSC Pakistan Studies Grade-9 (BISE Peshawar/Malakand); KPTBB Pakistan Studies 9 (National Curriculum 2006)")
+
+
+PS10_UNITS = [(1, "History of Pakistan"), (2, "Pakistan and the Outside World"), (3, "Economic Development"),
+              (4, "Population, Society and Culture of Pakistan")]
+
+
+def ps10():
+    # KP SSC Pakistan Studies 10: 50 marks. A: 10 MCQs. B: any 6 of 9 RRQs x4 = 24. C: any 2 of 4 ERQs x8 = 16.
+    mcq = {1: 3, 2: 3, 3: 2, 4: 2}
+    short = {1: 3, 2: 2, 3: 2, 4: 2}
+    return chapter_paper("pakstudies", "Pakistan Studies", 10, PS10_UNITS, 50, mcq, short, 9, 6, 4,
+                         [[1], [2], [3], [4]], 2, 8,
+                         "KP boards SSC Pakistan Studies Grade-10 (BISE Peshawar/Malakand); KPTBB Pakistan Studies 10 (National Curriculum 2006)")
+
+
 def build():
-    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9()]
+    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9(), ph10(), ch10(), bio10(), en10(), ps9(), ps10()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)

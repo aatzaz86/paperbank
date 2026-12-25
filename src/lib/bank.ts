@@ -45,6 +45,12 @@ import fedPakstudies10 from "@/data/banks/federal-10-pakstudies.json";
 import fedTarjuma10 from "@/data/banks/federal-10-tarjuma.json";
 import sdPh9 from "@/data/banks/sindh-9-physics.json";
 import kpPh9 from "@/data/banks/kpk-9-physics.json";
+import kpPh10 from "@/data/banks/kpk-10-physics.json";
+import kpCh10 from "@/data/banks/kpk-10-chemistry.json";
+import kpBio10 from "@/data/banks/kpk-10-biology.json";
+import kpEng10 from "@/data/banks/kpk-10-english.json";
+import kpPs9 from "@/data/banks/kpk-9-pakstudies.json";
+import kpPs10 from "@/data/banks/kpk-10-pakstudies.json";
 import kpCh9 from "@/data/banks/kpk-9-chemistry.json";
 import kpBio9 from "@/data/banks/kpk-9-biology.json";
 import kpMath9 from "@/data/banks/kpk-9-mathematics.json";
@@ -244,6 +250,12 @@ const BANKS: Record<string, QuestionBank> = {
   "federal-10-tarjuma": fedTarjuma10 as unknown as QuestionBank,
   "sindh-9-physics": sdPh9 as unknown as QuestionBank,
   "kpk-9-physics": kpPh9 as unknown as QuestionBank,
+  "kpk-10-physics": kpPh10 as unknown as QuestionBank,
+  "kpk-10-chemistry": kpCh10 as unknown as QuestionBank,
+  "kpk-10-biology": kpBio10 as unknown as QuestionBank,
+  "kpk-10-english": kpEng10 as unknown as QuestionBank,
+  "kpk-9-pakstudies": kpPs9 as unknown as QuestionBank,
+  "kpk-10-pakstudies": kpPs10 as unknown as QuestionBank,
   "kpk-9-chemistry": kpCh9 as unknown as QuestionBank,
   "kpk-9-biology": kpBio9 as unknown as QuestionBank,
   "kpk-9-mathematics": kpMath9 as unknown as QuestionBank,

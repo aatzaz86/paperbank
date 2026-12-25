@@ -1,0 +1,854 @@
+{
+ "board": "kpk",
+ "class": 10,
+ "subject": "physics",
+ "textbook": "A Textbook of Physics Grade 10 (National Curriculum 2006), Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar",
+ "mcq": [
+  {
+   "id": "KP10PH-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The to-and-fro motion of a body about a mean position is called:",
+   "o": [
+    "Linear motion",
+    "Random motion",
+    "Rotatory motion",
+    "Simple harmonic motion"
+   ],
+   "a": 3,
+   "why": "To-and-fro motion about a mean position is SHM.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C10-M02",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The time period of a simple pendulum depends on its:",
+   "o": [
+    "Mass",
+    "Amplitude",
+    "Length",
+    "Material"
+   ],
+   "a": 2,
+   "why": "T = 2π√(l/g), so it depends on length (and g), not mass.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C10-M03",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The distance covered by a wave in one complete cycle is its:",
+   "o": [
+    "Time period",
+    "Wavelength",
+    "Frequency",
+    "Amplitude"
+   ],
+   "a": 1,
+   "why": "Wavelength is the distance of one complete wave.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound is produced by a body that is:",
+   "o": [
+    "Vibrating",
+    "At rest",
+    "Transparent",
+    "Hot"
+   ],
+   "a": 0,
+   "why": "Sound is produced by vibrating bodies.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Sound cannot travel through:",
+   "o": [
+    "Steel",
+    "Air",
+    "Vacuum",
+    "Water"
+   ],
+   "a": 2,
+   "why": "Sound needs a material medium, so it cannot travel through vacuum.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-M03",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The loudness of sound depends on its:",
+   "o": [
+    "Frequency",
+    "Amplitude",
+    "Speed",
+    "Wavelength"
+   ],
+   "a": 1,
+   "why": "Loudness increases with the amplitude of the sound wave.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The bouncing back of light from a surface is called:",
+   "o": [
+    "Reflection",
+    "Dispersion",
+    "Diffraction",
+    "Refraction"
+   ],
+   "a": 0,
+   "why": "Reflection is the bouncing back of light.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-M02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The bending of light as it passes from one medium to another is:",
+   "o": [
+    "Refraction",
+    "Diffusion",
+    "Scattering",
+    "Reflection"
+   ],
+   "a": 0,
+   "why": "Refraction is the bending of light at the boundary of two media.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-M03",
+   "ch": 12,
+   "sec": "12.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "A lens that is thicker in the middle than at the edges is a:",
+   "o": [
+    "Concave lens",
+    "Concave mirror",
+    "Convex lens",
+    "Plane mirror"
+   ],
+   "a": 2,
+   "why": "A convex (converging) lens is thicker in the middle.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-M01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The force between two point charges is given by:",
+   "o": [
+    "Faraday's law",
+    "Coulomb's law",
+    "Ohm's law",
+    "Hooke's law"
+   ],
+   "a": 1,
+   "why": "Coulomb's law gives the force between point charges.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-M02",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of electric charge is the:",
+   "o": [
+    "Ampere",
+    "Volt",
+    "Ohm",
+    "Coulomb"
+   ],
+   "a": 3,
+   "why": "The coulomb (C) is the SI unit of charge.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-M03",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device used to store electric charge is a:",
+   "o": [
+    "Transformer",
+    "Galvanometer",
+    "Resistor",
+    "Capacitor"
+   ],
+   "a": 3,
+   "why": "A capacitor stores electric charge.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-M01",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Ohm's law is written as:",
+   "o": [
+    "V = IR",
+    "I = VR",
+    "R = VI",
+    "V = I/R"
+   ],
+   "a": 0,
+   "why": "Ohm's law: V = IR.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-M02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of electric current is the:",
+   "o": [
+    "Ohm",
+    "Ampere",
+    "Watt",
+    "Volt"
+   ],
+   "a": 1,
+   "why": "The ampere (A) is the unit of current.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-M03",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The total resistance of resistors joined in series is:",
+   "o": [
+    "The product of resistances",
+    "The sum of the resistances",
+    "Less than the smallest",
+    "Always zero"
+   ],
+   "a": 1,
+   "why": "In series, R(total) = R₁ + R₂ + R₃ …",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-M01",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A current-carrying conductor produces around it a:",
+   "o": [
+    "Magnetic field",
+    "Gravitational field",
+    "Sound wave",
+    "Vacuum"
+   ],
+   "a": 0,
+   "why": "A current produces a magnetic field around the conductor.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-M02",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device that changes alternating voltage from one value to another is a:",
+   "o": [
+    "Rectifier",
+    "Capacitor",
+    "Transformer",
+    "Resistor"
+   ],
+   "a": 2,
+   "why": "A transformer changes the value of an a.c. voltage.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-M03",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device that converts electrical energy into mechanical energy is an:",
+   "o": [
+    "Transformer",
+    "Electric motor",
+    "Battery",
+    "Generator"
+   ],
+   "a": 1,
+   "why": "An electric motor converts electrical energy into mechanical energy.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C16-M01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A substance whose conductivity lies between that of conductors and insulators is a:",
+   "o": [
+    "Super conductor",
+    "Perfect insulator",
+    "Semiconductor",
+    "Electrolyte"
+   ],
+   "a": 2,
+   "why": "A semiconductor conducts between a conductor and an insulator.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C16-M02",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device that allows current to flow in only one direction is a:",
+   "o": [
+    "Transformer",
+    "Resistor",
+    "Capacitor",
+    "Diode"
+   ],
+   "a": 3,
+   "why": "A diode allows current in one direction only.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C16-M03",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The most commonly used semiconductor element is:",
+   "o": [
+    "Rubber",
+    "Gold",
+    "Silicon",
+    "Copper"
+   ],
+   "a": 2,
+   "why": "Silicon is the most widely used semiconductor.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C17-M01",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The electronic machine that processes data and gives information is the:",
+   "o": [
+    "Printer",
+    "Telephone",
+    "Computer",
+    "Camera"
+   ],
+   "a": 2,
+   "why": "A computer processes data into information.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C17-M02",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The physical parts of a computer are called:",
+   "o": [
+    "Hardware",
+    "Network",
+    "Data",
+    "Software"
+   ],
+   "a": 0,
+   "why": "Hardware is the physical parts of a computer.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C17-M03",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A worldwide network that connects millions of computers is the:",
+   "o": [
+    "Keyboard",
+    "Printer",
+    "Internet",
+    "Monitor"
+   ],
+   "a": 2,
+   "why": "The Internet connects millions of computers worldwide.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C18-M01",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The spontaneous emission of radiation from unstable nuclei is called:",
+   "o": [
+    "Reflection",
+    "Rectification",
+    "Induction",
+    "Radioactivity"
+   ],
+   "a": 3,
+   "why": "Radioactivity is the spontaneous emission from unstable nuclei.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C18-M02",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which radiation has the greatest penetrating power?",
+   "o": [
+    "Alpha particles",
+    "Cathode rays",
+    "Gamma rays",
+    "Beta particles"
+   ],
+   "a": 2,
+   "why": "Gamma rays have the greatest penetrating power.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C18-M03",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The time in which half of a radioactive sample decays is its:",
+   "o": [
+    "Mean life",
+    "Half-life",
+    "Time period",
+    "Decay time"
+   ],
+   "a": 1,
+   "why": "The half-life is the time for half the sample to decay.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "KP10PH-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define simple harmonic motion (SHM).",
+   "ans": "Simple harmonic motion is the to-and-fro (vibratory) motion of a body about a mean position in which the acceleration is directly proportional to the displacement from the mean position and is always directed towards it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C10-S02",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define wavelength and frequency.",
+   "ans": "Wavelength (λ) is the distance between two consecutive crests or troughs, i.e. the length of one complete wave. Frequency (f) is the number of waves (cycles) produced in one second; its unit is the hertz (Hz).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C10-S03",
+   "ch": 10,
+   "sec": "10.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between transverse and longitudinal waves.",
+   "ans": "In a transverse wave the particles of the medium vibrate perpendicular to the direction of wave travel (e.g. water waves); in a longitudinal wave the particles vibrate parallel to the direction of travel, producing compressions and rarefactions (e.g. sound waves).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why can sound not travel through a vacuum?",
+   "ans": "Sound is a mechanical wave and needs a material medium (solid, liquid or gas) whose particles can vibrate and pass the energy on. A vacuum has no particles, so there is nothing to carry the sound; therefore sound cannot travel through it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-S02",
+   "ch": 11,
+   "sec": "11.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an echo and what condition is needed to hear it?",
+   "ans": "An echo is the sound heard again after it reflects from a hard surface. To hear a separate echo, the reflecting surface must be far enough that the reflected sound reaches the ear at least 0.1 second after the original sound (at least about 17 m away).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-S03",
+   "ch": 11,
+   "sec": "11.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between loudness and pitch.",
+   "ans": "Loudness is how loud or soft a sound is and depends on the amplitude of the wave; pitch is how shrill or grave (high or low) a sound is and depends on its frequency: a higher frequency gives a higher pitch.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the two laws of reflection of light.",
+   "ans": "First law: the incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane. Second law: the angle of incidence is equal to the angle of reflection (i = r).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-S02",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the refractive index of a medium?",
+   "ans": "The refractive index (n) of a medium is the ratio of the speed of light in vacuum (or air) to the speed of light in that medium: n = c/v. It shows how much the medium bends (slows) light; a larger refractive index means the medium bends light more.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-S03",
+   "ch": 12,
+   "sec": "12.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a convex and a concave lens.",
+   "ans": "A convex (converging) lens is thicker at the middle and converges parallel rays of light to a real focus; a concave (diverging) lens is thinner at the middle and spreads parallel rays apart so they appear to come from a virtual focus.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-S01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Coulomb's law.",
+   "ans": "Coulomb's law states that the electrostatic force between two point charges is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂/r².",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-S02",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an electric field?",
+   "ans": "An electric field is the region around a charged body in which another charge experiences a force of attraction or repulsion. Its strength (intensity) at a point is the force per unit positive charge placed at that point: E = F/q.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-S03",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define capacitance and give its unit.",
+   "ans": "Capacitance is the ability of a capacitor to store electric charge; it is the charge stored per unit potential difference: C = Q/V. Its SI unit is the farad (F).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-S01",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Ohm's law.",
+   "ans": "Ohm's law states that, at constant temperature, the current (I) passing through a conductor is directly proportional to the potential difference (V) across its ends: V = IR, where R is the resistance of the conductor.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-S02",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between electromotive force (e.m.f) and potential difference.",
+   "ans": "Electromotive force (e.m.f) is the total energy supplied by a source (such as a cell) per unit charge to drive the current around the whole circuit; potential difference is the energy used per unit charge between two points of the external circuit. Both are measured in volts.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-S03",
+   "ch": 14,
+   "sec": "14.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by the power of an electrical appliance?",
+   "ans": "The power of an electrical appliance is the rate at which it uses electrical energy (converts it into other forms). It is given by P = VI = I²R; its SI unit is the watt (W), where one watt = one joule per second.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-S01",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Faraday's law of electromagnetic induction.",
+   "ans": "Faraday's law states that whenever the magnetic flux through a circuit changes, an e.m.f is induced in it, and the induced e.m.f is directly proportional to the rate of change of the magnetic flux.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-S02",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "On what principle does an electric motor work?",
+   "ans": "An electric motor works on the principle that a current-carrying coil placed in a magnetic field experiences a turning force (torque). The force on the two sides of the coil acts in opposite directions, so the coil rotates and converts electrical energy into mechanical energy.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-S03",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a step-up and a step-down transformer.",
+   "ans": "A step-up transformer increases the voltage: it has more turns in the secondary coil than in the primary. A step-down transformer decreases the voltage: it has fewer turns in the secondary than in the primary. In both, the (ideal) power stays the same, so a step-up transformer reduces the current and a step-down transformer increases it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C16-S01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a semiconductor? Give one example.",
+   "ans": "A semiconductor is a material whose electrical conductivity lies between that of a conductor and an insulator, and increases with temperature or on adding impurities; for example silicon and germanium.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C16-S02",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a diode and what is its main use?",
+   "ans": "A diode is a two-terminal semiconductor device made from a p-n junction that allows current to flow through it in only one direction (forward bias) and blocks it in the other. Its main use is rectification, i.e. converting alternating current (a.c.) into direct current (d.c.).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C17-S01",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between hardware and software.",
+   "ans": "Hardware is the set of physical, touchable parts of a computer, such as the monitor, keyboard, mouse and processor; software is the set of programs and instructions that tell the hardware what to do, such as the operating system and applications.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C17-S02",
+   "ch": 17,
+   "sec": "17.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State any two uses of information and communication technology (ICT).",
+   "ans": "ICT is used in education (online learning and research), in communication (e-mail, mobile phones and the Internet), in business and banking (online transactions), in medicine (records and imaging) and in entertainment (any two).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C18-S01",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the three types of radioactive radiations and state their charge.",
+   "ans": "The three types are: alpha (α) particles, which are positively charged (helium nuclei); beta (β) particles, which are negatively charged (fast electrons); and gamma (γ) rays, which carry no charge (high-energy electromagnetic radiation).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C18-S02",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define half-life of a radioactive element.",
+   "ans": "The half-life of a radioactive element is the time in which half of the nuclei (atoms) of a given sample decay. It is constant for a given element and does not depend on the amount of the sample or on external conditions.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "KP10PH-C11-L01",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is the speed of sound? Describe the factors on which the speed of sound in air depends.",
+   "ans": "The speed of sound is the distance travelled by a sound wave in one second; in dry air at 0 °C it is about 332 m/s. The speed of sound in air depends on: (1) Temperature — the speed increases as the temperature rises (by about 0.6 m/s for each 1 °C). (2) Density of the medium — sound travels faster in a less dense medium of the same type. (3) Humidity (moisture) — sound travels faster in humid air than in dry air because moist air is less dense. Sound travels faster in liquids than in gases, and fastest in solids, because their particles are more closely packed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C11-L02",
+   "ch": 11,
+   "sec": "11.8",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is meant by the audible frequency range? Explain ultrasound and one of its uses.",
+   "ans": "The audible frequency range is the range of frequencies that a normal human ear can hear, which is from about 20 Hz to 20,000 Hz (20 kHz). Sound of frequency higher than 20,000 Hz is called ultrasound (ultrasonic). Ultrasound is used in medicine for imaging (ultrasonography) to see organs and an unborn baby inside the body, in industry to detect cracks (flaws) in metals, and for cleaning delicate instruments. It is used because its short wavelength lets it travel in straight, narrow beams.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-L01",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define refractive index. The speed of light in glass is 2 × 10⁸ m/s. Taking the speed of light in air as 3 × 10⁸ m/s, find the refractive index of the glass.",
+   "ans": "The refractive index of a medium is the ratio of the speed of light in air (or vacuum) to the speed of light in that medium: n = c/v. Here c = 3 × 10⁸ m/s and v = 2 × 10⁸ m/s. So n = (3 × 10⁸) ÷ (2 × 10⁸) = 1.5. The refractive index of the glass is 1.5 (it has no unit). This means light travels 1.5 times faster in air than in the glass, so the glass bends light more than air.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C12-L02",
+   "ch": 12,
+   "sec": "12.8",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "An object is placed 30 cm from a convex lens of focal length 10 cm. Using the lens formula, find the image distance.",
+   "ans": "The lens formula is ⟨1/f = 1/v − 1/u⟩. Using the real-is-positive convention with f = 10 cm and object distance u = 30 cm: 1/v = 1/f + 1/u? Using 1/f = 1/v + 1/u (magnitudes for a real object and real image): 1/v = 1/f − 1/u = 1/10 − 1/30 = 3/30 − 1/30 = 2/30 = 1/15. So v = 15 cm. The image is formed 15 cm from the lens on the other side; it is real and inverted.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-L01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "State Coulomb's law and write its mathematical form. Two charges of 2 × 10⁻⁶ C and 3 × 10⁻⁶ C are placed 0.1 m apart in air. Find the force between them. (k = 9 × 10⁹ N·m²/C²)",
+   "ans": "Coulomb's law states that the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂/r². Here q₁ = 2 × 10⁻⁶ C, q₂ = 3 × 10⁻⁶ C, r = 0.1 m, k = 9 × 10⁹ N·m²/C². F = (9 × 10⁹) × (2 × 10⁻⁶ × 3 × 10⁻⁶) ÷ (0.1)² = (9 × 10⁹) × (6 × 10⁻¹²) ÷ 0.01 = (54 × 10⁻³) ÷ 0.01 = 5.4 N. The force between the charges is 5.4 N (repulsive, since both are positive).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C13-L02",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is a capacitor? Describe its construction and two of its uses.",
+   "ans": "A capacitor is a device used to store electric charge and energy. It is made of two parallel conducting plates separated by an insulating material called a dielectric (such as air, paper or mica). When a potential difference is applied, one plate gains positive charge and the other an equal negative charge, so energy is stored in the electric field between them. Its capacitance C = Q/V depends on the plate area, the separation and the dielectric. Capacitors are used to store charge, to smooth (filter) voltage in power supplies, in tuning circuits of radios and televisions, and in the flash of a camera.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-L01",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "A potential difference of 12 V is applied across a 4 Ω resistor. Find the current through it and the power dissipated.",
+   "ans": "By Ohm's law, V = IR, so the current I = V/R = 12 ÷ 4 = 3 A. The power dissipated is P = VI = 12 × 3 = 36 W (equivalently P = I²R = 3² × 4 = 9 × 4 = 36 W). So the current is 3 A and the power dissipated is 36 W.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C14-L02",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the series and parallel combination of resistors, giving the formula for the total resistance in each case.",
+   "ans": "In a series combination the resistors are joined end to end so the same current passes through each, and the total resistance is the sum of the individual resistances: R(total) = R₁ + R₂ + R₃ + … (the total is larger than the largest resistor). In a parallel combination the resistors are joined between the same two points so the same voltage is across each, and the total resistance is found from 1/R(total) = 1/R₁ + 1/R₂ + 1/R₃ + … (the total is smaller than the smallest resistor). Series connection increases resistance and reduces current, while parallel connection decreases resistance and gives more than one path for the current.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-L01",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "A transformer has 200 turns in its primary coil and 1000 turns in its secondary coil. If 220 V is applied to the primary, find the secondary voltage and state whether it is step-up or step-down.",
+   "ans": "For an ideal transformer Vs/Vp = Ns/Np. Here Vp = 220 V, Np = 200 turns, Ns = 1000 turns. So Vs = Vp × (Ns/Np) = 220 × (1000/200) = 220 × 5 = 1100 V. Because the secondary voltage (1100 V) is greater than the primary voltage (220 V), it is a step-up transformer. A transformer works on mutual induction and transfers energy between the coils without any electrical connection between them.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C15-L02",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe the magnetic effect of a current-carrying conductor and one practical device based on it.",
+   "ans": "When an electric current passes through a conductor, it produces a magnetic field around it; the field lines are circles around a straight wire and the field is stronger for a larger current. If the wire is wound into a coil (solenoid) and a soft-iron core is placed inside, it becomes a strong electromagnet whose magnetism can be switched on and off and whose strength can be controlled by the current. This magnetic effect is used in electric bells, relays, loudspeakers, electric motors and cranes that lift heavy iron objects.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10PH-C18-L01",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "The half-life of a radioactive element is 4 days. If the initial mass is 80 g, how much remains after 12 days? Explain.",
+   "ans": "The number of half-lives in 12 days = 12 ÷ 4 = 3. After each half-life the mass is halved: after 4 days = 80/2 = 40 g; after 8 days = 40/2 = 20 g; after 12 days = 20/2 = 10 g. In general the remaining mass = initial mass × (½)ⁿ, where n is the number of half-lives, so remaining = 80 × (½)³ = 80 ÷ 8 = 10 g. Therefore 10 g of the element remains after 12 days.",
+   "status": "draft"
+  }
+ ]
+}
