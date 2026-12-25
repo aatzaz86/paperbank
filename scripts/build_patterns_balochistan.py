@@ -85,8 +85,40 @@ def cs9():
                          "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Computer Science 9 (National Curriculum 2022-23)")
 
 
+ISL9_UNITS = [(1, "قرآن مجید"), (2, "الحدیث"), (3, "ایمانیات و عبادات"), (4, "سیرتِ طیبہ"),
+              (5, "اخلاق و آداب"), (6, "مشاہیرِ اسلام")]
+
+
+def isl9():
+    # BBISE Quetta SSC-I Islamiat (Lazmi): 100 marks, task paper printed in Urdu.
+    # A: 20 MCQ x1. Q2: 12 short x3 = 36. Q3-Q5: 3 detailed (ERQ) OR-pairs x10 = 30.
+    # Q6(a,b): 2 ahadith x7 (2+3+2) = 14. Total = 20+36+30+14 = 100.
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: s["head"] = head
+        return s
+    mcq = [("imcq", [u], n) for u, n in {1: 4, 2: 3, 3: 4, 4: 4, 5: 3, 6: 2}.items()]
+    srq = [("isrq", [u], n) for u, n in {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2}.items()]
+    secs = [
+        sec("A", "سوال نمبر ۱:", mcq, 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2", "سوال نمبر ۲:", srq, 3, 12, 12, "list", "تمام سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        sec("Q3", "سوال نمبر ۳:", [("ierq", [3], 1), ("ierq", [5], 1)], 10, 2, 1, "or", "", "حصہ سوم (تفصیلی سوالات: ہر سوال میں کسی ایک کا جواب دیں)"),
+        sec("Q4", "سوال نمبر ۴:", [("ierq", [4], 1), ("ierq", [1], 1)], 10, 2, 1, "or", ""),
+        sec("Q5", "سوال نمبر ۵:", [("ierq", [5, 3], 1), ("ierq", [6, 1], 1)], 10, 2, 1, "or", ""),
+        sec("Q6a", "سوال نمبر ۶: (الف)", [("ihadith", [2], 1)], 7, 1, 1, "passage", "درج ذیل حدیثِ مبارکہ کو غور سے پڑھیں اور سوالات کے جوابات دیں۔", "حصہ چہارم"),
+        sec("Q6b", "(ب)", [("ihadith", [2], 1)], 7, 1, 1, "passage", "درج ذیل حدیثِ مبارکہ کو غور سے پڑھیں اور سوالات کے جوابات دیں۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "islamiat", "label": "Islamiat", "class": 9, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 30, "subjective_min": 150},
+            "source": "BBISE Quetta SSC-I Islamiat (Lazmi); BTBB Islamiat 9 (National Curriculum 2022-23)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in ISL9_UNITS], "sections": secs,
+            "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: ۱۲ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: ۳ تفصیلی سوالات (ہر ایک میں انتخاب، ۱۰ نمبر)۔ حصہ چہارم: دو احادیث (ترجمہ، تشریح اور عملی پہلو)۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
