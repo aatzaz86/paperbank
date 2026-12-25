@@ -279,8 +279,26 @@ def eng10():
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based: passages and stanzas are unseen."}
 
 
+# ═══════════════════════ CLASS 11 (HSSC-I, National Curriculum 2022-23) ═══════════════════════
+
+BIO11_UNITS = [(1, "Cell Structure and Function"), (2, "Stem Cell and Cell Cycle"), (3, "Biological Molecules"), (4, "Enzymes"),
+               (5, "Bioenergetics"), (6, "Acellular Life"), (7, "Prokaryotes"), (8, "Protists and Fungi"), (9, "Diversity among Plants"),
+               (10, "Form and Functions in Plants"), (11, "Biodiversity of Animals"), (12, "Chromosome and DNA"), (13, "Evolution"),
+               (14, "Ecology")]
+
+
+def bio11():
+    # BBISE Quetta HSSC-I Biology (theory): 85 marks. A: 17 MCQs. B: any 22 of 28 short x2 = 44.
+    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
+    mcq = {1: 2, 2: 1, 3: 2, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1}
+    short = {c: 2 for c in range(1, 15)}
+    return chapter_paper("biology", "Biology", 11, BIO11_UNITS, 85, mcq, short, 28, 22, 2,
+                         [[1], [3], [5], [12], [13]], 3, 8,
+                         "BBISE Quetta HSSC-I model paper; BTBB Biology Grade 11 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
