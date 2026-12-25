@@ -314,8 +314,37 @@ def math11():
                          "BBISE Quetta HSSC-I model paper; BTBB Mathematics Grade 11 (National Curriculum 2022-23)")
 
 
+EN11_UNITS = [(1, "Reading: unseen passages"), (2, "Poetry: unseen extracts"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+
+
+def eng11():
+    # BBISE Quetta HSSC-I English: 100 marks, task paper (curriculum-based, unseen texts). English medium.
+    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
+        if head: s["head"] = head
+        return s
+    secs = [
+        sec("A", "1.", "fmcq", [3], 20, 1, 20, 20, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        sec("Q2", "2.", "fpassage", [1], 1, 20, 1, 1, "passage", "Read the following passage carefully and answer the questions given at the end. (summary and comprehension)", "SECTION – B"),
+        sec("Q3a", "3. (a)", "fstanza", [2], 2, 5, 2, 1, "or", "Paraphrase any ONE of the following stanzas:"),
+        sec("Q3b", "(b)", "fpoemq", [2], 2, 10, 2, 1, "or", "Read the following stanza carefully and answer the questions given at the end:"),
+        sec("Q4a", "4. (a)", "ftrans", [3], 1, 5, 1, 1, "list", "Fill any FOUR of the blanks in the passage using appropriate transitional devices given in the bar."),
+        sec("Q4b", "(b)", "fsent", [3], 10, 2, 10, 5, "list", "Attempt any FIVE of the given sentences as per the direction given in the bracket. (2 marks each)"),
+        sec("Q4c", "(c)", "punct", [3], 1, 5, 1, 1, "list", "Punctuate the following para/line(s)."),
+        sec("Q5", "5.", "letter", [4], 2, 10, 2, 1, "or", "Write a letter/application on ONE of the following:", "SECTION – C"),
+        sec("Q6", "6.", "essay", [4], 2, 15, 2, 1, "or", "Write an essay on ONE of the following topics:"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 11, "total": 100, "strict_units": True,
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BBISE Quetta HSSC-I English; BTBB English Grade 11 (National Curriculum 2022-23); unseen texts",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN11_UNITS], "sections": secs,
+            "notes": "Total 100 marks. Section A: 20 MCQs. Section B: unseen passage (20), stanza paraphrase (5), stanza questions (10), transitional devices (5), sentences as directed (10), punctuation (5). Section C: letter/application (10), essay (15). The paper is curriculum-based: passages and stanzas are unseen."}
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
