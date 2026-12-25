@@ -59,6 +59,7 @@ import bqCs9 from "@/data/banks/balochistan-9-computer.json";
 import bqIsl9 from "@/data/banks/balochistan-9-islamiat.json";
 import bqUrdu9 from "@/data/banks/balochistan-9-urdu.json";
 import bqPs9 from "@/data/banks/balochistan-9-pakstudies.json";
+import bqEng9 from "@/data/banks/balochistan-9-english.json";
 import sdCh9 from "@/data/banks/sindh-9-chemistry.json";
 import sdBio9 from "@/data/banks/sindh-9-biology.json";
 import sdM9 from "@/data/banks/sindh-9-mathematics.json";
@@ -241,6 +242,7 @@ const BANKS: Record<string, QuestionBank> = {
   "balochistan-9-islamiat": bqIsl9 as unknown as QuestionBank,
   "balochistan-9-urdu": bqUrdu9 as unknown as QuestionBank,
   "balochistan-9-pakstudies": bqPs9 as unknown as QuestionBank,
+  "balochistan-9-english": bqEng9 as unknown as QuestionBank,
   "sindh-9-chemistry": sdCh9 as unknown as QuestionBank,
   "sindh-9-biology": sdBio9 as unknown as QuestionBank,
   "sindh-9-mathematics": sdM9 as unknown as QuestionBank,
