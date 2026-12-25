@@ -343,8 +343,36 @@ def eng11():
             "notes": "Total 100 marks. Section A: 20 MCQs. Section B: unseen passage (20), stanza paraphrase (5), stanza questions (10), transitional devices (5), sentences as directed (10), punctuation (5). Section C: letter/application (10), essay (15). The paper is curriculum-based: passages and stanzas are unseen."}
 
 
+ISL11_UNITS = [(1, "القرآن و الحدیث"), (2, "ایمانیات و عبادات"), (3, "سیرتِ طیبہ"), (4, "اخلاق و آداب"),
+               (5, "حسنِ معاملات و معاشرت"), (6, "مشاہیرِ اسلام"), (7, "اسلامی تعلیمات اور عصرِ حاضر")]
+
+
+def isl11():
+    # BBISE Quetta HSSC-I Islamiat (Lazmi): 50 marks, task paper printed in Urdu.
+    # A: 10 MCQ. Q2: any 6 of 9 short x4 = 24. Q3, Q4: two detailed (ERQ) OR-pairs x8 = 16. Total = 50.
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: s["head"] = head
+        return s
+    mcq = [("imcq", [u], n) for u, n in {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 2, 7: 1}.items()]
+    srq = [("isrq", [u], n) for u, n in {1: 1, 2: 2, 3: 1, 4: 1, 5: 1, 6: 2, 7: 1}.items()]
+    secs = [
+        sec("A", "سوال نمبر ۱:", mcq, 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2", "سوال نمبر ۲:", srq, 4, 9, 6, "list", "درج ذیل میں سے کسی چھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)", "حصہ دوم"),
+        sec("Q3", "سوال نمبر ۳:", [("ierq", [2], 1), ("ierq", [3], 1)], 8, 2, 1, "or", "درج ذیل میں سے کسی ایک کا تفصیلی جواب دیں۔", "حصہ سوم"),
+        sec("Q4", "سوال نمبر ۴:", [("ierq", [5], 1), ("ierq", [6], 1)], 8, 2, 1, "or", "درج ذیل میں سے کسی ایک کا تفصیلی جواب دیں۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    return {"subject": "islamiat", "label": "Islamiat", "class": 11, "total": 50, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 105},
+            "source": "BBISE Quetta HSSC-I Islamiat (Lazmi); BTBB Islamiat Grade 11 (National Curriculum 2022-23)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in ISL11_UNITS], "sections": secs,
+            "notes": "کل ۵۰ نمبر۔ حصہ اول: ۱۰ معروضی سوالات۔ حصہ دوم: کسی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ سوم: دو تفصیلی سوالات (ہر ایک میں انتخاب، ۸ نمبر)۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
