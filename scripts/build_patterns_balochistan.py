@@ -117,8 +117,37 @@ def isl9():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: ۱۲ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: ۳ تفصیلی سوالات (ہر ایک میں انتخاب، ۱۰ نمبر)۔ حصہ چہارم: دو احادیث (ترجمہ، تشریح اور عملی پہلو)۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
+UR9_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+
+
+def urdu9():
+    # BBISE Quetta SSC-I Urdu: 75 marks, task paper printed in Urdu (curriculum-based, unseen texts).
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: s["head"] = head
+        return s
+    secs = [
+        sec("A", "۱۔", [("umcq", [3], 15)], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 16, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے دو نمبر)", "حصہ دوم"),
+        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔ (ہر سوال کے دو نمبر)"),
+        sec("Q2c", "(ج)", [("ugram", [3], 4)], 2, 4, 4, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
+        sec("Q3", "۳۔", [("unasr", [1], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
+        sec("Q4", "۴۔", [("unazm", [2], 2)], 5, 2, 1, "or", "درج ذیل نظمیہ اشعار میں سے کسی ایک کی تشریح کریں۔"),
+        sec("Q5", "۵۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔"),
+        sec("Q6", "۶۔", [("aapbeeti", [4], 1), ("roodad", [4], 1)], 6, 2, 1, "or", ""),
+        sec("Q7", "۷۔", [("umazmoon", [4], 1), ("email", [4], 1)], 5, 2, 1, "or", ""),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "urdu", "label": "Urdu", "class": 9, "total": 75, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BBISE Quetta SSC-I Urdu; BTBB Urdu 9 (National Curriculum 2022-23); unseen texts",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR9_UNITS], "sections": secs,
+            "notes": "کل ۷۵ نمبر۔ حصہ اول: ۱۵ معروضی سوالات (قواعد و ادبی اصطلاحات)۔ حصہ دوم: غیر درسی عبارت (۱۶)، اشعار پر سوالات (۱۰)، قواعد کے ۴ سوالات (۸)۔ حصہ سوم: ایک نثری عبارت، ایک نظمیہ اور ایک غزلیہ جز کی تشریح، آپ بیتی یا روداد، مضمون یا ای میل۔ پرچہ اردو میں چھپتا ہے اور متون غیر درسی ہیں۔"}
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

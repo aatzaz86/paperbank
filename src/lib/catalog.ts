@@ -136,6 +136,7 @@ import topicsBqChem9 from "@/data/topics-balochistan-9-chemistry.json";
 import topicsBqBio9 from "@/data/topics-balochistan-9-biology.json";
 import topicsBqCs9 from "@/data/topics-balochistan-9-computer.json";
 import topicsBqIsl9 from "@/data/topics-balochistan-9-islamiat.json";
+import topicsBqUrdu9 from "@/data/topics-balochistan-9-urdu.json";
 import topicsSdCh9 from "@/data/topics-sindh-9-chemistry.json";
 import topicsSdBio9 from "@/data/topics-sindh-9-biology.json";
 import topicsSdM9 from "@/data/topics-sindh-9-mathematics.json";
@@ -645,6 +646,11 @@ const SOURCES: Record<string, Sources> = {
   },
   "balochistan-9-islamiat": {
     topics: (topicsBqIsl9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "balochistan-9-urdu": {
+    topics: (topicsBqUrdu9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },
