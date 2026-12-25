@@ -4701,6 +4701,222 @@
      ]
     }
    }
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta HSSC-II model paper; BTBB Chemistry Grade 12 (National Curriculum 2006 edition, currently prescribed)",
+   "chapters": [
+    {
+     "no": 13,
+     "name": "s- and p-Block Elements",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "d- and f-Block Elements (Transition Elements)",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Organic Compounds",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Alkyl Halides and Amines",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Alcohols, Phenols and Ethers",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Aldehydes and Ketones",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Carboxylic Acids and their Derivatives",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Industrial Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Environmental Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Analytical Chemistry",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "13": 2,
+      "14": 1,
+      "15": 1,
+      "16": 2,
+      "17": 1,
+      "18": 2,
+      "19": 1,
+      "20": 2,
+      "21": 1,
+      "22": 1,
+      "23": 2,
+      "24": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 24,
+     "attempt": 22,
+     "from_chapters": {
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2,
+      "20": 2,
+      "21": 2,
+      "22": 2,
+      "23": 2,
+      "24": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        16
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        20
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        23
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   }
   }
  ]
 }

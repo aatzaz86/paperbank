@@ -433,8 +433,24 @@ def bio12():
                          "BBISE Quetta HSSC-II model paper; BTBB Biology Grade 12 (National Curriculum 2006 edition, currently prescribed)")
 
 
+CH12_UNITS = [(13, "s- and p-Block Elements"), (14, "d- and f-Block Elements (Transition Elements)"), (15, "Organic Compounds"),
+              (16, "Hydrocarbons"), (17, "Alkyl Halides and Amines"), (18, "Alcohols, Phenols and Ethers"),
+              (19, "Aldehydes and Ketones"), (20, "Carboxylic Acids and their Derivatives"), (21, "Biochemistry"),
+              (22, "Industrial Chemistry"), (23, "Environmental Chemistry"), (24, "Analytical Chemistry")]
+
+
+def chem12():
+    # BBISE Quetta HSSC-II Chemistry (theory): 85 marks. A: 17 MCQs. B: any 22 of 24 short x2 = 44.
+    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
+    mcq = {13: 2, 14: 1, 15: 1, 16: 2, 17: 1, 18: 2, 19: 1, 20: 2, 21: 1, 22: 1, 23: 2, 24: 1}
+    short = {c: 2 for c in range(13, 25)}
+    return chapter_paper("chemistry", "Chemistry", 12, CH12_UNITS, 85, mcq, short, 24, 22, 2,
+                         [[13], [16], [18], [20], [23]], 3, 8,
+                         "BBISE Quetta HSSC-II model paper; BTBB Chemistry Grade 12 (National Curriculum 2006 edition, currently prescribed)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), bio12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), bio12(), chem12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
