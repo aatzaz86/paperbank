@@ -1,0 +1,971 @@
+{
+ "board": "balochistan",
+ "class": 12,
+ "subject": "physics",
+ "textbook": "Physics Grade 12 (National Curriculum 2006 edition, currently prescribed), Balochistan Textbook Board (BTBB), Quetta",
+ "mcq": [
+  {
+   "id": "BQ12PH-C11-M01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The force between two point charges is described by:",
+   "o": [
+    "Lenz's law",
+    "Faraday's law",
+    "Ohm's law",
+    "Coulomb's law"
+   ],
+   "a": 3,
+   "why": "Coulomb's law gives the electrostatic force between charges.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C11-M02",
+   "ch": 11,
+   "sec": "11.9",
+   "page": 0,
+   "diff": "medium",
+   "q": "The total electric flux through a closed surface depends only on the charge enclosed. This is:",
+   "o": [
+    "Gauss's law",
+    "Hooke's law",
+    "Ampere's law",
+    "Kirchhoff's law"
+   ],
+   "a": 0,
+   "why": "Gauss's law relates flux to enclosed charge.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C11-M03",
+   "ch": 11,
+   "sec": "11.19",
+   "page": 0,
+   "diff": "medium",
+   "q": "The energy stored in a capacitor of capacitance C charged to potential V is:",
+   "o": [
+    "2CV²",
+    "½CV²",
+    "CV²",
+    "CV"
+   ],
+   "a": 1,
+   "why": "Energy stored = ½CV².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-M01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The relation V = IR is known as:",
+   "o": [
+    "Lenz's law",
+    "Coulomb's law",
+    "Gauss's law",
+    "Ohm's law"
+   ],
+   "a": 3,
+   "why": "Ohm's law: V = IR.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-M02",
+   "ch": 12,
+   "sec": "12.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "The algebraic sum of currents meeting at a junction is zero. This is Kirchhoff's:",
+   "o": [
+    "Flux law",
+    "Resistance law",
+    "Current law (first rule)",
+    "Voltage law (second rule)"
+   ],
+   "a": 2,
+   "why": "Kirchhoff's first (junction) rule = current law.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-M03",
+   "ch": 12,
+   "sec": "12.10",
+   "page": 0,
+   "diff": "medium",
+   "q": "An instrument used to measure an unknown resistance accurately is the:",
+   "o": [
+    "Spectrometer",
+    "Barometer",
+    "Wheatstone bridge",
+    "Hygrometer"
+   ],
+   "a": 2,
+   "why": "The Wheatstone bridge measures unknown resistance.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-M01",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The law that relates the magnetic field around a current to the current is:",
+   "o": [
+    "Ampere's law",
+    "Boyle's law",
+    "Ohm's law",
+    "Hooke's law"
+   ],
+   "a": 0,
+   "why": "Ampere's law relates magnetic field to current.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-M02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The force on a current-carrying conductor of length L in a field B carrying current I (perpendicular) is:",
+   "o": [
+    "B²IL",
+    "BIL",
+    "B/IL",
+    "IL/B"
+   ],
+   "a": 1,
+   "why": "F = BIL for a perpendicular conductor.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-M03",
+   "ch": 13,
+   "sec": "13.9",
+   "page": 0,
+   "diff": "medium",
+   "q": "An instrument that can measure current, voltage and resistance is a(n):",
+   "o": [
+    "Barometer",
+    "Ammeter only",
+    "Avometer (multimeter)",
+    "Thermometer"
+   ],
+   "a": 2,
+   "why": "The avometer/multimeter measures current, voltage and resistance.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-M01",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The induced e.m.f is proportional to the rate of change of magnetic flux. This is:",
+   "o": [
+    "Ohm's law",
+    "Gauss's law",
+    "Faraday's law",
+    "Coulomb's law"
+   ],
+   "a": 2,
+   "why": "Faraday's law of electromagnetic induction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-M02",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The direction of an induced current opposes the change producing it. This is:",
+   "o": [
+    "Boyle's law",
+    "Ampere's law",
+    "Lenz's law",
+    "Hooke's law"
+   ],
+   "a": 2,
+   "why": "Lenz's law gives the direction of induced current.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-M03",
+   "ch": 14,
+   "sec": "14.12",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device that changes the voltage of an alternating supply is a:",
+   "o": [
+    "Transformer",
+    "Resistor",
+    "Rectifier",
+    "Capacitor"
+   ],
+   "a": 0,
+   "why": "A transformer steps voltage up or down.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-M01",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The total opposition offered by an A.C. circuit (R, L and C) is called:",
+   "o": [
+    "Capacitance",
+    "Inductance",
+    "Conductance",
+    "Impedance"
+   ],
+   "a": 3,
+   "why": "Impedance is the total opposition in an A.C. circuit.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-M02",
+   "ch": 15,
+   "sec": "15.11",
+   "page": 0,
+   "diff": "medium",
+   "q": "At resonance in an RLC series circuit, the impedance is:",
+   "o": [
+    "Minimum (equal to R)",
+    "Infinite",
+    "Zero",
+    "Maximum"
+   ],
+   "a": 0,
+   "why": "At resonance XL = XC, so Z = R (minimum).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-M03",
+   "ch": 15,
+   "sec": "15.15",
+   "page": 0,
+   "diff": "medium",
+   "q": "Electromagnetic waves travel in vacuum with a speed of about:",
+   "o": [
+    "3 × 10¹⁰ m/s",
+    "3 × 10⁶ m/s",
+    "3 × 10⁵ m/s",
+    "3 × 10⁸ m/s"
+   ],
+   "a": 3,
+   "why": "The speed of light (EM waves) in vacuum is 3 × 10⁸ m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C16-M01",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Within the elastic limit, stress is directly proportional to strain. This is:",
+   "o": [
+    "Hooke's law",
+    "Boyle's law",
+    "Lenz's law",
+    "Ohm's law"
+   ],
+   "a": 0,
+   "why": "Hooke's law relates stress and strain.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C16-M02",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "A material that offers zero electrical resistance below a critical temperature is a:",
+   "o": [
+    "Semiconductor",
+    "Insulator",
+    "Superconductor",
+    "Dielectric"
+   ],
+   "a": 2,
+   "why": "Superconductors have zero resistance below a critical temperature.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C16-M03",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solids in which atoms are arranged in a regular, repeating pattern are:",
+   "o": [
+    "Crystalline solids",
+    "Gases",
+    "Amorphous solids",
+    "Liquids"
+   ],
+   "a": 0,
+   "why": "Crystalline solids have an ordered arrangement of atoms.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-M01",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The boundary formed between a p-type and an n-type semiconductor is called a:",
+   "o": [
+    "Capacitor",
+    "Resistor",
+    "PN junction",
+    "Transformer"
+   ],
+   "a": 2,
+   "why": "The p-n boundary is the PN junction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-M02",
+   "ch": 17,
+   "sec": "17.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The process of converting alternating current into direct current is called:",
+   "o": [
+    "Rectification",
+    "Modulation",
+    "Amplification",
+    "Induction"
+   ],
+   "a": 0,
+   "why": "Rectification converts A.C. to D.C.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-M03",
+   "ch": 17,
+   "sec": "17.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A three-terminal semiconductor device used for amplification and switching is a:",
+   "o": [
+    "Diode",
+    "Capacitor",
+    "Transistor",
+    "Resistor"
+   ],
+   "a": 2,
+   "why": "A transistor is used as an amplifier and a switch.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C18-M01",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "The emission of electrons from a metal surface when light falls on it is the:",
+   "o": [
+    "Pair production",
+    "Photosynthesis",
+    "Photoelectric effect",
+    "Compton effect"
+   ],
+   "a": 2,
+   "why": "The photoelectric effect is electron emission caused by light.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C18-M02",
+   "ch": 18,
+   "sec": "18.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The energy of a photon of frequency f is given by:",
+   "o": [
+    "E = f/h",
+    "E = h/f",
+    "E = hf²",
+    "E = hf"
+   ],
+   "a": 3,
+   "why": "A photon's energy is E = hf.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C18-M03",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The theory that deals with objects moving at speeds close to the speed of light is the:",
+   "o": [
+    "Special theory of relativity",
+    "Cell theory",
+    "Atomic theory",
+    "Kinetic theory"
+   ],
+   "a": 0,
+   "why": "Einstein's special theory of relativity deals with very high speeds.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C19-M01",
+   "ch": 19,
+   "sec": "19.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The atomic model in which electrons revolve in fixed energy levels was given by:",
+   "o": [
+    "Dalton",
+    "Bohr",
+    "Thomson",
+    "Rutherford"
+   ],
+   "a": 1,
+   "why": "Bohr's model has electrons in fixed energy levels.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C19-M02",
+   "ch": 19,
+   "sec": "19.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The minimum energy required to remove an electron completely from an atom is the:",
+   "o": [
+    "Binding energy",
+    "Excitation energy",
+    "Ionization energy",
+    "Kinetic energy"
+   ],
+   "a": 2,
+   "why": "Ionization energy removes an electron from the atom.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C19-M03",
+   "ch": 19,
+   "sec": "19.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device that produces an intense, coherent beam of light is a:",
+   "o": [
+    "Photocell",
+    "Transformer",
+    "Rectifier",
+    "Laser"
+   ],
+   "a": 3,
+   "why": "A laser produces coherent light.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-M01",
+   "ch": 20,
+   "sec": "20.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The spontaneous emission of radiation from unstable nuclei is called:",
+   "o": [
+    "Induction",
+    "Rectification",
+    "Ionization",
+    "Radioactivity"
+   ],
+   "a": 3,
+   "why": "Radioactivity is spontaneous nuclear emission.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-M02",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The time taken for half of the atoms in a radioactive sample to decay is the:",
+   "o": [
+    "Time constant",
+    "Mean life",
+    "Half-life",
+    "Period"
+   ],
+   "a": 2,
+   "why": "Half-life is the time for half the sample to decay.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-M03",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The relation between mass and energy, E = mc², was given by:",
+   "o": [
+    "Einstein",
+    "Newton",
+    "Faraday",
+    "Bohr"
+   ],
+   "a": 0,
+   "why": "Einstein's mass-energy relation E = mc².",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ12PH-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Coulomb's law.",
+   "ans": "Coulomb's law states that the electrostatic force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂/r².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C11-S02",
+   "ch": 11,
+   "sec": "11.15",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a capacitor and on what does its capacitance depend?",
+   "ans": "A capacitor is a device that stores electric charge and energy; it consists of two conductors separated by an insulator. For a parallel-plate capacitor the capacitance depends on the plate area (A), the separation (d) and the dielectric between the plates (C = εA/d).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C11-S03",
+   "ch": 11,
+   "sec": "11.14",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the electron volt.",
+   "ans": "An electron volt (eV) is the energy gained by an electron when it moves through a potential difference of one volt; 1 eV = 1.6 × 10⁻¹⁹ joule.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C11-S04",
+   "ch": 11,
+   "sec": "11.9",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Gauss's law.",
+   "ans": "Gauss's law states that the total electric flux through any closed surface is equal to 1/ε₀ times the total charge enclosed by that surface: Φ = Q/ε₀.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-S01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Ohm's law.",
+   "ans": "Ohm's law states that, at constant temperature, the current (I) flowing through a conductor is directly proportional to the potential difference (V) across it: V = IR, where R is the resistance.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-S02",
+   "ch": 12,
+   "sec": "12.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between e.m.f and potential difference.",
+   "ans": "The electromotive force (e.m.f) is the total energy supplied by a source per unit charge, including energy lost inside the source; the potential difference is the energy per unit charge delivered to the external circuit. The e.m.f equals the terminal potential difference only when no current flows.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-S03",
+   "ch": 12,
+   "sec": "12.8",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Kirchhoff's two rules.",
+   "ans": "Kirchhoff's first rule (junction rule): the sum of currents entering a junction equals the sum leaving it (charge is conserved). Kirchhoff's second rule (loop rule): the sum of the e.m.fs around any closed loop equals the sum of the potential drops (energy is conserved).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-S01",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define magnetic flux density.",
+   "ans": "Magnetic flux density (B) is the magnetic flux passing per unit area held perpendicular to the field; its SI unit is the tesla (T), equal to one weber per square metre.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-S02",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the expression for the force on a moving charge in a magnetic field.",
+   "ans": "The force on a charge q moving with velocity v in a magnetic field B is F = qvB sinθ, where θ is the angle between v and B; the force is maximum when the motion is perpendicular to the field and zero when it is parallel.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-S03",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Ampere's law.",
+   "ans": "Ampere's law states that the line integral of the magnetic field around any closed path is equal to μ₀ times the total current passing through the area bounded by that path; it is used to find the magnetic field due to current-carrying conductors.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-S01",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Lenz's law.",
+   "ans": "Lenz's law states that the direction of an induced current is always such that it opposes the change in magnetic flux that produces it; it is a consequence of the conservation of energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-S02",
+   "ch": 14,
+   "sec": "14.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is self-induction?",
+   "ans": "Self-induction is the production of an induced e.m.f in a coil due to a change in the current (and hence the magnetic flux) in the coil itself; it opposes the change in current and is measured by the inductance L of the coil.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-S03",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Faraday's law of electromagnetic induction.",
+   "ans": "Faraday's law states that the magnitude of the induced e.m.f in a circuit is directly proportional to the rate of change of magnetic flux through it: e.m.f = −N (ΔΦ/Δt), where N is the number of turns; the negative sign (Lenz's law) shows the induced e.m.f opposes the change.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-S01",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define impedance.",
+   "ans": "Impedance (Z) is the total opposition offered by a circuit containing resistance, inductance and capacitance to the flow of alternating current; its SI unit is the ohm (Ω).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-S02",
+   "ch": 15,
+   "sec": "15.11",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is resonance in an RLC series circuit?",
+   "ans": "Resonance occurs in an RLC series circuit when the inductive reactance equals the capacitive reactance (XL = XC); at this frequency the impedance is minimum (equal to R), and the current is maximum.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-S03",
+   "ch": 15,
+   "sec": "15.15",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are electromagnetic waves?",
+   "ans": "Electromagnetic waves are waves produced by accelerating (oscillating) electric charges; they consist of oscillating electric and magnetic fields perpendicular to each other and to the direction of travel, and they travel through vacuum at the speed of light, 3 × 10⁸ m/s (e.g. light, radio waves, X-rays).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C16-S01",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Hooke's law.",
+   "ans": "Hooke's law states that within the elastic limit the stress applied to a body is directly proportional to the strain produced: stress ∝ strain, and stress/strain = a constant (the modulus of elasticity).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C16-S02",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a superconductor?",
+   "ans": "A superconductor is a material that loses all electrical resistance when cooled below a certain critical temperature, allowing electric current to flow through it without any energy loss.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-S01",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between intrinsic and extrinsic semiconductors.",
+   "ans": "An intrinsic semiconductor is a pure semiconductor (e.g. pure silicon) whose conductivity is due only to thermally generated electron-hole pairs; an extrinsic semiconductor is doped with a small amount of impurity to increase its conductivity, giving n-type or p-type material.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-S02",
+   "ch": 17,
+   "sec": "17.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is rectification?",
+   "ans": "Rectification is the process of converting alternating current (A.C.) into direct current (D.C.) using a diode (or diodes), because a diode allows current to flow in one direction only.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-S03",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a PN junction?",
+   "ans": "A PN junction is formed when a p-type semiconductor is joined to an n-type semiconductor; at the boundary electrons and holes combine to form a depletion region that acts as a barrier, giving the junction its one-way (diode) behaviour.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C18-S01",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the photoelectric effect?",
+   "ans": "The photoelectric effect is the emission of electrons from the surface of a metal when light of a sufficiently high frequency falls on it; the emitted electrons are called photoelectrons.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C18-S02",
+   "ch": 18,
+   "sec": "18.12",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is pair production?",
+   "ans": "Pair production is the process in which a high-energy photon (gamma ray) is converted, near a heavy nucleus, into an electron and a positron (an electron-antielectron pair); it shows the conversion of energy into mass.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C19-S01",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an atomic (line) spectrum?",
+   "ans": "An atomic spectrum is the set of specific wavelengths of light emitted or absorbed by the atoms of an element when their electrons jump between energy levels; because the levels are fixed, each element produces a characteristic line spectrum.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C19-S02",
+   "ch": 19,
+   "sec": "19.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between excitation energy and ionization energy.",
+   "ans": "Excitation energy is the energy needed to raise an electron from a lower energy level to a higher one within the atom; ionization energy is the energy needed to remove an electron completely from the atom.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-S01",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define half-life of a radioactive element.",
+   "ans": "The half-life of a radioactive element is the time in which half of the atoms (nuclei) of a given sample decay; it is constant for a given element and is independent of the amount of the sample.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-S02",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Einstein's mass-energy relation and its meaning.",
+   "ans": "Einstein's mass-energy relation is E = mc², where E is energy, m is mass and c is the speed of light. It means that mass and energy are interconvertible; a small mass can be converted into a very large amount of energy, as happens in nuclear reactions.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-S03",
+   "ch": 20,
+   "sec": "20.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the three types of radioactive radiation and state their nature.",
+   "ans": "The three types are: alpha (α) particles, which are helium nuclei (positively charged); beta (β) particles, which are fast-moving electrons (negatively charged); and gamma (γ) rays, which are high-energy electromagnetic radiation (no charge). They differ in charge, mass and penetrating power (α least penetrating, γ most).",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ12PH-C11-L01",
+   "ch": 11,
+   "sec": "11.19",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A 2 µF capacitor is charged to a potential difference of 100 V. Find the energy stored, and explain the factors on which it depends.",
+   "ans": "Energy stored E = ½CV² = ½ × (2 × 10⁻⁶ F) × (100 V)² = ½ × 2 × 10⁻⁶ × 10000 = 0.01 J (10 mJ). The stored energy depends on the capacitance C (larger capacitance stores more energy at the same voltage) and on the square of the potential difference V (doubling the voltage gives four times the energy).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C11-L02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State and explain Coulomb's law, giving its mathematical form.",
+   "ans": "Coulomb's law states that the force of attraction or repulsion between two point charges is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them. Mathematically F = k q₁q₂/r², where k = 1/(4πε₀) ≈ 9 × 10⁹ N·m²/C² in free space. The force acts along the line joining the two charges: like charges repel and unlike charges attract.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C12-L01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A potential difference of 12 V is applied across a 6 Ω resistor. Find the current and the power dissipated, and state Ohm's law.",
+   "ans": "Ohm's law: V = IR. Current I = V/R = 12 / 6 = 2 A. Power dissipated P = VI = 12 × 2 = 24 W (equivalently P = I²R = 4 × 6 = 24 W). Ohm's law states that at constant temperature the current through a conductor is directly proportional to the potential difference across it.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-L01",
+   "ch": 13,
+   "sec": "13.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the torque on a current-carrying coil in a magnetic field and one of its applications.",
+   "ans": "When a current-carrying coil of N turns and area A is placed in a uniform magnetic field B, it experiences a torque τ = NBIA sinθ, where I is the current and θ is the angle between the field and the normal to the coil. This turning effect tends to align the coil with the field. It is the working principle of the galvanometer and the electric motor, where the coil rotates due to this torque.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C13-L02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Derive an expression for the force on a current-carrying conductor placed in a uniform magnetic field.",
+   "ans": "Consider a conductor of length L carrying current I placed in a uniform magnetic field B. The current is the flow of charge, and each moving charge experiences a magnetic force. Adding the forces on all the charges in the conductor, the total force is F = BIL sinθ, where θ is the angle between the conductor and the field. The force is maximum (F = BIL) when the conductor is perpendicular to the field (θ = 90°) and zero when it is parallel (θ = 0°). Its direction is given by Fleming's left-hand rule.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-L01",
+   "ch": 14,
+   "sec": "14.12",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A transformer has 100 turns in its primary and 500 turns in its secondary. If 220 V is applied to the primary, find the secondary voltage and state whether it is a step-up or step-down transformer.",
+   "ans": "For an ideal transformer Vs/Vp = Ns/Np. So Vs = Vp × (Ns/Np) = 220 × (500/100) = 220 × 5 = 1100 V. Since the secondary voltage (1100 V) is greater than the primary voltage (220 V), it is a step-up transformer. A transformer works on the principle of mutual induction and transfers energy between coils without any electrical connection.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C14-L02",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State and explain Faraday's and Lenz's laws of electromagnetic induction.",
+   "ans": "Faraday's law states that whenever the magnetic flux linked with a circuit changes, an e.m.f is induced in it, and the induced e.m.f is directly proportional to the rate of change of magnetic flux: e.m.f = −N(ΔΦ/Δt). Lenz's law gives the direction of the induced current: it always flows in such a direction as to oppose the change in flux that produces it. The negative sign in Faraday's equation represents Lenz's law, and together they express the conservation of energy, since work must be done against the opposing effect to keep the flux changing.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C15-L01",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "An A.C. circuit has resistance R = 3 Ω, inductive reactance XL = 7 Ω and capacitive reactance XC = 3 Ω. Find the impedance of the circuit.",
+   "ans": "The impedance of a series RLC circuit is Z = √(R² + (XL − XC)²). Here XL − XC = 7 − 3 = 4 Ω. So Z = √(3² + 4²) = √(9 + 16) = √25 = 5 Ω. The impedance is the total opposition to the alternating current and is measured in ohms.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-L01",
+   "ch": 17,
+   "sec": "17.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe how a transistor can be used as a switch.",
+   "ans": "A transistor has three terminals: emitter, base and collector. When used as a switch, it is operated in two states: in cut-off, no base current flows, so no collector current flows and the transistor is 'OFF' (open switch); in saturation, sufficient base current flows, so maximum collector current flows and the transistor is 'ON' (closed switch). A small base current therefore controls a much larger collector current, allowing the transistor to switch circuits on and off, as in digital electronics.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C17-L02",
+   "ch": 17,
+   "sec": "17.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain half-wave and full-wave rectification.",
+   "ans": "Rectification converts A.C. into D.C. using diodes. In half-wave rectification a single diode conducts during only one half (the forward half) of each A.C. cycle, so the output is a pulsating D.C. that uses only half of the input. In full-wave rectification (using two diodes with a centre-tapped transformer, or four diodes in a bridge) both halves of each cycle are used: during each half-cycle the diodes direct the current through the load in the same direction, giving a smoother and more efficient D.C. output.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C18-L01",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A photon of energy 5 eV falls on a metal whose work function is 2 eV. Find the maximum kinetic energy of the emitted photoelectron, and state Einstein's photoelectric equation.",
+   "ans": "Einstein's photoelectric equation is KE(max) = hf − W, where hf is the photon energy and W is the work function. Here KE(max) = 5 eV − 2 eV = 3 eV. In joules this is 3 × 1.6 × 10⁻¹⁹ = 4.8 × 10⁻¹⁹ J. The equation shows that the maximum kinetic energy of a photoelectron depends on the frequency (energy) of the incident light and the work function of the metal, not on the intensity of the light.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-L01",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "The half-life of a radioactive sample is 5 years. If the initial number of atoms is 8000, how many atoms remain after 15 years? Explain.",
+   "ans": "The number of half-lives in 15 years = 15 ÷ 5 = 3. After each half-life the number of atoms is halved: after 5 years = 8000/2 = 4000; after 10 years = 4000/2 = 2000; after 15 years = 2000/2 = 1000 atoms. In general N = N₀ (½)ⁿ, where n is the number of half-lives, so N = 8000 × (½)³ = 8000/8 = 1000 atoms remain.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ12PH-C20-L02",
+   "ch": 20,
+   "sec": "20.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Describe the composition of the atomic nucleus and explain the mass-energy relation E = mc².",
+   "ans": "The nucleus of an atom is made up of protons (positively charged) and neutrons (neutral), together called nucleons; the number of protons is the atomic number Z and the total number of nucleons is the mass number A. Einstein's mass-energy relation E = mc² states that mass and energy are two forms of the same thing and can be converted into each other, where c = 3 × 10⁸ m/s. Because c² is very large, even a tiny loss of mass releases an enormous amount of energy; this 'mass defect' is the source of the energy released in nuclear fission and fusion reactions.",
+   "status": "draft"
+  }
+ ]
+}

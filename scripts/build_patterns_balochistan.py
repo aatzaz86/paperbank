@@ -449,8 +449,23 @@ def chem12():
                          "BBISE Quetta HSSC-II model paper; BTBB Chemistry Grade 12 (National Curriculum 2006 edition, currently prescribed)")
 
 
+PH12_UNITS = [(11, "Electrostatics"), (12, "Current Electricity"), (13, "Electromagnetism"), (14, "Electromagnetic Induction"),
+              (15, "Alternating Current"), (16, "Physics of Solids"), (17, "Electronics"), (18, "Dawn of Modern Physics"),
+              (19, "Atomic Spectra"), (20, "Nuclear Physics")]
+
+
+def phys12():
+    # BBISE Quetta HSSC-II Physics (theory): 85 marks. A: 17 MCQs. B: any 22 of 24 short x2 = 44.
+    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
+    mcq = {11: 2, 12: 2, 13: 2, 14: 2, 15: 2, 16: 1, 17: 2, 18: 2, 19: 1, 20: 1}
+    short = {11: 3, 12: 3, 13: 3, 14: 3, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2}
+    return chapter_paper("physics", "Physics", 12, PH12_UNITS, 85, mcq, short, 24, 22, 2,
+                         [[11], [13], [14], [17], [20]], 3, 8,
+                         "BBISE Quetta HSSC-II model paper; BTBB Physics Grade 12 (National Curriculum 2006 edition, currently prescribed)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), bio12(), chem12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), bio12(), chem12(), phys12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

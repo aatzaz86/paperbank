@@ -4917,6 +4917,208 @@
      ]
     }
    }
+  },
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta HSSC-II model paper; BTBB Physics Grade 12 (National Curriculum 2006 edition, currently prescribed)",
+   "chapters": [
+    {
+     "no": 11,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Current Electricity",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Electromagnetism",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Electromagnetic Induction",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Alternating Current",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Physics of Solids",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Electronics",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Dawn of Modern Physics",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Atomic Spectra",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Nuclear Physics",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 1,
+      "17": 2,
+      "18": 2,
+      "19": 1,
+      "20": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 24,
+     "attempt": 22,
+     "from_chapters": {
+      "11": 3,
+      "12": 3,
+      "13": 3,
+      "14": 3,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2,
+      "20": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        20
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   }
   }
  ]
 }
