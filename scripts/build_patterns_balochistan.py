@@ -524,8 +524,24 @@ def urdu12():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"}
 
 
+CH11_UNITS = [(1, "Stoichiometry"), (2, "Atomic Structure"), (3, "Theories of Covalent Bonding and Shapes of Molecules"),
+              (4, "States of Matter I: Gases"), (5, "States of Matter II: Liquids"), (6, "States of Matter III: Solids"),
+              (7, "Chemical Equilibrium"), (8, "Acids, Bases and Salts"), (9, "Chemical Kinetics"),
+              (10, "Solutions and Colloids"), (11, "Thermochemistry"), (12, "Electrochemistry")]
+
+
+def chem11():
+    # BBISE Quetta HSSC-I Chemistry (theory): 85 marks. A: 17 MCQs. B: any 22 of 24 short x2 = 44.
+    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
+    mcq = {1: 2, 2: 2, 3: 1, 4: 2, 5: 1, 6: 1, 7: 2, 8: 1, 9: 1, 10: 1, 11: 2, 12: 1}
+    short = {1: 3, 2: 3, 3: 2, 4: 3, 5: 2, 6: 2, 7: 2, 8: 2, 9: 1, 10: 1, 11: 2, 12: 1}
+    return chapter_paper("chemistry", "Chemistry", 11, CH11_UNITS, 85, mcq, short, 24, 22, 2,
+                         [[1], [4], [7], [11], [12]], 3, 8,
+                         "BBISE Quetta HSSC-I model paper; BTBB Chemistry Grade 11 (National Curriculum 2006 edition, currently prescribed)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
