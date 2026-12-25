@@ -1,0 +1,954 @@
+{
+ "board": "balochistan",
+ "class": 11,
+ "subject": "physics",
+ "textbook": "Physics Grade 11 (Based on National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
+ "mcq": [
+  {
+   "id": "BQ11PH-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The number of base units in the International System (SI) is:",
+   "o": [
+    "5",
+    "3",
+    "9",
+    "7"
+   ],
+   "a": 3,
+   "why": "SI has seven base units.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of force, the newton, in base units is:",
+   "o": [
+    "kg·m·s⁻²",
+    "kg·m²·s⁻²",
+    "kg·m·s⁻¹",
+    "kg·s⁻²"
+   ],
+   "a": 0,
+   "why": "F = ma, so N = kg·m·s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-M03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of significant figures in 0.00450 is:",
+   "o": [
+    "3",
+    "6",
+    "5",
+    "2"
+   ],
+   "a": 0,
+   "why": "Leading zeros are not significant; 4, 5 and the trailing 0 are.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A physical quantity having both magnitude and direction is a:",
+   "o": [
+    "Scalar",
+    "Vector",
+    "Unit",
+    "Dimension"
+   ],
+   "a": 1,
+   "why": "Vectors have magnitude and direction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The magnitude of the resultant of two perpendicular vectors 3 N and 4 N is:",
+   "o": [
+    "1 N",
+    "12 N",
+    "7 N",
+    "5 N"
+   ],
+   "a": 3,
+   "why": "R = √(3²+4²) = √25 = 5 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The dot product of two perpendicular vectors is:",
+   "o": [
+    "One",
+    "Negative",
+    "Maximum",
+    "Zero"
+   ],
+   "a": 3,
+   "why": "A·B = AB cos90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The product of mass and velocity is called:",
+   "o": [
+    "Force",
+    "Power",
+    "Energy",
+    "Momentum"
+   ],
+   "a": 3,
+   "why": "p = mv is momentum.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body of mass 2 kg moving at 5 m/s has kinetic energy of:",
+   "o": [
+    "5 J",
+    "10 J",
+    "50 J",
+    "25 J"
+   ],
+   "a": 3,
+   "why": "KE = ½mv² = ½(2)(25) = 25 J.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of power is the:",
+   "o": [
+    "Watt",
+    "Newton",
+    "Joule",
+    "Pascal"
+   ],
+   "a": 0,
+   "why": "Power is measured in watts (J/s).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The rate of change of angular displacement is called:",
+   "o": [
+    "Moment of inertia",
+    "Angular momentum",
+    "Torque",
+    "Angular velocity"
+   ],
+   "a": 3,
+   "why": "Angular velocity ω = Δθ/Δt.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The turning effect of a force about an axis is called:",
+   "o": [
+    "Work",
+    "Power",
+    "Torque",
+    "Momentum"
+   ],
+   "a": 2,
+   "why": "Torque τ = r × F.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "One complete revolution equals an angle of:",
+   "o": [
+    "4π radians",
+    "2π radians",
+    "π/2 radians",
+    "π radians"
+   ],
+   "a": 1,
+   "why": "A full circle is 2π radians.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The force per unit area applied to a solid is called:",
+   "o": [
+    "Pressure gradient",
+    "Modulus",
+    "Strain",
+    "Stress"
+   ],
+   "a": 3,
+   "why": "Stress = force/area.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The ratio of stress to strain within the elastic limit is the:",
+   "o": [
+    "Pressure",
+    "Density",
+    "Weight",
+    "Young's modulus"
+   ],
+   "a": 3,
+   "why": "Young's modulus = stress/strain.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Strain has:",
+   "o": [
+    "Unit of pascal",
+    "Unit of metre",
+    "No unit",
+    "Unit of newton"
+   ],
+   "a": 2,
+   "why": "Strain is a ratio of lengths, so it is dimensionless.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The upward force exerted by a fluid on a body immersed in it is called:",
+   "o": [
+    "Weight",
+    "Upthrust (buoyant force)",
+    "Tension",
+    "Friction"
+   ],
+   "a": 1,
+   "why": "The buoyant force (upthrust) acts upward.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to Bernoulli's principle, where the speed of a fluid is high, its pressure is:",
+   "o": [
+    "Unchanged",
+    "High",
+    "Low",
+    "Zero"
+   ],
+   "a": 2,
+   "why": "Faster flow means lower pressure.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The resistance to the flow of a fluid is called its:",
+   "o": [
+    "Viscosity",
+    "Elasticity",
+    "Pressure",
+    "Density"
+   ],
+   "a": 0,
+   "why": "Viscosity is fluid friction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The internal energy of an ideal gas depends only on its:",
+   "o": [
+    "Shape",
+    "Temperature",
+    "Volume",
+    "Pressure"
+   ],
+   "a": 1,
+   "why": "For an ideal gas, internal energy depends on temperature.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The first law of thermodynamics is a statement of the conservation of:",
+   "o": [
+    "Charge",
+    "Energy",
+    "Momentum",
+    "Mass"
+   ],
+   "a": 1,
+   "why": "ΔU = Q − W is energy conservation.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Absolute zero on the Kelvin scale is:",
+   "o": [
+    "273 K",
+    "0 K",
+    "−273 K",
+    "100 K"
+   ],
+   "a": 1,
+   "why": "Absolute zero is 0 K (−273 °C).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A wave in which particles vibrate parallel to the direction of propagation is a:",
+   "o": [
+    "Transverse wave",
+    "Standing wave",
+    "Electromagnetic wave",
+    "Longitudinal wave"
+   ],
+   "a": 3,
+   "why": "Sound is a longitudinal wave.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The relation between wave speed v, frequency f and wavelength λ is:",
+   "o": [
+    "v = f + λ",
+    "v = fλ",
+    "v = λ/f",
+    "v = f/λ"
+   ],
+   "a": 1,
+   "why": "Wave speed = frequency × wavelength.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A wave of frequency 50 Hz and wavelength 4 m has a speed of:",
+   "o": [
+    "46 m/s",
+    "200 m/s",
+    "54 m/s",
+    "12.5 m/s"
+   ],
+   "a": 1,
+   "why": "v = fλ = 50 × 4 = 200 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of electric charge is the:",
+   "o": [
+    "Volt",
+    "Ampere",
+    "Coulomb",
+    "Ohm"
+   ],
+   "a": 2,
+   "why": "Charge is measured in coulombs.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to Ohm's law, V = IR, the resistance when V = 12 V and I = 3 A is:",
+   "o": [
+    "36 Ω",
+    "0.25 Ω",
+    "4 Ω",
+    "15 Ω"
+   ],
+   "a": 2,
+   "why": "R = V/I = 12/3 = 4 Ω.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Coulomb's law states that the force between two charges is inversely proportional to the:",
+   "o": [
+    "Mass",
+    "Distance",
+    "Charge",
+    "Square of the distance"
+   ],
+   "a": 3,
+   "why": "F ∝ 1/r².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A current-carrying conductor produces around it a:",
+   "o": [
+    "Electric charge",
+    "Magnetic field",
+    "Gravitational field",
+    "Sound wave"
+   ],
+   "a": 1,
+   "why": "Moving charge (current) creates a magnetic field.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The production of an EMF due to a changing magnetic flux is called:",
+   "o": [
+    "Refraction",
+    "Electrolysis",
+    "Electromagnetic induction",
+    "Resonance"
+   ],
+   "a": 2,
+   "why": "A changing flux induces an EMF (Faraday's law).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A device that converts mechanical energy into electrical energy is a:",
+   "o": [
+    "Transformer",
+    "Battery",
+    "Motor",
+    "Generator"
+   ],
+   "a": 3,
+   "why": "A generator converts mechanical to electrical energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The idea that light consists of small packets of energy called photons is part of:",
+   "o": [
+    "Newton's laws",
+    "Quantum theory",
+    "Wave theory only",
+    "Ohm's law"
+   ],
+   "a": 1,
+   "why": "Photons come from quantum theory.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The emission of electrons from a metal surface when light falls on it is called the:",
+   "o": [
+    "Photosynthesis",
+    "Compton effect",
+    "Doppler effect",
+    "Photoelectric effect"
+   ],
+   "a": 3,
+   "why": "Light ejecting electrons is the photoelectric effect.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M03",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to Einstein, the energy of a photon is given by:",
+   "o": [
+    "E = hf",
+    "E = ½mv²",
+    "E = IR",
+    "E = mc"
+   ],
+   "a": 0,
+   "why": "Photon energy E = hf (h = Planck's constant).",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ11PH-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between base and derived units with one example of each.",
+   "ans": "Base units are the seven fundamental SI units that are independent, e.g. metre (length); derived units are formed from base units, e.g. newton (force) = kg·m·s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-S02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are significant figures? State how many are in 6.040.",
+   "ans": "Significant figures are the digits in a measurement that are known reliably plus one estimated digit; 6.040 has four significant figures.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is dimensional analysis and state one of its uses.",
+   "ans": "Dimensional analysis expresses physical quantities in terms of base dimensions (M, L, T); it is used to check the correctness (homogeneity) of equations and to derive relationships between quantities.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between scalar and vector quantities with one example each.",
+   "ans": "A scalar has only magnitude, e.g. mass or time; a vector has both magnitude and direction, e.g. force or velocity.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the dot (scalar) product and cross (vector) product of two vectors.",
+   "ans": "The dot product A·B = AB cosθ gives a scalar; the cross product A×B = AB sinθ (n̂) gives a vector perpendicular to both A and B.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the resultant of two perpendicular forces of 6 N and 8 N.",
+   "ans": "R = √(6² + 8²) = √(36 + 64) = √100 = 10 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the law of conservation of linear momentum.",
+   "ans": "In the absence of an external force, the total linear momentum of an isolated system remains constant; momentum before = momentum after.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define work and state its SI unit.",
+   "ans": "Work is done when a force moves its point of application in the direction of the force: W = F·d·cosθ; its SI unit is the joule (J).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A 3 kg body moves at 4 m/s. Calculate its kinetic energy.",
+   "ans": "KE = ½mv² = ½(3)(4²) = ½(3)(16) = 24 J.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define angular velocity and give its SI unit.",
+   "ans": "Angular velocity is the rate of change of angular displacement, ω = Δθ/Δt; its SI unit is radian per second (rad/s).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define torque and write its formula.",
+   "ans": "Torque is the turning effect of a force about an axis; τ = r F sinθ, where r is the distance from the axis and θ the angle between r and F.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the relation between linear velocity v and angular velocity ω?",
+   "ans": "v = rω, where r is the radius of the circular path.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define stress and strain.",
+   "ans": "Stress is the restoring force per unit area produced in a body (F/A); strain is the fractional change in dimension (change in length ÷ original length). Strain has no unit.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Hooke's law.",
+   "ans": "Within the elastic limit, the stress produced in a body is directly proportional to the strain: stress ∝ strain, so stress/strain = a constant (the modulus of elasticity).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-S01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Bernoulli's principle.",
+   "ans": "Bernoulli's principle states that for a streamline flow of an ideal fluid, where the speed of the fluid is high the pressure is low, and where the speed is low the pressure is high (the total energy per unit volume stays constant).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is terminal velocity?",
+   "ans": "Terminal velocity is the constant maximum velocity reached by a body falling through a fluid when the net force on it becomes zero (weight is balanced by upthrust and drag).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-S01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the first law of thermodynamics.",
+   "ans": "The first law states that heat supplied to a system (Q) equals the increase in its internal energy (ΔU) plus the work done by the system (W): Q = ΔU + W. It is the law of conservation of energy for heat.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-S02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Convert 27 °C into the Kelvin scale.",
+   "ans": "K = °C + 273 = 27 + 273 = 300 K.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by an ideal gas?",
+   "ans": "An ideal gas is a hypothetical gas whose molecules have no intermolecular forces and negligible volume, and which obeys the gas laws (PV = nRT) exactly at all temperatures and pressures.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between transverse and longitudinal waves with one example each.",
+   "ans": "In a transverse wave the particles vibrate at right angles to the direction of travel, e.g. light or water waves; in a longitudinal wave they vibrate along the direction of travel, e.g. sound waves.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A sound wave has a frequency of 340 Hz and a wavelength of 1 m. Find its speed.",
+   "ans": "v = fλ = 340 × 1 = 340 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define resonance.",
+   "ans": "Resonance occurs when a body is made to vibrate by a periodic force whose frequency equals the body's natural frequency, producing vibrations of large amplitude.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Coulomb's law.",
+   "ans": "Coulomb's law states that the electrostatic force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂/r².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Ohm's law and write its formula.",
+   "ans": "Ohm's law states that, at constant temperature, the current through a conductor is directly proportional to the potential difference across it: V = IR, where R is the resistance.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A current of 2 A flows through a 6 Ω resistor. Find the potential difference across it.",
+   "ans": "V = IR = 2 × 6 = 12 V.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-S01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Faraday's law of electromagnetic induction.",
+   "ans": "Faraday's law states that the induced EMF in a circuit is directly proportional to the rate of change of magnetic flux through it.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between an electric motor and a generator.",
+   "ans": "A motor converts electrical energy into mechanical energy (it uses a current to produce motion); a generator converts mechanical energy into electrical energy (it uses motion to produce a current).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the photoelectric effect?",
+   "ans": "The photoelectric effect is the emission of electrons from the surface of a metal when light of a suitable (high enough) frequency falls on it.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Einstein's photon energy equation and name the terms.",
+   "ans": "E = hf, where E is the energy of a photon, h is Planck's constant and f is the frequency of the radiation.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ11PH-C1-L01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Check the homogeneity of the equation v = u + at using dimensions (v, u = velocity, a = acceleration, t = time).",
+   "ans": "[v] = LT⁻¹. [u] = LT⁻¹. [at] = (LT⁻²)(T) = LT⁻¹. Since every term has the dimension LT⁻¹, the equation is dimensionally homogeneous (correct).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-L01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A force of 20 N moves a body 5 m in the direction of the force. Find the work done and the power if it takes 4 s.",
+   "ans": "Work W = F·d = 20 × 5 = 100 J. Power P = W/t = 100/4 = 25 W.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-L01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define moment of inertia and centripetal force, and give the formula for centripetal force.",
+   "ans": "Moment of inertia is the rotational analogue of mass — the resistance of a body to change in its rotational motion, depending on mass and its distribution about the axis. Centripetal force is the force directed towards the centre that keeps a body moving in a circle; F = mv²/r = mrω².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-L01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State Archimedes' principle and explain the condition for a body to float.",
+   "ans": "Archimedes' principle states that a body wholly or partly immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid it displaces. A body floats when the buoyant force (upthrust) equals its weight, which happens when the body's average density is less than or equal to that of the fluid.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-L01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State the second law of thermodynamics and define the efficiency of a heat engine.",
+   "ans": "The second law states that heat cannot flow spontaneously from a colder body to a hotter body, and no heat engine can convert all the heat it absorbs completely into work. The efficiency of a heat engine is the ratio of useful work output to heat input: η = W/Qᵢₙ = (Qᵢₙ − Qₒᵤₜ)/Qᵢₙ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-L01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A wave travels at 320 m/s with a frequency of 256 Hz. Find its wavelength and its time period.",
+   "ans": "Wavelength λ = v/f = 320/256 = 1.25 m. Time period T = 1/f = 1/256 ≈ 0.0039 s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Three resistors of 2 Ω, 3 Ω and 5 Ω are connected in series across a 20 V battery. Find the total resistance and the current.",
+   "ans": "In series, total resistance R = 2 + 3 + 5 = 10 Ω. Current I = V/R = 20/10 = 2 A.",
+   "status": "draft"
+  }
+ ]
+}

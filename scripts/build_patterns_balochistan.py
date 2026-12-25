@@ -371,8 +371,23 @@ def isl11():
             "notes": "کل ۵۰ نمبر۔ حصہ اول: ۱۰ معروضی سوالات۔ حصہ دوم: کسی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ سوم: دو تفصیلی سوالات (ہر ایک میں انتخاب، ۸ نمبر)۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
+PH11_UNITS = [(1, "Measurements"), (2, "Vectors and Scalar Quantities"), (3, "Mechanics"), (4, "Rotational Motion"),
+              (5, "Physics of Solids"), (6, "Fluid Dynamics"), (7, "Thermodynamics"), (8, "Waves"),
+              (9, "Electrostatics and Electricity"), (10, "Electromagnetism"), (11, "Modern Physics")]
+
+
+def phys11():
+    # BBISE Quetta HSSC-I Physics (theory): 85 marks. A: 17 MCQs. B: any 18 of 22 short x2 = 36.
+    # C: any 4 of 6 long (whole 8-mark questions) = 32. (English medium.)
+    mcq = {1: 2, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 2, 8: 1, 9: 2, 10: 1, 11: 2}
+    short = {c: 2 for c in range(1, 12)}
+    return chapter_paper("physics", "Physics", 11, PH11_UNITS, 85, mcq, short, 22, 18, 2,
+                         [[1], [3], [4], [6], [7], [9]], 4, 8,
+                         "BBISE Quetta HSSC-I model paper; BTBB Physics Grade 11 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
