@@ -3299,6 +3299,240 @@
      ]
     }
    }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 11,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta HSSC-I model paper; BTBB Mathematics Grade 11 (National Curriculum 2022-23)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Complex Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Matrices and Determinants",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Sequences and Series",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Miscellaneous Series",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Permutation, Combination and Probability",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Mathematical Induction and Binomial Theorem",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Division of Polynomials",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Vectors in Space",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Fundamental Law of Trigonometry",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Trigonometric Functions and Their Graphs",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Inverse Trigonometric Functions",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Solution of Trigonometric Equations",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 1,
+      "8": 2,
+      "9": 2,
+      "10": 1,
+      "11": 1,
+      "12": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 24,
+     "attempt": 20,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        12
+       ],
+       "marks": 10
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 4,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
   }
  ]
 }

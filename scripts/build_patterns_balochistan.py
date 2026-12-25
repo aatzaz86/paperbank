@@ -297,8 +297,25 @@ def bio11():
                          "BBISE Quetta HSSC-I model paper; BTBB Biology Grade 11 (National Curriculum 2022-23)")
 
 
+M11_UNITS = [(1, "Complex Numbers"), (2, "Matrices and Determinants"), (3, "Sequences and Series"), (4, "Miscellaneous Series"),
+             (5, "Permutation, Combination and Probability"), (6, "Mathematical Induction and Binomial Theorem"),
+             (7, "Division of Polynomials"), (8, "Vectors in Space"), (9, "Fundamental Law of Trigonometry"),
+             (10, "Trigonometric Functions and Their Graphs"), (11, "Inverse Trigonometric Functions"),
+             (12, "Solution of Trigonometric Equations")]
+
+
+def math11():
+    # BBISE Quetta HSSC-I Mathematics: 100 marks. A: 20 MCQs. B: any 20 of 24 short x2 = 40.
+    # C: any 4 of 6 long (whole 10-mark questions) = 40. (English medium.)
+    mcq = {1: 2, 2: 2, 3: 2, 4: 1, 5: 2, 6: 2, 7: 1, 8: 2, 9: 2, 10: 1, 11: 1, 12: 2}
+    short = {c: 2 for c in range(1, 13)}
+    return chapter_paper("mathematics", "Mathematics", 11, M11_UNITS, 100, mcq, short, 24, 20, 2,
+                         [[1], [3], [5], [6], [9], [12]], 4, 10,
+                         "BBISE Quetta HSSC-I model paper; BTBB Mathematics Grade 11 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

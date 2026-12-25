@@ -1,0 +1,1062 @@
+{
+ "board": "balochistan",
+ "class": 11,
+ "subject": "mathematics",
+ "textbook": "Mathematics Grade 11 (Based on National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
+ "mcq": [
+  {
+   "id": "BQ11M-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of i² is:",
+   "o": [
+    "i",
+    "1",
+    "0",
+    "-1"
+   ],
+   "a": 3,
+   "why": "By definition i = √(-1), so i² = -1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The modulus of the complex number 3 + 4i is:",
+   "o": [
+    "25",
+    "5",
+    "1",
+    "7"
+   ],
+   "a": 1,
+   "why": "|3+4i| = √(3²+4²) = √25 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The conjugate of (2 - 5i) is:",
+   "o": [
+    "-2 - 5i",
+    "5 - 2i",
+    "-2 + 5i",
+    "2 + 5i"
+   ],
+   "a": 3,
+   "why": "The conjugate changes the sign of the imaginary part.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A matrix with equal numbers of rows and columns is called a:",
+   "o": [
+    "Square matrix",
+    "Row matrix",
+    "Diagonal matrix",
+    "Null matrix"
+   ],
+   "a": 0,
+   "why": "Rows = columns means a square matrix.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The determinant of [[2, 3], [1, 4]] is:",
+   "o": [
+    "2",
+    "5",
+    "11",
+    "8"
+   ],
+   "a": 1,
+   "why": "det = (2)(4) - (3)(1) = 8 - 3 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The order of a matrix with 3 rows and 2 columns is:",
+   "o": [
+    "5",
+    "3 × 2",
+    "2 × 3",
+    "6"
+   ],
+   "a": 1,
+   "why": "Order = rows × columns = 3 × 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In an arithmetic progression, the difference between consecutive terms is called the:",
+   "o": [
+    "Common difference",
+    "Sum",
+    "First term",
+    "Common ratio"
+   ],
+   "a": 0,
+   "why": "AP has a constant common difference.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The 5th term of the AP 2, 5, 8, ... is:",
+   "o": [
+    "11",
+    "15",
+    "14",
+    "17"
+   ],
+   "a": 2,
+   "why": "aₙ = a + (n-1)d = 2 + 4(3) = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a geometric progression, the ratio of consecutive terms is the:",
+   "o": [
+    "Common difference",
+    "Mean",
+    "Common ratio",
+    "Sum"
+   ],
+   "a": 2,
+   "why": "GP has a constant common ratio.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A series in which each term is formed by a definite rule but is neither purely AP nor GP is called a:",
+   "o": [
+    "Miscellaneous series",
+    "Constant series",
+    "Arithmetic series",
+    "Geometric series"
+   ],
+   "a": 0,
+   "why": "Such series are studied as miscellaneous series.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the squares of the first n natural numbers is:",
+   "o": [
+    "n²",
+    "n(n+1)(2n+1)/6",
+    "n(n+1)/2",
+    "[n(n+1)/2]²"
+   ],
+   "a": 1,
+   "why": "Standard formula for Σn².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the cubes of the first n natural numbers is:",
+   "o": [
+    "[n(n+1)/2]²",
+    "n(n+1)(2n+1)/6",
+    "n(n+1)/2",
+    "n³"
+   ],
+   "a": 0,
+   "why": "Σn³ = (Σn)².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of 5! (factorial 5) is:",
+   "o": [
+    "720",
+    "120",
+    "25",
+    "60"
+   ],
+   "a": 1,
+   "why": "5! = 5×4×3×2×1 = 120.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of ways to arrange 3 different books on a shelf is:",
+   "o": [
+    "27",
+    "9",
+    "3",
+    "6"
+   ],
+   "a": 3,
+   "why": "3! = 6 arrangements.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The probability of getting a head in a single toss of a fair coin is:",
+   "o": [
+    "0",
+    "1/2",
+    "1/4",
+    "1"
+   ],
+   "a": 1,
+   "why": "One favourable out of two outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Mathematical induction is a method used to prove statements true for all:",
+   "o": [
+    "Positive integers",
+    "Real numbers",
+    "Negative integers",
+    "Fractions"
+   ],
+   "a": 0,
+   "why": "Induction proves statements for all natural (positive integer) n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the binomial expansion of (a + b)ⁿ, the number of terms is:",
+   "o": [
+    "n + 1",
+    "n",
+    "n - 1",
+    "2n"
+   ],
+   "a": 0,
+   "why": "The expansion of (a+b)ⁿ has (n+1) terms.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The coefficient of the terms in the expansion of (a + b)³ are:",
+   "o": [
+    "1, 4, 6, 4, 1",
+    "1, 1, 1",
+    "1, 2, 1",
+    "1, 3, 3, 1"
+   ],
+   "a": 3,
+   "why": "These are the binomial coefficients C(3,r).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "When a polynomial p(x) is divided by (x - a), the remainder is:",
+   "o": [
+    "p(a)",
+    "p(0)",
+    "p(-a)",
+    "a"
+   ],
+   "a": 0,
+   "why": "Remainder theorem: remainder = p(a).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "(x - 2) is a factor of a polynomial p(x) if:",
+   "o": [
+    "p(2) = 0",
+    "p(-2) = 0",
+    "p(2) = 2",
+    "p(0) = 2"
+   ],
+   "a": 0,
+   "why": "Factor theorem: (x-a) is a factor if p(a) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The remainder when x² + 3x + 2 is divided by (x - 1) is:",
+   "o": [
+    "2",
+    "5",
+    "6",
+    "0"
+   ],
+   "a": 2,
+   "why": "p(1) = 1 + 3 + 2 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A vector has both:",
+   "o": [
+    "Magnitude and direction",
+    "Neither",
+    "Magnitude only",
+    "Direction only"
+   ],
+   "a": 0,
+   "why": "A vector is defined by magnitude and direction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The magnitude of the vector 3i + 4j is:",
+   "o": [
+    "25",
+    "5",
+    "1",
+    "7"
+   ],
+   "a": 1,
+   "why": "|3i+4j| = √(9+16) = √25 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The dot product i · i equals:",
+   "o": [
+    "-1",
+    "1",
+    "i",
+    "0"
+   ],
+   "a": 1,
+   "why": "i·i = |i||i|cos0 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of sin 30° is:",
+   "o": [
+    "1/2",
+    "√3/2",
+    "1",
+    "0"
+   ],
+   "a": 0,
+   "why": "sin 30° = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos 60° is equal to:",
+   "o": [
+    "1/2",
+    "√3/2",
+    "1/√2",
+    "1"
+   ],
+   "a": 0,
+   "why": "cos 60° = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M03",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "One radian is equal to approximately:",
+   "o": [
+    "45°",
+    "60°",
+    "90°",
+    "57.3°"
+   ],
+   "a": 3,
+   "why": "1 radian ≈ 57.3 degrees.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The period of the function sin x is:",
+   "o": [
+    "π",
+    "2π",
+    "4π",
+    "π/2"
+   ],
+   "a": 1,
+   "why": "sin x repeats every 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The maximum value of the function cos x is:",
+   "o": [
+    "-1",
+    "0",
+    "2",
+    "1"
+   ],
+   "a": 3,
+   "why": "cos x has a maximum value of 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The range of the function y = sin x is:",
+   "o": [
+    "[-1, 1]",
+    "[0, ∞)",
+    "all reals",
+    "[0, 1]"
+   ],
+   "a": 0,
+   "why": "sin x lies between -1 and 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of sin⁻¹(1) is:",
+   "o": [
+    "180°",
+    "0°",
+    "90°",
+    "45°"
+   ],
+   "a": 2,
+   "why": "sin 90° = 1, so sin⁻¹(1) = 90° (π/2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The principal value of cos⁻¹(0) is:",
+   "o": [
+    "0°",
+    "180°",
+    "45°",
+    "90°"
+   ],
+   "a": 3,
+   "why": "cos 90° = 0, so cos⁻¹(0) = 90° (π/2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M03",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The domain of sin⁻¹x is:",
+   "o": [
+    "[0, 1]",
+    "[-1, 1]",
+    "[0, π]",
+    "all reals"
+   ],
+   "a": 1,
+   "why": "Inverse sine is defined for -1 ≤ x ≤ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The general solution of sin x = 0 is:",
+   "o": [
+    "x = 2nπ",
+    "x = nπ/2",
+    "x = (2n+1)π/2",
+    "x = nπ"
+   ],
+   "a": 3,
+   "why": "sin x = 0 at integer multiples of π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A solution of the equation cos x = 1 in [0, 2π) is:",
+   "o": [
+    "3π/2",
+    "π",
+    "π/2",
+    "0"
+   ],
+   "a": 3,
+   "why": "cos 0 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The equation 2 sin x = 1 gives sin x = :",
+   "o": [
+    "1/2",
+    "0",
+    "1",
+    "2"
+   ],
+   "a": 0,
+   "why": "Dividing both sides by 2 gives sin x = 1/2.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ11M-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a complex number and give one example.",
+   "ans": "A complex number has the form a + bi, where a and b are real numbers and i = √(-1); a is the real part and b the imaginary part, e.g. 3 + 4i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the modulus of z = 5 - 12i.",
+   "ans": "|z| = √(5² + (-12)²) = √(25 + 144) = √169 = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum and product of (2 + 3i) and (1 - i).",
+   "ans": "Sum = (2+1) + (3-1)i = 3 + 2i. Product = 2 - 2i + 3i - 3i² = 2 + i + 3 = 5 + i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a square matrix and a diagonal matrix.",
+   "ans": "A square matrix has an equal number of rows and columns; a diagonal matrix is a square matrix in which all non-diagonal elements are zero.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate the determinant of [[3, 1], [2, 5]].",
+   "ans": "det = (3)(5) - (1)(2) = 15 - 2 = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [[1, 2], [3, 4]], find the determinant of A.",
+   "ans": "det A = (1)(4) - (2)(3) = 4 - 6 = -2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the 10th term of the AP 3, 7, 11, ...",
+   "ans": "a = 3, d = 4. a₁₀ = a + 9d = 3 + 9(4) = 3 + 36 = 39.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the first 20 natural numbers.",
+   "ans": "Sₙ = n(n+1)/2 = 20(21)/2 = 210.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the 6th term of the GP 2, 6, 18, ...",
+   "ans": "a = 2, r = 3. a₆ = a·r⁵ = 2·3⁵ = 2·243 = 486.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the formula for the sum of the squares of the first n natural numbers.",
+   "ans": "Σn² = n(n+1)(2n+1)/6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the squares of the first 5 natural numbers.",
+   "ans": "Σn² = n(n+1)(2n+1)/6 = 5(6)(11)/6 = 330/6 = 55.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the cubes of the first 4 natural numbers.",
+   "ans": "Σn³ = [n(n+1)/2]² = [4(5)/2]² = (10)² = 100.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Evaluate 6! ÷ 4!.",
+   "ans": "6!/4! = (6×5×4!)/4! = 6×5 = 30.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In how many ways can the letters of the word 'CAT' be arranged?",
+   "ans": "3 distinct letters, so 3! = 6 ways.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate C(5,2) (the number of combinations of 5 things taken 2 at a time).",
+   "ans": "C(5,2) = 5!/(2!·3!) = (5×4)/(2×1) = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the expansion of (a + b)².",
+   "ans": "(a + b)² = a² + 2ab + b².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the expansion of (a + b)³.",
+   "ans": "(a + b)³ = a³ + 3a²b + 3ab² + b³.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many terms are there in the expansion of (x + y)⁷?",
+   "ans": "Number of terms = n + 1 = 7 + 1 = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the remainder theorem.",
+   "ans": "When a polynomial p(x) is divided by (x - a), the remainder equals p(a).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use the factor theorem to check whether (x - 1) is a factor of x³ - 1.",
+   "ans": "p(1) = 1³ - 1 = 0. Since p(1) = 0, (x - 1) is a factor of x³ - 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the remainder when p(x) = x³ + 2x - 3 is divided by (x - 2).",
+   "ans": "Remainder = p(2) = 8 + 4 - 3 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the magnitude of the vector 2i + 3j + 6k.",
+   "ans": "|v| = √(2² + 3² + 6²) = √(4 + 9 + 36) = √49 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the dot product of a = 2i + 3j and b = 4i - j.",
+   "ans": "a·b = (2)(4) + (3)(-1) = 8 - 3 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a scalar and a vector quantity.",
+   "ans": "A scalar has only magnitude (e.g. mass, time); a vector has both magnitude and direction (e.g. force, velocity).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Convert 180° into radians.",
+   "ans": "180° = π radians (since π radians = 180°).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the values of sin 60°, cos 30° and tan 45°.",
+   "ans": "sin 60° = √3/2, cos 30° = √3/2, tan 45° = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the fundamental Pythagorean identity of trigonometry.",
+   "ans": "sin²θ + cos²θ = 1 for any angle θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the period of the functions sin x and cos x?",
+   "ans": "Both sin x and cos x have a period of 2π (they repeat every 2π radians).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the maximum and minimum values of cos x.",
+   "ans": "The maximum value of cos x is 1 and the minimum value is -1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the period of tan x?",
+   "ans": "The period of tan x is π (it repeats every π radians).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the value of tan⁻¹(1).",
+   "ans": "tan 45° = 1, so tan⁻¹(1) = 45° (π/4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the domain and range of y = sin⁻¹x (principal values).",
+   "ans": "Domain: -1 ≤ x ≤ 1; range: -π/2 ≤ y ≤ π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of cos⁻¹(1/2).",
+   "ans": "cos 60° = 1/2, so cos⁻¹(1/2) = 60° (π/3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve sin x = 1/2 for x in [0°, 360°].",
+   "ans": "sin x = 1/2 at x = 30° and x = 150°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve cos x = 0 for x in [0°, 360°].",
+   "ans": "cos x = 0 at x = 90° and x = 270°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve 2 cos x - 1 = 0 for x in [0°, 360°].",
+   "ans": "cos x = 1/2, so x = 60° and x = 300°.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ11M-C1-L01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "If z = 3 + 2i, find z + z̄, z·z̄ and |z|.",
+   "ans": "z̄ = 3 - 2i. z + z̄ = 6. z·z̄ = 3² + 2² = 9 + 4 = 13. |z| = √13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Find the sum of the first 15 terms of the AP 4, 9, 14, ...",
+   "ans": "a = 4, d = 5, n = 15. Sₙ = n/2 [2a + (n-1)d] = 15/2 [8 + 14(5)] = 15/2 [8 + 70] = 15/2 (78) = 15 × 39 = 585.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-L01",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "A fair die is rolled once. Find the probability of getting (a) an even number and (b) a number greater than 4.",
+   "ans": "(a) Even numbers are 2, 4, 6 → 3 outcomes, P = 3/6 = 1/2. (b) Numbers greater than 4 are 5, 6 → 2 outcomes, P = 2/6 = 1/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Expand (x + 2)⁴ using the binomial theorem.",
+   "ans": "(x + 2)⁴ = x⁴ + 4x³(2) + 6x²(2²) + 4x(2³) + 2⁴ = x⁴ + 8x³ + 24x² + 32x + 16.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "If sin θ = 3/5 and θ is acute, find cos θ and tan θ.",
+   "ans": "cos θ = √(1 - sin²θ) = √(1 - 9/25) = √(16/25) = 4/5. tan θ = sin θ / cos θ = (3/5)/(4/5) = 3/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Solve the equation 2 sin²x = 1 for x in [0°, 360°].",
+   "ans": "2 sin²x = 1 → sin²x = 1/2 → sin x = ±1/√2. So x = 45°, 135°, 225°, 315°.",
+   "status": "draft"
+  }
+ ]
+}
