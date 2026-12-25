@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
-"""Build Balochistan (BTBB) Physics 9 bank, topics and (empty) Urdu from scripts/drafts/bq_ph9.py.
-English medium v1 (urdu map empty -> the app prints English only and hides the language switch, like
-Federal class 11). Units 1-11 of the BTBB Physics 9 book (National Curriculum 2022-23); units 12-13
-(Particle Theory of Matter, Magnetism) are pending a complete PDF.
-Outputs banks/balochistan-9-physics.json, topics-balochistan-9-physics.json, urdu/balochistan-9-physics.json."""
-import json, os, random, sys
+"""Build Balochistan (BTBB) Physics 9 bank, topics and Urdu from scripts/drafts/bq_ph9.py.
+Bilingual (English + Urdu) chapter engine, so the app offers English / Urdu / Both. Units 1-11 of the
+BTBB Physics 9 book (National Curriculum 2022-23); units 12-13 (Particle Theory, Magnetism) pending a
+complete PDF. Numericals verified by scripts/check_bq_ph9.py. Uses the shared bilingual builder."""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
 import bq_ph9 as d
+from build_sd_ph9 import build
 
 KEY, PRE = "balochistan-9-physics", "BQ9PH"
 UNITS = {1: "Introduction", 2: "Physical Quantities", 3: "Kinematics", 4: "Dynamics and Forces",
@@ -37,44 +38,8 @@ SECS = {
  "11.1": "Density", "11.2": "Density of a regular solid", "11.3": "Density of an irregular solid", "11.4": "Density of a liquid",
 }
 
-
-def build():
-    mcq, short, long_ = [], [], []
-    for u in sorted(d.U):
-        dom = d.U[u]
-        for i, (sec, diff, q, opts, why) in enumerate(dom["MCQ"], 1):
-            assert sec in SECS and sec.split(".")[0] == str(u), q
-            assert len(opts) == 4 and len(set(opts)) == 4, q
-            order = list(range(4)); random.Random(f"{PRE}-{q}").shuffle(order)
-            o = [opts[k] for k in order]
-            mcq.append(dict(id=f"{PRE}-C{u}-M{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, o=o, a=order.index(0), why=why, status="draft"))
-        for i, (sec, diff, q, ans) in enumerate(dom["SHORT"], 1):
-            assert sec in SECS and sec.split(".")[0] == str(u), q
-            short.append(dict(id=f"{PRE}-C{u}-S{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, ans=ans, status="draft"))
-        for i, (sec, diff, q, ans) in enumerate(dom["LONG"], 1):
-            assert sec in SECS and sec.split(".")[0] == str(u), q
-            long_.append(dict(id=f"{PRE}-C{u}-L{i:02d}", ch=u, sec=sec, page=0, diff=diff, part="a", marks=6, kind="descriptive", q=q, ans=ans, status="draft"))
-    assert len({x["q"] for x in mcq + short + long_}) == len(mcq + short + long_), "duplicate question"
-
-    json.dump(dict(board="balochistan", **{"class": 9}, subject="physics",
-                   textbook="Physics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta — units 1-11",
-                   mcq=mcq, short=short, long=long_),
-              open(f"src/data/banks/{KEY}.json", "w"), indent=1, ensure_ascii=False)
-
-    chapters = {}
-    for u in UNITS:
-        used = sorted({x["sec"] for x in mcq + short + long_ if x["ch"] == u}, key=lambda s: [int(p) for p in s.split(".")])
-        chapters[str(u)] = [dict(sec=s, label=s, name=SECS[s], page=0, removed=False) for s in used]
-    json.dump(dict(book="Physics 9, Balochistan Textbook Board (BTBB), Quetta", chapters=chapters),
-              open(f"src/data/topics-{KEY}.json", "w"), indent=1, ensure_ascii=False)
-
-    json.dump({}, open(f"src/data/urdu/{KEY}.json", "w"))
-
-    for u in UNITS:
-        print(u, UNITS[u], {k: sum(1 for x in lst if x["ch"] == u) for k, lst in (("mcq", mcq), ("short", short), ("long", long_))})
-    print("TOTAL:", len(mcq), "mcq,", len(short), "short,", len(long_), "long")
-
-
 if __name__ == "__main__":
     os.chdir(os.path.join(os.path.dirname(__file__), ".."))
-    build()
+    build([d], UNITS, SECS, KEY, PRE,
+          "Physics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta — units 1-11",
+          "Physics 9, Balochistan Textbook Board (BTBB), Quetta", long_marks=6)

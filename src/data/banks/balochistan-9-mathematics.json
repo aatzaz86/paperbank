@@ -1,0 +1,1587 @@
+{
+ "board": "balochistan",
+ "class": 9,
+ "subject": "mathematics",
+ "textbook": "Mathematics 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
+ "mcq": [
+  {
+   "id": "BQ9M-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is not a real number?",
+   "o": [
+    "−5",
+    "3.14",
+    "√(−9)",
+    "√16"
+   ],
+   "a": 2,
+   "why": "The square root of a negative number is not real (it is imaginary).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an irrational number?",
+   "o": [
+    "√2",
+    "0.25",
+    "1/8",
+    "−3"
+   ],
+   "a": 0,
+   "why": "√2 cannot be written as a simple fraction, so it is irrational.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a = b then a + c = b + c. This property is called the:",
+   "o": [
+    "Symmetric property",
+    "Additive property",
+    "Reflexive property",
+    "Transitive property"
+   ],
+   "a": 1,
+   "why": "Adding the same quantity to equal numbers keeps them equal (additive property of equality).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a < b and c < 0, then:",
+   "o": [
+    "ac > bc",
+    "ac = bc",
+    "ac < bc",
+    "ac ≤ bc"
+   ],
+   "a": 0,
+   "why": "Multiplying an inequality by a negative number reverses it.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a < b and b < c, then a < c. This property is called:",
+   "o": [
+    "Transitive property",
+    "Reflexive property",
+    "Trichotomy property",
+    "Additive property"
+   ],
+   "a": 0,
+   "why": "The transitive property links two inequalities.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-M06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The simplified form of x⁵ ÷ x² is:",
+   "o": [
+    "x⁷",
+    "x⁴",
+    "x²",
+    "x³"
+   ],
+   "a": 3,
+   "why": "By the law of indices, x⁵/x² = x^(5−2) = x³.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-M07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the radical ⁿ√(x + y + z), the radicand is:",
+   "o": [
+    "x",
+    "y",
+    "x + y + z",
+    "n"
+   ],
+   "a": 2,
+   "why": "The quantity under the radical sign is the radicand.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-M01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If log₁₀ x = 4, then x is:",
+   "o": [
+    "100",
+    "10000",
+    "500",
+    "1000"
+   ],
+   "a": 1,
+   "why": "log₁₀ x = 4 means x = 10⁴ = 10000.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-M02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The characteristic of log 34.67 is:",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "0"
+   ],
+   "a": 2,
+   "why": "For a number with two digits before the decimal, the characteristic is (2 − 1) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-M03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The base of the common logarithm is:",
+   "o": [
+    "100",
+    "5",
+    "e",
+    "10"
+   ],
+   "a": 3,
+   "why": "Common logarithms use base 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-M04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "log abc is equal to:",
+   "o": [
+    "log a · log b · log c",
+    "log a − log b − log c",
+    "log a + log b + log c",
+    "log(a/bc)"
+   ],
+   "a": 2,
+   "why": "The logarithm of a product equals the sum of the logarithms.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-M05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The scientific notation of 0.00675 is:",
+   "o": [
+    "0.675×10⁻²",
+    "6.75×10⁻³",
+    "67.5×10⁻⁴",
+    "6.75×10³"
+   ],
+   "a": 1,
+   "why": "0.00675 = 6.75 × 10⁻³ in standard (scientific) form.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "log(a/b) is equal to:",
+   "o": [
+    "log a · log b",
+    "log a − log b",
+    "log b − log a",
+    "log a + log b"
+   ],
+   "a": 1,
+   "why": "The logarithm of a quotient equals the difference of the logarithms.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If A = {1, 2, 3} and B = {3, 4}, then A ∪ B is:",
+   "o": [
+    "{1, 2, 3, 4}",
+    "{3}",
+    "{4}",
+    "{1, 2}"
+   ],
+   "a": 0,
+   "why": "The union contains every element of A or B.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "For A = {1, 2, 3} and B = {3, 4}, A ∩ B is:",
+   "o": [
+    "{1, 2, 3, 4}",
+    "{ }",
+    "{3}",
+    "{1, 2}"
+   ],
+   "a": 2,
+   "why": "The intersection keeps the common element 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-M03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The law (A ∪ B)′ = A′ ∩ B′ is called:",
+   "o": [
+    "De Morgan's law",
+    "Commutative law",
+    "Associative law",
+    "Distributive law"
+   ],
+   "a": 0,
+   "why": "This is one of De Morgan's laws.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-M04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A relation in which every element of the domain has exactly one image is called a:",
+   "o": [
+    "Function",
+    "Set",
+    "Domain",
+    "Subset"
+   ],
+   "a": 0,
+   "why": "A function assigns exactly one output to each input.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "For the function f(x) = 2x + 1, the value of f(3) is:",
+   "o": [
+    "9",
+    "6",
+    "7",
+    "5"
+   ],
+   "a": 2,
+   "why": "f(3) = 2×3 + 1 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The factors of x² − 16 are:",
+   "o": [
+    "(x + 4)²",
+    "(x + 4)(x + 5)",
+    "(x + 4)(x − 4)",
+    "(x − 4)²"
+   ],
+   "a": 2,
+   "why": "x² − 16 is a difference of squares, x² − 4² = (x + 4)(x − 4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The factors of x² + 8x + 15 are:",
+   "o": [
+    "(x + 6)(x + 8)",
+    "(x + 5)(x + 3)",
+    "(x + 5)(x − 3)",
+    "(x − 3)(x − 5)"
+   ],
+   "a": 1,
+   "why": "5 + 3 = 8 and 5 × 3 = 15, so it factors as (x + 5)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-M03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The square root of 4x² + 4xy + y² is:",
+   "o": [
+    "2x − y",
+    "2x + y",
+    "x + 3y",
+    "2x + 6y"
+   ],
+   "a": 1,
+   "why": "4x² + 4xy + y² = (2x + y)², so its square root is 2x + y.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-M04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The HCF of x³ − y³ and x⁴ − y⁴ is:",
+   "o": [
+    "x + y",
+    "x² + y²",
+    "x² − y²",
+    "x − y"
+   ],
+   "a": 3,
+   "why": "Both expressions have the common factor (x − y).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-M05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "By the factor theorem, (x − 2) is a factor of a polynomial p(x) if:",
+   "o": [
+    "p(2) = 2",
+    "p(−2) = 0",
+    "p(0) = 2",
+    "p(2) = 0"
+   ],
+   "a": 3,
+   "why": "If (x − a) is a factor then p(a) = 0; here a = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The solution of 2x + 3 = 11 is:",
+   "o": [
+    "x = 8",
+    "x = 5",
+    "x = 7",
+    "x = 4"
+   ],
+   "a": 3,
+   "why": "2x = 11 − 3 = 8, so x = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution set of |x| = 5 is:",
+   "o": [
+    "{5}",
+    "{−5, 5}",
+    "{−5}",
+    "{0, 5}"
+   ],
+   "a": 1,
+   "why": "The absolute value equation |x| = 5 gives x = 5 or x = −5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-M03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution of x − 4 > 2 is:",
+   "o": [
+    "x > 6",
+    "x < 2",
+    "x < 6",
+    "x > 2"
+   ],
+   "a": 0,
+   "why": "Adding 4 to both sides gives x > 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which value satisfies 2x ≤ 10?",
+   "o": [
+    "x = 7",
+    "x = 6",
+    "x = 5",
+    "x = 8"
+   ],
+   "a": 2,
+   "why": "At x = 5, 2x = 10 ≤ 10; larger values give 2x > 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-M05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If 3x = 15, then x =",
+   "o": [
+    "5",
+    "18",
+    "12",
+    "45"
+   ],
+   "a": 0,
+   "why": "x = 15 ÷ 3 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-M01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "sin 30° is equal to:",
+   "o": [
+    "1/2",
+    "√3/2",
+    "1/√3",
+    "2"
+   ],
+   "a": 0,
+   "why": "sin 30° = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If tan θ = 3/4, then sin θ =",
+   "o": [
+    "2/5",
+    "1",
+    "4/5",
+    "3/5"
+   ],
+   "a": 3,
+   "why": "For a 3-4-5 right triangle, sin θ = opposite/hypotenuse = 3/5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If sin 30° = 1/2, then cos 30° =",
+   "o": [
+    "√3/2",
+    "1/√2",
+    "√3",
+    "1/2"
+   ],
+   "a": 0,
+   "why": "cos 30° = √3/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-M04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A bearing is always measured from the:",
+   "o": [
+    "West",
+    "North",
+    "East",
+    "South"
+   ],
+   "a": 1,
+   "why": "Bearings are measured clockwise from the north direction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-M05",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A bearing is written using:",
+   "o": [
+    "Five figures",
+    "Four figures",
+    "Three figures",
+    "Two figures"
+   ],
+   "a": 2,
+   "why": "Bearings are written as three-figure angles, e.g. 075°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The distance between the points (0, 0) and (3, 4) is:",
+   "o": [
+    "4",
+    "5",
+    "7",
+    "25"
+   ],
+   "a": 1,
+   "why": "Distance = √(3² + 4²) = √25 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The midpoint of the segment joining (2, 4) and (6, 8) is:",
+   "o": [
+    "(8, 12)",
+    "(2, 2)",
+    "(4, 6)",
+    "(3, 6)"
+   ],
+   "a": 2,
+   "why": "Midpoint = ((2+6)/2, (4+8)/2) = (4, 6).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The distance formula between points (x₁, y₁) and (x₂, y₂) is:",
+   "o": [
+    "(x₂−x₁)(y₂−y₁)",
+    "√((x₂−x₁)² + (y₂−y₁)²)",
+    "(x₂−x₁) + (y₂−y₁)",
+    "√((x₂+x₁)² + (y₂+y₁)²)"
+   ],
+   "a": 1,
+   "why": "The distance is the square root of the sum of the squares of the differences of coordinates.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The point (0, 5) lies on the:",
+   "o": [
+    "y-axis",
+    "line y = x",
+    "origin",
+    "x-axis"
+   ],
+   "a": 0,
+   "why": "A point with x-coordinate 0 lies on the y-axis.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two angles whose sum is 90° are called:",
+   "o": [
+    "Adjacent angles",
+    "Vertical angles",
+    "Supplementary angles",
+    "Complementary angles"
+   ],
+   "a": 3,
+   "why": "Complementary angles add up to 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two angles whose sum is 180° are called:",
+   "o": [
+    "Right angles",
+    "Supplementary angles",
+    "Reflex angles",
+    "Complementary angles"
+   ],
+   "a": 1,
+   "why": "Supplementary angles add up to 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two triangles are congruent, then their corresponding sides are:",
+   "o": [
+    "Parallel",
+    "Proportional",
+    "Unequal",
+    "Equal"
+   ],
+   "a": 3,
+   "why": "Congruent triangles have equal corresponding sides and angles.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-M04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "When a transversal cuts two parallel lines, the alternate angles are:",
+   "o": [
+    "Supplementary",
+    "Complementary",
+    "Equal",
+    "Right angles"
+   ],
+   "a": 2,
+   "why": "Alternate angles between parallel lines are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A sentence that is either true or false but not both is called a:",
+   "o": [
+    "Question",
+    "Statement (proposition)",
+    "Command",
+    "Phrase"
+   ],
+   "a": 1,
+   "why": "In logic, a statement (proposition) has a definite truth value.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The sum of the interior angles of a triangle is:",
+   "o": [
+    "360°",
+    "270°",
+    "90°",
+    "180°"
+   ],
+   "a": 3,
+   "why": "The interior angles of a triangle add up to 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the interior angles of a quadrilateral is:",
+   "o": [
+    "720°",
+    "360°",
+    "540°",
+    "180°"
+   ],
+   "a": 1,
+   "why": "A quadrilateral's interior angles add up to 360°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A polygon with five sides is called a:",
+   "o": [
+    "Hexagon",
+    "Quadrilateral",
+    "Pentagon",
+    "Octagon"
+   ],
+   "a": 2,
+   "why": "A five-sided polygon is a pentagon.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The instrument used to draw and measure angles in constructions is the:",
+   "o": [
+    "Ruler",
+    "Set square",
+    "Divider",
+    "Protractor"
+   ],
+   "a": 3,
+   "why": "A protractor is used to measure and draw angles.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "To construct a triangle, the minimum number of independent measurements required is:",
+   "o": [
+    "Three",
+    "Four",
+    "Two",
+    "One"
+   ],
+   "a": 0,
+   "why": "Three suitable measurements (such as SSS, SAS or ASA) fix a triangle.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "An angle of 60° can be constructed using only a:",
+   "o": [
+    "Compass and straight edge",
+    "Protractor only",
+    "Ruler only",
+    "Set square only"
+   ],
+   "a": 0,
+   "why": "A 60° angle is constructed with compass and straight edge by drawing an equilateral arc.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-M01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The arithmetic mean of 4, 6, 8 and 10 is:",
+   "o": [
+    "7",
+    "28",
+    "6",
+    "8"
+   ],
+   "a": 0,
+   "why": "Mean = (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The median of 3, 5, 7, 9, 11 is:",
+   "o": [
+    "7",
+    "9",
+    "5",
+    "6"
+   ],
+   "a": 0,
+   "why": "With five ordered values, the middle value is 7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-M03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value that occurs most often in a data set is the:",
+   "o": [
+    "Median",
+    "Mode",
+    "Range",
+    "Mean"
+   ],
+   "a": 1,
+   "why": "The most frequent value is the mode.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-M04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A graph of a frequency distribution using class boundaries on the x-axis is a:",
+   "o": [
+    "Bar of dots",
+    "Histogram",
+    "Pie chart",
+    "Line graph"
+   ],
+   "a": 1,
+   "why": "A histogram plots frequency against class boundaries.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-M05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A fair die is rolled once. The probability of getting a 3 is:",
+   "o": [
+    "1/6",
+    "3",
+    "1/3",
+    "1/2"
+   ],
+   "a": 0,
+   "why": "One favourable outcome out of six equally likely outcomes gives 1/6.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ9M-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a rational and an irrational number with one example of each.",
+   "ans": "A rational number can be written as p/q with q ≠ 0 (e.g. 3/4); an irrational number cannot be written as such a fraction and has a non-terminating, non-repeating decimal (e.g. √2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the closure property of real numbers for addition and multiplication.",
+   "ans": "For all real numbers a and b, a + b is a real number and a × b is a real number; the set of real numbers is closed under addition and multiplication.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the trichotomy property of real numbers.",
+   "ans": "For any two real numbers a and b, exactly one of the following is true: a < b, a = b or a > b.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-S04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State any three laws of exponents (indices).",
+   "ans": "aᵐ·aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0); (aᵐ)ⁿ = aᵐⁿ. Also (ab)ⁿ = aⁿbⁿ and a⁻ⁿ = 1/aⁿ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-S05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Simplify (x⁴ · x⁻² )/x.",
+   "ans": "x⁴·x⁻² = x², and x²/x = x¹ = x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-S01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define logarithm of a number.",
+   "ans": "If aˣ = y (a > 0, a ≠ 1), then x is called the logarithm of y to the base a, written x = logₐ y.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between common and natural logarithm.",
+   "ans": "A common logarithm has base 10 (written log), while a natural logarithm has base e ≈ 2.718 (written ln).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-S03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the characteristic and mantissa of a logarithm.",
+   "ans": "The characteristic is the integral (whole-number) part of a common logarithm and the mantissa is its decimal (fractional) part, which is always positive.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-S04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the three basic laws of logarithms.",
+   "ans": "log(mn) = log m + log n; log(m/n) = log m − log n; log(mⁿ) = n log m.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-S05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the characteristic of log 2.56 and of log 256.",
+   "ans": "log 2.56 has characteristic 0 (one digit before the decimal), and log 256 has characteristic 2 (three digits before the decimal).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a set and give one example.",
+   "ans": "A set is a well-defined collection of distinct objects, e.g. the set of vowels {a, e, i, o, u}.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If U = {1,2,…,8}, A = {2,4,6,8} and B = {1,2,3,4}, find A ∪ B and A ∩ B.",
+   "ans": "A ∪ B = {1,2,3,4,6,8} and A ∩ B = {2,4}.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define domain and range of a relation.",
+   "ans": "The domain is the set of all first elements (inputs) of the ordered pairs, and the range is the set of all second elements (outputs).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-S04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a relation and a function.",
+   "ans": "A relation is any set of ordered pairs; a function is a relation in which each element of the domain is paired with exactly one element of the range.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Factorize x² − 9.",
+   "ans": "x² − 9 is a difference of squares: x² − 3² = (x − 3)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Factorize x² + 7x + 12.",
+   "ans": "Two numbers with product 12 and sum 7 are 3 and 4, so x² + 7x + 12 = (x + 3)(x + 4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-S03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the remainder theorem.",
+   "ans": "When a polynomial p(x) is divided by (x − a), the remainder is p(a).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the square root of x² + 6x + 9.",
+   "ans": "x² + 6x + 9 = (x + 3)², so its square root is (x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve 5x − 7 = 2x + 8.",
+   "ans": "Bring like terms together: 5x − 2x = 8 + 7, so 3x = 15 and x = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve |2x − 1| = 7.",
+   "ans": "Either 2x − 1 = 7 giving x = 4, or 2x − 1 = −7 giving x = −3. The solution set is {−3, 4}.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-S03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve 3x + 2 < 14 and give the greatest integer solution.",
+   "ans": "3x < 12, so x < 4; the greatest integer solution is 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve the equation (x/2) + 3 = 7.",
+   "ans": "x/2 = 4, so x = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define a radian.",
+   "ans": "A radian is the angle subtended at the centre of a circle by an arc whose length is equal to the radius of the circle.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the values of sin 60°, cos 60° and tan 45°.",
+   "ans": "sin 60° = √3/2, cos 60° = 1/2 and tan 45° = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-S03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the fundamental Pythagorean trigonometric identity.",
+   "ans": "sin²θ + cos²θ = 1 for any angle θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-S04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define the angle of elevation.",
+   "ans": "The angle of elevation of an object is the angle between the horizontal and the line of sight when the object is above the observer's eye level.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the distance formula between two points.",
+   "ans": "The distance between (x₁, y₁) and (x₂, y₂) is d = √((x₂ − x₁)² + (y₂ − y₁)²).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the midpoint of the segment joining (−2, 3) and (4, 7).",
+   "ans": "Midpoint = ((−2 + 4)/2, (3 + 7)/2) = (1, 5).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the distance between the points (1, 2) and (4, 6).",
+   "ans": "d = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define complementary and supplementary angles.",
+   "ans": "Two angles are complementary if their sum is 90°, and supplementary if their sum is 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State any two conditions for the congruence of two triangles.",
+   "ans": "Two triangles are congruent if their three sides are equal (SSS) or if two sides and the included angle are equal (SAS). Other conditions are ASA and RHS.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-S03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If two angles of a linear pair are equal, find each angle.",
+   "ans": "A linear pair is supplementary (sum 180°); if the angles are equal, each is 180° ÷ 2 = 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-S04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are corresponding angles when a transversal cuts two parallel lines?",
+   "ans": "Corresponding angles are the pair of angles in the same position at each intersection; between parallel lines they are equal.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a proposition (statement) in logic?",
+   "ans": "A proposition is a declarative sentence that is either true or false, but not both at the same time.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define conjunction and disjunction of two statements.",
+   "ans": "The conjunction (p ∧ q) is true only when both p and q are true; the disjunction (p ∨ q) is true when at least one of p or q is true.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the formula for the sum of interior angles of a polygon with n sides.",
+   "ans": "The sum of the interior angles of an n-sided polygon is (n − 2) × 180°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-S04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the interior angles of a hexagon.",
+   "ans": "For n = 6, sum = (6 − 2) × 180° = 4 × 180° = 720°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What three measurements are needed to construct a triangle by the SAS method?",
+   "ans": "Two sides and the angle included between them (side-angle-side) are needed.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How is a right angle (90°) bisected to obtain 45°?",
+   "ans": "First construct the 90° angle, then bisect it with a compass; each half is 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name any two instruments used in practical geometry.",
+   "ans": "A compass and a straight edge (ruler); a protractor and set squares are also used.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the mean, median and mode of 2, 4, 4, 6, 9.",
+   "ans": "Mean = (2 + 4 + 4 + 6 + 9) ÷ 5 = 25 ÷ 5 = 5. The ordered middle value (median) is 4. The most frequent value (mode) is 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-S02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define frequency distribution and class boundaries.",
+   "ans": "A frequency distribution groups data into classes showing how many observations fall in each; class boundaries are the true limits that remove the gap between consecutive classes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-S03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the formula for the median of ungrouped data with an odd number of values.",
+   "ans": "For n (odd) arranged values, the median is the ((n + 1)/2)ᵗʰ value.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-S04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A bag has 3 red and 5 green balls. Find the probability of drawing a red ball.",
+   "ans": "Total balls = 8 and red = 3, so P(red) = 3/8.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ9M-C1-L01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Simplify (625 x⁴ y⁻⁸ / 81 x⁻⁸ y⁻⁴)^(1/4).",
+   "ans": "Inside: (625/81) x^(4−(−8)) y^(−8−(−4)) = (625/81) x¹² y⁻⁴. Taking the 1/4 power: (625)^(1/4)/(81)^(1/4) × x³ y⁻¹ = (5/3) x³ / y. So the answer is 5x³/(3y).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C1-L02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Verify the distributive property a(b + c) = ab + ac for a = 2, b = 3, c = 5.",
+   "ans": "Left side: 2(3 + 5) = 2 × 8 = 16. Right side: 2×3 + 2×5 = 6 + 10 = 16. Both sides are equal, so the property is verified.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using the laws of logarithms, write log(x² y / z³) as a sum and difference of logarithms.",
+   "ans": "log(x² y / z³) = log x² + log y − log z³ = 2 log x + log y − 3 log z.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C2-L02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A saving account has a balance of Rs 60000. The bank pays 8% annual interest compounded annually. Find the balance at the end of 2 years.",
+   "ans": "Amount = P(1 + r)ⁿ = 60000 × (1 + 0.08)² = 60000 × 1.1664 = Rs 69984.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-L01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If U = {1,…,10}, A = {1,3,5,7,9} and B = {2,3,5,7}, verify that (A ∪ B)′ = A′ ∩ B′.",
+   "ans": "A ∪ B = {1,2,3,5,7,9}, so (A ∪ B)′ = {4,6,8,10}. A′ = {2,4,6,8,10}, B′ = {1,4,6,8,9,10}, so A′ ∩ B′ = {4,6,8,10}. Both sides are equal, verifying De Morgan's law.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C3-L02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If f(x) = 3x − 2, find f(0), f(2) and f(−1).",
+   "ans": "f(0) = 3×0 − 2 = −2; f(2) = 3×2 − 2 = 4; f(−1) = 3×(−1) − 2 = −5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-L01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Factorize 64x³ − 27y³.",
+   "ans": "This is a difference of cubes: (4x)³ − (3y)³ = (4x − 3y)[(4x)² + (4x)(3y) + (3y)²] = (4x − 3y)(16x² + 12xy + 9y²).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C4-L02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Factorize completely: (a) x² − 10x + 21 (b) 9x² − 16.",
+   "ans": "(a) Two numbers with product 21 and sum −10 are −3 and −7, so x² − 10x + 21 = (x − 3)(x − 7). (b) 9x² − 16 = (3x)² − 4² = (3x − 4)(3x + 4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the simultaneous equations x + y = 10 and x − y = 4.",
+   "ans": "Adding the two equations: 2x = 14, so x = 7. Substituting in x + y = 10 gives y = 3. Check: 7 + 3 = 10 and 7 − 3 = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C5-L02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve the inequality 2x − 3 ≤ 5 and represent the solution on a number line.",
+   "ans": "2x ≤ 8, so x ≤ 4. On the number line this is shown by a filled circle at 4 with shading to the left (all values up to and including 4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-L01",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A person standing 30 m from a tower has an eye level 1.5 m above the ground. The angle of elevation of the top of the tower is 45°. Find the height of the tower.",
+   "ans": "Height above eye level = 30 × tan 45° = 30 × 1 = 30 m. Adding the eye level, the tower's height = 30 + 1.5 = 31.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C6-L02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If sin θ = 3/5, find cos θ and tan θ.",
+   "ans": "Using sin²θ + cos²θ = 1: cos θ = √(1 − 9/25) = √(16/25) = 4/5. Then tan θ = sin θ/cos θ = (3/5)/(4/5) = 3/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C7-L01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Show that the points A(1, 2), B(4, 6) and C(7, 10) are collinear.",
+   "ans": "AB = √((4−1)² + (6−2)²) = √(9+16) = 5. BC = √((7−4)² + (10−6)²) = √(9+16) = 5. AC = √((7−1)² + (10−2)²) = √(36+64) = 10. Since AB + BC = 5 + 5 = 10 = AC, the three points are collinear.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C8-L01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Two supplementary angles are in the ratio 2 : 3. Find the two angles.",
+   "ans": "Let the angles be 2x and 3x. Then 2x + 3x = 180°, so 5x = 180° and x = 36°. The angles are 2×36 = 72° and 3×36 = 108°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Each interior angle of a regular polygon is 108°. Find the number of its sides.",
+   "ans": "Each interior angle = (n − 2)×180°/n = 108°. So (n − 2)×180 = 108n → 180n − 360 = 108n → 72n = 360 → n = 5. The polygon is a pentagon.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C10-L01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the steps to construct a triangle with sides 4 cm, 5 cm and 6 cm (SSS).",
+   "ans": "Draw the longest side BC = 6 cm. With centre B and radius 5 cm draw an arc, and with centre C and radius 4 cm draw another arc; let them meet at A. Join AB and AC to complete the triangle ABC.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-L01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "For the data 5, 8, 8, 10, 14 find (a) the mean, (b) the median, (c) the mode and (d) the range.",
+   "ans": "(a) Mean = (5 + 8 + 8 + 10 + 14) ÷ 5 = 45 ÷ 5 = 9. (b) The middle of the five ordered values is 8. (c) The most frequent value (mode) is 8. (d) Range = 14 − 5 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9M-C11-L02",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A box contains 4 red, 3 blue and 5 yellow balls. One ball is drawn at random. Find the probability that it is (a) red and (b) not yellow.",
+   "ans": "Total = 12. (a) P(red) = 4/12 = 1/3. (b) Not yellow means 4 red + 3 blue = 7 balls, so P(not yellow) = 7/12.",
+   "status": "draft"
+  }
+ ]
+}

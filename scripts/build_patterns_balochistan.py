@@ -22,8 +22,24 @@ def ph9():
                          "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Physics 9 (National Curriculum 2022-23)")
 
 
+M9_UNITS = [(1, "Real Numbers"), (2, "Logarithms"), (3, "Sets and Functions"), (4, "Factorization and Algebraic Manipulation"),
+            (5, "Linear Equations and Inequalities"), (6, "Trigonometry and Bearing"), (7, "Coordinate Geometry"),
+            (8, "Geometry of Straight Lines"), (9, "Mathematical Logic and Polygons"), (10, "Practical Geometry of Triangles"),
+            (11, "Basic Statistics and Probability")]
+
+
+def math9():
+    # BBISE Quetta SSC-I Mathematics: 75 marks. A: 15 MCQs (1 each). B: any 12 of 14 short x3 = 36.
+    # C: any 4 of 6 long (whole 6-mark questions) = 24.
+    mcq = {1: 2, 2: 2, 3: 1, 4: 2, 5: 2, 6: 2, 7: 1, 8: 1, 9: 1, 10: 0, 11: 1}
+    short = {1: 2, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 3}
+    return chapter_paper("mathematics", "Mathematics", 9, M9_UNITS, 75, mcq, short, 14, 12, 3,
+                         [[1], [2], [4], [5], [6], [11]], 4, 6,
+                         "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Mathematics 9 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9()]
+    patterns = [ph9(), math9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
