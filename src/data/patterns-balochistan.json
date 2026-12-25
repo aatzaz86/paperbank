@@ -1661,6 +1661,219 @@
     }
    ],
    "notes": "کل ۷۵ نمبر۔ حصہ اول: ۱۵ معروضی سوالات (قواعد و ادبی اصطلاحات)۔ حصہ دوم: غیر درسی عبارت (۱۶)، اشعار پر سوالات (۱۰)، قواعد کے ۴ سوالات (۸)۔ حصہ سوم: ایک نثری عبارت، ایک نظمیہ اور ایک غزلیہ جز کی تشریح، آپ بیتی یا روداد، مضمون یا ای میل۔ پرچہ اردو میں چھپتا ہے اور متون غیر درسی ہیں۔"
+  },
+  {
+   "subject": "pakstudies",
+   "label": "Pakistan Studies",
+   "class": 9,
+   "total": 60,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Pakistan Studies 9 (National Curriculum 2022-23)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Ideological Basis of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Establishment of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Land of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "The Natural Topography and Vegetation of Pakistan",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Climate of Pakistan and Environmental Hazards",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Water Resources",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Population Structure and Growth",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Agriculture, Livestock and Fisheries",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Transport and Trade",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        8
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
   }
  ]
 }

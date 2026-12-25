@@ -146,8 +146,24 @@ def urdu9():
             "notes": "کل ۷۵ نمبر۔ حصہ اول: ۱۵ معروضی سوالات (قواعد و ادبی اصطلاحات)۔ حصہ دوم: غیر درسی عبارت (۱۶)، اشعار پر سوالات (۱۰)، قواعد کے ۴ سوالات (۸)۔ حصہ سوم: ایک نثری عبارت، ایک نظمیہ اور ایک غزلیہ جز کی تشریح، آپ بیتی یا روداد، مضمون یا ای میل۔ پرچہ اردو میں چھپتا ہے اور متون غیر درسی ہیں۔"}
 
 
+PS9_UNITS = [(1, "Ideological Basis of Pakistan"), (2, "Establishment of Pakistan"), (3, "Land of Pakistan"),
+             (4, "The Natural Topography and Vegetation of Pakistan"), (5, "Climate of Pakistan and Environmental Hazards"),
+             (6, "Water Resources"), (7, "Population Structure and Growth"), (8, "Agriculture, Livestock and Fisheries"),
+             (9, "Transport and Trade")]
+
+
+def ps9():
+    # BBISE Quetta SSC-I Pakistan Studies: 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30.
+    # C: any 3 of 6 long (whole 6-mark questions) = 18.
+    mcq = {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 2, 9: 1}
+    short = {1: 1, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 2, 9: 2}
+    return chapter_paper("pakstudies", "Pakistan Studies", 9, PS9_UNITS, 60, mcq, short, 12, 10, 3,
+                         [[1], [2], [4], [5], [6], [8]], 3, 6,
+                         "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Pakistan Studies 9 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
