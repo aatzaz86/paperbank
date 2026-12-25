@@ -70,8 +70,23 @@ def bio9():
                          "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Biology 9 (National Curriculum 2022-23)")
 
 
+CS9_UNITS = [(1, "Computer Systems"), (2, "Computer Software"), (3, "Data Communication & Networks"),
+             (4, "Computational Thinking & Algorithms"), (5, "Web Designing"), (6, "Data & Analysis"),
+             (7, "Applications of Computer Science"), (8, "Impacts of Computing"), (9, "Entrepreneurship in Digital Age")]
+
+
+def cs9():
+    # BBISE Quetta SSC-I Computer Science (theory): 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30.
+    # C: any 3 of 6 long (whole 6-mark questions) = 18.
+    mcq = {1: 2, 2: 1, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 2, 9: 1}
+    short = {1: 2, 2: 1, 3: 1, 4: 2, 5: 1, 6: 1, 7: 1, 8: 1, 9: 2}
+    return chapter_paper("computer", "Computer Science", 9, CS9_UNITS, 60, mcq, short, 12, 10, 3,
+                         [[1], [3], [4], [7], [8], [9]], 3, 6,
+                         "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Computer Science 9 (National Curriculum 2022-23)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

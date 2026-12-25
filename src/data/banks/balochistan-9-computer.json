@@ -1,0 +1,749 @@
+{
+ "board": "balochistan",
+ "class": 9,
+ "subject": "computer",
+ "textbook": "Computer Science 9 (National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
+ "mcq": [
+  {
+   "id": "BQ9CS-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The physical parts of a computer that we can touch are called:",
+   "o": [
+    "Hardware",
+    "Firmware",
+    "Software",
+    "Data"
+   ],
+   "a": 0,
+   "why": "Hardware is the tangible, physical part of a computer.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C1-M02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The 'brain' of the computer that carries out instructions is the:",
+   "o": [
+    "Printer",
+    "CPU",
+    "Monitor",
+    "Keyboard"
+   ],
+   "a": 1,
+   "why": "The CPU (central processing unit) processes data and executes instructions.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C1-M03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is an input device?",
+   "o": [
+    "Printer",
+    "Speaker",
+    "Keyboard",
+    "Monitor"
+   ],
+   "a": 2,
+   "why": "A keyboard feeds data into the computer, so it is an input device.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C1-M04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The binary (base-2) number system uses only the digits:",
+   "o": [
+    "0 and 1",
+    "0 to 9",
+    "0, 1 and 2",
+    "1 and 2"
+   ],
+   "a": 0,
+   "why": "Binary uses only two digits, 0 and 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The software that manages all the hardware and other software is the:",
+   "o": [
+    "Antivirus",
+    "Web browser",
+    "Operating system",
+    "Word processor"
+   ],
+   "a": 2,
+   "why": "The operating system manages the computer's resources.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "MS Word and MS Excel are examples of:",
+   "o": [
+    "System software",
+    "Hardware",
+    "Application software",
+    "Operating systems"
+   ],
+   "a": 2,
+   "why": "Programs that do specific user tasks are application software.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is system software?",
+   "o": [
+    "A video game",
+    "MS PowerPoint",
+    "Device driver",
+    "A web page"
+   ],
+   "a": 2,
+   "why": "A device driver is system software that lets the OS control a hardware device.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A group of computers connected together to share data is called a:",
+   "o": [
+    "Spreadsheet",
+    "Program",
+    "Network",
+    "Database"
+   ],
+   "a": 2,
+   "why": "A network is interconnected computers that share resources and data.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A network limited to a single building or campus is a:",
+   "o": [
+    "Internet",
+    "WAN",
+    "MAN",
+    "LAN"
+   ],
+   "a": 3,
+   "why": "A LAN (local area network) covers a small area such as one building.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A set of rules that governs communication over a network is a:",
+   "o": [
+    "Topology",
+    "Browser",
+    "Server",
+    "Protocol"
+   ],
+   "a": 3,
+   "why": "A protocol is the set of rules for data communication.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A step-by-step set of instructions to solve a problem is called a(n):",
+   "o": [
+    "Algorithm",
+    "Network",
+    "Database",
+    "Browser"
+   ],
+   "a": 0,
+   "why": "An algorithm is an ordered sequence of steps that solves a problem.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A diagram that shows the steps of an algorithm using symbols is a:",
+   "o": [
+    "Pie chart",
+    "Histogram",
+    "Table",
+    "Flowchart"
+   ],
+   "a": 3,
+   "why": "A flowchart represents an algorithm with standard symbols.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a flowchart, the diamond (rhombus) shape represents a:",
+   "o": [
+    "Input",
+    "Decision",
+    "Process",
+    "Start/Stop"
+   ],
+   "a": 1,
+   "why": "A diamond represents a decision (a yes/no condition).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The language used to create web pages is:",
+   "o": [
+    "HTML",
+    "SQL",
+    "C++",
+    "Python"
+   ],
+   "a": 0,
+   "why": "HTML (HyperText Markup Language) is used to build web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In HTML, instructions are written using:",
+   "o": [
+    "Slides",
+    "Rows",
+    "Tags",
+    "Cells"
+   ],
+   "a": 2,
+   "why": "HTML uses tags (written in angle brackets) to mark up content.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A software used to view web pages is called a:",
+   "o": [
+    "Web browser",
+    "Compiler",
+    "Spreadsheet",
+    "Database"
+   ],
+   "a": 0,
+   "why": "A web browser (e.g. Chrome) displays web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Raw, unprocessed facts and figures are called:",
+   "o": [
+    "Data",
+    "Information",
+    "Programs",
+    "Knowledge"
+   ],
+   "a": 0,
+   "why": "Data are raw facts; when processed and given meaning they become information.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Processed data that is meaningful and useful is called:",
+   "o": [
+    "A file",
+    "Noise",
+    "Information",
+    "Data"
+   ],
+   "a": 2,
+   "why": "Information is processed, organized data that has meaning.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Software used to organize data in rows and columns and perform calculations is a:",
+   "o": [
+    "Browser",
+    "Compiler",
+    "Operating system",
+    "Spreadsheet"
+   ],
+   "a": 3,
+   "why": "A spreadsheet (e.g. MS Excel) stores data in cells and does calculations.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The ability of machines to perform tasks that normally need human intelligence is:",
+   "o": [
+    "Artificial intelligence",
+    "Word processing",
+    "Browsing",
+    "Networking"
+   ],
+   "a": 0,
+   "why": "Artificial intelligence (AI) lets machines perform tasks requiring human-like intelligence.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The branch of technology that deals with the design and use of robots is:",
+   "o": [
+    "Networking",
+    "Robotics",
+    "Web designing",
+    "Databases"
+   ],
+   "a": 1,
+   "why": "Robotics deals with the design, construction and use of robots.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Protecting computer systems and data from attacks and theft is called:",
+   "o": [
+    "Programming",
+    "Browsing",
+    "Cyber security",
+    "Networking"
+   ],
+   "a": 2,
+   "why": "Cyber security protects systems, networks and data from digital attacks.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C8-M02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Copying someone else's work and presenting it as your own is called:",
+   "o": [
+    "Debugging",
+    "Plagiarism",
+    "Encryption",
+    "Backup"
+   ],
+   "a": 1,
+   "why": "Presenting another's work as one's own is plagiarism.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C8-M03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A program designed to harm a computer or steal data is called:",
+   "o": [
+    "Browser",
+    "Compiler",
+    "Driver",
+    "Malware"
+   ],
+   "a": 3,
+   "why": "Malware (malicious software) is designed to damage or gain unauthorized access.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Starting and running a new business by taking a risk to earn profit is called:",
+   "o": [
+    "Entrepreneurship",
+    "Browsing",
+    "Programming",
+    "Networking"
+   ],
+   "a": 0,
+   "why": "Entrepreneurship is setting up and running a business while bearing its risks.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Buying and selling goods and services over the internet is called:",
+   "o": [
+    "E-commerce",
+    "E-mail",
+    "Browsing",
+    "Blogging"
+   ],
+   "a": 0,
+   "why": "E-commerce is commercial buying and selling conducted online.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Offering your skills and services to clients online for payment is called:",
+   "o": [
+    "Freelancing",
+    "Gaming",
+    "Surfing",
+    "Hacking"
+   ],
+   "a": 0,
+   "why": "Freelancing is selling one's skills/services to clients independently, often online.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ9CS-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between hardware and software.",
+   "ans": "Hardware is the physical, tangible part of a computer (e.g. CPU, keyboard); software is the set of programs and instructions that tell the hardware what to do (e.g. Windows, MS Word).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the four main functional units of a computer.",
+   "ans": "Input unit, central processing unit (CPU), memory (storage) unit, and output unit.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C1-S03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Convert the decimal number 10 into binary.",
+   "ans": "10 in binary is 1010 (8 + 0 + 2 + 0 = 10).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between system software and application software.",
+   "ans": "System software runs and manages the computer and its hardware (e.g. the operating system); application software is designed for specific user tasks (e.g. a word processor or spreadsheet).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State any three functions of an operating system.",
+   "ans": "It manages memory and storage, controls input/output devices, and manages files and running programs (processes); it also provides a user interface.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a computer network? State one of its benefits.",
+   "ans": "A computer network is two or more computers connected together to share data and resources. One benefit is resource sharing — several users can share one printer, files or an internet connection.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a LAN and a WAN.",
+   "ans": "A LAN (local area network) connects computers within a small area such as a building or campus; a WAN (wide area network) connects computers over a large geographical area, such as cities or countries (the Internet is the largest WAN).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an algorithm?",
+   "ans": "An algorithm is a finite, step-by-step set of well-defined instructions for solving a particular problem or completing a task.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a flowchart? Name any two flowchart symbols and what they mean.",
+   "ans": "A flowchart is a diagram that shows the steps of an algorithm using standard symbols. An oval shows start/stop (terminator); a rectangle shows a process (an action); a diamond shows a decision.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is computational thinking?",
+   "ans": "Computational thinking is a problem-solving approach that breaks a problem into smaller parts (decomposition), finds patterns, ignores unnecessary details (abstraction), and designs step-by-step solutions (algorithms).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is HTML?",
+   "ans": "HTML (HyperText Markup Language) is the standard markup language used to create and structure the content of web pages, using tags.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an HTML tag? Give one example.",
+   "ans": "An HTML tag is a keyword enclosed in angle brackets that tells the browser how to display content, e.g. the paragraph tag marks a paragraph; most tags have an opening and a closing form.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between data and information.",
+   "ans": "Data are raw, unprocessed facts and figures; information is data that has been processed, organized and given meaning so it is useful for decision making.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a spreadsheet and what is it used for?",
+   "ans": "A spreadsheet is application software that arranges data in a grid of rows and columns (cells); it is used to store, organize, calculate (with formulas) and analyse numerical data and to make charts.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is artificial intelligence (AI)? Give one everyday example.",
+   "ans": "Artificial intelligence is the ability of computers or machines to perform tasks that normally require human intelligence, such as learning and decision making. An everyday example is a voice assistant like Siri or Google Assistant.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name any two fields where computer science is applied and state how.",
+   "ans": "In medicine, computers are used for diagnosis, patient records and medical imaging; in education, they are used for e-learning and online classes. (Other fields: banking, weather forecasting, entertainment.)",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is cyber security? Name one way to protect your data.",
+   "ans": "Cyber security is the practice of protecting computers, networks and data from unauthorized access, attacks and theft. One way to protect data is to use strong, unique passwords (and keep antivirus software updated).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is digital citizenship?",
+   "ans": "Digital citizenship is the responsible, safe and ethical use of technology and the internet — respecting others, protecting privacy, avoiding plagiarism and following online rules.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is entrepreneurship?",
+   "ans": "Entrepreneurship is the process of starting, organizing and running a new business venture, taking on its financial risks in the hope of making a profit.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is e-commerce? Give one example.",
+   "ans": "E-commerce is the buying and selling of goods and services over the internet, for example ordering products from an online store such as Daraz or Amazon.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ9CS-C1-L01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the main functional units of a computer and how data flows through them.",
+   "ans": "A computer has four main units. The input unit takes data and instructions from the user (e.g. keyboard, mouse). The central processing unit (CPU) processes the data: its control unit directs operations and its arithmetic-logic unit (ALU) performs calculations and comparisons. The memory/storage unit holds data and programs. The output unit presents the results to the user (e.g. monitor, printer). Data flows input → processing (CPU with memory) → output.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C3-L01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is a computer network? Describe any two common network topologies.",
+   "ans": "A computer network is a collection of connected computers that share data and resources. In a star topology, every computer connects to a central device (hub or switch); it is reliable because a single cable fault affects only one computer. In a bus topology, all computers connect to one main cable (the backbone); it is cheap and simple but the whole network fails if the main cable breaks.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C4-L01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Write an algorithm and the steps to find the sum of two numbers.",
+   "ans": "Algorithm to add two numbers: Step 1 Start. Step 2 Input the first number A. Step 3 Input the second number B. Step 4 Compute Sum = A + B. Step 5 Display (output) the Sum. Step 6 Stop. This takes two inputs, processes their addition and outputs the result.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C7-L01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe any three real-life applications of computer science.",
+   "ans": "In healthcare, computers store patient records, run diagnostic machines (such as MRI and CT scanners) and help doctors analyse results. In education, they enable e-learning, online classes and digital libraries. In banking, computers manage accounts, ATMs and online transactions quickly and securely. These applications save time, reduce errors and improve services.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C8-L01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are the positive and negative impacts of computing on society?",
+   "ans": "Positive impacts: computing makes work faster and more accurate, improves communication (email, social media), supports education and healthcare, and creates new jobs. Negative impacts: it can cause health problems from long screen use, reduce physical activity and face-to-face contact, lead to job losses through automation, and create risks such as cybercrime, privacy loss and misinformation. Technology should be used responsibly to maximise benefits and reduce harm.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ9CS-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "How has the digital age created new opportunities for entrepreneurs?",
+   "ans": "The digital age lets entrepreneurs reach customers worldwide at low cost through e-commerce websites and social media, instead of needing a physical shop. People can earn through freelancing (selling skills online), start-ups and digital services, work from home, and use online payments and digital marketing to grow quickly. This has lowered the cost of starting a business and opened global markets to small entrepreneurs.",
+   "status": "draft"
+  }
+ ]
+}
