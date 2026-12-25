@@ -193,8 +193,24 @@ def eng9():
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."}
 
 
+# ═══════════════════════ CLASS 10 (National Curriculum 2006 edition, currently prescribed) ═══════════════════════
+
+CH10_UNITS = [(9, "Chemical Equilibrium"), (10, "Acids, Bases and Salts"), (11, "Organic Chemistry"), (12, "Hydrocarbons"),
+              (13, "Biochemistry"), (14, "Environmental Chemistry-I (The Atmosphere)"), (15, "Environmental Chemistry-II (Water)"),
+              (16, "Chemical Industries")]
+
+
+def chem10():
+    # BBISE Quetta SSC-II Chemistry: 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30. C: any 3 of 6 long x6 = 18.
+    mcq = {9: 2, 10: 2, 11: 1, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1}
+    short = {9: 2, 10: 2, 11: 1, 12: 1, 13: 1, 14: 1, 15: 2, 16: 2}
+    return chapter_paper("chemistry", "Chemistry", 10, CH10_UNITS, 60, mcq, short, 12, 10, 3,
+                         [[9], [10], [12], [14], [15], [16]], 3, 6,
+                         "BBISE Quetta SSC-II model paper; BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

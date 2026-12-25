@@ -2136,6 +2136,212 @@
     }
    ],
    "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 10,
+   "total": 60,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta SSC-II model paper; BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)",
+   "chapters": [
+    {
+     "no": 9,
+     "name": "Chemical Equilibrium",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Acids, Bases and Salts",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Organic Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Environmental Chemistry-I (The Atmosphere)",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Environmental Chemistry-II (Water)",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Chemical Industries",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 12,
+     "attempt": 12,
+     "from_chapters": {
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 2,
+      "13": 1,
+      "14": 2,
+      "15": 1,
+      "16": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 10,
+     "from_chapters": {
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        12
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        16
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8"
+     ]
+    }
+   }
   }
  ]
 }
