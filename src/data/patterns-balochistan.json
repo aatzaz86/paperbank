@@ -4471,6 +4471,236 @@
     }
    ],
    "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"
+  },
+  {
+   "subject": "biology",
+   "label": "Biology",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta HSSC-II model paper; BTBB Biology Grade 12 (National Curriculum 2006 edition, currently prescribed)",
+   "chapters": [
+    {
+     "no": 14,
+     "name": "Respiration",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Homeostasis",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Support and Movement",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Nervous Coordination",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Chemical Coordination",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Behaviour",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Reproduction",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Development and Ageing",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Inheritance",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Chromosome and DNA",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Evolution",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "Man and His Environment",
+     "excluded": false
+    },
+    {
+     "no": 26,
+     "name": "Biotechnology",
+     "excluded": false
+    },
+    {
+     "no": 27,
+     "name": "Biology and Human Welfare",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 17,
+     "attempt": 17,
+     "from_chapters": {
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 2,
+      "23": 2,
+      "24": 2,
+      "25": 1,
+      "26": 1,
+      "27": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 28,
+     "attempt": 22,
+     "from_chapters": {
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2,
+      "20": 2,
+      "21": 2,
+      "22": 2,
+      "23": 2,
+      "24": 2,
+      "25": 2,
+      "26": 2,
+      "27": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        22
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        23
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        24
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7"
+     ]
+    }
+   }
   }
  ]
 }

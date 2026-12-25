@@ -415,8 +415,26 @@ def urdu11():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"}
 
 
+# ═══════════════════════ CLASS 12 (HSSC-II, National Curriculum 2006 edition, currently prescribed) ═══════════════════════
+
+BIO12_UNITS = [(14, "Respiration"), (15, "Homeostasis"), (16, "Support and Movement"), (17, "Nervous Coordination"),
+               (18, "Chemical Coordination"), (19, "Behaviour"), (20, "Reproduction"), (21, "Development and Ageing"),
+               (22, "Inheritance"), (23, "Chromosome and DNA"), (24, "Evolution"), (25, "Man and His Environment"),
+               (26, "Biotechnology"), (27, "Biology and Human Welfare")]
+
+
+def bio12():
+    # BBISE Quetta HSSC-II Biology (theory): 85 marks. A: 17 MCQs. B: any 22 of 28 short x2 = 44.
+    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
+    mcq = {14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1, 20: 1, 21: 1, 22: 2, 23: 2, 24: 2, 25: 1, 26: 1, 27: 1}
+    short = {c: 2 for c in range(14, 28)}
+    return chapter_paper("biology", "Biology", 12, BIO12_UNITS, 85, mcq, short, 28, 22, 2,
+                         [[14], [17], [22], [23], [24]], 3, 8,
+                         "BBISE Quetta HSSC-II model paper; BTBB Biology Grade 12 (National Curriculum 2006 edition, currently prescribed)")
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), bio12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
