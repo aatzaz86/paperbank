@@ -5119,6 +5119,235 @@
      ]
     }
    }
+  },
+  {
+   "subject": "english",
+   "label": "English",
+   "class": 12,
+   "total": 100,
+   "strict_units": true,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta HSSC-II English; BTBB English Grade 12 (National Curriculum 2006 edition, currently prescribed); unseen texts",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Reading and comprehension",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Poetry",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Vocabulary and Grammar",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Writing",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "Choose the correct option. Each question carries 1 mark.",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "pick": [
+      {
+       "kind": "fmcq",
+       "units": [
+        3
+       ],
+       "n": 20
+      }
+     ],
+     "head": "SECTION – A"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "passage",
+     "title": "Read the following passage carefully and answer the questions given at the end. (summary and comprehension)",
+     "marks_each": 20,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpassage",
+       "units": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "head": "SECTION – B"
+    },
+    {
+     "id": "Q3a",
+     "label": "3. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Paraphrase any ONE of the following stanzas:",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fstanza",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q3b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Read the following stanza carefully and answer the questions given at the end:",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "fpoemq",
+       "units": [
+        2
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q4a",
+     "label": "4. (a)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Fill any FIVE of the blanks in the passage using appropriate transitional devices given in the bar.",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "ftrans",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q4b",
+     "label": "(b)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Attempt any FIVE of the given sentences as per the direction given in the bracket. (2 marks each)",
+     "marks_each": 2,
+     "given": 10,
+     "attempt": 5,
+     "pick": [
+      {
+       "kind": "fsent",
+       "units": [
+        3
+       ],
+       "n": 10
+      }
+     ]
+    },
+    {
+     "id": "Q4c",
+     "label": "(c)",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "Punctuate the following para/line(s).",
+     "marks_each": 5,
+     "given": 1,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "punct",
+       "units": [
+        3
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "5.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write a letter/application on ONE of the following:",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "letter",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ],
+     "head": "SECTION – C"
+    },
+    {
+     "id": "Q6",
+     "label": "6.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "Write an essay on ONE of the following topics:",
+     "marks_each": 15,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "essay",
+       "units": [
+        4
+       ],
+       "n": 2
+      }
+     ]
+    }
+   ],
+   "notes": "Total 100 marks. Section A: 20 MCQs. Section B: unseen passage (20), stanza paraphrase (5), stanza questions (10), transitional devices (5), sentences as directed (10), punctuation (5). Section C: letter/application (10), essay (15). The paper is curriculum-based: passages and stanzas are unseen."
   }
  ]
 }

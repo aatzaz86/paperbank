@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+"""Build the Balochistan (BTBB) English 11 (Grade XI) bank and topics from scripts/drafts/bq_eng12.py.
+BBISE Quetta HSSC-II English, 100 marks, task paper; curriculum-based with UNSEEN texts. English only.
+Units: 1 Reading, 2 Poetry, 3 Vocabulary and Grammar, 4 Writing."""
+import json, os, random, sys
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+import bq_eng12 as e
+
+TOPIC = {"pos": "Parts of speech", "prep": "Prepositions", "article": "Articles", "tense": "Tenses",
+         "voice": "Voice and narration", "agree": "Subject-verb agreement", "conj": "Conjunctions and transitional devices",
+         "vocab": "Vocabulary: synonyms, antonyms, spelling, idioms"}
+SECS = {1: [("fpassage", "Unseen passages: summary and comprehension")],
+        2: [("fstanza", "Paraphrase of stanzas"), ("fpoemq", "Stanza-based questions")],
+        3: [("fmcq-" + k, v) for k, v in TOPIC.items()] + [("ftrans", "Transitional devices (fill in the blanks)"),
+            ("fsent", "Do as directed"), ("punct", "Punctuation of a paragraph")],
+        4: [("letter", "Letters and applications"), ("essay", "Essay writing"), ("dialogue", "Dialogue writing")]}
+
+
+def build():
+    mcq, short = [], []
+    def S(kind, ch, q, ans, **extra):
+        short.append(dict(id=f"BQ12E-S{len(short)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, ans=ans, **extra))
+    for topic, q, opts, why in e.MCQ:
+        assert len(opts) == 4 and len(set(opts)) == 4 and topic in TOPIC, q
+        o = opts[:]; random.Random(f"BQE12-{q}").shuffle(o)
+        mcq.append(dict(id=f"BQ12E-M{len(mcq)+1:03d}", kind="fmcq", ch=3, sec="fmcq-" + topic, page=0, diff="medium", status="draft",
+                        q=q, o=o, a=o.index(opts[0]), why=why))
+    for title, text, qs, ans in e.PASSAGES:
+        assert len(qs) == 5 and 200 <= len(text.split()) <= 420, (title, len(text.split()))
+        S("fpassage", 1, text, ans, qs=qs, title=title)
+    for title, poet, lines, ans in e.STANZAS:
+        S("fstanza", 2, lines, f"\u201c{title}\u201d by {poet}. {ans}", title=title)
+    for title, poet, lines, qs, ans in e.POEMQ:
+        S("fpoemq", 2, lines, f"\u201c{title}\u201d by {poet}. {ans}", qs=qs, title=title)
+    for words, text, ans in e.TRANS:
+        assert text.count("______") == 5, text
+        S("ftrans", 3, f"[ {words} ]\n{text}", ans)
+    for q, ans in e.SENT: S("fsent", 3, q, ans)
+    for q, ans in e.PUNCT: S("punct", 3, q, ans)
+    for kind, rows in (("letter", e.LETTER), ("essay", e.ESSAY), ("dialogue", e.DIALOGUE)):
+        for q in rows:
+            S(kind, 4, q, "Answers will vary; check format, content, organisation and language.")
+    bank = dict(board="balochistan", **{"class": 12}, subject="english",
+                textbook="BBISE Quetta HSSC-II English; BTBB English Grade 12 (National Curriculum 2006 edition, currently prescribed); curriculum-based, unseen texts",
+                mcq=mcq, short=short, long=[])
+    json.dump(bank, open("src/data/banks/balochistan-12-english.json", "w"), indent=1, ensure_ascii=False)
+    topics = {str(ch): [dict(sec=s, label=f"{ch}.{i+1}", name=n, page=0, removed=False) for i, (s, n) in enumerate(secs)] for ch, secs in SECS.items()}
+    json.dump(dict(book="English Grade 12, Balochistan Board (curriculum-based, unseen texts)", chapters=topics),
+              open("src/data/topics-balochistan-12-english.json", "w"), indent=1)
+    from collections import Counter
+    print(len(mcq), "MCQs;", Counter(q["kind"] for q in short))
+
+
+if __name__ == "__main__":
+    build()
