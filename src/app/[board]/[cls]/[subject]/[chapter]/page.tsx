@@ -6,6 +6,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
+import { ChapterGuess } from "@/components/site/ChapterGuess";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel, chapterNoFromSlug } from "@/lib/seo";
 import { boardInfo, boardLabel } from "@/lib/bank";
 import { chapterEngineSubjects, seoChaptersFor, chapterContent } from "@/lib/seoChapters";
@@ -74,6 +75,11 @@ export default async function ChapterPage({
 
   const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}&view=test&src=chapter`;
   const testHref = `/online-test?board=${id}&cls=${n}&subject=${subject}`;
+
+  const guessTopics = topics.map((t) => `${t.label ?? t.sec} ${t.name}`.trim());
+  const guessTitle = `${classTitle(n)} ${label} — Chapter ${ch.no}: ${ch.name}`;
+  const guessSub = `${bname} · Important short questions & MCQs · ${b.syllabus}`;
+  const guessFile = `${classTitle(n)}-${label}-Ch${ch.no}-Guess-Questions.pdf`.replace(/[^\w.-]+/g, "-");
 
   const crumbs = [
     { name: "Home", path: "/" },
@@ -167,6 +173,21 @@ export default async function ChapterPage({
               ))}
             </ol>
           </>
+        )}
+
+        {(shortQs.length > 0 || mcqs.length > 0) && (
+          <div className="guess-box">
+            <h2 style={{ marginTop: 0 }}>Download {ch.name} guess questions</h2>
+            <p>Save the important short questions and MCQs of this chapter as a PDF, or send it to your class on WhatsApp — free.</p>
+            <ChapterGuess
+              title={guessTitle}
+              subtitle={guessSub}
+              topics={guessTopics}
+              shortQs={shortQs}
+              mcqs={mcqs}
+              fileName={guessFile}
+            />
+          </div>
         )}
 
         <div className="cta-box">

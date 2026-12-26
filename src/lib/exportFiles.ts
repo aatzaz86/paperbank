@@ -122,6 +122,61 @@ export async function paperPdf(setup: PageSetup): Promise<Blob> {
   }
 }
 
+/** Turn any on-page element into a multi-page A4 PDF (image-based, so all fonts/symbols render). */
+export async function elementToPdf(
+  el: HTMLElement,
+  { widthPx = 760, size = "A4", margin = 12 }: { widthPx?: number; size?: "A4" | "Letter" | "Legal"; margin?: number } = {},
+): Promise<Blob> {
+  const [{ default: html2canvas }, { jsPDF }] = await Promise.all([import("html2canvas-pro"), import("jspdf")]);
+  const holder = document.createElement("div");
+  holder.style.cssText = `position:fixed;left:-20000px;top:0;width:${widthPx}px;background:#fff;z-index:-1`;
+  const clone = el.cloneNode(true) as HTMLElement;
+  clone.style.width = `${widthPx}px`;
+  holder.appendChild(clone);
+  document.body.appendChild(holder);
+  try {
+    await document.fonts.ready;
+    const top = clone.getBoundingClientRect().top;
+    const total = clone.scrollHeight;
+    const cuts = new Set<number>();
+    clone.querySelectorAll("li, h1, h2, h3, p").forEach((e) => cuts.add(Math.ceil(e.getBoundingClientRect().bottom - top) + 4));
+    const SIZES: Record<string, [number, number]> = { A4: [210, 297], Letter: [216, 279], Legal: [216, 356] };
+    const [pw, ph] = SIZES[size] ?? SIZES.A4;
+    const m = margin;
+    const mmPerPx = (pw - 2 * m) / widthPx;
+    const pageH = Math.floor((ph - 2 * m) / mmPerPx);
+    const scale = 2.2;
+    const canvas = await html2canvas(clone, { scale, backgroundColor: "#ffffff", useCORS: true, logging: false, windowWidth: widthPx });
+    const pdf = new jsPDF({ unit: "mm", format: [pw, ph], orientation: "portrait", compress: true });
+    const sorted = [...cuts].filter((y) => y < total).sort((a, b) => a - b);
+    let start = 0;
+    let first = true;
+    while (start < total - 1) {
+      const limit = start + pageH;
+      let end: number;
+      if (limit >= total) end = total;
+      else {
+        const fit = sorted.filter((y) => y > start + pageH * 0.4 && y <= limit);
+        end = fit.length ? fit[fit.length - 1] : limit;
+      }
+      const slice = document.createElement("canvas");
+      slice.width = canvas.width;
+      slice.height = Math.max(1, Math.round((end - start) * scale));
+      const ctx = slice.getContext("2d")!;
+      ctx.fillStyle = "#fff";
+      ctx.fillRect(0, 0, slice.width, slice.height);
+      ctx.drawImage(canvas, 0, Math.round(start * scale), canvas.width, slice.height, 0, 0, canvas.width, slice.height);
+      if (!first) pdf.addPage([pw, ph], "portrait");
+      pdf.addImage(slice.toDataURL("image/jpeg", 0.9), "JPEG", m, m, pw - 2 * m, (end - start) * mmPerPx, undefined, "FAST");
+      first = false;
+      start = end;
+    }
+    return pdf.output("blob");
+  } finally {
+    holder.remove();
+  }
+}
+
 // ---------------------------------------------------------------- Word (.docx)
 
 export interface DocxInput {

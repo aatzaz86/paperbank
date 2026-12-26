@@ -6,6 +6,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
+import { ShareWhatsApp } from "@/components/site/ShareWhatsApp";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
 import { guessPaperSubjects, importantQuestions, seoSubjectByParts } from "@/lib/seoPapers";
@@ -109,9 +110,12 @@ export default async function GuessPaperPage({
         <div className="cta-box">
           <h3>Generate a full {label} guess paper</h3>
           <p>A complete paper built from the most repeated questions, fresh every time.</p>
-          <Link href={genHref} className="btn-primary btn-lg">
-            Create {label} Guess Paper →
-          </Link>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center", alignItems: "center" }}>
+            <Link href={genHref} className="btn-primary btn-lg">
+              Create {label} Guess Paper →
+            </Link>
+            <ShareWhatsApp text={`${classTitle(n)} ${label} guess paper (2027) — PaperBank`} label="Share on WhatsApp" />
+          </div>
         </div>
 
         {q.mcq.length > 0 && (
