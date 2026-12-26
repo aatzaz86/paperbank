@@ -155,10 +155,13 @@ export function swapCustom(paper: Paper, cat: Catalog, topicKeys: Set<string>, s
 /** The questions the teacher can choose from for a chapter-subject slot: every live question of the same
  * chapter, type and part, so they can pick the exact MCQ / short / long question for that place. */
 export function customSlotChoices(cat: Catalog, paper: Paper, slotKey: string): QItem[] {
+  // leave out questions already used elsewhere in the paper, so choosing one can't create a duplicate
+  const used = new Set<string>();
+  paper.sections.forEach((s) => s.slots.forEach((y) => y.pick && y.key !== slotKey && used.add(y.pick)));
   for (const s of paper.sections) {
     const sl = s.slots.find((x) => x.key === slotKey);
     if (sl && sl.pick) {
-      const pool = poolFor(cat, liveTopicKeys(cat), sl.type).filter((i) => i.ch === sl.ch && (sl.type !== "long" || i.part === sl.part));
+      const pool = poolFor(cat, liveTopicKeys(cat), sl.type).filter((i) => i.ch === sl.ch && (sl.type !== "long" || i.part === sl.part) && !used.has(i.id));
       return pool.length ? pool : [cat.byId.get(sl.pick)!].filter(Boolean);
     }
   }

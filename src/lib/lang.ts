@@ -149,7 +149,10 @@ export function langSlotChoices(cat: Catalog, paper: Paper, slotKey: string): QI
       // passages, Urdu paragraphs, and also the grammar-book items (change the voice, translate sentences, pairs,
       // narration, etc.). MCQs keep Swap only. The modal (not an inline dropdown) means no row is squeezed.
       if (sl.type !== "short") return [];
-      const got = poolOf(cat, "short", sl.kind, sl.units?.length ? sl.units : []);
+      // leave out questions already used elsewhere in the paper, so choosing one can't create a duplicate
+      const used = new Set<string>();
+      paper.sections.forEach((x) => { x.slots.forEach((y) => y.pick && y.key !== slotKey && used.add(y.pick)); if (x.alt?.slot.pick && x.alt.slot.key !== slotKey) used.add(x.alt.slot.pick); });
+      const got = poolOf(cat, "short", sl.kind, sl.units?.length ? sl.units : []).filter((q) => !used.has(q.id));
       return got.length ? got : (sl.pick ? [cat.byId.get(sl.pick)!].filter(Boolean) : []);
     }
   }
