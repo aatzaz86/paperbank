@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/", 1.0, "weekly"),
     entry("/generator", 0.9, "weekly"),
     entry("/online-test", 0.9, "weekly"),
+    entry("/teacher-tools/timetable-maker", 0.8, "monthly"),
     entry("/about", 0.4, "monthly"),
     entry("/contact", 0.4, "monthly"),
     entry("/privacy-policy", 0.3, "yearly"),
