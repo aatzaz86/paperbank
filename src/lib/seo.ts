@@ -69,6 +69,17 @@ export function classContext(cls: number): string {
 // ---- Subject slugs (subject keys are already clean) ----
 export const subjectSlug = (subject: string) => subject;
 
+// ---- Chapter slugs (keyword-rich, deterministic) ----
+// e.g. chapterSlug(9, "Nature of Science") -> "chapter-9-nature-of-science".
+// The page re-derives this from the chapter number + name and 404s if it does not match the URL,
+// so each chapter has exactly ONE canonical URL (no duplicate-content URLs).
+export const chapterSlug = (no: number, name: string) =>
+  `chapter-${no}-${name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60).replace(/-+$/g, "")}`;
+export const chapterNoFromSlug = (slug: string): number | null => {
+  const m = slug.match(/^chapter-(\d{1,2})(?:-|$)/);
+  return m ? Number(m[1]) : null;
+};
+
 // Short subject labels for page <title>s (the full label can be very long).
 const TITLE_LABEL: Record<string, string> = {
   "Computer Science & Entrepreneurship": "Computer Science",

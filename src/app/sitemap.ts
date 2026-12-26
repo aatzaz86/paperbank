@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE, seoBoards, seoClasses, allSeoSubjects, COMING_SOON_BOARDS } from "@/lib/seo";
 import { pastPaperSubjects, guessPaperSubjects } from "@/lib/seoPapers";
+import { chapterEngineSubjects, seoChaptersFor } from "@/lib/seoChapters";
 
 export const dynamic = "force-static";
 
@@ -33,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     urls.push(entry(s.path, 0.8, "weekly"));
     if (!s.key.startsWith("pctb-")) urls.push(entry(`${s.path}/pairing-scheme`, 0.6, "monthly"));
   }
+  for (const s of chapterEngineSubjects()) for (const c of seoChaptersFor(s)) urls.push(entry(c.path, 0.6, "monthly"));
   for (const s of pastPaperSubjects()) urls.push(entry(`${s.path}/past-papers`, 0.8, "weekly"));
   for (const s of guessPaperSubjects()) urls.push(entry(`${s.path}/guess-paper`, 0.8, "weekly"));
   for (const b of COMING_SOON_BOARDS) urls.push(entry(b.path, 0.5, "monthly"));

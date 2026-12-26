@@ -10,6 +10,8 @@ import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel 
 import { boardInfo, boardLabel, getPattern } from "@/lib/bank";
 import { paperOverview, fmtTime, subjectIntro, subjectFaqs } from "@/lib/seoContent";
 import { pastPapersList, importantQuestions } from "@/lib/seoPapers";
+import { seoChaptersFor } from "@/lib/seoChapters";
+import { isTaskPattern } from "@/lib/lang";
 import { pageMetadata, breadcrumbLd, faqLd, courseLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -68,6 +70,9 @@ export default async function SubjectPage({
   const chapters = pattern?.chapters ?? [];
   const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}`;
   const testHref = `/online-test?board=${id}&cls=${n}&subject=${subject}`;
+  // Chapter-wise SEO pages (chapter-engine subjects only). Link each chapter chip to its page.
+  const chapterPages = pattern && !isTaskPattern(pattern) ? seoChaptersFor(sub) : [];
+  const chapterPath = new Map(chapterPages.map((c) => [c.no, c.path]));
   const hasPastPapers = pastPapersList(sub.key).length > 0;
   const iq = importantQuestions(sub.key);
   const hasGuess = iq.mcq.length + iq.short.length + iq.long.length > 0;
@@ -187,12 +192,23 @@ export default async function SubjectPage({
               excluded by default.
             </p>
             <div className="chips">
-              {chapters.map((c) => (
-                <span key={c.no} className={`chip ${c.excluded ? "excluded" : ""}`}>
-                  {c.no}. {c.name}
-                </span>
-              ))}
+              {chapters.map((c) => {
+                const href = chapterPath.get(c.no);
+                const text = `${c.no}. ${c.name}`;
+                return href ? (
+                  <Link key={c.no} href={href} className={`chip chip-link ${c.excluded ? "excluded" : ""}`}>
+                    {text}
+                  </Link>
+                ) : (
+                  <span key={c.no} className={`chip ${c.excluded ? "excluded" : ""}`}>
+                    {text}
+                  </span>
+                );
+              })}
             </div>
+            {chapterPages.length > 0 && (
+              <p className="pair-note">Tap a chapter for its important short questions, MCQs and a free chapter test.</p>
+            )}
           </>
         )}
 
