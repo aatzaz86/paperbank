@@ -235,7 +235,8 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         const groups = new Map<number, QItem[]>();
         for (const q of items) { const k = q.ch ?? -1; groups.set(k, [...(groups.get(k) ?? []), q]); }
         const ordered = [...groups.entries()].sort((a, b) => a[0] - b[0]);
-        const unitLabel = (ch: number) => (ch < 0 ? "Other" : ch === 0 ? "Grammar & Composition" : `Lesson ${ch}`);
+        const word = paper.layout === "lang" ? "Lesson" : "Chapter";
+        const unitLabel = (ch: number) => (ch < 0 ? "Other" : ch === 0 ? "Grammar & Composition" : `${word} ${ch}`);
         const rtl = setup.lang === "ur";
         return (
           <div className="cmodal no-print" role="dialog" aria-modal="true" onClick={() => setChooseSlot(null)}>

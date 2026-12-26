@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, boardLabel as boardNameFor, paperLabel as paperNameFor, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
-import { buildCustomPaper, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
+import { buildCustomPaper, chooseCustom, customSlotChoices, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
 import type { BoardPattern, ChapterInfo, Paper, QItem, Slot } from "@/lib/types";
@@ -137,8 +137,15 @@ export function App() {
   const paper = override && override.base === basePaper ? override.paper : basePaper;
   // Task papers: let the teacher choose the exact question for a slot (every letter/essay/story from the
   // Grammar & Composition book, every MCQ, etc.), building the paper in the board's own structure.
-  const langChoices = (sl: Slot): QItem[] => (paper?.layout === "lang" && catalog ? langSlotChoices(catalog, paper, sl.key) : []);
-  const langChoose = (k: string, id: string) => { if (paper?.layout === "lang" && catalog && basePaper) setOverride({ base: basePaper, paper: chooseLang(paper, catalog, k, id) }); };
+  const langChoices = (sl: Slot): QItem[] => {
+    if (!paper || !catalog) return [];
+    return paper.layout === "lang" ? langSlotChoices(catalog, paper, sl.key) : customSlotChoices(catalog, paper, sl.key);
+  };
+  const langChoose = (k: string, id: string) => {
+    if (!paper || !catalog || !basePaper) return;
+    const np = paper.layout === "lang" ? chooseLang(paper, catalog, k, id) : chooseCustom(paper, catalog, k, id);
+    setOverride({ base: basePaper, paper: np });
+  };
   // Task papers: show where each question is from (on screen only), so a mixed paper is easy to read and it is
   // clear nothing comes from an ALP-skipped lesson (those are never picked).
   const taskTag = (i: QItem): string | null => {

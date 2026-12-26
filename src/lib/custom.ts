@@ -152,6 +152,26 @@ export function swapCustom(paper: Paper, cat: Catalog, topicKeys: Set<string>, s
   return { paper: { ...paper, sections }, swapped };
 }
 
+/** The questions the teacher can choose from for a chapter-subject slot: every live question of the same
+ * chapter, type and part, so they can pick the exact MCQ / short / long question for that place. */
+export function customSlotChoices(cat: Catalog, paper: Paper, slotKey: string): QItem[] {
+  for (const s of paper.sections) {
+    const sl = s.slots.find((x) => x.key === slotKey);
+    if (sl && sl.pick) {
+      const pool = poolFor(cat, liveTopicKeys(cat), sl.type).filter((i) => i.ch === sl.ch && (sl.type !== "long" || i.part === sl.part));
+      return pool.length ? pool : [cat.byId.get(sl.pick)!].filter(Boolean);
+    }
+  }
+  return [];
+}
+
+/** Put a specific chosen question into a chapter-subject slot. */
+export function chooseCustom(paper: Paper, cat: Catalog, slotKey: string, qId: string): Paper {
+  const q = cat.byId.get(qId);
+  const set = (sl: Slot): Slot => (sl.key === slotKey ? { ...sl, pick: qId, ch: q?.ch ?? sl.ch, marks: sl.type === "long" ? q?.marks ?? sl.marks : sl.marks } : sl);
+  return { ...paper, sections: paper.sections.map((s) => ({ ...s, slots: s.slots.map(set) })) };
+}
+
 /** Rebuild an old board paper in our paper layout. */
 export function oldPaperToPaper(op: OldPaper, cls: number, subject: string): Paper {
   const mcq = op.items.filter((i) => i.type === "mcq");
