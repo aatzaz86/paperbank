@@ -13,16 +13,43 @@ type Day = (typeof DAYS)[number];
 interface Period { id: string; start: string; end: string; isBreak: boolean }
 interface Cell { subject: string; teacher: string }
 interface Klass { id: string; name: string; incharge: string; cells: Record<string, Cell> }
+type Paper = "A4" | "Legal" | "Letter";
 interface State {
   school: string;
   session: string;
   lang: Lang;
+  paper: Paper;
   days: Day[];
   periods: Period[];
   classes: Klass[];
+  teachers: string[];
   activeClass: string;
   view: View;
 }
+
+// Common subjects for classes 6–12 (English + Urdu). Shown as a pick-list; teachers can also type a custom one.
+const SUBJECTS: { en: string; ur: string }[] = [
+  { en: "English", ur: "انگریزی" },
+  { en: "Urdu", ur: "اردو" },
+  { en: "Mathematics", ur: "ریاضی" },
+  { en: "General Science", ur: "جنرل سائنس" },
+  { en: "Physics", ur: "طبیعیات" },
+  { en: "Chemistry", ur: "کیمیا" },
+  { en: "Biology", ur: "حیاتیات" },
+  { en: "Computer Science", ur: "کمپیوٹر سائنس" },
+  { en: "Islamiat", ur: "اسلامیات" },
+  { en: "Pakistan Studies", ur: "مطالعہ پاکستان" },
+  { en: "Social Studies", ur: "مطالعہ معاشرت" },
+  { en: "Tarjuma-tul-Quran", ur: "ترجمۃ القرآن" },
+  { en: "Nazra Quran", ur: "ناظرہ قرآن" },
+  { en: "Arabic", ur: "عربی" },
+  { en: "History", ur: "تاریخ" },
+  { en: "Geography", ur: "جغرافیہ" },
+  { en: "Drawing / Art", ur: "ڈرائنگ" },
+  { en: "Health & Physical Education", ur: "صحت و جسمانی تعلیم" },
+  { en: "Home Economics", ur: "ہوم اکنامکس" },
+  { en: "Library", ur: "لائبریری" },
+];
 
 const DAY_LABEL: Record<"en" | "ur", Record<Day, string>> = {
   en: { Mon: "Monday", Tue: "Tuesday", Wed: "Wednesday", Thu: "Thursday", Fri: "Friday", Sat: "Saturday", Sun: "Sunday" },
@@ -33,6 +60,8 @@ const T = {
   break: { en: "Break", ur: "وقفہ" },
   teacher: { en: "Teacher", ur: "استاد" },
   totalPeriods: { en: "Total periods", ur: "کل پیریڈ" },
+  total: { en: "Total", ur: "کل" },
+  weekly: { en: "Weekly total", ur: "ہفتہ وار کل" },
   classTeacher: { en: "Class teacher", ur: "انچارج" },
   principal: { en: "Principal", ur: "پرنسپل" },
   timetable: { en: "Timetable", ur: "ٹائم ٹیبل" },
@@ -72,10 +101,11 @@ function genTimes(count: number, start: string, mins: number, breakAfter: number
 const DEFAULT_STATE = (): State => {
   const periods = genTimes(8, "08:00", 40, 4, 30);
   return {
-    school: "", session: "2026-27", lang: "en",
+    school: "", session: "2026-27", lang: "en", paper: "A4",
     days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
     periods,
     classes: [{ id: uid(), name: "Class 9-A", incharge: "", cells: {} }],
+    teachers: [],
     activeClass: "", view: "class",
   };
 };
@@ -89,7 +119,7 @@ export function TimetableMaker() {
   useEffect(() => {
     try {
       const raw = localStorage.getItem(KEY);
-      if (raw) { const s = JSON.parse(raw) as State; if (s.periods?.length && s.classes?.length) setSt(s); }
+      if (raw) { const s = JSON.parse(raw) as State; if (s.periods?.length && s.classes?.length) setSt({ ...DEFAULT_STATE(), ...s }); }
     } catch { /* ignore */ }
     setLoaded(true);
   }, []);
@@ -104,6 +134,26 @@ export function TimetableMaker() {
   };
 
   const teachPeriods = st.periods.filter((p) => !p.isBreak);
+
+  // Pick-lists (datalists): subjects = preset 6–12 list + any custom typed; teachers = all names typed so far.
+  const subjectOptions = useMemo(() => {
+    const s = new Set<string>();
+    SUBJECTS.forEach((x) => { s.add(x.en); s.add(x.ur); });
+    for (const c of st.classes) for (const k in c.cells) { const v = c.cells[k].subject?.trim(); if (v) s.add(v); }
+    return [...s];
+  }, [st.classes]);
+  const teacherOptions = useMemo(() => {
+    const s = new Set<string>();
+    (st.teachers ?? []).forEach((t) => { if (t.trim()) s.add(t.trim()); });
+    for (const c of st.classes) for (const k in c.cells) { const v = c.cells[k].teacher?.trim(); if (v) s.add(v); }
+    return [...s].sort();
+  }, [st.classes, st.teachers]);
+  const [newTeacher, setNewTeacher] = useState("");
+  const addTeacher = () => {
+    const t = newTeacher.trim();
+    if (t && !(st.teachers ?? []).some((x) => x.toLowerCase() === t.toLowerCase())) setSt((s) => ({ ...s, teachers: [...(s.teachers ?? []), t] }));
+    setNewTeacher("");
+  };
 
   // Clash set: same teacher in two places in the same day+period.
   const clashes = useMemo(() => {
@@ -133,6 +183,20 @@ export function TimetableMaker() {
     return [...map.values()].sort((a, b) => a.name.localeCompare(b.name));
   }, [st.classes, st.days, teachPeriods]);
 
+  // Conflicts: a teacher placed in two classes at the same day + period.
+  const clashList = useMemo(() => {
+    const out: { teacher: string; day: Day; period: string; classes: string[] }[] = [];
+    for (const t of teachers) for (const key in t.grid) {
+      const items = t.grid[key];
+      if (items.length > 1) {
+        const [d, pid] = key.split("|");
+        const p = st.periods.find((x) => x.id === pid);
+        out.push({ teacher: t.name, day: d as Day, period: p ? periodLabel(st.periods, p, st.lang) : "", classes: items.map((i) => i.className) });
+      }
+    }
+    return out;
+  }, [teachers, st.periods, st.lang]);
+
   const rtl = st.lang === "ur";
 
   // ---------- printable grid for one class ----------
@@ -159,8 +223,8 @@ export function TimetableMaker() {
               const clash = isClash(d, p.id, cell.teacher);
               if (editable) return (
                 <td key={p.id} className={clash ? "tt-clash" : ""}>
-                  <input className="tt-sub" value={cell.subject} placeholder="Subject" onChange={(e) => setCell(d, p.id, { subject: e.target.value })} />
-                  <input className="tt-tea" value={cell.teacher} placeholder={lbl("teacher", st.lang)} onChange={(e) => setCell(d, p.id, { teacher: e.target.value })} />
+                  <input className="tt-sub" list="tt-subjects" value={cell.subject} placeholder="Subject ▾" onChange={(e) => setCell(d, p.id, { subject: e.target.value })} />
+                  <input className="tt-tea" list="tt-teachers" value={cell.teacher} placeholder={`${lbl("teacher", st.lang)} ▾`} onChange={(e) => setCell(d, p.id, { teacher: e.target.value })} />
                 </td>
               );
               return (
@@ -194,6 +258,9 @@ export function TimetableMaker() {
 
   return (
     <div className="ttm">
+      <style>{`@page { size: ${st.paper} landscape; margin: 8mm; }`}</style>
+      <datalist id="tt-subjects">{subjectOptions.map((s) => <option key={s} value={s} />)}</datalist>
+      <datalist id="tt-teachers">{teacherOptions.map((t) => <option key={t} value={t} />)}</datalist>
       {/* ---------------- Controls (not printed) ---------------- */}
       <div className="tt-controls no-print">
         <div className="tt-row">
@@ -208,6 +275,13 @@ export function TimetableMaker() {
               <option value="en">English</option>
               <option value="ur">اردو</option>
               <option value="both">Both / دونوں</option>
+            </select>
+          </label>
+          <label className="tt-field tt-sm"><span>Paper size</span>
+            <select value={st.paper} onChange={(e) => setSt((s) => ({ ...s, paper: e.target.value as Paper }))}>
+              <option value="A4">A4</option>
+              <option value="Legal">Legal</option>
+              <option value="Letter">Letter</option>
             </select>
           </label>
           <button type="button" className="tt-btn tt-print-btn" onClick={() => window.print()}>🖨️ Print / Save PDF</button>
@@ -271,6 +345,27 @@ export function TimetableMaker() {
           </div>
         </div>
 
+        {/* Teachers — no preset list; the school adds its own names (English or Urdu). */}
+        <div className="tt-field">
+          <span>Teachers (add your own, English or Urdu)</span>
+          <div className="tt-row tt-mini">
+            <input value={newTeacher} placeholder="Teacher name / استاد کا نام" onChange={(e) => setNewTeacher(e.target.value)}
+              onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); addTeacher(); } }} style={{ flex: "1 1 220px", padding: "9px 11px", border: "1px solid #cfd6d2", borderRadius: 9 }} />
+            <button type="button" className="tt-btn sm" onClick={addTeacher}>+ Add teacher</button>
+          </div>
+          {(st.teachers ?? []).length > 0 && (
+            <div className="tt-classes" style={{ marginTop: 8 }}>
+              {st.teachers.map((t) => (
+                <span key={t} className="tt-classbtn" style={{ cursor: "default" }}>
+                  {t}
+                  <button type="button" className="tt-x" style={{ marginLeft: 6 }} onClick={() => setSt((s) => ({ ...s, teachers: s.teachers.filter((x) => x !== t) }))}>✕</button>
+                </span>
+              ))}
+            </div>
+          )}
+          <p className="tt-hint" style={{ margin: "6px 0 0" }}>These names appear in the teacher dropdown in every box. You can also just type a name in a box.</p>
+        </div>
+
         <div className="tt-views">
           {(["class", "school", "teacher"] as View[]).map((v) => (
             <button key={v} type="button" className={`tt-viewbtn ${st.view === v ? "on" : ""}`} onClick={() => setSt((s) => ({ ...s, view: v }))}>
@@ -278,7 +373,22 @@ export function TimetableMaker() {
             </button>
           ))}
         </div>
+        <p className="tt-hint">
+          In each box, pick a <b>subject</b> and a <b>teacher</b> from the list, or just type a new one — it is added to the list for next time.
+          Subjects for classes 6–12 are built in, in English and Urdu. Leave a box empty for a free period.
+        </p>
       </div>
+
+      {clashList.length > 0 && (
+        <div className="tt-clashbar no-print">
+          <b>⚠ {clashList.length} clash{clashList.length > 1 ? "es" : ""} — a teacher is in two classes at the same time:</b>
+          <ul>
+            {clashList.map((c, i) => (
+              <li key={i}>{c.teacher} — {dayLbl(c.day, st.lang)}, {c.period}: {c.classes.join(" & ")}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {/* ---------------- Printable preview ---------------- */}
       <div className={`tt-preview ${rtl ? "rtl" : ""}`} dir={rtl ? "rtl" : "ltr"}>
@@ -314,6 +424,7 @@ export function TimetableMaker() {
                         <div className="tt-ptime">{fmt(p.start)}–{fmt(p.end)}</div>
                       </th>
                     ))}
+                    <th className="tt-total">{lbl("total", st.lang)}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -332,9 +443,17 @@ export function TimetableMaker() {
                           </td>
                         );
                       })}
+                      <td className="tt-total">{teachPeriods.filter((p) => (t.grid[cellKey(d, p.id)] ?? []).length > 0).length}</td>
                     </tr>
                   ))}
                 </tbody>
+                <tfoot>
+                  <tr>
+                    <th className="tt-day">{lbl("weekly", st.lang)}</th>
+                    <td colSpan={st.periods.length} />
+                    <td className="tt-total">{t.count}</td>
+                  </tr>
+                </tfoot>
               </table>
               <SheetFoot />
             </section>
