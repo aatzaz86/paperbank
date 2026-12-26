@@ -169,5 +169,6 @@
 @keyframes tt-pop { from { transform: translate(-50%, 10px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
 .tt-print-btn { white-space: nowrap; }
 .tt-urchk { align-self: flex-end; padding-bottom: 9px; white-space: nowrap; }
+.tt-urchk2 { margin-left: 10px; font-weight: 400; font-size: 12px; color: #5a6b63; display: inline-flex; align-items: center; gap: 4px; }
 .tt-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; margin: 16px 0 6px; }
 @media (max-width: 760px) { .tt-actions { justify-content: stretch; } .tt-actions .tt-btn { flex: 1; } }

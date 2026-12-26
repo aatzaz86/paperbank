@@ -320,7 +320,6 @@ export function TimetableMaker() {
             <input value={st.school} onChange={(e) => setSt((s) => ({ ...s, school: e.target.value }))} placeholder="e.g. GHS Dharowali" />
           </label>
           <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.schoolUr} onChange={(e) => setSt((s) => ({ ...s, schoolUr: e.target.checked }))} /> School name in Urdu</label>
-          <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.teacherUr} onChange={(e) => setSt((s) => ({ ...s, teacherUr: e.target.checked }))} /> Teacher names in Urdu</label>
           <label className="tt-field tt-sm"><span>Session</span>
             <input value={st.session} onChange={(e) => setSt((s) => ({ ...s, session: e.target.value }))} />
           </label>
@@ -383,7 +382,9 @@ export function TimetableMaker() {
         </div>
 
         <div className="tt-field">
-          <span>Teachers (add your own, English or Urdu)</span>
+          <span>Teachers (add your own, English or Urdu)
+            <label className="tt-chk tt-urchk2"><input type="checkbox" checked={st.teacherUr} onChange={(e) => setSt((s) => ({ ...s, teacherUr: e.target.checked }))} /> show in Urdu</label>
+          </span>
           <div className="tt-row tt-mini">
             <input value={newTeacher} placeholder="Teacher name / استاد کا نام" onChange={(e) => setNewTeacher(e.target.value)}
               onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); addTeacher(); } }} style={{ flex: "1 1 220px", padding: "9px 11px", border: "1px solid #cfd6d2", borderRadius: 9 }} />
@@ -392,7 +393,7 @@ export function TimetableMaker() {
           {(st.teachers ?? []).length > 0 && (
             <div className="tt-classes" style={{ marginTop: 8 }}>
               {st.teachers.map((t) => (
-                <span key={t} className="tt-classbtn" style={{ cursor: "default" }}>{t}
+                <span key={t} className="tt-classbtn" style={{ cursor: "default" }}>{st.teacherUr ? toUr(t) : t}
                   <button type="button" className="tt-x" style={{ marginLeft: 6 }} onClick={() => setSt((s) => ({ ...s, teachers: s.teachers.filter((x) => x !== t) }))}>✕</button>
                 </span>
               ))}
