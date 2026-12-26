@@ -12,7 +12,7 @@ const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] as const;
 type Day = (typeof DAYS)[number];
 
 interface Period { id: string; start: string; end: string; isBreak: boolean }
-interface Entry { subject: string; teacher: string; days: number[] }   // days = 1-based indices into the selected days
+interface Entry { subject: string; teacher: string; days: string }   // days = range text over selected days, e.g. "1-5", "1-3,5"
 interface Klass { id: string; name: string; incharge: string; periods: Record<string, Entry[]> }
 interface State {
   school: string; session: string; lang: Lang; paper: Paper;
@@ -100,7 +100,16 @@ export function TimetableMaker() {
   const [st, setSt] = useState<State>(DEFAULT_STATE);
   const [loaded, setLoaded] = useState(false);
   useEffect(() => {
-    try { const raw = localStorage.getItem(KEY); if (raw) { const s = JSON.parse(raw) as State; if (s.periods?.length && s.classes?.length) setSt({ ...DEFAULT_STATE(), ...s }); } } catch { /* ignore */ }
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw) {
+        const s = JSON.parse(raw) as State;
+        // Migrate older drafts where a cell's days were stored as a number array.
+        for (const c of s.classes ?? []) for (const pid in c.periods ?? {}) for (const e of c.periods[pid])
+          if (Array.isArray((e as { days: unknown }).days)) (e as { days: string }).days = dayRangeStr((e as unknown as { days: number[] }).days);
+        if (s.periods?.length && s.classes?.length) setSt({ ...DEFAULT_STATE(), ...s });
+      }
+    } catch { /* ignore */ }
     setLoaded(true);
   }, []);
   useEffect(() => { if (loaded) try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* ignore */ } }, [st, loaded]);
@@ -113,7 +122,7 @@ export function TimetableMaker() {
   const setEntry = (classId: string, pid: string, idx: number, patch: Partial<Entry>) =>
     setSt((s) => ({ ...s, classes: s.classes.map((c) => c.id !== classId ? c : { ...c, periods: { ...c.periods, [pid]: (c.periods[pid] ?? []).map((e, i) => i === idx ? { ...e, ...patch } : e) } }) }));
   const addEntry = (classId: string, pid: string) =>
-    setSt((s) => ({ ...s, classes: s.classes.map((c) => c.id !== classId ? c : { ...c, periods: { ...c.periods, [pid]: [...(c.periods[pid] ?? []), { subject: "", teacher: "", days: Array.from({ length: N }, (_, i) => i + 1) }] } }) }));
+    setSt((s) => ({ ...s, classes: s.classes.map((c) => c.id !== classId ? c : { ...c, periods: { ...c.periods, [pid]: [...(c.periods[pid] ?? []), { subject: "", teacher: "", days: `1-${s.days.length}` }] } }) }));
   const removeEntry = (classId: string, pid: string, idx: number) =>
     setSt((s) => ({ ...s, classes: s.classes.map((c) => c.id !== classId ? c : { ...c, periods: { ...c.periods, [pid]: (c.periods[pid] ?? []).filter((_, i) => i !== idx) } }) }));
 
@@ -140,7 +149,7 @@ export function TimetableMaker() {
   const slots = useMemo(() => {
     const out: { className: string; pid: string; dayIdx: number; subject: string; teacher: string }[] = [];
     for (const c of st.classes) for (const p of teachPeriods) for (const e of entriesOf(c, p.id))
-      for (const di of e.days) if (di >= 1 && di <= N && (e.teacher.trim() || e.subject.trim()))
+      for (const di of parseRange(e.days, N)) if (e.teacher.trim() || e.subject.trim())
         out.push({ className: c.name, pid: p.id, dayIdx: di, subject: e.subject.trim(), teacher: e.teacher.trim() });
     return out;
   }, [st.classes, teachPeriods, N]);
@@ -298,7 +307,7 @@ export function TimetableMaker() {
                 {st.classes.length > 1 && <button type="button" className="tt-x" onClick={() => setSt((s) => { const classes = s.classes.filter((x) => x.id !== c.id); return { ...s, classes, activeClass: classes[0].id }; })}>✕</button>}
               </span>
             ))}
-            <button type="button" className="tt-btn sm" onClick={() => setSt((s) => { const id = uid(); return { ...s, classes: [...s.classes, { id, name: `Class ${s.classes.length + 1}`, incharge: "", periods: {} }] }; })}>+ Add class</button>
+            <button type="button" className="tt-btn sm tt-addclass" onClick={() => setSt((s) => { const id = uid(); return { ...s, classes: [...s.classes, { id, name: `Class ${s.classes.length + 1}`, incharge: "", periods: {} }] }; })}>+ Add class</button>
           </div>
         </div>
 
@@ -358,13 +367,13 @@ export function TimetableMaker() {
                       return (
                         <td key={p.id} className="tt-wscell">
                           {entries.map((e, i) => (
-                            <div key={i} className={`tt-entry ${isClash(e.days[0] ?? 1, p.id, e.teacher) ? "tt-clash" : ""}`}>
+                            <div key={i} className={`tt-entry ${isClash(parseRange(e.days, N)[0] ?? 1, p.id, e.teacher) ? "tt-clash" : ""}`}>
                               <input className="tt-sub" list="tt-subjects" value={e.subject} placeholder="Subject ▾" onChange={(ev) => setEntry(c.id, p.id, i, { subject: ev.target.value })} />
                               <input className="tt-tea" list="tt-teachers" value={e.teacher} placeholder={`${lbl("teacher", st.lang)} ▾`} onChange={(ev) => setEntry(c.id, p.id, i, { teacher: ev.target.value })} />
                               <span className="tt-entryfoot">
                                 <span className="tt-dlabel no-print">days</span>
-                                <input className="tt-days" list="tt-dayranges" value={dayRangeStr(e.days)} title="Which days? e.g. 1-5 for the whole week, or 1-3 for the first three days"
-                                  onChange={(ev) => setEntry(c.id, p.id, i, { days: parseRange(ev.target.value, N) })} />
+                                <input className="tt-dayrange" list="tt-dayranges" value={e.days} placeholder={`1-${N}`} title="Which days? Type e.g. 1-5 for the whole week, 1-3 for the first three days, or 1-3,5"
+                                  onChange={(ev) => setEntry(c.id, p.id, i, { days: ev.target.value })} />
                                 {entries.length > 1 && <button type="button" className="tt-x no-print" onClick={() => removeEntry(c.id, p.id, i)}>✕</button>}
                               </span>
                             </div>
@@ -401,7 +410,7 @@ export function TimetableMaker() {
                     <th className="tt-day">{dayLbl(d, st.lang)}</th>
                     {st.periods.map((p) => {
                       if (p.isBreak) return di === 0 ? <td key={p.id} rowSpan={st.days.length} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td> : null;
-                      const e = entriesOf(active, p.id).find((x) => x.days.includes(di + 1));
+                      const e = entriesOf(active, p.id).find((x) => parseRange(x.days, N).includes(di + 1));
                       const clash = e ? isClash(di + 1, p.id, e.teacher) : false;
                       return (
                         <td key={p.id} className={clash ? "tt-clash" : ""}>
