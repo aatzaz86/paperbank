@@ -41,7 +41,7 @@
 .tt-viewbtn.on { background: var(--gold, #F2C94C); border-color: var(--gold, #F2C94C); color: #0B1410; }
 
 /* ---- Preview / sheets ---- */
-.tt-preview { margin-top: 20px; }
+.tt-preview { margin-top: 20px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .tt-preview.rtl { direction: rtl; }
 .tt-sheet { background: #fff; border: 1px solid #e4e8e6; border-radius: 14px; padding: 20px; margin-bottom: 20px; box-shadow: 0 10px 30px -26px rgba(0,0,0,.35); }
 .tt-sheethead { text-align: center; margin-bottom: 12px; }
@@ -54,12 +54,12 @@
 .tt-grid thead th { background: #0B1410; color: #fff; font-size: 12px; }
 .tt-corner { background: #0B1410 !important; color: #fff; width: 86px; }
 .tt-day { background: #f0f3f1; font-weight: 700; color: #16201b; width: 92px; }
-.tt-grid thead th:not(.tt-corner):not(.tt-break) { min-width: 82px; }
+.tt-grid thead th:not(.tt-corner):not(.tt-break) { min-width: 92px; }
 .tt-pname { font-weight: 800; font-size: 13.5px; }
-.tt-ptime { font-weight: 700; font-size: 11.5px; color: #fff; white-space: nowrap; }
-.tt-break { background: #ffe9a8 !important; color: #5a4100 !important; width: 84px; font-weight: 800; }
+.tt-ptime { font-weight: 700; font-size: 11px; color: #fff; white-space: normal; line-height: 1.25; }
+.tt-break { background: #ffe9a8 !important; color: #5a4100 !important; width: 96px; min-width: 96px; font-weight: 800; }
 .tt-break .tt-pname { color: #5a4100 !important; font-size: 14px; }
-.tt-break .tt-ptime { color: #5a4100 !important; font-size: 11px; white-space: nowrap; }
+.tt-break .tt-ptime { color: #5a4100 !important; font-size: 10.5px; white-space: normal; }
 .tt-breakcell { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 800; letter-spacing: 2px; font-size: 20px; }
 .tt-clash { background: #ffe3e3 !important; outline: 2px solid #e23; outline-offset: -2px; }
 
@@ -75,10 +75,21 @@
 .tt-sign { display: flex; gap: 22px; font-size: 13px; color: #16201b; }
 .tt-brand { font-size: 12px; color: #8a978f; }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
+  .tt-main { padding: 12px 8px 32px; }
+  .tt-controls { padding: 12px; }
   .tt-field.tt-sm { flex: 1 1 120px; }
+  .tt-print-btn { margin-left: 0; width: 100%; }
+  .tt-viewbtn { font-size: 12px; padding: 9px 6px; }
+  /* The timetable grid stays full size and scrolls sideways instead of squashing. */
+  .tt-preview { border: 1px solid #e4e8e6; border-radius: 12px; }
+  .tt-grid { min-width: 720px; }
+  .tt-grid.tt-mini { min-width: 560px; }
   .tt-grid th, .tt-grid td { font-size: 11px; padding: 3px; }
+  .tt-grid thead th:not(.tt-corner):not(.tt-break) { min-width: 78px; }
+  .tt-scrollhint { display: block; }
 }
+.tt-scrollhint { display: none; font-size: 12.5px; color: #8a978f; margin: 0 0 6px; }
 
 .tt-total { background: #f0f3f1; font-weight: 800; width: 48px; }
 .tt-ws .tt-day { width: 70px; font-weight: 800; }

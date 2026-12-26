@@ -45,11 +45,12 @@ const T = {
 const lbl = (k: keyof typeof T, lang: Lang) => (lang === "both" ? `${T[k].en} / ${T[k].ur}` : T[k][lang === "ur" ? "ur" : "en"]);
 const dayLbl = (d: Day, lang: Lang) => (lang === "both" ? `${DAY_LABEL.en[d]} / ${DAY_LABEL.ur[d]}` : DAY_LABEL[lang === "ur" ? "ur" : "en"][d]);
 const fmt = (t: string) => { if (!t) return ""; const [h, m] = t.split(":").map(Number); const ap = h < 12 ? "AM" : "PM"; return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${ap}`; };
-// Compact range like "9:20–10:00a" so period headers stay the same height.
+// Time range with full AM/PM, e.g. "8:00–8:40 AM" or "11:50 AM – 12:30 PM".
 const fmtRange = (s: string, e: string) => {
   if (!s || !e) return "";
-  const f = (t: string) => { const [h, m] = t.split(":").map(Number); return `${h % 12 || 12}:${String(m).padStart(2, "0")}${h < 12 ? "a" : "p"}`; };
-  return `${f(s)}–${f(e)}`;
+  const pr = (t: string) => { const [h, m] = t.split(":").map(Number); return { hm: `${h % 12 || 12}:${String(m).padStart(2, "0")}`, ap: h < 12 ? "AM" : "PM" }; };
+  const a = pr(s), b = pr(e);
+  return a.ap === b.ap ? `${a.hm}–${b.hm} ${b.ap}` : `${a.hm} ${a.ap} – ${b.hm} ${b.ap}`;
 };
 const uid = () => Math.random().toString(36).slice(2, 9);
 const periodLabel = (periods: Period[], p: Period, lang: Lang) =>
@@ -86,13 +87,16 @@ function genTimes(count: number, start: string, mins: number, breakAfter: number
   return out;
 }
 
-const DEFAULT_STATE = (): State => ({
-  school: "", session: "2026-27", lang: "en", paper: "A4",
-  days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-  periods: genTimes(8, "08:00", 40, 4, 30),
-  classes: [{ id: uid(), name: "6th", incharge: "", periods: {} }],
-  teachers: [], activeClass: "", view: "school",
-});
+const DEFAULT_STATE = (): State => {
+  const id = uid();
+  return {
+    school: "", session: "2026-27", lang: "en", paper: "A4",
+    days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    periods: genTimes(8, "08:00", 40, 4, 30),
+    classes: [{ id, name: "6th", incharge: "", periods: {} }],
+    teachers: [], activeClass: id, view: "school",
+  };
+};
 
 const KEY = "pb_timetable_v2";
 
@@ -107,7 +111,10 @@ export function TimetableMaker() {
         // Migrate older drafts where a cell's days were stored as a number array.
         for (const c of s.classes ?? []) for (const pid in c.periods ?? {}) for (const e of c.periods[pid])
           if (Array.isArray((e as { days: unknown }).days)) (e as { days: string }).days = dayRangeStr((e as unknown as { days: number[] }).days);
-        if (s.periods?.length && s.classes?.length) setSt({ ...DEFAULT_STATE(), ...s });
+        if (s.periods?.length && s.classes?.length) {
+          if (!s.classes.some((c) => c.id === s.activeClass)) s.activeClass = s.classes[0].id;
+          setSt({ ...DEFAULT_STATE(), ...s });
+        }
       }
     } catch { /* ignore */ }
     setLoaded(true);
@@ -353,6 +360,7 @@ export function TimetableMaker() {
       )}
 
       {/* ---------------- Preview ---------------- */}
+      <p className="tt-scrollhint no-print">↔ Swipe the table sideways to see all periods (or turn your phone sideways).</p>
       <div className={`tt-preview ${rtl ? "rtl" : ""}`} dir={rtl ? "rtl" : "ltr"}>
         {/* ① WHOLE SCHOOL — editable: rows = classes, cols = periods */}
         {st.view === "school" && (
