@@ -155,6 +155,34 @@ export function TimetableMaker() {
   const [newTeacher, setNewTeacher] = useState("");
   const addTeacher = () => { const t = newTeacher.trim(); if (t && !(st.teachers ?? []).some((x) => x.toLowerCase() === t.toLowerCase())) setSt((s) => ({ ...s, teachers: [...(s.teachers ?? []), t] })); setNewTeacher(""); };
 
+  // Save the current view as a black-and-white PDF (download), matching the chosen paper size.
+  const [pdfBusy, setPdfBusy] = useState(false);
+  const savePdf = async () => {
+    setPdfBusy(true);
+    const wrap = document.querySelector<HTMLElement>(".tt-preview");
+    try {
+      if (!wrap) return;
+      const jsMod = await import("jspdf");
+      const JsPDF = (jsMod as { jsPDF?: typeof import("jspdf").jsPDF; default?: typeof import("jspdf").jsPDF }).jsPDF ?? (jsMod as { default: typeof import("jspdf").jsPDF }).default;
+      const h2c = (await import("html2canvas-pro")).default;
+      wrap.classList.add("tt-bw");
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      const sheets = Array.from(wrap.querySelectorAll<HTMLElement>(".tt-sheet"));
+      const format = st.paper.toLowerCase();
+      const pdf = new JsPDF({ orientation: "landscape", unit: "pt", format });
+      const pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight(), M = 16;
+      for (let i = 0; i < sheets.length; i++) {
+        const canvas = await h2c(sheets[i], { scale: 2, backgroundColor: "#ffffff" });
+        const img = canvas.toDataURL("image/jpeg", 0.92);
+        let w = pw - M * 2, h = (canvas.height * w) / canvas.width;
+        if (h > ph - M * 2) { h = ph - M * 2; w = (canvas.width * h) / canvas.height; }
+        if (i > 0) pdf.addPage(format, "landscape");
+        pdf.addImage(img, "JPEG", (pw - w) / 2, M, w, h);
+      }
+      pdf.save(`${(st.school || "Timetable").trim()} timetable.pdf`);
+    } catch { if (wrap) window.print(); } finally { if (wrap) wrap.classList.remove("tt-bw"); setPdfBusy(false); }
+  };
+
   // ---- Flatten every slot (one per class × period × teaching-day) for teacher view + clash detection ----
   const slots = useMemo(() => {
     const out: { className: string; pid: string; dayIdx: number; subject: string; teacher: string }[] = [];
@@ -272,7 +300,8 @@ export function TimetableMaker() {
               <option value="A4">A4</option><option value="Legal">Legal</option><option value="Letter">Letter</option>
             </select>
           </label>
-          <button type="button" className="tt-btn tt-print-btn" onClick={() => window.print()}>🖨️ Print / Save PDF</button>
+          <button type="button" className="tt-btn tt-print-btn" onClick={savePdf} disabled={pdfBusy}>{pdfBusy ? "… PDF" : "📄 Save PDF"}</button>
+          <button type="button" className="tt-btn tt-print-btn" onClick={() => window.print()}>🖨️ Print</button>
         </div>
 
         <div className="tt-row">
