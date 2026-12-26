@@ -47,6 +47,9 @@ const SUBJECTS: { en: string; ur: string }[] = [
   { en: "Geography", ur: "جغرافیہ" },
   { en: "Drawing / Art", ur: "ڈرائنگ" },
   { en: "Health & Physical Education", ur: "صحت و جسمانی تعلیم" },
+  { en: "Agriculture", ur: "زراعت" },
+  { en: "Sports", ur: "کھیل" },
+  { en: "Daras-e-Quran", ur: "درسِ قرآن" },
   { en: "Home Economics", ur: "ہوم اکنامکس" },
   { en: "Library", ur: "لائبریری" },
 ];
@@ -214,11 +217,11 @@ export function TimetableMaker() {
         </tr>
       </thead>
       <tbody>
-        {st.days.map((d) => (
+        {st.days.map((d, ri) => (
           <tr key={d}>
             <th className="tt-day">{dayLbl(d, st.lang)}</th>
             {st.periods.map((p) => {
-              if (p.isBreak) return <td key={p.id} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td>;
+              if (p.isBreak) return ri === 0 ? <td key={p.id} rowSpan={st.days.length} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td> : null;
               const cell = c.cells[cellKey(d, p.id)] ?? { subject: "", teacher: "" };
               const clash = isClash(d, p.id, cell.teacher);
               if (editable) return (
@@ -231,6 +234,74 @@ export function TimetableMaker() {
                 <td key={p.id} className={clash ? "tt-clash" : ""}>
                   {cell.subject && <div className="tt-sub-r">{cell.subject}</div>}
                   {cell.teacher && <div className="tt-tea-r">{cell.teacher}</div>}
+                </td>
+              );
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+
+  // Copy the first selected day's row to every other day (fast fill for a same-every-day school).
+  const copyWeek = () => {
+    const d0 = st.days[0];
+    const cells = { ...active.cells };
+    for (const p of st.periods) {
+      const src = active.cells[cellKey(d0, p.id)];
+      for (const d of st.days) if (d !== d0) { if (src) cells[cellKey(d, p.id)] = { ...src }; else delete cells[cellKey(d, p.id)]; }
+    }
+    setActive({ cells });
+  };
+
+  // Compile a class+period across the week into day-range groups:
+  // e.g. "Computer (1-3)" + "Sports (4-5)" when the days differ; no range label when it is the same all week.
+  const compileCell = (c: Klass, pid: string) => {
+    const groups: { subject: string; teacher: string; start: number; end: number }[] = [];
+    st.days.forEach((d, i) => {
+      const cell = c.cells[cellKey(d, pid)] ?? { subject: "", teacher: "" };
+      const prev = groups[groups.length - 1];
+      if (prev && prev.subject === cell.subject && prev.teacher === cell.teacher) prev.end = i + 1;
+      else groups.push({ subject: cell.subject, teacher: cell.teacher, start: i + 1, end: i + 1 });
+    });
+    return groups.filter((g) => g.subject.trim() || g.teacher.trim());
+  };
+  const rangeLabel = (g: { start: number; end: number }) =>
+    g.start === 1 && g.end === st.days.length ? "" : g.start === g.end ? `${g.start}` : `${g.start}-${g.end}`;
+
+  // ---------- whole-school sheet: rows = classes, columns = periods ----------
+  const WholeSchoolGrid = () => (
+    <table className="tt-grid tt-ws">
+      <thead>
+        <tr>
+          <th className="tt-corner">{lbl("class", st.lang)}</th>
+          {st.periods.map((p) => (
+            <th key={p.id} className={p.isBreak ? "tt-break" : ""}>
+              <div className="tt-pname">{periodLabel(st.periods, p, st.lang)}</div>
+              <div className="tt-ptime">{fmt(p.start)}–{fmt(p.end)}</div>
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {st.classes.map((c, ri) => (
+          <tr key={c.id}>
+            <th className="tt-day">{c.name}</th>
+            {st.periods.map((p) => {
+              if (p.isBreak) return ri === 0 ? <td key={p.id} rowSpan={st.classes.length} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td> : null;
+              const groups = compileCell(c, p.id);
+              return (
+                <td key={p.id}>
+                  {groups.map((g, i) => {
+                    const r = rangeLabel(g);
+                    const clash = isClash(st.days[g.start - 1], p.id, g.teacher);
+                    return (
+                      <div key={i} className={`tt-grp ${clash ? "tt-clash" : ""}`}>
+                        {g.subject && <div className="tt-sub-r">{g.subject}{r && <span className="tt-range"> ({r})</span>}</div>}
+                        {g.teacher && <div className="tt-tea-r">{g.teacher}</div>}
+                      </div>
+                    );
+                  })}
                 </td>
               );
             })}
@@ -339,6 +410,9 @@ export function TimetableMaker() {
             <label className="tt-field"><span>Class teacher (incharge)</span>
               <input value={active.incharge} onChange={(e) => setActive({ incharge: e.target.value })} />
             </label>
+            {st.days.length > 1 && (
+              <button type="button" className="tt-btn sm ghost" title="Copy the first day's row to every day" onClick={copyWeek}>⧉ Copy {DAY_LABEL.en[st.days[0]].slice(0, 3)} → all days</button>
+            )}
             {st.classes.length > 1 && (
               <button type="button" className="tt-btn sm ghost" onClick={() => setSt((s) => { const classes = s.classes.filter((c) => c.id !== active.id); return { ...s, classes, activeClass: classes[0].id }; })}>Delete this class</button>
             )}
@@ -400,13 +474,17 @@ export function TimetableMaker() {
           </section>
         )}
 
-        {st.view === "school" && st.classes.map((c) => (
-          <section className="tt-sheet" key={c.id}>
-            <SheetHead sub={`${c.name} — ${lbl("timetable", st.lang)}`} />
-            <ClassGrid c={c} editable={false} />
-            <SheetFoot c={c} />
+        {st.view === "school" && (
+          <section className="tt-sheet">
+            <SheetHead sub={lbl("timetable", st.lang)} />
+            <p className="tt-wsnote no-print">
+              Rows are classes, columns are periods. Each box is filled from the <b>Class view</b>. When a class has a
+              different subject on different days, both show with the day numbers, e.g. “Computer (1-3), Sports (4-5)”.
+            </p>
+            <WholeSchoolGrid />
+            <SheetFoot />
           </section>
-        ))}
+        )}
 
         {st.view === "teacher" && (
           teachers.length === 0 ? (
@@ -428,11 +506,11 @@ export function TimetableMaker() {
                   </tr>
                 </thead>
                 <tbody>
-                  {st.days.map((d) => (
+                  {st.days.map((d, ri) => (
                     <tr key={d}>
                       <th className="tt-day">{dayLbl(d, st.lang)}</th>
                       {st.periods.map((p) => {
-                        if (p.isBreak) return <td key={p.id} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td>;
+                        if (p.isBreak) return ri === 0 ? <td key={p.id} rowSpan={st.days.length} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td> : null;
                         const items = t.grid[cellKey(d, p.id)] ?? [];
                         const clash = items.length > 1;
                         return (
