@@ -139,6 +139,13 @@ export function App() {
   // Grammar & Composition book, every MCQ, etc.), building the paper in the board's own structure.
   const langChoices = (sl: Slot): QItem[] => (paper?.layout === "lang" && catalog ? langSlotChoices(catalog, paper, sl.key) : []);
   const langChoose = (k: string, id: string) => { if (paper?.layout === "lang" && catalog && basePaper) setOverride({ base: basePaper, paper: chooseLang(paper, catalog, k, id) }); };
+  // Task papers: show where each question is from (on screen only), so a mixed paper is easy to read and it is
+  // clear nothing comes from an ALP-skipped lesson (those are never picked).
+  const taskTag = (i: QItem): string | null => {
+    const where = i.ch == null ? "" : i.ch === 0 ? "Grammar & Composition" : `Lesson ${i.ch}`;
+    const src = pickTag(i);
+    return [where, src].filter(Boolean).join(" · ") || null;
+  };
 
   // On every step/view change, bring the top of the paper tool into view AFTER the new screen has
   // rendered (so a shorter screen can't leave the marketing hero filling the viewport). Running this in
@@ -379,7 +386,7 @@ export function App() {
               long: p.long.filter((lp) => lp.a !== id && lp.b !== id),
             }));
           }}
-          tagFor={pickTag}
+          tagFor={isTaskPattern(pattern) ? taskTag : pickTag}
           extra={paper.layout === "lang" ? undefined :
             <fieldset>
               <legend>Paper rules</legend>
@@ -414,7 +421,7 @@ export function App() {
           onNew={() => setSeed(newSeed())}
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topicsOfChapters(catalog, testChs), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           choicesFor={langChoices} onChoose={langChoose}
-          tagFor={pickTag}
+          tagFor={isTaskPattern(pattern) ? taskTag : pickTag}
           extra={paper.layout === "lang" ? undefined :
             <fieldset>
               <legend>Test size and rules</legend>
@@ -451,7 +458,7 @@ export function App() {
           onNew={() => setSeed(newSeed())}
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapSlot(paper, boardBank!, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           choicesFor={langChoices} onChoose={langChoose}
-          tagFor={pickTag}
+          tagFor={isTaskPattern(pattern) ? taskTag : pickTag}
           extra={
             catalog.oldPapers.length === 0 ? undefined : <fieldset>
               <legend>Questions from</legend>
@@ -502,7 +509,7 @@ export function App() {
           onNew={() => setSeed(newSeed())} newLabel="Remix again"
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, liveTopicKeys(catalog), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           choicesFor={langChoices} onChoose={langChoose}
-          tagFor={pickTag}
+          tagFor={isTaskPattern(pattern) ? taskTag : pickTag}
           notes={<p className="draft">Each question was swapped for another one from the same chapter and topic. Questions that are not in the 2027 syllabus were replaced with ones that are.{paper.warnings.length ? ` ${paper.warnings.join(" ")}` : ""}</p>}
         />
       </>
