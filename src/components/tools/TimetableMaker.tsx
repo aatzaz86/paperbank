@@ -3,7 +3,7 @@
 // teacher-wise sheets build themselves from it. Each box can hold more than one entry with a day
 // range (e.g. Computer for days 1-3, Sports for 4-5). English / Urdu / Both. Saved in the browser.
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 type Lang = "en" | "ur" | "both";
 type View = "school" | "class" | "teacher";
@@ -45,6 +45,12 @@ const T = {
 const lbl = (k: keyof typeof T, lang: Lang) => (lang === "both" ? `${T[k].en} / ${T[k].ur}` : T[k][lang === "ur" ? "ur" : "en"]);
 const dayLbl = (d: Day, lang: Lang) => (lang === "both" ? `${DAY_LABEL.en[d]} / ${DAY_LABEL.ur[d]}` : DAY_LABEL[lang === "ur" ? "ur" : "en"][d]);
 const fmt = (t: string) => { if (!t) return ""; const [h, m] = t.split(":").map(Number); const ap = h < 12 ? "AM" : "PM"; return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${ap}`; };
+// Compact range like "9:20–10:00a" so period headers stay the same height.
+const fmtRange = (s: string, e: string) => {
+  if (!s || !e) return "";
+  const f = (t: string) => { const [h, m] = t.split(":").map(Number); return `${h % 12 || 12}:${String(m).padStart(2, "0")}${h < 12 ? "a" : "p"}`; };
+  return `${f(s)}–${f(e)}`;
+};
 const uid = () => Math.random().toString(36).slice(2, 9);
 const periodLabel = (periods: Period[], p: Period, lang: Lang) =>
   p.isBreak ? lbl("break", lang) : `${lbl("period", lang)} ${periods.filter((x) => !x.isBreak).indexOf(p) + 1}`;
@@ -171,6 +177,19 @@ export function TimetableMaker() {
     return [...m.values()];
   }, [slots, clashKeys, st.periods, st.lang]);
 
+  // Pop-up warning the moment a teacher clash appears.
+  const [toast, setToast] = useState("");
+  const prevClash = useRef(0);
+  useEffect(() => {
+    if (!loaded) return;
+    if (clashList.length > prevClash.current && clashList.length > 0) {
+      const c = clashList[0];
+      setToast(`⚠ ${c.teacher} is already booked at this time in ${c.classes.join(" & ")}. Please change it.`);
+    }
+    prevClash.current = clashList.length;
+  }, [clashList, loaded]);
+  useEffect(() => { if (!toast) return; const t = setTimeout(() => setToast(""), 6000); return () => clearTimeout(t); }, [toast]);
+
   const rtl = st.lang === "ur";
 
   const PeriodHead = () => (
@@ -179,7 +198,7 @@ export function TimetableMaker() {
       {st.periods.map((p) => (
         <th key={p.id} className={p.isBreak ? "tt-break" : ""}>
           <div className="tt-pname">{periodLabel(st.periods, p, st.lang)}</div>
-          {!p.isBreak && <div className="tt-ptime">{fmt(p.start)}–{fmt(p.end)}</div>}
+          <div className="tt-ptime">{fmtRange(p.start, p.end)}</div>
         </th>
       ))}
       {st.view === "teacher" && <th className="tt-total">{lbl("total", st.lang)}</th>}
@@ -208,6 +227,12 @@ export function TimetableMaker() {
       <datalist id="tt-subjects">{subjectOptions.map((s) => <option key={s} value={s} />)}</datalist>
       <datalist id="tt-teachers">{teacherOptions.map((t) => <option key={t} value={t} />)}</datalist>
       <datalist id="tt-dayranges">{rangeOptions.map((r) => <option key={r} value={r} />)}</datalist>
+      {toast && (
+        <div className="tt-toast no-print" role="alert">
+          <span>{toast}</span>
+          <button type="button" onClick={() => setToast("")}>✕</button>
+        </div>
+      )}
 
       {/* ---------------- Controls ---------------- */}
       <div className="tt-controls no-print">
@@ -337,7 +362,8 @@ export function TimetableMaker() {
                               <input className="tt-sub" list="tt-subjects" value={e.subject} placeholder="Subject ▾" onChange={(ev) => setEntry(c.id, p.id, i, { subject: ev.target.value })} />
                               <input className="tt-tea" list="tt-teachers" value={e.teacher} placeholder={`${lbl("teacher", st.lang)} ▾`} onChange={(ev) => setEntry(c.id, p.id, i, { teacher: ev.target.value })} />
                               <span className="tt-entryfoot">
-                                <input className="tt-days" list="tt-dayranges" value={dayRangeStr(e.days)} title="Days, e.g. 1-5 or 1-3"
+                                <span className="tt-dlabel no-print">days</span>
+                                <input className="tt-days" list="tt-dayranges" value={dayRangeStr(e.days)} title="Which days? e.g. 1-5 for the whole week, or 1-3 for the first three days"
                                   onChange={(ev) => setEntry(c.id, p.id, i, { days: parseRange(ev.target.value, N) })} />
                                 {entries.length > 1 && <button type="button" className="tt-x no-print" onClick={() => removeEntry(c.id, p.id, i)}>✕</button>}
                               </span>
