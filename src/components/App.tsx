@@ -7,9 +7,9 @@ import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, 
 import { buildCustomPaper, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
-import type { BoardPattern, ChapterInfo, Paper, QItem } from "@/lib/types";
+import type { BoardPattern, ChapterInfo, Paper, QItem, Slot } from "@/lib/types";
 import type { Catalog } from "@/lib/catalog";
-import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, longKinds, langRemix, swapLang } from "@/lib/lang";
+import { buildLangCustom, chooseLang, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, langSlotChoices, longKinds, langRemix, swapLang } from "@/lib/lang";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
 import { PaperScreen } from "./PaperScreen";
@@ -135,6 +135,10 @@ export function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc, testChs, testSize, testOpts, typeChs]);
   const paper = override && override.base === basePaper ? override.paper : basePaper;
+  // Task papers: let the teacher choose the exact question for a slot (every letter/essay/story from the
+  // Grammar & Composition book, every MCQ, etc.), building the paper in the board's own structure.
+  const langChoices = (sl: Slot): QItem[] => (paper?.layout === "lang" && catalog ? langSlotChoices(catalog, paper, sl.key) : []);
+  const langChoose = (k: string, id: string) => { if (paper?.layout === "lang" && catalog && basePaper) setOverride({ base: basePaper, paper: chooseLang(paper, catalog, k, id) }); };
 
   // On every step/view change, bring the top of the paper tool into view AFTER the new screen has
   // rendered (so a shorter screen can't leave the marketing hero filling the viewport). Running this in
@@ -364,6 +368,7 @@ export function App() {
           paper={paper} catalog={catalog} subjectLabel={book.label}
           onBack={() => go("questions")} backLabel="Edit questions"
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topics, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          choicesFor={langChoices} onChoose={langChoose}
           onRemove={(k) => {
             const id = paper.sections.flatMap((s) => s.slots).find((sl) => sl.key === k)?.pick;
             if (!id) return;
@@ -408,6 +413,7 @@ export function App() {
           onBack={() => go("tests")} backLabel="Change test"
           onNew={() => setSeed(newSeed())}
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, topicsOfChapters(catalog, testChs), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          choicesFor={langChoices} onChoose={langChoose}
           tagFor={pickTag}
           extra={paper.layout === "lang" ? undefined :
             <fieldset>
@@ -444,6 +450,7 @@ export function App() {
           onBack={() => go("home")} backLabel={book.label}
           onNew={() => setSeed(newSeed())}
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapSlot(paper, boardBank!, k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          choicesFor={langChoices} onChoose={langChoose}
           tagFor={pickTag}
           extra={
             catalog.oldPapers.length === 0 ? undefined : <fieldset>
@@ -494,6 +501,7 @@ export function App() {
           onBack={() => go("oldpaper")} backLabel={`Board paper ${paperLabel(op.id)}`}
           onNew={() => setSeed(newSeed())} newLabel="Remix again"
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, liveTopicKeys(catalog), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
+          choicesFor={langChoices} onChoose={langChoose}
           tagFor={pickTag}
           notes={<p className="draft">Each question was swapped for another one from the same chapter and topic. Questions that are not in the 2027 syllabus were replaced with ones that are.{paper.warnings.length ? ` ${paper.warnings.join(" ")}` : ""}</p>}
         />

@@ -1,7 +1,7 @@
 "use client";
 // Shared paper screen: settings on the left (school, set, answer key, extras), the live paper on the right.
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import type { Paper, QItem } from "@/lib/types";
+import type { Paper, QItem, Slot } from "@/lib/types";
 import type { Catalog } from "@/lib/catalog";
 import { loadSchool, saveSchool, SET_NAMES, type SchoolDetails } from "@/lib/school";
 import { paperDocx, paperPdf, printBlocked, printPaper, saveFile } from "@/lib/exportFiles";
@@ -26,6 +26,10 @@ interface Props {
   onSwap?: (slotKey: string) => boolean;
   /** Remove a question from the paper (custom paper only). */
   onRemove?: (slotKey: string) => void;
+  /** Task papers: options for a slot (same kind), so the teacher can choose the exact letter/essay/etc. */
+  choicesFor?: (slot: Slot) => QItem[];
+  /** Task papers: put a chosen question into a slot. */
+  onChoose?: (slotKey: string, qId: string) => void;
   onNew?: () => void;
   newLabel?: string;
   tagFor?: (item: QItem) => string | null;
@@ -37,7 +41,7 @@ interface Props {
   fullMarks?: number;
 }
 
-export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onRemove, onNew, newLabel = "New questions", tagFor, notes, extra, actions, fullMarks }: Props) {
+export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onBack, backLabel, onSwap, onRemove, choicesFor, onChoose, onNew, newLabel = "New questions", tagFor, notes, extra, actions, fullMarks }: Props) {
   // This screen only appears after a click, never during the static build, so reading saved details here is safe.
   const [school, setSchool] = useState<SchoolDetails>(loadSchool);
   const [set, setSet] = useState(0);
@@ -221,7 +225,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         {notes && !printView && <div className="notes no-print">{notes}</div>}
         <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
-          onSwap={printView ? undefined : swap} onRemove={printView ? undefined : onRemove} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
+          onSwap={printView ? undefined : swap} onRemove={printView ? undefined : onRemove} choicesFor={printView ? undefined : choicesFor} onChoose={printView ? undefined : onChoose} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
           fit={setup.fit ? { obj: fit.obj, subj: fit.subj } : undefined} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>

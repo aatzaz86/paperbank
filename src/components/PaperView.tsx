@@ -17,6 +17,10 @@ interface Props {
   showKey: boolean;
   onSwap?: (slotKey: string) => void;
   onRemove?: (slotKey: string) => void;
+  /** Task papers: the list of questions the teacher may choose from for a slot (same kind/unit). */
+  choicesFor?: (slot: Slot) => QItem[];
+  /** Task papers: put a specific chosen question into a slot. */
+  onChoose?: (slotKey: string, qId: string) => void;
   /** Optional on-screen label for a question (never printed), e.g. "Board 2025 · asked 3×". */
   tagFor?: (item: QItem) => string | null;
   /** Print "Paper A/B/C/D" in the heading (only when the teacher uses sets). */
@@ -46,10 +50,22 @@ function Missing({ slot }: { slot: Slot }) {
   return <span className="missing">Chapter {slot.ch} · {what}: not in the question bank yet</span>;
 }
 
-function SwapButton({ slot, onSwap, onRemove }: { slot: Slot; onSwap?: (k: string) => void; onRemove?: (k: string) => void }) {
-  if (!slot.pick || (!onSwap && !onRemove)) return null;
+function choiceText(q: QItem): string {
+  const t = (q.q ?? "").replace(/\s+/g, " ").trim();
+  return t.length > 70 ? `${t.slice(0, 69)}…` : t || q.id;
+}
+
+function SwapButton({ slot, onSwap, onRemove, choicesFor, onChoose }: { slot: Slot; onSwap?: (k: string) => void; onRemove?: (k: string) => void; choicesFor?: (slot: Slot) => QItem[]; onChoose?: (slotKey: string, qId: string) => void }) {
+  if (!slot.pick || (!onSwap && !onRemove && !onChoose)) return null;
+  const choices = onChoose && choicesFor ? choicesFor(slot) : [];
   return (
     <>
+      {onChoose && choices.length > 1 && (
+        <select className="choose no-print" value={slot.pick} aria-label="Choose which question goes here"
+          onChange={(e) => onChoose(slot.key, e.target.value)} title="Choose from the book">
+          {choices.map((q) => <option key={q.id} value={q.id}>{choiceText(q)}</option>)}
+        </select>
+      )}
       {onSwap && (
         <button type="button" className="swap no-print" onClick={() => onSwap(slot.key)} aria-label="Swap this question for another from the same chapter">
           Swap
@@ -64,7 +80,7 @@ function SwapButton({ slot, onSwap, onRemove }: { slot: Slot; onSwap?: (k: strin
   );
 }
 
-export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, onRemove, tagFor, showSet = true, lang = "en", keyLang, ur = () => undefined, teacher = false, fit }: Props) {
+export function PaperView({ paper, index, school, set, subjectLabel, showKey, onSwap, onRemove, choicesFor, onChoose, tagFor, showSet = true, lang = "en", keyLang, ur = () => undefined, teacher = false, fit }: Props) {
   const get = (id: string | null) => (id ? index.get(id) : undefined);
   const isUr = lang === "ur", isBoth = lang === "both";
   /** A heading or label in the paper's language; "both" puts English and Urdu side by side. */
@@ -159,7 +175,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                     </>
                   ) : <Missing slot={sl} />}
                 </div>
-                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
               </div>
             </li>
           );
@@ -179,7 +195,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
               <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
               <div className="row">
                 <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : <Missing slot={sl} />}</div>
-                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
               </div>
             </li>
           );
@@ -201,7 +217,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             <span>{s.slots.length > 1 ? `(${partLabel(sl.part)})` : ""}</span>
             <span>{q ? <>{text(q.q)} {tag(q)}</> : <Missing slot={sl} />}</span>
             <span className="mk">({sl.marks})</span>
-            <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+            <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
           </div>
         );
       })}
@@ -225,7 +241,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
               <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
               <div className="row">
                 <div className="txt">{q ? <>{text(q.q)} {tag(q)}</> : sl ? <Missing slot={sl} /> : null}</div>
-                {sl && <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />}
+                {sl && <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />}
               </div>
             </li>
           );
@@ -268,7 +284,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                     </>
                   ) : <Missing slot={sl} />}
                 </div>
-                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+                <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
               </div>
             </li>
           );
@@ -318,7 +334,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                   </>
                 )}
               </div>
-              <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+              <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
             </div>
           </div>
         );
@@ -331,7 +347,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             <span>({"abcdefgh"[n]})</span>
             <span>{q ? <>{q.q} {tag(q)}</> : <Missing slot={sl} />}</span>
             <span />
-            <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+            <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
           </div>
         );
       });
@@ -346,7 +362,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                 <span className="qn"><bdi dir="ltr">({roman(n + 1)})</bdi></span>
                 <div className="row">
                   <div className="txt">{q ? <>{itemText(q)} {tag(q)}</> : <Missing slot={sl} />}</div>
-                  <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} />
+                  <SwapButton slot={sl} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
                 </div>
               </li>
             );
@@ -363,7 +379,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
             <p className="center"><u><b>Alternate question for Foreign / English-medium candidates</b></u></p>
             <div className="row">
               <div className="txt"><b>{s.label} {s.alt.title}</b> {altQ ? <>“{altQ.q}” {tag(altQ)}</> : <Missing slot={s.alt.slot} />}</div>
-              <SwapButton slot={s.alt.slot} onSwap={onSwap} onRemove={onRemove} />
+              <SwapButton slot={s.alt.slot} onSwap={onSwap} onRemove={onRemove} choicesFor={choicesFor} onChoose={onChoose} />
             </div>
           </div>
         )}

@@ -139,6 +139,26 @@ export function swapLang(paper: Paper, cat: Catalog, pattern: BoardPattern, slot
   return { paper: { ...paper, sections }, swapped };
 }
 
+/** All the questions the teacher can choose from for one slot of a task paper: same kind, same unit(s) as the
+ * slot (so a letter slot lists every letter, an essay slot every essay, from the Grammar & Composition book). */
+export function langSlotChoices(cat: Catalog, paper: Paper, slotKey: string): QItem[] {
+  for (const s of paper.sections) {
+    const sl = s.slots.find((x) => x.key === slotKey) ?? (s.alt?.slot.key === slotKey ? s.alt.slot : undefined);
+    if (sl && sl.kind) {
+      const got = poolOf(cat, sl.type as "mcq" | "short", sl.kind, sl.units?.length ? sl.units : []);
+      return got.length ? got : (sl.pick ? [cat.byId.get(sl.pick)!].filter(Boolean) : []);
+    }
+  }
+  return [];
+}
+
+/** Put a specific question the teacher chose into a slot of a task paper. */
+export function chooseLang(paper: Paper, cat: Catalog, slotKey: string, qId: string): Paper {
+  const set = (sl: Slot): Slot => (sl.key === slotKey ? { ...sl, pick: qId, ch: cat.byId.get(qId)?.ch ?? sl.ch } : sl);
+  const sections = paper.sections.map((s) => ({ ...s, slots: s.slots.map(set), alt: s.alt ? { ...s.alt, slot: set(s.alt.slot) } : undefined }));
+  return { ...paper, sections };
+}
+
 // ---------- Make your own paper (task subjects): the teacher's picks, grouped by kind of question
 
 /** Heading of a group of one kind of question in a paper the teacher builds; "choice" = attempt one of them. */
