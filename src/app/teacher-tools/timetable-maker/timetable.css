@@ -168,3 +168,6 @@
 .tt-toast button { background: rgba(255,255,255,.2); border: 0; color: #fff; border-radius: 7px; width: 26px; height: 26px; cursor: pointer; font-size: 14px; }
 @keyframes tt-pop { from { transform: translate(-50%, 10px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
 .tt-print-btn { white-space: nowrap; }
+.tt-urchk { align-self: flex-end; padding-bottom: 9px; white-space: nowrap; }
+.tt-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; margin: 16px 0 6px; }
+@media (max-width: 760px) { .tt-actions { justify-content: stretch; } .tt-actions .tt-btn { flex: 1; } }

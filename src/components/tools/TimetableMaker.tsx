@@ -4,6 +4,7 @@
 // range (e.g. Computer for days 1-3, Sports for 4-5). English / Urdu / Both. Saved in the browser.
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { toUrdu } from "@/lib/urdu";
 
 type Lang = "en" | "ur" | "both";
 type View = "school" | "class" | "teacher";
@@ -15,7 +16,7 @@ interface Period { id: string; start: string; end: string; isBreak: boolean }
 interface Entry { subject: string; teacher: string; days: string }   // days = range text over selected days, e.g. "1-5", "1-3,5"
 interface Klass { id: string; name: string; incharge: string; periods: Record<string, Entry[]> }
 interface State {
-  school: string; session: string; lang: Lang; paper: Paper;
+  school: string; session: string; lang: Lang; paper: Paper; schoolUr: boolean;
   days: Day[]; periods: Period[]; classes: Klass[]; teachers: string[];
   activeClass: string; view: View;
 }
@@ -90,7 +91,7 @@ function genTimes(count: number, start: string, mins: number, breakAfter: number
 const DEFAULT_STATE = (): State => {
   const id = uid();
   return {
-    school: "", session: "2026-27", lang: "en", paper: "A4",
+    school: "", session: "2026-27", lang: "en", paper: "A4", schoolUr: false,
     days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
     periods: genTimes(8, "08:00", 40, 4, 30),
     classes: [{ id, name: "6th", incharge: "", periods: {} }],
@@ -122,6 +123,10 @@ export function TimetableMaker() {
   useEffect(() => { if (loaded) try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* ignore */ } }, [st, loaded]);
 
   const N = st.days.length;
+  // Transliterate English text to Urdu (leave text that is already Urdu/Arabic as-is).
+  const toUr = (s: string) => (s && !/[\u0600-\u06FF]/.test(s) ? toUrdu(s) : s);
+  // What to show for subjects/teachers/class names: Urdu when the paper language is Urdu.
+  const dsp = (s: string) => (s && st.lang === "ur" ? toUr(s) : s);
   const active = st.classes.find((c) => c.id === st.activeClass) ?? st.classes[0];
   const setActive = (patch: Partial<Klass>) => setSt((s) => ({ ...s, classes: s.classes.map((c) => (c.id === active.id ? { ...c, ...patch } : c)) }));
   const entriesOf = (c: Klass, pid: string) => c.periods[pid] ?? [];
@@ -160,19 +165,22 @@ export function TimetableMaker() {
   const savePdf = async () => {
     setPdfBusy(true);
     const wrap = document.querySelector<HTMLElement>(".tt-preview");
+    const sheets = wrap ? Array.from(wrap.querySelectorAll<HTMLElement>(".tt-sheet")) : [];
     try {
-      if (!wrap) return;
+      if (!wrap || !sheets.length) return;
       const jsMod = await import("jspdf");
       const JsPDF = (jsMod as { jsPDF?: typeof import("jspdf").jsPDF; default?: typeof import("jspdf").jsPDF }).jsPDF ?? (jsMod as { default: typeof import("jspdf").jsPDF }).default;
       const h2c = (await import("html2canvas-pro")).default;
-      wrap.classList.add("tt-bw");
-      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-      const sheets = Array.from(wrap.querySelectorAll<HTMLElement>(".tt-sheet"));
       const format = st.paper.toLowerCase();
       const pdf = new JsPDF({ orientation: "landscape", unit: "pt", format });
       const pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight(), M = 16;
       for (let i = 0; i < sheets.length; i++) {
+        // Put the black-and-white class ON the sheet being captured (html2canvas clones only this
+        // element, so rules keyed to a parent would be lost).
+        sheets[i].classList.add("tt-bw");
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
         const canvas = await h2c(sheets[i], { scale: 2, backgroundColor: "#ffffff" });
+        sheets[i].classList.remove("tt-bw");
         const img = canvas.toDataURL("image/jpeg", 0.92);
         let w = pw - M * 2, h = (canvas.height * w) / canvas.width;
         if (h > ph - M * 2) { h = ph - M * 2; w = (canvas.width * h) / canvas.height; }
@@ -180,7 +188,7 @@ export function TimetableMaker() {
         pdf.addImage(img, "JPEG", (pw - w) / 2, M, w, h);
       }
       pdf.save(`${(st.school || "Timetable").trim()} timetable.pdf`);
-    } catch { if (wrap) window.print(); } finally { if (wrap) wrap.classList.remove("tt-bw"); setPdfBusy(false); }
+    } catch { window.print(); } finally { sheets.forEach((s) => s.classList.remove("tt-bw")); setPdfBusy(false); }
   };
 
   // ---- Flatten every slot (one per class × period × teaching-day) for teacher view + clash detection ----
@@ -254,7 +262,7 @@ export function TimetableMaker() {
 
   const SheetHead = ({ sub }: { sub?: string }) => (
     <div className="tt-sheethead">
-      <h2>{st.school || "School Name"}</h2>
+      <h2>{st.school ? (st.schoolUr ? toUr(st.school) : st.school) : "School Name"}</h2>
       <p>{sub ? sub : ""}{st.session ? `${sub ? " · " : ""}${lbl("session", st.lang)}: ${st.session}` : ""}</p>
     </div>
   );
@@ -287,6 +295,7 @@ export function TimetableMaker() {
           <label className="tt-field"><span>School name</span>
             <input value={st.school} onChange={(e) => setSt((s) => ({ ...s, school: e.target.value }))} placeholder="e.g. GHS Dharowali" />
           </label>
+          <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.schoolUr} onChange={(e) => setSt((s) => ({ ...s, schoolUr: e.target.checked }))} /> School name in Urdu</label>
           <label className="tt-field tt-sm"><span>Session</span>
             <input value={st.session} onChange={(e) => setSt((s) => ({ ...s, session: e.target.value }))} />
           </label>
@@ -389,6 +398,10 @@ export function TimetableMaker() {
       )}
 
       {/* ---------------- Preview ---------------- */}
+      <div className="tt-actions no-print">
+        <button type="button" className="tt-btn tt-print-btn" onClick={savePdf} disabled={pdfBusy}>{pdfBusy ? "… PDF" : "📄 Save PDF"}</button>
+        <button type="button" className="tt-btn tt-print-btn" onClick={() => window.print()}>🖨️ Print</button>
+      </div>
       <p className="tt-scrollhint no-print">↔ Swipe the table sideways to see all periods (or turn your phone sideways).</p>
       <div className={`tt-preview ${rtl ? "rtl" : ""}`} dir={rtl ? "rtl" : "ltr"}>
         {/* ① WHOLE SCHOOL — editable: rows = classes, cols = periods */}
@@ -400,7 +413,7 @@ export function TimetableMaker() {
               <tbody>
                 {st.classes.map((c, ri) => (
                   <tr key={c.id}>
-                    <th className="tt-day">{c.name}</th>
+                    <th className="tt-day">{dsp(c.name)}</th>
                     {st.periods.map((p) => {
                       if (p.isBreak) return ri === 0 ? <td key={p.id} rowSpan={st.classes.length} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td> : null;
                       const entries = entriesOf(c, p.id);
@@ -419,8 +432,8 @@ export function TimetableMaker() {
                                 </span>
                               </span>
                               <span className="tt-read">
-                                {e.subject && <div className="tt-sub-r">{e.subject}</div>}
-                                {e.teacher && <div className="tt-tea-r">{e.teacher}</div>}
+                                {e.subject && <div className="tt-sub-r">{dsp(e.subject)}</div>}
+                                {e.teacher && <div className="tt-tea-r">{dsp(e.teacher)}</div>}
                                 <div className="tt-range">{dayRangeStr(entryDays(e))}</div>
                               </span>
                             </div>
@@ -461,8 +474,8 @@ export function TimetableMaker() {
                       const clash = e ? isClash(di + 1, p.id, e.teacher) : false;
                       return (
                         <td key={p.id} className={clash ? "tt-clash" : ""}>
-                          {e?.subject && <div className="tt-sub-r">{e.subject}</div>}
-                          {e?.teacher && <div className="tt-tea-r">{e.teacher}</div>}
+                          {e?.subject && <div className="tt-sub-r">{dsp(e.subject)}</div>}
+                          {e?.teacher && <div className="tt-tea-r">{dsp(e.teacher)}</div>}
                         </td>
                       );
                     })}
@@ -484,7 +497,7 @@ export function TimetableMaker() {
               <div className="tt-tcards">
                 {teachers.map((t) => (
                   <div className="tt-tcard" key={t.name}>
-                    <div className="tt-tcardhead"><b>{t.name}</b><span>{lbl("totalPeriods", st.lang)}: {t.count}</span></div>
+                    <div className="tt-tcardhead"><b>{dsp(t.name)}</b><span>{lbl("totalPeriods", st.lang)}: {t.count}</span></div>
                     <table className="tt-grid tt-mini">
                       <thead>
                         <tr>
@@ -507,7 +520,7 @@ export function TimetableMaker() {
                               const items = t.grid[`${di + 1}|${p.id}`] ?? [];
                               return (
                                 <td key={p.id} className={items.length > 1 ? "tt-clash" : ""}>
-                                  {items.map((it, i) => <div key={i} className="tt-sub-r">{it.className}{it.subject ? ` · ${it.subject}` : ""}</div>)}
+                                  {items.map((it, i) => <div key={i} className="tt-sub-r">{dsp(it.className)}{it.subject ? ` · ${dsp(it.subject)}` : ""}</div>)}
                                 </td>
                               );
                             })}
