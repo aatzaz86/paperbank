@@ -255,7 +255,7 @@ export function TimetableMaker() {
   const SheetHead = ({ sub }: { sub?: string }) => (
     <div className="tt-sheethead">
       <h2>{st.school || "School Name"}</h2>
-      <p>{st.session && `${lbl("session", st.lang)}: ${st.session}`}{sub ? ` — ${sub}` : ""}</p>
+      <p>{sub ? sub : ""}{st.session ? `${sub ? " · " : ""}${lbl("session", st.lang)}: ${st.session}` : ""}</p>
     </div>
   );
   const SheetFoot = ({ c }: { c?: Klass }) => (
@@ -482,7 +482,12 @@ export function TimetableMaker() {
                       <thead>
                         <tr>
                           <th className="tt-corner">{lbl("period", st.lang)}</th>
-                          {st.periods.map((p) => <th key={p.id} className={p.isBreak ? "tt-break" : ""}>{p.isBreak ? "•" : periodLabel(st.periods, p, st.lang).replace(/\D/g, "")}</th>)}
+                          {st.periods.map((p) => (
+                            <th key={p.id} className={p.isBreak ? "tt-break" : ""}>
+                              <div className="tt-pname">{p.isBreak ? lbl("break", st.lang) : `P${teachPeriods.indexOf(p) + 1}`}</div>
+                              <div className="tt-ptime">{fmtRange(p.start, p.end)}</div>
+                            </th>
+                          ))}
                           <th className="tt-total">{lbl("total", st.lang)}</th>
                         </tr>
                       </thead>

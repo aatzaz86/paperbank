@@ -60,7 +60,7 @@
 .tt-break { background: #ffe9a8 !important; color: #5a4100 !important; width: 96px; min-width: 96px; font-weight: 800; }
 .tt-break .tt-pname { color: #5a4100 !important; font-size: 14px; }
 .tt-break .tt-ptime { color: #5a4100 !important; font-size: 10.5px; white-space: normal; }
-.tt-breakcell { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 800; letter-spacing: 2px; font-size: 20px; }
+.tt-breakcell { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 900; letter-spacing: 4px; font-size: 30px; text-transform: uppercase; }
 .tt-clash { background: #ffe3e3 !important; outline: 2px solid #e23; outline-offset: -2px; }
 
 .tt-grid td input { width: 100%; border: 0; background: transparent; text-align: center; padding: 2px; color: #111; font-weight: 700; font-size: 15px; }
@@ -149,6 +149,11 @@
 .tt-bw .tt-clash { outline: 2px solid #000 !important; }
 .tt-bw .tt-addentry, .tt-bw .tt-dlabel, .tt-bw .tt-x { display: none !important; }
 .tt-bw .tt-sheet { box-shadow: none; border: 0; }
+/* Keep every cell's text centred in the PDF (inputs can drift otherwise). */
+.tt-bw .tt-grid td, .tt-bw .tt-grid td input, .tt-bw .tt-sub, .tt-bw .tt-tea, .tt-bw .tt-sub-r, .tt-bw .tt-tea-r, .tt-bw .tt-dayrange { text-align: center !important; }
+.tt-bw .tt-entry, .tt-bw .tt-wscell { text-align: center !important; }
+.tt-bw .tt-entryfoot { justify-content: center !important; }
+.tt-bw .tt-dayrange { border: 0 !important; background: transparent !important; width: auto !important; }
 .tt-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 9999; background: #b3261e; color: #fff; padding: 12px 16px; border-radius: 12px; box-shadow: 0 16px 40px -14px rgba(0,0,0,.5); display: flex; align-items: center; gap: 14px; max-width: 92vw; font-weight: 600; font-size: 14.5px; animation: tt-pop .18s ease; }
 .tt-toast button { background: rgba(255,255,255,.2); border: 0; color: #fff; border-radius: 7px; width: 26px; height: 26px; cursor: pointer; font-size: 14px; }
 @keyframes tt-pop { from { transform: translate(-50%, 10px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
