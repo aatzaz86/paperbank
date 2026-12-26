@@ -1,6 +1,6 @@
 "use client";
 // App flow: Board → Class → Book → (Make your own paper: Topics → Questions → Paper) | Board paper 2027 | Old papers.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, boardLabel as boardNameFor, paperLabel as paperNameFor, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
 import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
@@ -136,16 +136,24 @@ export function App() {
   }, [catalog, book, pattern, view, seed, picks, opts, oldId, boardSrc, testChs, testSize, testOpts, typeChs]);
   const paper = override && override.base === basePaper ? override.paper : basePaper;
 
-  const go = (v: View) => {
-    setOverride(null);
-    setView(v);
-    // Scroll to the top of the paper tool (not the whole page), so the generator page's
-    // marketing hero above the app doesn't grab the view on every step change.
-    if (typeof document !== "undefined") {
+  // On every step/view change, bring the top of the paper tool into view AFTER the new screen has
+  // rendered (so a shorter screen can't leave the marketing hero filling the viewport). Running this in
+  // an effect, not inside the click handler, fixes the jump where the page landed on the hero and the
+  // user had to scroll down again.
+  const firstView = useRef(true);
+  useEffect(() => {
+    if (firstView.current) { firstView.current = false; return; }
+    if (typeof document === "undefined") return;
+    requestAnimationFrame(() => {
       const el = document.getElementById("pk-top");
       if (el) el.scrollIntoView({ block: "start" });
       else window.scrollTo?.(0, 0);
-    }
+    });
+  }, [view]);
+
+  const go = (v: View) => {
+    setOverride(null);
+    setView(v);
   };
   const reset = () => { setBook(null); setView("home"); setTopics(new Set()); setPicks(EMPTY); setOverride(null); setExerciseMode(false); };
 
