@@ -178,6 +178,8 @@
 .tt-tchip-ur { width: 110px; border: 1px solid #e0e6e2; border-radius: 7px; padding: 4px 7px; font-size: 14px; background: #fafdfb; }
 .tt-tchip-ur:focus { outline: 1px solid var(--gold, #F2C94C); background: #fffbe9; }
 .tt-tchip.on { border-color: var(--gold, #F2C94C); box-shadow: 0 0 0 2px #fff3cc; }
+.tt-schoolur { margin-top: 4px; }
+.tt-schoolur-in { font-size: 16px; }
 .tt-urkbd-wrap { margin-top: 10px; }
 .tt-urkbd { margin-top: 8px; border: 1px solid #e0e6e2; border-radius: 10px; padding: 10px; background: #f7faf8; }
 .tt-urkbd-tip { font-size: 12px; color: #5a6b63; margin-bottom: 8px; }

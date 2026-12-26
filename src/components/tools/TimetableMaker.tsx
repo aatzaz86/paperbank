@@ -3,8 +3,26 @@
 // teacher-wise sheets build themselves from it. Each box can hold more than one entry with a day
 // range (e.g. Computer for days 1-3, Sports for 4-5). English / Urdu / Both. Saved in the browser.
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { toUrdu } from "@/lib/urdu";
+
+// Shared on-screen Urdu keyboard (for phones without an Urdu keyboard).
+const UR_LETTERS = "ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ".split(" ");
+const applyUrKey = (cur: string, ch: string) => (ch === "⌫" ? cur.slice(0, -1) : ch === "␣" ? cur + " " : ch === "✕" ? "" : cur + ch);
+function UrduKbd({ tip, disabled, onKey }: { tip: ReactNode; disabled?: boolean; onKey: (ch: string) => void }) {
+  const press = (ch: string) => (e: React.MouseEvent) => { e.preventDefault(); onKey(ch); };
+  return (
+    <div className="tt-urkbd">
+      <div className="tt-urkbd-tip">{tip}</div>
+      <div className="tt-urkbd-keys">
+        {UR_LETTERS.map((k) => <button type="button" key={k} className="tt-urk" disabled={disabled} onMouseDown={press(k)}>{k}</button>)}
+        <button type="button" className="tt-urk wide" disabled={disabled} onMouseDown={press("␣")}>space</button>
+        <button type="button" className="tt-urk wide" disabled={disabled} onMouseDown={press("⌫")}>⌫</button>
+        <button type="button" className="tt-urk wide" disabled={disabled} onMouseDown={press("✕")}>clear</button>
+      </div>
+    </div>
+  );
+}
 
 type Lang = "en" | "ur" | "both";
 type View = "school" | "class" | "teacher";
@@ -16,7 +34,7 @@ interface Period { id: string; start: string; end: string; isBreak: boolean }
 interface Entry { subject: string; teacher: string; days: string }   // days = range text over selected days, e.g. "1-5", "1-3,5"
 interface Klass { id: string; name: string; incharge: string; periods: Record<string, Entry[]> }
 interface State {
-  school: string; session: string; lang: Lang; paper: Paper; schoolUr: boolean; teacherUr: boolean;
+  school: string; session: string; lang: Lang; paper: Paper; schoolUr: boolean; schoolUrText?: string; teacherUr: boolean;
   days: Day[]; periods: Period[]; classes: Klass[]; teachers: string[];
   tUr?: Record<string, string>;
   activeClass: string; view: View;
@@ -112,7 +130,7 @@ function genTimes(count: number, start: string, mins: number, breakAfter: number
 const DEFAULT_STATE = (): State => {
   const id = uid();
   return {
-    school: "", session: "2026-27", lang: "en", paper: "A4", schoolUr: false, teacherUr: false,
+    school: "", session: "2026-27", lang: "en", paper: "A4", schoolUr: false, schoolUrText: "", teacherUr: false,
     days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
     periods: genTimes(8, "08:00", 40, 4, 30),
     classes: [{ id, name: "6th", incharge: "", periods: {} }],
@@ -186,6 +204,9 @@ export function TimetableMaker() {
   const [newTeacher, setNewTeacher] = useState("");
   const [focusTea, setFocusTea] = useState<string | null>(null);
   const [showUrKbd, setShowUrKbd] = useState(false);
+  const [showUrKbdS, setShowUrKbdS] = useState(false);
+  const curSchoolUr = () => (st.schoolUrText !== undefined && st.schoolUrText !== "" ? st.schoolUrText : toUr(st.school));
+  const typeSchoolUr = (ch: string) => setSt((s) => ({ ...s, schoolUrText: applyUrKey(s.schoolUrText !== undefined && s.schoolUrText !== "" ? s.schoolUrText : toUr(s.school), ch) }));
   const curTeaUr = (t: string) => (st.tUr && st.tUr[t] !== undefined ? st.tUr[t] : toUr(t));
   const typeUr = (ch: string) => {
     if (!focusTea) return;
@@ -309,7 +330,7 @@ export function TimetableMaker() {
 
   const SheetHead = ({ sub }: { sub?: string }) => (
     <div className="tt-sheethead">
-      <h2>{st.school ? (st.schoolUr ? toUr(st.school) : st.school) : "School Name"}</h2>
+      <h2>{st.school ? (st.schoolUr ? (st.schoolUrText || toUr(st.school)) : st.school) : "School Name"}</h2>
       <p>{sub ? sub : ""}{st.session ? `${sub ? " · " : ""}${lbl("session", st.lang)}: ${st.session}` : ""}</p>
     </div>
   );
@@ -343,6 +364,16 @@ export function TimetableMaker() {
             <input value={st.school} onChange={(e) => setSt((s) => ({ ...s, school: e.target.value }))} placeholder="e.g. GHS Dharowali" />
           </label>
           <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.schoolUr} onChange={(e) => setSt((s) => ({ ...s, schoolUr: e.target.checked }))} /> School name in Urdu</label>
+          {st.schoolUr && (
+            <div className="tt-schoolur" style={{ flexBasis: "100%" }}>
+              <label className="tt-field"><span>School name in Urdu (apni marzi se theek karein)</span>
+                <input dir="rtl" className="tt-schoolur-in" placeholder="اسکول کا نام (اردو)" value={curSchoolUr()}
+                  onChange={(e) => setSt((s) => ({ ...s, schoolUrText: e.target.value }))} />
+              </label>
+              <button type="button" className="tt-btn sm" style={{ marginTop: 6 }} onClick={() => setShowUrKbdS((v) => !v)}>⌨ {showUrKbdS ? "اردو کی بورڈ بند کریں" : "اردو کی بورڈ"}</button>
+              {showUrKbdS && <UrduKbd tip="School ka naam Urdu mein likhein / theek karein" onKey={typeSchoolUr} />}
+            </div>
+          )}
           <label className="tt-field tt-sm"><span>Session</span>
             <input value={st.session} onChange={(e) => setSt((s) => ({ ...s, session: e.target.value }))} />
           </label>
@@ -436,17 +467,11 @@ export function TimetableMaker() {
             <div className="tt-urkbd-wrap">
               <button type="button" className="tt-btn sm" onClick={() => setShowUrKbd((v) => !v)}>⌨ {showUrKbd ? "اردو کی بورڈ بند کریں" : "اردو کی بورڈ"}</button>
               {showUrKbd && (
-                <div className="tt-urkbd">
-                  <div className="tt-urkbd-tip">{focusTea ? <>Likh rahe hain: <b dir="rtl">{focusTea}</b></> : "Pehle oopar kisi ustad ke Urdu khaane par click karein"}</div>
-                  <div className="tt-urkbd-keys">
-                    {"ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ".split(" ").map((k) => (
-                      <button type="button" key={k} className="tt-urk" disabled={!focusTea} onMouseDown={(e) => { e.preventDefault(); typeUr(k); }}>{k}</button>
-                    ))}
-                    <button type="button" className="tt-urk wide" disabled={!focusTea} onMouseDown={(e) => { e.preventDefault(); typeUr("␣"); }}>space</button>
-                    <button type="button" className="tt-urk wide" disabled={!focusTea} onMouseDown={(e) => { e.preventDefault(); typeUr("⌫"); }}>⌫</button>
-                    <button type="button" className="tt-urk wide" disabled={!focusTea} onMouseDown={(e) => { e.preventDefault(); typeUr("✕"); }}>clear</button>
-                  </div>
-                </div>
+                <UrduKbd
+                  disabled={!focusTea}
+                  tip={focusTea ? <>Likh rahe hain: <b dir="rtl">{focusTea}</b></> : "Pehle oopar kisi ustad ke Urdu khaane par click karein"}
+                  onKey={typeUr}
+                />
               )}
             </div>
           )}
