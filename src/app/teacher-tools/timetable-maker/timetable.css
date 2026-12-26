@@ -89,7 +89,9 @@
 .tt-dlabel { font-size: 9.5px; color: #8a978f; }
 .tt-dayrange { width: 64px !important; font-size: 12px !important; font-weight: 800 !important; color: #b8860b !important; border: 1px solid #e3d08a !important; border-radius: 5px; background: #fffae9; }
 .tt-addentry { border: 1px dashed #bcc7c1; background: #f6f8f7; color: #44524b; border-radius: 7px; font-size: 11px; padding: 2px 8px; cursor: pointer; margin-top: 3px; }
-.tt-classname { width: 76px; border: 0 !important; background: transparent; font-weight: 700; color: #16201b; text-align: center; }
+.tt-classbtn { display: inline-flex; align-items: center; gap: 6px; }
+.tt-classname { width: 92px; border: 1px solid #cfd6d2 !important; border-radius: 7px; padding: 7px 9px; background: #fff; font-weight: 700; color: #16201b; text-align: center; }
+.tt-classname:focus { outline: 2px solid var(--gold, #F2C94C); }
 .tt-classtabs { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; margin-bottom: 12px; }
 .tt-classtabs .tt-classbtn { color: #16201b; }
 .tt-classtabs .tt-classbtn.on { background: #0B1410; color: #fff; }
