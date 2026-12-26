@@ -145,11 +145,10 @@ export function langSlotChoices(cat: Catalog, paper: Paper, slotKey: string): QI
   for (const s of paper.sections) {
     const sl = s.slots.find((x) => x.key === slotKey) ?? (s.alt?.slot.key === slotKey ? s.alt.slot : undefined);
     if (sl && sl.kind) {
-      // Only whole-question choices (letter, essay, story, dialogue, poem summary/stanza, passage, Urdu paragraph)
-      // get a chooser. Narrow list items (grammar sentences, translations, pairs) keep Swap only, so the dropdown
-      // can't squeeze their text in the two-column layout.
-      if (s.style !== "or" && s.style !== "passage") return [];
-      const got = poolOf(cat, sl.type as "mcq" | "short", sl.kind, sl.units?.length ? sl.units : []);
+      // Offer a chooser for the real content questions (short questions worth 2+ marks: lesson questions, letters,
+      // essays, poem summaries, passages, Urdu paragraphs, etc.), not the one-mark grammar/MCQ bits.
+      if (sl.type !== "short" || (sl.marks ?? 0) < 2) return [];
+      const got = poolOf(cat, "short", sl.kind, sl.units?.length ? sl.units : []);
       return got.length ? got : (sl.pick ? [cat.byId.get(sl.pick)!].filter(Boolean) : []);
     }
   }

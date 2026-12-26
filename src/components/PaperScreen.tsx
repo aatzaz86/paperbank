@@ -57,6 +57,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const fixedLang = paper.layout === "lang" ? paper.printLang ?? "en" : noUrdu ? "en" : undefined;
   const setup = useMemo<PageSetup>(() => (fixedLang && stored.lang !== fixedLang ? { ...stored, lang: fixedLang } : stored), [stored, fixedLang]);
   const [fit, setFit] = useState<Fit>(NO_FIT);
+  const [chooseSlot, setChooseSlot] = useState<Slot | null>(null); // which slot the "Choose a question" modal is open for
 
   useEffect(() => saveSchool(school), [school]);
   useEffect(() => saveSetup(stored), [stored]);
@@ -225,10 +226,42 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
         {notes && !printView && <div className="notes no-print">{notes}</div>}
         <style dangerouslySetInnerHTML={{ __html: printCss(setup) }} />
         <PaperView paper={paper} index={catalog.byId} school={printed} set={set} subjectLabel={subjectLabel} showKey={showKey}
-          onSwap={printView ? undefined : swap} onRemove={printView ? undefined : onRemove} choicesFor={printView ? undefined : choicesFor} onChoose={printView ? undefined : onChoose} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
+          onSwap={printView ? undefined : swap} onRemove={printView ? undefined : onRemove} choicesFor={printView ? undefined : choicesFor} onChooseOpen={printView ? undefined : (sl) => setChooseSlot(sl)} tagFor={printView ? undefined : tagFor} lang={setup.lang} keyLang={keyLang ?? setup.lang} ur={ur} teacher={!printView}
           fit={setup.fit ? { obj: fit.obj, subj: fit.subj } : undefined} />
       </section>
       <div className={`toast${toast ? " on" : ""}`} role="status" aria-live="polite">{toast}</div>
+      {chooseSlot && choicesFor && onChoose && (() => {
+        const items = choicesFor(chooseSlot);
+        const groups = new Map<number, QItem[]>();
+        for (const q of items) { const k = q.ch ?? -1; groups.set(k, [...(groups.get(k) ?? []), q]); }
+        const ordered = [...groups.entries()].sort((a, b) => a[0] - b[0]);
+        const unitLabel = (ch: number) => (ch < 0 ? "Other" : ch === 0 ? "Grammar & Composition" : `Lesson ${ch}`);
+        const rtl = setup.lang === "ur";
+        return (
+          <div className="cmodal no-print" role="dialog" aria-modal="true" onClick={() => setChooseSlot(null)}>
+            <div className="cmodal-box" onClick={(e) => e.stopPropagation()}>
+              <div className="cmodal-head">
+                <h3>Choose a question</h3>
+                <button type="button" className="cmodal-x" onClick={() => setChooseSlot(null)} aria-label="Close">✕</button>
+              </div>
+              <p className="cmodal-hint">Grouped by lesson. Click the one you want for this question.</p>
+              <div className="cmodal-list">
+                {ordered.map(([ch, qs]) => (
+                  <div key={ch} className="cmodal-grp">
+                    <h4>{unitLabel(ch)} <span className="cmodal-n">{qs.length}</span></h4>
+                    {qs.map((q) => (
+                      <button key={q.id} type="button" className={`cmodal-opt${q.id === chooseSlot.pick ? " on" : ""}`}
+                        onClick={() => { onChoose(chooseSlot.key, q.id); setChooseSlot(null); }}>
+                        {rtl ? <bdi dir="rtl">{q.q}</bdi> : q.q}
+                      </button>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        );
+      })()}
     </main>
   );
 }
