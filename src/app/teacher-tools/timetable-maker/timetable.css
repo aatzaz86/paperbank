@@ -93,7 +93,13 @@
 
 .tt-total { background: #f0f3f1; font-weight: 800; width: 48px; }
 .tt-ws .tt-day { width: 70px; font-weight: 800; }
-.tt-wscell { vertical-align: top; }
+.tt-wscell { vertical-align: top; text-align: center; }
+/* On screen = editable inputs; on print / in the PDF = clean centred text. */
+.tt-read { display: none; text-align: center; }
+.tt-read .tt-range { color: #b8860b; font-weight: 800; font-size: 12px; }
+@media print { .tt-wscell .tt-edit { display: none !important; } .tt-wscell .tt-read { display: block !important; } }
+.tt-bw .tt-wscell .tt-edit { display: none !important; }
+.tt-bw .tt-wscell .tt-read { display: block !important; }
 .tt-entry { padding: 2px 0; }
 .tt-entry + .tt-entry { border-top: 1px dashed #c3ccc7; margin-top: 3px; padding-top: 4px; }
 .tt-entryfoot { display: flex; align-items: center; justify-content: center; gap: 4px; }

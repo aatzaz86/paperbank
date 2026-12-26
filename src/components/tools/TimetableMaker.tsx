@@ -408,13 +408,20 @@ export function TimetableMaker() {
                         <td key={p.id} className="tt-wscell">
                           {entries.map((e, i) => (
                             <div key={i} className={`tt-entry ${isClash(entryDays(e)[0] ?? 1, p.id, e.teacher) ? "tt-clash" : ""}`}>
-                              <input className="tt-sub" list="tt-subjects" value={e.subject} placeholder="Subject ▾" onChange={(ev) => setEntry(c.id, p.id, i, { subject: ev.target.value })} />
-                              <input className="tt-tea" list="tt-teachers" value={e.teacher} placeholder={`${lbl("teacher", st.lang)} ▾`} onChange={(ev) => setEntry(c.id, p.id, i, { teacher: ev.target.value })} />
-                              <span className="tt-entryfoot">
-                                <span className="tt-dlabel no-print">days</span>
-                                <input className="tt-dayrange" list="tt-dayranges" value={e.days} placeholder={`1-${N}`} title="Which days? Type e.g. 1-5 for the whole week, 1-3 for the first three days, or 1-3,5"
-                                  onChange={(ev) => setEntry(c.id, p.id, i, { days: ev.target.value })} />
-                                {entries.length > 1 && <button type="button" className="tt-x no-print" onClick={() => removeEntry(c.id, p.id, i)}>✕</button>}
+                              <span className="tt-edit">
+                                <input className="tt-sub" list="tt-subjects" value={e.subject} placeholder="Subject ▾" onChange={(ev) => setEntry(c.id, p.id, i, { subject: ev.target.value })} />
+                                <input className="tt-tea" list="tt-teachers" value={e.teacher} placeholder={`${lbl("teacher", st.lang)} ▾`} onChange={(ev) => setEntry(c.id, p.id, i, { teacher: ev.target.value })} />
+                                <span className="tt-entryfoot">
+                                  <span className="tt-dlabel">days</span>
+                                  <input className="tt-dayrange" list="tt-dayranges" value={e.days} placeholder={`1-${N}`} title="Which days? Type e.g. 1-5 for the whole week, 1-3 for the first three days, or 1-3,5"
+                                    onChange={(ev) => setEntry(c.id, p.id, i, { days: ev.target.value })} />
+                                  {entries.length > 1 && <button type="button" className="tt-x" onClick={() => removeEntry(c.id, p.id, i)}>✕</button>}
+                                </span>
+                              </span>
+                              <span className="tt-read">
+                                {e.subject && <div className="tt-sub-r">{e.subject}</div>}
+                                {e.teacher && <div className="tt-tea-r">{e.teacher}</div>}
+                                <div className="tt-range">{dayRangeStr(entryDays(e))}</div>
                               </span>
                             </div>
                           ))}
