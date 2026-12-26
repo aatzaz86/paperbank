@@ -102,6 +102,9 @@ export default function HomePage() {
             Create exam papers, model papers and online tests for Punjab, Federal and Sindh boards.
             Every class and every subject, on the current 2027 syllabus. Free to start.
           </p>
+          <p className="lede-ur in-3" dir="rtl" lang="ur">
+            پاکستان کے ہر بورڈ اور ہر کلاس کے لیے بورڈ پیٹرن پرچے اور آن لائن ٹیسٹ
+          </p>
           <div className="cta-row in-4">
             <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
             <Link href="#how" className="btn btn-lg btn-ghost">How it works</Link>

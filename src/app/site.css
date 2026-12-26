@@ -157,6 +157,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .hero h1 .hl { display: block; background: linear-gradient(90deg, #F2C94C, #FFE7A1 50%, #F2C94C); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 6s linear infinite; }
 @keyframes sheen { to { background-position: -200% 0; } }
 .pbsite .lede { font-size: clamp(17px, 1.6vw, 20px); color: #AFBDB5; max-width: 60ch; margin: 0 auto 34px; }
+/* Urdu one-line summary under the hero lede */
+.pbsite .hero .lede { margin-bottom: 14px; }
+.pbsite .hero .lede-ur { font-family: var(--urdu); direction: rtl; font-size: clamp(18px, 2.1vw, 26px); line-height: 2.2; color: var(--gold-hi); max-width: 48ch; margin: 0 auto 32px; text-align: center; font-weight: 400; }
+@media (max-width: 560px) { .pbsite .hero .lede-ur { font-size: 18px; line-height: 2; } }
 .pbsite .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
 .pbsite .ticks { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 22px; list-style: none; padding: 0; margin: 0 0 64px; color: #9FB0A7; font-size: 14.5px; }
 .pbsite .ticks li { display: flex; align-items: center; gap: 8px; }
