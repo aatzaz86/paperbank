@@ -286,9 +286,9 @@ export function App() {
               <span className="cname">Make a test</span>
               <span className="cmeta">Chapter-wise, half book or full book. The test is ready in one tap; change or swap anything.</span>
             </button>
-            <button type="button" className="card" onClick={() => { setExerciseMode(false); go("topics"); }}>
+            <button type="button" className="card" onClick={() => { setExerciseMode(false); if (isTaskPattern(pattern)) { setSeed(newSeed()); go("board"); } else go("topics"); }}>
               <span className="cname">Make your own paper</span>
-              <span className="cmeta">{isTaskPattern(pattern) ? "Choose lessons and their parts, then pick the questions yourself. Each kind prints as its own question, like the board paper." : "Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones."}</span>
+              <span className="cmeta">{isTaskPattern(pattern) ? "The full paper in the board's own pattern — then on each question tap “Choose” to pick the exact letter, story, poem summary, essay or question you want. No need to know the chapters." : "Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones."}</span>
             </button>
             {isExerciseSubject(book.key) && (
               <button type="button" className="card" onClick={() => { const all = liveTopicKeys(catalog); setExerciseMode(true); setTopics(all); setPicks(exercisePicks(catalog, all)); go("questions"); }}>
