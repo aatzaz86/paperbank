@@ -34,6 +34,8 @@ import topicsM9 from "@/data/topics-punjab-9-mathematics.json";
 import oldM9 from "@/data/oldpapers-punjab-9-mathematics.json";
 import topicsCS9 from "@/data/topics-punjab-9-computer.json";
 import oldCS9 from "@/data/oldpapers-punjab-9-computer.json";
+import topicsCST9 from "@/data/topics-punjab-9-computertech.json";
+import urCST9 from "@/data/urdu/punjab-9-computertech.json";
 import topicsP10 from "@/data/topics-punjab-10-physics.json";
 import topicsP11 from "@/data/topics-punjab-11-physics.json";
 import topicsP12 from "@/data/topics-punjab-12-physics.json";
@@ -338,6 +340,11 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsCS9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: (oldCS9 as unknown as { papers: OldPaper[] }).papers,
     urdu: urCS9 as Record<string, string>,
+  },
+  "punjab-9-computertech": {
+    topics: (topicsCST9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urCST9 as Record<string, string>,
   },
   "punjab-10-physics": {
     topics: (topicsP10 as { chapters: Record<string, Topic[]> }).chapters,

@@ -1,0 +1,2813 @@
+{
+ "board": "punjab",
+ "class": 9,
+ "subject": "computertech",
+ "textbook": "Computer Science and Entrepreneurship (Tech) 9, Punjab Curriculum & Textbook Board (PCTB)",
+ "mcq": [
+  {
+   "id": "P9CT-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the main purpose of a system?",
+   "o": [
+    "To achieve a common goal",
+    "To create new systems",
+    "To work independently",
+    "To provide entertainment"
+   ],
+   "a": 0,
+   "why": "A system is a set of parts that work together to reach one common goal.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of these best describes a system?",
+   "o": [
+    "A list of numbers",
+    "A group of parts working together for a goal",
+    "Only a software program",
+    "A single piece of hardware"
+   ],
+   "a": 1,
+   "why": "A system is a collection of interacting components working toward a shared objective.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is NOT one of the things used to describe a system?",
+   "o": [
+    "Communication",
+    "Price",
+    "Objective",
+    "Components"
+   ],
+   "a": 1,
+   "why": "A system is described by its objective, components, communication and environment — not its price.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The building blocks of any system are called its:",
+   "o": [
+    "components",
+    "prices",
+    "owners",
+    "colours"
+   ],
+   "a": 0,
+   "why": "Components are the building blocks; each plays a specific role in the system.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A computer is best described as a system that:",
+   "o": [
+    "processes data and performs tasks on instructions",
+    "only stores pictures",
+    "only connects to the internet",
+    "cannot be controlled"
+   ],
+   "a": 0,
+   "why": "A computer is a system designed to process data and perform tasks according to a set of instructions.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which part transports data inside a computer among its different components?",
+   "o": [
+    "Control unit",
+    "System bus",
+    "Monitor",
+    "Memory"
+   ],
+   "a": 1,
+   "why": "The system bus carries data between the components of a computer.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M07",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a type of computing system?",
+   "o": [
+    "A chair",
+    "A pencil",
+    "Computer network",
+    "A water tank"
+   ],
+   "a": 2,
+   "why": "Computing systems include computers, software, computer networks and the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What role does the operating system play in a computer?",
+   "o": [
+    "It cools the processor",
+    "It only performs calculations",
+    "It stores data permanently",
+    "It receives input from components and decides what to do with it"
+   ],
+   "a": 3,
+   "why": "The OS manages the computer's resources and decides how to handle input from its components.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M09",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A system made by people, such as a computer, is called a/an:",
+   "o": [
+    "closed book",
+    "random system",
+    "natural system",
+    "artificial system"
+   ],
+   "a": 3,
+   "why": "Systems built by humans are artificial systems; the solar system is a natural system.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-M10",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The internet is best described as:",
+   "o": [
+    "a huge network of interconnected computers",
+    "a type of printer",
+    "an application for drawing",
+    "a single computer"
+   ],
+   "a": 0,
+   "why": "The internet is a vast network of interconnected computers that share information.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What does ASCII stand for?",
+   "o": [
+    "American System Code for Internet Interchange",
+    "American Standard Code for Information Interchange",
+    "Advanced System Communication for Information Interchange",
+    "Advanced Standard Code for Information Interchange"
+   ],
+   "a": 1,
+   "why": "ASCII = American Standard Code for Information Interchange.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a valid binary number?",
+   "o": [
+    "11011",
+    "12.5",
+    "11021",
+    "1A01"
+   ],
+   "a": 0,
+   "why": "A binary number uses only the digits 0 and 1, so 11011 is valid.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "How many bits are used in standard ASCII encoding?",
+   "o": [
+    "7 bits",
+    "8 bits",
+    "16 bits",
+    "32 bits"
+   ],
+   "a": 0,
+   "why": "Standard ASCII uses 7 bits to represent 128 characters.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a key advantage of Unicode over ASCII?",
+   "o": [
+    "It uses fewer bits per character",
+    "It cannot store symbols",
+    "It works only for English",
+    "It can represent characters of many languages"
+   ],
+   "a": 3,
+   "why": "Unicode can represent characters from almost all of the world's writing systems.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "How many bytes are commonly used to store a typical integer?",
+   "o": [
+    "4 bytes",
+    "16 bytes",
+    "2 bytes",
+    "1 byte"
+   ],
+   "a": 0,
+   "why": "A typical integer is stored in 4 bytes (32 bits).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the main difference between signed and unsigned integers?",
+   "o": [
+    "Unsigned integers cannot be negative",
+    "Signed integers are only positive",
+    "Signed integers have a larger range",
+    "Unsigned integers are stored as decimals"
+   ],
+   "a": 0,
+   "why": "Unsigned integers store only non-negative values, so they cannot be negative.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "In single-precision floating-point, how many bits are used for the exponent?",
+   "o": [
+    "8 bits",
+    "1 bit",
+    "11 bits",
+    "23 bits"
+   ],
+   "a": 0,
+   "why": "A 32-bit single-precision number uses 1 sign bit, 8 exponent bits and 23 mantissa bits.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M08",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The tiny dots that make up a digital image are called:",
+   "o": [
+    "bytes",
+    "nodes",
+    "pixels",
+    "bits"
+   ],
+   "a": 2,
+   "why": "A digital image is made of tiny coloured dots called pixels.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M09",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "In the RGB colour model, RGB stands for:",
+   "o": [
+    "Right, Green, Blue",
+    "Red, Gray, Black",
+    "Red, Green, Blue",
+    "Red, Green, Brown"
+   ],
+   "a": 2,
+   "why": "RGB combines Red, Green and Blue light to make colours.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-M10",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The decimal value of the binary number 1101 is:",
+   "o": [
+    "15",
+    "11",
+    "13",
+    "12"
+   ],
+   "a": 2,
+   "why": "1101 = 8 + 4 + 0 + 1 = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which Boolean expression represents the OR operation?",
+   "o": [
+    "A + B",
+    "A · B",
+    "A'",
+    "A ⊕ B"
+   ],
+   "a": 0,
+   "why": "In Boolean algebra the + sign stands for the OR operation.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which logic gate gives output 1 only when both inputs are 1?",
+   "o": [
+    "XOR gate",
+    "OR gate",
+    "AND gate",
+    "NOT gate"
+   ],
+   "a": 2,
+   "why": "An AND gate outputs 1 only when all of its inputs are 1.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M03",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a half-adder, the carry output is generated by which operation?",
+   "o": [
+    "NOT operation",
+    "AND operation",
+    "OR operation",
+    "XOR operation"
+   ],
+   "a": 1,
+   "why": "In a half-adder the sum is A XOR B and the carry is A AND B.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Combining an AND operation with a NOT operation gives a:",
+   "o": [
+    "NAND gate",
+    "XOR gate",
+    "NOR gate",
+    "buffer"
+   ],
+   "a": 0,
+   "why": "AND followed by NOT is a NAND gate.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The identity law of Boolean algebra states that:",
+   "o": [
+    "A · 0 = 0",
+    "A · A = 0",
+    "A · 1 = A",
+    "A + 1 = 1"
+   ],
+   "a": 2,
+   "why": "The identity law: A · 1 = A and A + 0 = A.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of these is the dual of the expression A · 0 = 0?",
+   "o": [
+    "A · 1 = A",
+    "A + 1 = 1",
+    "A + 0 = A",
+    "A · A = A"
+   ],
+   "a": 1,
+   "why": "The dual swaps · with + and 0 with 1, so A · 0 = 0 becomes A + 1 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M07",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A signal that has only two levels (0 and 1) is called a:",
+   "o": [
+    "sound wave",
+    "digital signal",
+    "analog signal",
+    "radio wave"
+   ],
+   "a": 1,
+   "why": "A digital signal has discrete levels (0 and 1); an analog signal varies continuously.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M08",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The NOT gate is also known as a/an:",
+   "o": [
+    "inverter",
+    "buffer",
+    "comparator",
+    "adder"
+   ],
+   "a": 0,
+   "why": "A NOT gate reverses its input, so it is called an inverter.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "A table that lists all input combinations and the output of a logic circuit is called a:",
+   "o": [
+    "price table",
+    "time table",
+    "truth table",
+    "data table"
+   ],
+   "a": 2,
+   "why": "A truth table shows the output for every possible combination of inputs.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-M10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which gate gives output 1 when the two inputs are different?",
+   "o": [
+    "NOR gate",
+    "buffer",
+    "AND gate",
+    "XOR gate"
+   ],
+   "a": 3,
+   "why": "An XOR (exclusive-OR) gate outputs 1 only when its inputs differ.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the primary function of an operating system?",
+   "o": [
+    "To design graphics",
+    "To manage hardware resources and provide a user interface",
+    "To create documents",
+    "To perform calculations only"
+   ],
+   "a": 1,
+   "why": "The OS manages the computer's hardware and software resources and gives the user a way to interact with the computer.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which type of software is used to enhance system performance and security?",
+   "o": [
+    "Operating system",
+    "Application software",
+    "Utility software",
+    "Device driver"
+   ],
+   "a": 2,
+   "why": "Utility software maintains, optimizes and protects the computer, e.g. antivirus and disk cleanup.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What role do device drivers play in a computer system?",
+   "o": [
+    "They create presentations",
+    "They let hardware devices and the operating system communicate",
+    "They cool the hardware",
+    "They manage files only"
+   ],
+   "a": 1,
+   "why": "A device driver is software that lets the operating system communicate with a specific hardware device.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an example of application software?",
+   "o": [
+    "BIOS",
+    "Disk Cleanup",
+    "Device Manager",
+    "Microsoft Word"
+   ],
+   "a": 3,
+   "why": "Microsoft Word is application software made for a user task (word processing).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the main purpose of spreadsheet software?",
+   "o": [
+    "To create visual content",
+    "To secure the system",
+    "To organize and analyze data",
+    "To edit documents"
+   ],
+   "a": 2,
+   "why": "Spreadsheet software (like Excel) organizes data in rows and columns and analyses it with formulas.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "System software that starts first and controls the whole computer is the:",
+   "o": [
+    "operating system",
+    "media player",
+    "word processor",
+    "web browser"
+   ],
+   "a": 0,
+   "why": "The operating system is the main system software that controls the computer.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M07",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Software designed to help a user perform a specific task is called:",
+   "o": [
+    "firmware",
+    "system software",
+    "application software",
+    "a device driver"
+   ],
+   "a": 2,
+   "why": "Application software is made for user tasks such as writing, drawing or calculating.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "An antivirus program is an example of:",
+   "o": [
+    "a device driver",
+    "utility software",
+    "an operating system",
+    "application software"
+   ],
+   "a": 1,
+   "why": "Antivirus is utility software that protects and maintains the system.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M09",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is system software?",
+   "o": [
+    "Operating system",
+    "Photo editor",
+    "Web game",
+    "Spreadsheet"
+   ],
+   "a": 0,
+   "why": "The operating system is system software; the others are applications.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-M10",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Software used mainly to create and edit text documents is a:",
+   "o": [
+    "word processor",
+    "spreadsheet",
+    "compiler",
+    "database"
+   ],
+   "a": 0,
+   "why": "A word processor (like MS Word) is used to create and edit text documents.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the primary objective of computer networks?",
+   "o": [
+    "Improve software development",
+    "Enhance graphic capabilities",
+    "Increase computational power",
+    "Enable resource sharing and data communication"
+   ],
+   "a": 3,
+   "why": "Networks let devices share resources (files, printers) and communicate data.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which device connects multiple networks and directs data packets between them?",
+   "o": [
+    "Router",
+    "Switch",
+    "Hub",
+    "Modem"
+   ],
+   "a": 0,
+   "why": "A router connects different networks and forwards packets between them.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which layer of the OSI model handles node-to-node data transfer and error detection?",
+   "o": [
+    "Data Link Layer",
+    "Physical Layer",
+    "Transport Layer",
+    "Network Layer"
+   ],
+   "a": 0,
+   "why": "The Data Link Layer provides node-to-node transfer and detects errors.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M04",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the function of the Domain Name System (DNS)?",
+   "o": [
+    "Secure data communication",
+    "Assign IP addresses dynamically",
+    "Translate domain names into IP addresses",
+    "Monitor network traffic"
+   ],
+   "a": 2,
+   "why": "DNS translates human-friendly domain names into the IP addresses computers use.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M05",
+   "ch": 5,
+   "sec": "5.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which method of data transmission uses a dedicated communication path?",
+   "o": [
+    "Packet switching",
+    "Circuit switching",
+    "Half-duplex",
+    "Full-duplex"
+   ],
+   "a": 1,
+   "why": "Circuit switching sets up a dedicated path for the whole communication.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M06",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which protocol provides reliable data transfer in the TCP/IP model?",
+   "o": [
+    "UDP",
+    "HTTP",
+    "FTP",
+    "TCP"
+   ],
+   "a": 3,
+   "why": "TCP (Transmission Control Protocol) delivers data reliably and in order.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which topology connects all devices to a single central hub?",
+   "o": [
+    "Mesh",
+    "Bus",
+    "Ring",
+    "Star"
+   ],
+   "a": 3,
+   "why": "In a star topology every device connects to one central hub or switch.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In which topology is every device connected to a single common backbone cable?",
+   "o": [
+    "Mesh",
+    "Ring",
+    "Bus",
+    "Star"
+   ],
+   "a": 2,
+   "why": "In a bus topology all devices share one common backbone cable.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M09",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which service automatically assigns IP addresses to devices on a network?",
+   "o": [
+    "HTTP",
+    "FTP",
+    "DHCP",
+    "DNS"
+   ],
+   "a": 2,
+   "why": "DHCP (Dynamic Host Configuration Protocol) assigns IP addresses automatically.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-M10",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A network covering a small area such as a single building is called a:",
+   "o": [
+    "LAN",
+    "MAN",
+    "PAN only",
+    "WAN"
+   ],
+   "a": 0,
+   "why": "A LAN (Local Area Network) covers a small area like a home, school or office.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a principle of computational thinking?",
+   "o": [
+    "Ignoring the problem",
+    "Avoiding solution design",
+    "Using random solutions",
+    "Problem simplification"
+   ],
+   "a": 3,
+   "why": "Computational thinking breaks a problem down and simplifies it before solving.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "An algorithm is best described as:",
+   "o": [
+    "a graphical drawing only",
+    "step-by-step instructions to solve a problem",
+    "a list of data",
+    "a repetitive pattern"
+   ],
+   "a": 1,
+   "why": "An algorithm is a finite set of step-by-step instructions for solving a problem.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the first step in problem-solving according to computational thinking?",
+   "o": [
+    "Writing the solution",
+    "Understanding the problem",
+    "Selecting a solution",
+    "Designing a flowchart"
+   ],
+   "a": 1,
+   "why": "You must first understand the problem clearly before trying to solve it.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Flowcharts are mainly used to:",
+   "o": [
+    "represent algorithms graphically",
+    "solve mathematical equations",
+    "code a program",
+    "store data"
+   ],
+   "a": 0,
+   "why": "A flowchart shows the steps of an algorithm using symbols and arrows.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Pseudocode is:",
+   "o": [
+    "a programming language",
+    "a high-level description of an algorithm in plain language",
+    "a type of flowchart",
+    "a debugging tool"
+   ],
+   "a": 1,
+   "why": "Pseudocode describes an algorithm in simple, language-like steps, not in a real programming language.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M06",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Dry running a flowchart means:",
+   "o": [
+    "writing it in a programming language",
+    "ignoring its details",
+    "converting it into pseudocode",
+    "testing it step by step with sample data"
+   ],
+   "a": 3,
+   "why": "A dry run traces a flowchart or algorithm by hand with sample values to check that it works.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M07",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Breaking a big problem into smaller, manageable parts is called:",
+   "o": [
+    "pattern recognition",
+    "abstraction",
+    "debugging",
+    "decomposition"
+   ],
+   "a": 3,
+   "why": "Decomposition breaks a complex problem into smaller, easier parts.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M08",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Focusing only on the important details and ignoring the unnecessary ones is called:",
+   "o": [
+    "compilation",
+    "abstraction",
+    "iteration",
+    "decomposition"
+   ],
+   "a": 1,
+   "why": "Abstraction means hiding unnecessary detail and keeping only what matters.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M09",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a flowchart, a decision (yes/no) is shown by a:",
+   "o": [
+    "rectangle",
+    "oval",
+    "arrow",
+    "diamond"
+   ],
+   "a": 3,
+   "why": "A diamond symbol represents a decision in a flowchart.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-M10",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Finding and fixing mistakes in a program is called:",
+   "o": [
+    "debugging",
+    "formatting",
+    "encoding",
+    "sorting"
+   ],
+   "a": 0,
+   "why": "Debugging is the process of finding and correcting errors (bugs) in a program.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is data?",
+   "o": [
+    "Only a collection of numbers",
+    "Raw facts gathered about things",
+    "Processed information",
+    "A list of programs"
+   ],
+   "a": 1,
+   "why": "Data is raw, unprocessed facts; when processed it becomes information.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is an example of qualitative data?",
+   "o": [
+    "Temperature in degrees",
+    "Test scores out of 100",
+    "Favourite ice cream flavours",
+    "Number of students"
+   ],
+   "a": 2,
+   "why": "Qualitative data describes qualities or categories, like flavours, not numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which type of data consists of distinct, separate values that are countable?",
+   "o": [
+    "Continuous data",
+    "Discrete data",
+    "Nominal data",
+    "Ordinal data"
+   ],
+   "a": 1,
+   "why": "Discrete data has separate, countable values, like the number of students.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is an example of continuous data?",
+   "o": [
+    "Types of fruit",
+    "Height of students in centimetres",
+    "Number of cars in a parking lot",
+    "Shirt sizes (S, M, L)"
+   ],
+   "a": 1,
+   "why": "Continuous data can take any value in a range, such as height, including decimals.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which type of data is used to categorize items without any order?",
+   "o": [
+    "Ordinal data",
+    "Nominal data",
+    "Continuous data",
+    "Discrete data"
+   ],
+   "a": 1,
+   "why": "Nominal data labels items into categories with no natural order, like colours.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M06",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "How can data be organised to make it easier to analyse?",
+   "o": [
+    "By creating tables, charts and graphs",
+    "By storing it in random files",
+    "By writing it in long paragraphs",
+    "By keeping it in a messy notebook"
+   ],
+   "a": 0,
+   "why": "Tables, charts and graphs organise data so patterns are easy to see and analyse.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Data that is organised and formatted for easy searching, such as in spreadsheets, is called:",
+   "o": [
+    "lost data",
+    "random data",
+    "unstructured data",
+    "structured data"
+   ],
+   "a": 3,
+   "why": "Structured data is organised in a fixed format, like rows and columns in a spreadsheet or database.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is an example of unstructured data?",
+   "o": [
+    "A collection of photos and videos",
+    "A spreadsheet of sales",
+    "A table of marks",
+    "A database of students"
+   ],
+   "a": 0,
+   "why": "Unstructured data has no fixed format, such as photos, videos and free text.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M09",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a method of collecting data?",
+   "o": [
+    "Surveys and questionnaires",
+    "Deleting files",
+    "Formatting a disk",
+    "Shutting down the computer"
+   ],
+   "a": 0,
+   "why": "Surveys and questionnaires are common ways to collect data from people.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-M10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "When data is processed and given meaning, it becomes:",
+   "o": [
+    "information",
+    "noise",
+    "hardware",
+    "a network"
+   ],
+   "a": 0,
+   "why": "Processed, meaningful data is called information.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is NOT a subfield of artificial intelligence?",
+   "o": [
+    "Natural language processing",
+    "Machine learning",
+    "Hardware manufacturing",
+    "Computer vision"
+   ],
+   "a": 2,
+   "why": "Machine learning, NLP and computer vision are AI subfields; hardware manufacturing is not.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of these AI models is considered an 'explainable' (whitebox) model?",
+   "o": [
+    "Black-box ensembles",
+    "Decision trees",
+    "Convolutional neural networks",
+    "Deep neural networks"
+   ],
+   "a": 1,
+   "why": "Decision trees are easy to interpret, so they are explainable (whitebox) models.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M03",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of these is a security concern in IoT deployments?",
+   "o": [
+    "Lack of standardization",
+    "Data privacy",
+    "All of these",
+    "Device vulnerability"
+   ],
+   "a": 2,
+   "why": "IoT raises several security concerns: weak devices, data privacy and lack of standards.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M04",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What does IoT stand for?",
+   "o": [
+    "Input of Things",
+    "Internet of Things",
+    "Internet of Tools",
+    "Internet over Telephone"
+   ],
+   "a": 1,
+   "why": "IoT = Internet of Things, a network of everyday objects connected to the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the key difference between a whitebox and a blackbox AI model?",
+   "o": [
+    "The colour of the model",
+    "The training data size only",
+    "Whether the decision-making process can be understood",
+    "The price of the software"
+   ],
+   "a": 2,
+   "why": "A whitebox model's decisions are easy to understand; a blackbox model's are not.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M06",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of these is a possible impact of AI and IoT on the job market?",
+   "o": [
+    "More demand for specialized skills",
+    "All of these",
+    "Job displacement due to automation",
+    "Change in job roles"
+   ],
+   "a": 1,
+   "why": "AI and IoT can remove some jobs, create demand for new skills and change existing roles.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M07",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A technique in which computers learn from data without being explicitly programmed is called:",
+   "o": [
+    "word processing",
+    "formatting",
+    "networking",
+    "machine learning"
+   ],
+   "a": 3,
+   "why": "Machine learning lets computers learn patterns from data instead of fixed rules.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M08",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Everyday objects fitted with sensors and connected to the internet are part of:",
+   "o": [
+    "a logic gate",
+    "the Internet of Things",
+    "a spreadsheet",
+    "a word processor"
+   ],
+   "a": 1,
+   "why": "Such connected objects form the Internet of Things (IoT).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M09",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which AI subfield enables computers to understand and work with human language?",
+   "o": [
+    "Networking",
+    "Robotics",
+    "Natural language processing",
+    "Computer vision"
+   ],
+   "a": 2,
+   "why": "Natural language processing (NLP) lets computers understand and use human language.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-M10",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an application of AI in healthcare?",
+   "o": [
+    "Automated diagnosis",
+    "Painting walls",
+    "Cutting cables",
+    "Printing books"
+   ],
+   "a": 0,
+   "why": "AI helps in healthcare through automated diagnosis, drug development and patient monitoring.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M01",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "How can you verify the credibility of information found online?",
+   "o": [
+    "By looking at the website's design",
+    "By using multiple reputable sources and checking the author",
+    "By its popularity only",
+    "By counting the ads on the website"
+   ],
+   "a": 1,
+   "why": "Credible information is checked against several reputable sources and the author's credentials.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a strong password practice?",
+   "o": [
+    "Using your name only",
+    "Using a long mix of letters, numbers and symbols",
+    "Using '12345'",
+    "Using the same password everywhere"
+   ],
+   "a": 1,
+   "why": "A strong password is long and mixes letters, numbers and symbols, and is unique.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is Two-Factor Authentication (2FA)?",
+   "o": [
+    "A backup of files",
+    "A type of virus",
+    "A second step of verification besides the password",
+    "A faster internet connection"
+   ],
+   "a": 2,
+   "why": "2FA adds a second verification step (like a code on your phone) to make accounts safer.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M04",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Making or using illegal copies of software is called:",
+   "o": [
+    "debugging",
+    "software piracy",
+    "formatting",
+    "encryption"
+   ],
+   "a": 1,
+   "why": "Software piracy is the illegal copying or use of software, which is against the law.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M05",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A legal right that protects an original creative work such as a book or program is a:",
+   "o": [
+    "cookie",
+    "trademark",
+    "firewall",
+    "copyright"
+   ],
+   "a": 3,
+   "why": "Copyright protects original works such as books, music and software.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A fake email or message that tries to steal your personal information is called:",
+   "o": [
+    "caching",
+    "hosting",
+    "phishing",
+    "pairing"
+   ],
+   "a": 2,
+   "why": "Phishing uses fake messages to trick people into giving personal information.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M07",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Software used to detect and remove malicious programs is called:",
+   "o": [
+    "a web browser",
+    "a media player",
+    "a spreadsheet",
+    "antivirus software"
+   ],
+   "a": 3,
+   "why": "Antivirus software detects, blocks and removes viruses and other malware.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M08",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The main purpose of privacy laws is to:",
+   "o": [
+    "ban all websites",
+    "slow down the internet",
+    "make software free",
+    "protect people's personal data from misuse"
+   ],
+   "a": 3,
+   "why": "Privacy laws protect people's personal data from unauthorized access and misuse.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M09",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Using computers safely and responsibly helps to:",
+   "o": [
+    "protect data and avoid harm",
+    "waste electricity only",
+    "damage the hardware",
+    "reduce storage"
+   ],
+   "a": 0,
+   "why": "Safe, responsible use protects data, privacy and the system from harm.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-M10",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Spending too much time online so that it harms daily life is a sign of:",
+   "o": [
+    "strong security",
+    "internet addiction",
+    "data backup",
+    "good time management"
+   ],
+   "a": 1,
+   "why": "Excessive, harmful internet use is a sign of internet addiction.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is entrepreneurship?",
+   "o": [
+    "The process of starting and running a new business",
+    "Creating a marketing campaign only",
+    "The process of buying and selling stocks",
+    "Working for a large company"
+   ],
+   "a": 0,
+   "why": "Entrepreneurship is the process of starting and running a new business or venture.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a key characteristic of entrepreneurs?",
+   "o": [
+    "Avoiding all risks",
+    "Innovation",
+    "Seeking only job security",
+    "Following established methods only"
+   ],
+   "a": 1,
+   "why": "Entrepreneurs are innovative — they create new ideas and take calculated risks.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an example of a digital technology used by modern entrepreneurs?",
+   "o": [
+    "Mobile apps",
+    "Newspaper advertisements",
+    "Television commercials",
+    "Door-to-door sales"
+   ],
+   "a": 0,
+   "why": "Modern entrepreneurs use digital technologies such as mobile apps and online platforms.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which digital tool is used to create and edit documents online?",
+   "o": [
+    "SEMrush",
+    "SurveyMonkey",
+    "Google Docs",
+    "Zendesk"
+   ],
+   "a": 2,
+   "why": "Google Docs is an online tool for creating and editing documents.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which tool is commonly used to optimize website content for search engines?",
+   "o": [
+    "Shopify",
+    "Yoast SEO",
+    "PayPal",
+    "Hootsuite"
+   ],
+   "a": 1,
+   "why": "Yoast SEO helps optimize website content for search engines.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M06",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is NOT a technique for identifying market needs?",
+   "o": [
+    "Market research",
+    "Surveys and questionnaires",
+    "Brainstorming",
+    "Observation"
+   ],
+   "a": 2,
+   "why": "Surveys, market research and observation identify needs; brainstorming is for generating ideas.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M07",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the first step in the design thinking process?",
+   "o": [
+    "Testing",
+    "Empathizing",
+    "Defining only",
+    "Prototyping"
+   ],
+   "a": 1,
+   "why": "Design thinking begins with empathizing — understanding the users and their needs.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M08",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the primary purpose of creating a business plan?",
+   "o": [
+    "To attract investors only",
+    "To study market trends only",
+    "To implement marketing only",
+    "To outline strategies for growth"
+   ],
+   "a": 3,
+   "why": "A business plan is a roadmap that outlines goals and strategies for running and growing the venture.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M09",
+   "ch": 10,
+   "sec": "10.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Buying and selling goods or services over the internet is called:",
+   "o": [
+    "e-commerce",
+    "encryption",
+    "e-mail",
+    "e-learning"
+   ],
+   "a": 0,
+   "why": "E-commerce is buying and selling products or services over the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-M10",
+   "ch": 10,
+   "sec": "10.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Balancing profit with social responsibility is known as:",
+   "o": [
+    "piracy",
+    "monopoly",
+    "automation",
+    "ethical entrepreneurship"
+   ],
+   "a": 3,
+   "why": "Ethical entrepreneurship balances making profit with being responsible to society.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "P9CT-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define a system and give one example.",
+   "ans": "A system is a collection of parts that work together to achieve a common goal. Example: a computer, a school, or the human body.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What four things are used to describe a system?",
+   "ans": "A system is described by its objective (goal), its components (parts), the communication among those components, and the environment in which it works.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-S03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the main components of a computer system.",
+   "ans": "Input devices, the central processing unit (CPU with control unit and ALU), memory/storage, output devices, and the system bus that connects them — along with software.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-S04",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "List the types of computing systems.",
+   "ans": "The main computing systems are the computer, software systems, computer networks and the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-S05",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain why the internet can be called a system.",
+   "ans": "The internet has many interconnected parts (computers, servers, routers, cables) that communicate using rules to achieve the common goal of sharing information, so it behaves as a system.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-S06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a natural system and an artificial system.",
+   "ans": "A natural system exists in nature without human effort, e.g. the solar system or the human body. An artificial system is made by people for a purpose, e.g. a computer or a traffic-control system.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-S01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the main purpose of the ASCII encoding scheme?",
+   "ans": "ASCII gives every letter, digit and common symbol a unique number (0–127) so that text can be stored and processed by a computer in binary form.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between ASCII and Unicode.",
+   "ans": "ASCII uses 7 bits and covers only 128 characters, mainly English. Unicode uses more bits (UTF-8/16/32) and can represent the characters of almost every language in the world, including Urdu and Arabic.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the range of values for an unsigned 2-byte integer?",
+   "ans": "A 2-byte unsigned integer has 16 bits, so it stores values from 0 to 2^16 − 1, that is 0 to 65535.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why are unsigned integers used for quantities that cannot be negative?",
+   "ans": "Because an unsigned integer stores only non-negative values, all of its bits are used for the size of the number, giving a larger positive range for quantities like age or count that are never negative.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-S05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is it important to understand the limits of floating-point representation?",
+   "ans": "Floating-point numbers store only a limited number of digits, so very large or very small values and some decimals are stored approximately; knowing this helps avoid rounding errors in scientific calculations.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-S06",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "How is a digital image formed from pixels and the RGB model?",
+   "ans": "An image is a grid of tiny dots called pixels. Each pixel stores an RGB value — the amounts of red, green and blue light — and the combination of all the coloured pixels forms the complete picture.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between analog and digital signals.",
+   "ans": "An analog signal changes smoothly and can take any value within a range, like a sound wave. A digital signal has only fixed levels, usually 0 and 1, and changes in steps; computers work with digital signals.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe the AND gate with its truth table.",
+   "ans": "An AND gate gives output 1 only when all inputs are 1, otherwise 0. Truth table: 0,0→0; 0,1→0; 1,0→0; 1,1→1.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe the XOR gate with its truth table.",
+   "ans": "An XOR gate gives output 1 only when the inputs are different. Truth table: 0,0→0; 0,1→1; 1,0→1; 1,1→0.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a Boolean function? Give an example.",
+   "ans": "A Boolean function is an expression that uses Boolean variables (which are 0 or 1) and operations such as AND (·), OR (+) and NOT ('). Example: F = A · B + C.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-S05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the significance of a truth table in digital logic?",
+   "ans": "A truth table lists every possible combination of inputs with the matching output, so it clearly shows how a gate or circuit behaves and helps in designing and checking logic circuits.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-S06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How can a NAND gate be made from basic operations?",
+   "ans": "A NAND gate is made by connecting an AND gate to a NOT gate: first take the AND of the inputs, then invert the result, so NAND(A,B) = NOT(A · B).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an operating system and what are its main functions?",
+   "ans": "An operating system is system software that controls the computer. It manages hardware resources (CPU, memory, storage, devices), runs programs, handles files and provides a user interface to interact with the machine.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define utility software and give two examples.",
+   "ans": "Utility software helps maintain, optimize and protect the computer. Examples: antivirus software and disk cleanup/defragmentation tools.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a device driver and why is it needed?",
+   "ans": "A device driver is software that lets the operating system communicate with a particular hardware device, such as a printer or graphics card. Without the correct driver, the device cannot work properly with the computer.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between system software and application software.",
+   "ans": "System software runs and manages the computer itself (e.g. the operating system). Application software is made for the user to perform specific tasks, such as writing documents, making spreadsheets or browsing the web.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-S05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "How does utility software differ from application software?",
+   "ans": "Utility software looks after the computer system — cleaning, protecting and improving its performance. Application software performs specific tasks for the user, such as writing a letter or editing a photo.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-S06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Give two examples of application software and the task each performs.",
+   "ans": "Microsoft Word — a word processor used to create and edit documents. Microsoft Excel — a spreadsheet used to organize and analyse data with formulas and charts.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a computer network and what are its benefits?",
+   "ans": "A computer network is two or more connected devices that can share data and resources. Benefits: sharing files, printers and internet; fast communication; central storage; and lower cost by sharing resources.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a switch and a router.",
+   "ans": "A switch connects devices within the same network and sends data only to the correct device. A router connects different networks (e.g. a LAN to the internet) and forwards data packets between them along the best path.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-S03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Compare the star and bus network topologies.",
+   "ans": "In a star topology every device connects to a central hub; if one cable fails only that device is affected, but failure of the hub stops the network. In a bus topology all devices share one backbone cable; it uses less cable but a break in the backbone stops the whole network.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-S04",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the purpose of the OSI model?",
+   "ans": "The OSI model is a reference that divides network communication into seven layers, each with a specific job. It helps designers and engineers understand, build and troubleshoot networks in a standard way.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-S05",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the difference between DNS and DHCP?",
+   "ans": "DNS translates domain names (like example.com) into IP addresses so computers can find each other. DHCP automatically assigns IP addresses and settings to devices when they join a network.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-S06",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a protocol? Name two common network protocols.",
+   "ans": "A protocol is a set of rules that devices follow to communicate correctly over a network. Common protocols: TCP/IP for reliable data transfer, and HTTP for web pages (FTP for file transfer).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define computational thinking.",
+   "ans": "Computational thinking is a way of solving problems by breaking them down, finding patterns, focusing on important details and designing step-by-step solutions that a computer or a person can follow.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is decomposition in computational thinking?",
+   "ans": "Decomposition means breaking a large, complex problem into smaller, simpler parts that are easier to understand and solve one by one.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain pattern recognition with an example.",
+   "ans": "Pattern recognition means noticing similarities or repeated features among problems. Example: seeing that adding a list of numbers follows the same repeated step each time lets us use one general method for any list.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an algorithm?",
+   "ans": "An algorithm is a finite set of clear, step-by-step instructions that solves a problem or completes a task.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are flowcharts and how are they used?",
+   "ans": "A flowchart is a diagram that shows the steps of an algorithm using symbols (oval for start/end, rectangle for a process, diamond for a decision) joined by arrows. It is used to plan and explain the logic of a solution before coding.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "How do flowcharts and pseudocode differ?",
+   "ans": "A flowchart shows an algorithm graphically with symbols and arrows, while pseudocode describes the same steps in plain, language-like text. Both plan the logic, but one is visual and the other is written.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-S07",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a dry run and why is it important?",
+   "ans": "A dry run means tracing an algorithm or flowchart by hand with sample data, step by step. It is important because it helps find logic errors early, before the program is actually coded and run.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between data and information.",
+   "ans": "Data is raw, unprocessed facts and figures with little meaning on their own. Information is data that has been processed, organised and given meaning so it is useful for making decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-S02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between qualitative and quantitative data with examples.",
+   "ans": "Qualitative data describes qualities or categories, e.g. favourite colours or types of fruit. Quantitative data is numerical and can be measured or counted, e.g. height, weight or number of students.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between discrete and continuous data.",
+   "ans": "Discrete data has separate, countable values with gaps between them, e.g. the number of books. Continuous data can take any value within a range, including fractions and decimals, e.g. height or temperature.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-S04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between structured and unstructured data.",
+   "ans": "Structured data is organised in a fixed format such as rows and columns, making it easy to search and analyse (e.g. a spreadsheet). Unstructured data has no fixed format and is harder to process, e.g. photos, videos and free text.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name two methods of collecting data and give one benefit of each.",
+   "ans": "Surveys/questionnaires — collect opinions from many people quickly. Observation — records real behaviour or events directly. (Interviews and sensors are also used.)",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-S06",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is it useful to organise data in tables and charts?",
+   "ans": "Organising data in tables and charts makes it easier to read, compare values, spot patterns and trends, and draw conclusions, which helps in analysis and decision-making.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is artificial intelligence? Name two of its subfields.",
+   "ans": "Artificial intelligence is the branch of computer science that builds machines able to perform tasks that normally need human intelligence, such as learning and decision-making. Subfields: machine learning and natural language processing (also computer vision).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is machine learning?",
+   "ans": "Machine learning is a subfield of AI in which computers learn patterns from data and improve their performance on a task without being explicitly programmed with fixed rules.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-S03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between explainable (whitebox) and blackbox AI models.",
+   "ans": "In a whitebox (explainable) model, such as a decision tree, we can clearly understand how the model reaches its decision. In a blackbox model, such as a deep neural network, the decision-making process is hidden and hard to interpret.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-S04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the Internet of Things (IoT)? Give one example.",
+   "ans": "IoT is a network of everyday physical objects fitted with sensors and software that connect to the internet and exchange data. Example: a smart watch or a smart home device that is controlled over the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-S05",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write two security concerns related to IoT devices.",
+   "ans": "IoT devices can have weak security, making them easy to hack (device vulnerability), and they collect a lot of personal data, raising data-privacy concerns. Lack of common standards also makes them harder to secure.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-S06",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "How can AI and IoT affect the job market?",
+   "ans": "They can automate some tasks and remove certain jobs, but they also create new jobs that need specialised skills and change existing job roles, so workers must keep learning new skills.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why is it important to use computers safely and responsibly?",
+   "ans": "Safe and responsible use protects your data and privacy, keeps the system free of viruses, avoids harm to yourself and others, and respects laws and the rights of other people.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why should you create strong, unique passwords for your accounts?",
+   "ans": "Strong, unique passwords are hard to guess or crack, which protects your accounts from being hacked. Using a different password for each account means that if one is stolen, the others stay safe.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is Two-Factor Authentication (2FA) and why is it useful?",
+   "ans": "2FA adds a second step of verification besides the password, such as a code sent to your phone. It is useful because even if someone learns your password, they still cannot log in without the second factor.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S04",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is software piracy and why is it harmful?",
+   "ans": "Software piracy is the illegal copying, sharing or use of software without a licence. It is harmful because it is against the law, denies creators their earnings, and pirated software often carries viruses and gets no updates.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S05",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between copyright and a trademark.",
+   "ans": "Copyright protects original creative works such as books, music, films and software. A trademark protects a brand's name, logo or symbol that identifies a company or its products.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "How can you protect yourself from harmful links and scam emails?",
+   "ans": "Do not click links or open attachments from unknown senders, check the sender's address, never share passwords or bank details by email, and use updated antivirus software and spam filters.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-S07",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "How do privacy laws protect computer users?",
+   "ans": "Privacy laws require that personal data be collected and used fairly and kept secure, and they give users rights over their data, protecting them from unauthorized access and misuse.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is entrepreneurship? Name two qualities of a successful entrepreneur.",
+   "ans": "Entrepreneurship is the process of starting and running a new business by taking calculated risks. Two qualities: innovation (new ideas) and willingness to take risks (also hard work and perseverance).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is digital entrepreneurship? Give one example of a digital tool used in it.",
+   "ans": "Digital entrepreneurship means using technology and online platforms to start and grow a business. Example tools: Google Docs for documents, social media for marketing, or an e-commerce website for selling.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-S03",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is idea generation and why is it important for a new business?",
+   "ans": "Idea generation is the process of thinking of new business concepts, often through brainstorming. It is important because a good, original idea that solves a real need is the starting point of a successful business.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-S04",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name two techniques used to identify market needs.",
+   "ans": "Surveys and questionnaires (asking customers what they want) and market research/observation (studying the market and watching customer behaviour).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-S05",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a business plan and what is its purpose?",
+   "ans": "A business plan is a written roadmap for a new venture. Its purpose is to set goals, outline strategies for growth, plan finances and operations, and help attract investors and guide decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-S06",
+   "ch": 10,
+   "sec": "10.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is e-commerce? Give one example of an e-commerce platform.",
+   "ans": "E-commerce is buying and selling goods or services over the internet. Example platforms: an online store built with Shopify, or marketplaces such as Daraz and Amazon.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "P9CT-C1-L01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define a system. Explain its components, objective, environment and the communication that takes place within it.",
+   "ans": "A system is a collection of parts that work together to achieve a common goal. Objective: the goal the system is built to reach. Components: the building blocks, each with a specific role. Communication: the way components exchange data or signals so they can work together. Environment: the surroundings in which the system operates and with which it interacts. Example: in a computer, input devices, CPU, memory and output devices (components) communicate over the system bus to process data (objective) while connected to users and power (environment).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-L02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe a computer as a system, including its main objectives, components and the interactions among them.",
+   "ans": "A computer is a system whose objective is to process data and perform tasks according to instructions. Its components are input devices, the CPU (control unit and ALU), main memory, storage and output devices, joined by the system bus. The control unit fetches instructions from memory, decodes them and directs the ALU to process data; results are stored or sent to output devices. These components interact continuously so the computer can accept input, process it and produce useful output.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-L03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the different types of computing systems with an example of each.",
+   "ans": "Computer: a single machine that processes data (a laptop). Software system: programs that run on a computer to perform tasks (an operating system or office suite). Computer network: two or more computers connected to share resources and data (a school LAN). The internet: a global network of networks connecting billions of devices (the World Wide Web). Each is a system with components that communicate to meet its goal.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C1-L04",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe how a computer interacts with its environment. Include user input, network communication and power supply.",
+   "ans": "A computer does not work in isolation; it exchanges data and energy with its environment. User input: the user gives commands and data through the keyboard, mouse or touch screen, and the computer responds on the screen. Network communication: the computer sends and receives data over a network or the internet to share files and reach services. Power supply: electrical energy from the environment keeps the computer running and is converted into the signals the components use. Through these interactions the computer takes input, processes it and returns output to its surroundings.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain how to convert a decimal integer to binary and a binary number to decimal, with one example of each.",
+   "ans": "Decimal to binary: repeatedly divide the number by 2 and write the remainders; reading the remainders from bottom to top gives the binary number. Example: 13 ÷ 2 = 6 r1, 6 ÷ 2 = 3 r0, 3 ÷ 2 = 1 r1, 1 ÷ 2 = 0 r1 → 1101. Binary to decimal: multiply each bit by its place value (powers of 2) and add. Example: 1101 = 1×8 + 1×4 + 0×2 + 1×1 = 13. So 13 (decimal) = 1101 (binary).",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-L02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain how characters are encoded in a computer using ASCII and Unicode.",
+   "ans": "Computers store text as numbers. ASCII assigns a 7-bit code (0–127) to each English letter, digit and symbol; for example 'A' is 65 and 'a' is 97. ASCII cannot cover other languages, so Unicode was created. Unicode gives every character in the world's writing systems a unique code point and stores it using schemes such as UTF-8, UTF-16 or UTF-32. This lets a computer handle Urdu, Arabic, Chinese and emojis alongside English, which ASCII could not do.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-L03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe how integers are stored in computer memory, including signed and unsigned integers.",
+   "ans": "An integer is stored as a fixed number of bits (commonly 32 bits = 4 bytes). In an unsigned integer all bits store the size of the number, giving a range of 0 to 2^n − 1. In a signed integer one bit (or a method such as two's complement) is used to show the sign, so the range covers both negative and positive values, for example −2^(n−1) to 2^(n−1) − 1. The number of bits therefore decides how large a value can be stored.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C2-L04",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain how digital images and colours are represented in a computer.",
+   "ans": "A digital image is stored as a grid of tiny dots called pixels. Each pixel holds a colour described by the RGB model — the intensities of red, green and blue light, usually from 0 to 255 each. Mixing these three in different amounts produces millions of colours; for example full red, green and blue together make white, and all zero makes black. The more pixels an image has (its resolution), the clearer and more detailed it appears, but the more memory it needs.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-L01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the basic logic gates (AND, OR, NOT) with their symbols, functions and truth tables.",
+   "ans": "Logic gates are the building blocks of digital circuits. AND gate: output 1 only when all inputs are 1 (0,0→0; 0,1→0; 1,0→0; 1,1→1). OR gate: output 1 when at least one input is 1 (0,0→0; 0,1→1; 1,0→1; 1,1→1). NOT gate (inverter): one input, output is its opposite (0→1; 1→0). Each gate has its own symbol in a logic diagram, and combining these gates lets us build circuits that perform any logical or arithmetic task.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-L02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "State the main laws of Boolean algebra (identity, null, idempotent, complement) with examples.",
+   "ans": "Identity law: A · 1 = A and A + 0 = A. Null (dominance) law: A · 0 = 0 and A + 1 = 1. Idempotent law: A · A = A and A + A = A. Complement law: A · A' = 0 and A + A' = 1, where A' is NOT A. These laws let us simplify Boolean expressions, which reduces the number of gates needed in a circuit.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-L03",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the working of a half-adder with its truth table.",
+   "ans": "A half-adder adds two single binary digits A and B and produces a Sum and a Carry. The Sum is A XOR B and the Carry is A AND B. Truth table: 0,0→Sum 0, Carry 0; 0,1→Sum 1, Carry 0; 1,0→Sum 1, Carry 0; 1,1→Sum 0, Carry 1. Adder circuits like this are widely used inside the computer to perform binary arithmetic.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C3-L04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Differentiate between analog and digital signals and explain why computers use digital signals.",
+   "ans": "An analog signal varies continuously and can take any value in a range, such as the voltage from a microphone. A digital signal has only fixed levels, normally two — 0 and 1 — and changes in steps. Computers use digital signals because two clear levels are easy to store, copy and process without being spoilt by small amounts of noise, and because all data (numbers, text, images) can be represented as patterns of 0s and 1s and handled by logic gates.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-L01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the main types of software (system, utility and application) with examples.",
+   "ans": "Software is divided into system software and application software. System software runs and controls the computer; the most important example is the operating system, which manages hardware, memory, files and the user interface. Utility software is a kind of system software that maintains and protects the computer, such as antivirus programs and disk cleanup tools. Application software is made for the user to perform specific tasks — a word processor for documents, a spreadsheet for data, a browser for the web. Device drivers are special programs that let the OS talk to hardware. Together these types make the computer useful.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-L02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe the functions of an operating system in managing a computer.",
+   "ans": "The operating system is the main software that controls the computer. Its functions include: process management (running and scheduling programs), memory management (giving each program the memory it needs), file management (storing, naming and organizing files), device management (controlling hardware through drivers), providing a user interface, and handling security such as user accounts and passwords. By doing these jobs the OS lets users and applications use the hardware easily and safely.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-L03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain how application software is used in business and education with examples.",
+   "ans": "In business, application software streamlines work and improves productivity: word processors prepare letters and reports, spreadsheets manage accounts and analyse sales, presentation software supports meetings, and email and messaging apps improve communication. In education, application software enhances learning: students use word processors and presentation tools for assignments, teachers keep records and results in spreadsheets, and learning apps and video tools make lessons clearer and help teachers, students and parents stay in contact.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C4-L04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What are device drivers? Explain their role and why keeping them updated is important.",
+   "ans": "A device driver is software that acts as a translator between the operating system and a hardware device such as a printer, mouse, graphics card or scanner. The OS sends general commands and the driver turns them into signals the specific device understands, and returns the device's data to the OS. Without the correct driver a device may not work or may work poorly. Keeping drivers updated is important because updates fix errors, improve performance and security, and add support for new features, helping the hardware and OS work smoothly together.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-L01",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the main network topologies, including bus and star, with their advantages and disadvantages.",
+   "ans": "A network topology is the arrangement in which devices are connected. Bus topology: all devices share one backbone cable; it is cheap and easy to set up but a break in the cable stops the whole network and performance drops as devices increase. Star topology: every device connects to a central hub or switch; it is reliable because one cable fault affects only one device and it is easy to add devices, but it needs more cable and the whole network depends on the central hub. Ring topology connects devices in a loop, and mesh topology connects many devices directly for high reliability. The choice depends on cost, size and reliability needs.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-L02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Define a computer network and explain its main benefits and uses in daily life.",
+   "ans": "A computer network is a group of two or more devices connected together so they can share data and resources. Benefits include: sharing hardware such as printers and storage, sharing files and an internet connection, fast communication through email and messaging, central backup of data, and lower cost because resources are shared. In daily life networks are used in schools and offices (LANs), in banks and businesses (to link branches), and worldwide through the internet for study, work, shopping and communication.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-L03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the OSI model and the role of its lower layers in data communication.",
+   "ans": "The OSI model divides network communication into seven layers so that each handles one part of the job. From the bottom: the Physical layer sends raw bits over the medium (cables, signals); the Data Link layer provides node-to-node transfer and detects errors; the Network layer handles addressing and routing of packets between networks (IP); the Transport layer provides reliable end-to-end delivery (TCP). The upper layers (Session, Presentation, Application) manage sessions, data format and user services. Dividing work into layers makes networks easier to design, understand and fix.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C5-L04",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the TCP/IP model and the purpose of IP, TCP and DNS.",
+   "ans": "The TCP/IP model is the set of protocols that run the internet. IP (Internet Protocol) gives every device a unique address (IPv4 or IPv6) and routes packets to the right destination. TCP (Transmission Control Protocol) breaks data into packets, sends them reliably and in order, and checks for errors, re-sending lost packets. DNS (Domain Name System) translates easy-to-remember domain names into IP addresses so users can reach websites by name. Together these protocols let data travel accurately across the world's networks.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-L01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the main principles (pillars) of computational thinking with an example of each.",
+   "ans": "Computational thinking has four main pillars. Decomposition: breaking a big problem into smaller parts, e.g. planning a school function by splitting it into invitations, food and seating. Pattern recognition: finding similarities, e.g. noticing that marking many students' attendance follows the same repeated step. Abstraction: keeping only important details and ignoring the rest, e.g. a map shows roads but not every building. Algorithm design: writing clear step-by-step instructions to solve the problem. Using these together makes complex problems easier to solve and suitable for a computer.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-L02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is a flowchart? Describe its common symbols and draw/describe a simple flowchart example.",
+   "ans": "A flowchart is a diagram that represents the steps of an algorithm using standard symbols joined by arrows showing the flow. Common symbols: oval for Start/End, parallelogram for Input/Output, rectangle for a Process, and diamond for a Decision. Example — check if a number is even: Start → Input number → (Decision) is number divisible by 2? → if Yes, Output 'Even'; if No, Output 'Odd' → End. The arrows show the order in which the steps are carried out.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-L03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Describe the steps of solving a problem using computational thinking, from understanding the problem to testing the solution.",
+   "ans": "Problem solving with computational thinking follows clear steps. First, understand the problem — know exactly what is required and what data is given. Second, decompose it into smaller parts and recognise any patterns. Third, use abstraction to focus on the important details. Fourth, design an algorithm and show it as a flowchart or pseudocode. Fifth, dry run it with sample data to check the logic. Finally, implement and test the solution, fixing any errors (debugging). Following these steps leads to a correct and efficient solution.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C6-L04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is pseudocode? Explain its purpose and give a short example.",
+   "ans": "Pseudocode is a high-level, plain-language description of an algorithm. It uses words and simple structures (INPUT, IF, WHILE, OUTPUT) instead of the exact rules of a programming language, so it is easy to read and is not tied to any one language. Its purpose is to plan and share the logic of a solution before coding. Example — find the larger of two numbers: INPUT a, b; IF a > b THEN OUTPUT a ELSE OUTPUT b. This clearly shows the logic, which can later be written in any programming language.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-L01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain data collection and describe its common methods with examples.",
+   "ans": "Data collection is the process of gathering facts and figures so they can be studied. Common methods include: surveys and questionnaires, where people answer set questions (useful for opinions from many people); interviews, where answers are gathered in person (giving detailed responses); observation, where behaviour or events are watched and recorded (giving real information); and sensors or online forms, which collect data automatically. Good data collection should be accurate, relevant and from reliable sources, because the quality of the analysis depends on the quality of the data gathered.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-L02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the different types of data (qualitative, quantitative, discrete, continuous, nominal, ordinal) with an example of each.",
+   "ans": "Data can be classified in several ways. Qualitative data describes categories or qualities (favourite colour). Quantitative data is numerical (height, marks). Quantitative data is further divided into discrete data, which has separate countable values (number of students), and continuous data, which can take any value in a range (temperature). Qualitative data can be nominal, with categories in no order (types of fruit), or ordinal, with a meaningful order (ratings: poor, good, excellent). Knowing the type of data helps choose the right way to store, display and analyse it.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C7-L03",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "How is data organised and analysed to produce useful information? Explain with examples.",
+   "ans": "After data is collected it must be organised before it can be analysed. It is cleaned to remove errors, then arranged in tables or spreadsheets with rows and columns. It can then be summarised using totals and averages and shown as charts and graphs (bar charts, line graphs, pie charts) to make patterns clear. For example, class test marks placed in a table can be averaged and shown as a bar chart to compare subjects and spot weak areas. This turns raw data into useful information for decisions.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-L01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is artificial intelligence? Explain its main subfields and some real-life applications.",
+   "ans": "Artificial intelligence (AI) is the field of computer science that creates machines able to do tasks that usually need human intelligence, such as learning, reasoning and decision-making. Its main subfields are machine learning (learning patterns from data), natural language processing (understanding human language) and computer vision (understanding images). Real-life applications include automated diagnosis and patient monitoring in healthcare, voice assistants and translation, recommendation systems in shopping and entertainment, and self-driving features in vehicles. AI is making many tasks faster and smarter but must be used responsibly.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-L02",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is the Internet of Things (IoT)? Explain how it works, its uses and its security concerns.",
+   "ans": "The Internet of Things (IoT) is a network of everyday physical objects — 'things' — fitted with sensors, software and connectivity so they can collect and exchange data over the internet. The sensors gather data, the device sends it to other devices or a server, and actions are taken automatically or by the user. Uses include smart homes (lights, security), smart watches and health bands, smart agriculture and industry. Security concerns are important: many IoT devices have weak protection (device vulnerability), they gather personal data (privacy risk), and the lack of common standards makes them harder to secure, so strong passwords and updates are needed.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C8-L03",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Discuss the impact of emerging technologies such as AI and IoT on society and the job market.",
+   "ans": "Emerging technologies like AI and IoT bring both benefits and challenges. On the positive side they improve healthcare, make homes and industries smart, save time by automating routine tasks and help make better decisions from data. However, they also raise concerns: automation may remove some jobs, while creating demand for new skills and changing job roles, so workers must keep learning. They also raise privacy and security issues as more personal data is collected, and ethical questions about fairness and dependence on machines. Society benefits most when these technologies are used responsibly, with proper skills, security and rules.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-L01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Discuss the importance of responsible computer usage and the good practices that keep you safe online.",
+   "ans": "Responsible computer usage means using computers and the internet safely, legally and with respect for others. It matters because it protects your data and privacy, keeps the system free of malware, and avoids harm to yourself and other people. Good practices include: creating strong, unique passwords and using two-factor authentication; keeping software and antivirus updated; not clicking unknown links or attachments and watching for phishing; avoiding public Wi-Fi for sensitive tasks; being careful about what you share on social media; respecting copyright and not using pirated software; and checking information against reliable sources. These habits keep both the user and the digital community safe.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-L02",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain intellectual property rights (copyright, trademark, patent) and why they should be respected.",
+   "ans": "Intellectual property (IP) rights protect the creations of people's minds. Copyright protects original works such as books, music, films and software. A trademark protects a brand's name, logo or symbol. A patent protects a new invention or process for a period of time. These rights should be respected because they reward creators for their work and effort, encourage new ideas and inventions, and are protected by law. Breaking them — for example through software piracy or copying others' work — is illegal, unfair to the creator and can spread insecure, virus-filled software.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C9-L03",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the privacy and security threats faced by computer users and how to protect against them.",
+   "ans": "Computer users face several threats. Viruses and malware can damage data; phishing emails try to steal personal information; weak passwords let accounts be hacked; using public Wi-Fi for sensitive work can expose data; and oversharing on social media risks privacy. Protection includes: using strong, unique passwords and two-factor authentication; installing and updating antivirus software; keeping the operating system and apps updated; avoiding suspicious links, attachments and unknown senders; not using public Wi-Fi for banking; and sharing personal information carefully. Privacy laws also help by requiring organisations to keep personal data safe and use it fairly.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-L01",
+   "ch": 10,
+   "sec": "10.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is e-commerce? Explain its benefits and name some e-commerce platforms.",
+   "ans": "E-commerce is the buying and selling of goods and services over the internet. Its benefits include: reaching customers anywhere at any time, lower cost than a physical shop, convenience for buyers, easy comparison of products, and quick online payments. A business can set up an online store, show products, take orders and receive payments digitally. Popular e-commerce platforms include Shopify (to build a store), and online marketplaces such as Daraz and Amazon. E-commerce has made it easier for small entrepreneurs to start and grow a business with limited resources.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-L02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "What is entrepreneurship? Explain the key characteristics of a successful entrepreneur.",
+   "ans": "Entrepreneurship is the process of starting and running a new business by spotting an opportunity and taking calculated risks to turn an idea into a product or service. A successful entrepreneur usually has these characteristics: innovation and creativity to come up with new ideas; willingness to take calculated risks; hard work and perseverance to face difficulties; good decision-making and leadership; the ability to plan and manage money and people; and adaptability to change. In the digital age, using technology well is also a key quality. Together these traits help an entrepreneur build and grow a successful venture.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-L03",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain the design thinking process and how it helps an entrepreneur develop new ideas.",
+   "ans": "Design thinking is a step-by-step, user-centred way of solving problems and creating new ideas. Its stages are: Empathize — understand the users and their real needs; Define — state the problem clearly; Ideate — brainstorm many possible solutions; Prototype — build a simple model or sample of the best idea; and Test — try the prototype with users and improve it. It helps an entrepreneur because it keeps the focus on what customers actually need, encourages many ideas, and improves the product through testing before spending a lot of money, reducing the risk of failure.",
+   "status": "draft"
+  },
+  {
+   "id": "P9CT-C10-L04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 7,
+   "kind": "descriptive",
+   "q": "Explain how digital tools and technology support entrepreneurship in the digital age.",
+   "ans": "In the digital age, technology helps entrepreneurs start and grow a business with less cost and wider reach. Digital tools support many tasks: Google Docs and similar tools create and share documents; social media and tools like Hootsuite market products and reach customers; SEO tools like Yoast improve a website's visibility on search engines; e-commerce platforms such as Shopify sell products online; and online payment services handle money. Data-driven tools also help entrepreneurs study customers and make informed decisions. These digital tools make operations faster, cheaper and more efficient, letting even small businesses compete and grow.",
+   "status": "draft"
+  }
+ ]
+}
