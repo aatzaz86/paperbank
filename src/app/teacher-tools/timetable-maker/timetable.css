@@ -147,7 +147,8 @@
 .tt-bw .tt-grid th, .tt-bw .tt-grid td { border: 1px solid #000 !important; background: #fff !important; color: #000 !important; }
 .tt-bw .tt-range, .tt-bw .tt-tea-r, .tt-bw .tt-sub-r, .tt-bw .tt-ptime, .tt-bw .tt-pname, .tt-bw .tt-classname, .tt-bw .tt-dayrange, .tt-bw .tt-grid td input { color: #000 !important; }
 .tt-bw .tt-clash { outline: 2px solid #000 !important; }
-.tt-bw .tt-addentry, .tt-bw .tt-dlabel, .tt-bw .tt-x { display: none !important; }
+/* In the PDF capture, hide every on-screen-only control (class tabs, incharge box, +add, ✕, hints). */
+.tt-bw .no-print, .tt-bw .tt-addentry, .tt-bw .tt-dlabel, .tt-bw .tt-x, .tt-bw .tt-classtabs { display: none !important; }
 .tt-bw .tt-sheet { box-shadow: none; border: 0; }
 /* Keep every cell's text centred in the PDF (inputs can drift otherwise). */
 .tt-bw .tt-grid td, .tt-bw .tt-grid td input, .tt-bw .tt-sub, .tt-bw .tt-tea, .tt-bw .tt-sub-r, .tt-bw .tt-tea-r, .tt-bw .tt-dayrange { text-align: center !important; }
