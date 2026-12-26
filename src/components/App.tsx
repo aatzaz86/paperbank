@@ -162,11 +162,23 @@ export function App() {
   useEffect(() => {
     if (firstView.current) { firstView.current = false; return; }
     if (typeof document === "undefined") return;
-    requestAnimationFrame(() => {
+    // Scroll the paper-tool header to the top ONLY once it is actually in the DOM. The old code
+    // used a single rAF and fell back to scrollTo(0,0) when #pk-top was missing — but on a paper
+    // view the component briefly returns null while `paper` computes, so #pk-top was absent on that
+    // first frame and the fallback jumped the page up to the marketing hero. We now retry across a
+    // couple of frames and a short timeout, and never fall back to the top of the page.
+    let done = false;
+    const scroll = () => {
+      if (done) return;
       const el = document.getElementById("pk-top");
-      if (el) el.scrollIntoView({ block: "start" });
-      else window.scrollTo?.(0, 0);
-    });
+      if (!el) return;
+      done = true;
+      el.scrollIntoView({ block: "start" });
+    };
+    requestAnimationFrame(() => requestAnimationFrame(scroll));
+    const t1 = setTimeout(scroll, 120);
+    const t2 = setTimeout(scroll, 300);
+    return () => { clearTimeout(t1); clearTimeout(t2); };
   }, [view]);
 
   const go = (v: View) => {

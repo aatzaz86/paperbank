@@ -231,6 +231,9 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline
 
 .chap.skip{opacity:.6}
 .chap.skip .chaprow{justify-content:space-between}
+/* ALP-skipped chapters: fully selectable, just visually flagged (not greyed out). */
+.chap.alp{border-color:var(--warn);background:var(--warnBg)}
+.chap.alp.has{border-color:var(--green)}
 .alpn{color:var(--muted);font-weight:400}
 .alpnote{background:#fff7e0;border:1px solid #ecd9a0;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:14px;line-height:1.5}
 .typech{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0}.typech .tl{min-width:150px;font-weight:600}

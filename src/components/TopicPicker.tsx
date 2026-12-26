@@ -17,7 +17,10 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
   const [open, setOpen] = useState<number | null>(null);
   const live = (ch: number) => (catalog.topics[ch] ?? []).filter((t) => !t.removed);
   const skippedIn = (ch: number) => (catalog.topics[ch] ?? []).filter((t) => t.removed).length;
-  const allKeys = chapters.flatMap((c) => live(c.no).map((t) => topicKey(c.no, t.sec)));
+  // "Select whole book" and the per-chapter counts only cover chapters that are IN the 2027 syllabus.
+  // ALP-skipped whole chapters are still shown and still pickable one by one, but ticking "whole book"
+  // must NOT auto-select them (owner's rule: don't delete them, just label "Not in 2027").
+  const allKeys = chapters.filter((c) => !c.excluded).flatMap((c) => live(c.no).map((t) => topicKey(c.no, t.sec)));
   const wholeBook = allKeys.length > 0 && allKeys.every((k) => selected.has(k));
 
   const setMany = (keys: string[], on: boolean) => {
@@ -37,18 +40,18 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
   };
   const extra = [...selected].filter((k) => !allKeys.includes(k)).length;
 
-  const renderChap = (c: { no: number; name: string }) => {
+  const renderChap = (c: { no: number; name: string }, alp = false) => {
     const keys = live(c.no).map((t) => topicKey(c.no, t.sec));
     const on = keys.filter((k) => selected.has(k)).length;
     const all = on === keys.length && keys.length > 0;
     const isOpen = open === c.no;
     return (
-      <li key={c.no} className={`chap${on ? " has" : ""}`}>
+      <li key={c.no} className={`chap${on ? " has" : ""}${alp ? " alp" : ""}`}>
         <div className="chaprow">
           <label className="check big">
             <input type="checkbox" checked={all} ref={(el) => { if (el) el.indeterminate = on > 0 && !all; }}
               onChange={() => setMany(keys, !all)} />
-            <span>{c.no > 0 && <b>Chapter {c.no}. </b>}<bdi>{c.name}</bdi></span>
+            <span>{c.no > 0 && <b>Chapter {c.no}. </b>}<bdi>{c.name}</bdi>{alp && <em className="not27">{NOT_2027}</em>}</span>
           </label>
           <button type="button" className="link" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : c.no)}>
             {isOpen ? "Hide topics" : `${keys.length} topics`}
@@ -79,7 +82,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
     <main className="step">
       <div className="stephead">
         <h2>Choose topics</h2>
-        <p>Tick whole chapters, open a chapter to pick single topics, or take the whole book. Topics marked “{NOT_2027}” are skipped by the ALP 2026-27 smart syllabus and left out unless you tick them yourself; whole chapters skipped by ALP are listed at the end.</p>
+        <p>Tick whole chapters, open a chapter to pick single topics, or take the whole book. Anything marked “{NOT_2027}” is skipped by the ALP 2026-27 smart syllabus — it is never deleted, and “Select whole book” leaves it out, but you can still tick it yourself whenever you want it in the paper.</p>
       </div>
       <div className="toolbar">
         <button type="button" className={`btn${wholeBook ? " main" : ""}`} aria-pressed={wholeBook} onClick={() => setMany(allKeys, !wholeBook)}>
@@ -91,14 +94,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
 
       <ul className="chapters">
         {chapters.filter((c) => !c.excluded && c.no !== 0).map((c) => renderChap(c))}
-        {chapters.filter((c) => c.excluded).map((c) => (
-          <li key={c.no} className="chap skip">
-            <div className="chaprow">
-              <span className="check big"><span><b>Chapter {c.no}.</b> <bdi>{c.name}</bdi></span></span>
-              <em className="not27">ALP 2027: whole chapter skipped</em>
-            </div>
-          </li>
-        ))}
+        {chapters.filter((c) => c.excluded).map((c) => renderChap(c, true))}
       </ul>
       {chapters.some((c) => c.no === 0 && !c.excluded) && (
         <section className="gramsec">

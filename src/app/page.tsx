@@ -288,7 +288,7 @@ export default function HomePage() {
       {/* Numbers */}
       <section className="numbers">
         <div className="wrap nums">
-          <div className="rv"><b data-count={boards.length}>0</b><span>Boards supported</span></div>
+          <div className="rv"><b><em>All</em></b><span>Pakistan boards supported</span></div>
           <div className="rv"><b data-count={classCount}>0</b><span>Classes (6–12)</span></div>
           <div className="rv"><b data-count={subjectPaperCount} data-suffix="+">0</b><span>Subject papers</span></div>
           <div className="rv"><b><em>1</em></b><span>Free paper a day</span></div>
