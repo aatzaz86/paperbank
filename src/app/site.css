@@ -534,6 +534,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .iq-opt { font-size: 14px; color: var(--muted); }
 .pbsite .iq-opt.right { color: var(--green-text); font-weight: 700; }
 @media (max-width: 520px) { .pbsite .iq-opts { grid-template-columns: 1fr; } }
+/* Guess-paper actions (Save PDF / Print / WhatsApp) */
+.pbsite .iq-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 4px 0 14px; }
+.pbsite .iq-print { display: inline-flex; align-items: center; gap: 6px; }
 /* Guess-paper language toggle + Urdu */
 .pbsite .iq-langbar { display: flex; align-items: center; gap: 10px; margin: 6px 0 16px; flex-wrap: wrap; }
 .pbsite .iq-langlbl { font-size: 13px; color: var(--muted); font-weight: 600; }

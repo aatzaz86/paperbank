@@ -129,6 +129,7 @@ export async function elementToPdf(
 ): Promise<Blob> {
   const [{ default: html2canvas }, { jsPDF }] = await Promise.all([import("html2canvas-pro"), import("jspdf")]);
   const holder = document.createElement("div");
+  holder.className = "pbsite"; // so .pbsite-scoped styles apply to the cloned content
   holder.style.cssText = `position:fixed;left:-20000px;top:0;width:${widthPx}px;background:#fff;z-index:-1`;
   const clone = el.cloneNode(true) as HTMLElement;
   clone.style.width = `${widthPx}px`;
