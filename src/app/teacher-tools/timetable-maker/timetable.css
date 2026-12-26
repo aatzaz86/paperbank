@@ -45,8 +45,8 @@
 .tt-preview.rtl { direction: rtl; }
 .tt-sheet { background: #fff; border: 1px solid #e4e8e6; border-radius: 14px; padding: 20px; margin-bottom: 20px; box-shadow: 0 10px 30px -26px rgba(0,0,0,.35); }
 .tt-sheethead { text-align: center; margin-bottom: 12px; }
-.tt-sheethead h2 { margin: 0; font-size: 30px; font-weight: 800; color: #0B1410; letter-spacing: .2px; }
-.tt-sheethead p { margin: 5px 0 0; color: #16201b; font-size: 17px; font-weight: 600; }
+.tt-sheethead h2 { margin: 0; font-size: 34px; font-weight: 800; color: #0B1410; letter-spacing: .2px; }
+.tt-sheethead p { margin: 6px 0 0; color: #16201b; font-size: 20px; font-weight: 700; }
 .tt-empty { background: #fff; border: 1px dashed #cfd6d2; border-radius: 12px; padding: 24px; text-align: center; color: #5a6b63; }
 
 .tt-grid { width: 100%; border-collapse: collapse; table-layout: fixed; }
@@ -63,16 +63,16 @@
 .tt-breakcell { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 800; letter-spacing: 2px; font-size: 20px; }
 .tt-clash { background: #ffe3e3 !important; outline: 2px solid #e23; outline-offset: -2px; }
 
-.tt-grid td input { width: 100%; border: 0; background: transparent; text-align: center; padding: 2px; color: #111; font-weight: 700; font-size: 13.5px; }
+.tt-grid td input { width: 100%; border: 0; background: transparent; text-align: center; padding: 2px; color: #111; font-weight: 700; font-size: 15px; }
 .tt-grid td input:focus { outline: 1px solid var(--gold, #F2C94C); border-radius: 4px; background: #fffbe9; }
-.tt-sub { font-weight: 800; font-size: 14px !important; }
-.tt-tea { font-size: 12.5px !important; color: #1f2a24; font-weight: 600; }
-.tt-sub-r { font-weight: 800; font-size: 14px; }
-.tt-tea-r { font-size: 12.5px; color: #1f2a24; font-weight: 600; }
-.tt-day { font-size: 14px; }
+.tt-sub { font-weight: 800; font-size: 15.5px !important; }
+.tt-tea { font-size: 14px !important; color: #1f2a24; font-weight: 600; }
+.tt-sub-r { font-weight: 800; font-size: 15.5px; }
+.tt-tea-r { font-size: 14px; color: #1f2a24; font-weight: 600; }
+.tt-day { font-size: 15.5px; }
 
-.tt-sheetfoot { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; gap: 12px; flex-wrap: wrap; }
-.tt-sign { display: flex; gap: 22px; font-size: 13px; color: #16201b; }
+.tt-sheetfoot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 54px; gap: 12px; flex-wrap: wrap; }
+.tt-sign { display: flex; gap: 40px; font-size: 15px; font-weight: 600; color: #16201b; }
 .tt-brand { font-size: 12px; color: #8a978f; }
 
 @media (max-width: 760px) {
@@ -110,9 +110,11 @@
 .tt-tcards { display: flex; flex-direction: column; gap: 14px; }
 .tt-tcard { border: 1px solid #333; border-radius: 6px; padding: 8px; break-inside: avoid; overflow-x: auto; }
 .tt-tcard .tt-grid { width: 100%; table-layout: fixed; }
-.tt-tcardhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; font-size: 15px; }
-.tt-tcardhead b { font-size: 16px; }
-.tt-tcardhead span { font-size: 13px; color: #44524b; }
+.tt-tcardhead { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-bottom: 8px; text-align: center; }
+.tt-tcardhead b { font-size: 20px; }
+.tt-tcardhead span { font-size: 13.5px; color: #44524b; }
+.tt-grand { background: #e7ecea !important; font-size: 13px; }
+.tt-dayrange { font-size: 13px !important; }
 .tt-grid.tt-mini th, .tt-grid.tt-mini td { font-size: 11px; padding: 3px; }
 .tt-grid.tt-mini .tt-sub-r { font-weight: 700; font-size: 11px; }
 .tt-grid.tt-mini .tt-break { width: 30px; }

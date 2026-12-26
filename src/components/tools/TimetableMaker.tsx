@@ -39,7 +39,7 @@ const DAY_LABEL: Record<"en" | "ur", Record<Day, string>> = {
 const T = {
   period: { en: "Period", ur: "پیریڈ" }, break: { en: "Break", ur: "وقفہ" }, teacher: { en: "Teacher", ur: "استاد" },
   totalPeriods: { en: "Total periods", ur: "کل پیریڈ" }, total: { en: "Total", ur: "کل" },
-  classTeacher: { en: "Class teacher", ur: "انچارج" }, principal: { en: "Principal", ur: "پرنسپل" },
+  classTeacher: { en: "Class incharge", ur: "انچارج" }, principal: { en: "Principal", ur: "پرنسپل" },
   timetable: { en: "Timetable", ur: "ٹائم ٹیبل" }, session: { en: "Session", ur: "سیشن" }, class: { en: "Class", ur: "جماعت" },
 } as const;
 const lbl = (k: keyof typeof T, lang: Lang) => (lang === "both" ? `${T[k].en} / ${T[k].ur}` : T[k][lang === "ur" ? "ur" : "en"]);
@@ -503,6 +503,15 @@ export function TimetableMaker() {
                           </tr>
                         ))}
                       </tbody>
+                      <tfoot>
+                        <tr>
+                          <th className="tt-day tt-total">{lbl("total", st.lang)}</th>
+                          {st.periods.map((p) => p.isBreak
+                            ? <td key={p.id} className="tt-break" />
+                            : <td key={p.id} className="tt-total">{st.days.filter((_, di) => (t.grid[`${di + 1}|${p.id}`] ?? []).length > 0).length}</td>)}
+                          <td className="tt-total tt-grand">{t.count}</td>
+                        </tr>
+                      </tfoot>
                     </table>
                   </div>
                 ))}
