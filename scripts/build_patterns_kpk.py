@@ -134,10 +134,10 @@ def en9():
             "Read the following passage carefully and answer the questions given at the end (1 mark each)."),
         sec("Q6", "6.", [{"kind": "trans_eu", "units": [0], "n": 6}], 1, 6, 6, "list",
             "Translate the following sentences into Urdu.", "SECTION \u2013 C"),
-        sec("Q7", "7.", [{"kind": "letter", "units": [0], "n": 2}], 6, 2, 1, "or",
-            "Write an application or a letter on ONE of the following."),
-        sec("Q8", "8.", [{"kind": "story", "units": [0], "n": 2}], 6, 2, 1, "or",
-            "Write a story on ONE of the following outlines and give its moral."),
+        sec("Q7", "7.", [{"kind": "letter", "units": [0], "n": 3}], 6, 3, 1, "or",
+            "Write ONE of the following: an application, a letter or an invitation."),
+        sec("Q8", "8.", [{"kind": "story", "units": [0], "n": 1}, {"kind": "dialogue", "units": [0], "n": 1}], 6, 2, 1, "or",
+            "Write ONE of the following: a story from the outline (with its moral) OR a dialogue."),
         sec("Q9", "9.", [{"kind": "urdu", "units": [0], "n": 6}], 1, 6, 6, "list",
             "Translate the following sentences into English."),
     ]
@@ -313,8 +313,9 @@ EN10_UNITS = [
 
 def en10():
     """KP boards SSC English 10 (75 marks), textbook-based (KPTBB English Grade 10, National Curriculum 2006).
-    Same structure as English 9; lessons are units 1-8 and the poetry section (units 9) uses a public-domain poem.
-    Prints English only."""
+    Section C follows the KPTBB Grade-10 Grammar & Composition syllabus: Forms of Verbs, Essay/Paragraph writing,
+    translation of an Urdu paragraph into English, Pair of Words, and Parts of Speech including Direct and Indirect
+    Speech. Lessons are units 1-8; the poetry section (unit 9) uses a public-domain poem. Prints English only."""
     def sec(id, label, pick, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
         d = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
              "marks_each": marks, "given": given, "attempt": attempt, "pick": pick}
@@ -325,7 +326,7 @@ def en10():
     poems = [9]
     secs = [
         sec("Q1a", "1. (a)", [{"kind": "grammar", "units": [0], "n": 5}], 1, 5, 5, "mcq",
-            "Choose the correct option according to grammar.", "SECTION \u2013 A", "objective", "mcq"),
+            "Choose the correct option (parts of speech / grammar).", "SECTION \u2013 A", "objective", "mcq"),
         sec("Q1b", "(b)", [{"kind": "meaning", "units": lessons, "n": 5}], 1, 5, 5, "mcq",
             "Choose the correct meaning of the word.", None, "objective", "mcq"),
         sec("Q1c", "(c)", [{"kind": "verb", "units": [0], "n": 5}], 1, 5, 5, "mcq",
@@ -338,21 +339,21 @@ def en10():
             "Read ONE of the following stanzas and answer the questions given at the end (2 marks each)."),
         sec("Q5", "5.", [{"kind": "passage", "units": [0], "n": 1}], 5, 1, 1, "passage",
             "Read the following passage carefully and answer the questions given at the end (1 mark each)."),
-        sec("Q6", "6.", [{"kind": "trans_eu", "units": [0], "n": 6}], 1, 6, 6, "list",
-            "Translate the following sentences into Urdu.", "SECTION \u2013 C"),
-        sec("Q7", "7.", [{"kind": "letter", "units": [0], "n": 2}], 6, 2, 1, "or",
-            "Write an application or a letter on ONE of the following."),
-        sec("Q8", "8.", [{"kind": "story", "units": [0], "n": 2}], 6, 2, 1, "or",
-            "Write a story on ONE of the following outlines and give its moral."),
-        sec("Q9", "9.", [{"kind": "urdu", "units": [0], "n": 6}], 1, 6, 6, "list",
-            "Translate the following sentences into English."),
+        sec("Q6", "6.", [{"kind": "essay", "units": [0], "n": 1}, {"kind": "paragraph", "units": [0], "n": 1}], 8, 2, 1, "or",
+            "Write an essay OR a paragraph on ONE of the following.", "SECTION \u2013 C"),
+        sec("Q7", "7.", [{"kind": "urdu_para", "units": [0], "n": 2}], 6, 2, 1, "or",
+            "Translate ONE of the following Urdu paragraphs into English."),
+        sec("Q8", "8.", [{"kind": "narration", "units": [0], "n": 5}], 1, 5, 5, "list",
+            "Change the following sentences from direct into indirect speech (or as directed)."),
+        sec("Q9", "9.", [{"kind": "pair", "units": [0], "n": 8}], 1, 8, 5, "list",
+            "Use any FIVE of the following pairs of words in sentences of your own."),
     ]
     assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75, "marks do not add up"
     return {"subject": "english", "label": "English", "class": 10, "total": 75, "print_lang": "en",
             "time": {"objective_min": 20, "subjective_min": 160},
-            "source": "KP boards SSC English Grade 10 model paper (BISE Peshawar/Malakand); KPTBB A Textbook of English Grade 10 (National Curriculum 2006)",
+            "source": "KP boards SSC English Grade 10; KPTBB English Grammar and Composition 9-10 (Grade-10 syllabus) and A Textbook of English Grade 10 (National Curriculum 2006)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN10_UNITS], "sections": secs,
-            "notes": "Total 75 marks. Section A: 15 MCQs (grammar, word meaning, verb forms), 20 minutes. Section B (36): any six of eight short questions on the lessons (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24): translation of English sentences into Urdu (6), an application or letter (6), a story from an outline with its moral (6), translation of Urdu sentences into English (6). 2 hours 40 minutes. Textbook-based; the comprehension passage and poetry section use unseen/public-domain texts. The paper is set in English medium only."}
+            "notes": "Total 75 marks. Section A: 15 MCQs (parts of speech/grammar, word meaning, forms of verb), 20 minutes. Section B (36): any six of eight short questions on the lessons (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24), following the Grade-10 Grammar & Composition syllabus: an essay OR a paragraph (8), translation of an Urdu paragraph into English (6), direct and indirect speech \u2013 any five sentences (5), and pair of words \u2013 any five pairs used in sentences (5). 2 hours 40 minutes. The comprehension passage and poetry section use unseen/public-domain texts; the paper is set in English medium only."}
 
 
 PS9_UNITS = [(1, "Ideological Basis of Pakistan"), (2, "Creation of Pakistan"), (3, "Land of Pakistan"), (4, "History of Pakistan")]

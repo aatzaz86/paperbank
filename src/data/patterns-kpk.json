@@ -1032,9 +1032,9 @@
      "type": "task",
      "base": "short",
      "style": "or",
-     "title": "Write an application or a letter on ONE of the following.",
+     "title": "Write ONE of the following: an application, a letter or an invitation.",
      "marks_each": 6,
-     "given": 2,
+     "given": 3,
      "attempt": 1,
      "pick": [
       {
@@ -1042,7 +1042,7 @@
        "units": [
         0
        ],
-       "n": 2
+       "n": 3
       }
      ]
     },
@@ -1053,7 +1053,7 @@
      "type": "task",
      "base": "short",
      "style": "or",
-     "title": "Write a story on ONE of the following outlines and give its moral.",
+     "title": "Write ONE of the following: a story from the outline (with its moral) OR a dialogue.",
      "marks_each": 6,
      "given": 2,
      "attempt": 1,
@@ -1063,7 +1063,14 @@
        "units": [
         0
        ],
-       "n": 2
+       "n": 1
+      },
+      {
+       "kind": "dialogue",
+       "units": [
+        0
+       ],
+       "n": 1
       }
      ]
     },
@@ -2364,7 +2371,7 @@
     "objective_min": 20,
     "subjective_min": 160
    },
-   "source": "KP boards SSC English Grade 10 model paper (BISE Peshawar/Malakand); KPTBB A Textbook of English Grade 10 (National Curriculum 2006)",
+   "source": "KP boards SSC English Grade 10; KPTBB English Grammar and Composition 9-10 (Grade-10 syllabus) and A Textbook of English Grade 10 (National Curriculum 2006)",
    "chapters": [
     {
      "no": 0,
@@ -2425,7 +2432,7 @@
      "type": "task",
      "base": "mcq",
      "style": "mcq",
-     "title": "Choose the correct option according to grammar.",
+     "title": "Choose the correct option (parts of speech / grammar).",
      "marks_each": 1,
      "given": 5,
      "attempt": 5,
@@ -2587,18 +2594,25 @@
      "part": "subjective",
      "type": "task",
      "base": "short",
-     "style": "list",
-     "title": "Translate the following sentences into Urdu.",
-     "marks_each": 1,
-     "given": 6,
-     "attempt": 6,
+     "style": "or",
+     "title": "Write an essay OR a paragraph on ONE of the following.",
+     "marks_each": 8,
+     "given": 2,
+     "attempt": 1,
      "pick": [
       {
-       "kind": "trans_eu",
+       "kind": "essay",
        "units": [
         0
        ],
-       "n": 6
+       "n": 1
+      },
+      {
+       "kind": "paragraph",
+       "units": [
+        0
+       ],
+       "n": 1
       }
      ],
      "head": "SECTION – C"
@@ -2610,13 +2624,13 @@
      "type": "task",
      "base": "short",
      "style": "or",
-     "title": "Write an application or a letter on ONE of the following.",
+     "title": "Translate ONE of the following Urdu paragraphs into English.",
      "marks_each": 6,
      "given": 2,
      "attempt": 1,
      "pick": [
       {
-       "kind": "letter",
+       "kind": "urdu_para",
        "units": [
         0
        ],
@@ -2630,18 +2644,18 @@
      "part": "subjective",
      "type": "task",
      "base": "short",
-     "style": "or",
-     "title": "Write a story on ONE of the following outlines and give its moral.",
-     "marks_each": 6,
-     "given": 2,
-     "attempt": 1,
+     "style": "list",
+     "title": "Change the following sentences from direct into indirect speech (or as directed).",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
      "pick": [
       {
-       "kind": "story",
+       "kind": "narration",
        "units": [
         0
        ],
-       "n": 2
+       "n": 5
       }
      ]
     },
@@ -2652,22 +2666,22 @@
      "type": "task",
      "base": "short",
      "style": "list",
-     "title": "Translate the following sentences into English.",
+     "title": "Use any FIVE of the following pairs of words in sentences of your own.",
      "marks_each": 1,
-     "given": 6,
-     "attempt": 6,
+     "given": 8,
+     "attempt": 5,
      "pick": [
       {
-       "kind": "urdu",
+       "kind": "pair",
        "units": [
         0
        ],
-       "n": 6
+       "n": 8
       }
      ]
     }
    ],
-   "notes": "Total 75 marks. Section A: 15 MCQs (grammar, word meaning, verb forms), 20 minutes. Section B (36): any six of eight short questions on the lessons (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24): translation of English sentences into Urdu (6), an application or letter (6), a story from an outline with its moral (6), translation of Urdu sentences into English (6). 2 hours 40 minutes. Textbook-based; the comprehension passage and poetry section use unseen/public-domain texts. The paper is set in English medium only."
+   "notes": "Total 75 marks. Section A: 15 MCQs (parts of speech/grammar, word meaning, forms of verb), 20 minutes. Section B (36): any six of eight short questions on the lessons (18), paraphrase of a stanza (5), a poem stanza with four questions (8), an unseen comprehension passage of five questions (5). Section C (24), following the Grade-10 Grammar & Composition syllabus: an essay OR a paragraph (8), translation of an Urdu paragraph into English (6), direct and indirect speech – any five sentences (5), and pair of words – any five pairs used in sentences (5). 2 hours 40 minutes. The comprehension passage and poetry section use unseen/public-domain texts; the paper is set in English medium only."
   },
   {
    "subject": "pakstudies",

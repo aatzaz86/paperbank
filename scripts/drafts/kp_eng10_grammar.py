@@ -56,5 +56,15 @@ POEMQ = [
    title="A Psalm of Life (stanza 4)"),
 ]
 
+# ---- Grade-10 composition and grammar topics (reused generic content) ----
+# Forms of verbs + Parts of Speech MCQs come from the English 9 grammar bank.
+# Essay/Paragraph writing, Direct & Indirect Speech (narration), Pair of Words, and translation of
+# an Urdu paragraph into English come from the shared (class-agnostic) grammar-and-composition bank.
+import eng10_grammar as pg  # noqa: E402
+
+NARR = [S("narration", 0, d, i) for d, i in pg.NARR]
+PAIR = [S("pair", 0, p, "Sentences will vary; each word must be used correctly.") for p in pg.PAIRS]
+URDU_P = [S("urdu_para", 0, u, e) for u, e in pg.URDU_P]
+
 MCQ = g.GRAMMAR + g.VERB
-SHORT = STANZA + POEMQ + g.PASSAGES + g.TRANS_EU + g.URDU + g.LETTERS + g.STORY
+SHORT = STANZA + POEMQ + g.PASSAGES + pg.ESSAY + pg.PARAGRAPH + NARR + PAIR + URDU_P

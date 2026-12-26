@@ -35,7 +35,7 @@ def build():
     names = {"grammar": "Grammar MCQs", "verb": "Verb forms", "meaning": "Word meanings", "qa": "Short questions",
              "stanza": "Stanzas (paraphrase)", "poemq": "Stanza with questions", "passage": "Comprehension passages",
              "trans_eu": "Translation into Urdu", "urdu": "Translation into English", "letter": "Applications and letters",
-             "story": "Stories"}
+             "story": "Stories", "dialogue": "Dialogue writing"}
     chapters = {}
     for ch in range(0, 8):
         secs = sorted({x["sec"] for x in mcq + short if x["ch"] == ch}, key=list(names).index)

@@ -223,5 +223,35 @@ STORY = [
  S("story", 0, "Write a story on the outline: A wise farmer — his lazy sons — a hidden treasure in the field — the sons dig the whole field — a rich harvest. (Moral: Hard work is the real treasure.)", ST),
 ]
 
-MCQ = GRAMMAR + VERB
-SHORT = STANZA + POEMQ + PASSAGES + TRANS_EU + URDU + LETTERS + STORY
+# ============================ active and passive voice (Parts of Speech) ============================
+VOICE = [
+ M("grammar", "Change into passive voice: 'The teacher teaches the lesson.'",
+   ["The lesson is taught by the teacher.", "The lesson was taught by the teacher.", "The lesson is being taught.", "The teacher is taught the lesson."], 0),
+ M("grammar", "Change into passive voice: 'He wrote a letter.'",
+   ["A letter was written by him.", "A letter is written by him.", "A letter has written by him.", "He was written a letter."], 0),
+ M("grammar", "Change into active voice: 'The work is done by Ali.'",
+   ["Ali does the work.", "Ali did the work.", "Ali is doing the work.", "Ali has done the work."], 0),
+ M("grammar", "Change into passive voice: 'They are playing a match.'",
+   ["A match is being played by them.", "A match is played by them.", "A match was being played.", "A match has been played."], 0),
+ M("grammar", "Change into passive voice: 'Open the door.'",
+   ["Let the door be opened.", "The door is opened.", "The door was opened.", "The door has been opened."], 0),
+]
+
+# ============================ invitations (Q7) ============================
+INVITES = [
+ S("letter", 0, "Write a letter inviting your friend to attend your sister's wedding.", W),
+ S("letter", 0, "Write a letter inviting a friend to the annual sports day of your school.", W),
+ S("letter", 0, "Write a short note inviting your cousin to spend Eid holidays with your family.", W),
+]
+
+# ============================ dialogue writing (Q8 option) ============================
+DW = "Write the dialogue in your own words with 8-10 natural exchanges between the two speakers."
+DIALOGUES = [
+ S("dialogue", 0, "Write a dialogue between a teacher and a student about the importance of games.", DW),
+ S("dialogue", 0, "Write a dialogue between two friends about the choice of a profession.", DW),
+ S("dialogue", 0, "Write a dialogue between a shopkeeper and a customer.", DW),
+ S("dialogue", 0, "Write a dialogue between two students about the importance of early rising.", DW),
+]
+
+MCQ = GRAMMAR + VERB + VOICE
+SHORT = STANZA + POEMQ + PASSAGES + TRANS_EU + URDU + LETTERS + INVITES + STORY + DIALOGUES

@@ -32,8 +32,10 @@ def build():
                    textbook="A Textbook of English, Grade 10 (National Curriculum 2006), Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar",
                    mcq=mcq, short=short, long=[]),
               open(f"src/data/banks/{KEY}.json", "w"), indent=1, ensure_ascii=False)
-    names = {"grammar": "Grammar MCQs", "verb": "Verb forms", "meaning": "Word meanings", "qa": "Short questions",
-             "stanza": "Stanzas (paraphrase)", "poemq": "Stanza with questions", "passage": "Comprehension passages",
+    names = {"grammar": "Parts of speech / grammar", "verb": "Forms of verb", "meaning": "Word meanings (vocabulary)",
+             "qa": "Short questions", "stanza": "Stanzas (paraphrase)", "poemq": "Stanza with questions",
+             "passage": "Comprehension passage", "essay": "Essay writing", "paragraph": "Paragraph writing",
+             "narration": "Direct and indirect speech", "pair": "Pair of words", "urdu_para": "Urdu paragraph into English",
              "trans_eu": "Translation into Urdu", "urdu": "Translation into English", "letter": "Applications and letters",
              "story": "Stories"}
     chapters = {}
