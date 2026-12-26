@@ -7,7 +7,8 @@ import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, 
 import { buildCustomPaper, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
-import type { BoardPattern, Paper, QItem } from "@/lib/types";
+import type { BoardPattern, ChapterInfo, Paper, QItem } from "@/lib/types";
+import type { Catalog } from "@/lib/catalog";
 import { buildLangCustom, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, longKinds, langRemix, swapLang } from "@/lib/lang";
 import { TopicPicker } from "./TopicPicker";
 import { QuestionPicker } from "./QuestionPicker";
@@ -42,6 +43,15 @@ function pickTag(i: QItem): string | null {
 function fullPaperText(p: BoardPattern): string {
   const n = (t: string) => p.sections.filter((x) => x.type === t).reduce((k, x) => k + ("given" in x ? (x as { given: number }).given : 0), 0);
   return `${n("mcq")} MCQs, ${n("short")} short and ${p.sections.filter((x) => x.type === "long").length} long questions`;
+}
+
+/** Chapter list for the task-subject pickers: the "Grammar & Composition" unit (unit 0) shown exactly once
+ * (no duplicate) with a friendly name, kept separate from the textbook lessons. Chapter subjects are unaffected. */
+function taskChapters(pattern: BoardPattern, catalog: Catalog): ChapterInfo[] {
+  if (isTaskPattern(pattern) && catalog.topics[0]?.length)
+    return [{ no: 0, name: pattern.print_lang === "ur" ? "اردو قواعد و انشا" : "English Grammar and Composition", excluded: false },
+            ...pattern.chapters.filter((c) => c.no !== 0)];
+  return pattern.chapters;
 }
 
 export function App() {
@@ -294,7 +304,7 @@ export function App() {
     return (
       <>
         {header}
-        <TopicPicker catalog={catalog} chapters={isTaskPattern(pattern) && catalog.topics[0]?.length ? [{ no: 0, name: pattern.print_lang === "ur" ? "اردو قواعد و انشا" : "English Grammar and Composition 9-10", excluded: false }, ...pattern.chapters] : pattern.chapters} selected={topics} onChange={setTopics} onNext={() => { if (exerciseMode) setPicks(exercisePicks(catalog, topics)); go("questions"); }} />
+        <TopicPicker catalog={catalog} chapters={taskChapters(pattern, catalog)} selected={topics} onChange={setTopics} onNext={() => { if (exerciseMode) setPicks(exercisePicks(catalog, topics)); go("questions"); }} />
       </>
     );
 
@@ -310,7 +320,7 @@ export function App() {
     return (
       <>
         {header}
-        <TestSetup chapters={pattern.chapters} scope={testScope} selected={testChs} onSelected={setTestChs} typeChs={typeChs} onTypeChs={setTypeChs}
+        <TestSetup chapters={taskChapters(pattern, catalog)} scope={testScope} selected={testChs} onSelected={setTestChs} typeChs={typeChs} onTypeChs={setTypeChs}
           size={testSize} onSize={setTestSize} defaults={testSetupFor(pattern, testScope).size} shortRule={{ group: testOpts.shortGroupSize, attempt: testOpts.shortAttemptPerGroup }} shortGroups={testOpts.shortGroups} longMarks={catalog.bank.long.filter((q) => q.part === "a")[0]?.marks + (catalog.bank.long.filter((q) => q.part === "b")[0]?.marks ?? 0) || 9} longAttempt={testOpts.longAttempt}
           onScope={(sc) => { const t = testSetupFor(pattern, sc); setTestScope(sc); setTypeChs({}); setTestSize((z) => ({ mcq: z.mcq ? t.size.mcq : 0, short: z.short ? t.size.short : 0, long: z.long ? t.size.long : 0 })); setTestOpts(t.opts); }}
           lang={isTaskPattern(pattern) ? pattern.total : undefined} strict={pattern.strict_units}

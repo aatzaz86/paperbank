@@ -210,6 +210,14 @@ LETTERS = [
  S("letter", 0, "Write a letter to your younger brother advising him to work hard in his studies.", W),
  S("letter", 0, "Write an application to the Principal requesting permission to arrange a science exhibition.", W),
  S("letter", 0, "Write a letter to your mother about your progress in the new school.", W),
+ S("letter", 0, "Write an application to the Principal requesting the issue of your school leaving certificate.", W),
+ S("letter", 0, "Write an application to the Principal for remission of the fine imposed on you.", W),
+ S("letter", 0, "Write an application to the Principal requesting a change of your subject/section.", W),
+ S("letter", 0, "Write a letter to your friend congratulating him on his success in the examination.", W),
+ S("letter", 0, "Write a letter to your friend thanking him for the gift he sent you.", W),
+ S("letter", 0, "Write a letter to your father requesting him to send you some money for books.", W),
+ S("letter", 0, "Write a letter of condolence to a friend on the death of his father.", W),
+ S("letter", 0, "Write an application to the Principal requesting permission for a study tour.", W),
 ]
 
 # ============================ stories from outlines (Q8) ============================
@@ -221,6 +229,12 @@ STORY = [
  S("story", 0, "Write a story on the outline: An ant and a grasshopper — the ant works in summer — the grasshopper plays — winter comes — the grasshopper starves. (Moral: Work today to save for tomorrow.)", ST),
  S("story", 0, "Write a story on the outline: A hare and a tortoise — a race — the hare sleeps — the tortoise keeps moving — the tortoise wins. (Moral: Slow and steady wins the race.)", ST),
  S("story", 0, "Write a story on the outline: A wise farmer — his lazy sons — a hidden treasure in the field — the sons dig the whole field — a rich harvest. (Moral: Hard work is the real treasure.)", ST),
+ S("story", 0, "Write a story on the outline: A lion caught in a net — a little mouse — gnaws the net — frees the lion. (Moral: A friend in need is a friend indeed / small creatures can help the great.)", ST),
+ S("story", 0, "Write a story on the outline: A fox falls into a well — a thirsty goat — the fox tricks the goat — jumps out on its back — the goat is left behind. (Moral: Look before you leap.)", ST),
+ S("story", 0, "Write a story on the outline: A crow with a piece of cheese — a clever fox — flatters the crow — the crow sings — drops the cheese. (Moral: Beware of flatterers.)", ST),
+ S("story", 0, "Write a story on the outline: Two friends in a forest — a bear appears — one climbs a tree — the other lies still — the bear leaves. (Moral: A true friend never deserts you in danger.)", ST),
+ S("story", 0, "Write a story on the outline: A golden egg — a greedy man — kills the hen to get all the gold — loses everything. (Moral: Greed is a curse.)", ST),
+ S("story", 0, "Write a story on the outline: A proud rose — a humble weed — a storm — the rose is uprooted — the weed survives. (Moral: Pride hath a fall.)", ST),
 ]
 
 # ============================ active and passive voice (Parts of Speech) ============================
@@ -251,6 +265,11 @@ DIALOGUES = [
  S("dialogue", 0, "Write a dialogue between two friends about the choice of a profession.", DW),
  S("dialogue", 0, "Write a dialogue between a shopkeeper and a customer.", DW),
  S("dialogue", 0, "Write a dialogue between two students about the importance of early rising.", DW),
+ S("dialogue", 0, "Write a dialogue between a father and a son about the use of mobile phones.", DW),
+ S("dialogue", 0, "Write a dialogue between a doctor and a patient.", DW),
+ S("dialogue", 0, "Write a dialogue between a passenger and a ticket clerk at a railway station.", DW),
+ S("dialogue", 0, "Write a dialogue between two friends about preparing for the examination.", DW),
+ S("dialogue", 0, "Write a dialogue between a teacher and a student about absence from school.", DW),
 ]
 
 MCQ = GRAMMAR + VERB + VOICE

@@ -37,6 +37,44 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
   };
   const extra = [...selected].filter((k) => !allKeys.includes(k)).length;
 
+  const renderChap = (c: { no: number; name: string }) => {
+    const keys = live(c.no).map((t) => topicKey(c.no, t.sec));
+    const on = keys.filter((k) => selected.has(k)).length;
+    const all = on === keys.length && keys.length > 0;
+    const isOpen = open === c.no;
+    return (
+      <li key={c.no} className={`chap${on ? " has" : ""}`}>
+        <div className="chaprow">
+          <label className="check big">
+            <input type="checkbox" checked={all} ref={(el) => { if (el) el.indeterminate = on > 0 && !all; }}
+              onChange={() => setMany(keys, !all)} />
+            <span>{c.no > 0 && <b>Chapter {c.no}. </b>}<bdi>{c.name}</bdi></span>
+          </label>
+          <button type="button" className="link" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : c.no)}>
+            {isOpen ? "Hide topics" : `${keys.length} topics`}
+            {!isOpen && skippedIn(c.no) > 0 && <small className="alpn"> · {skippedIn(c.no)} skipped by ALP</small>}
+          </button>
+        </div>
+        {isOpen && (
+          <ul className="topics">
+            {(catalog.topics[c.no] ?? []).map((t) => {
+              const k = topicKey(c.no, t.sec);
+              return (
+                <li key={k} className={t.removed ? "out" : undefined}>
+                  <label className="check">
+                    <input type="checkbox" checked={selected.has(k)} onChange={() => setMany([k], !selected.has(k))} />
+                    <span>{t.label ?? t.sec} <bdi>{t.name}</bdi>{t.removed && <em className="not27">{NOT_2027}</em>}</span>
+                  </label>
+                  <span className="n">{countIn(c.no, t.sec)} question{countIn(c.no, t.sec) === 1 ? "" : "s"}</span>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </li>
+    );
+  };
+
   return (
     <main className="step">
       <div className="stephead">
@@ -52,43 +90,7 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
       </div>
 
       <ul className="chapters">
-        {chapters.filter((c) => !c.excluded).map((c) => {
-          const keys = live(c.no).map((t) => topicKey(c.no, t.sec));
-          const on = keys.filter((k) => selected.has(k)).length;
-          const all = on === keys.length && keys.length > 0;
-          const isOpen = open === c.no;
-          return (
-            <li key={c.no} className={`chap${on ? " has" : ""}`}>
-              <div className="chaprow">
-                <label className="check big">
-                  <input type="checkbox" checked={all} ref={(el) => { if (el) el.indeterminate = on > 0 && !all; }}
-                    onChange={() => setMany(keys, !all)} />
-                  <span>{c.no > 0 && <b>Chapter {c.no}. </b>}<bdi>{c.name}</bdi></span>
-                </label>
-                <button type="button" className="link" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : c.no)}>
-                  {isOpen ? "Hide topics" : `${keys.length} topics`}
-                  {!isOpen && skippedIn(c.no) > 0 && <small className="alpn"> · {skippedIn(c.no)} skipped by ALP</small>}
-                </button>
-              </div>
-              {isOpen && (
-                <ul className="topics">
-                  {(catalog.topics[c.no] ?? []).map((t) => {
-                    const k = topicKey(c.no, t.sec);
-                    return (
-                      <li key={k} className={t.removed ? "out" : undefined}>
-                        <label className="check">
-                          <input type="checkbox" checked={selected.has(k)} onChange={() => setMany([k], !selected.has(k))} />
-                          <span>{t.label ?? t.sec} <bdi>{t.name}</bdi>{t.removed && <em className="not27">{NOT_2027}</em>}</span>
-                        </label>
-                        <span className="n">{countIn(c.no, t.sec)} question{countIn(c.no, t.sec) === 1 ? "" : "s"}</span>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </li>
-          );
-        })}
+        {chapters.filter((c) => !c.excluded && c.no !== 0).map((c) => renderChap(c))}
         {chapters.filter((c) => c.excluded).map((c) => (
           <li key={c.no} className="chap skip">
             <div className="chaprow">
@@ -98,6 +100,15 @@ export function TopicPicker({ catalog, chapters, selected, onChange, onNext }: P
           </li>
         ))}
       </ul>
+      {chapters.some((c) => c.no === 0 && !c.excluded) && (
+        <section className="gramsec">
+          <h3>Grammar &amp; Composition</h3>
+          <p className="gramhint">Separate from the textbook chapters. Tick the whole section, or open it to choose single parts (grammar, letters, essays, stories, dialogues, pairs of words, translation …).</p>
+          <ul className="chapters">
+            {chapters.filter((c) => c.no === 0 && !c.excluded).map((c) => renderChap(c))}
+          </ul>
+        </section>
+      )}
 
       <div className="stickybar">
         <span>{selected.size ? `${selected.size} topics ready` : "Pick at least one topic"}</span>

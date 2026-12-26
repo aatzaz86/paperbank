@@ -76,7 +76,7 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
         <section className="testpick">
           <h3>Which {lang ? "units" : "chapters"}?</h3>
           <ul className="chapters">
-            {live.map((c) => (
+            {live.filter((c) => c.no !== 0).map((c) => (
               <li key={c.no} className={`chap${selected.includes(c.no) ? " has" : ""}`}>
                 <div className="chaprow">
                   <label className="check big">
@@ -87,6 +87,24 @@ export function TestSetup({ chapters, scope, onScope, selected, onSelected, size
               </li>
             ))}
           </ul>
+          {live.some((c) => c.no === 0) && (
+            <div className="gramsec">
+              <h4>Grammar &amp; Composition</h4>
+              <p className="gramhint">Add grammar and composition (letters, essays, stories, dialogues, pairs of words, translation) to the test \u2014 separate from the lessons.</p>
+              <ul className="chapters">
+                {live.filter((c) => c.no === 0).map((c) => (
+                  <li key={c.no} className={`chap${selected.includes(c.no) ? " has" : ""}`}>
+                    <div className="chaprow">
+                      <label className="check big">
+                        <input type="checkbox" checked={selected.includes(c.no)} onChange={() => toggle(c.no)} />
+                        <span><bdi>{c.name}</bdi></span>
+                      </label>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
       )}
 
