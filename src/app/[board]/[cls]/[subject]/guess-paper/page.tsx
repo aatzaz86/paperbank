@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
 import { ShareWhatsApp } from "@/components/site/ShareWhatsApp";
+import { GuessQuestions } from "@/components/site/GuessQuestions";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
 import { guessPaperSubjects, importantQuestions, seoSubjectByParts } from "@/lib/seoPapers";
@@ -17,12 +18,6 @@ export const dynamicParams = false;
 export function generateStaticParams() {
   return guessPaperSubjects().map((s) => ({ board: s.boardSlug, cls: s.classSlug, subject: s.subjectSlug }));
 }
-
-const LETTERS = ["A", "B", "C", "D", "E", "F"];
-const bold = (t: string) =>
-  t.replace(/```/g, "").split(/(\*\*[^*]+\*\*)/g).map((p, i) =>
-    p.startsWith("**") && p.endsWith("**") ? <b key={i}>{p.slice(2, -2)}</b> : <span key={i}>{p}</span>,
-  );
 
 function resolve(board: string, cls: string, subject: string) {
   const id = boardIdFromSlug(board);
@@ -118,62 +113,7 @@ export default async function GuessPaperPage({
           </div>
         </div>
 
-        {q.mcq.length > 0 && (
-          <>
-            <h2>Most Important MCQs</h2>
-            <ol className="iq-list">
-              {q.mcq.map((it, i) => (
-                <li key={i} className="iq">
-                  <div className="iq-q">
-                    {bold(it.q)}
-                    {it.asked >= 2 && <span className="iq-badge">asked {it.asked}×</span>}
-                  </div>
-                  {it.options && (
-                    <div className="iq-opts">
-                      {it.options.map((o, oi) => (
-                        <span key={oi} className={`iq-opt ${oi === it.answer ? "right" : ""}`}>
-                          {LETTERS[oi]}. {o}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                </li>
-              ))}
-            </ol>
-          </>
-        )}
-
-        {q.short.length > 0 && (
-          <>
-            <h2>Most Important Short Questions</h2>
-            <ol className="iq-list">
-              {q.short.map((it, i) => (
-                <li key={i} className="iq">
-                  <div className="iq-q">
-                    {bold(it.q)}
-                    {it.asked >= 2 && <span className="iq-badge">asked {it.asked}×</span>}
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </>
-        )}
-
-        {q.long.length > 0 && (
-          <>
-            <h2>Most Important Long Questions</h2>
-            <ol className="iq-list">
-              {q.long.map((it, i) => (
-                <li key={i} className="iq">
-                  <div className="iq-q">
-                    {bold(it.q)}
-                    {it.asked >= 2 && <span className="iq-badge">asked {it.asked}×</span>}
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </>
-        )}
+        <GuessQuestions mcq={q.mcq} short={q.short} long={q.long} />
 
         <div className="cta-box">
           <h3>Practise these questions</h3>

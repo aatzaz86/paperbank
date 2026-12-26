@@ -74,6 +74,7 @@ export function SiteHeader({ variant = "solid" }: { variant?: "hero" | "solid" }
                 ))}
               </div>
             </div>
+            <Link href="/guess-papers">Guess Papers</Link>
             <Link href="/punjab-board/pairing-scheme">Pairing Scheme</Link>
             <Link href="/online-test">Online Test</Link>
             <Link href="/teacher-tools/timetable-maker">Timetable Maker</Link>

@@ -534,6 +534,17 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .iq-opt { font-size: 14px; color: var(--muted); }
 .pbsite .iq-opt.right { color: var(--green-text); font-weight: 700; }
 @media (max-width: 520px) { .pbsite .iq-opts { grid-template-columns: 1fr; } }
+/* Guess-paper language toggle + Urdu */
+.pbsite .iq-langbar { display: flex; align-items: center; gap: 10px; margin: 6px 0 16px; flex-wrap: wrap; }
+.pbsite .iq-langlbl { font-size: 13px; color: var(--muted); font-weight: 600; }
+.pbsite .iq-langbtns { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.pbsite .iq-langbtn { border: 0; background: var(--surface); color: var(--ink); font: 600 14px var(--sans); padding: 7px 16px; cursor: pointer; }
+.pbsite .iq-langbtn + .iq-langbtn { border-left: 1px solid var(--line); }
+.pbsite .iq-langbtn.on { background: var(--gold); color: #0B1410; }
+.pbsite .iq-qen + .iq-qur { margin-top: 4px; }
+.pbsite .iq-ur { font-family: var(--urdu); line-height: 2.1; }
+.pbsite .iq-ltr { unicode-bidi: isolate; direction: ltr; font-family: var(--sans); }
+.pbsite .iq-opt .iq-ur { font-size: 15px; }
 
 /* Pairing scheme page */
 .pbsite .pair { font-size: 15.5px; }

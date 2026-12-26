@@ -13,7 +13,9 @@ export interface PastPaperRow {
 
 export interface ImportantQ {
   q: string;
+  qUr?: string;
   options?: string[];
+  optionsUr?: (string | undefined)[];
   answer?: number;
   asked: number;
   ch: number | null;
@@ -51,9 +53,10 @@ export function pastPapersList(key: string): PastPaperRow[] {
 export function importantQuestions(key: string, limits = { mcq: 15, short: 15, long: 10 }) {
   const cat = getCatalog(key);
   if (!cat) return { mcq: [], short: [], long: [] };
+  const ur = (t?: string) => (t ? cat.urdu[t] : undefined);
   const take = (type: "mcq" | "short" | "long", n: number): ImportantQ[] =>
     mostRepeated(cat, type)
       .slice(0, n)
-      .map((i) => ({ q: i.q, options: i.o, answer: i.a, asked: i.asked ?? 0, ch: i.ch }));
+      .map((i) => ({ q: i.q, qUr: ur(i.q), options: i.o, optionsUr: i.o?.map((o: string) => ur(o)), answer: i.a, asked: i.asked ?? 0, ch: i.ch }));
   return { mcq: take("mcq", limits.mcq), short: take("short", limits.short), long: take("long", limits.long) };
 }
