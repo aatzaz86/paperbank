@@ -117,7 +117,10 @@
 .tt-dayrange { font-size: 13px !important; }
 .tt-grid.tt-mini th, .tt-grid.tt-mini td { font-size: 11px; padding: 3px; }
 .tt-grid.tt-mini .tt-sub-r { font-weight: 700; font-size: 11px; }
-.tt-grid.tt-mini .tt-break { width: 30px; }
+.tt-grid.tt-mini .tt-break { width: 44px; min-width: 44px; }
+.tt-grid.tt-mini .tt-breakcell { font-size: 13px; letter-spacing: 1px; }
+.tt-grid.tt-mini .tt-break .tt-pname { font-size: 11px; }
+.tt-grid.tt-mini .tt-break .tt-ptime { font-size: 9px; }
 
 /* ---- Print: only the sheets, chosen page size, landscape, BLACK & WHITE friendly ---- */
 @media print {
