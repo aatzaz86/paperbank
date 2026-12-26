@@ -16,7 +16,7 @@ interface Period { id: string; start: string; end: string; isBreak: boolean }
 interface Entry { subject: string; teacher: string; days: string }   // days = range text over selected days, e.g. "1-5", "1-3,5"
 interface Klass { id: string; name: string; incharge: string; periods: Record<string, Entry[]> }
 interface State {
-  school: string; session: string; lang: Lang; paper: Paper; schoolUr: boolean;
+  school: string; session: string; lang: Lang; paper: Paper; schoolUr: boolean; teacherUr: boolean;
   days: Day[]; periods: Period[]; classes: Klass[]; teachers: string[];
   activeClass: string; view: View;
 }
@@ -32,6 +32,26 @@ const SUBJECTS: { en: string; ur: string }[] = [
   { en: "Sports", ur: "کھیل" }, { en: "Daras-e-Quran", ur: "درسِ قرآن" }, { en: "Home Economics", ur: "ہوم اکنامکس" },
   { en: "Library", ur: "لائبریری" },
 ];
+
+// Proper Urdu for known subjects (so "Computer" → کمپیوٹر, not a phonetic guess). Keys are lowercase.
+const SUBJECT_UR: Record<string, string> = (() => {
+  const m: Record<string, string> = {};
+  for (const s of SUBJECTS) m[s.en.toLowerCase()] = s.ur;
+  Object.assign(m, {
+    computer: "کمپیوٹر", "computer science": "کمپیوٹر سائنس", "comp": "کمپیوٹر",
+    math: "ریاضی", maths: "ریاضی", mathematics: "ریاضی",
+    eng: "انگریزی", english: "انگریزی", urdu: "اردو",
+    bio: "حیاتیات", biology: "حیاتیات", chem: "کیمیا", chemistry: "کیمیا",
+    phy: "طبیعیات", physics: "طبیعیات", science: "سائنس", "g. science": "جنرل سائنس", "gen science": "جنرل سائنس",
+    islamiat: "اسلامیات", islamiyat: "اسلامیات", isl: "اسلامیات", "islamic studies": "اسلامیات",
+    "pak studies": "مطالعہ پاکستان", "pakstudies": "مطالعہ پاکستان", "pak study": "مطالعہ پاکستان",
+    "tarjuma": "ترجمۃ القرآن", "nazra": "ناظرہ قرآن", quran: "قرآن", "daras": "درسِ قرآن",
+    sports: "کھیل", "p.e": "صحت و جسمانی تعلیم", pe: "صحت و جسمانی تعلیم", drawing: "ڈرائنگ", art: "ڈرائنگ",
+    agriculture: "زراعت", agri: "زراعت", arabic: "عربی", history: "تاریخ", geography: "جغرافیہ",
+    "social studies": "مطالعہ معاشرت", library: "لائبریری",
+  });
+  return m;
+})();
 
 const DAY_LABEL: Record<"en" | "ur", Record<Day, string>> = {
   en: { Mon: "Monday", Tue: "Tuesday", Wed: "Wednesday", Thu: "Thursday", Fri: "Friday", Sat: "Saturday", Sun: "Sunday" },
@@ -91,7 +111,7 @@ function genTimes(count: number, start: string, mins: number, breakAfter: number
 const DEFAULT_STATE = (): State => {
   const id = uid();
   return {
-    school: "", session: "2026-27", lang: "en", paper: "A4", schoolUr: false,
+    school: "", session: "2026-27", lang: "en", paper: "A4", schoolUr: false, teacherUr: false,
     days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
     periods: genTimes(8, "08:00", 40, 4, 30),
     classes: [{ id, name: "6th", incharge: "", periods: {} }],
@@ -125,8 +145,12 @@ export function TimetableMaker() {
   const N = st.days.length;
   // Transliterate English text to Urdu (leave text that is already Urdu/Arabic as-is).
   const toUr = (s: string) => (s && !/[\u0600-\u06FF]/.test(s) ? toUrdu(s) : s);
-  // What to show for subjects/teachers/class names: Urdu when the paper language is Urdu.
+  // Class names: Urdu when the paper language is Urdu (phonetic).
   const dsp = (s: string) => (s && st.lang === "ur" ? toUr(s) : s);
+  // Subjects: proper Urdu from the known list, else phonetic — when the paper is in Urdu.
+  const dspSub = (s: string) => (s && st.lang === "ur" ? (SUBJECT_UR[s.trim().toLowerCase()] ?? toUr(s)) : s);
+  // Teacher names: Urdu when the "Teacher names in Urdu" option is on, or the paper is in Urdu.
+  const dspT = (s: string) => (s && (st.teacherUr || st.lang === "ur") ? toUr(s) : s);
   const active = st.classes.find((c) => c.id === st.activeClass) ?? st.classes[0];
   const setActive = (patch: Partial<Klass>) => setSt((s) => ({ ...s, classes: s.classes.map((c) => (c.id === active.id ? { ...c, ...patch } : c)) }));
   const entriesOf = (c: Klass, pid: string) => c.periods[pid] ?? [];
@@ -296,6 +320,7 @@ export function TimetableMaker() {
             <input value={st.school} onChange={(e) => setSt((s) => ({ ...s, school: e.target.value }))} placeholder="e.g. GHS Dharowali" />
           </label>
           <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.schoolUr} onChange={(e) => setSt((s) => ({ ...s, schoolUr: e.target.checked }))} /> School name in Urdu</label>
+          <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.teacherUr} onChange={(e) => setSt((s) => ({ ...s, teacherUr: e.target.checked }))} /> Teacher names in Urdu</label>
           <label className="tt-field tt-sm"><span>Session</span>
             <input value={st.session} onChange={(e) => setSt((s) => ({ ...s, session: e.target.value }))} />
           </label>
@@ -309,8 +334,6 @@ export function TimetableMaker() {
               <option value="A4">A4</option><option value="Legal">Legal</option><option value="Letter">Letter</option>
             </select>
           </label>
-          <button type="button" className="tt-btn tt-print-btn" onClick={savePdf} disabled={pdfBusy}>{pdfBusy ? "… PDF" : "📄 Save PDF"}</button>
-          <button type="button" className="tt-btn tt-print-btn" onClick={() => window.print()}>🖨️ Print</button>
         </div>
 
         <div className="tt-row">
@@ -432,8 +455,8 @@ export function TimetableMaker() {
                                 </span>
                               </span>
                               <span className="tt-read">
-                                {e.subject && <div className="tt-sub-r">{dsp(e.subject)}</div>}
-                                {e.teacher && <div className="tt-tea-r">{dsp(e.teacher)}</div>}
+                                {e.subject && <div className="tt-sub-r">{dspSub(e.subject)}</div>}
+                                {e.teacher && <div className="tt-tea-r">{dspT(e.teacher)}</div>}
                                 <div className="tt-range">{dayRangeStr(entryDays(e))}</div>
                               </span>
                             </div>
@@ -474,8 +497,8 @@ export function TimetableMaker() {
                       const clash = e ? isClash(di + 1, p.id, e.teacher) : false;
                       return (
                         <td key={p.id} className={clash ? "tt-clash" : ""}>
-                          {e?.subject && <div className="tt-sub-r">{dsp(e.subject)}</div>}
-                          {e?.teacher && <div className="tt-tea-r">{dsp(e.teacher)}</div>}
+                          {e?.subject && <div className="tt-sub-r">{dspSub(e.subject)}</div>}
+                          {e?.teacher && <div className="tt-tea-r">{dspT(e.teacher)}</div>}
                         </td>
                       );
                     })}
@@ -497,7 +520,7 @@ export function TimetableMaker() {
               <div className="tt-tcards">
                 {teachers.map((t) => (
                   <div className="tt-tcard" key={t.name}>
-                    <div className="tt-tcardhead"><b>{dsp(t.name)}</b><span>{lbl("totalPeriods", st.lang)}: {t.count}</span></div>
+                    <div className="tt-tcardhead"><b>{dspT(t.name)}</b><span>{lbl("totalPeriods", st.lang)}: {t.count}</span></div>
                     <table className="tt-grid tt-mini">
                       <thead>
                         <tr>
@@ -520,7 +543,7 @@ export function TimetableMaker() {
                               const items = t.grid[`${di + 1}|${p.id}`] ?? [];
                               return (
                                 <td key={p.id} className={items.length > 1 ? "tt-clash" : ""}>
-                                  {items.map((it, i) => <div key={i} className="tt-sub-r">{dsp(it.className)}{it.subject ? ` · ${dsp(it.subject)}` : ""}</div>)}
+                                  {items.map((it, i) => <div key={i} className="tt-sub-r">{dsp(it.className)}{it.subject ? ` · ${dspSub(it.subject)}` : ""}</div>)}
                                 </td>
                               );
                             })}
