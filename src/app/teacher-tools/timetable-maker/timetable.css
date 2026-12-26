@@ -17,7 +17,7 @@
 .tt-btn.sm { padding: 7px 11px; font-size: 13.5px; }
 .tt-btn.ghost { background: #eef2f0; color: #16201b; }
 .tt-btn:hover { filter: brightness(1.08); }
-.tt-print-btn { background: var(--gold, #F2C94C); color: #0B1410; margin-left: auto; }
+.tt-print-btn { background: var(--gold, #F2C94C); color: #0B1410; }
 
 .tt-days { display: flex; flex-wrap: wrap; gap: 6px; }
 .tt-daybtn { padding: 7px 12px; border-radius: 8px; border: 1px solid #cfd6d2; background: #fff; color: #44524b; cursor: pointer; font-weight: 600; white-space: nowrap; font-size: 13px; }
@@ -63,8 +63,9 @@
 .tt-breakcell { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 900; letter-spacing: 4px; font-size: 30px; text-transform: uppercase; }
 .tt-clash { background: #ffe3e3 !important; outline: 2px solid #e23; outline-offset: -2px; }
 
-.tt-grid td input { width: 100%; border: 0; background: transparent; text-align: center; padding: 2px; color: #111; font-weight: 700; font-size: 15px; }
-.tt-grid td input:focus { outline: 1px solid var(--gold, #F2C94C); border-radius: 4px; background: #fffbe9; }
+.tt-grid td input, .tt-grid td select { width: 100%; border: 0; background: transparent; text-align: center; padding: 2px; color: #111; font-weight: 700; font-size: 15px; }
+.tt-grid td select { text-align-last: center; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.tt-grid td input:focus, .tt-grid td select:focus { outline: 1px solid var(--gold, #F2C94C); border-radius: 4px; background: #fffbe9; }
 .tt-sub { font-weight: 800; font-size: 15.5px !important; }
 .tt-tea { font-size: 14px !important; color: #1f2a24; font-weight: 600; }
 .tt-sub-r { font-weight: 800; font-size: 15.5px; }
@@ -141,7 +142,7 @@
   .tt-grid th, .tt-grid td { border: 1px solid #000 !important; background: #fff !important; color: #000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 11px; padding: 3px 4px; }
   .tt-grid thead th, .tt-corner, .tt-day, .tt-total { font-weight: 800; }
   /* These are light-coloured for the dark on-screen header; force them black for white-paper print. */
-  .tt-range, .tt-tea-r, .tt-sub-r, .tt-ptime, .tt-pname, .tt-classname, .tt-days, .tt-grid td input { color: #000 !important; }
+  .tt-range, .tt-tea-r, .tt-sub-r, .tt-ptime, .tt-pname, .tt-classname, .tt-days, .tt-grid td input, .tt-grid td select { color: #000 !important; }
   .tt-clash { outline: 2px solid #000 !important; }
   .tt-breakcell { font-weight: 800; letter-spacing: 1px; }
   .tt-addentry { display: none !important; }
@@ -154,13 +155,13 @@
 .tt-clashbar li { margin: 2px 0; }
 /* Black & white styling applied while capturing the PDF (same look as print). */
 .tt-bw .tt-grid th, .tt-bw .tt-grid td { border: 1px solid #000 !important; background: #fff !important; color: #000 !important; }
-.tt-bw .tt-range, .tt-bw .tt-tea-r, .tt-bw .tt-sub-r, .tt-bw .tt-ptime, .tt-bw .tt-pname, .tt-bw .tt-classname, .tt-bw .tt-dayrange, .tt-bw .tt-grid td input { color: #000 !important; }
+.tt-bw .tt-range, .tt-bw .tt-tea-r, .tt-bw .tt-sub-r, .tt-bw .tt-ptime, .tt-bw .tt-pname, .tt-bw .tt-classname, .tt-bw .tt-dayrange, .tt-bw .tt-grid td input, .tt-grid td select { color: #000 !important; }
 .tt-bw .tt-clash { outline: 2px solid #000 !important; }
 /* In the PDF capture, hide every on-screen-only control (class tabs, incharge box, +add, ✕, hints). */
 .tt-bw .no-print, .tt-bw .tt-addentry, .tt-bw .tt-dlabel, .tt-bw .tt-x, .tt-bw .tt-classtabs { display: none !important; }
 .tt-bw .tt-sheet { box-shadow: none; border: 0; }
 /* Keep every cell's text centred in the PDF (inputs can drift otherwise). */
-.tt-bw .tt-grid td, .tt-bw .tt-grid td input, .tt-bw .tt-sub, .tt-bw .tt-tea, .tt-bw .tt-sub-r, .tt-bw .tt-tea-r, .tt-bw .tt-dayrange { text-align: center !important; }
+.tt-bw .tt-grid td, .tt-bw .tt-grid td input, .tt-bw .tt-grid td select, .tt-bw .tt-sub, .tt-bw .tt-tea, .tt-bw .tt-sub-r, .tt-bw .tt-tea-r, .tt-bw .tt-dayrange { text-align: center !important; }
 .tt-bw .tt-entry, .tt-bw .tt-wscell { text-align: center !important; }
 .tt-bw .tt-entryfoot { justify-content: center !important; }
 .tt-bw .tt-dayrange { border: 0 !important; background: transparent !important; width: auto !important; }
@@ -170,5 +171,20 @@
 .tt-print-btn { white-space: nowrap; }
 .tt-urchk { align-self: flex-end; padding-bottom: 9px; white-space: nowrap; }
 .tt-urchk2 { margin-left: 10px; font-weight: 400; font-size: 12px; color: #5a6b63; display: inline-flex; align-items: center; gap: 4px; }
+.tt-tnote { margin: 8px 0 0; font-size: 12px; color: #5a6b63; }
+.tt-tlist { display: flex; flex-wrap: wrap; gap: 8px; }
+.tt-tchip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #cfd6d2; border-radius: 9px; padding: 5px 8px; background: #fff; }
+.tt-tchip-en { font-weight: 600; font-size: 13px; }
+.tt-tchip-ur { width: 110px; border: 1px solid #e0e6e2; border-radius: 7px; padding: 4px 7px; font-size: 14px; background: #fafdfb; }
+.tt-tchip-ur:focus { outline: 1px solid var(--gold, #F2C94C); background: #fffbe9; }
+.tt-tchip.on { border-color: var(--gold, #F2C94C); box-shadow: 0 0 0 2px #fff3cc; }
+.tt-urkbd-wrap { margin-top: 10px; }
+.tt-urkbd { margin-top: 8px; border: 1px solid #e0e6e2; border-radius: 10px; padding: 10px; background: #f7faf8; }
+.tt-urkbd-tip { font-size: 12px; color: #5a6b63; margin-bottom: 8px; }
+.tt-urkbd-keys { display: flex; flex-wrap: wrap; gap: 6px; direction: rtl; }
+.tt-urk { min-width: 36px; min-height: 40px; font-size: 19px; border: 1px solid #cfd6d2; border-radius: 8px; background: #fff; cursor: pointer; padding: 2px 8px; }
+.tt-urk:hover { background: #fffbe9; border-color: var(--gold, #F2C94C); }
+.tt-urk:disabled { opacity: .4; cursor: default; }
+.tt-urk.wide { min-width: 64px; font-size: 13px; direction: ltr; font-weight: 600; }
 .tt-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; margin: 16px 0 6px; }
 @media (max-width: 760px) { .tt-actions { justify-content: stretch; } .tt-actions .tt-btn { flex: 1; } }
