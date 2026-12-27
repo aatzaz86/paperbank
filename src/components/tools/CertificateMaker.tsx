@@ -3,7 +3,7 @@
 // schools, in English or Urdu, with the school's logo, an on-screen Urdu keyboard, and a layout that
 // always fits on one page (A4, Letter or Legal). Saved in the browser; nothing is uploaded.
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { toUrdu } from "@/lib/urdu";
 
 type Kind = "leaving" | "character";
@@ -13,12 +13,12 @@ type Gender = "m" | "f";
 type Conduct = "excellent" | "very good" | "good" | "satisfactory";
 type Frame = "classic" | "gold" | "simple";
 // Optional parts the teacher can switch on or off on the printed certificate.
-type ShowKey = "rollNo" | "admissionNo" | "certNo" | "issueDate" | "dob" | "contact" | "teacher" | "seal";
-const SHOW_ALL: Record<ShowKey, boolean> = { rollNo: true, admissionNo: true, certNo: true, issueDate: true, dob: true, contact: true, teacher: true, seal: true };
+type ShowKey = "rollNo" | "admissionNo" | "certNo" | "issueDate" | "dob" | "contact" | "teacher" | "seal" | "photo";
+const SHOW_ALL: Record<ShowKey, boolean> = { rollNo: true, admissionNo: true, certNo: true, issueDate: true, dob: true, contact: true, teacher: true, seal: true, photo: true };
 
 interface State {
   kind: Kind; lang: Lang; paper: Paper; frame: Frame;
-  school: string; address: string; phone: string; emis: string; logo: string; watermark: boolean;
+  school: string; address: string; phone: string; emis: string; logo: string; watermark: boolean; photo: string;
   certNo: string; issueDate: string;
   name: string; father: string; gender: Gender; admissionNo: string; rollNo: string; dob: string;
   show: Record<ShowKey, boolean>;
@@ -35,7 +35,7 @@ const today = () => {
 };
 const DEFAULT_STATE = (): State => ({
   kind: "leaving", lang: "en", paper: "A4", frame: "classic",
-  school: "", address: "", phone: "", emis: "", logo: "", watermark: true,
+  school: "", address: "", phone: "", emis: "", logo: "", watermark: true, photo: "",
   certNo: "", issueDate: today(),
   name: "", father: "", gender: "m", admissionNo: "", rollNo: "", dob: "",
   show: { ...SHOW_ALL },
@@ -88,6 +88,55 @@ const dateInWords = (s: string) => {
 
 // On-screen Urdu keyboard (for phones and computers without an Urdu keyboard).
 const UR_LETTERS = "ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ ۔ ،".split(" ");
+
+// Common Pakistani names and school words, so the automatic Urdu is spelt the usual way
+// (the general converter writes by sound). Keys are lowercase, without dots.
+const NAME_UR: Record<string, string> = {
+  ali: "علی", raza: "رضا", hassan: "حسن", hasan: "حسن", hussain: "حسین", husain: "حسین", ahmed: "احمد", ahmad: "احمد",
+  muhammad: "محمد", mohammad: "محمد", muhammed: "محمد", mohd: "محمد", umar: "عمر", omar: "عمر", usman: "عثمان", bilal: "بلال",
+  hamza: "حمزہ", abdullah: "عبداللہ", rehman: "رحمان", rahman: "رحمان", khan: "خان", iqbal: "اقبال", akram: "اکرم",
+  aslam: "اسلم", asif: "آصف", arif: "عارف", tariq: "طارق", mahmood: "محمود", mehmood: "محمود", mahmud: "محمود",
+  shahid: "شاہد", zahid: "زاہد", javed: "جاوید", javaid: "جاوید", imran: "عمران", kamran: "کامران", nasir: "ناصر",
+  yasir: "یاسر", saeed: "سعید", rashid: "رشید", majid: "ماجد", khalid: "خالد", waqas: "وقاص", faisal: "فیصل",
+  adeel: "عدیل", nadeem: "ندیم", naveed: "نوید", asad: "اسد", saad: "سعد", haider: "حیدر", abbas: "عباس",
+  irfan: "عرفان", rizwan: "رضوان", sajid: "ساجد", shoaib: "شعیب", zubair: "زبیر", junaid: "جنید", farhan: "فرحان",
+  hamid: "حامد", ayesha: "عائشہ", aisha: "عائشہ", fatima: "فاطمہ", zainab: "زینب", maryam: "مریم", mariam: "مریم",
+  khadija: "خدیجہ", amna: "آمنہ", sana: "ثنا", hira: "حرا", iqra: "اقرا", nasreen: "نسرین", parveen: "پروین",
+  perveen: "پروین", shazia: "شازیہ", rubina: "روبینہ", asma: "اسماء", sadia: "سعدیہ", bushra: "بشریٰ", saima: "صائمہ",
+  uzma: "عظمیٰ", nadia: "نادیہ", bibi: "بی بی", begum: "بیگم", akhtar: "اختر", butt: "بٹ", malik: "ملک",
+  chaudhry: "چوہدری", chaudhary: "چوہدری", rana: "رانا", sheikh: "شیخ", shaikh: "شیخ", qureshi: "قریشی",
+  siddiqui: "صدیقی", mian: "میاں", latif: "لطیف", aziz: "عزیز", noor: "نور", nawaz: "نواز", sharif: "شریف",
+  ghulam: "غلام", rasool: "رسول", rasul: "رسول", mustafa: "مصطفیٰ", ibrahim: "ابراہیم", ismail: "اسماعیل",
+  yousaf: "یوسف", yousuf: "یوسف", yusuf: "یوسف", zeeshan: "ذیشان", danish: "دانش", talha: "طلحہ", huzaifa: "حذیفہ",
+  mr: "جناب", mrs: "محترمہ", ms: "محترمہ", miss: "مس", dr: "ڈاکٹر", prof: "پروفیسر", sir: "سر", madam: "میڈم",
+  govt: "گورنمنٹ", government: "گورنمنٹ", school: "سکول", high: "ہائی", girls: "گرلز", boys: "بوائز", public: "پبلک",
+  model: "ماڈل", elementary: "ایلیمنٹری", primary: "پرائمری", secondary: "سیکنڈری", higher: "ہائر", college: "کالج",
+  academy: "اکیڈمی", islamia: "اسلامیہ", grammar: "گرامر", town: "ٹاؤن", city: "سٹی", colony: "کالونی",
+  district: "ضلع", tehsil: "تحصیل", village: "گاؤں", chak: "چک", no: "نمبر",
+};
+const hasUrdu = (v: string) => /[\u0600-\u06FF]/.test(v);
+// English → Urdu letters for names and places (text already in Urdu stays as it is).
+const autoUr = (v: string) => {
+  if (!v.trim() || hasUrdu(v)) return v;
+  return v.split(/(\s+|,)/).map((tok) => {
+    if (!tok.trim()) return tok;
+    if (tok === ",") return "،";
+    const key = tok.replace(/\./g, "").toLowerCase();
+    return NAME_UR[key] ?? toUrdu(tok);
+  }).join("").replace(/\s+/g, " ").replace(/ ،/g, "،").trim();
+};
+const CLASS_UR = ["", "اول", "دوم", "سوم", "چہارم", "پنجم", "ششم", "ہفتم", "ہشتم", "نہم", "دہم", "یازدہم", "دوازدہم"];
+// "10th" → دہم, "Nursery" → نرسری; anything else goes through autoUr.
+const classUr = (v: string) => {
+  const t = v.trim();
+  const m = /^(\d{1,2})(st|nd|rd|th)?$/i.exec(t);
+  if (m && CLASS_UR[+m[1]]) return CLASS_UR[+m[1]];
+  const named: Record<string, string> = { nursery: "نرسری", prep: "پریپ", kg: "کے جی", "k.g": "کے جی", playgroup: "پلے گروپ", ece: "ای سی ای" };
+  return named[t.toLowerCase()] ?? autoUr(t);
+};
+
+// Fields that are shown in Urdu automatically in Urdu mode.
+const NAMEISH: string[] = ["school", "address", "name", "father", "teacher", "principal", "classIn", "classOut", "klass"];
 
 // Text fields that the Urdu keyboard can type into.
 type TextKey = "school" | "address" | "name" | "father" | "classIn" | "classOut" | "reason" | "klass" | "activities" | "remarks" | "principal" | "teacher";
@@ -144,18 +193,18 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
     setFit(f);
   }, [st, wmm, hmm, fontTick]);
 
-  const onLogo = (file?: File) => {
+  const onImage = (key: "logo" | "photo", max: number, file?: File) => {
     if (!file) return;
     const reader = new FileReader();
     reader.onload = () => {
       const img = new Image();
       img.onload = () => {
-        // Keep the saved logo small (max 360 px) so it fits in the browser's storage.
-        const k = Math.min(1, 360 / Math.max(img.width, img.height));
+        // Keep the saved picture small so it fits in the browser's storage.
+        const k = Math.min(1, max / Math.max(img.width, img.height));
         const c = document.createElement("canvas");
         c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
         c.getContext("2d")?.drawImage(img, 0, 0, c.width, c.height);
-        set("logo", c.toDataURL("image/png"));
+        set(key, key === "photo" ? c.toDataURL("image/jpeg", 0.88) : c.toDataURL("image/png"));
       };
       img.src = String(reader.result);
     };
@@ -169,12 +218,6 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
       const next = ch === "⌫" ? cur.slice(0, -1) : ch === "␣" ? cur + " " : ch === "✕" ? "" : cur + ch;
       return { ...s, [focusKey]: next };
     });
-  };
-
-  // Write the English names in Urdu letters (only fields that are not already in Urdu).
-  const namesToUrdu = () => {
-    const tr = (v: string) => (v && !/[\u0600-\u06FF]/.test(v) ? toUrdu(v) : v);
-    setSt((s) => ({ ...s, school: tr(s.school), name: tr(s.name), father: tr(s.father), principal: tr(s.principal), teacher: tr(s.teacher) }));
   };
 
   const savePdf = async () => {
@@ -210,7 +253,24 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
 
   // ---- certificate wording ----
   const c = CONDUCT[st.conduct];
-  const blank = (v: string, w = 6) => (v.trim() ? v.trim() : "_".repeat(w * 2));
+  // Display value: in Urdu mode names, places and classes are shown in Urdu automatically.
+  const dName = (v: string) => (ur ? autoUr(v.trim()) : v.trim());
+  const dClass = (v: string) => (ur ? classUr(v) : v.trim());
+  // A filled-in value with a dotted line under it (an empty one shows just the dotted line).
+  const V = (v: string, w = 30): ReactNode => {
+    const t = v.trim();
+    if (!t) return <span className="cm-v cm-blank" style={{ minWidth: `calc(${w}mm * var(--fit))` }} />;
+    // Each word gets its own dotted line (and so does each space), so a value that wraps onto the
+    // next line keeps the dotted line under its words only, in the PDF as well as on screen.
+    const words = t.split(/\s+/);
+    return (
+      <bdi className={`cm-vv ${hasUrdu(t) && !ur ? "cm-urv" : ""}`}>
+        {words.map((wd, i) => (
+          <span key={i}>{i > 0 && <span className="cm-v cm-sp"> </span>}<span className="cm-v">{wd}</span></span>
+        ))}
+      </bdi>
+    );
+  };
   const he = st.gender === "m" ? "He" : "She";
   const his = st.gender === "m" ? "His" : "Her";
   const sonOf = st.gender === "m" ? "son of" : "daughter of";
@@ -225,44 +285,47 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   // Admission No. / Roll No., only the ones switched on and filled in.
   const adm = st.show.admissionNo ? st.admissionNo.trim() : "";
   const roll = st.show.rollNo ? st.rollNo.trim() : "";
-  const idsEn = [adm && `Admission No. ${adm}`, roll && `Roll No. ${roll}`].filter(Boolean).join(", ");
-  const idsUr = [adm && `داخلہ نمبر ${adm}`, roll && `رول نمبر ${roll}`].filter(Boolean).join("، ");
+  const idsEn: ReactNode = (adm || roll) ? <>{adm && <>Admission No. {V(adm)}</>}{adm && roll && ", "}{roll && <>Roll No. {V(roll)}</>}</> : null;
+  const idsUr: ReactNode = (adm || roll) ? <>{adm && <>داخلہ نمبر {V(adm)}</>}{adm && roll && "، "}{roll && <>رول نمبر {V(roll)}</>}</> : null;
   const showDob = st.show.dob;
+  const name = V(dName(st.name)), father = V(dName(st.father));
+  const reason = st.reason.trim(), acts = st.activities.trim(), remarks = st.remarks.trim();
+  const him = st.gender === "m" ? "him" : "her", heL = st.gender === "m" ? "he" : "she";
 
-  let paras: string[] = [];
+  let paras: ReactNode[] = [];
   if (st.kind === "leaving") {
     if (!ur) {
       paras = [
-        `This is to certify that ${blank(st.name)}, ${sonOf} ${blank(st.father)}, was a bonafide student of this school${idsEn ? ` vide ${idsEn}` : ""}.`,
-        `${he} was admitted to Class ${blank(st.classIn, 3)} on ${blank(fmtDate(st.dateIn, "en"), 5)} and left the school from Class ${blank(st.classOut, 3)} on ${blank(fmtDate(st.dateOut, "en"), 5)}.`,
-        ...(showDob ? [st.dob ? `${his} date of birth according to the school record is ${fmtDate(st.dob, "en")} (${dateInWords(st.dob)}).` : `${his} date of birth according to the school record is ${blank("", 8)}.`] : []),
-        `${st.dues ? `${he} has paid all school dues. ` : ""}${his} conduct and character during the stay at the school remained ${c.en}.${st.reason.trim() ? ` Reason for leaving: ${st.reason.trim()}.` : ""}`,
-        st.remarks.trim() ? st.remarks.trim() : `We wish ${st.gender === "m" ? "him" : "her"} every success in life.`,
+        <>This is to certify that {name}, {sonOf} {father}, was a bonafide student of this school{idsEn && <> vide {idsEn}</>}.</>,
+        <>{he} was admitted to Class {V(dClass(st.classIn), 14)} on {V(fmtDate(st.dateIn, "en"), 28)} and left the school from Class {V(dClass(st.classOut), 14)} on {V(fmtDate(st.dateOut, "en"), 28)}.</>,
+        ...(showDob ? [<>{his} date of birth according to the school record is {st.dob ? <>{V(fmtDate(st.dob, "en"))} ({V(dateInWords(st.dob))})</> : V("", 40)}.</>] : []),
+        <>{st.dues && <>{he} has paid all school dues. </>}{his} conduct and character during the stay at the school remained {V(c.en)}.{reason && <> Reason for leaving: {V(reason)}.</>}</>,
+        remarks ? <>{remarks}</> : <>We wish {him} every success in life.</>,
       ];
     } else {
       paras = [
-        `تصدیق کی جاتی ہے کہ ${blank(st.name)} ${walad} ${blank(st.father)} اس سکول کے باقاعدہ ${student} ${rahe}${idsUr ? `، ${idsUr}` : ""}۔`,
-        `ان کا داخلہ بتاریخ ${blank(fmtDate(st.dateIn, "ur"), 5)} جماعت ${blank(st.classIn, 3)} میں ہوا اور انہوں نے بتاریخ ${blank(fmtDate(st.dateOut, "ur"), 5)} جماعت ${blank(st.classOut, 3)} سے سکول چھوڑا۔`,
-        ...(showDob ? [`سکول ریکارڈ کے مطابق ان کی تاریخ پیدائش ${st.dob ? fmtDate(st.dob, "ur") : blank("", 8)} ہے۔`] : []),
-        `${st.dues ? "تمام واجبات ادا کر دیے گئے ہیں۔ " : ""}سکول میں قیام کے دوران ان کا چال چلن ${c.ur} رہا۔${st.reason.trim() ? ` سکول چھوڑنے کی وجہ: ${st.reason.trim()}۔` : ""}`,
-        st.remarks.trim() ? st.remarks.trim() : "ہم ان کی آئندہ زندگی میں کامیابی کے لیے دعاگو ہیں۔",
+        <>تصدیق کی جاتی ہے کہ {name} {walad} {father} اس سکول کے باقاعدہ {student} {rahe}{idsUr && <>، {idsUr}</>}۔</>,
+        <>ان کا داخلہ بتاریخ {V(fmtDate(st.dateIn, "ur"), 28)} جماعت {V(dClass(st.classIn), 14)} میں ہوا اور انہوں نے بتاریخ {V(fmtDate(st.dateOut, "ur"), 28)} جماعت {V(dClass(st.classOut), 14)} سے سکول چھوڑا۔</>,
+        ...(showDob ? [<>سکول ریکارڈ کے مطابق ان کی تاریخ پیدائش {V(st.dob ? fmtDate(st.dob, "ur") : "", 40)} ہے۔</>] : []),
+        <>{st.dues && "تمام واجبات ادا کر دیے گئے ہیں۔ "}سکول میں قیام کے دوران ان کا چال چلن {V(c.ur)} رہا۔{reason && <> سکول چھوڑنے کی وجہ: {V(reason)}۔</>}</>,
+        remarks ? <>{remarks}</> : <>ہم ان کی آئندہ زندگی میں کامیابی کے لیے دعاگو ہیں۔</>,
       ];
     }
   } else {
     const years = st.fromYear || st.toYear;
     if (!ur) {
       paras = [
-        `This is to certify that ${blank(st.name)}, ${sonOf} ${blank(st.father)}, has been a student of this school${years ? ` from ${blank(st.fromYear, 2)} to ${blank(st.toYear, 2)}` : ""}${st.klass.trim() ? ` and studied in Class ${st.klass.trim()}` : ""}${idsEn ? ` (${idsEn})` : ""}.`,
-        `During this period ${st.gender === "m" ? "he" : "she"} bore a ${c.en} moral character and was regular and punctual in studies.${st.activities.trim() ? ` ${he} also took part in ${st.activities.trim()}.` : ""}`,
-        `To the best of my knowledge, ${st.gender === "m" ? "he" : "she"} has not taken part in any activity against the state or the discipline of the school.`,
-        st.remarks.trim() ? st.remarks.trim() : `I wish ${st.gender === "m" ? "him" : "her"} every success in life.`,
+        <>This is to certify that {name}, {sonOf} {father}, has been a student of this school{years && <> from {V(st.fromYear, 14)} to {V(st.toYear, 14)}</>}{st.klass.trim() && <> and studied in Class {V(dClass(st.klass))}</>}{idsEn && <> ({idsEn})</>}.</>,
+        <>During this period {heL} bore a {V(c.en)} moral character and was regular and punctual in studies.{acts && <> {he} also took part in {V(acts)}.</>}</>,
+        <>To the best of my knowledge, {heL} has not taken part in any activity against the state or the discipline of the school.</>,
+        remarks ? <>{remarks}</> : <>I wish {him} every success in life.</>,
       ];
     } else {
       paras = [
-        `تصدیق کی جاتی ہے کہ ${blank(st.name)} ${walad} ${blank(st.father)}${years ? ` سال ${blank(st.fromYear, 2)} تا ${blank(st.toYear, 2)}` : ""} اس سکول میں زیرِ تعلیم ${rahe}${st.klass.trim() ? ` اور جماعت ${st.klass.trim()} میں تعلیم حاصل کی` : ""}${idsUr ? ` (${idsUr})` : ""}۔`,
-        `اس عرصے میں ان کا اخلاق و کردار ${c.ur} رہا اور وہ تعلیم میں باقاعدہ اور وقت کے پابند ${rahe}۔${st.activities.trim() ? ` انہوں نے ${st.activities.trim()} میں بھی حصہ لیا۔` : ""}`,
-        "میری معلومات کے مطابق انہوں نے کبھی ریاست یا سکول کے نظم و ضبط کے خلاف کسی سرگرمی میں حصہ نہیں لیا۔",
-        st.remarks.trim() ? st.remarks.trim() : "میں ان کی آئندہ زندگی میں کامیابی کے لیے دعاگو ہوں۔",
+        <>تصدیق کی جاتی ہے کہ {name} {walad} {father}{years && <> سال {V(st.fromYear, 14)} تا {V(st.toYear, 14)}</>} اس سکول میں زیرِ تعلیم {rahe}{st.klass.trim() && <> اور جماعت {V(dClass(st.klass))} میں تعلیم حاصل کی</>}{idsUr && <> ({idsUr})</>}۔</>,
+        <>اس عرصے میں ان کا اخلاق و کردار {V(c.ur)} رہا اور وہ تعلیم میں باقاعدہ اور وقت کے پابند {rahe}۔{acts && <> انہوں نے {V(acts)} میں بھی حصہ لیا۔</>}</>,
+        <>میری معلومات کے مطابق انہوں نے کبھی ریاست یا سکول کے نظم و ضبط کے خلاف کسی سرگرمی میں حصہ نہیں لیا۔</>,
+        remarks ? <>{remarks}</> : <>میں ان کی آئندہ زندگی میں کامیابی کے لیے دعاگو ہوں۔</>,
       ];
     }
   }
@@ -273,6 +336,8 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   const openKbd = (k: TextKey) => (e: React.MouseEvent) => {
     e.preventDefault();
     if (kbd && focusKey === k) { setKbd(false); return; }
+    // In Urdu mode, put the automatic Urdu in the box first, so the keyboard only has to correct it.
+    if (ur && NAMEISH.includes(k)) setSt((s) => ({ ...s, [k]: k === "classIn" || k === "classOut" || k === "klass" ? classUr(String(s[k] ?? "")) : autoUr(String(s[k] ?? "")) }));
     setFocusKey(k); setKbd(true);
     document.getElementById(`cm-in-${k}`)?.focus();
   };
@@ -288,12 +353,15 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           id={`cm-in-${k}`}
           value={v}
           placeholder={ph}
-          dir={ur || hasUr(v) ? "rtl" : "auto"}
-          lang={ur ? "ur" : "en"}
-          className={ur || hasUr(v) ? "cm-ur-in" : ""}
+          dir={hasUr(v) || (ur && !v) ? "rtl" : "ltr"}
+          lang={hasUr(v) ? "ur" : "en"}
+          className={hasUr(v) ? "cm-ur-in" : ""}
           onFocus={() => setFocusKey(k)}
           onChange={(e) => set(k, e.target.value)}
         />
+        {ur && NAMEISH.includes(k) && v.trim() && !hasUr(v) && (
+          <small className="cm-auto">Certificate par: <bdi dir="rtl">{k === "classIn" || k === "classOut" || k === "klass" ? classUr(v) : autoUr(v)}</bdi> · ghalat ho to “اردو ⌨” se theek karein</small>
+        )}
       </div>
     );
   };
@@ -370,7 +438,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           <div className={`cm-field cm-sm ${st.show.contact ? "" : "cm-off"}`}><span className="cm-lbl"><label htmlFor="cm-in-phone">Phone</label>{showBox("contact")}</span><input id="cm-in-phone" value={st.phone} disabled={!st.show.contact} onChange={(e) => set("phone", e.target.value)} /></div>
           <div className={`cm-field cm-sm ${st.show.contact ? "" : "cm-off"}`}><span className="cm-lbl"><label htmlFor="cm-in-emis">EMIS / Reg. No.</label></span><input id="cm-in-emis" value={st.emis} disabled={!st.show.contact} onChange={(e) => set("emis", e.target.value)} /></div>
           <label className="cm-field cm-logo"><span>School logo</span>
-            <input type="file" accept="image/*" onChange={(e) => onLogo(e.target.files?.[0])} />
+            <input type="file" accept="image/*" onChange={(e) => onImage("logo", 360, e.target.files?.[0])} />
           </label>
           {st.logo && (
             <div className="cm-logoctl">
@@ -383,6 +451,19 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
         </div>
 
         <h3>Student</h3>
+        <div className="cm-row">
+          <div className={`cm-field cm-logo ${st.show.photo ? "" : "cm-off"}`}>
+            <span className="cm-lbl"><label htmlFor="cm-in-photo">Student photo (optional)</label>{st.photo && showBox("photo")}</span>
+            <input id="cm-in-photo" type="file" accept="image/*" onChange={(e) => onImage("photo", 420, e.target.files?.[0])} />
+          </div>
+          {st.photo && (
+            <div className="cm-logoctl">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={st.photo} alt="Student" className="cm-photo-thumb" />
+              <button type="button" className="cm-btn ghost sm" onClick={() => set("photo", "")}>Remove photo</button>
+            </div>
+          )}
+        </div>
         <div className="cm-row">
           {field("name", L("Student name", "طالب علم کا نام"))}
           {field("father", L("Father's name", "والد کا نام"))}
@@ -451,7 +532,6 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
         {kbdUnder(["teacher", "principal"])}
 
         <div className="cm-actions">
-          {ur && <button type="button" className="cm-btn ghost" onClick={namesToUrdu}>Write names in Urdu</button>}
           <button type="button" className="cm-btn ghost" onMouseDown={openKbd(focusKey ?? "name")}>{kbd ? "Hide" : "Show"} اردو کی بورڈ</button>
           <button type="button" className="cm-btn gold" onClick={savePdf} disabled={busy}>{busy ? "Making PDF…" : "Save PDF"}</button>
           <button type="button" className="cm-btn" onClick={() => window.print()}>Print</button>
@@ -475,8 +555,8 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                     <img className="cm-logo" src={st.logo} alt="" />
                   )}
                   <div className="cm-school">
-                    <h1>{st.school.trim() || L("Your School Name", "سکول کا نام")}</h1>
-                    {st.address.trim() && <p>{st.address.trim()}</p>}
+                    {(() => { const sn = dName(st.school) || L("Your School Name", "سکول کا نام"); return <h1 className={hasUr(sn) ? "cm-ur-name" : ""}><bdi>{sn}</bdi></h1>; })()}
+                    {st.address.trim() && (() => { const ad = dName(st.address); return <p className={hasUr(ad) && !ur ? "cm-urv" : ""}><bdi>{ad}</bdi></p>; })()}
                     {st.show.contact && (st.phone.trim() || st.emis.trim()) && (
                       <p className="cm-small">
                         {st.phone.trim() && <>{L("Phone", "فون")}: <bdi>{st.phone.trim()}</bdi></>}
@@ -488,17 +568,21 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                   {st.logo && <span className="cm-logo-pad" aria-hidden="true" />}
                 </header>
                 <div className="cm-meta">
-                  {st.show.certNo && <span>{L("Certificate No.", "سرٹیفکیٹ نمبر")}: <bdi>{st.certNo.trim() || "______"}</bdi></span>}
-                  {st.show.issueDate && <span className="cm-date">{L("Date", "تاریخ")}: <bdi>{fmtDate(st.issueDate, st.lang) || "______"}</bdi></span>}
+                  {st.show.certNo && <span>{L("Certificate No.", "سرٹیفکیٹ نمبر")}: {V(st.certNo, 22)}</span>}
+                  {st.show.issueDate && <span className="cm-date">{L("Date", "تاریخ")}: {V(fmtDate(st.issueDate, st.lang), 26)}</span>}
                 </div>
                 <h2 className="cm-title"><span>{title}</span></h2>
-                <div className="cm-text">
+                <div className={`cm-text ${st.photo && st.show.photo ? "has-photo" : ""}`}>
+                  {st.photo && st.show.photo && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className="cm-photo" src={st.photo} alt="" />
+                  )}
                   {paras.map((p, i) => <p key={i}>{p}</p>)}
                 </div>
                 <footer className="cm-sign">
-                  {st.show.teacher ? <div><span className="cm-line" />{L("Class Teacher", "کلاس ٹیچر")}{st.teacher.trim() && <small>{st.teacher.trim()}</small>}</div> : <div />}
+                  {st.show.teacher ? <div><span className="cm-line" />{L("Class Teacher", "کلاس ٹیچر")}{st.teacher.trim() && <small className={hasUr(dName(st.teacher)) && !ur ? "cm-urv" : ""}><bdi>{dName(st.teacher)}</bdi></small>}</div> : <div />}
                   {st.show.seal ? <div className="cm-seal">{L("School Seal", "مہر")}</div> : null}
-                  <div><span className="cm-line" />{L("Principal / Head", "پرنسپل / ہیڈ")}{st.principal.trim() && <small>{st.principal.trim()}</small>}</div>
+                  <div><span className="cm-line" />{L("Principal / Head", "پرنسپل / ہیڈ")}{st.principal.trim() && <small className={hasUr(dName(st.principal)) && !ur ? "cm-urv" : ""}><bdi>{dName(st.principal)}</bdi></small>}</div>
                 </footer>
               </div>
             </div>
