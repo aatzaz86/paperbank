@@ -178,21 +178,34 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   };
 
   const savePdf = async () => {
-    if (!sheet.current) return;
+    const el = sheet.current;
+    if (!el) return;
     setBusy(true);
-    const prev = scale;
     try {
-      setScale(1);
-      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
       const jsMod = await import("jspdf");
       const JsPDF = (jsMod as { jsPDF?: typeof import("jspdf").jsPDF; default?: typeof import("jspdf").jsPDF }).jsPDF ?? (jsMod as { default: typeof import("jspdf").jsPDF }).default;
       const h2c = (await import("html2canvas-pro")).default;
-      const canvas = await h2c(sheet.current, { scale: 2.5, backgroundColor: "#ffffff" });
+      await document.fonts?.ready;
+      // The on-screen preview is shrunk with a CSS scale. html2canvas places each word using the
+      // shrunk positions but draws it at full size, so the words pile on top of each other. Capture
+      // a copy of the page with the scale removed, in a window wide enough for the full-size sheet.
+      const widthPx = Math.ceil(el.offsetWidth);
+      const canvas = await h2c(el, {
+        scale: 2.5,
+        backgroundColor: "#ffffff",
+        windowWidth: Math.max(window.innerWidth, widthPx + 40),
+        onclone: (doc) => {
+          const sc = doc.querySelector<HTMLElement>(".cm-scale");
+          if (sc) sc.style.transform = "none";
+          const holder = doc.querySelector<HTMLElement>(".cm-holder");
+          if (holder) { holder.style.height = "auto"; holder.style.overflow = "visible"; holder.style.position = "static"; }
+        },
+      });
       const pdf = new JsPDF({ orientation: "portrait", unit: "mm", format: [wmm, hmm] });
       pdf.addImage(canvas.toDataURL("image/jpeg", 0.95), "JPEG", 0, 0, wmm, hmm);
       const who = (st.name || "student").trim().replace(/[^\w\u0600-\u06FF ]+/g, "");
       pdf.save(`${st.kind === "leaving" ? "School leaving certificate" : "Character certificate"} - ${who}.pdf`);
-    } catch { window.print(); } finally { setScale(prev); setBusy(false); }
+    } catch { window.print(); } finally { setBusy(false); }
   };
 
   // ---- certificate wording ----
