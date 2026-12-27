@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../site.css";
 import { PageHero } from "@/components/site/PageHero";
+import { ExamDates } from "@/components/site/ExamDates";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
@@ -78,6 +79,8 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
       />
 
       <main className="doc doc-wide">
+
+        <ExamDates board={id} boardName={boardLabel(id)} cls={n} />
         <h2>Choose a subject</h2>
         <div className="subj-grid">
           {klass.subjects.map((s) => (
