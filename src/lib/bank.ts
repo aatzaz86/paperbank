@@ -415,6 +415,11 @@ export function getBank(key: string): QuestionBank | null {
   return BANKS[key] ?? null;
 }
 
+/** Every question in every bank (MCQs, short questions and long-question parts), for the home-page figures. */
+export function totalQuestions(): number {
+  return Object.values(BANKS).reduce((n, b) => n + b.mcq.length + b.short.length + b.long.length, 0);
+}
+
 export function getPattern(subject: string, cls: number, board = "punjab"): BoardPattern | null {
   return (PATTERNS[board] ?? []).find((p) => p.subject === subject && p.class === cls) ?? null;
 }
