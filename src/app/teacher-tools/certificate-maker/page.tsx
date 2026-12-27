@@ -24,11 +24,12 @@ export const metadata: Metadata = pageMetadata({
 
 const FAQS = [
   { q: "Is the certificate maker free?", a: "Yes, it is completely free and needs no sign-up. Fill in the details, then print the certificate or save it as a PDF." },
-  { q: "Can I make the certificate in Urdu?", a: "Yes. Choose Urdu as the language and the whole certificate is written in Urdu, right to left. If your phone or computer has no Urdu keyboard, open the on-screen Urdu keyboard, or type the names in English and press “Write names in Urdu”." },
+  { q: "Can I make the certificate in Urdu?", a: "Yes. Choose Urdu as the language and the whole certificate is written in Urdu, right to left. Type the names in English and they appear in Urdu on the certificate automatically. If a name comes out wrong, press the “اردو ⌨” button next to that box and correct it with the on-screen Urdu keyboard." },
   { q: "Can I add my school's logo?", a: "Yes. Upload your logo and it appears at the top of the certificate. You can also show it faintly behind the text, like a watermark." },
   { q: "Will the certificate fit on one page?", a: "Yes. The certificate is laid out for one A4, Letter or Legal page. If the text is long, it is made a little smaller so that it still fits on one page." },
   { q: "Which certificates can I make?", a: "A School Leaving Certificate (with admission and leaving class and dates, date of birth in figures and words, and dues) and a Character Certificate (with years of study, conduct and activities)." },
-  { q: "Is my students' data uploaded anywhere?", a: "No. Everything you type, and your logo, is saved only in your own browser on this device." },
+  { q: "Can I add the student's photo?", a: "Yes, it is optional. Upload a photo and it appears in passport size beside the text; the certificate still fits on one page. Without a photo the layout stays as it is." },
+  { q: "Is my students' data uploaded anywhere?", a: "No. Everything you type, your logo and the photo are saved only in your own browser on this device." },
 ];
 
 export default function CertificateMakerPage() {
