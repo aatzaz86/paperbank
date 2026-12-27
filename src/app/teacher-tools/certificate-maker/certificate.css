@@ -26,6 +26,9 @@
 .cm-field input:focus, .cm-field select:focus { outline: 2px solid var(--gold, #F2C94C); outline-offset: 1px; }
 .cm-field.cm-logo input { padding: 6px; }
 .cm-logoctl { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.cm-auto { font-size: 12px; color: #0f5132; margin-top: 3px; line-height: 1.8; }
+.cm-auto bdi { font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif; font-weight: 700; }
+.cm-logoctl img.cm-photo-thumb { width: 40px; height: 50px; object-fit: cover; }
 .cm-logoctl img { width: 46px; height: 46px; object-fit: contain; border: 1px solid #e4e8e6; border-radius: 8px; background: #fff; }
 .cm-chk { display: flex; align-items: center; gap: 6px; font-size: 13.5px; color: #44524b; padding-bottom: 9px; }
 .cm-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; border-top: 1px solid #e4e8e6; padding-top: 14px; }
@@ -85,6 +88,19 @@
 .cm-sign small { font-weight: 400; font-size: calc(10pt * var(--fit)); }
 .cm-line { display: block; width: 80%; border-top: .4mm solid var(--ink); margin-bottom: 1.5mm; }
 .cm-sign > div.cm-seal { flex: 0 0 auto; width: calc(28mm * var(--fit)); height: calc(28mm * var(--fit)); border: .4mm dashed #8a978f; border-radius: 50%; justify-content: center; font-weight: 400; color: #6b7a72; font-size: calc(9pt * var(--fit)); }
+
+/* Filled-in values sit on a dotted line, like a form filled by hand. */
+.cm-v { border-bottom: .35mm dotted #3b4a42; padding-bottom: .2mm; white-space: nowrap; }
+.cm-v.cm-sp { white-space: normal; }
+.cm-vv { padding: 0 .6mm; }
+.cm-blank { display: inline-block; height: 1.1em; vertical-align: baseline; }
+.cm-meta .cm-v { font-weight: 700; }
+/* Urdu typed into an English certificate: Urdu font, and no letter spacing (it breaks joined letters). */
+.cm-urv, .cm-urv bdi { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; letter-spacing: 0 !important; font-weight: 400; }
+.cm-school h1.cm-ur-name { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; letter-spacing: 0; line-height: 1.9; font-weight: 700; }
+/* Optional student photo: passport size, on the outer side of the text, which flows around it. */
+.cm-photo { float: right; width: calc(30mm * var(--fit)); height: calc(38mm * var(--fit)); object-fit: cover; border: .5mm solid var(--accent); padding: .8mm; background: #fff; margin: 1mm 0 3mm 5mm; box-sizing: border-box; }
+.cm-sheet.rtl .cm-photo { float: left; margin: 1mm 5mm 3mm 0; }
 
 /* Urdu: right to left, Nastaliq. */
 .cm-sheet.rtl .cm-body { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; font-size: calc(13.5pt * var(--fit)); }
