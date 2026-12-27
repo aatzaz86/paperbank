@@ -40,7 +40,7 @@ export default function GuessPapersHub() {
       <PageHero
         crumbs={crumbs}
         title={<>Guess Papers 2027 — Most Important Questions</>}
-        lede="The most important and most repeated questions from past board papers, subject by subject. Pick your subject to see its guess paper, in English or Urdu, and make a full paper free."
+        lede="The most important and most repeated questions from past board papers, subject by subject. For new books with no past papers yet, the questions come from the textbook by the 2027 pairing scheme. Pick your subject to see its guess paper, in English or Urdu, and make a full paper free."
       />
       <main className="doc">
         {[...byBoard.entries()].map(([board, classes]) => (

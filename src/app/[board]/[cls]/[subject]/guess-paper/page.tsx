@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { GuessQuestions } from "@/components/site/GuessQuestions";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, boardLabel } from "@/lib/bank";
-import { guessPaperSubjects, importantQuestions, seoSubjectByParts } from "@/lib/seoPapers";
+import { guessBasis, guessPaperSubjects, importantQuestions, seoSubjectByParts } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -27,7 +27,9 @@ function resolve(board: string, cls: string, subject: string) {
   if (!sub) return null;
   const q = importantQuestions(sub.key);
   if (!q.mcq.length && !q.short.length && !q.long.length) return null;
-  return { id, n, sub, q };
+  // "textbook" = new book with no past board papers yet: questions picked from the textbook by the 2027 pairing scheme
+  const textbook = guessBasis(sub.key) === "textbook";
+  return { id, n, sub, q, textbook };
 }
 
 export async function generateMetadata({
@@ -41,7 +43,9 @@ export async function generateMetadata({
   const b = boardInfo(r.id);
   return pageMetadata({
     title: `${b.name} ${classTitle(r.n)} ${titleLabel(r.sub.label)} Guess Paper 2027`,
-    description: `Most important & most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions from past board papers, the 2027 guess paper. Practise free on PaperBank.`,
+    description: r.textbook
+      ? `${b.name} ${classTitle(r.n)} ${r.sub.label} guess paper 2027: important MCQs, short and long questions from the new textbook, chapter by chapter as the 2027 pairing scheme asks. Free on PaperBank.`
+      : `Most important & most repeated ${b.name} ${classTitle(r.n)} ${r.sub.label} questions from past board papers, the 2027 guess paper. Practise free on PaperBank.`,
     path: `${r.sub.path}/guess-paper`,
     noBrand: true,
     keywords: [
@@ -61,12 +65,27 @@ export default async function GuessPaperPage({
   const { board, cls, subject } = await params;
   const r = resolve(board, cls, subject);
   if (!r) notFound();
-  const { id, n, sub, q } = r;
+  const { id, n, sub, q, textbook } = r;
   const b = boardInfo(id);
   const label = sub.label;
-  const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}&view=board&src=board`;
+  const genHref = textbook
+    ? `/generator?board=${id}&cls=${n}&subject=${subject}&view=board`
+    : `/generator?board=${id}&cls=${n}&subject=${subject}&view=board&src=board`;
 
-  const faqs = [
+  const faqs = textbook ? [
+    {
+      q: `What is a ${label} guess paper?`,
+      a: `A guess paper lists the questions most worth preparing first. ${classTitle(n)} ${label} is a new book, so there are no past board papers from it yet; these questions come from the textbook itself.`,
+    },
+    {
+      q: `How are these important questions chosen?`,
+      a: `Only topics in the 2027 syllabus are used. Each chapter gets questions in the same share as the 2027 pairing scheme gives it in the board paper, and the long questions follow the chapters each long question is set from. Within a chapter the textbook exercise questions come first.`,
+    },
+    {
+      q: `Can I generate a full ${label} guess paper?`,
+      a: `Yes. The generator builds a complete ${b.name} ${classTitle(n)} ${label} paper on the 2027 pattern, with a fresh set of questions every time.`,
+    },
+  ] : [
     {
       q: `What is a ${label} guess paper?`,
       a: `A guess paper lists the questions most likely to appear, based on how often they were asked in past board papers. These are the most important ${b.name} ${classTitle(n)} ${label} questions to prepare first.`,
@@ -95,18 +114,20 @@ export default async function GuessPaperPage({
       <PageHero
         crumbs={crumbs}
         title={<>{b.name} {classTitle(n)} {label} Guess Paper 2027: Most Important Questions</>}
-        lede={<>
+        lede={textbook ? <>
+          {classTitle(n)} {label} is a new book, so these important questions come from the textbook, chapter by chapter in
+          the same share as the 2027 pairing scheme. Study them below, then generate unlimited full papers and tests for free.
+        </> : <>
           These are the most repeated {b.name} {classTitle(n)} {label} questions, taken from past board papers, the ones
           most worth preparing first. Study them below, then generate unlimited full guess papers and tests for free.
         </>}
       />
 
       <main className="doc">
-
         <ExamDates board={id} boardName={boardLabel(id)} cls={n} />
         <div className="cta-box">
           <h3>Generate a full {label} guess paper</h3>
-          <p>A complete paper built from the most repeated questions, fresh every time.</p>
+          <p>{textbook ? "A complete paper on the 2027 pattern, fresh every time." : "A complete paper built from the most repeated questions, fresh every time."}</p>
           <Link href={genHref} className="btn-primary btn-lg">
             Create {label} Guess Paper →
           </Link>
