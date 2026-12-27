@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, boardLabel, getPattern } from "@/lib/bank";
 import { paperOverview, fmtTime, subjectIntro, subjectFaqs } from "@/lib/seoContent";
-import { pastPapersList, importantQuestions } from "@/lib/seoPapers";
+import { pastPapersList, importantQuestions, guessBasis } from "@/lib/seoPapers";
 import { seoChaptersFor } from "@/lib/seoChapters";
 import { isTaskPattern } from "@/lib/lang";
 import { pageMetadata, breadcrumbLd, faqLd, courseLd } from "@/lib/pageMeta";
@@ -236,7 +236,7 @@ export default async function SubjectPage({
               {hasGuess && (
                 <Link href={`${sub.path}/guess-paper`} className="subj-card">
                   <span className="t">Guess Paper</span>
-                  <span className="m">Most important &amp; most repeated questions</span>
+                  <span className="m">{guessBasis(sub.key) === "textbook" ? "Most important questions from the textbook" : "Most important & most repeated questions"}</span>
                   <span className="m">Open →</span>
                 </Link>
               )}
