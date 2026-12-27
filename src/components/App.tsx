@@ -238,7 +238,7 @@ export function App() {
               );
             })}
           </div>
-          <p className="foot">Each board has its own books, paper pattern and syllabus. Not affiliated with any board.</p>
+          <p className="board-note"><span className="bn-i" aria-hidden="true">i</span><span>Each board has its own books, paper pattern and syllabus. Not affiliated with any board.</span></p>
         </main>
       </>
     );
@@ -261,7 +261,7 @@ export function App() {
               );
             })}
           </div>
-          <p className="foot">{bi.full} · {bi.syllabus}. Not affiliated with any board.</p>
+          <p className="board-note"><span className="bn-i" aria-hidden="true">i</span><span>{bi.full} · {bi.syllabus}. Not affiliated with any board.</span></p>
         </main>
       </>
     );

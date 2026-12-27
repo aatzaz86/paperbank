@@ -32,6 +32,9 @@ button{font:inherit}
 .card .cmeta{font-size:14px;color:var(--muted)}
 .card.soon{border-left-color:var(--line);cursor:default;opacity:.75}
 p.foot{font-size:13px;line-height:1.5;color:var(--muted);text-align:center;max-width:620px;margin:28px auto 0}
+/* Small note under the board cards: sized to its text, light, with a green info mark. */
+p.board-note{display:flex;align-items:center;gap:10px;width:fit-content;max-width:min(680px,100%);margin:26px auto 0;padding:9px 16px 9px 10px;background:#f2f7f4;border:1px solid #d5e6dc;border-radius:12px;color:#3d5248;font-size:13.5px;line-height:1.5;text-align:left;box-sizing:border-box}
+p.board-note .bn-i{flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#0f5132;color:#fff;font:700 12px/1 Georgia,serif}
 /* builder */
 .builder{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:24px;padding:20px max(3vw,16px) 56px;max-width:1340px;margin:0 auto}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
