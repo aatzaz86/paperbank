@@ -1067,9 +1067,31 @@ export function yearsLabel(papers: OldPaper[]): string {
   return lo === hi ? `${lo}` : `${lo}–${hi}`;
 }
 
-export function paperLabel(pid: string): string {
-  const [year, g] = pid.split("-");
-  return `${year} ${g === "G1" ? "Group I" : "Group II"}`;
+/** Board codes used in old-paper ids ("2026-LHR-G1", "2026L-G1") → the board's city name. */
+const PAPER_BOARDS: Record<string, string> = {
+  L: "Lahore", LHR: "Lahore",
+  G: "Gujranwala", GUJ: "Gujranwala",
+  F: "Faisalabad", FSD: "Faisalabad",
+  M: "Multan", MUL: "Multan",
+  SW: "Sahiwal", SWL: "Sahiwal", SAH: "Sahiwal",
+  SG: "Sargodha", SGD: "Sargodha",
+  RWP: "Rawalpindi",
+  DGK: "DG Khan",
+  BWP: "Bahawalpur",
+};
+
+/**
+ * "2026 Lahore, Group I". Ids come as "2025-G1", "2026-LHR-G1" or "2026L-G1"; when the id carries no
+ * board code, the paper's own board ("BISE Lahore") can be passed in.
+ */
+export function paperLabel(pid: string, board?: string): string {
+  const m = /^(\d{4})([A-Z]*)-(?:([A-Z]+)-)?G([12])/.exec(pid);
+  if (!m) return pid;
+  const [, year, codeA, codeB, g] = m;
+  const code = codeA || codeB || "";
+  const city = PAPER_BOARDS[code] ?? (board ? board.replace(/^BISE\s+/i, "").replace("Dera Ghazi Khan", "DG Khan") : "");
+  const group = g === "1" ? "Group I" : "Group II";
+  return city ? `${year} ${city}, ${group}` : `${year} ${group}`;
 }
 
 export function getCatalog(key: string): Catalog | null {

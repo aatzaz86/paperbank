@@ -157,7 +157,7 @@ export default async function ChapterPage({
         {mcqs.length > 0 && (
           <>
             <h2>{label} Chapter {ch.no} MCQs</h2>
-            <p>Sample multiple-choice questions from {ch.name}. Take the full online test for your score.</p>
+            <p>Sample multiple-choice questions from {ch.name}, with the correct answer under each. Take the full online test for your score.</p>
             <ol className="mcq-list">
               {mcqs.map((q, i) => (
                 <li key={i}>
@@ -169,6 +169,11 @@ export default async function ChapterPage({
                       </li>
                     ))}
                   </ul>
+                  {typeof q.answer === "number" && q.options?.[q.answer] && (
+                    <p className="qa-a mcq-ans">
+                      Answer: {String.fromCharCode(65 + q.answer)}. {q.options[q.answer]}
+                    </p>
+                  )}
                 </li>
               ))}
             </ol>

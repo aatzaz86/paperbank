@@ -46,8 +46,8 @@ export function pastPapersList(key: string): PastPaperRow[] {
   const cat = getCatalog(key);
   if (!cat) return [];
   return [...cat.oldPapers]
-    .sort((a, b) => b.year - a.year || a.group.localeCompare(b.group))
-    .map((p) => ({ id: p.id, year: p.year, label: paperLabel(p.id), count: p.items.length }));
+    .map((p) => ({ id: p.id, year: p.year, label: paperLabel(p.id, p.board), count: p.items.length }))
+    .sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
 }
 
 export function importantQuestions(key: string, limits = { mcq: 15, short: 15, long: 10 }) {

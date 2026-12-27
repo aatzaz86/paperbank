@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { elementToPdf } from "@/lib/exportFiles";
 
 interface SQ { q: string; ans?: string }
@@ -25,7 +26,19 @@ export function ChapterGuess({
   const ref = useRef<HTMLDivElement>(null);
   const [busy, setBusy] = useState<"" | "pdf" | "share">("");
 
-  const makeBlob = async () => elementToPdf(ref.current as HTMLElement);
+  // The printable copy is only put on the page when it is needed, so the questions are not in the
+  // page's HTML twice (search engines read that as duplicate text).
+  const [sheet, setSheet] = useState(false);
+  const ensureSheet = async () => {
+    if (!ref.current) {
+      flushSync(() => setSheet(true));
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+    }
+    if (!ref.current) throw new Error("printable sheet not ready");
+    return ref.current;
+  };
+
+  const makeBlob = async () => elementToPdf(await ensureSheet());
 
   const saveBlob = (blob: Blob) => {
     const url = URL.createObjectURL(blob);
@@ -39,7 +52,7 @@ export function ChapterGuess({
   };
 
   const download = async () => {
-    if (busy || !ref.current) return;
+    if (busy) return;
     setBusy("pdf");
     try {
       saveBlob(await makeBlob());
@@ -51,7 +64,7 @@ export function ChapterGuess({
   };
 
   const share = async () => {
-    if (busy || !ref.current) return;
+    if (busy) return;
     setBusy("share");
     const url = typeof window !== "undefined" ? window.location.href : "";
     try {
@@ -82,7 +95,8 @@ export function ChapterGuess({
         <span className="wa-ico" aria-hidden>✆</span> {busy === "share" ? "… PDF" : "Share on WhatsApp"}
       </button>
 
-      {/* Hidden printable guess paper (rendered into the PDF) */}
+      {/* Hidden printable guess paper (rendered into the PDF), mounted on the first click */}
+      {sheet && (
       <div style={{ position: "fixed", left: -20000, top: 0 }} aria-hidden>
         <div ref={ref} className="guess-pdf">
           <h1>{title}</h1>
@@ -123,6 +137,7 @@ export function ChapterGuess({
           <p className="gp-foot">PaperBank.pk — board-pattern papers &amp; free online tests for every Pakistani board. Make a full chapter paper in seconds.</p>
         </div>
       </div>
+      )}
     </div>
   );
 }

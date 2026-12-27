@@ -82,14 +82,17 @@ export function SiteScripts() {
     const countUp = (el: HTMLElement) => {
       const end = Number(el.dataset.count);
       const suffix = el.dataset.suffix || "";
-      if (reduce) { el.textContent = end + suffix; return; }
+      const fmt = (v: number) => v.toLocaleString("en-US") + suffix;
+      if (!Number.isFinite(end) || end <= 0) return;
+      if (reduce) { el.textContent = fmt(end); return; }
       const t0 = performance.now();
       const step = (t: number) => {
-        const k = Math.min(1, (t - t0) / 1400);
-        el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))) + suffix;
+        // rAF can pass a time a little before t0, which gave negative figures (-6, -10 …)
+        const k = Math.min(1, Math.max(0, (t - t0) / 1400));
+        el.textContent = fmt(Math.round(end * (1 - Math.pow(1 - k, 3))));
         if (k < 1) requestAnimationFrame(step);
       };
-      el.textContent = "0" + suffix;
+      el.textContent = fmt(0);
       requestAnimationFrame(step);
     };
 

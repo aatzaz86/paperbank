@@ -522,9 +522,9 @@ export function App() {
       <>
         {header}
         <PaperScreen
-          title="Remixed paper" subtitle={`Same pattern as board paper ${paperLabel(op.id)}, with new questions from the 2027 syllabus`}
+          title="Remixed paper" subtitle={`Same pattern as board paper ${paperLabel(op.id, op.board)}, with new questions from the 2027 syllabus`}
           paper={paper} catalog={catalog} subjectLabel={book.label}
-          onBack={() => go("oldpaper")} backLabel={`Board paper ${paperLabel(op.id)}`}
+          onBack={() => go("oldpaper")} backLabel={`Board paper ${paperLabel(op.id, op.board)}`}
           onNew={() => setSeed(newSeed())} newLabel="Remix again"
           onSwap={(k) => { const r = paper.layout === "lang" ? swapLang(paper, catalog, pattern, k) : swapCustom(paper, catalog, liveTopicKeys(catalog), k); if (r.swapped) setOverride({ base: basePaper!, paper: r.paper }); return r.swapped; }}
           choicesFor={langChoices} onChoose={langChoose}
@@ -540,7 +540,7 @@ export function App() {
     <>
       {header}
       <PaperScreen
-        title={`Board paper ${paperLabel(op.id)}`} subtitle={`${op.board} · annual ${op.year} · ${op.year >= 2026 ? "2025-26 textbook" : "old textbook"}`}
+        title={`Board paper ${paperLabel(op.id, op.board)}`} subtitle={`${op.board} · annual ${op.year} · ${op.year >= 2026 ? "2025-26 textbook" : "old textbook"}`}
         paper={paper} catalog={catalog} subjectLabel={book.label}
         onBack={() => go("oldpapers")} backLabel="Old papers"
         tagFor={boardTag}

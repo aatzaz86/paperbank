@@ -8,6 +8,7 @@ import { SiteScripts } from "@/components/site/SiteScripts";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE, seoBoards, seoClasses, allSeoSubjects, COMING_SOON_BOARDS, titleLabel } from "@/lib/seo";
 import { pageMetadata, softwareAppLd, faqLd } from "@/lib/pageMeta";
+import { totalQuestions } from "@/lib/bank";
 
 export const metadata: Metadata = pageMetadata({
   title: "Board Papers & Online Tests",
@@ -74,6 +75,8 @@ export default function HomePage() {
   const available = allSeoSubjects().filter((s) => s.available);
   const classCount = new Set(available.map((s) => s.cls)).size;
   const subjectPaperCount = available.length;
+  // Rounded down to the hundred, so the figure never overstates the bank ("29,800+").
+  const questionCount = Math.floor(totalQuestions() / 100) * 100;
   const demo = demoSubjects();
   const demoBoards = Object.keys(demo);
 
@@ -291,9 +294,10 @@ export default function HomePage() {
       {/* Numbers */}
       <section className="numbers">
         <div className="wrap nums">
-          <div className="rv"><b><em>All</em></b><span>Pakistan boards supported</span></div>
-          <div className="rv"><b data-count={classCount}>0</b><span>Classes (6–12)</span></div>
-          <div className="rv"><b data-count={subjectPaperCount} data-suffix="+">0</b><span>Subject papers</span></div>
+          {/* The real figure is in the HTML (what Google and no-JS visitors read); the script only animates it. */}
+          <div className="rv"><b data-count={questionCount} data-suffix="+">{questionCount.toLocaleString("en-US")}+</b><span>Questions in the bank</span></div>
+          <div className="rv"><b data-count={classCount}>{classCount}</b><span>Classes (6–12)</span></div>
+          <div className="rv"><b data-count={subjectPaperCount} data-suffix="+">{subjectPaperCount}+</b><span>Subject papers</span></div>
           <div className="rv"><b><em>1</em></b><span>Free paper a day</span></div>
         </div>
       </section>
