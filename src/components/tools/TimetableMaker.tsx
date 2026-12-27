@@ -6,6 +6,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { toUrdu } from "@/lib/urdu";
 
+const NEW_TEACHER = "__new_teacher__";
+
 // Shared on-screen Urdu keyboard (for phones without an Urdu keyboard).
 const UR_LETTERS = "ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ".split(" ");
 const applyUrKey = (cur: string, ch: string) => (ch === "⌫" ? cur.slice(0, -1) : ch === "␣" ? cur + " " : ch === "✕" ? "" : cur + ch);
@@ -108,10 +110,12 @@ function dayRangeStr(days: number[]) {
 }
 function parseRange(str: string, n: number) {
   const out = new Set<number>();
-  for (const part of str.split(",")) {
-    const m = part.trim().match(/^(\d+)\s*-\s*(\d+)$/);
+  // Phone keypads often have no "-", so "1.5", "1 5", "1–5" and "1 to 5" also mean days 1 to 5.
+  // Parts can be split with "," "/" or ";".
+  for (const part of str.split(/[,/;،]/)) {
+    const m = part.trim().match(/^(\d+)\s*(?:-|–|—|\.|_|~|:|to|\s)\s*(\d+)$/i);
     if (m) { let x = +m[1], y = +m[2]; if (x > y) [x, y] = [y, x]; for (let i = x; i <= y; i++) if (i >= 1 && i <= n) out.add(i); }
-    else { const v = Number(part.trim()); if (v >= 1 && v <= n) out.add(v); }
+    else { const v = Number(part.trim()); if (Number.isInteger(v) && v >= 1 && v <= n) out.add(v); }
   }
   return [...out].sort((a, b) => a - b);
 }
@@ -196,11 +200,6 @@ export function TimetableMaker() {
     for (const c of st.classes) for (const pid in c.periods) for (const e of c.periods[pid]) if (e.teacher.trim()) s.add(e.teacher.trim());
     return [...s].sort();
   }, [st.classes, st.teachers]);
-  const rangeOptions = useMemo(() => {
-    const a = [`1-${N}`]; for (let i = 1; i <= N; i++) a.push(String(i));
-    if (N >= 5) a.push("1-3", "4-5"); if (N >= 6) a.push("4-6", "1-4", "5-6");
-    return [...new Set(a)];
-  }, [N]);
   const [newTeacher, setNewTeacher] = useState("");
   const [focusTea, setFocusTea] = useState<string | null>(null);
   const [showUrKbd, setShowUrKbd] = useState(false);
@@ -215,6 +214,22 @@ export function TimetableMaker() {
       const nv = ch === "⌫" ? cur.slice(0, -1) : ch === "␣" ? cur + " " : ch === "✕" ? "" : cur + ch;
       return { ...s, tUr: { ...(s.tUr ?? {}), [focusTea]: nv } };
     });
+  };
+  // Add a teacher straight from a timetable box ("+ New teacher…" in its list).
+  const [newTeaCell, setNewTeaCell] = useState<string | null>(null);
+  const [newTeaText, setNewTeaText] = useState("");
+  const commitCellTeacher = (classId: string, pid: string, idx: number) => {
+    const t = newTeaText.trim();
+    setNewTeaCell(null); setNewTeaText("");
+    if (!t) return;
+    const known = (st.teachers ?? []).find((x) => x.toLowerCase() === t.toLowerCase());
+    const name = known ?? t;
+    if (!known) setSt((s) => {
+      const tUr = { ...(s.tUr ?? {}) };
+      if ((s.teacherUr || s.lang === "ur") && !/[\u0600-\u06FF]/.test(t)) tUr[t] = toUr(t);
+      return { ...s, teachers: [...(s.teachers ?? []), t], tUr };
+    });
+    setEntry(classId, pid, idx, { teacher: name });
   };
   const addTeacher = () => {
     const t = newTeacher.trim();
@@ -349,7 +364,6 @@ export function TimetableMaker() {
       <style>{`@page { size: ${st.paper} landscape; margin: 8mm; }`}</style>
       <datalist id="tt-subjects">{subjectOptions.map((s) => <option key={s} value={s} />)}</datalist>
       <datalist id="tt-teachers">{teacherOptions.map((t) => <option key={t} value={t} />)}</datalist>
-      <datalist id="tt-dayranges">{rangeOptions.map((r) => <option key={r} value={r} />)}</datalist>
       {toast && (
         <div className="tt-toast no-print" role="alert">
           <span>{toast}</span>
@@ -523,15 +537,28 @@ export function TimetableMaker() {
                             <div key={i} className={`tt-entry ${isClash(entryDays(e)[0] ?? 1, p.id, e.teacher) ? "tt-clash" : ""}`}>
                               <span className="tt-edit">
                                 <input className="tt-sub" list="tt-subjects" value={e.subject} placeholder="Subject ▾" onChange={(ev) => setEntry(c.id, p.id, i, { subject: ev.target.value })} />
-                                <select className="tt-tea" value={e.teacher} onChange={(ev) => setEntry(c.id, p.id, i, { teacher: ev.target.value })}>
-                                  <option value="">{lbl("teacher", st.lang)} ▾</option>
-                                  {e.teacher && !(st.teachers ?? []).includes(e.teacher) && <option value={e.teacher}>{dspT(e.teacher)}</option>}
-                                  {(st.teachers ?? []).map((t) => <option key={t} value={t}>{dspT(t)}</option>)}
-                                </select>
+                                {newTeaCell === `${c.id}|${p.id}|${i}` ? (
+                                  <input className="tt-tea tt-newtea" autoFocus value={newTeaText} placeholder="New teacher name"
+                                    onChange={(ev) => setNewTeaText(ev.target.value)}
+                                    onBlur={() => commitCellTeacher(c.id, p.id, i)}
+                                    onKeyDown={(ev) => { if (ev.key === "Enter") { ev.preventDefault(); commitCellTeacher(c.id, p.id, i); } if (ev.key === "Escape") { setNewTeaCell(null); setNewTeaText(""); } }} />
+                                ) : (
+                                  <select className="tt-tea" value={e.teacher} onChange={(ev) => {
+                                    if (ev.target.value === NEW_TEACHER) { setNewTeaCell(`${c.id}|${p.id}|${i}`); setNewTeaText(""); return; }
+                                    setEntry(c.id, p.id, i, { teacher: ev.target.value });
+                                  }}>
+                                    <option value="">{lbl("teacher", st.lang)} ▾</option>
+                                    {e.teacher && !(st.teachers ?? []).includes(e.teacher) && <option value={e.teacher}>{dspT(e.teacher)}</option>}
+                                    {(st.teachers ?? []).map((t) => <option key={t} value={t}>{dspT(t)}</option>)}
+                                    <option value={NEW_TEACHER}>＋ New teacher…</option>
+                                  </select>
+                                )}
                                 <span className="tt-entryfoot">
                                   <span className="tt-dlabel">days</span>
-                                  <input className="tt-dayrange" list="tt-dayranges" value={e.days} placeholder={`1-${N}`} title="Which days? Type e.g. 1-5 for the whole week, 1-3 for the first three days, or 1-3,5"
-                                    onChange={(ev) => setEntry(c.id, p.id, i, { days: ev.target.value })} />
+                                  <input className="tt-dayrange" value={e.days} placeholder={`1-${N}`} inputMode="decimal" autoComplete="off" autoCorrect="off" spellCheck={false}
+                                    title="Which days? Type e.g. 1-5 (or 1.5) for days 1 to 5, 1-3 for the first three days, or 1-3,5"
+                                    onChange={(ev) => setEntry(c.id, p.id, i, { days: ev.target.value })}
+                                    onBlur={(ev) => { const d = parseRange(ev.target.value, N); if (d.length) setEntry(c.id, p.id, i, { days: dayRangeStr(d) }); }} />
                                   {entries.length > 1 && <button type="button" className="tt-x" onClick={() => removeEntry(c.id, p.id, i)}>✕</button>}
                                 </span>
                               </span>
