@@ -105,7 +105,6 @@
 .tt-entry + .tt-entry { border-top: 1px dashed #c3ccc7; margin-top: 3px; padding-top: 4px; }
 .tt-entryfoot { display: flex; align-items: center; justify-content: center; gap: 4px; }
 .tt-dlabel { font-size: 9.5px; color: #8a978f; }
-.tt-newtea { border: 1px solid var(--gold, #F2C94C) !important; background: #fffdf3; }
 .tt-dayrange { width: 64px !important; font-size: 12px !important; font-weight: 800 !important; color: #b8860b !important; border: 1px solid #e3d08a !important; border-radius: 5px; background: #fffae9; }
 .tt-addentry { border: 1px dashed #bcc7c1; background: #f6f8f7; color: #44524b; border-radius: 7px; font-size: 11px; padding: 2px 8px; cursor: pointer; margin-top: 3px; }
 .tt-classbtn { display: inline-flex; align-items: center; gap: 6px; }

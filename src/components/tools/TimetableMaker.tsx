@@ -6,8 +6,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { toUrdu } from "@/lib/urdu";
 
-const NEW_TEACHER = "__new_teacher__";
-
 // Shared on-screen Urdu keyboard (for phones without an Urdu keyboard).
 const UR_LETTERS = "ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ".split(" ");
 const applyUrKey = (cur: string, ch: string) => (ch === "⌫" ? cur.slice(0, -1) : ch === "␣" ? cur + " " : ch === "✕" ? "" : cur + ch);
@@ -215,21 +213,16 @@ export function TimetableMaker() {
       return { ...s, tUr: { ...(s.tUr ?? {}), [focusTea]: nv } };
     });
   };
-  // Add a teacher straight from a timetable box ("+ New teacher…" in its list).
-  const [newTeaCell, setNewTeaCell] = useState<string | null>(null);
-  const [newTeaText, setNewTeaText] = useState("");
-  const commitCellTeacher = (classId: string, pid: string, idx: number) => {
-    const t = newTeaText.trim();
-    setNewTeaCell(null); setNewTeaText("");
-    if (!t) return;
-    const known = (st.teachers ?? []).find((x) => x.toLowerCase() === t.toLowerCase());
-    const name = known ?? t;
-    if (!known) setSt((s) => {
+  // A teacher typed straight into a timetable box joins the teachers list (so it can get an Urdu name).
+  const registerTeacher = (name: string) => {
+    const t = name.trim();
+    if (!t || (st.teachers ?? []).some((x) => x.toLowerCase() === t.toLowerCase())) return;
+    setSt((s) => {
+      if ((s.teachers ?? []).some((x) => x.toLowerCase() === t.toLowerCase())) return s;
       const tUr = { ...(s.tUr ?? {}) };
       if ((s.teacherUr || s.lang === "ur") && !/[\u0600-\u06FF]/.test(t)) tUr[t] = toUr(t);
       return { ...s, teachers: [...(s.teachers ?? []), t], tUr };
     });
-    setEntry(classId, pid, idx, { teacher: name });
   };
   const addTeacher = () => {
     const t = newTeacher.trim();
@@ -537,22 +530,10 @@ export function TimetableMaker() {
                             <div key={i} className={`tt-entry ${isClash(entryDays(e)[0] ?? 1, p.id, e.teacher) ? "tt-clash" : ""}`}>
                               <span className="tt-edit">
                                 <input className="tt-sub" list="tt-subjects" value={e.subject} placeholder="Subject ▾" onChange={(ev) => setEntry(c.id, p.id, i, { subject: ev.target.value })} />
-                                {newTeaCell === `${c.id}|${p.id}|${i}` ? (
-                                  <input className="tt-tea tt-newtea" autoFocus value={newTeaText} placeholder="New teacher name"
-                                    onChange={(ev) => setNewTeaText(ev.target.value)}
-                                    onBlur={() => commitCellTeacher(c.id, p.id, i)}
-                                    onKeyDown={(ev) => { if (ev.key === "Enter") { ev.preventDefault(); commitCellTeacher(c.id, p.id, i); } if (ev.key === "Escape") { setNewTeaCell(null); setNewTeaText(""); } }} />
-                                ) : (
-                                  <select className="tt-tea" value={e.teacher} onChange={(ev) => {
-                                    if (ev.target.value === NEW_TEACHER) { setNewTeaCell(`${c.id}|${p.id}|${i}`); setNewTeaText(""); return; }
-                                    setEntry(c.id, p.id, i, { teacher: ev.target.value });
-                                  }}>
-                                    <option value="">{lbl("teacher", st.lang)} ▾</option>
-                                    {e.teacher && !(st.teachers ?? []).includes(e.teacher) && <option value={e.teacher}>{dspT(e.teacher)}</option>}
-                                    {(st.teachers ?? []).map((t) => <option key={t} value={t}>{dspT(t)}</option>)}
-                                    <option value={NEW_TEACHER}>＋ New teacher…</option>
-                                  </select>
-                                )}
+                                <input className="tt-tea" list="tt-teachers" value={e.teacher} placeholder={`${lbl("teacher", st.lang)} ▾`}
+                                  autoComplete="off" autoCapitalize="words" enterKeyHint="done"
+                                  onChange={(ev) => setEntry(c.id, p.id, i, { teacher: ev.target.value })}
+                                  onBlur={(ev) => registerTeacher(ev.target.value)} />
                                 <span className="tt-entryfoot">
                                   <span className="tt-dlabel">days</span>
                                   <input className="tt-dayrange" value={e.days} placeholder={`1-${N}`} inputMode="decimal" autoComplete="off" autoCorrect="off" spellCheck={false}
