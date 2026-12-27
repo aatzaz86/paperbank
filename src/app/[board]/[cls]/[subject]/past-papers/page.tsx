@@ -105,7 +105,6 @@ export default async function PastPapersPage({
       />
 
       <main className="doc">
-
         <ExamDates board={id} boardName={boardLabel(id)} cls={n} />
         <div className="cta-box">
           <h3>Solve or remix a past paper</h3>
@@ -129,7 +128,7 @@ export default async function PastPapersPage({
           <tbody>
             {papers.map((p) => (
               <tr key={p.id}>
-                <td>{p.label}</td>
+                <td>{p.path ? <Link href={p.path} className="inline">{p.label}</Link> : p.label}</td>
                 <td style={{ color: "var(--muted)" }}>{p.year}</td>
                 <td className="num">{p.count}</td>
               </tr>
@@ -138,6 +137,7 @@ export default async function PastPapersPage({
         </table>
 
         <h2>What you can do with these papers</h2>
+        <p>Open any paper above to read it in full, with the MCQ answers.</p>
         <p>
           Every past paper can be printed exactly as the board set it, which is perfect for timed practice. You can also{" "}
           <b>remix</b> any paper: PaperBank keeps the same structure and chapters but swaps in fresh questions from the
