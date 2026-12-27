@@ -12,12 +12,16 @@ type Paper = "A4" | "Letter" | "Legal";
 type Gender = "m" | "f";
 type Conduct = "excellent" | "very good" | "good" | "satisfactory";
 type Frame = "classic" | "gold" | "simple";
+// Optional parts the teacher can switch on or off on the printed certificate.
+type ShowKey = "rollNo" | "admissionNo" | "certNo" | "issueDate" | "dob" | "contact" | "teacher" | "seal";
+const SHOW_ALL: Record<ShowKey, boolean> = { rollNo: true, admissionNo: true, certNo: true, issueDate: true, dob: true, contact: true, teacher: true, seal: true };
 
 interface State {
   kind: Kind; lang: Lang; paper: Paper; frame: Frame;
   school: string; address: string; phone: string; emis: string; logo: string; watermark: boolean;
   certNo: string; issueDate: string;
-  name: string; father: string; gender: Gender; admissionNo: string; dob: string;
+  name: string; father: string; gender: Gender; admissionNo: string; rollNo: string; dob: string;
+  show: Record<ShowKey, boolean>;
   classIn: string; dateIn: string; classOut: string; dateOut: string; reason: string; dues: boolean;
   fromYear: string; toYear: string; klass: string; activities: string;
   conduct: Conduct; remarks: string;
@@ -33,7 +37,8 @@ const DEFAULT_STATE = (): State => ({
   kind: "leaving", lang: "en", paper: "A4", frame: "classic",
   school: "", address: "", phone: "", emis: "", logo: "", watermark: true,
   certNo: "", issueDate: today(),
-  name: "", father: "", gender: "m", admissionNo: "", dob: "",
+  name: "", father: "", gender: "m", admissionNo: "", rollNo: "", dob: "",
+  show: { ...SHOW_ALL },
   classIn: "", dateIn: "", classOut: "", dateOut: "", reason: "", dues: true,
   fromYear: "", toYear: "", klass: "", activities: "",
   conduct: "good", remarks: "",
@@ -88,7 +93,7 @@ const UR_LETTERS = "ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش 
 type TextKey = "school" | "address" | "name" | "father" | "classIn" | "classOut" | "reason" | "klass" | "activities" | "remarks" | "principal" | "teacher";
 
 export function CertificateMaker({ initial }: { initial?: Partial<State> } = {}) {
-  const [st, setSt] = useState<State>(() => ({ ...DEFAULT_STATE(), ...initial }));
+  const [st, setSt] = useState<State>(() => ({ ...DEFAULT_STATE(), ...initial, show: { ...SHOW_ALL, ...(initial?.show ?? {}) } }));
   const [loaded, setLoaded] = useState(false);
   const [focusKey, setFocusKey] = useState<TextKey | null>(null);
   const [kbd, setKbd] = useState(false);
@@ -104,7 +109,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
     try {
       const raw = localStorage.getItem(KEY);
       // eslint-disable-next-line react-hooks/set-state-in-effect
-      if (raw) setSt({ ...DEFAULT_STATE(), ...(JSON.parse(raw) as Partial<State>) });
+      if (raw) { const saved = JSON.parse(raw) as Partial<State>; setSt({ ...DEFAULT_STATE(), ...saved, show: { ...SHOW_ALL, ...(saved.show ?? {}) } }); }
     } catch { /* ignore */ }
     setLoaded(true);
   }, []);
@@ -204,21 +209,28 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
     ? (ur ? "سکول چھوڑنے کا سرٹیفکیٹ" : "School Leaving Certificate")
     : (ur ? "کردار کا سرٹیفکیٹ" : "Character Certificate");
 
+  // Admission No. / Roll No., only the ones switched on and filled in.
+  const adm = st.show.admissionNo ? st.admissionNo.trim() : "";
+  const roll = st.show.rollNo ? st.rollNo.trim() : "";
+  const idsEn = [adm && `Admission No. ${adm}`, roll && `Roll No. ${roll}`].filter(Boolean).join(", ");
+  const idsUr = [adm && `داخلہ نمبر ${adm}`, roll && `رول نمبر ${roll}`].filter(Boolean).join("، ");
+  const showDob = st.show.dob;
+
   let paras: string[] = [];
   if (st.kind === "leaving") {
     if (!ur) {
       paras = [
-        `This is to certify that ${blank(st.name)}, ${sonOf} ${blank(st.father)}, was a bonafide student of this school${st.admissionNo ? ` vide Admission No. ${st.admissionNo}` : ""}.`,
+        `This is to certify that ${blank(st.name)}, ${sonOf} ${blank(st.father)}, was a bonafide student of this school${idsEn ? ` vide ${idsEn}` : ""}.`,
         `${he} was admitted to Class ${blank(st.classIn, 3)} on ${blank(fmtDate(st.dateIn, "en"), 5)} and left the school from Class ${blank(st.classOut, 3)} on ${blank(fmtDate(st.dateOut, "en"), 5)}.`,
-        st.dob ? `${his} date of birth according to the school record is ${fmtDate(st.dob, "en")} (${dateInWords(st.dob)}).` : `${his} date of birth according to the school record is ${blank("", 8)}.`,
+        ...(showDob ? [st.dob ? `${his} date of birth according to the school record is ${fmtDate(st.dob, "en")} (${dateInWords(st.dob)}).` : `${his} date of birth according to the school record is ${blank("", 8)}.`] : []),
         `${st.dues ? `${he} has paid all school dues. ` : ""}${his} conduct and character during the stay at the school remained ${c.en}.${st.reason.trim() ? ` Reason for leaving: ${st.reason.trim()}.` : ""}`,
         st.remarks.trim() ? st.remarks.trim() : `We wish ${st.gender === "m" ? "him" : "her"} every success in life.`,
       ];
     } else {
       paras = [
-        `تصدیق کی جاتی ہے کہ ${blank(st.name)} ${walad} ${blank(st.father)} اس سکول کے باقاعدہ ${student} ${rahe}${st.admissionNo ? `، داخلہ نمبر ${st.admissionNo}` : ""}۔`,
+        `تصدیق کی جاتی ہے کہ ${blank(st.name)} ${walad} ${blank(st.father)} اس سکول کے باقاعدہ ${student} ${rahe}${idsUr ? `، ${idsUr}` : ""}۔`,
         `ان کا داخلہ بتاریخ ${blank(fmtDate(st.dateIn, "ur"), 5)} جماعت ${blank(st.classIn, 3)} میں ہوا اور انہوں نے بتاریخ ${blank(fmtDate(st.dateOut, "ur"), 5)} جماعت ${blank(st.classOut, 3)} سے سکول چھوڑا۔`,
-        `سکول ریکارڈ کے مطابق ان کی تاریخ پیدائش ${st.dob ? fmtDate(st.dob, "ur") : blank("", 8)} ہے۔`,
+        ...(showDob ? [`سکول ریکارڈ کے مطابق ان کی تاریخ پیدائش ${st.dob ? fmtDate(st.dob, "ur") : blank("", 8)} ہے۔`] : []),
         `${st.dues ? "تمام واجبات ادا کر دیے گئے ہیں۔ " : ""}سکول میں قیام کے دوران ان کا چال چلن ${c.ur} رہا۔${st.reason.trim() ? ` سکول چھوڑنے کی وجہ: ${st.reason.trim()}۔` : ""}`,
         st.remarks.trim() ? st.remarks.trim() : "ہم ان کی آئندہ زندگی میں کامیابی کے لیے دعاگو ہیں۔",
       ];
@@ -227,14 +239,14 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
     const years = st.fromYear || st.toYear;
     if (!ur) {
       paras = [
-        `This is to certify that ${blank(st.name)}, ${sonOf} ${blank(st.father)}, has been a student of this school${years ? ` from ${blank(st.fromYear, 2)} to ${blank(st.toYear, 2)}` : ""}${st.klass.trim() ? ` and studied in Class ${st.klass.trim()}` : ""}${st.admissionNo ? ` (Admission No. ${st.admissionNo})` : ""}.`,
+        `This is to certify that ${blank(st.name)}, ${sonOf} ${blank(st.father)}, has been a student of this school${years ? ` from ${blank(st.fromYear, 2)} to ${blank(st.toYear, 2)}` : ""}${st.klass.trim() ? ` and studied in Class ${st.klass.trim()}` : ""}${idsEn ? ` (${idsEn})` : ""}.`,
         `During this period ${st.gender === "m" ? "he" : "she"} bore a ${c.en} moral character and was regular and punctual in studies.${st.activities.trim() ? ` ${he} also took part in ${st.activities.trim()}.` : ""}`,
         `To the best of my knowledge, ${st.gender === "m" ? "he" : "she"} has not taken part in any activity against the state or the discipline of the school.`,
         st.remarks.trim() ? st.remarks.trim() : `I wish ${st.gender === "m" ? "him" : "her"} every success in life.`,
       ];
     } else {
       paras = [
-        `تصدیق کی جاتی ہے کہ ${blank(st.name)} ${walad} ${blank(st.father)}${years ? ` سال ${blank(st.fromYear, 2)} تا ${blank(st.toYear, 2)}` : ""} اس سکول میں زیرِ تعلیم ${rahe}${st.klass.trim() ? ` اور جماعت ${st.klass.trim()} میں تعلیم حاصل کی` : ""}${st.admissionNo ? ` (داخلہ نمبر ${st.admissionNo})` : ""}۔`,
+        `تصدیق کی جاتی ہے کہ ${blank(st.name)} ${walad} ${blank(st.father)}${years ? ` سال ${blank(st.fromYear, 2)} تا ${blank(st.toYear, 2)}` : ""} اس سکول میں زیرِ تعلیم ${rahe}${st.klass.trim() ? ` اور جماعت ${st.klass.trim()} میں تعلیم حاصل کی` : ""}${idsUr ? ` (${idsUr})` : ""}۔`,
         `اس عرصے میں ان کا اخلاق و کردار ${c.ur} رہا اور وہ تعلیم میں باقاعدہ اور وقت کے پابند ${rahe}۔${st.activities.trim() ? ` انہوں نے ${st.activities.trim()} میں بھی حصہ لیا۔` : ""}`,
         "میری معلومات کے مطابق انہوں نے کبھی ریاست یا سکول کے نظم و ضبط کے خلاف کسی سرگرمی میں حصہ نہیں لیا۔",
         st.remarks.trim() ? st.remarks.trim() : "میں ان کی آئندہ زندگی میں کامیابی کے لیے دعاگو ہوں۔",
@@ -243,26 +255,69 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   }
 
   const L = (en: string, u: string) => (ur ? u : en);
-  const field = (k: TextKey, label: string, ph?: string) => (
-    <label className="cm-field">
-      <span>{label}</span>
-      <input
-        value={String(st[k] ?? "")}
-        placeholder={ph}
-        dir={ur ? "rtl" : "ltr"}
-        lang={ur ? "ur" : "en"}
-        className={ur ? "cm-ur-in" : ""}
-        onFocus={() => setFocusKey(k)}
-        onChange={(e) => set(k, e.target.value)}
-      />
+  const hasUr = (v: string) => /[\u0600-\u06FF]/.test(v);
+  // Open the Urdu keyboard for one box (it shows right under that box's row).
+  const openKbd = (k: TextKey) => (e: React.MouseEvent) => {
+    e.preventDefault();
+    if (kbd && focusKey === k) { setKbd(false); return; }
+    setFocusKey(k); setKbd(true);
+    document.getElementById(`cm-in-${k}`)?.focus();
+  };
+  const field = (k: TextKey, label: string, ph?: string) => {
+    const v = String(st[k] ?? "");
+    return (
+      <div className="cm-field">
+        <span className="cm-lbl">
+          <label htmlFor={`cm-in-${k}`}>{label}</label>
+          <button type="button" className={`cm-kbtn ${kbd && focusKey === k ? "on" : ""}`} title="Urdu keyboard" onMouseDown={openKbd(k)}>اردو ⌨</button>
+        </span>
+        <input
+          id={`cm-in-${k}`}
+          value={v}
+          placeholder={ph}
+          dir={ur || hasUr(v) ? "rtl" : "auto"}
+          lang={ur ? "ur" : "en"}
+          className={ur || hasUr(v) ? "cm-ur-in" : ""}
+          onFocus={() => setFocusKey(k)}
+          onChange={(e) => set(k, e.target.value)}
+        />
+      </div>
+    );
+  };
+  // On/off switch for an optional part of the certificate.
+  const showBox = (k: ShowKey, label = "Show") => (
+    <label className="cm-show" title="Show this on the certificate">
+      <input type="checkbox" checked={st.show[k]} onChange={(e) => setSt((s) => ({ ...s, show: { ...s.show, [k]: e.target.checked } }))} /> {label}
     </label>
   );
-  const dateField = (k: "dob" | "dateIn" | "dateOut" | "issueDate", label: string) => (
-    <label className="cm-field cm-sm">
-      <span>{label}</span>
-      <input type="date" value={st[k]} onChange={(e) => set(k, e.target.value)} />
-    </label>
+  const optField = (k: "rollNo" | "admissionNo" | "certNo", label: string) => (
+    <div className={`cm-field cm-sm ${st.show[k] ? "" : "cm-off"}`}>
+      <span className="cm-lbl"><label htmlFor={`cm-in-${k}`}>{label}</label>{showBox(k)}</span>
+      <input id={`cm-in-${k}`} value={st[k]} disabled={!st.show[k]} onChange={(e) => set(k, e.target.value)} />
+    </div>
   );
+  // The Urdu keyboard, drawn under the row whose box is being typed in.
+  const kbdUnder = (keys: TextKey[]) => (kbd && focusKey && keys.includes(focusKey) ? (
+    <div className="cm-urkbd">
+      <div className="cm-urkbd-tip">Urdu keyboard: typing in the box you clicked. <button type="button" className="cm-kclose" onMouseDown={(e) => { e.preventDefault(); setKbd(false); }}>Close</button></div>
+      <div className="cm-urkbd-keys">
+        {UR_LETTERS.map((ch) => <button type="button" key={ch} className="cm-urk" onMouseDown={(e) => { e.preventDefault(); typeUr(ch); }}>{ch}</button>)}
+        <button type="button" className="cm-urk wide" onMouseDown={(e) => { e.preventDefault(); typeUr("␣"); }}>space</button>
+        <button type="button" className="cm-urk wide" onMouseDown={(e) => { e.preventDefault(); typeUr("⌫"); }}>⌫</button>
+        <button type="button" className="cm-urk wide" onMouseDown={(e) => { e.preventDefault(); typeUr("✕"); }}>clear</button>
+      </div>
+    </div>
+  ) : null);
+  const dateField = (k: "dob" | "dateIn" | "dateOut" | "issueDate", label: string) => {
+    const opt = k === "dob" || k === "issueDate";
+    const on = !opt || st.show[k as ShowKey];
+    return (
+      <div className={`cm-field cm-sm ${on ? "" : "cm-off"}`}>
+        <span className="cm-lbl"><label htmlFor={`cm-in-${k}`}>{label}</label>{opt && showBox(k as ShowKey)}</span>
+        <input id={`cm-in-${k}`} type="date" value={st[k]} disabled={!on} onChange={(e) => set(k, e.target.value)} />
+      </div>
+    );
+  };
 
   return (
     <div className="cmk">
@@ -297,9 +352,10 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           {field("school", L("School name", "سکول کا نام"), "Govt. High School ...")}
           {field("address", L("Address", "پتہ"), "City, District")}
         </div>
+        {kbdUnder(["school", "address"])}
         <div className="cm-row">
-          <label className="cm-field cm-sm"><span>Phone</span><input value={st.phone} onChange={(e) => set("phone", e.target.value)} /></label>
-          <label className="cm-field cm-sm"><span>EMIS / Reg. No.</span><input value={st.emis} onChange={(e) => set("emis", e.target.value)} /></label>
+          <div className={`cm-field cm-sm ${st.show.contact ? "" : "cm-off"}`}><span className="cm-lbl"><label htmlFor="cm-in-phone">Phone</label>{showBox("contact")}</span><input id="cm-in-phone" value={st.phone} disabled={!st.show.contact} onChange={(e) => set("phone", e.target.value)} /></div>
+          <div className={`cm-field cm-sm ${st.show.contact ? "" : "cm-off"}`}><span className="cm-lbl"><label htmlFor="cm-in-emis">EMIS / Reg. No.</label></span><input id="cm-in-emis" value={st.emis} disabled={!st.show.contact} onChange={(e) => set("emis", e.target.value)} /></div>
           <label className="cm-field cm-logo"><span>School logo</span>
             <input type="file" accept="image/*" onChange={(e) => onLogo(e.target.files?.[0])} />
           </label>
@@ -323,9 +379,11 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
             </select>
           </label>
         </div>
+        {kbdUnder(["name", "father"])}
         <div className="cm-row">
-          <label className="cm-field cm-sm"><span>Admission No.</span><input value={st.admissionNo} onChange={(e) => set("admissionNo", e.target.value)} /></label>
-          <label className="cm-field cm-sm"><span>Certificate No.</span><input value={st.certNo} onChange={(e) => set("certNo", e.target.value)} /></label>
+          {optField("rollNo", "Roll No.")}
+          {optField("admissionNo", "Admission No.")}
+          {optField("certNo", "Certificate No.")}
           {st.kind === "leaving" && dateField("dob", "Date of birth")}
           {dateField("issueDate", "Date of issue")}
         </div>
@@ -338,18 +396,23 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
               {field("classOut", L("Left from class", "جماعت جس سے چھوڑا"), "10th")}
               {dateField("dateOut", "Date of leaving")}
             </div>
+            {kbdUnder(["classIn", "classOut"])}
             <div className="cm-row">
               {field("reason", L("Reason for leaving (optional)", "سکول چھوڑنے کی وجہ (اختیاری)"), "Passed the Matric exam")}
               <label className="cm-chk"><input type="checkbox" checked={st.dues} onChange={(e) => set("dues", e.target.checked)} /> All dues paid</label>
             </div>
+            {kbdUnder(["reason"])}
           </>
         ) : (
+          <>
           <div className="cm-row">
             <label className="cm-field cm-sm"><span>From year</span><input inputMode="numeric" value={st.fromYear} onChange={(e) => set("fromYear", e.target.value)} placeholder="2021" /></label>
             <label className="cm-field cm-sm"><span>To year</span><input inputMode="numeric" value={st.toYear} onChange={(e) => set("toYear", e.target.value)} placeholder="2026" /></label>
             {field("klass", L("Class", "جماعت"), "10th")}
             {field("activities", L("Activities (optional)", "سرگرمیاں (اختیاری)"), "debates and sports")}
           </div>
+          {kbdUnder(["klass", "activities"])}
+          </>
         )}
 
         <div className="cm-row">
@@ -360,31 +423,27 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           </label>
           {field("remarks", L("Last line (optional, replaces the good wishes)", "آخری سطر (اختیاری)"))}
         </div>
+        {kbdUnder(["remarks"])}
 
         <h3>Signatures</h3>
         <div className="cm-row">
           {field("teacher", L("Class teacher name (optional)", "کلاس ٹیچر کا نام (اختیاری)"))}
           {field("principal", L("Principal / Head name", "پرنسپل / ہیڈ کا نام"))}
         </div>
+        <div className="cm-row cm-shows">
+          <span>On the certificate:</span>
+          {showBox("teacher", "Class teacher signature")}
+          {showBox("seal", "School seal circle")}
+        </div>
+        {kbdUnder(["teacher", "principal"])}
 
         <div className="cm-actions">
           {ur && <button type="button" className="cm-btn ghost" onClick={namesToUrdu}>Write names in Urdu</button>}
-          <button type="button" className="cm-btn ghost" onClick={() => setKbd((v) => !v)}>{kbd ? "Hide" : "Show"} اردو کی بورڈ</button>
+          <button type="button" className="cm-btn ghost" onMouseDown={openKbd(focusKey ?? "name")}>{kbd ? "Hide" : "Show"} اردو کی بورڈ</button>
           <button type="button" className="cm-btn gold" onClick={savePdf} disabled={busy}>{busy ? "Making PDF…" : "Save PDF"}</button>
           <button type="button" className="cm-btn" onClick={() => window.print()}>Print</button>
-          <button type="button" className="cm-btn ghost sm" onClick={() => { if (confirmClear()) setSt({ ...DEFAULT_STATE(), school: st.school, address: st.address, phone: st.phone, emis: st.emis, logo: st.logo, principal: st.principal, lang: st.lang, paper: st.paper, frame: st.frame, kind: st.kind }); }}>New student</button>
+          <button type="button" className="cm-btn ghost sm" onClick={() => { if (confirmClear()) setSt({ ...DEFAULT_STATE(), show: st.show, school: st.school, address: st.address, phone: st.phone, emis: st.emis, logo: st.logo, principal: st.principal, lang: st.lang, paper: st.paper, frame: st.frame, kind: st.kind }); }}>New student</button>
         </div>
-        {kbd && (
-          <div className="cm-urkbd">
-            <div className="cm-urkbd-tip">{focusKey ? "Typing in the box you last clicked." : "Click a text box first, then type with these keys."}</div>
-            <div className="cm-urkbd-keys">
-              {UR_LETTERS.map((k) => <button type="button" key={k} className="cm-urk" disabled={!focusKey} onMouseDown={(e) => { e.preventDefault(); typeUr(k); }}>{k}</button>)}
-              <button type="button" className="cm-urk wide" disabled={!focusKey} onMouseDown={(e) => { e.preventDefault(); typeUr("␣"); }}>space</button>
-              <button type="button" className="cm-urk wide" disabled={!focusKey} onMouseDown={(e) => { e.preventDefault(); typeUr("⌫"); }}>⌫</button>
-              <button type="button" className="cm-urk wide" disabled={!focusKey} onMouseDown={(e) => { e.preventDefault(); typeUr("✕"); }}>clear</button>
-            </div>
-          </div>
-        )}
         {fit < 0.75 && <p className="cm-note">The text is long, so it has been made smaller to fit on one page. Shorter remarks will print larger.</p>}
       </div>
 
@@ -397,7 +456,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                 <img className="cm-wm" src={st.logo} alt="" aria-hidden="true" />
               )}
               <div className="cm-body" ref={body}>
-                <header className="cm-head">
+                <header className={`cm-head ${st.logo ? "has-logo" : ""}`}>
                   {st.logo && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img className="cm-logo" src={st.logo} alt="" />
@@ -405,7 +464,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                   <div className="cm-school">
                     <h1>{st.school.trim() || L("Your School Name", "سکول کا نام")}</h1>
                     {st.address.trim() && <p>{st.address.trim()}</p>}
-                    {(st.phone.trim() || st.emis.trim()) && (
+                    {st.show.contact && (st.phone.trim() || st.emis.trim()) && (
                       <p className="cm-small">
                         {st.phone.trim() && <>{L("Phone", "فون")}: <bdi>{st.phone.trim()}</bdi></>}
                         {st.phone.trim() && st.emis.trim() && " · "}
@@ -413,18 +472,19 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                       </p>
                     )}
                   </div>
+                  {st.logo && <span className="cm-logo-pad" aria-hidden="true" />}
                 </header>
                 <div className="cm-meta">
-                  <span>{L("Certificate No.", "سرٹیفکیٹ نمبر")}: <bdi>{st.certNo.trim() || "______"}</bdi></span>
-                  <span>{L("Date", "تاریخ")}: <bdi>{fmtDate(st.issueDate, st.lang) || "______"}</bdi></span>
+                  {st.show.certNo && <span>{L("Certificate No.", "سرٹیفکیٹ نمبر")}: <bdi>{st.certNo.trim() || "______"}</bdi></span>}
+                  {st.show.issueDate && <span className="cm-date">{L("Date", "تاریخ")}: <bdi>{fmtDate(st.issueDate, st.lang) || "______"}</bdi></span>}
                 </div>
                 <h2 className="cm-title"><span>{title}</span></h2>
                 <div className="cm-text">
                   {paras.map((p, i) => <p key={i}>{p}</p>)}
                 </div>
                 <footer className="cm-sign">
-                  <div><span className="cm-line" />{L("Class Teacher", "کلاس ٹیچر")}{st.teacher.trim() && <small>{st.teacher.trim()}</small>}</div>
-                  <div className="cm-seal">{L("School Seal", "مہر")}</div>
+                  {st.show.teacher ? <div><span className="cm-line" />{L("Class Teacher", "کلاس ٹیچر")}{st.teacher.trim() && <small>{st.teacher.trim()}</small>}</div> : <div />}
+                  {st.show.seal ? <div className="cm-seal">{L("School Seal", "مہر")}</div> : null}
                   <div><span className="cm-line" />{L("Principal / Head", "پرنسپل / ہیڈ")}{st.principal.trim() && <small>{st.principal.trim()}</small>}</div>
                 </footer>
               </div>

@@ -13,6 +13,14 @@
 .cm-field { display: flex; flex-direction: column; gap: 5px; flex: 1 1 190px; min-width: 0; }
 .cm-field.cm-sm { flex: 1 1 130px; }
 .cm-field > span { font-size: 12.5px; font-weight: 600; color: #5a6b63; }
+.cm-lbl { display: flex; align-items: center; justify-content: space-between; gap: 6px; min-height: 22px; }
+.cm-lbl label { cursor: pointer; }
+.cm-kbtn { border: 1px solid #cfd6d2; background: #f6f8f7; color: #16201b; border-radius: 6px; padding: 1px 7px; font-size: 12px; cursor: pointer; font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", system-ui, sans-serif; line-height: 1.6; }
+.cm-kbtn.on, .cm-kbtn:hover { background: var(--gold, #F2C94C); border-color: var(--gold, #F2C94C); }
+.cm-show { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; color: #44524b; cursor: pointer; white-space: nowrap; }
+.cm-off input:not([type="checkbox"]) { opacity: .45; }
+.cm-shows { gap: 16px; font-size: 13px; color: #5a6b63; align-items: center; }
+.cm-kclose { margin-inline-start: 8px; border: 0; background: transparent; color: #0f5132; font-weight: 700; cursor: pointer; text-decoration: underline; }
 .cm-field input, .cm-field select { padding: 9px 11px; border: 1px solid #cfd6d2; border-radius: 9px; background: #fff; color: #111; width: 100%; }
 .cm-field input.cm-ur-in { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; line-height: 2; padding-block: 2px; }
 .cm-field input:focus, .cm-field select:focus { outline: 2px solid var(--gold, #F2C94C); outline-offset: 1px; }
@@ -29,7 +37,7 @@
 .cm-note, .cm-saved { font-size: 13px; color: #5a6b63; margin: 10px 0 0; }
 .cm-saved { grid-column: 1 / -1; text-align: center; }
 
-.cm-urkbd { margin-top: 12px; background: #f6f8f7; border: 1px solid #e4e8e6; border-radius: 12px; padding: 10px; }
+.cm-urkbd { margin: 0 0 12px; background: #f6f8f7; border: 1px solid #e4e8e6; border-radius: 12px; padding: 10px; }
 .cm-urkbd-tip { font-size: 12.5px; color: #5a6b63; margin-bottom: 8px; }
 .cm-urkbd-keys { display: flex; flex-wrap: wrap; gap: 5px; direction: rtl; }
 .cm-urk { min-width: 36px; height: 38px; border-radius: 8px; border: 1px solid #cfd6d2; background: #fff; cursor: pointer; font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif; font-size: 17px; line-height: 1; }
@@ -58,16 +66,20 @@
 .cm-body { position: relative; height: 100%; box-sizing: border-box; padding: 9mm 10mm 7mm; display: flex; flex-direction: column; overflow: hidden; font-size: calc(12.5pt * var(--fit)); }
 
 .cm-head { display: flex; align-items: center; justify-content: center; gap: 6mm; text-align: center; }
+/* With a logo, keep the school name exactly in the middle: logo | name | equal empty space. */
+.cm-head.has-logo { display: grid; grid-template-columns: calc(26mm * var(--fit)) 1fr calc(26mm * var(--fit)); gap: 4mm; }
+.cm-logo-pad { display: block; }
 .cm-logo { width: calc(26mm * var(--fit)); height: calc(26mm * var(--fit)); object-fit: contain; flex: 0 0 auto; }
 .cm-school h1 { margin: 0; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(22pt * var(--fit)); line-height: 1.2; color: var(--accent); letter-spacing: .5px; }
 .cm-school p { margin: 1.5mm 0 0; font-size: calc(11pt * var(--fit)); }
 .cm-school p.cm-small { font-size: calc(9.5pt * var(--fit)); color: #3b4a42; }
-.cm-meta { display: flex; justify-content: space-between; margin-top: calc(6mm * var(--fit)); padding-top: 3mm; border-top: .4mm solid var(--accent2); font-size: calc(10.5pt * var(--fit)); }
-.cm-title { text-align: center; margin: calc(9mm * var(--fit)) 0 calc(7mm * var(--fit)); }
+.cm-meta { display: flex; justify-content: space-between; margin-top: calc(6mm * var(--fit)); padding-top: calc(5.5mm * var(--fit)); border-top: .4mm solid var(--accent2); font-size: calc(10.5pt * var(--fit)); }
+.cm-meta .cm-date { margin-inline-start: auto; }
+.cm-title { text-align: center; margin: calc(13mm * var(--fit)) 0 calc(11mm * var(--fit)); }
 .cm-title span { display: inline-block; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(20pt * var(--fit)); color: #fff; background: var(--accent); padding: 2.5mm 9mm; border-radius: 2mm; letter-spacing: 1px; }
 .cm-sheet.frame-simple .cm-title span { background: #fff; color: #111; border: .5mm solid #111; }
-.cm-text { flex: 1 1 auto; text-align: justify; line-height: 2.05; }
-.cm-text p { margin: 0 0 calc(4mm * var(--fit)); text-indent: 10mm; }
+.cm-text { flex: 1 1 auto; text-align: justify; text-justify: inter-word; text-align-last: start; line-height: 2.05; hyphens: none; }
+.cm-text p { margin: 0 0 calc(4mm * var(--fit)); }
 .cm-sign { display: flex; justify-content: space-between; align-items: flex-end; gap: 8mm; margin-top: calc(10mm * var(--fit)); font-size: calc(11pt * var(--fit)); font-weight: 700; text-align: center; }
 .cm-sign > div { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 1mm; }
 .cm-sign small { font-weight: 400; font-size: calc(10pt * var(--fit)); }
