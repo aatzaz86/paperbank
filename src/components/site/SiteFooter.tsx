@@ -34,6 +34,7 @@ export function SiteFooter() {
             <Link href="/online-test">Student Online Test</Link>
             <Link href="/guess-papers">Guess Papers 2027</Link>
             <Link href="/teacher-tools/timetable-maker">Timetable Maker</Link>
+            <Link href="/teacher-tools/certificate-maker">Certificate Maker</Link>
             <Link href="/punjab-board/pairing-scheme">Pairing Scheme 2027</Link>
             <Link href="/#pricing">Pricing</Link>
           </nav>

@@ -1,0 +1,95 @@
+/* School Certificate Maker — light workspace + a true-size, one-page certificate. */
+.cm-main { max-width: 1120px; margin: 0 auto; padding: 22px 16px 40px; display: grid; gap: 22px; }
+.cmk { color: #16201b; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+@media (max-width: 900px) { .cmk { grid-template-columns: 1fr; } }
+.cmk input, .cmk select, .cmk button { font: inherit; }
+
+.cm-controls { background: #fff; border: 1px solid #e4e8e6; border-radius: 16px; padding: 18px; box-shadow: 0 10px 30px -24px rgba(0,0,0,.3); }
+.cm-controls h3 { margin: 16px 0 8px; font-size: 14px; letter-spacing: .4px; text-transform: uppercase; color: #5a6b63; }
+.cm-tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+.cm-tabs button { flex: 1; padding: 11px; border-radius: 10px; border: 1px solid #cfd6d2; background: #fff; color: #16201b; cursor: pointer; font-weight: 700; }
+.cm-tabs button.on { background: var(--gold, #F2C94C); border-color: var(--gold, #F2C94C); color: #0B1410; }
+.cm-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 10px; }
+.cm-field { display: flex; flex-direction: column; gap: 5px; flex: 1 1 190px; min-width: 0; }
+.cm-field.cm-sm { flex: 1 1 130px; }
+.cm-field > span { font-size: 12.5px; font-weight: 600; color: #5a6b63; }
+.cm-field input, .cm-field select { padding: 9px 11px; border: 1px solid #cfd6d2; border-radius: 9px; background: #fff; color: #111; width: 100%; }
+.cm-field input.cm-ur-in { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; line-height: 2; padding-block: 2px; }
+.cm-field input:focus, .cm-field select:focus { outline: 2px solid var(--gold, #F2C94C); outline-offset: 1px; }
+.cm-field.cm-logo input { padding: 6px; }
+.cm-logoctl { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.cm-logoctl img { width: 46px; height: 46px; object-fit: contain; border: 1px solid #e4e8e6; border-radius: 8px; background: #fff; }
+.cm-chk { display: flex; align-items: center; gap: 6px; font-size: 13.5px; color: #44524b; padding-bottom: 9px; }
+.cm-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; border-top: 1px solid #e4e8e6; padding-top: 14px; }
+.cm-btn { padding: 10px 16px; border-radius: 9px; border: 0; background: #0B1410; color: #fff; font-weight: 700; cursor: pointer; }
+.cm-btn.gold { background: var(--gold, #F2C94C); color: #0B1410; }
+.cm-btn.ghost { background: #eef2f0; color: #16201b; }
+.cm-btn.sm { padding: 7px 11px; font-size: 13px; font-weight: 600; }
+.cm-btn:disabled { opacity: .6; cursor: wait; }
+.cm-note, .cm-saved { font-size: 13px; color: #5a6b63; margin: 10px 0 0; }
+.cm-saved { grid-column: 1 / -1; text-align: center; }
+
+.cm-urkbd { margin-top: 12px; background: #f6f8f7; border: 1px solid #e4e8e6; border-radius: 12px; padding: 10px; }
+.cm-urkbd-tip { font-size: 12.5px; color: #5a6b63; margin-bottom: 8px; }
+.cm-urkbd-keys { display: flex; flex-wrap: wrap; gap: 5px; direction: rtl; }
+.cm-urk { min-width: 36px; height: 38px; border-radius: 8px; border: 1px solid #cfd6d2; background: #fff; cursor: pointer; font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif; font-size: 17px; line-height: 1; }
+.cm-urk.wide { min-width: 70px; font-family: inherit; font-size: 13px; direction: ltr; }
+.cm-urk:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ---- Preview: a true-size page scaled down to fit the column ---- */
+.cm-holder { position: sticky; top: 84px; overflow: hidden; }
+.cm-scale { transform-origin: top left; }
+.cm-sheet {
+  --ink: #12261c; --accent: #0f5132; --accent2: #b8902f; --fit: 1;
+  background: #fff; color: var(--ink); box-shadow: 0 18px 40px -24px rgba(0,0,0,.45);
+  padding: 9mm; box-sizing: border-box; font-family: "Libre Baskerville", "Tinos", Georgia, serif;
+}
+.cm-sheet.frame-gold { --accent: #7a5a12; --accent2: #c9a227; }
+.cm-sheet.frame-simple { --accent: #111; --accent2: #111; }
+.cm-border {
+  position: relative; height: 100%; box-sizing: border-box; padding: 3mm;
+  border: 2.2mm double var(--accent); outline: .5mm solid var(--accent2); outline-offset: -4.6mm;
+}
+.cm-sheet.frame-simple .cm-border { border: .9mm solid #111; outline: .3mm solid #111; outline-offset: -2.4mm; }
+.cm-border::before, .cm-border::after { content: ""; position: absolute; width: 14mm; height: 14mm; border: .8mm solid var(--accent2); }
+.cm-border::before { top: 4mm; left: 4mm; border-right: 0; border-bottom: 0; }
+.cm-border::after { bottom: 4mm; right: 4mm; border-left: 0; border-top: 0; }
+.cm-wm { position: absolute; left: 50%; top: 54%; width: 58%; max-height: 58%; object-fit: contain; transform: translate(-50%, -50%); opacity: .07; pointer-events: none; }
+.cm-body { position: relative; height: 100%; box-sizing: border-box; padding: 9mm 10mm 7mm; display: flex; flex-direction: column; overflow: hidden; font-size: calc(12.5pt * var(--fit)); }
+
+.cm-head { display: flex; align-items: center; justify-content: center; gap: 6mm; text-align: center; }
+.cm-logo { width: calc(26mm * var(--fit)); height: calc(26mm * var(--fit)); object-fit: contain; flex: 0 0 auto; }
+.cm-school h1 { margin: 0; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(22pt * var(--fit)); line-height: 1.2; color: var(--accent); letter-spacing: .5px; }
+.cm-school p { margin: 1.5mm 0 0; font-size: calc(11pt * var(--fit)); }
+.cm-school p.cm-small { font-size: calc(9.5pt * var(--fit)); color: #3b4a42; }
+.cm-meta { display: flex; justify-content: space-between; margin-top: calc(6mm * var(--fit)); padding-top: 3mm; border-top: .4mm solid var(--accent2); font-size: calc(10.5pt * var(--fit)); }
+.cm-title { text-align: center; margin: calc(9mm * var(--fit)) 0 calc(7mm * var(--fit)); }
+.cm-title span { display: inline-block; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(20pt * var(--fit)); color: #fff; background: var(--accent); padding: 2.5mm 9mm; border-radius: 2mm; letter-spacing: 1px; }
+.cm-sheet.frame-simple .cm-title span { background: #fff; color: #111; border: .5mm solid #111; }
+.cm-text { flex: 1 1 auto; text-align: justify; line-height: 2.05; }
+.cm-text p { margin: 0 0 calc(4mm * var(--fit)); text-indent: 10mm; }
+.cm-sign { display: flex; justify-content: space-between; align-items: flex-end; gap: 8mm; margin-top: calc(10mm * var(--fit)); font-size: calc(11pt * var(--fit)); font-weight: 700; text-align: center; }
+.cm-sign > div { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 1mm; }
+.cm-sign small { font-weight: 400; font-size: calc(10pt * var(--fit)); }
+.cm-line { display: block; width: 80%; border-top: .4mm solid var(--ink); margin-bottom: 1.5mm; }
+.cm-sign > div.cm-seal { flex: 0 0 auto; width: calc(28mm * var(--fit)); height: calc(28mm * var(--fit)); border: .4mm dashed #8a978f; border-radius: 50%; justify-content: center; font-weight: 400; color: #6b7a72; font-size: calc(9pt * var(--fit)); }
+
+/* Urdu: right to left, Nastaliq. */
+.cm-sheet.rtl .cm-body { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; font-size: calc(13.5pt * var(--fit)); }
+.cm-sheet.rtl .cm-school h1, .cm-sheet.rtl .cm-title span { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; letter-spacing: 0; line-height: 1.9; }
+.cm-sheet.rtl .cm-title span { padding: 0 9mm 1.5mm; }
+.cm-sheet.rtl .cm-text { line-height: 2.5; }
+.cm-sheet.rtl .cm-border::before { left: auto; right: 4mm; border-right: .8mm solid var(--accent2); border-left: 0; }
+.cm-sheet.rtl .cm-border::after { right: auto; left: 4mm; border-left: .8mm solid var(--accent2); border-right: 0; }
+
+/* ---- Print: only the certificate, on one page ---- */
+@media print {
+  .no-print, .cm-controls, .cm-saved { display: none !important; }
+  .pbsite .site-head, .pbsite header.top, .pbsite footer, .page-hero { display: none !important; }
+  html, body { margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  .cm-main { max-width: none; margin: 0; padding: 0; display: block; }
+  .cmk { display: block; }
+  .cm-holder { position: static; height: auto !important; overflow: visible; }
+  .cm-scale { transform: none !important; }
+  .cm-sheet { box-shadow: none; page-break-inside: avoid; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
