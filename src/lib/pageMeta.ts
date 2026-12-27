@@ -12,6 +12,14 @@ interface MetaInput {
   noBrand?: boolean; // skip the " | PaperBank" suffix when the title is already long
 }
 
+/** Share image shown when a paperbank.pk link is posted on WhatsApp, Facebook or X (built by brand/make_og_image.py). */
+export const OG_IMAGE = {
+  url: "/og-image.png",
+  width: 1200,
+  height: 630,
+  alt: "PaperBank: board-pattern papers, guess papers and online tests for the 2027 exams",
+};
+
 export function pageMetadata({ title, description, path, keywords, noBrand }: MetaInput): Metadata {
   const url = `${SITE.url}${path === "/" ? "" : path}`;
   // Keep titles short (≈60 chars) for search: home uses "PaperBank — <title>", others "<title> | PaperBank"
@@ -29,12 +37,14 @@ export function pageMetadata({ title, description, path, keywords, noBrand }: Me
       siteName: SITE.name,
       locale: SITE.locale,
       type: "website",
+      images: [OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
       site: SITE.twitter,
+      images: [OG_IMAGE.url],
     },
   };
 }

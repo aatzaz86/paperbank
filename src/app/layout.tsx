@@ -18,7 +18,7 @@ import "@fontsource/noto-nastaliq-urdu/arabic-700.css";
 import "@fontsource/noto-nastaliq-urdu/latin-400.css";
 import "./globals.css";
 import { SITE } from "@/lib/seo";
-import { organizationLd, websiteLd } from "@/lib/pageMeta";
+import { organizationLd, websiteLd, OG_IMAGE } from "@/lib/pageMeta";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
@@ -40,8 +40,9 @@ export const metadata: Metadata = {
     url: SITE.url,
     title: `${SITE.name} — ${SITE.tagline}`,
     description: SITE.description,
+    images: [OG_IMAGE],
   },
-  twitter: { card: "summary_large_image", site: SITE.twitter },
+  twitter: { card: "summary_large_image", site: SITE.twitter, images: [OG_IMAGE.url] },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
