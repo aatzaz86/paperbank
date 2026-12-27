@@ -675,3 +675,13 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .exam-dates .ed-note, .pbsite .exam-dates .ed-src { color: var(--muted); }
 .pbsite .exam-dates .ed-src { margin: 10px 0 0; font-size: .85rem; }
 .pbsite .exam-dates .ed-src a { color: inherit; text-decoration: underline; }
+
+/* Single past-paper pages */
+.pbsite .pp-list .pp-no { font-weight: 700; margin-right: 4px; }
+.pbsite .pp-list .pp-marks { color: var(--muted); font-size: .9em; }
+.pbsite .pp-ur { margin: 2px 0 0; font-family: "Noto Nastaliq Urdu", serif; line-height: 2.1; color: var(--muted); }
+.pbsite .pp-meta { margin: 2px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pbsite .pp-meta:empty { display: none; }
+.pbsite .pp-tag { font-size: .78rem; padding: 1px 8px; border-radius: 999px; background: color-mix(in srgb, var(--gold) 22%, var(--paper)); }
+.pbsite .pp-tag.pp-off { background: var(--soft); color: var(--muted); }
+.pbsite a.chip { text-decoration: none; color: inherit; }

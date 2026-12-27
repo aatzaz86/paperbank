@@ -5,13 +5,25 @@ import { getCatalog, liveTopicKeys, mostRepeated, paperLabel, poolFor, type Cata
 import { getPattern } from "./bank";
 import { isTaskPattern } from "./lang";
 import { allSeoSubjects, type SeoSubject } from "./seo";
-import type { BoardPattern, QItem } from "./types";
+import type { BoardPattern, OldPaper, QItem } from "./types";
 
 export interface PastPaperRow {
   id: string;
   year: number;
-  label: string; // "2024 Group I"
+  label: string; // "2026 Lahore, Group I"
   count: number; // number of questions typed from it
+  path?: string; // the paper's own page, when it has one
+}
+
+/** One past paper with a page of its own (/punjab-board/9th-class/physics/past-papers/2026-lahore-group-1). */
+export interface PastPaperPage {
+  sub: SeoSubject;
+  paper: OldPaper;
+  slug: string;
+  label: string; // "2026 Lahore, Group I"
+  city: string; // "Lahore" ("" when the board is not known)
+  group: "I" | "II";
+  path: string;
 }
 
 export interface ImportantQ {
@@ -63,12 +75,49 @@ export function seoSubjectByParts(boardId: string, cls: number, subject: string)
   return allSeoSubjects().find((s) => s.board === boardId && s.cls === cls && s.subject === subject) ?? null;
 }
 
+/**
+ * Past papers that get a page of their own: chapter subjects (Physics, Chemistry, Biology, Maths, Computer).
+ * Language papers (English, Urdu, Islamiat, Tarjuma) are printed as tasks and are left out.
+ */
+export function pastPaperPagesFor(sub: SeoSubject): PastPaperPage[] {
+  const cat = getCatalog(sub.key);
+  if (!cat || !cat.oldPapers.length) return [];
+  const pattern = getPattern(sub.subject, sub.cls, sub.board);
+  if (!pattern || isTaskPattern(pattern)) return [];
+  const seen = new Set<string>();
+  const out: PastPaperPage[] = [];
+  for (const paper of cat.oldPapers) {
+    const label = paperLabel(paper.id, paper.board);
+    const m = /^\d{4} (?:(.+), )?Group (I|II)$/.exec(label);
+    const city = m?.[1] ?? "";
+    const group = (m?.[2] ?? (paper.group === "I" ? "I" : "II")) as "I" | "II";
+    const base = `${paper.year}${city ? `-${city.toLowerCase().replace(/[^a-z]+/g, "-")}` : ""}-group-${group === "I" ? 1 : 2}`;
+    let slug = base;
+    for (let k = 2; seen.has(slug); k++) slug = `${base}-${k}`;
+    seen.add(slug);
+    out.push({ sub, paper, slug, label, city, group, path: `${sub.path}/past-papers/${slug}` });
+  }
+  return out.sort((a, b) => b.paper.year - a.paper.year || a.label.localeCompare(b.label));
+}
+
+export function allPastPaperPages(): PastPaperPage[] {
+  return pastPaperSubjects().flatMap((s) => pastPaperPagesFor(s));
+}
+
 export function pastPapersList(key: string): PastPaperRow[] {
   const cat = getCatalog(key);
   if (!cat) return [];
+  const sub = allSeoSubjects().find((s) => s.key === key);
+  const pages = new Map((sub ? pastPaperPagesFor(sub) : []).map((pg) => [pg.paper.id, pg.path]));
   return [...cat.oldPapers]
-    .map((p) => ({ id: p.id, year: p.year, label: paperLabel(p.id, p.board), count: p.items.length }))
+    .map((p) => ({ id: p.id, year: p.year, label: paperLabel(p.id, p.board), count: p.items.length, path: pages.get(p.id) }))
     .sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
+}
+
+/** Urdu text of a question or option, when the subject has it. */
+export function urduOf(key: string, text?: string): string | undefined {
+  if (!text) return undefined;
+  return getCatalog(key)?.urdu[text];
 }
 
 /**
