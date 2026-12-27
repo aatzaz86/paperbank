@@ -135,8 +135,58 @@ const classUr = (v: string) => {
   return named[t.toLowerCase()] ?? autoUr(t);
 };
 
-// Fields that are shown in Urdu automatically in Urdu mode.
-const NAMEISH: string[] = ["school", "address", "name", "father", "teacher", "principal", "classIn", "classOut", "klass"];
+// Activities and reasons: common phrases in proper Urdu (a word-by-word sound copy reads wrong).
+const PHRASE_UR: Record<string, string> = {
+  "quran recitation": "قراءت", "recitation of quran": "قراءت", "qirat": "قراءت", "qiraat": "قراءت", "tilawat": "تلاوت",
+  "naat": "نعت خوانی", "naat khawani": "نعت خوانی", "naat khwani": "نعت خوانی", "hamd": "حمد", "azan": "اذان",
+  "debate": "تقریری مقابلوں", "debates": "تقریری مقابلوں", "debating": "تقریری مقابلوں", "speech": "تقریر",
+  "speech competition": "تقریری مقابلے", "speech competitions": "تقریری مقابلوں", "declamation": "تقریری مقابلوں",
+  "quiz": "کوئز مقابلوں", "quiz competition": "کوئز مقابلے", "quiz competitions": "کوئز مقابلوں",
+  "essay writing": "مضمون نویسی", "essay": "مضمون نویسی", "poetry": "شاعری", "bait bazi": "بیت بازی", "drama": "ڈرامے",
+  "sports": "کھیلوں", "games": "کھیلوں", "sports day": "کھیلوں کے دن", "athletics": "ایتھلیٹکس", "race": "دوڑ",
+  "cricket": "کرکٹ", "football": "فٹ بال", "hockey": "ہاکی", "badminton": "بیڈمنٹن", "volleyball": "والی بال",
+  "table tennis": "ٹیبل ٹینس", "tennis": "ٹینس", "chess": "شطرنج", "kabaddi": "کبڈی", "swimming": "تیراکی",
+  "scouting": "اسکاؤٹنگ", "scouts": "اسکاؤٹنگ", "girl guides": "گرل گائیڈز", "guides": "گرل گائیڈز",
+  "science fair": "سائنس میلے", "science exhibition": "سائنس نمائش", "exhibition": "نمائش", "art": "آرٹ",
+  "drawing": "ڈرائنگ", "painting": "مصوری", "calligraphy": "خطاطی", "computer": "کمپیوٹر", "tree plantation": "شجرکاری",
+  "plantation": "شجرکاری", "cleanliness drive": "صفائی مہم", "blood donation": "خون کے عطیات", "annual function": "سالانہ تقریب",
+  "prize distribution": "تقسیمِ انعامات", "milad": "میلاد", "independence day": "یومِ آزادی", "pakistan day": "یومِ پاکستان",
+  "co-curricular activities": "ہم نصابی سرگرمیوں", "extra curricular activities": "ہم نصابی سرگرمیوں", "class monitor": "کلاس مانیٹر",
+  "prefect": "پریفیکٹ", "head boy": "ہیڈ بوائے", "head girl": "ہیڈ گرل", "competitions": "مقابلوں", "competition": "مقابلے",
+  // reasons for leaving
+  "passed the matric exam": "میٹرک کا امتحان پاس کر لیا", "passed matric": "میٹرک پاس کر لیا", "matric passed": "میٹرک پاس کر لیا",
+  "passed the middle exam": "مڈل کا امتحان پاس کر لیا", "passed middle": "مڈل پاس کر لیا", "passed the primary exam": "پرائمری کا امتحان پاس کر لیا",
+  "completed school": "سکول کی تعلیم مکمل کر لی", "school completed": "سکول کی تعلیم مکمل کر لی", "transfer of father": "والد کا تبادلہ",
+  "father's transfer": "والد کا تبادلہ", "fathers transfer": "والد کا تبادلہ", "father transfer": "والد کا تبادلہ",
+  "shifted to another city": "دوسرے شہر منتقلی", "shifting": "رہائش کی منتقلی", "change of residence": "رہائش کی تبدیلی",
+  "on parents request": "والدین کی درخواست پر", "on parents' request": "والدین کی درخواست پر", "parents request": "والدین کی درخواست پر",
+  "admission in another school": "دوسرے سکول میں داخلہ", "higher studies": "اعلیٰ تعلیم", "for higher studies": "اعلیٰ تعلیم کے لیے",
+};
+// "cricket, debates and naat" → "کرکٹ، تقریری مقابلوں اور نعت خوانی". Unknown words fall back to autoUr.
+const phraseUr = (v: string) => {
+  const t = v.trim();
+  if (!t || hasUrdu(t)) return t;
+  const low = t.toLowerCase().replace(/\s+/g, " ").replace(/[.]+$/, "");
+  if (PHRASE_UR[low]) return PHRASE_UR[low];
+  const items = low.split(/\s*(?:,|&|\band\b)\s*/).filter(Boolean);
+  const one = (it: string) => {
+    if (PHRASE_UR[it]) return PHRASE_UR[it];
+    const words = it.split(" ");
+    const out: string[] = [];
+    for (let i = 0; i < words.length; i++) {
+      const two = words[i + 1] ? `${words[i]} ${words[i + 1]}` : "";
+      if (two && PHRASE_UR[two]) { out.push(PHRASE_UR[two]); i++; continue; }
+      out.push(PHRASE_UR[words[i]] ?? autoUr(words[i]));
+    }
+    return out.join(" ");
+  };
+  const ur = items.map(one);
+  return ur.length > 1 ? `${ur.slice(0, -1).join("، ")} اور ${ur[ur.length - 1]}` : ur[0] ?? "";
+};
+// Fields that are shown in Urdu automatically in Urdu mode, and how each is turned into Urdu.
+const NAMEISH: string[] = ["school", "address", "name", "father", "teacher", "principal", "classIn", "classOut", "klass", "activities", "reason"];
+const toUrFor = (k: string, v: string) =>
+  k === "classIn" || k === "classOut" || k === "klass" ? classUr(v) : k === "activities" || k === "reason" ? phraseUr(v) : autoUr(v);
 
 // Text fields that the Urdu keyboard can type into.
 type TextKey = "school" | "address" | "name" | "father" | "classIn" | "classOut" | "reason" | "klass" | "activities" | "remarks" | "principal" | "teacher";
@@ -153,6 +203,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   const holder = useRef<HTMLDivElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
+  const schoolH1 = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     try {
@@ -189,6 +240,13 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
     for (let i = 0; i < 30 && el.scrollHeight > el.clientHeight + 1 && f > 0.6; i++) {
       f -= 0.02;
       el.style.setProperty("--fit", String(f));
+    }
+    // Keep the school name on one line: make it smaller until it fits the width.
+    const h = schoolH1.current;
+    if (h) {
+      h.style.fontSize = "";
+      const base = parseFloat(getComputedStyle(h).fontSize);
+      for (let k = 1; k > 0.45 && h.scrollWidth > h.clientWidth + 1; k -= 0.03) h.style.fontSize = `${base * k}px`;
     }
     setFit(f);
   }, [st, wmm, hmm, fontTick]);
@@ -289,7 +347,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   const idsUr: ReactNode = (adm || roll) ? <>{adm && <>داخلہ نمبر {V(adm)}</>}{adm && roll && "، "}{roll && <>رول نمبر {V(roll)}</>}</> : null;
   const showDob = st.show.dob;
   const name = V(dName(st.name)), father = V(dName(st.father));
-  const reason = st.reason.trim(), acts = st.activities.trim(), remarks = st.remarks.trim();
+  const reason = ur ? phraseUr(st.reason) : st.reason.trim(), acts = ur ? phraseUr(st.activities) : st.activities.trim(), remarks = st.remarks.trim();
   const him = st.gender === "m" ? "him" : "her", heL = st.gender === "m" ? "he" : "she";
 
   let paras: ReactNode[] = [];
@@ -337,7 +395,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
     e.preventDefault();
     if (kbd && focusKey === k) { setKbd(false); return; }
     // In Urdu mode, put the automatic Urdu in the box first, so the keyboard only has to correct it.
-    if (ur && NAMEISH.includes(k)) setSt((s) => ({ ...s, [k]: k === "classIn" || k === "classOut" || k === "klass" ? classUr(String(s[k] ?? "")) : autoUr(String(s[k] ?? "")) }));
+    if (ur && NAMEISH.includes(k)) setSt((s) => ({ ...s, [k]: toUrFor(k, String(s[k] ?? "")) }));
     setFocusKey(k); setKbd(true);
     document.getElementById(`cm-in-${k}`)?.focus();
   };
@@ -360,7 +418,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           onChange={(e) => set(k, e.target.value)}
         />
         {ur && NAMEISH.includes(k) && v.trim() && !hasUr(v) && (
-          <small className="cm-auto">Certificate par: <bdi dir="rtl">{k === "classIn" || k === "classOut" || k === "klass" ? classUr(v) : autoUr(v)}</bdi> · ghalat ho to “اردو ⌨” se theek karein</small>
+          <small className="cm-auto">Certificate par: <bdi dir="rtl">{toUrFor(k, v)}</bdi> · ghalat ho to “اردو ⌨” se theek karein</small>
         )}
       </div>
     );
@@ -555,7 +613,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                     <img className="cm-logo" src={st.logo} alt="" />
                   )}
                   <div className="cm-school">
-                    {(() => { const sn = dName(st.school) || L("Your School Name", "سکول کا نام"); return <h1 className={hasUr(sn) ? "cm-ur-name" : ""}><bdi>{sn}</bdi></h1>; })()}
+                    {(() => { const sn = dName(st.school) || L("Your School Name", "سکول کا نام"); return <h1 ref={schoolH1} className={hasUr(sn) ? "cm-ur-name" : ""}><bdi>{sn}</bdi></h1>; })()}
                     {st.address.trim() && (() => { const ad = dName(st.address); return <p className={hasUr(ad) && !ur ? "cm-urv" : ""}><bdi>{ad}</bdi></p>; })()}
                     {st.show.contact && (st.phone.trim() || st.emis.trim()) && (
                       <p className="cm-small">

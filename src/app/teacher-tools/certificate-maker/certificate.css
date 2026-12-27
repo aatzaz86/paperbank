@@ -89,6 +89,10 @@
 .cm-line { display: block; width: 80%; border-top: .4mm solid var(--ink); margin-bottom: 1.5mm; }
 .cm-sign > div.cm-seal { flex: 0 0 auto; width: calc(28mm * var(--fit)); height: calc(28mm * var(--fit)); border: .4mm dashed #8a978f; border-radius: 50%; justify-content: center; font-weight: 400; color: #6b7a72; font-size: calc(9pt * var(--fit)); }
 
+/* School name always on one line (the component shrinks it to fit). */
+.cm-school h1 { white-space: nowrap; overflow: hidden; }
+.cm-school { min-width: 0; flex: 1 1 auto; }
+
 /* Filled-in values sit on a dotted line, like a form filled by hand. */
 .cm-v { border-bottom: .35mm dotted #3b4a42; padding-bottom: .2mm; white-space: nowrap; }
 .cm-v.cm-sp { white-space: normal; }
