@@ -57,29 +57,12 @@
 .cm-wm { position: absolute; left: 50%; top: 54%; width: 58%; max-height: 58%; object-fit: contain; transform: translate(-50%, -50%); opacity: .07; pointer-events: none; }
 .cm-body { position: relative; height: 100%; box-sizing: border-box; padding: 9mm 10mm 7mm; display: flex; flex-direction: column; overflow: hidden; font-size: calc(12.5pt * var(--fit)); }
 
-/* Letterhead: logo | school name block | equal spacer (keeps the name centred). */
-.cm-head { display: grid; grid-template-columns: 1fr; align-items: center; text-align: center; }
-.cm-head.has-logo { grid-template-columns: calc(27mm * var(--fit)) 1fr calc(27mm * var(--fit)); column-gap: 4mm; }
-.cm-logo { width: calc(27mm * var(--fit)); height: calc(27mm * var(--fit)); display: flex; align-items: center; justify-content: center; }
-.cm-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
-.cm-school { min-width: 0; }
-.cm-estd { font-size: calc(8.5pt * var(--fit)); letter-spacing: 2.5px; text-transform: uppercase; color: var(--accent2); font-weight: 700; margin-bottom: 1mm; }
-.cm-school h1 { margin: 0; font-family: "Cinzel", "Libre Baskerville", serif; font-weight: 700; font-size: calc(23pt * var(--fit)); line-height: 1.15; color: var(--accent); letter-spacing: 1px; }
-.cm-orn { display: flex; align-items: center; justify-content: center; gap: 2.2mm; margin: calc(2.2mm * var(--fit)) auto calc(1.6mm * var(--fit)); width: 62%; }
-.cm-orn i { flex: 1; height: .35mm; background: linear-gradient(90deg, transparent, var(--accent2)); }
-.cm-orn i:last-child { background: linear-gradient(90deg, var(--accent2), transparent); }
-.cm-orn b { width: 2.2mm; height: 2.2mm; background: var(--accent2); transform: rotate(45deg); box-shadow: 0 0 0 .5mm #fff, 0 0 0 .8mm var(--accent2); }
-.cm-motto { margin: 0 0 1mm; font-style: italic; font-size: calc(10.5pt * var(--fit)); color: #3b4a42; }
-.cm-addr { margin: 0; font-size: calc(10pt * var(--fit)); letter-spacing: 1.4px; text-transform: uppercase; font-weight: 700; color: var(--ink); }
-.cm-contact { margin: 1mm 0 0; font-size: calc(9pt * var(--fit)); color: #3b4a42; display: flex; justify-content: center; flex-wrap: wrap; column-gap: 5mm; }
-.cm-contact span + span { position: relative; }
-.cm-contact span + span::before { content: ""; position: absolute; left: -2.9mm; top: 50%; width: 1mm; height: 1mm; margin-top: -.5mm; border-radius: 50%; background: var(--accent2); }
-/* Double rule under the letterhead, with a diamond in the middle. */
-.cm-rule { position: relative; margin-top: calc(4mm * var(--fit)); height: 1.4mm; border-top: .7mm solid var(--accent); border-bottom: .3mm solid var(--accent2); }
-.cm-rule span { position: absolute; left: 50%; top: 50%; width: 2.6mm; height: 2.6mm; background: #fff; border: .45mm solid var(--accent); transform: translate(-50%, -50%) rotate(45deg); }
-.cm-meta { display: flex; justify-content: space-between; margin-top: calc(3mm * var(--fit)); font-size: calc(10pt * var(--fit)); }
-.cm-meta em { font-style: normal; font-size: .85em; letter-spacing: 1.2px; text-transform: uppercase; color: #5a6b63; margin-inline-end: 1.5mm; }
-.cm-meta bdi { font-weight: 700; border-bottom: .3mm dotted #8a978f; padding: 0 1mm; }
+.cm-head { display: flex; align-items: center; justify-content: center; gap: 6mm; text-align: center; }
+.cm-logo { width: calc(26mm * var(--fit)); height: calc(26mm * var(--fit)); object-fit: contain; flex: 0 0 auto; }
+.cm-school h1 { margin: 0; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(22pt * var(--fit)); line-height: 1.2; color: var(--accent); letter-spacing: .5px; }
+.cm-school p { margin: 1.5mm 0 0; font-size: calc(11pt * var(--fit)); }
+.cm-school p.cm-small { font-size: calc(9.5pt * var(--fit)); color: #3b4a42; }
+.cm-meta { display: flex; justify-content: space-between; margin-top: calc(6mm * var(--fit)); padding-top: 3mm; border-top: .4mm solid var(--accent2); font-size: calc(10.5pt * var(--fit)); }
 .cm-title { text-align: center; margin: calc(9mm * var(--fit)) 0 calc(7mm * var(--fit)); }
 .cm-title span { display: inline-block; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(20pt * var(--fit)); color: #fff; background: var(--accent); padding: 2.5mm 9mm; border-radius: 2mm; letter-spacing: 1px; }
 .cm-sheet.frame-simple .cm-title span { background: #fff; color: #111; border: .5mm solid #111; }
@@ -93,12 +76,6 @@
 
 /* Urdu: right to left, Nastaliq. */
 .cm-sheet.rtl .cm-body { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; font-size: calc(13.5pt * var(--fit)); }
-.cm-sheet.rtl .cm-contact span + span::before { left: auto; right: -2.9mm; }
-.cm-sheet.rtl .cm-orn i { background: linear-gradient(270deg, transparent, var(--accent2)); }
-.cm-sheet.rtl .cm-orn i:last-child { background: linear-gradient(270deg, var(--accent2), transparent); }
-.cm-sheet.rtl .cm-addr, .cm-sheet.rtl .cm-meta em, .cm-sheet.rtl .cm-estd { letter-spacing: 0; }
-.cm-sheet.rtl .cm-school h1 { font-size: calc(21pt * var(--fit)); }
-.cm-sheet.rtl .cm-motto { font-style: normal; }
 .cm-sheet.rtl .cm-school h1, .cm-sheet.rtl .cm-title span { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; letter-spacing: 0; line-height: 1.9; }
 .cm-sheet.rtl .cm-title span { padding: 0 9mm 1.5mm; }
 .cm-sheet.rtl .cm-text { line-height: 2.5; }

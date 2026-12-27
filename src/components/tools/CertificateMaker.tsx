@@ -15,7 +15,7 @@ type Frame = "classic" | "gold" | "simple";
 
 interface State {
   kind: Kind; lang: Lang; paper: Paper; frame: Frame;
-  school: string; motto: string; estd: string; address: string; phone: string; emis: string; logo: string; watermark: boolean;
+  school: string; address: string; phone: string; emis: string; logo: string; watermark: boolean;
   certNo: string; issueDate: string;
   name: string; father: string; gender: Gender; admissionNo: string; dob: string;
   classIn: string; dateIn: string; classOut: string; dateOut: string; reason: string; dues: boolean;
@@ -31,7 +31,7 @@ const today = () => {
 };
 const DEFAULT_STATE = (): State => ({
   kind: "leaving", lang: "en", paper: "A4", frame: "classic",
-  school: "", motto: "", estd: "", address: "", phone: "", emis: "", logo: "", watermark: true,
+  school: "", address: "", phone: "", emis: "", logo: "", watermark: true,
   certNo: "", issueDate: today(),
   name: "", father: "", gender: "m", admissionNo: "", dob: "",
   classIn: "", dateIn: "", classOut: "", dateOut: "", reason: "", dues: true,
@@ -85,7 +85,7 @@ const dateInWords = (s: string) => {
 const UR_LETTERS = "ا آ ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ ۔ ،".split(" ");
 
 // Text fields that the Urdu keyboard can type into.
-type TextKey = "school" | "motto" | "address" | "name" | "father" | "classIn" | "classOut" | "reason" | "klass" | "activities" | "remarks" | "principal" | "teacher";
+type TextKey = "school" | "address" | "name" | "father" | "classIn" | "classOut" | "reason" | "klass" | "activities" | "remarks" | "principal" | "teacher";
 
 export function CertificateMaker({ initial }: { initial?: Partial<State> } = {}) {
   const [st, setSt] = useState<State>(() => ({ ...DEFAULT_STATE(), ...initial }));
@@ -298,10 +298,6 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           {field("address", L("Address", "پتہ"), "City, District")}
         </div>
         <div className="cm-row">
-          {field("motto", L("Motto or tagline (optional)", "نعرہ / ماٹو (اختیاری)"), "Knowledge is Light")}
-          <label className="cm-field cm-sm"><span>Established (optional)</span><input inputMode="numeric" value={st.estd} onChange={(e) => set("estd", e.target.value)} placeholder="1985" /></label>
-        </div>
-        <div className="cm-row">
           <label className="cm-field cm-sm"><span>Phone</span><input value={st.phone} onChange={(e) => set("phone", e.target.value)} /></label>
           <label className="cm-field cm-sm"><span>EMIS / Reg. No.</span><input value={st.emis} onChange={(e) => set("emis", e.target.value)} /></label>
           <label className="cm-field cm-logo"><span>School logo</span>
@@ -376,7 +372,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           <button type="button" className="cm-btn ghost" onClick={() => setKbd((v) => !v)}>{kbd ? "Hide" : "Show"} اردو کی بورڈ</button>
           <button type="button" className="cm-btn gold" onClick={savePdf} disabled={busy}>{busy ? "Making PDF…" : "Save PDF"}</button>
           <button type="button" className="cm-btn" onClick={() => window.print()}>Print</button>
-          <button type="button" className="cm-btn ghost sm" onClick={() => { if (confirmClear()) setSt({ ...DEFAULT_STATE(), school: st.school, motto: st.motto, estd: st.estd, address: st.address, phone: st.phone, emis: st.emis, logo: st.logo, principal: st.principal, lang: st.lang, paper: st.paper, frame: st.frame, kind: st.kind }); }}>New student</button>
+          <button type="button" className="cm-btn ghost sm" onClick={() => { if (confirmClear()) setSt({ ...DEFAULT_STATE(), school: st.school, address: st.address, phone: st.phone, emis: st.emis, logo: st.logo, principal: st.principal, lang: st.lang, paper: st.paper, frame: st.frame, kind: st.kind }); }}>New student</button>
         </div>
         {kbd && (
           <div className="cm-urkbd">
@@ -401,32 +397,26 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                 <img className="cm-wm" src={st.logo} alt="" aria-hidden="true" />
               )}
               <div className="cm-body" ref={body}>
-                <header className={`cm-head ${st.logo ? "has-logo" : ""}`}>
-                  {st.logo ? (
-                    <div className="cm-logo">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={st.logo} alt="" />
-                    </div>
-                  ) : null}
+                <header className="cm-head">
+                  {st.logo && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className="cm-logo" src={st.logo} alt="" />
+                  )}
                   <div className="cm-school">
-                    {st.estd.trim() && <div className="cm-estd">{L("Estd.", "قیام")} <bdi>{st.estd.trim()}</bdi></div>}
                     <h1>{st.school.trim() || L("Your School Name", "سکول کا نام")}</h1>
-                    <div className="cm-orn" aria-hidden="true"><i /><b /><i /></div>
-                    {st.motto.trim() && <p className="cm-motto">{st.motto.trim()}</p>}
-                    {st.address.trim() && <p className="cm-addr">{st.address.trim()}</p>}
+                    {st.address.trim() && <p>{st.address.trim()}</p>}
                     {(st.phone.trim() || st.emis.trim()) && (
-                      <p className="cm-contact">
-                        {st.phone.trim() && <span>{L("Phone", "فون")}: <bdi>{st.phone.trim()}</bdi></span>}
-                        {st.emis.trim() && <span>{L("EMIS / Reg. No.", "ای ایم آئی ایس / رجسٹریشن نمبر")}: <bdi>{st.emis.trim()}</bdi></span>}
+                      <p className="cm-small">
+                        {st.phone.trim() && <>{L("Phone", "فون")}: <bdi>{st.phone.trim()}</bdi></>}
+                        {st.phone.trim() && st.emis.trim() && " · "}
+                        {st.emis.trim() && <>{L("EMIS / Reg. No.", "ای ایم آئی ایس / رجسٹریشن نمبر")}: <bdi>{st.emis.trim()}</bdi></>}
                       </p>
                     )}
                   </div>
-                  {st.logo ? <div className="cm-logo-pad" aria-hidden="true" /> : null}
                 </header>
-                <div className="cm-rule" aria-hidden="true"><span /></div>
                 <div className="cm-meta">
-                  <span><em>{L("Certificate No.", "سرٹیفکیٹ نمبر")}</em> <bdi>{st.certNo.trim() || "________"}</bdi></span>
-                  <span><em>{L("Date", "تاریخ")}</em> <bdi>{fmtDate(st.issueDate, st.lang) || "________"}</bdi></span>
+                  <span>{L("Certificate No.", "سرٹیفکیٹ نمبر")}: <bdi>{st.certNo.trim() || "______"}</bdi></span>
+                  <span>{L("Date", "تاریخ")}: <bdi>{fmtDate(st.issueDate, st.lang) || "______"}</bdi></span>
                 </div>
                 <h2 className="cm-title"><span>{title}</span></h2>
                 <div className="cm-text">
