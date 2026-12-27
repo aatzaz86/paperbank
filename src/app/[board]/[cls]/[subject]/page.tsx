@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../../site.css";
 import { PageHero } from "@/components/site/PageHero";
+import { ExamDates } from "@/components/site/ExamDates";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
@@ -107,6 +108,8 @@ export default async function SubjectPage({
       />
 
       <main className="doc">
+
+        <ExamDates board={id} boardName={boardLabel(id)} cls={n} />
         <div className="cta-box">
           <h3>
             Generate a {label} paper now

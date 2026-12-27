@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../../../site.css";
 import { PageHero } from "@/components/site/PageHero";
+import { ExamDates } from "@/components/site/ExamDates";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
 import { GuessQuestions } from "@/components/site/GuessQuestions";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
-import { boardInfo } from "@/lib/bank";
+import { boardInfo, boardLabel } from "@/lib/bank";
 import { guessPaperSubjects, importantQuestions, seoSubjectByParts } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
@@ -101,6 +102,8 @@ export default async function GuessPaperPage({
       />
 
       <main className="doc">
+
+        <ExamDates board={id} boardName={boardLabel(id)} cls={n} />
         <div className="cta-box">
           <h3>Generate a full {label} guess paper</h3>
           <p>A complete paper built from the most repeated questions, fresh every time.</p>
