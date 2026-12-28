@@ -42,6 +42,8 @@ export interface CustomOptions {
   longGroups?: { given: number; attempt: number; marks: number; kind?: string; chapters?: number[] }[];
   /** Marks of one short question (Punjab 2; Sindh 3). */
   shortMarks?: number;
+  /** Only short questions of this kind fill plain short groups (Balochistan Class 10: "short", not "term" or "blank"). */
+  shortKind?: string;
   longAttempt: number;
   objectiveMin: number;
   subjectiveMin: number;
@@ -98,7 +100,7 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
       id: `Q${qn++}`, part: "subjective", type: "short", title: grp?.title ?? `Write short answers to any ${attempt} questions.`, instruction: "",
       ...(grp?.titleUr ? { titleUr: grp.titleUr } : {}),
       given: ids.length, attempt, marksEach: marks,
-      slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks, pick: id, ...(grp?.kind ? { only: grp.kind } : {}) })),
+      slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks, pick: id, ...((grp?.kind ?? opts.shortKind) ? { only: grp?.kind ?? opts.shortKind } : {}) })),
     });
     g += ids.length;
   }
@@ -396,6 +398,8 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
     return [...got, ...spread(poolFor(cat, all, kind).filter((i) => keep(i) && !ids.has(i.id)), n - got.length)];
   };
   const mcq = fill("mcq", "mcq", size.mcq).map((i) => i.id);
+  // plain short groups take only the paper's main kind of short question (no 1-mark blanks or 2-mark terms)
+  const plainShort = (i: QItem) => !opts?.shortKind || i.kind === opts.shortKind;
   const byCh = (ids: string[]) => [...ids].sort((x, y) => (cat.byId.get(x)!.ch ?? 0) - (cat.byId.get(y)!.ch ?? 0));
   // board blocks with their own kind of question (biology: define 4 terms, then 10 short questions; physics: 5-mark
   // descriptive and 4-mark numerical long questions): each block is filled on its own and keeps its place
@@ -405,13 +409,13 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
     const take = (l: QItem[]) => { l.forEach((i) => chosen.add(i.id)); return l; };
     const shortIds = !size.short ? [] : opts!.shortGroups?.length
       ? opts!.shortGroups.flatMap((g) => byCh(take(fill("short", "short", g.given, (i) => !chosen.has(i.id) && (!g.kind || i.kind === g.kind))).map((i) => i.id)))
-      : byCh(fill("short", "short", size.short).map((i) => i.id));
+      : byCh(fill("short", "short", size.short, plainShort).map((i) => i.id));
     const longPicks: LongPick[] = !size.long ? [] : opts!.longGroups?.length
       ? opts!.longGroups.flatMap((g) => byCh(take(fill("long", "long", g.given, (i) => !chosen.has(i.id) && i.part === "a" && (!g.kind || i.kind === g.kind) && (!g.chapters || g.chapters.includes(i.ch ?? 0)))).map((i) => i.id)).map((id) => ({ a: id, b: null })))
       : fill("long", "long", size.long, (i) => i.part === "a").map((i) => ({ a: i.id, b: null }));
     return { mcq: byCh(mcq), short: shortIds, long: longPicks };
   }
-  const short = fill("short", "short", size.short).map((i) => i.id);
+  const short = fill("short", "short", size.short, plainShort).map((i) => i.id);
   const longPool = poolFor(cat, all, "long");
   const as = fill("long", "long", size.long, (i) => i.part === "a");
   const bs = fill("long", "long", size.long, (i) => i.part === "b");
@@ -453,9 +457,10 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
 // ---------- per-subject rules taken from the board pattern (e.g. maths: short questions in groups of 9, attempt 6)
 
 
-/** The paper's main short-question block (Balochistan biology also has a small "define these terms" block). */
+/** The paper's main short-question block (Balochistan Class 10 biology also has a small "define these terms" block,
+ * chemistry a "fill in the blanks" block). */
 const mainShort = (pattern: BoardPattern) =>
-  (pattern.sections.find((x) => x.type === "short" && (x as McqOrShortSection).kind !== "term") ?? pattern.sections.find((x) => x.type === "short")) as McqOrShortSection | undefined;
+  (pattern.sections.find((x) => x.type === "short" && [undefined, "short"].includes((x as McqOrShortSection).kind)) ?? pattern.sections.find((x) => x.type === "short")) as McqOrShortSection | undefined;
 
 export function shortRuleOf(pattern: BoardPattern): { group: number; attempt: number } {
   const s = mainShort(pattern);
@@ -466,7 +471,8 @@ export function shortRuleOf(pattern: BoardPattern): { group: number; attempt: nu
 export function optionsFor(pattern: BoardPattern, base: CustomOptions): CustomOptions {
   const r = shortRuleOf(pattern);
   const sm = mainShort(pattern)?.marks_each;
-  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt, ...(sm && sm !== 2 ? { shortMarks: sm } : {}) };
+  const kind = mainShort(pattern)?.kind;
+  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt, ...(sm && sm !== 2 ? { shortMarks: sm } : {}), ...(kind ? { shortKind: kind } : {}) };
 }
 
 /** Ready-made test sizes for a subject. The full-book test matches the board paper's counts. */

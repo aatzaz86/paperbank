@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Build the Balochistan (BTBB) Class 10 Physics, Biology and Mathematics banks, topics and Urdu text from
-scripts/drafts/bq_phys10.py, bq_bio10.py and bq_math10.py (National Curriculum 2006 edition, the edition prescribed
+"""Build the Balochistan (BTBB) Class 10 Physics, Chemistry, Biology and Mathematics banks, topics and Urdu text from
+scripts/drafts/bq_phys10.py, bq_chem10.py, bq_bio10.py and bq_math10.py (National Curriculum 2006 edition, the edition prescribed
 for Class 10 in Balochistan). Bilingual chapter engine (English / Urdu / Both).
 
 The BBISE Class 10 papers have blocks of different marks (see build_patterns_balochistan.py), so the drafts keep
 them apart: SHORT (short answers; biology kind "short"), TERM (biology: define the term, kind "term"),
-LONG (whole detailed questions, kind "descriptive") and NUM (physics: whole numerical questions, kind "numerical").
-Usage: python3 scripts/build_bq_sci10.py [physics|biology|mathematics]"""
+BLANK (chemistry: fill in the blank, kind "blank", 1 mark), LONG (whole detailed questions, kind "descriptive") and NUM (physics: whole numerical questions, kind "numerical").
+Usage: python3 scripts/build_bq_sci10.py [physics|chemistry|biology|mathematics]"""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
 
@@ -72,6 +72,23 @@ SUBJECTS = {
               "9.2": "Chords and the centre", "10.1": "Tangent and radius", "10.2": "Tangents from an external point",
               "11.1": "Chords and arcs", "12.1": "Angle in a semicircle", "12.2": "Cyclic quadrilateral",
               "13.1": "Circumscribed circle", "13.2": "Tangents to a circle"}),
+    "chemistry": dict(
+        module="bq_chem10", pre="BQ10CH", short_kind="short",
+        long_marks={"descriptive": 6},
+        textbook="Chemistry 10 (National Curriculum 2006 edition, currently prescribed), Balochistan Textbook Board (BTBB), Quetta",
+        book="Chemistry 10, Balochistan Textbook Board (BTBB), Quetta",
+        units={9: "Chemical Equilibrium", 10: "Acids, Bases and Salts", 11: "Organic Chemistry", 12: "Hydrocarbons",
+               13: "Biochemistry", 14: "Environmental Chemistry-I (The Atmosphere)", 15: "Environmental Chemistry-II (Water)",
+               16: "Chemical Industries"},
+        secs={"9.1": "Reversible reactions and dynamic equilibrium", "9.2": "Law of mass action", "9.3": "Equilibrium constant",
+              "9.4": "Importance of the equilibrium constant", "10.1": "Concepts of acids and bases", "10.2": "The pH scale", "10.3": "Salts",
+              "11.1": "Organic compounds", "11.2": "Sources of organic compounds", "11.3": "Uses of organic compounds",
+              "11.4": "Alkanes and alkyl radicals", "11.5": "Functional groups", "12.1": "Classification of hydrocarbons", "12.2": "Alkanes",
+              "12.3": "Alkenes", "12.4": "Alkynes", "13.1": "Carbohydrates", "13.2": "Proteins", "13.3": "Lipids", "13.4": "Nucleic acids",
+              "13.5": "Vitamins", "14.1": "Composition of the atmosphere", "14.2": "Layers of the atmosphere", "14.3": "Air pollutants",
+              "14.4": "Acid rain", "14.5": "Ozone depletion", "15.2": "Water as a solvent", "15.3": "Soft and hard water",
+              "15.4": "Types of hardness", "15.5": "Removing hardness", "15.7": "Water pollution",
+              "16.1": "Basic metallurgical operations", "16.2": "Solvay process", "16.3": "Urea", "16.4": "Petroleum industry"}),
 }
 
 
@@ -102,7 +119,7 @@ def build(name):
             mcq.append(dict(id=f"{pre}-C{u}-M{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, o=o, a=order.index(0), why=why, status="draft"))
             tr(q, qu); [tr(x, y) for x, y in zip(opts, ou)]
         n = 0
-        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term")):
+        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term"), ("BLANK", "blank")):
             for (sec, diff, q, qu, ans) in dom.get(lst, []):
                 check(sec, u, q)
                 n += 1

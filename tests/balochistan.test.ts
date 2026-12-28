@@ -7,7 +7,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateBoardPaper, swapSlot } from "../src/lib/generator";
 import { buildCustomPaper, pickTest, testSetupFor } from "../src/lib/custom";
 
-const TOTAL: Record<string, number> = { "10-physics": 63, "10-biology": 63, "10-mathematics": 75, "10-chemistry": 60 };
+const TOTAL: Record<string, number> = { "10-physics": 63, "10-biology": 63, "10-mathematics": 75, "10-chemistry": 63 };
 for (const [key, want] of Object.entries(TOTAL)) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
   const pattern = getPattern(subject, cls, "balochistan")!;
@@ -39,6 +39,14 @@ for (const [key, want] of Object.entries(TOTAL)) {
       assert.equal(q.kind, kinded.only, `balochistan ${key}: swap changed the kind`);
     }
   }
+  // a test keeps each kind of short question in its own block (chemistry: 1-mark blanks never sit among 3-mark questions)
+  const kindsOk = (t: { sections: { type: string; marksEach: number; slots: { pick: string | null; only?: string }[] }[] }, what: string) => {
+    for (const s of t.sections.filter((x) => x.type === "short"))
+      for (const sl of s.slots) {
+        const q = bank.short.find((x) => x.id === sl.pick) as { kind?: string } | undefined;
+        if (q?.kind) assert.equal(q.kind, sl.only, `balochistan ${key} ${what}: a "${q.kind}" question in a ${s.marksEach}-mark block`);
+      }
+  };
   const chapters = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);
   for (const scope of ["full", "half"] as const) {
     const { size, opts } = testSetupFor(pattern, scope);
@@ -48,12 +56,14 @@ for (const [key, want] of Object.entries(TOTAL)) {
       else assert.ok(t.totalMarks > 0, `balochistan ${key} half-book test`);
       const ids = t.sections.flatMap((s) => s.slots.map((x) => x.pick));
       assert.equal(new Set(ids).size, ids.length, `balochistan ${key} ${scope} test seed ${seed}: a question twice`);
+      kindsOk(t, `${scope} test seed ${seed}`);
     }
   }
   for (const ch of chapters.filter((c) => bank.mcq.some((q) => q.ch === c))) {
     const t = testSetupFor(pattern, "chapter");
     const p = buildCustomPaper(cat, pickTest(cat, [ch], t.size, 7, {}, false, t.opts), t.opts, 7, cls, subject);
     assert.ok(p.totalMarks > 0, `balochistan ${key} chapter ${ch} test`);
+    kindsOk(p, `chapter ${ch} test`);
   }
   // bilingual: every question and option has Urdu
   for (const k of ["mcq", "short", "long"] as const)
