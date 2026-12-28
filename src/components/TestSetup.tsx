@@ -15,10 +15,12 @@ interface Props {
   onTypeChs: (t: TypeChapters) => void;
   defaults: TestSize; // sizes for the current test type, used when a skipped type is switched back on
   shortRule: { group: number; attempt: number };
-  shortGroups?: { given: number; attempt: number }[];
+  shortGroups?: { given: number; attempt: number; marks?: number }[];
   strict?: boolean; // Federal: questions only from the chosen units // board-sized short sections (full-book test of Pakistan Studies)
   longMarks: number;
   longAttempt: number;
+  /** Long blocks of different marks (Balochistan Class 10): marks come from each block. */
+  longGroups?: { given: number; attempt: number; marks: number }[];
   onMake: () => void;
   /** Language paper (English): every test is a full paper of this many marks from the chosen units; no question-type choices. */
   lang?: number;
@@ -31,13 +33,16 @@ const PARTS: { key: keyof TestSize; label: string }[] = [
 ];
 
 
-export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, onMake, lang, strict }: Props) {
+export function TestSetup({ chapters, scope, onScope, selected, onSelected, size, onSize, typeChs, onTypeChs, defaults, shortRule, shortGroups, longMarks, longAttempt, longGroups, onMake, lang, strict }: Props) {
   const shortMarks = (n: number) =>
     shortGroups && n === shortGroups.reduce((k, g) => k + g.given, 0)
-      ? shortGroups.reduce((k, g) => k + g.attempt * 2, 0)
+      ? shortGroups.reduce((k, g) => k + g.attempt * (g.marks ?? 2), 0)
       : Math.ceil(n / shortRule.group) * shortRule.attempt * 2;
-  const marks = (s: TestScope, z: TestSize = s === scope ? size : TEST_SIZES[s]) =>
-    z.mcq + shortMarks(z.short) + Math.min(z.long, s === scope || s !== "chapter" ? longAttempt : 1) * longMarks;
+  const longPart = (s: TestScope, z: TestSize) =>
+    longGroups?.length && s !== "chapter" && z.long === longGroups.reduce((k, g) => k + g.given, 0)
+      ? longGroups.reduce((k, g) => k + g.attempt * g.marks, 0)
+      : Math.min(z.long, s === scope || s !== "chapter" ? longAttempt : 1) * longMarks;
+  const marks = (s: TestScope, z: TestSize = s === scope ? size : TEST_SIZES[s]) => z.mcq + shortMarks(z.short) + longPart(s, z);
   const live = chapters.filter((c) => !c.excluded);
   const nos = live.map((c) => c.no);
   const [first, second] = bookHalves(nos);
