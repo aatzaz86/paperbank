@@ -114,6 +114,43 @@ export function pastPapersList(key: string): PastPaperRow[] {
     .sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
 }
 
+/**
+ * Paper languages a subject offers, as the generator shows them: "all" = English, Urdu or both (every question
+ * has Urdu text, like the board's own bilingual papers); "ur" = a paper the board sets in Urdu; "en" = English
+ * only (no Urdu text for the subject, e.g. Class 11-12 science, whose board model papers are in English).
+ */
+export function paperMedium(key: string, pattern?: BoardPattern | null): "all" | "en" | "ur" {
+  if (pattern?.print_lang === "ur") return "ur";
+  return Object.keys(getCatalog(key)?.urdu ?? {}).length ? "all" : "en";
+}
+
+/**
+ * How a board's papers come, for its board page: "in English, Urdu or both", "in English", or split by class.
+ * A class counts as bilingual when at least half of its chapter subjects have Urdu text (a lone Urdu-medium
+ * Pakistan Studies in an English-medium class makes it "English for most subjects").
+ */
+export function boardMediumText(boardId: string): string {
+  const subs = allSeoSubjects().filter((s) => s.board === boardId && s.available);
+  const classes = [...new Set(subs.map((s) => s.cls))].sort((a, z) => a - z);
+  const list = (cs: number[]) => (cs.length > 1 ? `${cs.slice(0, -1).join(", ")} and ${cs[cs.length - 1]}` : `${cs[0]}`);
+  const bi: number[] = [], en: number[] = [], mostlyEn: number[] = [];
+  const chap = subs.filter((s) => {
+    const p = getPattern(s.subject, s.cls, s.board);
+    return p && !isTaskPattern(p);
+  });
+  for (const c of classes) {
+    const inClass = chap.filter((s) => s.cls === c);
+    const withUr = inClass.filter((s) => paperMedium(s.key) === "all").length;
+    if (inClass.length && withUr * 2 >= inClass.length) bi.push(c);
+    else if (withUr) mostlyEn.push(c);
+    else en.push(c);
+  }
+  if (!bi.length) return mostlyEn.length ? "in English for most subjects" : "in English";
+  if (bi.length === classes.length) return "in English, Urdu or both";
+  const rest = [...en, ...mostlyEn].sort((a, z) => a - z);
+  return `in English, Urdu or both for Class ${list(bi)}, and in English for ${mostlyEn.length ? "most " : ""}Class ${list(rest)} subjects`;
+}
+
 /** Urdu text of a question or option, when the subject has it. */
 export function urduOf(key: string, text?: string): string | undefined {
   if (!text) return undefined;

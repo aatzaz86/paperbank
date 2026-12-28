@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, boardLabel, getPattern } from "@/lib/bank";
 import { paperOverview, fmtTime, subjectIntro, subjectFaqs } from "@/lib/seoContent";
-import { pastPapersList, importantQuestions, guessBasis } from "@/lib/seoPapers";
+import { pastPapersList, importantQuestions, guessBasis, paperMedium } from "@/lib/seoPapers";
 import { seoChaptersFor } from "@/lib/seoChapters";
 import { isTaskPattern } from "@/lib/lang";
 import { pageMetadata, breadcrumbLd, faqLd, courseLd } from "@/lib/pageMeta";
@@ -74,6 +74,7 @@ export default async function SubjectPage({
   // Chapter-wise SEO pages (chapter-engine subjects only). Link each chapter chip to its page.
   const chapterPages = pattern && !isTaskPattern(pattern) ? seoChaptersFor(sub) : [];
   const chapterPath = new Map(chapterPages.map((c) => [c.no, c.path]));
+  const medium = paperMedium(sub.key, pattern);
   const hasPastPapers = pastPapersList(sub.key).length > 0;
   const iq = importantQuestions(sub.key);
   const hasGuess = iq.mcq.length + iq.short.length + iq.long.length > 0;
@@ -217,9 +218,14 @@ export default async function SubjectPage({
 
         <h2>What you can create</h2>
         <p>
-          With PaperBank you can build a full {label} board paper, a half-book test, or a chapter-wise class test, in
-          English medium, Urdu medium, or both. Every paper can be downloaded as a print-ready PDF or an editable Word
-          file, and the answer key is generated alongside.
+          With PaperBank you can build a full {label} board paper, a half-book test, or a chapter-wise class test,{" "}
+          {medium === "all"
+            ? "in English medium, Urdu medium, or both."
+            : medium === "ur"
+              ? "printed in Urdu, as the board sets it."
+              : "in English."}{" "}
+          Every paper can be downloaded as a print-ready PDF or an editable Word file, and the answer key is generated
+          alongside.
         </p>
 
         {(hasPastPapers || hasGuess) && (
