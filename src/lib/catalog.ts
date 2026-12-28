@@ -142,6 +142,13 @@ import topicsKpCh12 from "@/data/topics-kpk-12-chemistry.json";
 import topicsKpBio12 from "@/data/topics-kpk-12-biology.json";
 import topicsKpM12 from "@/data/topics-kpk-12-mathematics.json";
 import topicsKpCs12 from "@/data/topics-kpk-12-computer.json";
+import topicsKpEn11 from "@/data/topics-kpk-11-english.json";
+import topicsKpUr11 from "@/data/topics-kpk-11-urdu.json";
+import topicsKpIsl11 from "@/data/topics-kpk-11-islamiat.json";
+import topicsKpEn12 from "@/data/topics-kpk-12-english.json";
+import topicsKpUr12 from "@/data/topics-kpk-12-urdu.json";
+import topicsKpPs12 from "@/data/topics-kpk-12-pakstudies.json";
+import urKpPs12 from "@/data/urdu/kpk-12-pakstudies.json";
 import topicsKpCh9 from "@/data/topics-kpk-9-chemistry.json";
 import topicsKpBio9 from "@/data/topics-kpk-9-biology.json";
 import topicsKpMath9 from "@/data/topics-kpk-9-mathematics.json";
@@ -717,6 +724,36 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsKpCs12 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
+  },
+  "kpk-11-english": {
+    topics: (topicsKpEn11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-11-urdu": {
+    topics: (topicsKpUr11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-11-islamiat": {
+    topics: (topicsKpIsl11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-english": {
+    topics: (topicsKpEn12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-urdu": {
+    topics: (topicsKpUr12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-pakstudies": {
+    topics: (topicsKpPs12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpPs12 as Record<string, string>,
   },
   "kpk-9-chemistry": {
     topics: (topicsKpCh9 as { chapters: Record<string, Topic[]> }).chapters,

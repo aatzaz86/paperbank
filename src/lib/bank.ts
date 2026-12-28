@@ -61,6 +61,12 @@ import kpCh12 from "@/data/banks/kpk-12-chemistry.json";
 import kpBio12 from "@/data/banks/kpk-12-biology.json";
 import kpM12 from "@/data/banks/kpk-12-mathematics.json";
 import kpCs12 from "@/data/banks/kpk-12-computer.json";
+import kpEn11 from "@/data/banks/kpk-11-english.json";
+import kpUr11 from "@/data/banks/kpk-11-urdu.json";
+import kpIsl11 from "@/data/banks/kpk-11-islamiat.json";
+import kpEn12 from "@/data/banks/kpk-12-english.json";
+import kpUr12 from "@/data/banks/kpk-12-urdu.json";
+import kpPs12 from "@/data/banks/kpk-12-pakstudies.json";
 import kpCh9 from "@/data/banks/kpk-9-chemistry.json";
 import kpBio9 from "@/data/banks/kpk-9-biology.json";
 import kpMath9 from "@/data/banks/kpk-9-mathematics.json";
@@ -278,6 +284,12 @@ const BANKS: Record<string, QuestionBank> = {
   "kpk-12-biology": kpBio12 as unknown as QuestionBank,
   "kpk-12-mathematics": kpM12 as unknown as QuestionBank,
   "kpk-12-computer": kpCs12 as unknown as QuestionBank,
+  "kpk-11-english": kpEn11 as unknown as QuestionBank,
+  "kpk-11-urdu": kpUr11 as unknown as QuestionBank,
+  "kpk-11-islamiat": kpIsl11 as unknown as QuestionBank,
+  "kpk-12-english": kpEn12 as unknown as QuestionBank,
+  "kpk-12-urdu": kpUr12 as unknown as QuestionBank,
+  "kpk-12-pakstudies": kpPs12 as unknown as QuestionBank,
   "kpk-9-chemistry": kpCh9 as unknown as QuestionBank,
   "kpk-9-biology": kpBio9 as unknown as QuestionBank,
   "kpk-9-mathematics": kpMath9 as unknown as QuestionBank,
