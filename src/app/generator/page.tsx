@@ -88,7 +88,7 @@ export default function GeneratorPage() {
               </p>
               <p>
                 Every paper is yours to finish. Add your school name and paper title, shuffle to a fresh set, switch the
-                language between English, Urdu or both, and download a clean PDF or an editable Word file that is ready
+                language between English, Urdu or both where the board sets the paper in Urdu too, and download a clean PDF or an editable Word file that is ready
                 to print. Questions are written in our own words from the textbooks, while old board questions are typed
                 from the printed past papers, so the paper on your desk matches the one in the examination hall. Prefer
                 to practise instead? Take the same questions as a{" "}

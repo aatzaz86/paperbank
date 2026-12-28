@@ -9,6 +9,7 @@ import { SiteScripts } from "@/components/site/SiteScripts";
 import { JsonLd } from "@/components/JsonLd";
 import { seoBoards, seoClasses, boardIdFromSlug, COMING_SOON_BOARDS } from "@/lib/seo";
 import { boardInfo } from "@/lib/bank";
+import { boardMediumText } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -232,8 +233,9 @@ function boardIntro(
   classList: string,
   subjList: string,
 ): { h2: string; paras: string[]; boards: string[] } {
+  const medium = boardMediumText(id);
   const common = (what: string) =>
-    `Generate model papers, guess papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. ${what} Every paper follows the exact marks distribution and pairing scheme of the real examination and downloads as a print-ready PDF or Word file, in English or Urdu.`;
+    `Generate model papers, guess papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. ${what} Every paper follows the exact marks distribution and pairing scheme of the real examination and downloads as a print-ready PDF or Word file, ${medium}.`;
 
   if (id === "punjab")
     return {
@@ -268,7 +270,7 @@ function boardIntro(
       boards: ["Class 6", "Class 7", "Class 8"],
       paras: [
         "PaperBank covers Punjab Curriculum & Textbook Board (PCTB) middle-school textbooks for Class 6, 7 and 8. There is no board examination or official pairing scheme at this level, so these are standard school term papers built directly on the PCTB books.",
-        `Generate term papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. Each paper uses a consistent term-paper structure and downloads as a print-ready PDF or Word file, in English or Urdu.`,
+        `Generate term papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. Each paper uses a consistent term-paper structure and downloads as a print-ready PDF or Word file, ${medium}.`,
       ],
     };
   return { h2: `About ${classList}`, boards: [], paras: [common("")] };

@@ -52,7 +52,7 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
   const [busy, setBusy] = useState<"" | "pdf" | "docx">("");
   const [stored, setSetup] = useState<PageSetup>(loadSetup);
   // language papers print in their own language only (English, or Urdu for the Urdu paper)
-  // a book with no Urdu translations yet (class 11) prints in English only
+  // a subject with no Urdu text prints in English only (Class 11-12 science and Federal Board papers are English, as the boards set them)
   const noUrdu = !Object.keys(catalog.urdu ?? {}).length;
   const fixedLang = paper.layout === "lang" ? paper.printLang ?? "en" : noUrdu ? "en" : undefined;
   const setup = useMemo<PageSetup>(() => (fixedLang && stored.lang !== fixedLang ? { ...stored, lang: fixedLang } : stored), [stored, fixedLang]);
@@ -128,6 +128,10 @@ export function PaperScreen({ title, subtitle, paper, catalog, subjectLabel, onB
             {setup.lang === "en" ? "Questions in English." : setup.lang === "ur" ? "Whole paper in Urdu (Urdu medium)." : "Each question in English with Urdu under it, like the board paper."}
             {setup.lang !== "en" && <> Urdu ready for <b>{urReady} of {texts.length}</b> questions{urReady < texts.length ? "; the rest print in English for now." : "."}</>}
           </p>
+        </fieldset>}
+        {paper.layout !== "lang" && noUrdu && <fieldset>
+          <legend>Paper language</legend>
+          <p className="hint">English only. The board&apos;s own model paper for this subject is in English, so there is no Urdu version.</p>
         </fieldset>}
         <fieldset>
           <legend>School name &amp; paper heading</legend>
