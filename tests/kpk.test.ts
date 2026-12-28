@@ -9,7 +9,7 @@ import { buildCustomPaper, pickTest, testSetupFor } from "../src/lib/custom";
 
 const TOTAL: Record<string, number> = {
   "11-physics": 85, "11-chemistry": 85, "11-biology": 85, "11-mathematics": 100, "11-computer": 75,
-  "12-physics": 85, "12-chemistry": 85, "12-biology": 85, "12-mathematics": 100, "12-computer": 75,
+  "12-physics": 85, "12-chemistry": 85, "12-biology": 85, "12-mathematics": 100, "12-computer": 75, "12-pakstudies": 50,
 };
 for (const [key, want] of Object.entries(TOTAL)) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
@@ -39,6 +39,12 @@ for (const [key, want] of Object.entries(TOTAL)) {
   }
   // marks of each long part stay the same through the bank (catalog uses one value per part)
   for (const part of ["a", "b"]) assert.ok(new Set(bank.long.filter((q) => q.part === part).map((q) => q.marks)).size <= 1, `kpk ${key} part ${part} marks`);
-  assert.deepEqual(cat.urdu, {}, `kpk ${key} is English only`);
+  if (subject === "pakstudies") {
+    for (const k of ["mcq", "short", "long"] as const)
+      for (const q of bank[k]) {
+        assert.ok(cat.urdu[q.q], `kpk ${key} Urdu missing: ${q.q}`);
+        for (const o of (q as { o?: string[] }).o ?? []) assert.ok(cat.urdu[o] || !/[a-z]{3}/i.test(o), `kpk ${key} Urdu option missing: ${o}`);
+      }
+  } else assert.deepEqual(cat.urdu, {}, `kpk ${key} is English only`);
   console.log(`kpk ${key}: ${bank.mcq.length} MCQs, ${bank.short.length} short, ${bank.long.length} long parts; papers and tests OK.`);
 }

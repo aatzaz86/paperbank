@@ -572,9 +572,179 @@ def cs12():
                          time=(15, 165))
 
 
+# ─────────── KP Class 11 and 12 language and compulsory papers (BISE Peshawar 2024 model papers + ToS) ───────────
+
+def task_sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+    s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+         "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+    if head: s["head"] = head
+    return s
+
+
+EN11_KP_UNITS = [(1, "Responsibilities of the Youth"), (2, "His First Flight"), (3, "Good Timber"), (4, "From Mother with Love"),
+                 (5, "It's Country for Me"), (6, "Mother to Son"), (7, "Choice of Career"), (8, "Wasteland"), (9, "The White Lamb"),
+                 (10, "The World Is Too Much with Us"), (11, "The Importance of Family"), (12, "The Blanket"), (13, "Ozymandias"),
+                 (14, "A Long Walk Home"), (15, "University Days"), (16, "School vs Education"), (17, "What You Do Is What You Are"),
+                 (18, "A Dream within a Dream"), (19, "Drug Abuse in the Youth of Pakistan"), (20, "How to Take a Job Interview"),
+                 (21, "The Road Not Taken"), (22, "Progress (a play in one act)"), (23, "Grammar and Vocabulary"),
+                 (24, "Unseen Passages"), (25, "Writing")]
+EN11_BOOK = list(range(1, 23))
+EN11_POEMS = [6, 10, 13, 18, 21]   # public-domain poems of the book whose lines can be printed
+
+
+def en11():
+    # BISE Peshawar model paper English 1st Year (2024) + ToS: 100 marks. A: 20 MCQs (11 formal/lexical, 9 reading and
+    # literature). B: Q2 textbook questions any 5 of 7 x5; Q3 unseen passage (5+3+3+3); Q4 stanza questions (6);
+    # Q5 translation into Urdu (5). C: Q6 letter/application, Q7 literary question on a textbook lesson, Q8 story; each one of two x10.
+    secs = [
+        task_sec("A", "1.", [("fmcq", [23], 11), ("tmcq", EN11_BOOK, 9)], 1, 20, 20, "mcq",
+                 "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        task_sec("Q2", "2.", [("tsq", EN11_BOOK, 7)], 5, 7, 5, "list",
+                 "This question is based on your understanding of the textbook. Attempt any FIVE of the following questions. Each question carries 5 marks.", "SECTION – B"),
+        task_sec("Q3", "3.", [("fpassage", [24], 1)], 14, 1, 1, "passage",
+                 "Read the following passage carefully and answer the questions given at the end. Part (i) carries 5 marks and the rest 3 marks each."),
+        task_sec("Q4", "4.", [("fpoemq", EN11_POEMS, 1)], 6, 1, 1, "passage",
+                 "Read the following poetic lines and answer the questions appended to them."),
+        task_sec("Q5", "5.", [("etrans", [25], 1)], 5, 1, 1, "passage", "Translate the following passage into Urdu."),
+        task_sec("Q6", "6.", [("letter", [25], 2)], 10, 2, 1, "or", "Write a letter or an application on ONE of the following.", "SECTION – C"),
+        task_sec("Q7", "7.", [("lit", EN11_BOOK, 2)], 10, 2, 1, "or", "Answer ONE of the following in at least 100 words."),
+        task_sec("Q8", "8.", [("story", [25], 2)], 10, 2, 1, "or", "Write a story on ONE of the following. It must have a beginning, a middle and an end."),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 11, "total": 100, "strict_units": True,
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BISE Peshawar HSSC model paper English 1st Year (2024) and Table of Specification; KPTBB English 11",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN11_KP_UNITS], "sections": secs,
+            "notes": "Total 100 marks. Section A: 20 MCQs (grammar, vocabulary, literary terms, textbook). Section B: textbook questions any 5 of 7 (25), unseen passage (14), poem lines with questions (6), translation into Urdu (5). Section C: letter/application (10), literary question on a lesson (10), story (10), each with a choice."}
+
+
+EN12_KP_UNITS = [(1, "Seerat-e-Tayyiba and the Muslim Youth"), (2, "Jinnah's Vision of Pakistan"), (3, "The Solitary Reaper"),
+                 (4, "Truck Art"), (5, "The Last Leaf"), (6, "If"), (7, "Hubble"), (8, "Lessons from the Battle of Uhud"),
+                 (9, "The Toys"), (10, "Gender Inequality and its Implications"), (11, "Jahangir Khan the Conqueror"),
+                 (12, "All the World's a Stage"), (13, "Technical Education"), (14, "Lingkuan Gorge"), (15, "Once Upon a Time"),
+                 (16, "Tourist Attractions in Pakistan"), (17, "Désirée's Baby"), (18, "Lines from The Deserted Village"),
+                 (19, "Lord of the Flies"), (20, "Grammar and Vocabulary"), (21, "Unseen Passages"), (22, "Writing")]
+EN12_BOOK = list(range(1, 20))
+EN12_POEMS = [3, 6, 9, 12, 18]        # public-domain poems of the book whose lines can be printed
+EN12_PROSE = [1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17]
+
+
+def en12():
+    # BISE Peshawar model paper English Grade 12 (2024) + ToS: 100 marks. A: 20 MCQs. B: Q2 unseen passage, 8 questions x5;
+    # Q3 reference to the context, one of two stanzas (5); Q4 paraphrase, one of two stanzas (5). C: Q5 essay (compulsory, 10);
+    # any two of Q6 narration + pairs of words, Q7 a prose lesson (e.g. summary of "The Last Leaf"), Q8 the novel (10 each).
+    secs = [
+        task_sec("A", "1.", [("fmcq", [20], 14), ("tmcq", EN12_BOOK, 6)], 1, 20, 20, "mcq",
+                 "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
+        task_sec("Q2", "2.", [("fpassage", [21], 1)], 40, 1, 1, "passage",
+                 "Read the following passage carefully and answer the questions given at the end. Each question carries 5 marks.", "SECTION – B"),
+        task_sec("Q3", "3.", [("rtc", EN12_POEMS, 2)], 5, 2, 1, "or", "Explain with reference to the context any ONE of the following stanzas."),
+        task_sec("Q4", "4.", [("fstanza", EN12_POEMS, 2)], 5, 2, 1, "or", "Paraphrase any ONE of the following stanzas."),
+        task_sec("Q5", "5.", [("essay", [22], 3)], 10, 3, 1, "or", "Write an essay of about 250 words on any ONE of the following topics. (Compulsory)", "SECTION – C"),
+        task_sec("Q6", "6.", [("gram12", [20], 1), ("tprose", EN12_PROSE, 1), ("novel", [19], 1)], 10, 3, 2, "list",
+                 "Answer any TWO of the following questions."),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "english", "label": "English", "class": 12, "total": 100, "strict_units": True,
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BISE Peshawar HSSC model paper English Grade 12 (2024) and Table of Specification; KPTBB English 12",
+            "chapters": [{"no": n, "name": t, "excluded": n == 15} for n, t in EN12_KP_UNITS], "sections": secs,
+            "notes": "Total 100 marks. Section A: 20 MCQs. Section B: unseen passage with 8 questions (40), explanation of one of two stanzas (5), paraphrase of one of two stanzas (5). Section C: essay (compulsory, 10) and any two of: narration and pairs of words, a question on a prose lesson, a question on Lord of the Flies (10 each). Unit 15 (Once Upon a Time) is a recent poem whose lines are not printed here."}
+
+
+UR_KP_UNITS = [(1, "نثر"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+
+
+def ur11():
+    # BISE Peshawar model paper Urdu 11th (2024) + ToS: 100 marks, prints in Urdu. A: 20 MCQs. B: Q2(a) prose passage, any 5 of 6
+    # questions x5 = 25; (b) nazm with questions, any 3 of 4 x5 = 15; (c) grammar, one of two (5); (d) one of two shers to explain (5).
+    # C: Q3 one of two prose extracts to explain (10); Q4 one of two nazm extracts to explain (10); Q5 dialogue or autobiography (5);
+    # Q6 letter or application (5).
+    secs = [
+        task_sec("A", "۱۔", [("umcq", [3], 20)], 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        task_sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 25, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور کوئی سے پانچ سوالات کے جوابات لکھیں۔ (ہر سوال کے پانچ نمبر)", "حصہ دوم"),
+        task_sec("Q2b", "(ب)", [("upoemq", [2], 1)], 15, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور کوئی سے تین سوالات کے جوابات لکھیں۔ (ہر سوال کے پانچ نمبر)"),
+        task_sec("Q2c", "(ج)", [("ugram", [3], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک کا جواب لکھیں۔"),
+        task_sec("Q2d", "(د)", [("sher", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک شعر کی تشریح کیجیے۔"),
+        task_sec("Q3", "۳۔", [("unasr", [1], 2)], 10, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی سیاق و سباق کے حوالے سے تشریح کیجیے۔", "حصہ سوم"),
+        task_sec("Q4", "۴۔", [("unazm", [2], 2)], 10, 2, 1, "or", "درج ذیل میں سے کسی ایک نظمیہ حصے کی تشریح کیجیے۔ نظم کا عنوان اور شاعر کا نام بھی لکھیے۔"),
+        task_sec("Q5", "۵۔", [("aapbeeti", [4], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک پر مکالمہ یا آپ بیتی لکھیے۔"),
+        task_sec("Q6", "۶۔", [("khat", [4], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر خط یا درخواست لکھیے۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "urdu", "label": "Urdu", "class": 11, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BISE Peshawar HSSC model paper Urdu 11th (2024) and Table of Specification; KPTBB Urdu 11",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR_KP_UNITS], "sections": secs,
+            "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: عبارت پر سوالات (۲۵)، نظم پر سوالات (۱۵)، قواعد (۵)، شعر کی تشریح (۵)۔ حصہ سوم: نثر کی تشریح (۱۰)، نظم کی تشریح (۱۰)، مکالمہ یا آپ بیتی (۵)، خط یا درخواست (۵)۔ عبارتیں اور اشعار نصاب کی سطح کے ہیں؛ پرچہ اردو میں چھپتا ہے۔"}
+
+
+def ur12():
+    # BISE Peshawar model paper Urdu Grade 12 (2024) + ToS: 100 marks, prints in Urdu. A: 20 MCQs. B: Q2(a) prose passage, 5 questions x5;
+    # (b) nazm with questions, any 3 of 4 x5; (c) two grammar / literary-term questions x5. C: Q3 prose extract (10), Q4 nazm (10),
+    # Q5 essay or news report (10), each with a choice.
+    secs = [
+        task_sec("A", "۱۔", [("umcq", [3], 20)], 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        task_sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 25, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور سوالات کے جوابات لکھیں۔ (ہر سوال کے پانچ نمبر)", "حصہ دوم"),
+        task_sec("Q2b", "(ب)", [("upoemq", [2], 1)], 15, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور کوئی سے تین سوالات کے جوابات لکھیں۔ (ہر سوال کے پانچ نمبر)"),
+        task_sec("Q2c", "(ج)", [("ugram", [3], 2)], 5, 2, 2, "list", "درج ذیل سوالات کے جوابات لکھیں۔ (ہر سوال کے پانچ نمبر)"),
+        task_sec("Q3", "۳۔", [("unasr", [1], 2)], 10, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی سیاق و سباق کے حوالے سے تشریح کیجیے۔", "حصہ سوم"),
+        task_sec("Q4", "۴۔", [("unazm", [2], 2)], 10, 2, 1, "or", "درج ذیل میں سے کسی ایک نظمیہ حصے کی تشریح کیجیے۔ نظم کا عنوان اور شاعر کا نام بھی لکھیے۔"),
+        task_sec("Q5", "۵۔", [("umazmoon", [4], 3)], 10, 3, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر مضمون یا خبر لکھیے۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
+    return {"subject": "urdu", "label": "Urdu", "class": 12, "total": 100, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BISE Peshawar HSSC model paper Urdu Grade 12 (2024) and Table of Specification; KPTBB Urdu 12",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR_KP_UNITS], "sections": secs,
+            "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: عبارت پر سوالات (۲۵)، نظم پر سوالات (۱۵)، قواعد اور ادبی اصطلاحات (۱۰)۔ حصہ سوم: نثر کی تشریح (۱۰)، نظم کی تشریح (۱۰)، مضمون یا خبر نویسی (۱۰)۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
+ISL11_KP_UNITS = [(1, "ایمانیات: توحید"), (2, "ایمانیات: رسالت"), (3, "ایمانیات: کتبِ سماوی اور آخرت"), (4, "ارکانِ اسلام"),
+                  (5, "حقوق العباد"), (6, "معاشرتی ذمہ داریاں"), (7, "اخلاقی برائیاں"), (8, "سیرتِ طیبہ"),
+                  (9, "تعارفِ قرآن اور منتخب آیات"), (10, "حدیث و سنت اور منتخب احادیث")]
+
+
+def isl11():
+    # BISE Peshawar model paper Islamiyat (Compulsory) 11th (2024) + ToS: 50 marks, prints in Urdu. A: 10 MCQs, one per unit.
+    # B: any 6 of 8 short x4 (units 1, 3, 4, 5, 6, 7, 8, 9). C: any 2 of 3 detailed questions x8, each in two parts of 4.
+    mcq = [("imcq", [u], 1) for u in range(1, 11)]
+    srq = [("isrq", [u], 1) for u in (1, 3, 4, 5, 6, 7, 8, 9)]
+    secs = [
+        task_sec("A", "سوال نمبر ۱:", mcq, 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        task_sec("Q2", "سوال نمبر ۲:", srq, 4, 8, 6, "list", "درج ذیل میں سے کوئی سے چھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)", "حصہ دوم"),
+        task_sec("Q3", "سوال نمبر ۳:", [("ierq", [2, 5, 6], 1), ("ierq", [3, 7, 8, 9], 1), ("ierq", [1, 4, 10], 1)], 8, 3, 2, "list",
+                 "درج ذیل میں سے کوئی سے دو سوالات کے تفصیلی جوابات تحریر کیجیے۔ (ہر سوال کے آٹھ نمبر)", "حصہ سوم"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    return {"subject": "islamiat", "label": "Islamiat", "class": 11, "total": 50, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 105},
+            "source": "BISE Peshawar HSSC model paper Islamiyat (Compulsory) 11th (2024) and Table of Specification; KPTBB Islamiyat 11",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in ISL11_KP_UNITS], "sections": secs,
+            "notes": "کل ۵۰ نمبر۔ حصہ اول: ۱۰ معروضی سوالات (ہر یونٹ سے ایک)۔ حصہ دوم: آٹھ میں سے کوئی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ سوم: تین میں سے کوئی دو تفصیلی سوالات (ہر ایک ۸ نمبر، دو حصے)۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
+PS12_KP_UNITS = [(1, "Genesis of the Islamic Republic of Pakistan"), (2, "Initial Problems of Pakistan"), (3, "Land of Pakistan"),
+                 (4, "Steps towards an Islamic Republic of Pakistan"), (5, "Administrative Structure of Pakistan and Good Governance"),
+                 (6, "Culture of Pakistan"), (7, "Languages of Pakistan"), (8, "National Integration and Prosperity"),
+                 (9, "Economic Planning and Development in Pakistan"), (10, "Foreign Policy of Pakistan"), (11, "Problems of Pakistan")]
+
+
+def ps12():
+    # BISE Peshawar model paper Pakistan Studies Grade 12 (2024) + ToS: 50 marks = 10 MCQs + any 6 of 8 short x4 + any 2 of 3
+    # whole long questions x8 (model paper: Objectives Resolution, industrial development, duties of citizens).
+    mcq = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 8: 1, 9: 1, 10: 1, 11: 1}
+    short = {1: 1, 2: 1, 4: 1, 5: 1, 7: 1, 9: 1, 10: 1, 11: 1}
+    return chapter_paper("pakstudies", "Pakistan Studies", 12, PS12_KP_UNITS, 50, mcq, short, 8, 6, 4,
+                         [[1, 2, 4], [5, 9, 11], [3, 6, 8, 10]], 2, 8,
+                         "BISE Peshawar HSSC model paper Pakistan Studies Grade 12 (2024) and Table of Specification; KPTBB Pakistan Studies 12",
+                         time=(15, 120))
+
+
 def build():
     patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9(), ph10(), ch10(), bio10(), en10(), ps9(), ps10(),
-                ph11(), ch11(), bio11(), math11(), cs11(), ph12(), ch12(), bio12(), math12(), cs12()]
+                ph11(), ch11(), bio11(), math11(), cs11(), ph12(), ch12(), bio12(), math12(), cs12(),
+                en11(), ur11(), isl11(), en12(), ur12(), ps12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
