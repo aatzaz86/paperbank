@@ -66,7 +66,17 @@ export function paperOverview(p: BoardPattern): PaperOverview {
       marks: shortMarks,
     });
   }
-  if (longCount) {
+  // blocks of long questions with their own marks (Balochistan Class 10 physics: any 3 at 5 marks, any 3 numericals at 4)
+  const longSecs = p.sections.filter((s) => s.type === "long");
+  const groups = Object.values(p.choice_groups ?? {});
+  const mixedLong = groups.length > 1 && new Set(longSecs.map((s) => s.marks_each)).size > 1;
+  if (mixedLong) {
+    for (const g of groups) {
+      const secs = longSecs.filter((s) => g.of.includes(s.id));
+      if (!secs.length) continue;
+      rows.push({ label: "Long Questions", detail: `Attempt any ${g.attempt} of ${secs.length}, ${secs[0].marks_each} marks each`, marks: g.attempt * secs[0].marks_each });
+    }
+  } else if (longCount) {
     rows.push({
       label: "Long Questions",
       detail: `Attempt any ${longAttempt} of ${longCount}, ${perLong} marks each`,
