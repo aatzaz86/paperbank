@@ -1,0 +1,1484 @@
+{
+ "board": "balochistan",
+ "class": 10,
+ "subject": "physics",
+ "textbook": "Physics 10 (National Curriculum 2006 edition, currently prescribed), Balochistan Textbook Board (BTBB), Quetta",
+ "mcq": [
+  {
+   "id": "BQ10PH-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In simple harmonic motion, the acceleration of a body is always directed towards:",
+   "o": [
+    "The direction of motion",
+    "The mean position",
+    "Away from the mean position",
+    "The extreme position"
+   ],
+   "a": 1,
+   "why": "In SHM, a = −kx/m, so acceleration always points to the mean position.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The time period of a simple pendulum depends on:",
+   "o": [
+    "The amplitude (small)",
+    "The mass of the bob",
+    "Its length",
+    "The material of the bob"
+   ],
+   "a": 2,
+   "why": "T = 2π√(l/g): it depends on length and g only.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-M03",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound waves in air are:",
+   "o": [
+    "Longitudinal waves",
+    "Electromagnetic waves",
+    "Stationary waves",
+    "Transverse waves"
+   ],
+   "a": 0,
+   "why": "Particles of air vibrate along the direction of the wave.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-M04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The relation between speed v, frequency f and wavelength λ of a wave is:",
+   "o": [
+    "v = f/λ",
+    "v = f + λ",
+    "v = fλ",
+    "v = λ/f"
+   ],
+   "a": 2,
+   "why": "Wave equation: v = fλ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-M05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Oscillations whose amplitude decreases with time are called:",
+   "o": [
+    "Forced oscillations",
+    "Free oscillations",
+    "Resonant oscillations",
+    "Damped oscillations"
+   ],
+   "a": 3,
+   "why": "Friction removes energy, so the amplitude dies away.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-M01",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound travels fastest in:",
+   "o": [
+    "Solids",
+    "Liquids",
+    "Gases",
+    "Vacuum"
+   ],
+   "a": 0,
+   "why": "Particles of solids are closest, so sound is fastest in solids; it cannot travel in vacuum.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The pitch of a sound depends on its:",
+   "o": [
+    "Speed",
+    "Frequency",
+    "Amplitude",
+    "Quality"
+   ],
+   "a": 1,
+   "why": "Higher frequency gives a higher pitch.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-M03",
+   "ch": 11,
+   "sec": "11.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "The audible frequency range of the human ear is:",
+   "o": [
+    "0 Hz to 20 Hz",
+    "2 Hz to 2000 Hz",
+    "20 Hz to 20 000 Hz",
+    "200 Hz to 200 000 Hz"
+   ],
+   "a": 2,
+   "why": "Humans hear about 20 Hz to 20 kHz.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-M04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "To hear a distinct echo, the reflecting surface must be at least about ... away (speed of sound 340 m s⁻¹):",
+   "o": [
+    "68 m",
+    "51 m",
+    "17 m",
+    "34 m"
+   ],
+   "a": 2,
+   "why": "The echo must come back after 0.1 s: d = 340 × 0.1 / 2 = 17 m.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-M01",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The refractive index of water is about:",
+   "o": [
+    "1.00",
+    "2.42",
+    "1.50",
+    "1.33"
+   ],
+   "a": 3,
+   "why": "n(water) ≈ 1.33; glass ≈ 1.5; diamond ≈ 2.42.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-M02",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Optical fibres work on the principle of:",
+   "o": [
+    "Diffraction",
+    "Dispersion",
+    "Total internal reflection",
+    "Refraction only"
+   ],
+   "a": 2,
+   "why": "Light is trapped inside the fibre by repeated total internal reflection.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-M03",
+   "ch": 12,
+   "sec": "12.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "Short-sightedness (myopia) is corrected by using a:",
+   "o": [
+    "Prism",
+    "Concave lens",
+    "Convex lens",
+    "Plane mirror"
+   ],
+   "a": 1,
+   "why": "A diverging (concave) lens moves the image back onto the retina.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-M04",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The power of a lens of focal length 0.5 m is:",
+   "o": [
+    "0.5 D",
+    "2 D",
+    "5 D",
+    "1 D"
+   ],
+   "a": 1,
+   "why": "P = 1/f = 1/0.5 = 2 dioptres.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-M05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A concave mirror is used as a:",
+   "o": [
+    "Periscope mirror only",
+    "Rear-view mirror in cars",
+    "Looking-glass only",
+    "Shaving mirror"
+   ],
+   "a": 3,
+   "why": "Close to a concave mirror the face looks erect and magnified.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-M01",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The strength of the electric field at a point is called:",
+   "o": [
+    "Capacitance",
+    "Electric potential",
+    "Electric force",
+    "Electric field intensity"
+   ],
+   "a": 3,
+   "why": "Field intensity E = F/q is the strength of the field.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-M02",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of capacitance is:",
+   "o": [
+    "Farad",
+    "Coulomb",
+    "Ohm",
+    "Volt"
+   ],
+   "a": 0,
+   "why": "C = Q/V; 1 farad = 1 coulomb per volt.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-M03",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the distance between two charges is doubled, the force between them becomes:",
+   "o": [
+    "Four times",
+    "Half",
+    "One-fourth",
+    "Double"
+   ],
+   "a": 2,
+   "why": "F ∝ 1/r², so doubling r gives F/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-M04",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The unit of electric potential is:",
+   "o": [
+    "Joule",
+    "Volt",
+    "Ampere",
+    "Newton"
+   ],
+   "a": 1,
+   "why": "1 volt = 1 joule per coulomb.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-M01",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "When resistors are connected in series, the potential difference across each resistor is:",
+   "o": [
+    "The same",
+    "Equal to the battery voltage",
+    "Zero",
+    "Different (in proportion to resistance)"
+   ],
+   "a": 3,
+   "why": "Same current flows, so V = IR differs with R.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-M02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of electric current is:",
+   "o": [
+    "Watt",
+    "Ampere",
+    "Ohm",
+    "Volt"
+   ],
+   "a": 1,
+   "why": "Current is measured in amperes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-M03",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "One kilowatt-hour is equal to:",
+   "o": [
+    "3.6 × 10³ J",
+    "1000 J",
+    "3.6 × 10⁶ J",
+    "3600 J"
+   ],
+   "a": 2,
+   "why": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-M04",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The graph between voltage and current for an ohmic conductor is:",
+   "o": [
+    "A curve",
+    "A straight line through the origin",
+    "A vertical line",
+    "A horizontal line"
+   ],
+   "a": 1,
+   "why": "V ∝ I, so the V-I graph is a straight line through the origin.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-M05",
+   "ch": 14,
+   "sec": "14.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "A fuse is connected in the:",
+   "o": [
+    "Live wire",
+    "Any wire",
+    "Earth wire",
+    "Neutral wire"
+   ],
+   "a": 0,
+   "why": "The fuse must cut the live wire so the appliance becomes safe.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-M01",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Lenz's law is a consequence of the law of conservation of:",
+   "o": [
+    "Charge",
+    "Energy",
+    "Mass",
+    "Momentum"
+   ],
+   "a": 1,
+   "why": "The induced current opposes its cause, so no energy is created.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-M02",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "A transformer works on:",
+   "o": [
+    "Neither",
+    "Both AC and DC",
+    "Direct current only",
+    "Alternating current only"
+   ],
+   "a": 3,
+   "why": "Only a changing (AC) current gives a changing flux to induce a voltage.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-M03",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The part of a DC motor that reverses the current in the coil every half turn is the:",
+   "o": [
+    "Brushes",
+    "Commutator",
+    "Armature",
+    "Field magnet"
+   ],
+   "a": 1,
+   "why": "The split-ring commutator reverses the current so the coil keeps turning one way.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-M01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The particles emitted from a hot metal surface are:",
+   "o": [
+    "Protons",
+    "Electrons",
+    "Neutrons",
+    "Positrons"
+   ],
+   "a": 1,
+   "why": "Thermionic emission gives off electrons.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-M02",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The output of a NOT gate is 1 when its input is:",
+   "o": [
+    "Both 0 and 1",
+    "Either 0 or 1",
+    "0",
+    "1"
+   ],
+   "a": 2,
+   "why": "NOT gate inverts the input.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-M03",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The output of an AND gate is 1 only when:",
+   "o": [
+    "One input is 0",
+    "All inputs are 0",
+    "All inputs are 1",
+    "Any one input is 1"
+   ],
+   "a": 2,
+   "why": "AND: X = A·B.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-M01",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an example of an output device?",
+   "o": [
+    "Scanner",
+    "Printer",
+    "Keyboard",
+    "Mouse"
+   ],
+   "a": 1,
+   "why": "A printer gives information out of the computer.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-M02",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Information is carried through an optical fibre in the form of:",
+   "o": [
+    "Light",
+    "Electric current",
+    "Radio waves",
+    "Sound"
+   ],
+   "a": 0,
+   "why": "Optical fibres carry light pulses.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-M03",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of these is a storage device?",
+   "o": [
+    "Monitor",
+    "Speaker",
+    "Microphone",
+    "Hard disk"
+   ],
+   "a": 3,
+   "why": "A hard disk stores data.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-M01",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "When ²¹⁰₈₂Pb decays by emitting an alpha particle, the atomic number of the daughter element is:",
+   "o": [
+    "84",
+    "78",
+    "80",
+    "82"
+   ],
+   "a": 2,
+   "why": "Alpha emission lowers Z by 2: 82 − 2 = 80.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-M02",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which radiation has the greatest penetrating power?",
+   "o": [
+    "Alpha particles",
+    "Beta particles",
+    "All are equal",
+    "Gamma rays"
+   ],
+   "a": 3,
+   "why": "Gamma rays are high-energy electromagnetic waves with no charge.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-M03",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "After two half-lives, the fraction of a radioactive sample left is:",
+   "o": [
+    "1/8",
+    "1/2",
+    "1/4",
+    "None"
+   ],
+   "a": 2,
+   "why": "(1/2)² = 1/4.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ10PH-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define simple harmonic motion.",
+   "ans": "Simple harmonic motion is the to-and-fro motion of a body in which its acceleration is directly proportional to its displacement from the mean position and is always directed towards the mean position.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-S02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define time period and frequency of a vibrating body.",
+   "ans": "Time period is the time taken to complete one vibration. Frequency is the number of vibrations completed in one second; f = 1/T and its unit is hertz (Hz).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-S03",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between transverse and longitudinal waves.",
+   "ans": "In transverse waves the particles of the medium vibrate perpendicular to the direction of the wave (e.g. water waves). In longitudinal waves the particles vibrate along the direction of the wave (e.g. sound waves).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-S04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a wave? What does it transfer?",
+   "ans": "A wave is a disturbance that travels through a medium or space. It transfers energy from one place to another without carrying the matter along.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-S05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is amplitude?",
+   "ans": "Amplitude is the maximum displacement of a vibrating body on either side of its mean position.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-S01",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an echo?",
+   "ans": "An echo is the sound heard again after it is reflected from a distant surface such as a wall or a hill.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-S02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define loudness and state the factors on which it depends.",
+   "ans": "Loudness is the characteristic of sound by which a loud sound can be distinguished from a faint one. It depends on the amplitude of the vibrating body, the area of the vibrating body, the distance from the source and the sensitivity of the ear.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-S03",
+   "ch": 11,
+   "sec": "11.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are ultrasonics? Give two uses.",
+   "ans": "Sounds of frequency higher than 20 000 Hz are called ultrasonics. They are used to look at organs inside the body (ultrasound scanning) and to find the depth of the sea (sonar).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-S04",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is noise pollution?",
+   "ans": "Unwanted, loud and unpleasant sound in the environment that harms people's health and comfort is called noise pollution.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-S01",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define critical angle.",
+   "ans": "The critical angle is the angle of incidence in a denser medium for which the angle of refraction in the rarer medium is 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-S02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define refractive index.",
+   "ans": "Refractive index of a medium is the ratio of the speed of light in air (vacuum) to the speed of light in that medium: n = c/v.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-S03",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the power of a lens and give its unit.",
+   "ans": "The power of a lens is the reciprocal of its focal length in metres, P = 1/f. Its unit is the dioptre (D).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-S04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define magnification.",
+   "ans": "Magnification is the ratio of the size (height) of the image to the size of the object; it also equals the image distance divided by the object distance (m = q/p).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-S05",
+   "ch": 12,
+   "sec": "12.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is long-sightedness and how is it corrected?",
+   "ans": "In long-sightedness (hypermetropia) a person sees far objects clearly but not near ones, because the image of a near object forms behind the retina. It is corrected with a convex (converging) lens.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-S01",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Coulomb's law.",
+   "ans": "The force of attraction or repulsion between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = kq₁q₂/r².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-S02",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a capacitor? Define capacitance.",
+   "ans": "A capacitor is a device that stores electric charge; it has two conducting plates separated by an insulator. Capacitance is the ratio of the charge stored on a plate to the potential difference between the plates: C = Q/V.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-S03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are electric field lines? Write two properties.",
+   "ans": "Electric field lines are imaginary lines showing the direction of the electric field. They start from positive charges and end on negative charges, and they never cross each other; where they are closer the field is stronger.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-S04",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define electric potential.",
+   "ans": "Electric potential at a point is the work done in bringing a unit positive charge from infinity to that point against the electric field. Its unit is the volt.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-S01",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State Ohm's law.",
+   "ans": "The current through a conductor is directly proportional to the potential difference across its ends, provided the temperature and other physical conditions stay the same: V = IR.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-S02",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define electric current and conventional current.",
+   "ans": "Electric current is the rate of flow of charge, I = Q/t, measured in amperes. Conventional current is the current taken to flow from the positive terminal to the negative terminal, opposite to the flow of electrons.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-S03",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define resistance and give its unit.",
+   "ans": "Resistance is the opposition a conductor offers to the flow of current; R = V/I. Its unit is the ohm (Ω).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-S04",
+   "ch": 14,
+   "sec": "14.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the function of an earth wire?",
+   "ans": "The earth wire connects the metal body of an appliance to the ground. If the live wire touches the body, current flows to earth and the fuse blows, so the user does not get a shock.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-S05",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is electric power? Give its unit.",
+   "ans": "Electric power is the rate at which electrical energy is used: P = VI = I²R. Its unit is the watt (W).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-S01",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Faraday's law of electromagnetic induction.",
+   "ans": "The emf induced in a coil is directly proportional to the rate of change of magnetic flux linked with the coil.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-S02",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Lenz's law.",
+   "ans": "The direction of the induced current is always such that it opposes the change that produces it.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-S03",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a transformer? Name its two types.",
+   "ans": "A transformer is a device that changes an alternating voltage from one value to another. Its types are the step-up transformer and the step-down transformer.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-S04",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the right-hand grip rule.",
+   "ans": "Grip a current-carrying straight wire with the right hand so that the thumb points in the direction of the current; the curled fingers then show the direction of the magnetic field lines around it.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-S01",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is thermionic emission?",
+   "ans": "The emission of electrons from the surface of a hot metal is called thermionic emission.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-S02",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between analogue and digital quantities.",
+   "ans": "Analogue quantities change continuously and can have any value (e.g. temperature). Digital quantities change in steps and have only certain values, such as 0 and 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-S03",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a logic gate? Name the basic logic gates.",
+   "ans": "A logic gate is an electronic circuit that produces an output according to a logical rule applied to its inputs. The basic gates are AND, OR and NOT.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-S01",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is information and communication technology (ICT)?",
+   "ans": "ICT is the use of electronic devices such as computers, telephones and the internet to store, process and send information from one place to another.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-S02",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between primary memory and secondary memory.",
+   "ans": "Primary memory (RAM, ROM) is the computer's main memory, which the processor uses directly; RAM loses data when power is off. Secondary memory (hard disk, USB drive, CD) stores data permanently and holds much more.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-S03",
+   "ch": 17,
+   "sec": "17.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the internet?",
+   "ans": "The internet is a worldwide network of computers linked together, through which people share information and send e-mail and messages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-S01",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is radioactivity?",
+   "ans": "Radioactivity is the spontaneous emission of radiation (alpha, beta or gamma) from the nuclei of unstable heavy elements.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-S02",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define half-life.",
+   "ans": "The half-life of a radioactive element is the time in which half of the nuclei present in a sample decay.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-S03",
+   "ch": 18,
+   "sec": "18.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between nuclear fission and nuclear fusion.",
+   "ans": "In fission a heavy nucleus (e.g. uranium-235) splits into two lighter nuclei with the release of energy. In fusion two light nuclei (e.g. hydrogen) join to form a heavier nucleus with the release of energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-S04",
+   "ch": 18,
+   "sec": "18.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are isotopes? Give an example.",
+   "ans": "Isotopes are atoms of the same element with the same atomic number but different mass numbers, e.g. ¹H, ²H and ³H (hydrogen) or ¹²C and ¹⁴C.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ10PH-C10-L01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is simple harmonic motion? Show that the motion of a mass attached to a spring on a frictionless surface is simple harmonic.",
+   "ans": "SHM: acceleration ∝ displacement and directed to the mean position. For a mass m on a spring of constant k, displaced by x, the restoring force is F = −kx (Hooke's law). By Newton's second law ma = −kx, so a = −(k/m)x. Since k/m is constant, a ∝ −x: the acceleration is proportional to displacement and directed towards the mean position, so the motion is SHM. Its time period is T = 2π√(m/k).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-L02",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the ripple tank. How does it show reflection and refraction of water waves?",
+   "ans": "A ripple tank is a shallow glass-bottomed tray of water with a lamp above and a white screen below; a vibrating bar makes plane waves whose crests appear as bright lines. Reflection: a straight barrier placed in the path turns the waves back so that the angle of incidence equals the angle of reflection. Refraction: a glass plate placed under part of the water makes it shallow; waves slow down there, their wavelength becomes shorter and they bend at the boundary, while the frequency stays the same.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-L03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A simple pendulum completes 40 vibrations in 20 s. Find its time period and frequency.",
+   "ans": "T = t/n = 20/40 = 0.5 s; f = 1/T = 1/0.5 = 2 Hz.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-L04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A wave has a frequency of 50 Hz and a wavelength of 0.4 m. Find its speed.",
+   "ans": "v = fλ = 50 × 0.4 = 20 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C10-L05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A mass of 0.5 kg is attached to a spring of spring constant 200 N m⁻¹. Find the time period of its vibration. (Take π = 3.14)",
+   "ans": "T = 2π√(m/k) = 2 × 3.14 × √(0.5/200) = 6.28 × 0.05 = 0.314 s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-L01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What are the characteristics of sound? Explain loudness, pitch and quality.",
+   "ans": "Loudness: the property by which loud and faint sounds are distinguished; it increases with amplitude and vibrating area and decreases with distance. Pitch: the property by which a shrill sound is distinguished from a grave one; it depends on frequency (higher frequency, higher pitch). Quality (timbre): the property by which two sounds of the same loudness and pitch from different instruments are distinguished; it depends on the waveform, that is, the overtones present.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-L02",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is noise pollution? Describe its sources, harmful effects and ways to reduce it.",
+   "ans": "Noise pollution is unwanted loud sound in the environment. Sources: traffic, aeroplanes, factories, loudspeakers and generators. Effects: hearing loss, headache, stress, high blood pressure and lack of sleep. Control: silencers on vehicles and machines, planting trees along roads, sound-absorbing materials (curtains, carpets, acoustic tiles) in buildings, keeping industries away from homes and limiting the use of loudspeakers.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-L03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A boy hears the echo of his shout from a cliff 2 s after shouting. If the speed of sound is 340 m s⁻¹, how far is the cliff?",
+   "ans": "Sound goes to the cliff and back: 2d = vt, so d = 340 × 2 / 2 = 340 m.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C11-L04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A sound wave of frequency 680 Hz travels in air with a speed of 340 m s⁻¹. Find its wavelength.",
+   "ans": "λ = v/f = 340/680 = 0.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-L01",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is total internal reflection? State its conditions and describe how an optical fibre carries light.",
+   "ans": "When light going from a denser to a rarer medium strikes the boundary at an angle greater than the critical angle, it is reflected back completely into the denser medium; this is total internal reflection. Conditions: light must travel from a denser to a rarer medium, and the angle of incidence must be greater than the critical angle. An optical fibre has a glass core of higher refractive index covered by cladding of lower refractive index. Light entering one end strikes the core-cladding boundary at angles greater than the critical angle, so it is totally reflected again and again and comes out at the other end with very little loss. Fibres are used in telephone and internet links and in endoscopes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-L02",
+   "ch": 12,
+   "sec": "12.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the construction and working of a compound microscope with the help of a ray diagram.",
+   "ans": "A compound microscope has two convex lenses: an objective of very short focal length near the object and an eyepiece of larger focal length near the eye. The object is placed just beyond the focal point of the objective, which forms a real, inverted and magnified image. This image lies within the focal length of the eyepiece, which acts as a magnifying glass and forms a final virtual, much more magnified image. Total magnification = magnification of objective × magnification of eyepiece. (Diagram: object beyond F of objective, real image inside F of eyepiece, final virtual image.)",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-L03",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "An object is placed 30 cm in front of a concave mirror of focal length 10 cm. Find the position of the image and the magnification.",
+   "ans": "1/f = 1/p + 1/q, so 1/q = 1/10 − 1/30 = 2/30, q = 15 cm (in front of the mirror, real). m = q/p = 15/30 = 0.5: the image is real, inverted and half the size of the object.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-L04",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The speed of light in a glass is 2 × 10⁸ m s⁻¹. Find the refractive index of the glass. (Speed of light in air = 3 × 10⁸ m s⁻¹)",
+   "ans": "n = c/v = (3 × 10⁸)/(2 × 10⁸) = 1.5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C12-L05",
+   "ch": 12,
+   "sec": "12.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "An object is placed 10 cm from a convex lens of focal length 15 cm. Find the image distance and magnification and state the nature of the image.",
+   "ans": "1/q = 1/f − 1/p = 1/15 − 1/10 = −1/30, so q = −30 cm (on the same side as the object). m = |q|/p = 30/10 = 3. The image is virtual, erect and three times larger.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-L01",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is a capacitor? Derive the formula for the equivalent capacitance of capacitors connected in series.",
+   "ans": "A capacitor stores charge on two plates separated by an insulator (C = Q/V). In series each capacitor gets the same charge Q, and the total voltage is the sum: V = V₁ + V₂ + V₃. Since V = Q/C, Q/C = Q/C₁ + Q/C₂ + Q/C₃. Dividing by Q: 1/C = 1/C₁ + 1/C₂ + 1/C₃. So the equivalent capacitance in series is less than the smallest capacitance.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-L02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State and explain Coulomb's law. What is the effect of the medium on the force?",
+   "ans": "Coulomb's law: the electrostatic force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. F ∝ q₁q₂ and F ∝ 1/r², so F = k q₁q₂/r², where k = 9 × 10⁹ N m² C⁻² in vacuum (air). Like charges repel and unlike charges attract. If the charges are placed in a medium other than air, the force becomes smaller, because k depends on the medium.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-L03",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Two point charges of 2 μC and 4 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m² C⁻²)",
+   "ans": "F = kq₁q₂/r² = 9 × 10⁹ × (2 × 10⁻⁶)(4 × 10⁻⁶)/(0.3)² = 0.072/0.09 = 0.8 N (repulsive).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C13-L04",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A 50 μF capacitor is connected to a 12 V battery. How much charge does it store?",
+   "ans": "Q = CV = 50 × 10⁻⁶ × 12 = 6 × 10⁻⁴ C (600 μC).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-L01",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State Ohm's law. Describe an experiment to verify it and state its limitations.",
+   "ans": "Ohm's law: I ∝ V at constant temperature, V = IR. Experiment: connect a resistor, an ammeter in series, a voltmeter across the resistor, a rheostat and a battery. Change the rheostat to get different currents and note the voltmeter and ammeter readings each time. V/I comes out the same each time, and the V-I graph is a straight line through the origin, which verifies the law. Limitations: it holds only at constant temperature and for ohmic conductors (metals); it does not hold for filament lamps, diodes and electrolytes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-L02",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Derive the formula for the equivalent resistance of resistors connected in parallel.",
+   "ans": "In parallel each resistor has the same voltage V, and the total current is the sum of the branch currents: I = I₁ + I₂ + I₃. Using I = V/R: V/R = V/R₁ + V/R₂ + V/R₃. Dividing by V: 1/R = 1/R₁ + 1/R₂ + 1/R₃. The equivalent resistance is smaller than the smallest resistance.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-L03",
+   "ch": 14,
+   "sec": "14.6",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the dangers of electricity and the safety measures used in household wiring.",
+   "ans": "Dangers: damaged insulation, damp conditions and overloading can cause electric shock and fires. Safety: use fuses or circuit breakers in the live wire to cut the current when it is too large; earth the metal bodies of appliances; use switches in the live wire; use wires of the right thickness; avoid touching switches with wet hands; do not overload sockets; repair damaged insulation at once.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-L04",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Three resistors of 4 Ω, 6 Ω and 12 Ω are connected in parallel to a 12 V battery. Find the equivalent resistance and the total current.",
+   "ans": "1/R = 1/4 + 1/6 + 1/12 = (3 + 2 + 1)/12 = 1/2, so R = 2 Ω. I = V/R = 12/2 = 6 A.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-L05",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A 100 W bulb is used for 5 hours a day for 30 days. Find the energy used in kWh and its cost at Rs 50 per kWh.",
+   "ans": "Energy = P × t = 0.1 kW × (5 × 30) h = 15 kWh. Cost = 15 × 50 = Rs 750.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C14-L06",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Resistors of 3 Ω and 5 Ω are connected in series to a 16 V supply. Find the current and the voltage across each resistor.",
+   "ans": "R = 3 + 5 = 8 Ω; I = V/R = 16/8 = 2 A. V₁ = IR₁ = 2 × 3 = 6 V; V₂ = 2 × 5 = 10 V (6 + 10 = 16 V).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-L01",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the construction and working of a DC motor.",
+   "ans": "Construction: a rectangular coil (armature) on an axle between the poles of a magnet; the ends of the coil are joined to a split-ring commutator; carbon brushes press on the commutator and connect it to a battery. Working: current in the coil in a magnetic field produces equal and opposite forces on its two sides, making a turning effect (couple), so the coil rotates. After every half turn the commutator reverses the current in the coil, so the forces keep turning it in the same direction. The speed increases with more current, more turns and a stronger magnet.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-L02",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the construction and working of a transformer. Write the transformer equation.",
+   "ans": "A transformer has two coils, primary and secondary, wound on a soft-iron laminated core. An alternating voltage on the primary sends an alternating current that produces a changing magnetic flux in the core. This changing flux links the secondary coil and induces an alternating emf in it (mutual induction). Vs/Vp = Ns/Np. If Ns > Np it is step-up; if Ns < Np it is step-down. For an ideal transformer, power in = power out: VpIp = VsIs.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-L03",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State Faraday's law of electromagnetic induction. Describe an experiment showing that a changing magnetic field induces a current in a coil.",
+   "ans": "Faraday's law: induced emf ∝ rate of change of magnetic flux. Experiment: connect a coil to a galvanometer. Push a bar magnet into the coil: the galvanometer deflects. Hold it still: no deflection. Pull it out: deflection in the opposite direction. Moving it faster gives a larger deflection, and a coil with more turns gives more. So a current is induced only while the flux through the coil is changing, and its size depends on the rate of change.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-L04",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "An ideal transformer changes 220 V AC to 12 V AC. Its primary coil has 1100 turns. Find the number of turns in the secondary coil.",
+   "ans": "Ns/Np = Vs/Vp, so Ns = 1100 × 12/220 = 60 turns.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C15-L05",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A step-up transformer has 200 turns in the primary and 2000 turns in the secondary. If 230 V AC is applied to the primary, find the secondary voltage.",
+   "ans": "Vs = Vp × Ns/Np = 230 × 2000/200 = 2300 V.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-L01",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the NAND gate. Draw its symbol and write its truth table.",
+   "ans": "A NAND gate is an AND gate followed by a NOT gate: X = NOT(A·B). Its output is 0 only when all inputs are 1; otherwise it is 1. Truth table (A, B, X): 0 0 1; 0 1 1; 1 0 1; 1 1 0. Symbol: the AND gate shape with a small circle at the output.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-L02",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is thermionic emission? Describe the construction and uses of a cathode ray oscilloscope (CRO).",
+   "ans": "Thermionic emission is the emission of electrons from a hot metal surface. A CRO has an electron gun (heated cathode that emits electrons, a grid that controls brightness and anodes that accelerate and focus the beam), two pairs of deflecting plates (Y-plates move the beam up and down, X-plates move it sideways using a time-base voltage) and a fluorescent screen that glows where the beam strikes. Uses: displaying waveforms, measuring voltage, frequency and time intervals, and in heart (ECG) monitoring.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C16-L03",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the AND, OR and NOT gates with their symbols and truth tables.",
+   "ans": "AND: X = A·B, output 1 only when both inputs are 1 (00→0, 01→0, 10→0, 11→1). OR: X = A + B, output 1 when any input is 1 (00→0, 01→1, 10→1, 11→1). NOT: X = Ā, one input, output is the opposite of the input (0→1, 1→0). Symbols: AND has a D shape, OR a curved arrow shape, NOT a triangle with a small circle.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-L01",
+   "ch": 17,
+   "sec": "17.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe how information is transmitted through telephone, radio waves, satellites and optical fibres.",
+   "ans": "Telephone: the microphone turns sound into electrical signals that travel along wires to the receiver, whose speaker turns them back into sound. Radio waves: signals are carried by electromagnetic waves from a transmitting aerial to receivers, e.g. radio, TV and mobile phones. Satellites: signals sent from a ground station to a satellite are amplified and sent back to distant parts of the Earth, so communication covers the whole world. Optical fibres: signals are changed into light pulses that travel inside glass fibres by total internal reflection; they carry a lot of data fast with little loss.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C17-L02",
+   "ch": 17,
+   "sec": "17.3",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What are storage devices? Describe the hard disk, the compact disc and the flash drive.",
+   "ans": "Storage devices keep data for later use. Hard disk: magnetic disks inside a sealed case store large amounts of data in a computer. Compact disc (CD): a plastic disc on which data are stored as tiny pits and read by a laser beam; it is used for music and software. Flash (USB) drive: a small portable device that stores data on memory chips and is easy to carry and use.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-L01",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is radioactivity? Describe the properties of alpha, beta and gamma radiations.",
+   "ans": "Radioactivity is the spontaneous emission of radiation from unstable nuclei. Alpha: helium nuclei (2 protons, 2 neutrons), charge +2e, highest ionising power, lowest penetration (stopped by paper), deflected by fields. Beta: fast electrons, charge −e, medium ionising and penetrating power (stopped by a few mm of aluminium), deflected more than alpha. Gamma: electromagnetic waves, no charge, least ionising, highest penetration (reduced by thick lead), not deflected by electric or magnetic fields.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-L02",
+   "ch": 18,
+   "sec": "18.5",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the uses of radioisotopes in medicine, industry and agriculture, and the precautions needed when handling them.",
+   "ans": "Medicine: cobalt-60 to treat cancer, iodine-131 to check the thyroid, sterilising instruments. Industry: finding leaks in pipes, checking the thickness of sheets, studying wear in machines. Agriculture: tracing how plants take in fertiliser (phosphorus-32), developing better seeds, preserving food. Precautions: handle sources with tongs, keep them in lead boxes, wear protective clothing and badges, and keep exposure time short.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-L03",
+   "ch": 18,
+   "sec": "18.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain nuclear fission and nuclear fusion with one example each.",
+   "ans": "Fission: a slow neutron strikes uranium-235, which splits into two medium nuclei (e.g. barium and krypton) and gives 2 or 3 neutrons and a large amount of energy; the neutrons can cause a chain reaction, used in nuclear power stations. Fusion: two light nuclei join to make a heavier nucleus, e.g. hydrogen nuclei fuse into helium in the Sun, releasing huge energy; it needs a very high temperature.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-L04",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "The half-life of a radioactive element is 3 days. How much of a 160 g sample will be left after 12 days?",
+   "ans": "Number of half-lives = 12/3 = 4. Mass left = 160 × (1/2)⁴ = 160/16 = 10 g.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10PH-C18-L05",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Radium-226 (atomic number 88) emits one alpha particle. Find the mass number and atomic number of the new nucleus and name it.",
+   "ans": "Alpha emission lowers A by 4 and Z by 2: A = 226 − 4 = 222, Z = 88 − 2 = 86. The new nucleus is radon-222.",
+   "status": "draft"
+  }
+ ]
+}

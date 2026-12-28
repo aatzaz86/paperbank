@@ -1,0 +1,139 @@
+# -*- coding: utf-8 -*-
+"""Build the Balochistan (BTBB) Class 10 Physics, Biology and Mathematics banks, topics and Urdu text from
+scripts/drafts/bq_phys10.py, bq_bio10.py and bq_math10.py (National Curriculum 2006 edition, the edition prescribed
+for Class 10 in Balochistan). Bilingual chapter engine (English / Urdu / Both).
+
+The BBISE Class 10 papers have blocks of different marks (see build_patterns_balochistan.py), so the drafts keep
+them apart: SHORT (short answers; biology kind "short"), TERM (biology: define the term, kind "term"),
+LONG (whole detailed questions, kind "descriptive") and NUM (physics: whole numerical questions, kind "numerical").
+Usage: python3 scripts/build_bq_sci10.py [physics|biology|mathematics]"""
+import json, os, random, sys
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+
+SUBJECTS = {
+    "physics": dict(
+        module="bq_phys10", pre="BQ10PH", short_kind=None,
+        long_marks={"descriptive": 5, "numerical": 4},
+        textbook="Physics 10 (National Curriculum 2006 edition, currently prescribed), Balochistan Textbook Board (BTBB), Quetta",
+        book="Physics 10, Balochistan Textbook Board (BTBB), Quetta",
+        units={10: "Simple Harmonic Motion and Waves", 11: "Sound", 12: "Geometrical Optics", 13: "Electrostatics",
+               14: "Current Electricity", 15: "Electromagnetism", 16: "Basic Electronics",
+               17: "Information and Communication Technology", 18: "Atomic and Nuclear Physics"},
+        secs={"10.1": "Simple harmonic motion", "10.2": "Damped oscillations", "10.3": "Wave motion", "10.4": "Types of waves",
+              "10.5": "Ripple tank", "11.1": "Sound waves", "11.2": "Characteristics of sound", "11.3": "Reflection of sound (echo)",
+              "11.4": "Speed of sound", "11.5": "Noise pollution", "11.6": "Audible frequency range and ultrasound",
+              "12.1": "Reflection of light", "12.2": "Spherical mirrors", "12.3": "Refraction of light", "12.4": "Total internal reflection",
+              "12.5": "Lenses", "12.6": "Optical instruments", "12.7": "The human eye and its defects",
+              "13.1": "Electric charge", "13.2": "Coulomb's law", "13.3": "Electric field", "13.4": "Electric potential", "13.5": "Capacitors",
+              "14.1": "Electric current", "14.2": "Ohm's law", "14.3": "Resistance", "14.4": "Combination of resistors",
+              "14.5": "Electrical energy and power", "14.6": "Electrical safety and household wiring",
+              "15.1": "Magnetic effect of current", "15.2": "Force on a current-carrying conductor", "15.3": "DC motor",
+              "15.4": "Electromagnetic induction", "15.5": "AC generator", "15.6": "Transformer",
+              "16.1": "Thermionic emission", "16.2": "Cathode ray oscilloscope", "16.3": "Analogue and digital electronics", "16.4": "Logic gates",
+              "17.1": "Components of ICT", "17.2": "Transmission of information", "17.3": "Storage and handling of information", "17.4": "Computer and internet",
+              "18.1": "Atom and nucleus", "18.2": "Radioactivity", "18.3": "Half-life", "18.4": "Nuclear transmutation",
+              "18.5": "Uses and hazards of radiation", "18.6": "Fission and fusion"}),
+    "biology": dict(
+        module="bq_bio10", pre="BQ10BI", short_kind="short",
+        long_marks={"descriptive": 5},
+        textbook="Biology 10 (National Curriculum 2006 edition, currently prescribed), Balochistan Textbook Board (BTBB), Quetta",
+        book="Biology 10, Balochistan Textbook Board (BTBB), Quetta",
+        units={10: "Gaseous Exchange", 11: "Homeostasis", 12: "Coordination and Control", 13: "Support and Movement",
+               14: "Reproduction", 15: "Inheritance", 16: "Man and His Environment", 17: "Biotechnology", 18: "Pharmacology"},
+        secs={"10.1": "Gaseous exchange in plants", "10.2": "Respiratory system of man", "10.3": "Mechanism of breathing",
+              "10.4": "Respiratory disorders", "11.0": "Homeostasis", "11.1": "Homeostasis in plants", "11.3": "Kidney and nephron",
+              "11.4": "Disorders of the urinary system", "11.5": "Skin and body temperature",
+              "12.1": "Nervous system", "12.2": "Neuron", "12.3": "Receptors: eye and ear", "12.4": "Endocrine system",
+              "13.1": "Human skeleton", "13.2": "Joints", "13.3": "Muscles and movement", "13.4": "Disorders of the skeletal system",
+              "14.1": "Asexual reproduction", "14.2": "Sexual reproduction in plants", "14.3": "Reproduction in man", "14.4": "Germination of seeds",
+              "15.1": "Chromosomes and genes", "15.2": "Mendel's laws of inheritance", "15.3": "Variations and evolution",
+              "16.1": "Ecosystem", "16.2": "Food chains and food webs", "16.3": "Biogeochemical cycles", "16.5": "Pollution and conservation",
+              "17.1": "Biotechnology", "17.2": "Fermentation", "17.3": "Genetic engineering", "17.4": "Single cell protein",
+              "18.1": "Medicinal drugs", "18.2": "Addictive drugs", "18.3": "Antibiotics and vaccines"}),
+    "mathematics": dict(
+        module="bq_math10", pre="BQ10MA", short_kind=None,
+        long_marks=lambda unit: 5 if unit <= 7 else 7,
+        textbook="Mathematics 10 (National Curriculum 2006 edition, currently prescribed), Balochistan Textbook Board (BTBB), Quetta",
+        book="Mathematics 10, Balochistan Textbook Board (BTBB), Quetta",
+        units={1: "Quadratic Equations", 2: "Theory of Quadratic Equations", 3: "Variations", 4: "Partial Fractions",
+               5: "Sets and Functions", 6: "Basic Statistics", 7: "Introduction to Trigonometry",
+               8: "Projection of a Side of a Triangle", 9: "Chords of a Circle", 10: "Tangent to a Circle",
+               11: "Chords and Arcs", 12: "Angle in a Segment of a Circle", 13: "Practical Geometry: Circles"},
+        secs={"1.1": "Quadratic equations", "1.2": "Solution by factorization", "1.3": "Completing the square", "1.4": "Quadratic formula",
+              "1.5": "Equations reducible to quadratic form", "1.6": "Radical equations",
+              "2.1": "Nature of the roots", "2.2": "Cube roots of unity", "2.3": "Roots and coefficients", "2.4": "Symmetric functions of roots",
+              "2.5": "Formation of a quadratic equation", "2.6": "Simultaneous equations",
+              "3.1": "Ratio and proportion", "3.2": "Direct and inverse variation", "3.4": "Joint variation", "3.5": "k-method",
+              "4.1": "Proper and improper fractions", "4.2": "Partial fractions: distinct linear factors", "4.3": "Partial fractions: repeated linear factors",
+              "5.1": "Operations on sets", "5.3": "Cartesian product", "5.4": "Binary relations", "5.5": "Functions",
+              "6.1": "Frequency distribution", "6.2": "Arithmetic mean", "6.3": "Median and mode", "6.4": "Geometric and harmonic mean",
+              "6.5": "Measures of dispersion", "7.1": "Measurement of angles", "7.2": "Sectors of a circle", "7.4": "Trigonometric identities",
+              "7.5": "Angles of elevation and depression", "8.1": "Projection theorems", "9.1": "Circle through three points",
+              "9.2": "Chords and the centre", "10.1": "Tangent and radius", "10.2": "Tangents from an external point",
+              "11.1": "Chords and arcs", "12.1": "Angle in a semicircle", "12.2": "Cyclic quadrilateral",
+              "13.1": "Circumscribed circle", "13.2": "Tangents to a circle"}),
+}
+
+
+def build(name):
+    cfg = SUBJECTS[name]
+    d = __import__(cfg["module"])
+    units, secs, pre = cfg["units"], cfg["secs"], cfg["pre"]
+    key = f"balochistan-10-{name}"
+    mcq, short, long_, ur = [], [], [], {}
+
+    def tr(en, urd):
+        assert en and urd, en
+        if en in ur and ur[en] != urd:
+            print("  same English, other Urdu kept first:", en, "|", urd)
+            return
+        ur[en] = urd
+
+    def check(sec, u, q):
+        assert sec in secs and sec.split(".")[0] == str(u), (sec, q)
+
+    for u in sorted(d.U):
+        dom = d.U[u]
+        for i, (sec, diff, q, qu, opts, ou, why) in enumerate(dom["MCQ"], 1):
+            check(sec, u, q)
+            assert len(opts) == 4 == len(ou) and len(set(opts)) == 4, q
+            order = list(range(4)); random.Random(f"{pre}-{q}").shuffle(order)
+            o = [opts[k] for k in order]
+            mcq.append(dict(id=f"{pre}-C{u}-M{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, o=o, a=order.index(0), why=why, status="draft"))
+            tr(q, qu); [tr(x, y) for x, y in zip(opts, ou)]
+        n = 0
+        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term")):
+            for (sec, diff, q, qu, ans) in dom.get(lst, []):
+                check(sec, u, q)
+                n += 1
+                item = dict(id=f"{pre}-C{u}-S{n:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, ans=ans, status="draft")
+                if kind:
+                    item["kind"] = kind
+                short.append(item); tr(q, qu)
+        n = 0
+        for lst, kind in (("LONG", "descriptive"), ("NUM", "numerical")):
+            for (sec, diff, q, qu, ans) in dom.get(lst, []):
+                check(sec, u, q)
+                n += 1
+                marks = cfg["long_marks"](u) if callable(cfg["long_marks"]) else cfg["long_marks"][kind]
+                long_.append(dict(id=f"{pre}-C{u}-L{n:02d}", ch=u, sec=sec, page=0, diff=diff, part="a", marks=marks, kind=kind,
+                                  q=q, ans=ans, status="draft"))
+                tr(q, qu)
+    assert len({x["q"] for x in mcq + short + long_}) == len(mcq + short + long_), "duplicate question"
+    json.dump(dict(board="balochistan", **{"class": 10}, subject=name, textbook=cfg["textbook"], mcq=mcq, short=short, long=long_),
+              open(f"src/data/banks/{key}.json", "w"), indent=1, ensure_ascii=False)
+    chapters = {}
+    for u in units:
+        used = sorted({x["sec"] for x in mcq + short + long_ if x["ch"] == u}, key=lambda s: [int(p) for p in s.split(".")])
+        chapters[str(u)] = [dict(sec=s, label=s, name=secs[s], page=0, removed=False) for s in used]
+    json.dump(dict(book=cfg["book"], chapters=chapters), open(f"src/data/topics-{key}.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(sorted(ur.items())), open(f"src/data/urdu/{key}.json", "w"), indent=1, ensure_ascii=False)
+    print(key, len(mcq), "MCQs,", len(short), "short,", len(long_), "long")
+    for u in units:
+        print(" ", u, units[u], {k: sum(1 for x in lst if x["ch"] == u) for k, lst in (("mcq", mcq), ("short", short), ("long", long_))})
+
+
+if __name__ == "__main__":
+    os.chdir(os.path.join(os.path.dirname(__file__), ".."))
+    for name in (sys.argv[1:] or list(SUBJECTS)):
+        build(name)

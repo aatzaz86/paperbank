@@ -44,17 +44,18 @@ export function newSeed(): number {
 
 /** Questions that may fill a slot: right type, chapter and part, not rejected, not already used. */
 export function candidates(bank: QuestionBank, slot: Slot, used: Set<string>): string[] {
-  const ok = (q: { id: string; ch: number; status: string }) =>
-    q.ch === slot.ch && q.status !== "rejected" && !used.has(q.id);
+  const ok = (q: { id: string; ch: number; status: string; kind?: string }) =>
+    q.ch === slot.ch && q.status !== "rejected" && !used.has(q.id) && (!slot.only || q.kind === slot.only);
   if (slot.type === "mcq") return bank.mcq.filter(ok).map((q) => q.id);
   if (slot.type === "short") return bank.short.filter(ok).map((q) => q.id);
   return bank.long.filter((q) => ok(q) && (!slot.part || q.part === slot.part)).map((q) => q.id);
 }
 
-function countFor(bank: QuestionBank, type: QuestionType, ch: number, part?: "a" | "b"): number {
+function countFor(bank: QuestionBank, type: QuestionType, ch: number, part?: "a" | "b", only?: string): number {
+  const kindOk = (q: { kind?: string }) => !only || q.kind === only;
   if (type === "mcq") return bank.mcq.filter((q) => q.ch === ch && q.status !== "rejected").length;
-  if (type === "short") return bank.short.filter((q) => q.ch === ch && q.status !== "rejected").length;
-  return bank.long.filter((q) => q.ch === ch && q.status !== "rejected" && (!part || q.part === part)).length;
+  if (type === "short") return bank.short.filter((q) => q.ch === ch && q.status !== "rejected" && kindOk(q)).length;
+  return bank.long.filter((q) => q.ch === ch && q.status !== "rejected" && (!part || q.part === part) && kindOk(q)).length;
 }
 
 /**
@@ -142,14 +143,15 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
       const slots: Slot[] = [];
       Object.entries(s.from_chapters).forEach(([ch, n]) => {
         for (let i = 0; i < n; i++)
-          slots.push({ key: `${s.id}-${slots.length + 1}`, type: s.type, ch: Number(ch), marks: s.marks_each, pick: null });
+          slots.push({ key: `${s.id}-${slots.length + 1}`, type: s.type, ch: Number(ch), marks: s.marks_each, pick: null, ...(s.kind ? { only: s.kind } : {}) });
       });
       fill(bank, slots, used, rand, pref);
       sections.push({
         id: s.id,
         part: s.part,
         type: s.type,
-        title: s.type === "mcq" ? "Choose the correct option." : `${SHORT_TITLE} ${s.attempt} questions.`,
+        title: s.title ?? (s.type === "mcq" ? "Choose the correct option." : `${SHORT_TITLE} ${s.attempt} questions.`),
+        ...(s.title_ur ? { titleUr: s.title_ur } : {}),
         instruction: "",
         given: s.given,
         attempt: s.attempt,
@@ -172,11 +174,11 @@ export function generateBoardPaper(pattern: BoardPattern, bank: QuestionBank, se
         if (keep.length) allowed = keep;
       }
       if (!allowed.length) allowed = p.chapters;
-      const withQuestions = allowed.filter((c) => countFor(bank, "long", c, p.label) > 0);
+      const withQuestions = allowed.filter((c) => countFor(bank, "long", c, p.label, p.kind) > 0);
       const pool = withQuestions.length ? withQuestions : allowed;
       const ch = pool[Math.floor(rand() * pool.length)];
       taken.push(ch);
-      slots.push({ key: `${s.id}-${p.label}`, type: "long", ch, part: p.label, kind: kindFor(p.label), marks: p.marks, pick: null });
+      slots.push({ key: `${s.id}-${p.label}`, type: "long", ch, part: p.label, kind: p.kind ?? kindFor(p.label), marks: p.marks, pick: null, ...(p.kind ? { only: p.kind } : {}) });
     }
     fill(bank, slots, used, rand, pref);
     sections.push({

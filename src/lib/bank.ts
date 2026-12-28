@@ -86,6 +86,9 @@ import bqChem10 from "@/data/banks/balochistan-10-chemistry.json";
 import bqPs10 from "@/data/banks/balochistan-10-pakstudies.json";
 import bqIsl10 from "@/data/banks/balochistan-10-islamiat.json";
 import bqEng10 from "@/data/banks/balochistan-10-english.json";
+import bqPhys10 from "@/data/banks/balochistan-10-physics.json";
+import bqBio10 from "@/data/banks/balochistan-10-biology.json";
+import bqMath10 from "@/data/banks/balochistan-10-mathematics.json";
 import bqBio11 from "@/data/banks/balochistan-11-biology.json";
 import bqMath11 from "@/data/banks/balochistan-11-mathematics.json";
 import bqEng11 from "@/data/banks/balochistan-11-english.json";
@@ -309,6 +312,9 @@ const BANKS: Record<string, QuestionBank> = {
   "balochistan-10-pakstudies": bqPs10 as unknown as QuestionBank,
   "balochistan-10-islamiat": bqIsl10 as unknown as QuestionBank,
   "balochistan-10-english": bqEng10 as unknown as QuestionBank,
+  "balochistan-10-physics": bqPhys10 as unknown as QuestionBank,
+  "balochistan-10-biology": bqBio10 as unknown as QuestionBank,
+  "balochistan-10-mathematics": bqMath10 as unknown as QuestionBank,
   "balochistan-11-biology": bqBio11 as unknown as QuestionBank,
   "balochistan-11-mathematics": bqMath11 as unknown as QuestionBank,
   "balochistan-11-english": bqEng11 as unknown as QuestionBank,
@@ -394,7 +400,7 @@ export const BOARDS: BoardInfo[] = [
   { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
   { id: "sindh", name: "Sindh boards", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board Model Paper 2027", syllabus: "Sindh Textbook Board books; Karachi Board 2026 paper pattern" },
   { id: "kpk", name: "KPK boards", full: "Khyber Pakhtunkhwa boards (BISE)", covers: "All KP boards: Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan and Malakand", paperName: "Board Model Paper 2027", syllabus: "Khyber Pakhtunkhwa Textbook Board (KPTBB) books; KP boards SSC and HSSC assessment" },
-  { id: "balochistan", name: "Balochistan Board", full: "Balochistan Board (BBISE), Quetta", covers: "Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta and other BISE boards of Balochistan", paperName: "Board Model Paper 2027", syllabus: "Balochistan Textbook Board (BTBB) books (National Curriculum 2022-23); BBISE Quetta paper pattern" },
+  { id: "balochistan", name: "Balochistan Board", full: "Balochistan Board (BBISE), Quetta", covers: "Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta and other BISE boards of Balochistan", paperName: "Board Model Paper 2027", syllabus: "Balochistan Textbook Board (BTBB) books; BBISE Quetta paper pattern" },
   { id: "pctb", name: "Punjab Textbook Board (PCTB)", full: "Punjab Curriculum & Textbook Board (PCTB) — classes 6, 7, 8", covers: "Punjab government and private schools using PCTB textbooks for the middle classes (6-8). There is no board examination at this level — schools set their own term papers.", paperName: "PCTB term paper", syllabus: "PCTB middle-school textbooks (Single National Curriculum)" },
 ];
 

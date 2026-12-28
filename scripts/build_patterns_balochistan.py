@@ -279,6 +279,101 @@ def eng10():
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based: passages and stanzas are unseen."}
 
 
+# Class 10 science and maths papers of the current (2006 curriculum) course are not 60-mark papers: the BBISE SSC
+# annual papers (2024, typed from the printed papers; SSC-II has one course, see the SSC Annual 2027 date sheet of
+# 16 Oct 2026, papers 6210/6221/6241) are 63 marks for physics and biology and 75 for mathematics, with blocks of
+# different marks. blocks_paper() writes such a paper: MCQs, short blocks (optionally of one kind, e.g. "term"),
+# and long blocks of whole questions, each block its own choice group with its own marks.
+
+def blocks_paper(subject, label, cls, units, total, mcq, shorts, longs, source, time=(20, 160)):
+    """mcq: {ch: n}. shorts: [dict(from={ch: n}, attempt, marks, kind=None, title=None, title_ur=None)].
+    longs: [dict(groups=[[chs], ...], attempt, marks, kind=None)] -> one choice group per block."""
+    secs = [{"id": "Q1", "part": "objective", "type": "mcq", "marks_each": 1, "given": sum(mcq.values()), "attempt": sum(mcq.values()),
+             "from_chapters": {str(k): v for k, v in mcq.items() if v}}]
+    marks = sum(mcq.values())
+    for i, b in enumerate(shorts, 2):
+        given = sum(b["from"].values())
+        sec = {"id": f"Q{i}", "part": "subjective", "type": "short", "marks_each": b["marks"], "given": given, "attempt": b["attempt"],
+               "from_chapters": {str(k): v for k, v in b["from"].items() if v}}
+        for k in ("kind", "title", "title_ur"):
+            if b.get(k):
+                sec[k] = b[k]
+        secs.append(sec)
+        marks += b["attempt"] * b["marks"]
+    groups, n = {}, len(secs) + 1
+    for gi, b in enumerate(longs, 1):
+        ids = []
+        for chs in b["groups"]:
+            part = {"label": "a", "chapters": chs, "marks": b["marks"]}
+            if b.get("kind"):
+                part["kind"] = b["kind"]
+            secs.append({"id": f"Q{n}", "part": "subjective", "type": "long", "group": f"long{gi}", "parts": [part],
+                         "marks_each": b["marks"], "rule": "one whole question"})
+            ids.append(f"Q{n}")
+            n += 1
+        groups[f"long{gi}"] = {"attempt": b["attempt"], "of": ids}
+        marks += b["attempt"] * b["marks"]
+    assert marks == total, (subject, cls, marks, total)
+    return {"subject": subject, "label": label, "class": cls, "total": total, "time": {"objective_min": time[0], "subjective_min": time[1]},
+            "source": source, "chapters": [{"no": n_, "name": t, "excluded": False} for n_, t in units], "sections": secs,
+            "choice_groups": groups}
+
+
+PH10_UNITS = [(10, "Simple Harmonic Motion and Waves"), (11, "Sound"), (12, "Geometrical Optics"), (13, "Electrostatics"),
+              (14, "Current Electricity"), (15, "Electromagnetism"), (16, "Basic Electronics"),
+              (17, "Information and Communication Technology"), (18, "Atomic and Nuclear Physics")]
+
+
+def phys10():
+    # BBISE SSC Physics 10th (annual 2024): 63 marks, 3 hours, printed in Urdu and English.
+    # Part I 12 MCQs. Part II any 12 of 15 short answers x2 = 24. Part III any 3 of 5 detailed questions x5 = 15.
+    # Part IV any 3 of 4 numericals x4 = 12.
+    return blocks_paper("physics", "Physics", 10, PH10_UNITS, 63,
+                        {10: 2, 11: 1, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1, 17: 1, 18: 1},
+                        [dict(**{"from": {10: 2, 11: 2, 12: 2, 13: 2, 14: 2, 15: 2, 16: 1, 17: 1, 18: 1}}, attempt=12, marks=2)],
+                        [dict(groups=[[10, 11], [12], [13, 14], [15], [16, 17, 18]], attempt=3, marks=5, kind="descriptive"),
+                         dict(groups=[[10, 11], [12], [13, 14], [15, 18]], attempt=3, marks=4, kind="numerical")],
+                        "BBISE Quetta SSC Physics 10th annual paper (2024 layout, 63 marks); BTBB Physics 10 (National Curriculum 2006 edition, currently prescribed)")
+
+
+BIO10_UNITS = [(10, "Gaseous Exchange"), (11, "Homeostasis"), (12, "Coordination and Control"), (13, "Support and Movement"),
+               (14, "Reproduction"), (15, "Inheritance"), (16, "Man and His Environment"), (17, "Biotechnology"),
+               (18, "Pharmacology")]
+
+
+def bio10():
+    # BBISE SSC Biology 10th (annual 2024): 63 marks, 3 hours, printed in Urdu and English.
+    # Q1 (a) 10 MCQs; (b) define 4 terms x2 = 8. Q2 10 short questions x3 = 30 (all). Part III: Q3-Q5, each one of
+    # two (OR) x5 = 15.
+    return blocks_paper("biology", "Biology", 10, BIO10_UNITS, 63,
+                        {10: 1, 11: 1, 12: 2, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1},
+                        [dict(**{"from": {11: 1, 12: 1, 15: 1, 16: 1}}, attempt=4, marks=2, kind="term",
+                              title="Define the following terms.", title_ur="درج ذیل اصطلاحات کی تعریف کیجیے۔"),
+                         dict(**{"from": {10: 1, 11: 1, 12: 1, 13: 1, 14: 2, 15: 1, 16: 1, 17: 1, 18: 1}}, attempt=10, marks=3, kind="short",
+                              title="Give short answers to the following questions.", title_ur="درج ذیل سوالات کے مختصر جوابات تحریر کیجیے۔")],
+                        [dict(groups=[[12], [10]], attempt=1, marks=5), dict(groups=[[14], [13]], attempt=1, marks=5),
+                         dict(groups=[[16], [11, 15, 17]], attempt=1, marks=5)],
+                        "BBISE Quetta SSC Biology 10th annual paper (2024 layout, 63 marks); BTBB Biology 10 (National Curriculum 2006 edition, currently prescribed)")
+
+
+M10_UNITS = [(1, "Quadratic Equations"), (2, "Theory of Quadratic Equations"), (3, "Variations"), (4, "Partial Fractions"),
+             (5, "Sets and Functions"), (6, "Basic Statistics"), (7, "Introduction to Trigonometry"),
+             (8, "Projection of a Side of a Triangle"), (9, "Chords of a Circle"), (10, "Tangent to a Circle"),
+             (11, "Chords and Arcs"), (12, "Angle in a Segment of a Circle"), (13, "Practical Geometry: Circles")]
+
+
+def math10():
+    # BBISE SSC Mathematics 10th (annual 2024): 75 marks, 3 hours (English and Urdu medium versions).
+    # Part I 12 MCQs. Part II any 8 of 10 x3 = 24. Part III any 5 of 8 x5 = 25 (algebra, statistics, trigonometry).
+    # Part IV any 2 of 4 x7 = 14 (theorems and constructions).
+    return blocks_paper("mathematics", "Mathematics", 10, M10_UNITS, 75,
+                        {1: 1, 2: 1, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 9: 1, 10: 1, 11: 1, 12: 1},
+                        [dict(**{"from": {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 2, 7: 1}}, attempt=8, marks=3)],
+                        [dict(groups=[[1], [1, 2], [2], [3], [4], [5], [6], [7]], attempt=5, marks=5),
+                         dict(groups=[[8, 9], [10], [11, 12], [13]], attempt=2, marks=7)],
+                        "BBISE Quetta SSC Mathematics 10th annual paper (2024 layout, 75 marks); BTBB Mathematics 10 (National Curriculum 2006 edition, currently prescribed)")
+
+
 # ═══════════════════════ CLASS 11 (HSSC-I, National Curriculum 2022-23) ═══════════════════════
 
 BIO11_UNITS = [(1, "Cell Structure and Function"), (2, "Stem Cell and Cell Cycle"), (3, "Biological Molecules"), (4, "Enzymes"),
@@ -541,7 +636,7 @@ def chem11():
 
 
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)
