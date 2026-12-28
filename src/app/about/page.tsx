@@ -27,8 +27,8 @@ export default function AboutPage() {
 
       <h2>Which boards we cover</h2>
       <p>
-        We currently support the Punjab Board, Federal Board (FBISE) and the Sindh boards, from Class 9 to Class 12, across
-        all major subjects. KPK and Balochistan boards are coming soon. Our questions are written from the official
+        We currently support the Punjab Board, Federal Board (FBISE), the Sindh boards, the KPK boards and the Balochistan
+        Board, from Class 9 to Class 12, plus PCTB books for Classes 6 to 8. Our questions are written from the official
         textbooks, and topics removed from the current syllabus are clearly marked.
       </p>
 

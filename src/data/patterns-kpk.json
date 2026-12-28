@@ -2966,6 +2966,2138 @@
      ]
     }
    }
+  },
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 11,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Physics Grade XI (2024) and Table of Specification; KPTBB Physics 11",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Measurement",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Vectors and Equilibrium",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Forces and Motion",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Work and Energy",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Rotational and Circular Motion",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Fluid Dynamics",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Oscillations",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Waves",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Physical Optics",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Thermodynamics",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 18,
+     "attempt": 18,
+     "from_chapters": {
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "4": 2,
+      "6": 2,
+      "8": 3,
+      "9": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        5
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        10
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 11,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Chemistry 1st Year (2024) and Table of Specification; KPTBB Chemistry 11",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Stoichiometry",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Atomic Structure",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Theories of Covalent Bonding and Shapes of Molecules",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "States of Matter I: Gases",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "States of Matter II: Liquids",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "States of Matter III: Solids",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Chemical Equilibrium",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Acids, Bases and Salts",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Chemical Kinetics",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Solutions and Colloids",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Thermochemistry",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Electrochemistry",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 18,
+     "attempt": 18,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 2,
+      "6": 3,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 2,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        2
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        4
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        11
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        12
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "biology",
+   "label": "Biology",
+   "class": 11,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Biology Class XI (2024) and Table of Specification; KPTBB Biology 11",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Cell Structure and Function",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Biological Molecules",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Enzymes",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Bioenergetics",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Acellular Life",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Prokaryotes",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Protists and Fungi",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Diversity among Plants",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Diversity among Animals",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Form and Functions in Plants",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Digestion",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Circulation",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Immunity",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 18,
+     "attempt": 18,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 1,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "13": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        1
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        4
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        10
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        12
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 11,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Mathematics 1st Year (2024) and Table of Specification; KPTBB Mathematics 11",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Complex Numbers",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Matrices and Determinants",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Vectors",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Sequences and Series",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Miscellaneous Series",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Permutation, Combination and Probability",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Mathematical Induction and Binomial Theorem",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Functions and Graphs",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Linear Programming",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Trigonometric Identities of Sum and Difference of Angles",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Application of Trigonometry",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Graphs of Trigonometric and Inverse Trigonometric Functions and Solution of Trigonometric Equations",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "from_chapters": {
+      "1": 1,
+      "2": 3,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "10": 2,
+      "11": 1,
+      "12": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 5,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        2
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        9
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        1
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        12
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "computer",
+   "label": "Computer Science",
+   "class": 11,
+   "total": 75,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 165
+   },
+   "source": "BISE Peshawar HSSC model paper Computer Science 1st Year (2024) and Table of Specification; KPTBB Computer Science 11",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Overview of Computer System",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Computer Memory",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Central Processing Unit",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Inside System Unit",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Network Communication and Protocols",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Wireless Communications",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Database Fundamentals",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Database Development",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 3,
+      "6": 1,
+      "7": 1,
+      "8": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 12,
+     "attempt": 9,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 1,
+      "6": 2,
+      "7": 2,
+      "8": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        5
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        7
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "physics",
+   "label": "Physics",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Physics Grade 12 (2024), marking scheme and Table of Specification; KPTBB Physics 12",
+   "chapters": [
+    {
+     "no": 11,
+     "name": "Electrostatics",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Current Electricity",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Electromagnetism",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Electromagnetic Induction",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Alternating Current",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Physics of Solids",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Electronics",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Dawn of Modern Physics",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Atomic Spectra",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Nuclear Physics",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 18,
+     "attempt": 18,
+     "from_chapters": {
+      "11": 3,
+      "12": 2,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 3,
+      "17": 1,
+      "18": 2,
+      "19": 2,
+      "20": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "12": 2,
+      "14": 3,
+      "16": 1,
+      "17": 2,
+      "19": 2,
+      "20": 3
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        11
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        13
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        15
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        18
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "one question from one chapter: parts (a) and (b) from the same chapter"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "chemistry",
+   "label": "Chemistry",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Chemistry Grade 12 (2024); KPTBB Chemistry 12",
+   "chapters": [
+    {
+     "no": 13,
+     "name": "s- and p-Block Elements",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "d- and f-Block Elements",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Organic Compounds",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Alkyl Halides and Amines",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Alcohols, Phenols and Ethers",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Carbonyl Compounds I: Aldehydes and Ketones",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Carbonyl Compounds II: Carboxylic Acids and Functional Derivatives",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Biochemistry",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Industrial Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Environmental Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Analytical Chemistry",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 18,
+     "attempt": 18,
+     "from_chapters": {
+      "13": 3,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "17": 1,
+      "18": 2,
+      "19": 1,
+      "20": 1,
+      "21": 2,
+      "22": 1,
+      "23": 2,
+      "24": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "13": 3,
+      "15": 2,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "24": 2
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        14
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        16
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        17
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        18
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        19
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        24
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        23
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "biology",
+   "label": "Biology",
+   "class": 12,
+   "total": 85,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Biology Grade 12 (2024); KPTBB Biology 12",
+   "chapters": [
+    {
+     "no": 14,
+     "name": "Respiration",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Homeostasis",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Support and Movement",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "Nervous Coordination",
+     "excluded": false
+    },
+    {
+     "no": 18,
+     "name": "Chemical Coordination",
+     "excluded": false
+    },
+    {
+     "no": 19,
+     "name": "Behaviour",
+     "excluded": false
+    },
+    {
+     "no": 20,
+     "name": "Reproduction",
+     "excluded": false
+    },
+    {
+     "no": 21,
+     "name": "Development and Ageing",
+     "excluded": false
+    },
+    {
+     "no": 22,
+     "name": "Inheritance",
+     "excluded": false
+    },
+    {
+     "no": 23,
+     "name": "Chromosomes and DNA",
+     "excluded": false
+    },
+    {
+     "no": 24,
+     "name": "Evolution",
+     "excluded": false
+    },
+    {
+     "no": 25,
+     "name": "Man and His Environment",
+     "excluded": false
+    },
+    {
+     "no": 26,
+     "name": "Biotechnology",
+     "excluded": false
+    },
+    {
+     "no": 27,
+     "name": "Biology and Human Welfare",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 18,
+     "attempt": 18,
+     "from_chapters": {
+      "14": 2,
+      "15": 1,
+      "16": 1,
+      "17": 2,
+      "19": 1,
+      "20": 1,
+      "21": 2,
+      "22": 2,
+      "23": 2,
+      "24": 1,
+      "25": 1,
+      "26": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        15
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        16
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        19
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        17
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        21
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        23
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        22
+       ],
+       "marks": 4
+      }
+     ],
+     "marks_each": 9,
+     "rule": "parts (a) and (b) from different chapters"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "mathematics",
+   "label": "Mathematics",
+   "class": 12,
+   "total": 100,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BISE Peshawar HSSC model paper Mathematics Class 12 (2024) and Table of Specification; KPTBB Mathematics 12",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Introduction to Symbolic Package: Maple",
+     "excluded": true
+    },
+    {
+     "no": 2,
+     "name": "Functions and Limits",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Differentiation",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Higher Order Derivatives and Applications",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Differentiation of Vector Functions",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Integration",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Plane Analytic Geometry: Straight Line",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Conics I",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "Conics II",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "Differential Equations",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "Partial Differentiation",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "Introduction to Numerical Methods",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 20,
+     "attempt": 20,
+     "from_chapters": {
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 4,
+      "7": 2,
+      "8": 1,
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 2
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 5,
+     "given": 13,
+     "attempt": 10,
+     "from_chapters": {
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "7": 2,
+      "8": 1,
+      "9": 2,
+      "10": 1,
+      "12": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        3
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        7
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        8
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        11
+       ],
+       "marks": 5
+      },
+      {
+       "label": "b",
+       "chapters": [
+        12
+       ],
+       "marks": 5
+      }
+     ],
+     "marks_each": 10,
+     "rule": "parts (a) and (b) from different chapters"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
+  },
+  {
+   "subject": "computer",
+   "label": "Computer Science",
+   "class": 12,
+   "total": 75,
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 165
+   },
+   "source": "BISE Peshawar HSSC Computer Science layout (1st Year model paper 2024; no Class 12 model paper published); KPTBB Computer Science 12",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Operating System",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "System Development Life Cycle",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Object Oriented Programming Using C++",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Control Structures",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Arrays and Strings",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Functions",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "Pointers",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "Objects and Classes",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "File Handling",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 4,
+     "given": 12,
+     "attempt": 9,
+     "from_chapters": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     }
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1,
+        2
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        5
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6,
+        7
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        8,
+        9
+       ],
+       "marks": 8
+      }
+     ],
+     "marks_each": 8,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long": {
+     "attempt": 3,
+     "of": [
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+     ]
+    }
+   }
   }
  ]
 }

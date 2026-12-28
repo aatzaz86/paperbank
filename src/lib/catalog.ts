@@ -132,6 +132,16 @@ import topicsKpBio10 from "@/data/topics-kpk-10-biology.json";
 import topicsKpEng10 from "@/data/topics-kpk-10-english.json";
 import topicsKpPs9 from "@/data/topics-kpk-9-pakstudies.json";
 import topicsKpPs10 from "@/data/topics-kpk-10-pakstudies.json";
+import topicsKpPh11 from "@/data/topics-kpk-11-physics.json";
+import topicsKpCh11 from "@/data/topics-kpk-11-chemistry.json";
+import topicsKpBio11 from "@/data/topics-kpk-11-biology.json";
+import topicsKpM11 from "@/data/topics-kpk-11-mathematics.json";
+import topicsKpCs11 from "@/data/topics-kpk-11-computer.json";
+import topicsKpPh12 from "@/data/topics-kpk-12-physics.json";
+import topicsKpCh12 from "@/data/topics-kpk-12-chemistry.json";
+import topicsKpBio12 from "@/data/topics-kpk-12-biology.json";
+import topicsKpM12 from "@/data/topics-kpk-12-mathematics.json";
+import topicsKpCs12 from "@/data/topics-kpk-12-computer.json";
 import topicsKpCh9 from "@/data/topics-kpk-9-chemistry.json";
 import topicsKpBio9 from "@/data/topics-kpk-9-biology.json";
 import topicsKpMath9 from "@/data/topics-kpk-9-mathematics.json";
@@ -657,6 +667,56 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsKpPs10 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urKpPs10 as Record<string, string>,
+  },
+  "kpk-11-physics": {
+    topics: (topicsKpPh11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-11-chemistry": {
+    topics: (topicsKpCh11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-11-biology": {
+    topics: (topicsKpBio11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-11-mathematics": {
+    topics: (topicsKpM11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-11-computer": {
+    topics: (topicsKpCs11 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-physics": {
+    topics: (topicsKpPh12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-chemistry": {
+    topics: (topicsKpCh12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-biology": {
+    topics: (topicsKpBio12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-mathematics": {
+    topics: (topicsKpM12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-12-computer": {
+    topics: (topicsKpCs12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
   },
   "kpk-9-chemistry": {
     topics: (topicsKpCh9 as { chapters: Record<string, Topic[]> }).chapters,

@@ -1,0 +1,2132 @@
+{
+ "board": "kpk",
+ "class": 12,
+ "subject": "mathematics",
+ "textbook": "Mathematics 12, Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar",
+ "mcq": [
+  {
+   "id": "KP12M-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The domain of f(x) = √(x − 3) is:",
+   "o": [
+    "(−∞, ∞)",
+    "(3, ∞)",
+    "[3, ∞)",
+    "(−∞, 3]"
+   ],
+   "a": 2,
+   "why": "√(x − 3) is real only when x − 3 ≥ 0, i.e. x ≥ 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If f(x) = 2x + 1 and g(x) = x², then (f∘g)(2) equals:",
+   "o": [
+    "8",
+    "5",
+    "25",
+    "9"
+   ],
+   "a": 3,
+   "why": "(f∘g)(2) = f(g(2)) = f(4) = 2(4) + 1 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The inverse of f(x) = (x + 5)/3 is:",
+   "o": [
+    "f⁻¹(x) = 3x − 5",
+    "f⁻¹(x) = 3/(x + 5)",
+    "f⁻¹(x) = 3x + 5",
+    "f⁻¹(x) = (x − 5)/3"
+   ],
+   "a": 0,
+   "why": "Put y = (x + 5)/3, so x = 3y − 5; interchanging gives f⁻¹(x) = 3x − 5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-M04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of lim(x→0) (sin x)/x, with x in radians, is:",
+   "o": [
+    "−1",
+    "∞",
+    "1",
+    "0"
+   ],
+   "a": 2,
+   "why": "This is a standard limit: (sin x)/x → 1 as x → 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-M05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "lim(x→∞) (1 + 1/x)ˣ is equal to:",
+   "o": [
+    "0",
+    "e",
+    "∞",
+    "1"
+   ],
+   "a": 1,
+   "why": "The number e is defined as the limit of (1 + 1/x)ˣ as x → ∞.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-M06",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "The function f(x) = (x² − 1)/(x − 1) is discontinuous at:",
+   "o": [
+    "x = −1",
+    "x = 1",
+    "x = 2",
+    "x = 0"
+   ],
+   "a": 1,
+   "why": "f is not defined at x = 1 (division by zero), so it cannot be continuous there.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-M01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "d/dx (x⁵) is equal to:",
+   "o": [
+    "5x⁵",
+    "x⁴",
+    "5x⁴",
+    "4x⁵"
+   ],
+   "a": 2,
+   "why": "By the power rule d/dx(xⁿ) = nxⁿ⁻¹, so d/dx(x⁵) = 5x⁴.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-M02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "d/dx (tan x) is equal to:",
+   "o": [
+    "sec x tan x",
+    "sec²x",
+    "cosec²x",
+    "−sec²x"
+   ],
+   "a": 1,
+   "why": "tan x = sin x/cos x; the quotient rule gives 1/cos²x = sec²x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-M03",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "d/dx [ln(x² + 1)] is equal to:",
+   "o": [
+    "1/(x² + 1)",
+    "x/(x² + 1)",
+    "2x/(x² + 1)",
+    "2x ln(x² + 1)"
+   ],
+   "a": 2,
+   "why": "By the chain rule, d/dx ln u = u′/u = 2x/(x² + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-M04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "d/dx (sin⁻¹x) is equal to:",
+   "o": [
+    "1/(x√(x² − 1))",
+    "−1/√(1 − x²)",
+    "1/(1 + x²)",
+    "1/√(1 − x²)"
+   ],
+   "a": 3,
+   "why": "If y = sin⁻¹x then sin y = x, cos y · y′ = 1, so y′ = 1/cos y = 1/√(1 − x²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-M05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "d/dx (e³ˣ) is equal to:",
+   "o": [
+    "e³ˣ",
+    "3e³ˣ",
+    "e³ˣ/3",
+    "3x e³ˣ⁻¹"
+   ],
+   "a": 1,
+   "why": "By the chain rule, d/dx(eᵘ) = eᵘ · u′ = 3e³ˣ.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-M06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "If x² + y² = 25, then dy/dx is equal to:",
+   "o": [
+    "y/x",
+    "−x/y",
+    "x/y",
+    "−y/x"
+   ],
+   "a": 1,
+   "why": "Differentiating implicitly: 2x + 2y(dy/dx) = 0, so dy/dx = −x/y.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If y = x⁴, then d²y/dx² is equal to:",
+   "o": [
+    "24x",
+    "4x³",
+    "12x²",
+    "12x"
+   ],
+   "a": 2,
+   "why": "dy/dx = 4x³ and d²y/dx² = 12x².",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If y = sin x, then d⁴y/dx⁴ is equal to:",
+   "o": [
+    "−cos x",
+    "−sin x",
+    "cos x",
+    "sin x"
+   ],
+   "a": 3,
+   "why": "The derivatives of sin x repeat every four steps: cos x, −sin x, −cos x, sin x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The Maclaurin series of eˣ is:",
+   "o": [
+    "1 − x²/2! + x⁴/4! − …",
+    "1 − x + x²/2! − x³/3! + …",
+    "x − x³/3! + x⁵/5! − …",
+    "1 + x + x²/2! + x³/3! + …"
+   ],
+   "a": 3,
+   "why": "All derivatives of eˣ equal 1 at x = 0, so every coefficient is 1/n!.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-M04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The function f(x) = x² − 4x is decreasing for:",
+   "o": [
+    "x < 0",
+    "x < 2",
+    "x > 2",
+    "x > 4"
+   ],
+   "a": 1,
+   "why": "f′(x) = 2x − 4 is negative when x < 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-M05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "If f′(c) = 0, then f has a relative minimum at x = c when:",
+   "o": [
+    "f″(c) = 0",
+    "f(c) = 0",
+    "f″(c) < 0",
+    "f″(c) > 0"
+   ],
+   "a": 3,
+   "why": "By the second derivative test, a positive f″(c) at a stationary point gives a minimum.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-M06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "The maximum value of f(x) = 5 + 6x − x² is:",
+   "o": [
+    "14",
+    "5",
+    "9",
+    "3"
+   ],
+   "a": 0,
+   "why": "f′(x) = 6 − 2x = 0 at x = 3 and f″ = −2 < 0; f(3) = 5 + 18 − 9 = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A vector function r(t) = f(t) i + g(t) j + h(t) k assigns to each value of t:",
+   "o": [
+    "a vector",
+    "a matrix",
+    "a scalar",
+    "a complex number"
+   ],
+   "a": 0,
+   "why": "Its value for each t is the vector with components f(t), g(t), h(t).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-M02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If r(t) = t² i + 3t j, then dr/dt is equal to:",
+   "o": [
+    "2t i + 3t j",
+    "t² i + 3 j",
+    "2 i + 3 j",
+    "2t i + 3 j"
+   ],
+   "a": 3,
+   "why": "Differentiate each component: d(t²)/dt = 2t and d(3t)/dt = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For differentiable vector functions u and v, d/dt (u · v) is equal to:",
+   "o": [
+    "u′ × v + u × v′",
+    "u′ · v′",
+    "u′ · v − u · v′",
+    "u′ · v + u · v′"
+   ],
+   "a": 3,
+   "why": "The product rule holds for the dot product: d(u · v)/dt = u′ · v + u · v′.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the vector function r(t) has constant magnitude, then r · dr/dt is equal to:",
+   "o": [
+    "|r|",
+    "0",
+    "|r|²",
+    "1"
+   ],
+   "a": 1,
+   "why": "r · r = constant; differentiating gives 2 r · r′ = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A particle has position r(t) = cos t i + sin t j. Its speed is:",
+   "o": [
+    "1",
+    "0",
+    "t",
+    "2"
+   ],
+   "a": 0,
+   "why": "v = −sin t i + cos t j, so |v| = √(sin²t + cos²t) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-M06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "lim(t→0) [(sin t/t) i + (t + 2) j] is equal to:",
+   "o": [
+    "0",
+    "i",
+    "i + 2j",
+    "2j"
+   ],
+   "a": 2,
+   "why": "Take the limit of each component: sin t/t → 1 and t + 2 → 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "∫ x⁴ dx is equal to:",
+   "o": [
+    "4x³ + c",
+    "x⁵/5 + c",
+    "5x⁵ + c",
+    "x⁵ + c"
+   ],
+   "a": 1,
+   "why": "∫ xⁿ dx = xⁿ⁺¹/(n + 1) + c for n ≠ −1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "∫ (1/x) dx is equal to:",
+   "o": [
+    "−1/x² + c",
+    "1/x² + c",
+    "eˣ + c",
+    "ln|x| + c"
+   ],
+   "a": 3,
+   "why": "d/dx (ln|x|) = 1/x, so ln|x| is an antiderivative of 1/x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "∫ e⁵ˣ dx is equal to:",
+   "o": [
+    "e⁵ˣ/5 + c",
+    "e⁶ˣ/6 + c",
+    "e⁵ˣ + c",
+    "5e⁵ˣ + c"
+   ],
+   "a": 0,
+   "why": "Since d/dx(e⁵ˣ) = 5e⁵ˣ, dividing by 5 gives the antiderivative.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "∫ f′(x)/f(x) dx is equal to:",
+   "o": [
+    "f(x) + c",
+    "[f(x)]²/2 + c",
+    "1/f(x) + c",
+    "ln|f(x)| + c"
+   ],
+   "a": 3,
+   "why": "Substituting u = f(x), du = f′(x) dx gives ∫ du/u = ln|u| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "∫ dx/(1 + x²) is equal to:",
+   "o": [
+    "tan⁻¹x + c",
+    "sin⁻¹x + c",
+    "ln(1 + x²) + c",
+    "sec⁻¹x + c"
+   ],
+   "a": 0,
+   "why": "d/dx (tan⁻¹x) = 1/(1 + x²).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "∫ x eˣ dx is equal to:",
+   "o": [
+    "x² eˣ/2 + c",
+    "x eˣ + c",
+    "(x + 1)eˣ + c",
+    "(x − 1)eˣ + c"
+   ],
+   "a": 3,
+   "why": "By parts: ∫ x eˣ dx = x eˣ − ∫ eˣ dx = (x − 1)eˣ + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M07",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "∫₀^(π/2) cos x dx is equal to:",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "π/2"
+   ],
+   "a": 1,
+   "why": "[sin x] from 0 to π/2 = sin(π/2) − sin 0 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-M08",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "∫₁² 3x² dx is equal to:",
+   "o": [
+    "3",
+    "9",
+    "8",
+    "7"
+   ],
+   "a": 3,
+   "why": "[x³] from 1 to 2 = 8 − 1 = 7.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-M01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The slope of the line through the points (1, 2) and (3, 8) is:",
+   "o": [
+    "3",
+    "1/3",
+    "5",
+    "−3"
+   ],
+   "a": 0,
+   "why": "m = (8 − 2)/(3 − 1) = 6/2 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-M02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The slope of the line 2x − 3y + 6 = 0 is:",
+   "o": [
+    "2/3",
+    "3/2",
+    "−3/2",
+    "−2/3"
+   ],
+   "a": 0,
+   "why": "For ax + by + c = 0, m = −a/b = −2/(−3) = 2/3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-M03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two non-vertical lines with slopes m₁ and m₂ are perpendicular if:",
+   "o": [
+    "m₁ + m₂ = 0",
+    "m₁m₂ = 1",
+    "m₁m₂ = −1",
+    "m₁ = m₂"
+   ],
+   "a": 2,
+   "why": "Perpendicular lines have slopes whose product is −1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The midpoint of the segment joining (−2, 4) and (6, −2) is:",
+   "o": [
+    "(−4, 3)",
+    "(2, 1)",
+    "(2, 3)",
+    "(4, 2)"
+   ],
+   "a": 1,
+   "why": "Midpoint = ((−2 + 6)/2, (4 − 2)/2) = (2, 1).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-M05",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The distance of the origin from the line 3x + 4y − 10 = 0 is:",
+   "o": [
+    "10",
+    "5",
+    "2",
+    "10/7"
+   ],
+   "a": 2,
+   "why": "d = |3(0) + 4(0) − 10|/√(3² + 4²) = 10/5 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The x-intercept of the line 4x + 5y = 20 is:",
+   "o": [
+    "4",
+    "−5",
+    "20",
+    "5"
+   ],
+   "a": 3,
+   "why": "Put y = 0: 4x = 20, so x = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The centre and radius of the circle x² + y² = 16 are:",
+   "o": [
+    "(0, 0) and 16",
+    "(0, 0) and 4",
+    "(1, 1) and 4",
+    "(4, 4) and 4"
+   ],
+   "a": 1,
+   "why": "x² + y² = r² has centre at the origin; here r² = 16, r = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-M02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The centre of the circle x² + y² − 6x + 4y − 3 = 0 is:",
+   "o": [
+    "(−6, 4)",
+    "(−3, 2)",
+    "(3, −2)",
+    "(6, −4)"
+   ],
+   "a": 2,
+   "why": "For x² + y² + 2gx + 2fy + c = 0 the centre is (−g, −f); here g = −3, f = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The radius of the circle x² + y² + 2x − 8y + 8 = 0 is:",
+   "o": [
+    "9",
+    "√8",
+    "5",
+    "3"
+   ],
+   "a": 3,
+   "why": "g = 1, f = −4, c = 8; r = √(g² + f² − c) = √(1 + 16 − 8) = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-M04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The tangent to a circle at any point is ______ to the radius through that point.",
+   "o": [
+    "inclined at 45°",
+    "parallel",
+    "perpendicular",
+    "equal"
+   ],
+   "a": 2,
+   "why": "A tangent to a circle is perpendicular to the radius at the point of contact.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-M05",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The equation of the circle with centre (2, −1) and radius 3 is:",
+   "o": [
+    "(x − 2)² + (y + 1)² = 3",
+    "(x − 2)² + (y − 1)² = 9",
+    "(x + 2)² + (y − 1)² = 9",
+    "(x − 2)² + (y + 1)² = 9"
+   ],
+   "a": 3,
+   "why": "(x − h)² + (y − k)² = r² with h = 2, k = −1, r = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "With respect to the circle x² + y² = 4, the point (1, 2) lies:",
+   "o": [
+    "outside the circle",
+    "inside the circle",
+    "on the circle",
+    "at the centre"
+   ],
+   "a": 0,
+   "why": "1² + 2² − 4 = 1 > 0, so the point is outside.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The focus of the parabola y² = 8x is:",
+   "o": [
+    "(8, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(−2, 0)"
+   ],
+   "a": 2,
+   "why": "y² = 4ax with 4a = 8 gives a = 2, focus (a, 0) = (2, 0).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-M02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The directrix of the parabola x² = −12y is:",
+   "o": [
+    "x = −3",
+    "x = 3",
+    "y = −3",
+    "y = 3"
+   ],
+   "a": 3,
+   "why": "x² = −4ay with a = 3 has directrix y = a = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The eccentricity e of an ellipse satisfies:",
+   "o": [
+    "e = 1",
+    "e > 1",
+    "e = 0 only",
+    "0 < e < 1"
+   ],
+   "a": 3,
+   "why": "For an ellipse c < a, so e = c/a lies between 0 and 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The length of the major axis of the ellipse x²/25 + y²/9 = 1 is:",
+   "o": [
+    "25",
+    "5",
+    "10",
+    "6"
+   ],
+   "a": 2,
+   "why": "a² = 25, a = 5; major axis = 2a = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-M05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The asymptotes of the hyperbola x²/16 − y²/9 = 1 are:",
+   "o": [
+    "y = ±(4/3)x",
+    "y = ±(9/16)x",
+    "y = ±(3/4)x",
+    "y = ±(16/9)x"
+   ],
+   "a": 2,
+   "why": "For x²/a² − y²/b² = 1 the asymptotes are y = ±(b/a)x with a = 4, b = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-M06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "The eccentricity of the hyperbola x²/9 − y²/16 = 1 is:",
+   "o": [
+    "3/5",
+    "4/3",
+    "5/3",
+    "5/4"
+   ],
+   "a": 2,
+   "why": "c² = a² + b² = 25, c = 5; e = c/a = 5/3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-M01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The order of the differential equation d²y/dx² + 3(dy/dx)³ + y = 0 is:",
+   "o": [
+    "3",
+    "2",
+    "0",
+    "1"
+   ],
+   "a": 1,
+   "why": "The highest derivative present is d²y/dx², so the order is 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-M02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The degree of the differential equation (d²y/dx²)³ + (dy/dx)⁴ − y = 0 is:",
+   "o": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "a": 3,
+   "why": "The degree is the power of the highest-order derivative d²y/dx², which is 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The general solution of dy/dx = 2x is:",
+   "o": [
+    "y = 2x² + c",
+    "y = x²/2 + c",
+    "y = 2 + c",
+    "y = x² + c"
+   ],
+   "a": 3,
+   "why": "Integrating gives y = ∫ 2x dx = x² + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The general solution of dy/dx = y is:",
+   "o": [
+    "y = cx",
+    "y = ce⁻ˣ",
+    "y = x + c",
+    "y = ceˣ"
+   ],
+   "a": 3,
+   "why": "dy/y = dx gives ln|y| = x + k, so y = ceˣ.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-M05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A differential equation dy/dx = f(x, y) is homogeneous if f(x, y) can be written as a function of:",
+   "o": [
+    "x − y",
+    "x + y",
+    "y/x",
+    "xy"
+   ],
+   "a": 2,
+   "why": "A homogeneous equation is one with dy/dx = F(y/x); the substitution y = vx then separates it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-M06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "The general solution of a second-order differential equation contains:",
+   "o": [
+    "no arbitrary constant",
+    "two arbitrary constants",
+    "three arbitrary constants",
+    "one arbitrary constant"
+   ],
+   "a": 1,
+   "why": "The number of arbitrary constants in the general solution equals the order.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-M01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If f(x, y) = x²y + y³, then ∂f/∂x is equal to:",
+   "o": [
+    "x² + 3y²",
+    "2x",
+    "2xy + 3y²",
+    "2xy"
+   ],
+   "a": 3,
+   "why": "Treat y as a constant: ∂/∂x(x²y) = 2xy and ∂/∂x(y³) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-M02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If f(x, y) = eˣʸ, then ∂f/∂y is equal to:",
+   "o": [
+    "x eˣʸ",
+    "xy eˣʸ",
+    "y eˣʸ",
+    "eˣʸ"
+   ],
+   "a": 0,
+   "why": "Treat x as a constant: by the chain rule ∂/∂y (eˣʸ) = x eˣʸ.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-M03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The function f(x, y) = x³ + 3x²y + y³ is homogeneous of degree:",
+   "o": [
+    "1",
+    "6",
+    "3",
+    "2"
+   ],
+   "a": 2,
+   "why": "Every term has total degree 3, so f(tx, ty) = t³ f(x, y).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-M04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "If f(x, y) is a homogeneous function of degree n, Euler's theorem states that x ∂f/∂x + y ∂f/∂y equals:",
+   "o": [
+    "(n − 1)f",
+    "0",
+    "f",
+    "nf"
+   ],
+   "a": 3,
+   "why": "Euler's theorem for homogeneous functions: x fₓ + y fᵧ = nf.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-M05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "If f(x, y) = ln(x² + y²), then x ∂f/∂x + y ∂f/∂y is equal to:",
+   "o": [
+    "2",
+    "2f",
+    "0",
+    "1"
+   ],
+   "a": 0,
+   "why": "fₓ = 2x/(x² + y²), fᵧ = 2y/(x² + y²), so x fₓ + y fᵧ = 2(x² + y²)/(x² + y²) = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-M06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The domain of f(x, y) = √(1 − x² − y²) is the set of points with:",
+   "o": [
+    "x² + y² = 1",
+    "x² + y² ≥ 1",
+    "x² + y² ≤ 1",
+    "x + y ≤ 1"
+   ],
+   "a": 2,
+   "why": "The square root is real only when 1 − x² − y² ≥ 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-M01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "To start the bisection method on [a, b] for f(x) = 0, the values f(a) and f(b) must:",
+   "o": [
+    "have opposite signs",
+    "be equal",
+    "both be zero",
+    "have the same sign"
+   ],
+   "a": 0,
+   "why": "Opposite signs guarantee (for continuous f) a root between a and b.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-M02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The Newton–Raphson iteration formula for f(x) = 0 is:",
+   "o": [
+    "xₙ₊₁ = xₙ + f(xₙ)/f′(xₙ)",
+    "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)",
+    "xₙ₊₁ = xₙ − f′(xₙ)/f(xₙ)",
+    "xₙ₊₁ = (xₙ + f(xₙ))/2"
+   ],
+   "a": 1,
+   "why": "The next estimate is where the tangent at xₙ crosses the x-axis.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-M03",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "With step h and ordinates y₀, y₁, …, yₙ, the trapezoidal rule gives the integral as:",
+   "o": [
+    "(h/3)[y₀ + 4(y₁ + … + yₙ₋₁) + yₙ]",
+    "h[y₀ + y₁ + … + yₙ]",
+    "(h/2)[y₀ + 2(y₁ + … + yₙ₋₁) + yₙ]",
+    "(h/2)[y₀ + yₙ]"
+   ],
+   "a": 2,
+   "why": "Each strip is a trapezium of area (h/2)(yᵢ + yᵢ₊₁); interior ordinates are counted twice.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-M04",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Simpson's rule can be applied only when the number of sub-intervals is:",
+   "o": [
+    "a multiple of 5",
+    "prime",
+    "odd",
+    "even"
+   ],
+   "a": 3,
+   "why": "Simpson's rule fits a parabola over each pair of strips, so n must be even.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-M05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The equation x³ − x − 1 = 0 has a real root between:",
+   "o": [
+    "2 and 3",
+    "1 and 2",
+    "0 and 1",
+    "−1 and 0"
+   ],
+   "a": 1,
+   "why": "f(1) = −1 < 0 and f(2) = 5 > 0, so the sign changes between 1 and 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-M06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Newton–Raphson applied to x² − N = 0 gives the iteration:",
+   "o": [
+    "xₙ₊₁ = (1/2)(xₙ + N/xₙ)",
+    "xₙ₊₁ = 2xₙ − N",
+    "xₙ₊₁ = xₙ + N/xₙ",
+    "xₙ₊₁ = (1/2)(xₙ − N/xₙ)"
+   ],
+   "a": 0,
+   "why": "xₙ − (xₙ² − N)/(2xₙ) = (xₙ² + N)/(2xₙ) = (1/2)(xₙ + N/xₙ).",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "KP12M-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the domain and range of f(x) = √(9 − x²).",
+   "ans": "f is real when 9 − x² ≥ 0, i.e. −3 ≤ x ≤ 3, so the domain is [−3, 3]. The value 9 − x² runs from 0 to 9 on this interval, so √(9 − x²) runs from 0 to 3. Range = [0, 3].",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If f(x) = 3x − 2 and g(x) = x² + 1, find (f∘g)(x) and (g∘f)(x). Is f∘g = g∘f?",
+   "ans": "(f∘g)(x) = f(x² + 1) = 3(x² + 1) − 2 = 3x² + 1. (g∘f)(x) = g(3x − 2) = (3x − 2)² + 1 = 9x² − 12x + 5. The two expressions differ, so f∘g ≠ g∘f (composition is not commutative).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate lim(x→0) (sin 5x)/(sin 3x).",
+   "ans": "Write (sin 5x)/(sin 3x) = [(sin 5x)/(5x)] · [(3x)/(sin 3x)] · (5x)/(3x). As x → 0 the first two factors tend to 1, so the limit = 5/3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-S04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "Evaluate lim(x→0) (1 + 3x)^(1/x).",
+   "ans": "Put 3x = t, so 1/x = 3/t and t → 0. Then (1 + 3x)^(1/x) = [(1 + t)^(1/t)]³. Since (1 + t)^(1/t) → e as t → 0, the limit is e³.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the derivative of f(x) = 1/x from first principles.",
+   "ans": "f(x + h) − f(x) = 1/(x + h) − 1/x = −h/[x(x + h)]. So [f(x + h) − f(x)]/h = −1/[x(x + h)]. Taking the limit as h → 0 gives f′(x) = −1/x².",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate y = (x² + 1)/(x − 1) with respect to x.",
+   "ans": "By the quotient rule, dy/dx = [(x − 1)(2x) − (x² + 1)(1)]/(x − 1)² = (2x² − 2x − x² − 1)/(x − 1)² = (x² − 2x − 1)/(x − 1)².",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find dy/dx if x = at² and y = 2at, where a is a constant.",
+   "ans": "dx/dt = 2at and dy/dt = 2a. So dy/dx = (dy/dt)/(dx/dt) = 2a/(2at) = 1/t.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-S04",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Differentiate y = xˣ (x > 0) with respect to x.",
+   "ans": "Take logarithms: ln y = x ln x. Differentiate: (1/y)(dy/dx) = ln x + x · (1/x) = 1 + ln x. So dy/dx = y(1 + ln x) = xˣ(1 + ln x).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If y = a cos x + b sin x, where a and b are constants, show that d²y/dx² + y = 0.",
+   "ans": "dy/dx = −a sin x + b cos x and d²y/dx² = −a cos x − b sin x = −(a cos x + b sin x) = −y. Hence d²y/dx² + y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-S02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Expand sin x by Maclaurin's series up to the term in x⁵.",
+   "ans": "f(x) = sin x gives f(0) = 0, f′(0) = cos 0 = 1, f″(0) = 0, f‴(0) = −1, f⁽⁴⁾(0) = 0, f⁽⁵⁾(0) = 1. So sin x = x − x³/3! + x⁵/5! − … = x − x³/6 + x⁵/120 − …",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the intervals in which f(x) = x³ − 3x² is increasing or decreasing.",
+   "ans": "f′(x) = 3x² − 6x = 3x(x − 2). f′(x) > 0 for x < 0 and for x > 2, so f is increasing on (−∞, 0) and (2, ∞). f′(x) < 0 for 0 < x < 2, so f is decreasing on (0, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find two positive numbers whose sum is 20 and whose product is as large as possible.",
+   "ans": "Let the numbers be x and 20 − x, so P = x(20 − x) = 20x − x². P′ = 20 − 2x = 0 gives x = 10, and P″ = −2 < 0, so this is a maximum. The numbers are 10 and 10, and the greatest product is 100.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-S01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If r(t) = (t³ − 2t) i + e²ᵗ j + sin 3t k, find dr/dt and d²r/dt².",
+   "ans": "dr/dt = (3t² − 2) i + 2e²ᵗ j + 3 cos 3t k. d²r/dt² = 6t i + 4e²ᵗ j − 9 sin 3t k.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-S02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A particle moves so that r(t) = 3t i + (t² − 1) j + 2t³ k. Find its velocity, speed and acceleration at t = 1.",
+   "ans": "v = dr/dt = 3 i + 2t j + 6t² k, so v(1) = 3i + 2j + 6k and speed = √(9 + 4 + 36) = √49 = 7. a = dv/dt = 2 j + 12t k, so a(1) = 2j + 12k.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If u(t) = t i + t² j + k and v(t) = t² i − j + t k, find d/dt (u · v).",
+   "ans": "u · v = t(t²) + t²(−1) + 1(t) = t³ − t² + t. So d/dt(u · v) = 3t² − 2t + 1. (The same result follows from u′ · v + u · v′ = (t² − 2t) + (2t² + 1).)",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Show that if a differentiable vector function r(t) has constant magnitude, then r is perpendicular to dr/dt.",
+   "ans": "Let |r| = c (constant). Then r · r = c². Differentiating with respect to t gives r′ · r + r · r′ = 0, i.e. 2 r · r′ = 0. So r · dr/dt = 0, which means r ⟂ dr/dt (whenever both are non-zero).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-S01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Evaluate ∫ 2x/(x² + 3) dx.",
+   "ans": "Put u = x² + 3, so du = 2x dx. The integral becomes ∫ du/u = ln|u| + c = ln(x² + 3) + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-S02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate ∫ x cos x dx.",
+   "ans": "By parts with u = x and dv = cos x dx: du = dx, v = sin x. ∫ x cos x dx = x sin x − ∫ sin x dx = x sin x + cos x + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-S03",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate ∫ dx/(x² − 1) using partial fractions.",
+   "ans": "1/(x² − 1) = 1/[(x − 1)(x + 1)] = (1/2)[1/(x − 1) − 1/(x + 1)]. So the integral = (1/2)[ln|x − 1| − ln|x + 1|] + c = (1/2) ln|(x − 1)/(x + 1)| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-S04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Evaluate ∫₀¹ (x² + 2x) dx.",
+   "ans": "∫₀¹ (x² + 2x) dx = [x³/3 + x²] from 0 to 1 = 1/3 + 1 = 4/3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-S05",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the area of the region bounded by the curve y = x², the x-axis and the lines x = 0 and x = 3.",
+   "ans": "The curve is above the x-axis on [0, 3], so Area = ∫₀³ x² dx = [x³/3] from 0 to 3 = 27/3 = 9 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the point that divides the join of A(1, −2) and B(7, 4) internally in the ratio 2 : 1.",
+   "ans": "x = (2 · 7 + 1 · 1)/(2 + 1) = 15/3 = 5 and y = (2 · 4 + 1 · (−2))/3 = 6/3 = 2. The point is (5, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-S02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the equation of the line through (2, −3) with slope 4.",
+   "ans": "Point-slope form: y + 3 = 4(x − 2), i.e. y + 3 = 4x − 8, so 4x − y − 11 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-S03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the acute angle between the lines y = 2x + 1 and y = −3x + 4.",
+   "ans": "m₁ = 2, m₂ = −3. tan θ = |(m₂ − m₁)/(1 + m₁m₂)| = |(−3 − 2)/(1 − 6)| = |−5/−5| = 1, so θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-S04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the distance between the parallel lines 3x − 4y + 7 = 0 and 3x − 4y − 8 = 0.",
+   "ans": "For parallel lines ax + by + c₁ = 0 and ax + by + c₂ = 0, d = |c₁ − c₂|/√(a² + b²) = |7 − (−8)|/√(9 + 16) = 15/5 = 3 units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the equation of the line through (3, 4) that is perpendicular to 2x + y − 5 = 0.",
+   "ans": "The given line has slope −2, so the required slope is 1/2. y − 4 = (1/2)(x − 3) gives 2y − 8 = x − 3, i.e. x − 2y + 5 = 0. (Check: 3 − 8 + 5 = 0.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the equation of the circle whose diameter has end points (1, 2) and (5, 6).",
+   "ans": "Using (x − x₁)(x − x₂) + (y − y₁)(y − y₂) = 0: (x − 1)(x − 5) + (y − 2)(y − 6) = 0, i.e. x² + y² − 6x − 8y + 17 = 0. (Centre (3, 4), radius √8 = 2√2.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-S02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the centre and radius of the circle 2x² + 2y² − 8x + 12y − 6 = 0.",
+   "ans": "Divide by 2: x² + y² − 4x + 6y − 3 = 0. So g = −2, f = 3, c = −3. Centre (−g, −f) = (2, −3) and radius = √(4 + 9 + 3) = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-S03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the equation of the tangent to the circle x² + y² = 25 at the point (3, 4).",
+   "ans": "The tangent to x² + y² = a² at (x₁, y₁) is xx₁ + yy₁ = a². So 3x + 4y = 25, i.e. 3x + 4y − 25 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-S04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the length of the tangent drawn from the point (5, 3) to the circle x² + y² − 4x + 2y − 4 = 0.",
+   "ans": "Length = √(x₁² + y₁² + 2gx₁ + 2fy₁ + c) = √(25 + 9 − 20 + 6 − 4) = √16 = 4 units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-S01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the focus, the equation of the directrix and the length of the latus rectum of the parabola y² = −16x.",
+   "ans": "Compare with y² = −4ax: 4a = 16, a = 4. Focus (−4, 0); directrix x = 4; axis y = 0; latus rectum length 4a = 16.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-S02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the equation of the parabola with vertex at the origin and focus at (0, 3).",
+   "ans": "The focus is on the positive y-axis, so the parabola is x² = 4ay with a = 3: x² = 12y.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-S03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the foci and eccentricity of the ellipse x²/25 + y²/16 = 1.",
+   "ans": "a² = 25, b² = 16, so c² = a² − b² = 9 and c = 3. Foci (±3, 0); eccentricity e = c/a = 3/5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-S04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the foci and eccentricity of the hyperbola 9x² − 16y² = 144.",
+   "ans": "Divide by 144: x²/16 − y²/9 = 1. a² = 16, b² = 9, c² = a² + b² = 25, c = 5. Centre (0, 0); foci (±5, 0); e = 5/4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-S05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the equation of the ellipse with foci (0, ±3) and vertices (0, ±5).",
+   "ans": "The major axis lies on the y-axis with a = 5 and c = 3, so b² = a² − c² = 25 − 9 = 16. Equation: x²/16 + y²/25 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-S01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve the differential equation dy/dx = x/y.",
+   "ans": "Separate variables: y dy = x dx. Integrate: y²/2 = x²/2 + k. So y² − x² = c, where c = 2k.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-S02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve dy/dx = (1 + y²)/(1 + x²).",
+   "ans": "Separate: dy/(1 + y²) = dx/(1 + x²). Integrate: tan⁻¹y = tan⁻¹x + c, which is the general solution.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-S03",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "A population grows at a rate proportional to its size and doubles in 10 years. How long will it take to triple?",
+   "ans": "dP/dt = kP gives P = P₀eᵏᵗ. Doubling: e¹⁰ᵏ = 2, so k = (ln 2)/10. Tripling: eᵏᵗ = 3, so t = ln 3/k = 10 ln 3/ln 2 ≈ 15.85 years.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-S04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Solve the homogeneous differential equation dy/dx = (x + y)/x.",
+   "ans": "Put y = vx, dy/dx = v + x(dv/dx). Then v + x(dv/dx) = 1 + v, so x(dv/dx) = 1 and dv = dx/x. Integrating: v = ln|x| + c, so y = x ln|x| + cx.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-S01",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find ∂f/∂x and ∂f/∂y if f(x, y) = x³ − 4x²y + 2y².",
+   "ans": "∂f/∂x = 3x² − 8xy (y constant). ∂f/∂y = −4x² + 4y (x constant).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-S02",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "For f(x, y) = x²y³, find fₓᵧ and fᵧₓ and show that they are equal.",
+   "ans": "fₓ = 2xy³, so fₓᵧ = ∂/∂y(2xy³) = 6xy². fᵧ = 3x²y², so fᵧₓ = ∂/∂x(3x²y²) = 6xy². Hence fₓᵧ = fᵧₓ = 6xy².",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-S03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Verify Euler's theorem for f(x, y) = x² + xy + y².",
+   "ans": "f is homogeneous of degree 2. fₓ = 2x + y, fᵧ = x + 2y. x fₓ + y fᵧ = 2x² + xy + xy + 2y² = 2(x² + xy + y²) = 2f, which verifies the theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-S04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "Show that u = eˣ cos y satisfies Laplace's equation ∂²u/∂x² + ∂²u/∂y² = 0.",
+   "ans": "uₓ = eˣ cos y, uₓₓ = eˣ cos y. uᵧ = −eˣ sin y, uᵧᵧ = −eˣ cos y. So uₓₓ + uᵧᵧ = eˣ cos y − eˣ cos y = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-S01",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Apply two steps of the bisection method to x² − 3 = 0 on the interval [1, 2].",
+   "ans": "f(1) = −2, f(2) = 1. Step 1: c₁ = 1.5, f(1.5) = −0.75 < 0, so the root lies in [1.5, 2]. Step 2: c₂ = 1.75, f(1.75) = 0.0625 > 0, so the root lies in [1.5, 1.75]. The approximation is about 1.75 (the next midpoint is 1.625; the true root is √3 ≈ 1.732).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-S02",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use the Newton–Raphson method with x₀ = 2 to find two approximations to √5 from x² − 5 = 0.",
+   "ans": "f(x) = x² − 5, f′(x) = 2x, so xₙ₊₁ = xₙ − (xₙ² − 5)/(2xₙ). x₁ = 2 − (−1)/4 = 2.25. x₂ = 2.25 − (0.0625)/4.5 ≈ 2.2361 (√5 = 2.23607…).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-S03",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use the trapezoidal rule with 4 sub-intervals to approximate ∫₀¹ x² dx, and compare with the exact value.",
+   "ans": "h = 0.25; ordinates: 0, 0.0625, 0.25, 0.5625, 1. T = (0.25/2)[0 + 2(0.0625 + 0.25 + 0.5625) + 1] = 0.125 × 2.75 = 0.34375. Exact value = 1/3 ≈ 0.33333, so the error is about 0.0104.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-S04",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "Use Simpson's rule with 4 sub-intervals to approximate ∫₁² dx/x, and compare with ln 2.",
+   "ans": "h = 0.25; ordinates: 1, 0.8, 0.666667, 0.571429, 0.5. S = (0.25/3)[1 + 4(0.8 + 0.571429) + 2(0.666667) + 0.5] = (0.083333)(8.319048) ≈ 0.693254. ln 2 = 0.693147, so the error is only about 0.0001.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "KP12M-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Let f(x) = x² − 1 and g(x) = 2x + 3. (i) Find (f∘g)(x) and (g∘f)(x). (ii) Show that f∘g ≠ g∘f. (iii) Evaluate (f∘g)(−1) and (g∘f)(−1).",
+   "ans": "(i) (f∘g)(x) = f(2x + 3) = (2x + 3)² − 1 = 4x² + 12x + 8. (g∘f)(x) = g(x² − 1) = 2(x² − 1) + 3 = 2x² + 1.\n(ii) 4x² + 12x + 8 and 2x² + 1 are different polynomials (e.g. at x = 0 they give 8 and 1), so f∘g ≠ g∘f.\n(iii) (f∘g)(−1) = 4 − 12 + 8 = 0; (g∘f)(−1) = 2 + 1 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-L02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Evaluate: (i) lim(x→0) (√(x + 4) − 2)/x   (ii) lim(x→∞) (3x² − 2x + 1)/(5x² + 4).",
+   "ans": "(i) Multiply by the conjugate: (√(x + 4) − 2)/x × (√(x + 4) + 2)/(√(x + 4) + 2) = (x + 4 − 4)/[x(√(x + 4) + 2)] = 1/(√(x + 4) + 2). As x → 0 this tends to 1/(2 + 2) = 1/4.\n(ii) Divide numerator and denominator by x²: (3 − 2/x + 1/x²)/(5 + 4/x²). As x → ∞, 2/x, 1/x², 4/x² → 0, so the limit = 3/5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-L03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "(i) Find the value of c for which f(x) = cx + 1 for x < 2 and f(x) = x² − 1 for x ≥ 2 is continuous at x = 2. (ii) Show that g(x) = (x² − 9)/(x − 3) for x ≠ 3, with g(3) = 5, is discontinuous at x = 3.",
+   "ans": "(i) f(2) = 2² − 1 = 3. Right-hand limit = lim(x→2⁺)(x² − 1) = 3. Left-hand limit = lim(x→2⁻)(cx + 1) = 2c + 1. For continuity 2c + 1 = 3, so c = 1.\n(ii) For x ≠ 3, g(x) = (x − 3)(x + 3)/(x − 3) = x + 3, so lim(x→3) g(x) = 6. But g(3) = 5 ≠ 6, so the limit does not equal the function value and g is discontinuous at x = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C2-L04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate: (i) lim(x→0) (1 − cos x)/(x sin x)   (ii) lim(x→∞) (1 + 2/x)ˣ.",
+   "ans": "(i) 1 − cos x = 2 sin²(x/2) and sin x = 2 sin(x/2) cos(x/2). So (1 − cos x)/(x sin x) = sin(x/2)/(x cos(x/2)) = (1/2) · [sin(x/2)/(x/2)] · 1/cos(x/2) → (1/2)(1)(1) = 1/2.\n(ii) Put 2/x = 1/n, so x = 2n and n → ∞: (1 + 1/n)^(2n) = [(1 + 1/n)ⁿ]² → e². Limit = e².",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-L01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the derivative of f(x) = √x (x > 0) from first principles.",
+   "ans": "f′(x) = lim(h→0) [√(x + h) − √x]/h. Multiply numerator and denominator by √(x + h) + √x:\n= lim(h→0) (x + h − x)/[h(√(x + h) + √x)] = lim(h→0) 1/(√(x + h) + √x) = 1/(2√x).\nSo d/dx(√x) = 1/(2√x).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-L02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Using first principles, show that d/dx (cos x) = −sin x.",
+   "ans": "Let f(x) = cos x. f(x + h) − f(x) = cos(x + h) − cos x = −2 sin(x + h/2) sin(h/2).\nSo [f(x + h) − f(x)]/h = −sin(x + h/2) · [sin(h/2)/(h/2)].\nAs h → 0, sin(x + h/2) → sin x and sin(h/2)/(h/2) → 1. Hence f′(x) = −sin x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-L03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If x³ + y³ = 3axy, where a is a constant, find dy/dx.",
+   "ans": "Differentiate both sides with respect to x: 3x² + 3y²(dy/dx) = 3a[y + x(dy/dx)].\nDivide by 3: x² + y²(dy/dx) = ay + ax(dy/dx).\nCollect the dy/dx terms: (y² − ax)(dy/dx) = ay − x².\nSo dy/dx = (ay − x²)/(y² − ax).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C3-L04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Differentiate with respect to x: (i) y = tan⁻¹[2x/(1 − x²)], |x| < 1   (ii) y = ln(sec x + tan x).",
+   "ans": "(i) Put x = tan θ: 2x/(1 − x²) = 2 tan θ/(1 − tan²θ) = tan 2θ, so y = 2θ = 2 tan⁻¹x. Hence dy/dx = 2/(1 + x²).\n(ii) dy/dx = [1/(sec x + tan x)] · (sec x tan x + sec²x) = sec x(tan x + sec x)/(sec x + tan x) = sec x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-L01",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the relative extreme values of f(x) = 2x³ − 9x² + 12x + 1 using the second derivative test.",
+   "ans": "f′(x) = 6x² − 18x + 12 = 6(x − 1)(x − 2). Stationary points: x = 1 and x = 2.\nf″(x) = 12x − 18.\nAt x = 1: f″(1) = −6 < 0, so f has a relative maximum; f(1) = 2 − 9 + 12 + 1 = 6.\nAt x = 2: f″(2) = 6 > 0, so f has a relative minimum; f(2) = 16 − 36 + 24 + 1 = 5.\nRelative maximum value 6 (at x = 1); relative minimum value 5 (at x = 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C4-L02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If y = tan⁻¹x, show that (1 + x²) y₂ + 2x y₁ = 0, where y₁ = dy/dx and y₂ = d²y/dx².",
+   "ans": "y₁ = 1/(1 + x²), so (1 + x²) y₁ = 1.\nDifferentiate both sides with respect to x using the product rule: (1 + x²) y₂ + 2x y₁ = 0.\nHence the result is proved.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-L01",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "A particle moves along the helix r(t) = 2 cos t i + 2 sin t j + 3t k. Find its velocity, acceleration and speed, and show that the velocity is always perpendicular to the acceleration.",
+   "ans": "Velocity v = dr/dt = −2 sin t i + 2 cos t j + 3 k.\nAcceleration a = dv/dt = −2 cos t i − 2 sin t j + 0 k.\nSpeed |v| = √(4 sin²t + 4 cos²t + 9) = √13 (constant).\nv · a = (−2 sin t)(−2 cos t) + (2 cos t)(−2 sin t) + 3(0) = 4 sin t cos t − 4 sin t cos t = 0, so v ⟂ a for all t.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C5-L02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "If u(t) = t² i + t j − k and v(t) = i + 2t j + t² k, find u × v and hence d/dt (u × v) at t = 1.",
+   "ans": "u × v = |i j k; t² t −1; 1 2t t²| = (t³ + 2t) i − (t⁴ + 1) j + (2t³ − t) k.\nd/dt(u × v) = (3t² + 2) i − 4t³ j + (6t² − 1) k.\nAt t = 1: d/dt(u × v) = 5 i − 4 j + 5 k.\n(Check: u′ × v + u × v′ at t = 1 = (2i + j) × (i + 2j + k) + (i + j − k) × (2j + 2k) = (i − 2j + 3k) + (4i − 2j + 2k) = 5i − 4j + 5k.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-L01",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the area of the region bounded by the curve y = 4 − x² and the x-axis.",
+   "ans": "The curve meets the x-axis where 4 − x² = 0, i.e. x = −2 and x = 2; between these y ≥ 0.\nArea = ∫₋₂² (4 − x²) dx = [4x − x³/3] from −2 to 2 = (8 − 8/3) − (−8 + 8/3) = 16 − 16/3 = 32/3 square units (≈ 10.67).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-L02",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Evaluate the definite integrals: (i) ∫₀^(π/4) sec²x dx   (ii) ∫₁ᵉ ln x dx.",
+   "ans": "(i) ∫₀^(π/4) sec²x dx = [tan x] from 0 to π/4 = tan(π/4) − tan 0 = 1.\n(ii) By parts with u = ln x, dv = dx: ∫ ln x dx = x ln x − ∫ x · (1/x) dx = x ln x − x.\nSo ∫₁ᵉ ln x dx = [x ln x − x] from 1 to e = (e − e) − (0 − 1) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-L03",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the area of the region enclosed between the parabola y = x² and the line y = 2x.",
+   "ans": "Points of intersection: x² = 2x gives x = 0 and x = 2. On [0, 2] the line lies above the parabola (e.g. at x = 1, 2 > 1).\nArea = ∫₀² (2x − x²) dx = [x² − x³/3] from 0 to 2 = 4 − 8/3 = 4/3 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C6-L04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Evaluate ∫ (5x + 1)/[(x − 1)(x + 2)] dx.",
+   "ans": "Let (5x + 1)/[(x − 1)(x + 2)] = A/(x − 1) + B/(x + 2), so 5x + 1 = A(x + 2) + B(x − 1).\nPut x = 1: 6 = 3A, A = 2. Put x = −2: −9 = −3B, B = 3.\n∫ (5x + 1)/[(x − 1)(x + 2)] dx = ∫ [2/(x − 1) + 3/(x + 2)] dx = 2 ln|x − 1| + 3 ln|x + 2| + c.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-L01",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the distance of the point P(4, −1) from the line 5x − 12y + 6 = 0, and state whether P and the origin lie on the same side of the line.",
+   "ans": "d = |5(4) − 12(−1) + 6|/√(5² + 12²) = |20 + 12 + 6|/13 = 38/13 ≈ 2.92 units.\nPut P into 5x − 12y + 6: 38 > 0. Put the origin: 6 > 0. Both values have the same sign, so P and the origin lie on the same side of the line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-L02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that the lines x + y − 3 = 0, 2x − y = 0 and 3x + y − 5 = 0 are concurrent, and find their point of concurrency.",
+   "ans": "Determinant of coefficients: |1 1 −3; 2 −1 0; 3 1 −5| = 1(5 − 0) − 1(−10 − 0) + (−3)(2 + 3) = 5 + 10 − 15 = 0, so the lines are concurrent.\nSolve the first two: from 2x − y = 0, y = 2x; then x + 2x − 3 = 0 gives x = 1, y = 2.\nCheck in the third: 3(1) + 2 − 5 = 0. Point of concurrency (1, 2).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-L03",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the line that passes through the point of intersection of 2x + 3y = 13 and x − y = −1 and is parallel to 4x − 2y + 7 = 0.",
+   "ans": "From x − y = −1, x = y − 1. Substitute: 2(y − 1) + 3y = 13, so 5y = 15, y = 3 and x = 2. Intersection point (2, 3).\nSlope of 4x − 2y + 7 = 0 is −4/(−2) = 2, so the required line has slope 2.\ny − 3 = 2(x − 2) gives 2x − y − 1 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C7-L04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "The vertices of a triangle are A(1, 2), B(5, 4) and C(3, 8). (i) Show that the triangle is right-angled at B. (ii) Find its area. (iii) Find the equation of the altitude from B to AC.",
+   "ans": "(i) Slope AB = (4 − 2)/(5 − 1) = 1/2; slope BC = (8 − 4)/(3 − 5) = −2. Product = −1, so AB ⟂ BC and the right angle is at B.\n(ii) AB = √(16 + 4) = √20, BC = √(4 + 16) = √20. Area = (1/2)(AB)(BC) = (1/2)(20) = 10 square units.\n(iii) Slope AC = (8 − 2)/(3 − 1) = 3, so the altitude has slope −1/3. Through B(5, 4): y − 4 = −(1/3)(x − 5), i.e. x + 3y − 17 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-L01",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the circle passing through the points (5, 3), (−1, 3) and (6, −4). Also find its centre and radius.",
+   "ans": "Let x² + y² + 2gx + 2fy + c = 0.\n(5, 3): 34 + 10g + 6f + c = 0 … (1)\n(−1, 3): 10 − 2g + 6f + c = 0 … (2)\n(6, −4): 52 + 12g − 8f + c = 0 … (3)\n(1) − (2): 24 + 12g = 0, so g = −2.\n(3) − (1): 18 + 2g − 14f = 0 → 14 − 14f = 0, so f = 1.\nFrom (1): 34 − 20 + 6 + c = 0, so c = −20.\nCircle: x² + y² − 4x + 2y − 20 = 0; centre (2, −1), radius √(4 + 1 + 20) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-L02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equations of the tangent and the normal to the circle x² + y² + 4x − 6y − 12 = 0 at the point (2, 6).",
+   "ans": "Check: 4 + 36 + 8 − 36 − 12 = 0, so (2, 6) is on the circle. Centre (−2, 3).\nSlope of radius = (6 − 3)/(2 + 2) = 3/4, so the tangent slope is −4/3.\nTangent: y − 6 = −(4/3)(x − 2) → 4x + 3y − 26 = 0.\nNormal (along the radius, slope 3/4): y − 6 = (3/4)(x − 2) → 3x − 4y + 18 = 0 (it passes through the centre: −6 − 12 + 18 = 0).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-L03",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the circle with centre (1, 2) which touches the line 3x + 4y + 9 = 0.",
+   "ans": "The radius equals the distance of the centre from the line: r = |3(1) + 4(2) + 9|/√(9 + 16) = 20/5 = 4.\nCircle: (x − 1)² + (y − 2)² = 16, i.e. x² + y² − 2x − 4y − 11 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C8-L04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the condition that the line y = mx + c touches the circle x² + y² = a². Hence find the equations of the tangents to x² + y² = 9 which have slope 2.",
+   "ans": "The line touches the circle when the distance of the centre (0, 0) from mx − y + c = 0 equals a: |c|/√(1 + m²) = a, i.e. c² = a²(1 + m²).\nFor x² + y² = 9 (a = 3) and m = 2: c² = 9(1 + 4) = 45, so c = ±3√5.\nTangents: y = 2x + 3√5 and y = 2x − 3√5.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-L01",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the equations of the tangent and the normal to the parabola y² = 12x at the point (3, 6).",
+   "ans": "Check: 6² = 36 = 12(3), so the point is on the curve.\nDifferentiate: 2y(dy/dx) = 12, so dy/dx = 6/y = 6/6 = 1 at (3, 6).\nTangent: y − 6 = 1(x − 3) → x − y + 3 = 0.\nNormal (slope −1): y − 6 = −(x − 3) → x + y − 9 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-L02",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the equations of the tangent and the normal to the ellipse x² + 4y² = 8 at the point (2, 1).",
+   "ans": "Check: 4 + 4 = 8, so (2, 1) lies on the ellipse (x²/8 + y²/2 = 1).\nDifferentiate: 2x + 8y(dy/dx) = 0, so dy/dx = −x/(4y) = −2/4 = −1/2 at (2, 1).\nTangent: y − 1 = −(1/2)(x − 2) → x + 2y − 4 = 0.\nNormal (slope 2): y − 1 = 2(x − 2) → 2x − y − 3 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-L03",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the equations of the tangent and the normal to the hyperbola x²/4 − y²/3 = 1 at the point (4, 3).",
+   "ans": "Check: 16/4 − 9/3 = 4 − 3 = 1, so (4, 3) is on the hyperbola.\nDifferentiate: x/2 − (2y/3)(dy/dx) = 0, so dy/dx = 3x/(4y) = 12/12 = 1 at (4, 3).\nTangent: y − 3 = x − 4 → x − y − 1 = 0 (the same as xx₁/a² − yy₁/b² = 1 → x − y = 1).\nNormal (slope −1): y − 3 = −(x − 4) → x + y − 7 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C9-L04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Find the equation of the ellipse with centre at the origin and foci (±2, 0) that passes through the point (2, 3).",
+   "ans": "Let x²/a² + y²/b² = 1 with c = 2, so b² = a² − 4.\nThe point (2, 3) gives 4/a² + 9/(a² − 4) = 1 → 4(a² − 4) + 9a² = a²(a² − 4) → a⁴ − 17a² + 16 = 0 → (a² − 16)(a² − 1) = 0.\nSince a > c = 2, a² = 16 and b² = 12.\nEllipse: x²/16 + y²/12 = 1 (check: 4/16 + 9/12 = 1/4 + 3/4 = 1).",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-L01",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Solve the differential equation (x² + y²) dx − 2xy dy = 0.",
+   "ans": "dy/dx = (x² + y²)/(2xy), which is homogeneous. Put y = vx, dy/dx = v + x(dv/dx):\nv + x(dv/dx) = (1 + v²)/(2v) → x(dv/dx) = (1 − v²)/(2v).\nSeparate: 2v dv/(1 − v²) = dx/x. Integrate: −ln|1 − v²| = ln|x| + k → x(1 − v²) = c.\nPut v = y/x: x(1 − y²/x²) = c → x² − y² = cx, the general solution.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C10-L02",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "A body cools from 80 °C to 60 °C in 10 minutes in a room kept at 20 °C. Assuming Newton's law of cooling, dT/dt = −k(T − 20), find its temperature after 20 minutes.",
+   "ans": "Separate and integrate: T − 20 = A e⁻ᵏᵗ. At t = 0, T = 80, so A = 60.\nAt t = 10: 60 − 20 = 60e⁻¹⁰ᵏ, so e⁻¹⁰ᵏ = 2/3.\nAt t = 20: T − 20 = 60(e⁻¹⁰ᵏ)² = 60 × 4/9 = 26.67.\nSo T ≈ 46.7 °C after 20 minutes.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-L01",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State Euler's theorem on homogeneous functions and verify it for f(x, y) = x³ + y³ − 3x²y.",
+   "ans": "Euler's theorem: if f(x, y) is homogeneous of degree n, then x ∂f/∂x + y ∂f/∂y = nf.\nHere every term has degree 3, so n = 3.\n∂f/∂x = 3x² − 6xy; ∂f/∂y = 3y² − 3x².\nx fₓ + y fᵧ = 3x³ − 6x²y + 3y³ − 3x²y = 3x³ + 3y³ − 9x²y = 3(x³ + y³ − 3x²y) = 3f. Verified.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-L02",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "If u = sin⁻¹[(x² + y²)/(x + y)], show that x ∂u/∂x + y ∂u/∂y = tan u.",
+   "ans": "Let z = sin u = (x² + y²)/(x + y). z(tx, ty) = t z(x, y), so z is homogeneous of degree 1.\nBy Euler's theorem: x ∂z/∂x + y ∂z/∂y = z.\nBut ∂z/∂x = cos u ∂u/∂x and ∂z/∂y = cos u ∂u/∂y, so cos u (x ∂u/∂x + y ∂u/∂y) = sin u.\nHence x ∂u/∂x + y ∂u/∂y = sin u/cos u = tan u.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-L03",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "For f(x, y) = x² sin y + y eˣ, find fₓ, fᵧ, fₓₓ, fᵧᵧ and fₓᵧ, and verify that fₓᵧ = fᵧₓ.",
+   "ans": "fₓ = 2x sin y + y eˣ; fᵧ = x² cos y + eˣ.\nfₓₓ = 2 sin y + y eˣ; fᵧᵧ = −x² sin y.\nfₓᵧ = ∂/∂y(2x sin y + y eˣ) = 2x cos y + eˣ; fᵧₓ = ∂/∂x(x² cos y + eˣ) = 2x cos y + eˣ.\nSo fₓᵧ = fᵧₓ.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C11-L04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Show that u = ln(x² + y²) satisfies ∂²u/∂x² + ∂²u/∂y² = 0 for (x, y) ≠ (0, 0).",
+   "ans": "uₓ = 2x/(x² + y²). uₓₓ = [2(x² + y²) − 2x(2x)]/(x² + y²)² = (2y² − 2x²)/(x² + y²)².\nBy symmetry uᵧ = 2y/(x² + y²) and uᵧᵧ = (2x² − 2y²)/(x² + y²)².\nuₓₓ + uᵧᵧ = (2y² − 2x² + 2x² − 2y²)/(x² + y²)² = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-L01",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the Newton–Raphson method with x₀ = 2 to find the real root of x³ − 2x − 5 = 0 correct to four decimal places.",
+   "ans": "f(x) = x³ − 2x − 5, f′(x) = 3x² − 2.\nx₁ = 2 − f(2)/f′(2) = 2 − (−1)/10 = 2.1\nx₂ = 2.1 − f(2.1)/f′(2.1) = 2.1 − 0.061/11.23 ≈ 2.094568\nx₃ = 2.094568 − 0.000186/11.1616 ≈ 2.094551\nx₄ ≈ 2.094551 (no change in the first four decimals).\nRoot ≈ 2.0946.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-L02",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Approximate ∫₀¹ dx/(1 + x²) with 4 sub-intervals using (i) the trapezoidal rule and (ii) Simpson's rule. Compare both with the exact value π/4.",
+   "ans": "h = 0.25. Ordinates y = 1/(1 + x²): y₀ = 1, y₁ = 0.941176, y₂ = 0.8, y₃ = 0.64, y₄ = 0.5.\n(i) T = (0.25/2)[1 + 2(0.941176 + 0.8 + 0.64) + 0.5] = 0.125 × 6.262353 ≈ 0.782794.\n(ii) S = (0.25/3)[1 + 4(0.941176 + 0.64) + 2(0.8) + 0.5] = 0.083333 × 9.424706 ≈ 0.785392.\nExact π/4 ≈ 0.785398. Trapezoidal error ≈ 0.0026; Simpson error ≈ 0.000006, so Simpson's rule is far more accurate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-L03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 5,
+   "kind": "numerical",
+   "q": "Use the bisection method to carry out four iterations for the root of x³ − x − 1 = 0 in the interval [1, 2].",
+   "ans": "f(1) = −1 < 0, f(2) = 5 > 0.\n1: c = 1.5, f(1.5) = 0.875 > 0 → root in [1, 1.5].\n2: c = 1.25, f(1.25) = −0.296875 < 0 → root in [1.25, 1.5].\n3: c = 1.375, f(1.375) = 0.224609 > 0 → root in [1.25, 1.375].\n4: c = 1.3125, f(1.3125) = −0.051514 < 0 → root in [1.3125, 1.375].\nApproximate root ≈ 1.34375 (midpoint of the last interval); the true root is about 1.3247.",
+   "status": "draft"
+  },
+  {
+   "id": "KP12M-C12-L04",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Use Simpson's rule with six sub-intervals to evaluate ∫₀^π sin x dx approximately, and find the error.",
+   "ans": "h = π/6. Ordinates: y₀ = 0, y₁ = 0.5, y₂ = 0.866025, y₃ = 1, y₄ = 0.866025, y₅ = 0.5, y₆ = 0.\nS = (h/3)[y₀ + 4(y₁ + y₃ + y₅) + 2(y₂ + y₄) + y₆] = (π/18)[0 + 4(2) + 2(1.732051) + 0] = (π/18)(11.464102) ≈ 2.000863.\nExact value = [−cos x] from 0 to π = 2, so the error ≈ 0.00086.",
+   "status": "draft"
+  }
+ ]
+}
