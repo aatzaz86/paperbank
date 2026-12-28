@@ -180,7 +180,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
 
   const shortSection = (s: PaperSection) => (
     <section key={s.id}>
-      <div className="p-q"><span>{dual(s.title, urShortTitle(s.attempt), `${s.id.replace("Q", "")}. `)}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
+      <div className="p-q"><span>{dual(s.title, s.titleUr ?? urShortTitle(s.attempt), `${s.id.replace("Q", "")}. `)}</span><span className="mk">({s.attempt} × {s.marksEach} = {s.attempt * s.marksEach})</span></div>
       <ol className="roman cols2">
         {slotOrder(s, set, paper.seed).map((sl, n) => {
           const q = get(sl.pick);

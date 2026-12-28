@@ -124,7 +124,7 @@ export function App() {
       return buildLangCustom(pattern, catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short) }, seed);
     if (view === "custom")
       return buildCustomPaper(catalog, { mcq: sortByChapter(picks.mcq), short: sortByChapter(picks.short), long: picks.long }, opts, seed, book.cls, book.subject);
-    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed, typeChs, longSameChapter(pattern)), testOpts, seed, book.cls, book.subject);
+    if (view === "test") return buildCustomPaper(catalog, pickTest(catalog, testChs, testSize, seed, typeChs, longSameChapter(pattern), testOpts), testOpts, seed, book.cls, book.subject);
     if ((view === "oldpaper" || view === "remix") && oldId) {
       const op = catalog.oldPapers.find((p) => p.id === oldId);
       if (!op) return null;

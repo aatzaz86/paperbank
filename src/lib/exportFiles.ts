@@ -420,7 +420,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
     body.push(...heading("Part II: Subjective", UR.subjective, isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`));
     if (shorts.length) body.push(...heading("Section I", UR.sectionI));
     for (const s of shorts) {
-      body.push(...heading(`${s.id.replace("Q", "")}. ${s.title}`, `${s.id.replace("Q", "")}. ${urShortTitle(s.attempt)}`, marksOf(s)));
+      body.push(...heading(`${s.id.replace("Q", "")}. ${s.title}`, `${s.id.replace("Q", "")}. ${s.titleUr ?? urShortTitle(s.attempt)}`, marksOf(s)));
       slotOrder(s, set, paper.seed).forEach((sl, n) => {
         const q = sl.pick ? index.get(sl.pick) : undefined;
         if (q) body.push(...qParas(`(${romanNo(n)}) `, q.q, { indent: 280 }));

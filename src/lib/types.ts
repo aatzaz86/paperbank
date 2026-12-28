@@ -66,12 +66,19 @@ export interface McqOrShortSection {
   given: number;
   attempt: number;
   from_chapters: Record<string, number>;
+  /** Only questions of this kind fill the section (Balochistan biology: "term" = define the term, 2 marks). */
+  kind?: string;
+  /** Printed heading when the board words it differently from "Write short answers to any N questions." */
+  title?: string;
+  title_ur?: string;
 }
 
 export interface LongPart {
   label: "a" | "b";
   chapters: number[];
   marks: number;
+  /** Only long questions of this kind fill the part (Balochistan physics: descriptive 5-mark vs numerical 4-mark questions). */
+  kind?: "descriptive" | "numerical";
 }
 
 export interface LongSection {
@@ -148,6 +155,8 @@ export interface Slot {
   ch: number; // chapter this slot must come from
   part?: "a" | "b";
   kind?: string; // long: "descriptive" | "numerical"; language task: the task kind
+  /** Only questions of this kind may fill the slot (set from the pattern's kind). */
+  only?: string;
   units?: number[]; // language task: the units this slot may come from
   marks: number;
   pick: string | null; // question id, or null when the bank has none left
@@ -158,6 +167,8 @@ export interface PaperSection {
   part: "objective" | "subjective";
   type: QuestionType;
   title: string;
+  /** Urdu heading when the section has its own title (else the usual Urdu short-question heading). */
+  titleUr?: string;
   instruction: string;
   given: number;
   attempt: number;

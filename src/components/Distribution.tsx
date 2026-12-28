@@ -18,8 +18,15 @@ export function Distribution({ paper, index, unitWord = "Chapter" }: { paper: Pa
   const objMarks = obj.reduce((n, s) => n + s.attempt * s.marksEach, 0);
   const otherMarks = others.reduce((n, s) => n + s.attempt * s.marksEach, 0);
   const longEach = longs[0]?.marksEach ?? 0;
-  const longAttempt = longEach ? Math.round((paper.totalMarks - objMarks - otherMarks) / longEach) : 0;
-  const longMarks = longAttempt * longEach;
+  // long blocks with their own marks (Balochistan Class 10 physics: any 3 at 5 marks, then any 3 numericals at 4)
+  const blocks = [...new Set(longs.map((s) => `${s.instruction}|${s.marksEach}`))].map((k) => {
+    const secs = longs.filter((s) => `${s.instruction}|${s.marksEach}` === k);
+    const n = Number(/any (\d+)/i.exec(secs[0].instruction)?.[1] ?? 0);
+    return { secs, each: secs[0].marksEach, attempt: n };
+  });
+  const mixed = new Set(longs.map((s) => s.marksEach)).size > 1 && blocks.every((b) => b.attempt > 0);
+  const longAttempt = mixed ? blocks.reduce((n, b) => n + b.attempt, 0) : longEach ? Math.round((paper.totalMarks - objMarks - otherMarks) / longEach) : 0;
+  const longMarks = mixed ? blocks.reduce((n, b) => n + b.attempt * b.each, 0) : longAttempt * longEach;
   const shortMarks = others.filter((s) => s.type === "short").reduce((n, s) => n + s.attempt * s.marksEach, 0);
   const lang = paper.layout === "lang";
   const name = (s: PaperSection) => (lang ? s.label ?? s.id : s.id);
@@ -39,7 +46,7 @@ export function Distribution({ paper, index, unitWord = "Chapter" }: { paper: Pa
       <summary>
         <b>Paper plan: {paper.totalMarks} marks</b>
         {" — "}Objective {objMarks}
-        {lang ? <> · Subjective {paper.totalMarks - objMarks}</> : <> · Short {shortMarks}{longs.length ? <> · Long {longMarks} ({longAttempt} of {longs.length} × {longEach})</> : null}</>}
+        {lang ? <> · Subjective {paper.totalMarks - objMarks}</> : <> · Short {shortMarks}{longs.length ? <> · Long {longMarks} ({mixed ? blocks.map((b) => `${b.attempt} of ${b.secs.length} × ${b.each}`).join(" + ") : `${longAttempt} of ${longs.length} × ${longEach}`})</> : null}</>}
         {" · "}Time {paper.time.objective_min} + {paper.time.subjective_min} min
       </summary>
       <table>
@@ -47,7 +54,17 @@ export function Distribution({ paper, index, unitWord = "Chapter" }: { paper: Pa
         <tbody>
           {obj.map(row)}
           {others.map(row)}
-          {longs.length > 0 && (
+          {mixed && blocks.map((b) => (
+            <tr key={b.secs[0].id}>
+              <td>{b.secs.map((s) => s.id).join(", ")}</td>
+              <td>Long questions</td>
+              <td>{b.attempt} of {b.secs.length}</td>
+              <td>{b.each}</td>
+              <td>{b.attempt * b.each}</td>
+              <td>{b.secs.map((s) => `${s.id}: ${chList(chOf(s)).replace(/ ×\d+/g, "")}`).join(" · ")}</td>
+            </tr>
+          ))}
+          {!mixed && longs.length > 0 && (
             <tr>
               <td>{longs.map((s) => s.id).join(", ")}</td>
               <td>Long questions</td>

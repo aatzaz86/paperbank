@@ -168,6 +168,9 @@ import topicsBqChem10 from "@/data/topics-balochistan-10-chemistry.json";
 import topicsBqPs10 from "@/data/topics-balochistan-10-pakstudies.json";
 import topicsBqIsl10 from "@/data/topics-balochistan-10-islamiat.json";
 import topicsBqEng10 from "@/data/topics-balochistan-10-english.json";
+import topicsBqPhys10 from "@/data/topics-balochistan-10-physics.json";
+import topicsBqBio10 from "@/data/topics-balochistan-10-biology.json";
+import topicsBqMath10 from "@/data/topics-balochistan-10-mathematics.json";
 import topicsBqBio11 from "@/data/topics-balochistan-11-biology.json";
 import topicsBqMath11 from "@/data/topics-balochistan-11-mathematics.json";
 import topicsBqEng11 from "@/data/topics-balochistan-11-english.json";
@@ -263,6 +266,9 @@ import urBqCs9 from "@/data/urdu/balochistan-9-computer.json";
 import urBqPs9 from "@/data/urdu/balochistan-9-pakstudies.json";
 import urBqChem10 from "@/data/urdu/balochistan-10-chemistry.json";
 import urBqPs10 from "@/data/urdu/balochistan-10-pakstudies.json";
+import urBqPhys10 from "@/data/urdu/balochistan-10-physics.json";
+import urBqBio10 from "@/data/urdu/balochistan-10-biology.json";
+import urBqMath10 from "@/data/urdu/balochistan-10-mathematics.json";
 import { getBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
@@ -849,6 +855,21 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsBqEng10 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
+  },
+  "balochistan-10-physics": {
+    topics: (topicsBqPhys10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urBqPhys10 as Record<string, string>,
+  },
+  "balochistan-10-biology": {
+    topics: (topicsBqBio10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urBqBio10 as Record<string, string>,
+  },
+  "balochistan-10-mathematics": {
+    topics: (topicsBqMath10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urBqMath10 as Record<string, string>,
   },
   "balochistan-11-biology": {
     topics: (topicsBqBio11 as { chapters: Record<string, Topic[]> }).chapters,

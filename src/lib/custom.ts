@@ -3,7 +3,7 @@ import type { Catalog } from "./catalog";
 import { liveTopicKeys, poolFor, similar, dropDuplicateMcqs } from "./catalog";
 import { rng, shuffle } from "./generator";
 import { getPattern } from "./bank";
-import type { BoardPattern, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
+import type { BoardPattern, LongSection, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
 
 /** One long question as the teacher built it: a part (a) and a part (b), either may be empty. */
 export interface LongPick {
@@ -37,7 +37,9 @@ export interface CustomOptions {
   shortGroupSize: number; // short questions per section, like the board's groups of 8
   shortAttemptPerGroup: number;
   /** Board short sections of different sizes (Pakistan Studies: 12/8, 12/8, 13/9); used first, then shortGroupSize. */
-  shortGroups?: { given: number; attempt: number }[];
+  shortGroups?: { given: number; attempt: number; marks?: number; kind?: string; title?: string; titleUr?: string }[];
+  /** Board long-question blocks of different marks (Balochistan Class 10 physics: any 3 of 5 at 5 marks, any 3 of 4 numericals at 4). */
+  longGroups?: { given: number; attempt: number; marks: number; kind?: string; chapters?: number[] }[];
   /** Marks of one short question (Punjab 2; Sindh 3). */
   shortMarks?: number;
   longAttempt: number;
@@ -91,14 +93,47 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
     const grp = opts.shortGroups?.[k];
     const ids = picks.short.slice(g, g + Math.max(1, grp?.given ?? size));
     const attempt = Math.min(ids.length, Math.max(1, grp?.attempt ?? opts.shortAttemptPerGroup));
+    const marks = grp?.marks ?? opts.shortMarks ?? 2;
     sections.push({
-      id: `Q${qn++}`, part: "subjective", type: "short", title: `Write short answers to any ${attempt} questions.`, instruction: "",
-      given: ids.length, attempt, marksEach: opts.shortMarks ?? 2,
-      slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks: opts.shortMarks ?? 2, pick: id })),
+      id: `Q${qn++}`, part: "subjective", type: "short", title: grp?.title ?? `Write short answers to any ${attempt} questions.`, instruction: "",
+      ...(grp?.titleUr ? { titleUr: grp.titleUr } : {}),
+      given: ids.length, attempt, marksEach: marks,
+      slots: ids.map((id, i) => ({ key: `S-${g + i}`, type: "short", ch: chOf(cat.byId.get(id)), marks, pick: id, ...(grp?.kind ? { only: grp.kind } : {}) })),
     });
     g += ids.length;
   }
   const longs = picks.long.filter((p) => p.a || p.b);
+  if (opts.longGroups?.length) {
+    // board blocks of whole long questions with their own marks (any 3 of 5 at 5 marks, then any 3 of 4 at 4 marks)
+    let total = 0;
+    for (const s of sections) total += s.attempt * s.marksEach;
+    let k = 0;
+    const named = opts.longGroups.length > 1;
+    for (const g of opts.longGroups) {
+      const mine = longs.slice(k, k + g.given);
+      k += mine.length;
+      if (!mine.length) continue;
+      const attempt = Math.min(mine.length, Math.max(1, g.attempt));
+      const first = qn;
+      const ins = named && mine.length > 1 ? `Attempt any ${attempt} of questions ${first}–${first + mine.length - 1}` : `Attempt any ${attempt} of ${mine.length}`;
+      for (const [i, pair] of mine.entries()) {
+        const id = (pair.a ?? pair.b)!;
+        const it = cat.byId.get(id);
+        sections.push({
+          id: `Q${qn++}`, part: "subjective", type: "long", title: "", instruction: ins, given: 1, attempt: 1, marksEach: g.marks,
+          slots: [{ key: `L-${k - mine.length + i}-a`, type: "long", ch: chOf(it), part: "a", marks: g.marks, pick: id, ...(g.kind ? { only: g.kind } : {}) }],
+        });
+      }
+      total += attempt * g.marks;
+    }
+    return {
+      seed, mode: "chapter", subject, cls,
+      chapters: [...new Set(sections.flatMap((s) => s.slots.map((x) => x.ch)).filter(Boolean))].sort((a, b) => a - b),
+      sections, totalMarks: total,
+      time: { objective_min: opts.objectiveMin, subjective_min: opts.subjectiveMin },
+      warnings: [],
+    };
+  }
   const longAttempt = Math.min(longs.length, Math.max(1, opts.longAttempt));
   longs.forEach((pair, i) => {
     const slots: Slot[] = (["a", "b"] as const).filter((part) => pair[part]).map((part) => {
@@ -140,7 +175,7 @@ export function swapCustom(paper: Paper, cat: Catalog, topicKeys: Set<string>, s
     ...s,
     slots: s.slots.map((sl) => {
       if (sl.key !== slotKey) return sl;
-      const pool = poolFor(cat, topicKeys, sl.type).filter((i) => !used.has(i.id) && (sl.type !== "long" || i.part === sl.part));
+      const pool = poolFor(cat, topicKeys, sl.type).filter((i) => !used.has(i.id) && (sl.type !== "long" || i.part === sl.part) && (!sl.only || i.kind === sl.only));
       const same = pool.filter((i) => i.ch === sl.ch);
       const from = same.length ? same : pool;
       if (!from.length) return sl;
@@ -161,7 +196,7 @@ export function customSlotChoices(cat: Catalog, paper: Paper, slotKey: string): 
   for (const s of paper.sections) {
     const sl = s.slots.find((x) => x.key === slotKey);
     if (sl && sl.pick) {
-      const pool = poolFor(cat, liveTopicKeys(cat), sl.type).filter((i) => i.ch === sl.ch && (sl.type !== "long" || i.part === sl.part) && !used.has(i.id));
+      const pool = poolFor(cat, liveTopicKeys(cat), sl.type).filter((i) => i.ch === sl.ch && (sl.type !== "long" || i.part === sl.part) && (!sl.only || i.kind === sl.only) && !used.has(i.id));
       return pool.length ? pool : [cat.byId.get(sl.pick)!].filter(Boolean);
     }
   }
@@ -323,7 +358,7 @@ export type TypeChapters = Partial<Record<"mcq" | "short" | "long", number[]>>;
 export const longSameChapter = (pattern?: BoardPattern) =>
   !!pattern?.sections.some((s) => s.type === "long" && /same chapter/.test((s as { rule?: string }).rule ?? ""));
 
-export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number, byType: TypeChapters = {}, sameChapter = false): Picks {
+export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed: number, byType: TypeChapters = {}, sameChapter = false, opts?: CustomOptions): Picks {
   const rand = rng(seed);
   const chaptersFor = (t: keyof TypeChapters) => {
     const own = (byType[t] ?? []).filter((c) => chapters.includes(c));
@@ -361,6 +396,21 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
     return [...got, ...spread(poolFor(cat, all, kind).filter((i) => keep(i) && !ids.has(i.id)), n - got.length)];
   };
   const mcq = fill("mcq", "mcq", size.mcq).map((i) => i.id);
+  const byCh = (ids: string[]) => [...ids].sort((x, y) => (cat.byId.get(x)!.ch ?? 0) - (cat.byId.get(y)!.ch ?? 0));
+  // board blocks with their own kind of question (biology: define 4 terms, then 10 short questions; physics: 5-mark
+  // descriptive and 4-mark numerical long questions): each block is filled on its own and keeps its place
+  const grouped = !!opts && (!!opts.longGroups?.length || !!opts.shortGroups?.some((g) => g.kind));
+  if (grouped) {
+    const chosen = new Set<string>();
+    const take = (l: QItem[]) => { l.forEach((i) => chosen.add(i.id)); return l; };
+    const shortIds = !size.short ? [] : opts!.shortGroups?.length
+      ? opts!.shortGroups.flatMap((g) => byCh(take(fill("short", "short", g.given, (i) => !chosen.has(i.id) && (!g.kind || i.kind === g.kind))).map((i) => i.id)))
+      : byCh(fill("short", "short", size.short).map((i) => i.id));
+    const longPicks: LongPick[] = !size.long ? [] : opts!.longGroups?.length
+      ? opts!.longGroups.flatMap((g) => byCh(take(fill("long", "long", g.given, (i) => !chosen.has(i.id) && i.part === "a" && (!g.kind || i.kind === g.kind) && (!g.chapters || g.chapters.includes(i.ch ?? 0)))).map((i) => i.id)).map((id) => ({ a: id, b: null })))
+      : fill("long", "long", size.long, (i) => i.part === "a").map((i) => ({ a: i.id, b: null }));
+    return { mcq: byCh(mcq), short: shortIds, long: longPicks };
+  }
   const short = fill("short", "short", size.short).map((i) => i.id);
   const longPool = poolFor(cat, all, "long");
   const as = fill("long", "long", size.long, (i) => i.part === "a");
@@ -403,15 +453,19 @@ export function pickTest(cat: Catalog, chapters: number[], size: TestSize, seed:
 // ---------- per-subject rules taken from the board pattern (e.g. maths: short questions in groups of 9, attempt 6)
 
 
+/** The paper's main short-question block (Balochistan biology also has a small "define these terms" block). */
+const mainShort = (pattern: BoardPattern) =>
+  (pattern.sections.find((x) => x.type === "short" && (x as McqOrShortSection).kind !== "term") ?? pattern.sections.find((x) => x.type === "short")) as McqOrShortSection | undefined;
+
 export function shortRuleOf(pattern: BoardPattern): { group: number; attempt: number } {
-  const s = pattern.sections.find((x) => x.type === "short") as McqOrShortSection | undefined;
+  const s = mainShort(pattern);
   return s ? { group: s.given, attempt: s.attempt } : { group: 8, attempt: 5 };
 }
 
 /** Paper rules for a subject: short-question groups follow the board pattern. */
 export function optionsFor(pattern: BoardPattern, base: CustomOptions): CustomOptions {
   const r = shortRuleOf(pattern);
-  const sm = (pattern.sections.find((x) => x.type === "short") as McqOrShortSection | undefined)?.marks_each;
+  const sm = mainShort(pattern)?.marks_each;
   return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt, ...(sm && sm !== 2 ? { shortMarks: sm } : {}) };
 }
 
@@ -432,7 +486,17 @@ export function testSetupFor(pattern: BoardPattern, scope: TestScope): { size: T
     // half book and full book are both full papers (the subject's full marks), like the board paper
     { mcq: mcqGiven, short: uneven ? shorts.reduce((n, x) => n + x.given, 0) : 3 * r.group, long: longs };
   const opts = optionsFor(pattern, { ...TEST_OPTIONS[scope], longAttempt: scope === "chapter" && !noLong ? TEST_OPTIONS.chapter.longAttempt : longAttempt });
-  if (uneven && scope !== "chapter") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt }));
+  if (uneven && scope !== "chapter") opts.shortGroups = shorts.map((x) => ({ given: x.given, attempt: x.attempt, marks: x.marks_each, ...(x.kind ? { kind: x.kind } : {}), ...(x.title ? { title: x.title } : {}), ...(x.title_ur ? { titleUr: x.title_ur } : {}) }));
+  // long blocks of different marks or kinds: a half- or full-book test keeps them as the board has them
+  const longSecs = pattern.sections.filter((x) => x.type === "long") as LongSection[];
+  const mixed = new Set(longSecs.map((x) => `${x.marks_each}|${x.parts[0]?.kind ?? ""}`)).size > 1;
+  if (mixed && scope !== "chapter") {
+    opts.longGroups = Object.values(pattern.choice_groups ?? {}).map((g) => {
+      const secs = longSecs.filter((x) => g.of.includes(x.id));
+      return { given: secs.length, attempt: g.attempt, marks: secs[0].marks_each, ...(secs[0].parts[0]?.kind ? { kind: secs[0].parts[0].kind } : {}), chapters: [...new Set(secs.flatMap((x) => x.parts.flatMap((p) => p.chapters)))] };
+    });
+    size.long = opts.longGroups.reduce((n, g) => n + g.given, 0);
+  }
   // computer: every test is laid out like the board paper (10 MCQs, three groups of 6 short attempt 4, long 2 of 3 = 50 marks)
   if (longSameChapter(pattern) && scope === "chapter") {
     Object.assign(size, { mcq: mcqGiven, short: 3 * r.group, long: longs });
