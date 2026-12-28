@@ -381,8 +381,200 @@ def ps10():
                          "KP boards SSC Pakistan Studies Grade-10 (BISE Peshawar/Malakand); KPTBB Pakistan Studies 10 (National Curriculum 2006)")
 
 
+# ═══════════════════════ CLASS 11 and 12 (HSSC-I / HSSC-II) ═══════════════════════
+# KP boards set HSSC papers on the same SLO-based assessment as SSC. Layout and per-chapter counts come from the
+# BISE Peshawar model papers 2024 and their Tables of Specification (bisep.edu.pk/downloads/hssc/ModelPapers2024/):
+# science 85 = 18 MCQ + any 10 of 13 RRQ x4 + any 3 of 4 ERQ x9, each ERQ in two parts (5 + 4);
+# mathematics 100 = 20 MCQ + any 10 of 13 RRQ x5 + any 3 of 4 ERQ x10 (5 + 5); computer 75 = 15 MCQ + any 9 of 12 x4 +
+# any 3 of 4 whole ERQs x8. In the model papers the 4-mark part sometimes comes first; we always print the 5-mark part
+# as (a) so every bank keeps one mark value per part.
+
+def inter_paper(subject, label, cls, units, total, mcq, short, short_attempt, short_mark, longs, long_attempt,
+                a_marks, b_marks, source, same=False, time=(20, 160), excluded=()):
+    """longs: list of (chapters for part a, chapters for part b), one entry per ERQ."""
+    short_given = sum(short.values())
+    long_mark = a_marks + b_marks
+    assert sum(mcq.values()) + short_attempt * short_mark + long_attempt * long_mark == total, "marks do not add up"
+    secs = [{"id": "Q1", "part": "objective", "type": "mcq", "marks_each": 1, "given": sum(mcq.values()), "attempt": sum(mcq.values()),
+             "from_chapters": {str(k): v for k, v in mcq.items() if v}},
+            {"id": "Q2", "part": "subjective", "type": "short", "marks_each": short_mark, "given": short_given, "attempt": short_attempt,
+             "from_chapters": {str(k): v for k, v in short.items() if v}}]
+    rule = "one question from one chapter: parts (a) and (b) from the same chapter" if same else "parts (a) and (b) from different chapters"
+    for i, (ca, cb) in enumerate(longs, 3):
+        secs.append({"id": f"Q{i}", "part": "subjective", "type": "long", "group": "long",
+                     "parts": [{"label": "a", "chapters": ca, "marks": a_marks}, {"label": "b", "chapters": cb, "marks": b_marks}],
+                     "marks_each": long_mark, "rule": rule})
+    return {"subject": subject, "label": label, "class": cls, "total": total, "time": {"objective_min": time[0], "subjective_min": time[1]},
+            "source": source, "chapters": [{"no": n, "name": t, "excluded": n in excluded} for n, t in units], "sections": secs,
+            "choice_groups": {"long": {"attempt": long_attempt, "of": [s["id"] for s in secs if s["type"] == "long"]}}}
+
+
+PH11_UNITS = [(1, "Measurement"), (2, "Vectors and Equilibrium"), (3, "Forces and Motion"), (4, "Work and Energy"),
+              (5, "Rotational and Circular Motion"), (6, "Fluid Dynamics"), (7, "Oscillations"), (8, "Waves"),
+              (9, "Physical Optics"), (10, "Thermodynamics")]
+
+
+def ph11():
+    # BISE Peshawar ToS Physics 1st Year: MCQ {1:1,2:3,3:3,4:3,5:3,6..10:1}; RRQ {1:2,2:2,4:2,6:2,8:3,9:2};
+    # ERQ ch 3, 5, 7, 10 (model paper: projectile, centripetal, SHM/pendulum, thermodynamics), (a) 5 + (b) 4 same chapter.
+    mcq = {1: 1, 2: 3, 3: 3, 4: 3, 5: 3, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1}
+    short = {1: 2, 2: 2, 4: 2, 6: 2, 8: 3, 9: 2}
+    return inter_paper("physics", "Physics", 11, PH11_UNITS, 85, mcq, short, 10, 4,
+                       [([3], [3]), ([5], [5]), ([7], [7]), ([10], [10])], 3, 5, 4,
+                       "BISE Peshawar HSSC model paper Physics Grade XI (2024) and Table of Specification; KPTBB Physics 11", same=True)
+
+
+PH12_UNITS = [(11, "Electrostatics"), (12, "Current Electricity"), (13, "Electromagnetism"), (14, "Electromagnetic Induction"),
+              (15, "Alternating Current"), (16, "Physics of Solids"), (17, "Electronics"), (18, "Dawn of Modern Physics"),
+              (19, "Atomic Spectra"), (20, "Nuclear Physics")]
+
+
+def ph12():
+    # BISE Peshawar ToS Physics Grade 12: MCQ {11:3,12:2,13:1,14:1,15:2,16:3,17:1,18:2,19:2,20:1};
+    # RRQ {12:2,14:3,16:1,17:2,19:2,20:3}; ERQ ch 11, 13, 15, 18, (a) 5 + (b) 4 same chapter.
+    mcq = {11: 3, 12: 2, 13: 1, 14: 1, 15: 2, 16: 3, 17: 1, 18: 2, 19: 2, 20: 1}
+    short = {12: 2, 14: 3, 16: 1, 17: 2, 19: 2, 20: 3}
+    return inter_paper("physics", "Physics", 12, PH12_UNITS, 85, mcq, short, 10, 4,
+                       [([11], [11]), ([13], [13]), ([15], [15]), ([18], [18])], 3, 5, 4,
+                       "BISE Peshawar HSSC model paper Physics Grade 12 (2024), marking scheme and Table of Specification; KPTBB Physics 12", same=True)
+
+
+CH11_UNITS = [(1, "Stoichiometry"), (2, "Atomic Structure"), (3, "Theories of Covalent Bonding and Shapes of Molecules"),
+              (4, "States of Matter I: Gases"), (5, "States of Matter II: Liquids"), (6, "States of Matter III: Solids"),
+              (7, "Chemical Equilibrium"), (8, "Acids, Bases and Salts"), (9, "Chemical Kinetics"), (10, "Solutions and Colloids"),
+              (11, "Thermochemistry"), (12, "Electrochemistry")]
+
+
+def ch11():
+    # BISE Peshawar ToS Chemistry 1st Year: MCQ {1:1,2:1,3:2,4:1,5:2,6:3,7:2,8:2,9:1,10:1,11:1,12:1};
+    # RRQ {1:2,2:1,3:1,4:2,5:2,8:1,9:1,10:1,11:1,12:1}; ERQ parts: 5-mark from ch 3, 6, 7, 10 and 4-mark from ch 2, 4, 11, 12
+    # (model paper: Q2 atomic radius | molecular shapes, Q3 gases | solids, Q4 thermochemistry | equilibrium, Q5 colligative | redox).
+    mcq = {1: 1, 2: 1, 3: 2, 4: 1, 5: 2, 6: 3, 7: 2, 8: 2, 9: 1, 10: 1, 11: 1, 12: 1}
+    short = {1: 2, 2: 1, 3: 1, 4: 2, 5: 2, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1}
+    return inter_paper("chemistry", "Chemistry", 11, CH11_UNITS, 85, mcq, short, 10, 4,
+                       [([3], [2]), ([6], [4]), ([7], [11]), ([10], [12])], 3, 5, 4,
+                       "BISE Peshawar HSSC model paper Chemistry 1st Year (2024) and Table of Specification; KPTBB Chemistry 11")
+
+
+CH12_UNITS = [(13, "s- and p-Block Elements"), (14, "d- and f-Block Elements"), (15, "Organic Compounds"), (16, "Hydrocarbons"),
+              (17, "Alkyl Halides and Amines"), (18, "Alcohols, Phenols and Ethers"), (19, "Carbonyl Compounds I: Aldehydes and Ketones"),
+              (20, "Carbonyl Compounds II: Carboxylic Acids and Functional Derivatives"), (21, "Biochemistry"),
+              (22, "Industrial Chemistry"), (23, "Environmental Chemistry"), (24, "Analytical Chemistry")]
+
+
+def ch12():
+    # BISE Peshawar Chemistry Grade 12 model paper (2024); its ToS file was not readable, so counts follow the model paper:
+    # MCQ {13:3,14:1,15:2,16:1,17:1,18:2,19:1,20:1,21:2,22:1,23:2,24:1}; RRQ {13:3,15:2,16:1,17:1,18:1,20:1,21:1,22:1,24:2};
+    # ERQ Q3 halogens | coordination names, Q4 alkanes | E1/E2, Q5 alcohols/phenols | carbonyl isomerism, Q6 spectroscopy | atmosphere.
+    mcq = {13: 3, 14: 1, 15: 2, 16: 1, 17: 1, 18: 2, 19: 1, 20: 1, 21: 2, 22: 1, 23: 2, 24: 1}
+    short = {13: 3, 15: 2, 16: 1, 17: 1, 18: 1, 20: 1, 21: 1, 22: 1, 24: 2}
+    return inter_paper("chemistry", "Chemistry", 12, CH12_UNITS, 85, mcq, short, 10, 4,
+                       [([13], [14]), ([16], [17]), ([18], [19]), ([24], [23])], 3, 5, 4,
+                       "BISE Peshawar HSSC model paper Chemistry Grade 12 (2024); KPTBB Chemistry 12")
+
+
+BIO11_UNITS = [(1, "Cell Structure and Function"), (2, "Biological Molecules"), (3, "Enzymes"), (4, "Bioenergetics"),
+               (5, "Acellular Life"), (6, "Prokaryotes"), (7, "Protists and Fungi"), (8, "Diversity among Plants"),
+               (9, "Diversity among Animals"), (10, "Form and Functions in Plants"), (11, "Digestion"), (12, "Circulation"),
+               (13, "Immunity")]
+
+
+def bio11():
+    # BISE Peshawar ToS Biology XI: MCQ {1:2,2:2,3:1,4:2,5:1,6:2,7:1,8:1,9:1,10:2,11:1,12:1,13:1}; RRQ one per chapter;
+    # ERQ parts: 5-mark from ch 2, 6, 9, 10 and 4-mark from ch 1, 3, 4, 12 (model paper Q2 1|2, Q3 3|6, Q4 4|9, Q5 10|12).
+    mcq = {1: 2, 2: 2, 3: 1, 4: 2, 5: 1, 6: 2, 7: 1, 8: 1, 9: 1, 10: 2, 11: 1, 12: 1, 13: 1}
+    short = {c: 1 for c in range(1, 14)}
+    return inter_paper("biology", "Biology", 11, BIO11_UNITS, 85, mcq, short, 10, 4,
+                       [([2], [1]), ([6], [3]), ([9], [4]), ([10], [12])], 3, 5, 4,
+                       "BISE Peshawar HSSC model paper Biology Class XI (2024) and Table of Specification; KPTBB Biology 11")
+
+
+BIO12_UNITS = [(14, "Respiration"), (15, "Homeostasis"), (16, "Support and Movement"), (17, "Nervous Coordination"),
+               (18, "Chemical Coordination"), (19, "Behaviour"), (20, "Reproduction"), (21, "Development and Ageing"),
+               (22, "Inheritance"), (23, "Chromosomes and DNA"), (24, "Evolution"), (25, "Man and His Environment"),
+               (26, "Biotechnology"), (27, "Biology and Human Welfare")]
+
+
+def bio12():
+    # BISE Peshawar Biology Grade 12 model paper (2024); its ToS file was not readable, so counts follow the model paper:
+    # MCQ {14:2,15:1,16:1,17:2,19:1,20:1,21:2,22:2,23:2,24:1,25:1,26:2}; RRQ one per chapter except 21;
+    # ERQ Q3 respiration | homeostasis, Q4 support | behaviour, Q5 nervous | development, Q6 chromosomes and DNA | inheritance.
+    mcq = {14: 2, 15: 1, 16: 1, 17: 2, 18: 0, 19: 1, 20: 1, 21: 2, 22: 2, 23: 2, 24: 1, 25: 1, 26: 2, 27: 0}
+    short = {c: 1 for c in range(14, 28) if c != 21}
+    return inter_paper("biology", "Biology", 12, BIO12_UNITS, 85, mcq, short, 10, 4,
+                       [([14], [15]), ([16], [19]), ([17], [21]), ([23], [22])], 3, 5, 4,
+                       "BISE Peshawar HSSC model paper Biology Grade 12 (2024); KPTBB Biology 12")
+
+
+M11_UNITS = [(1, "Complex Numbers"), (2, "Matrices and Determinants"), (3, "Vectors"), (4, "Sequences and Series"),
+             (5, "Miscellaneous Series"), (6, "Permutation, Combination and Probability"), (7, "Mathematical Induction and Binomial Theorem"),
+             (8, "Functions and Graphs"), (9, "Linear Programming"), (10, "Trigonometric Identities of Sum and Difference of Angles"),
+             (11, "Application of Trigonometry"), (12, "Graphs of Trigonometric and Inverse Trigonometric Functions and Solution of Trigonometric Equations")]
+
+
+def math11():
+    # BISE Peshawar ToS Maths 11: MCQ {1:1,2:3,3:2,4:1,5:1,6:2,7:2,8:2,9:1,10:2,11:1,12:2}; RRQ (5 marks) all but ch 9
+    # (2 each from ch 2, 3); ERQ parts (5 + 5) from ch 1, 2, 3, 4, 6, 9, 11, 12 (model paper Q2 11|2, Q3 4|9, Q4 3|1, Q5 6|12).
+    mcq = {1: 1, 2: 3, 3: 2, 4: 1, 5: 1, 6: 2, 7: 2, 8: 2, 9: 1, 10: 2, 11: 1, 12: 2}
+    short = {1: 1, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 10: 1, 11: 1, 12: 1}
+    return inter_paper("mathematics", "Mathematics", 11, M11_UNITS, 100, mcq, short, 10, 5,
+                       [([11], [2]), ([4], [9]), ([3], [1]), ([6], [12])], 3, 5, 5,
+                       "BISE Peshawar HSSC model paper Mathematics 1st Year (2024) and Table of Specification; KPTBB Mathematics 11")
+
+
+M12_UNITS = [(1, "Introduction to Symbolic Package: Maple"), (2, "Functions and Limits"), (3, "Differentiation"),
+             (4, "Higher Order Derivatives and Applications"), (5, "Differentiation of Vector Functions"), (6, "Integration"),
+             (7, "Plane Analytic Geometry: Straight Line"), (8, "Conics I"), (9, "Conics II"), (10, "Differential Equations"),
+             (11, "Partial Differentiation"), (12, "Introduction to Numerical Methods")]
+
+
+def math12():
+    # BISE Peshawar ToS Mathematics Class 12: unit 1 (Maple) has 0% weight; MCQ {2:2,3:2,4:1,5:1,6:4,7:2,8:1,9:2,10:2,11:1,12:2};
+    # RRQ {2:1,3:1,4:1,5:1,6:2,7:2,8:1,9:2,10:1,12:1}; ERQ parts from ch 2, 3, 6, 7, 8, 9, 11, 12
+    # (model paper Q3 2|3, Q4 6|7, Q5 9|8, Q6 11|12).
+    mcq = {2: 2, 3: 2, 4: 1, 5: 1, 6: 4, 7: 2, 8: 1, 9: 2, 10: 2, 11: 1, 12: 2}
+    short = {2: 1, 3: 1, 4: 1, 5: 1, 6: 2, 7: 2, 8: 1, 9: 2, 10: 1, 12: 1}
+    return inter_paper("mathematics", "Mathematics", 12, M12_UNITS, 100, mcq, short, 10, 5,
+                       [([2], [3]), ([6], [7]), ([9], [8]), ([11], [12])], 3, 5, 5,
+                       "BISE Peshawar HSSC model paper Mathematics Class 12 (2024) and Table of Specification; KPTBB Mathematics 12",
+                       excluded=(1,))
+
+
+CS11_UNITS = [(1, "Overview of Computer System"), (2, "Computer Memory"), (3, "Central Processing Unit"), (4, "Inside System Unit"),
+              (5, "Network Communication and Protocols"), (6, "Wireless Communications"), (7, "Database Fundamentals"),
+              (8, "Database Development")]
+
+
+def cs11():
+    # BISE Peshawar ToS Computer Science 1st Year: 75 marks. MCQ {1:2,2:2,3:2,4:2,5:3,6:1,7:1,8:2};
+    # RRQ {1:1,2:2,3:1,4:2,5:1,6:2,7:2,8:1} attempt 9 of 12 x4; ERQ whole 8-mark questions from units 1, 3, 5, 7, attempt 3.
+    mcq = {1: 2, 2: 2, 3: 2, 4: 2, 5: 3, 6: 1, 7: 1, 8: 2}
+    short = {1: 1, 2: 2, 3: 1, 4: 2, 5: 1, 6: 2, 7: 2, 8: 1}
+    return chapter_paper("computer", "Computer Science", 11, CS11_UNITS, 75, mcq, short, 12, 9, 4,
+                         [[1], [3], [5], [7]], 3, 8,
+                         "BISE Peshawar HSSC model paper Computer Science 1st Year (2024) and Table of Specification; KPTBB Computer Science 11",
+                         time=(15, 165))
+
+
+CS12_UNITS = [(1, "Operating System"), (2, "System Development Life Cycle"), (3, "Object Oriented Programming Using C++"),
+              (4, "Control Structures"), (5, "Arrays and Strings"), (6, "Functions"), (7, "Pointers"), (8, "Objects and Classes"),
+              (9, "File Handling")]
+
+
+def cs12():
+    # No Class 12 Computer Science model paper is published in the BISE Peshawar 2024 set, so this follows the 1st-year
+    # layout (75 = 15 MCQ + any 9 of 12 x4 + any 3 of 4 whole ERQs x8) spread over the nine KPTBB Class 12 chapters.
+    mcq = {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2, 7: 1, 8: 1, 9: 1}
+    short = {1: 1, 2: 1, 3: 1, 4: 2, 5: 2, 6: 2, 7: 1, 8: 1, 9: 1}
+    return chapter_paper("computer", "Computer Science", 12, CS12_UNITS, 75, mcq, short, 12, 9, 4,
+                         [[1, 2], [4, 5], [6, 7], [8, 9]], 3, 8,
+                         "BISE Peshawar HSSC Computer Science layout (1st Year model paper 2024; no Class 12 model paper published); KPTBB Computer Science 12",
+                         time=(15, 165))
+
+
 def build():
-    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9(), ph10(), ch10(), bio10(), en10(), ps9(), ps10()]
+    patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9(), ph10(), ch10(), bio10(), en10(), ps9(), ps10(),
+                ph11(), ch11(), bio11(), math11(), cs11(), ph12(), ch12(), bio12(), math12(), cs12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)

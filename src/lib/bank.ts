@@ -51,6 +51,16 @@ import kpBio10 from "@/data/banks/kpk-10-biology.json";
 import kpEng10 from "@/data/banks/kpk-10-english.json";
 import kpPs9 from "@/data/banks/kpk-9-pakstudies.json";
 import kpPs10 from "@/data/banks/kpk-10-pakstudies.json";
+import kpPh11 from "@/data/banks/kpk-11-physics.json";
+import kpCh11 from "@/data/banks/kpk-11-chemistry.json";
+import kpBio11 from "@/data/banks/kpk-11-biology.json";
+import kpM11 from "@/data/banks/kpk-11-mathematics.json";
+import kpCs11 from "@/data/banks/kpk-11-computer.json";
+import kpPh12 from "@/data/banks/kpk-12-physics.json";
+import kpCh12 from "@/data/banks/kpk-12-chemistry.json";
+import kpBio12 from "@/data/banks/kpk-12-biology.json";
+import kpM12 from "@/data/banks/kpk-12-mathematics.json";
+import kpCs12 from "@/data/banks/kpk-12-computer.json";
 import kpCh9 from "@/data/banks/kpk-9-chemistry.json";
 import kpBio9 from "@/data/banks/kpk-9-biology.json";
 import kpMath9 from "@/data/banks/kpk-9-mathematics.json";
@@ -258,6 +268,16 @@ const BANKS: Record<string, QuestionBank> = {
   "kpk-10-english": kpEng10 as unknown as QuestionBank,
   "kpk-9-pakstudies": kpPs9 as unknown as QuestionBank,
   "kpk-10-pakstudies": kpPs10 as unknown as QuestionBank,
+  "kpk-11-physics": kpPh11 as unknown as QuestionBank,
+  "kpk-11-chemistry": kpCh11 as unknown as QuestionBank,
+  "kpk-11-biology": kpBio11 as unknown as QuestionBank,
+  "kpk-11-mathematics": kpM11 as unknown as QuestionBank,
+  "kpk-11-computer": kpCs11 as unknown as QuestionBank,
+  "kpk-12-physics": kpPh12 as unknown as QuestionBank,
+  "kpk-12-chemistry": kpCh12 as unknown as QuestionBank,
+  "kpk-12-biology": kpBio12 as unknown as QuestionBank,
+  "kpk-12-mathematics": kpM12 as unknown as QuestionBank,
+  "kpk-12-computer": kpCs12 as unknown as QuestionBank,
   "kpk-9-chemistry": kpCh9 as unknown as QuestionBank,
   "kpk-9-biology": kpBio9 as unknown as QuestionBank,
   "kpk-9-mathematics": kpMath9 as unknown as QuestionBank,
@@ -361,7 +381,7 @@ export const BOARDS: BoardInfo[] = [
   { id: "punjab", name: "Punjab Board", full: "Punjab Board (PECTAA)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board Model Paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
   { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
   { id: "sindh", name: "Sindh boards", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board Model Paper 2027", syllabus: "Sindh Textbook Board books; Karachi Board 2026 paper pattern" },
-  { id: "kpk", name: "KPK boards", full: "Khyber Pakhtunkhwa boards (BISE)", covers: "All KP boards: Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan and Malakand", paperName: "Board Model Paper 2027", syllabus: "Khyber Pakhtunkhwa Textbook Board (KPTBB) books; KP boards SSC assessment" },
+  { id: "kpk", name: "KPK boards", full: "Khyber Pakhtunkhwa boards (BISE)", covers: "All KP boards: Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan and Malakand", paperName: "Board Model Paper 2027", syllabus: "Khyber Pakhtunkhwa Textbook Board (KPTBB) books; KP boards SSC and HSSC assessment" },
   { id: "balochistan", name: "Balochistan Board", full: "Balochistan Board (BBISE), Quetta", covers: "Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta and other BISE boards of Balochistan", paperName: "Board Model Paper 2027", syllabus: "Balochistan Textbook Board (BTBB) books (National Curriculum 2022-23); BBISE Quetta paper pattern" },
   { id: "pctb", name: "Punjab Textbook Board (PCTB)", full: "Punjab Curriculum & Textbook Board (PCTB) — classes 6, 7, 8", covers: "Punjab government and private schools using PCTB textbooks for the middle classes (6-8). There is no board examination at this level — schools set their own term papers.", paperName: "PCTB term paper", syllabus: "PCTB middle-school textbooks (Single National Curriculum)" },
 ];

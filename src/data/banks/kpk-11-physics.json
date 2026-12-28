@@ -1,0 +1,2046 @@
+{
+ "board": "kpk",
+ "class": 11,
+ "subject": "physics",
+ "textbook": "Physics 11, Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar",
+ "mcq": [
+  {
+   "id": "KP11PH-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a base quantity in the SI system?",
+   "o": [
+    "Electric charge",
+    "Pressure",
+    "Electric current",
+    "Force"
+   ],
+   "a": 2,
+   "why": "Electric current, measured in ampere, is one of the seven SI base quantities.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of solid angle is the:",
+   "o": [
+    "steradian",
+    "radian",
+    "degree",
+    "square metre"
+   ],
+   "a": 0,
+   "why": "Solid angle is measured in steradian (sr).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-M03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many significant figures are there in 0.004060?",
+   "o": [
+    "3",
+    "6",
+    "7",
+    "4"
+   ],
+   "a": 3,
+   "why": "Leading zeros are not significant; the digits 4, 0, 6 and the final 0 are.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A length is recorded as 25.0 cm ± 0.5 cm. Its percentage uncertainty is:",
+   "o": [
+    "2%",
+    "0.2%",
+    "0.5%",
+    "5%"
+   ],
+   "a": 0,
+   "why": "(0.5 / 25.0) × 100 = 2%.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-M05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The dimensions of power are:",
+   "o": [
+    "[MLT⁻²]",
+    "[ML⁻¹T⁻²]",
+    "[ML²T⁻²]",
+    "[ML²T⁻³]"
+   ],
+   "a": 3,
+   "why": "Power = work/time = [ML²T⁻²]/[T] = [ML²T⁻³].",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "The radius of a sphere is measured with an uncertainty of 1%. The percentage uncertainty in its volume is:",
+   "o": [
+    "2%",
+    "4%",
+    "1%",
+    "3%"
+   ],
+   "a": 3,
+   "why": "V ∝ r³, so the percentage uncertainty in r is multiplied by 3.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A vector of magnitude one that shows only direction is called a:",
+   "o": [
+    "unit vector",
+    "position vector",
+    "null vector",
+    "resultant vector"
+   ],
+   "a": 0,
+   "why": "A unit vector has magnitude 1 and gives the direction of a vector.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The x-component of a 20 N force acting at 30° to the x-axis is:",
+   "o": [
+    "10 N",
+    "17.3 N",
+    "20 N",
+    "11.5 N"
+   ],
+   "a": 1,
+   "why": "Fx = F cos θ = 20 × cos 30° = 17.3 N.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The scalar product of two perpendicular vectors is:",
+   "o": [
+    "equal to the product of their magnitudes",
+    "maximum",
+    "zero",
+    "negative"
+   ],
+   "a": 2,
+   "why": "A · B = AB cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The magnitude of A × B is equal to the:",
+   "o": [
+    "projection of A on B",
+    "sum of the magnitudes of A and B",
+    "area of the parallelogram formed by A and B",
+    "area of the triangle formed by A and B"
+   ],
+   "a": 2,
+   "why": "|A × B| = AB sin θ, which is the area of the parallelogram with A and B as adjacent sides.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The cross product î × ĵ is equal to:",
+   "o": [
+    "k̂",
+    "−k̂",
+    "zero",
+    "1"
+   ],
+   "a": 0,
+   "why": "By the right-hand rule for unit vectors, î × ĵ = k̂.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of torque is:",
+   "o": [
+    "N m⁻¹",
+    "N s",
+    "kg m s⁻¹",
+    "N m"
+   ],
+   "a": 3,
+   "why": "Torque = force × moment arm, so its unit is newton metre.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body is in complete equilibrium when:",
+   "o": [
+    "only ΣF = 0",
+    "ΣF = 0 and Στ = 0",
+    "its velocity increases uniformly",
+    "only Στ = 0"
+   ],
+   "a": 1,
+   "why": "Both the first (no net force) and second (no net torque) conditions must hold.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-M08",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Two forces of 6 N and 8 N act on a body. Which of the following cannot be their resultant?",
+   "o": [
+    "15 N",
+    "2 N",
+    "14 N",
+    "10 N"
+   ],
+   "a": 0,
+   "why": "The resultant of 6 N and 8 N lies between 2 N and 14 N.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The slope of a velocity–time graph gives:",
+   "o": [
+    "momentum",
+    "displacement",
+    "distance",
+    "acceleration"
+   ],
+   "a": 3,
+   "why": "Slope = change in velocity / time = acceleration.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car starts from rest and accelerates uniformly at 2 m s⁻². The distance covered in 5 s is:",
+   "o": [
+    "10 m",
+    "20 m",
+    "50 m",
+    "25 m"
+   ],
+   "a": 3,
+   "why": "S = ½at² = ½ × 2 × 5² = 25 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Impulse is equal to the change in:",
+   "o": [
+    "velocity",
+    "momentum",
+    "acceleration",
+    "kinetic energy"
+   ],
+   "a": 1,
+   "why": "Impulse F × t = mv_f − mv_i, the change in momentum.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a perfectly elastic collision:",
+   "o": [
+    "both momentum and kinetic energy are conserved",
+    "neither momentum nor kinetic energy is conserved",
+    "only momentum is conserved",
+    "only kinetic energy is conserved"
+   ],
+   "a": 0,
+   "why": "An elastic collision conserves both linear momentum and kinetic energy.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "A ball moving with speed v collides elastically head-on with an identical ball at rest. After the collision the first ball:",
+   "o": [
+    "comes to rest",
+    "moves forward with speed v",
+    "moves back with speed v",
+    "moves forward with speed v/2"
+   ],
+   "a": 0,
+   "why": "For equal masses in a 1-D elastic collision the velocities are exchanged.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M06",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "For a projectile, ignoring air resistance, the horizontal component of velocity:",
+   "o": [
+    "remains constant",
+    "decreases uniformly",
+    "becomes zero at the highest point",
+    "increases uniformly"
+   ],
+   "a": 0,
+   "why": "No horizontal force acts, so the horizontal velocity does not change.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M07",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The horizontal range of a projectile on level ground is maximum when the angle of projection is:",
+   "o": [
+    "30°",
+    "45°",
+    "90°",
+    "60°"
+   ],
+   "a": 1,
+   "why": "R = v²sin 2θ/g is largest when sin 2θ = 1, i.e. θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-M08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A rocket accelerates in space because:",
+   "o": [
+    "the exhaust gases gain backward momentum and the rocket gains equal forward momentum",
+    "the gases push against the air behind it",
+    "gravity becomes zero in space",
+    "its mass increases during flight"
+   ],
+   "a": 0,
+   "why": "Conservation of momentum: the forward momentum of the rocket equals the backward momentum of the gases.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Work done by a force is zero when the angle between the force and the displacement is:",
+   "o": [
+    "180°",
+    "90°",
+    "45°",
+    "0°"
+   ],
+   "a": 1,
+   "why": "W = Fd cos θ and cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body of mass 2 kg falls freely from a height of 10 m. Its kinetic energy just before striking the ground is (g = 9.8 m s⁻²):",
+   "o": [
+    "98 J",
+    "392 J",
+    "196 J",
+    "20 J"
+   ],
+   "a": 2,
+   "why": "Loss of PE = mgh = 2 × 9.8 × 10 = 196 J, which becomes KE.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "One kilowatt-hour is equal to:",
+   "o": [
+    "3.6 × 10³ J",
+    "1000 J",
+    "3600 J",
+    "3.6 × 10⁶ J"
+   ],
+   "a": 3,
+   "why": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Power can be written as the product of:",
+   "o": [
+    "work and time",
+    "force and displacement",
+    "mass and velocity",
+    "force and velocity"
+   ],
+   "a": 3,
+   "why": "P = W/t = F·d/t = F·v.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "If the speed of a body is doubled, its kinetic energy becomes:",
+   "o": [
+    "four times",
+    "two times",
+    "half",
+    "eight times"
+   ],
+   "a": 0,
+   "why": "KE = ½mv², so doubling v multiplies KE by 4.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The escape velocity from the surface of the Earth is about:",
+   "o": [
+    "1.6 km s⁻¹",
+    "11.2 km s⁻¹",
+    "3 × 10⁸ m s⁻¹",
+    "7.9 km s⁻¹"
+   ],
+   "a": 1,
+   "why": "v_esc = √(2gR) ≈ 11.2 km s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "The absolute gravitational potential energy of a mass m at a distance r from the centre of the Earth (mass M) is:",
+   "o": [
+    "−GMm/r²",
+    "GMm/r",
+    "mgr",
+    "−GMm/r"
+   ],
+   "a": 3,
+   "why": "Taking PE as zero at infinity, U = −GMm/r.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-M08",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "The work done by a conservative force on a body moved around a closed path is:",
+   "o": [
+    "zero",
+    "maximum",
+    "always positive",
+    "always negative"
+   ],
+   "a": 0,
+   "why": "Work done by a conservative force is path-independent, so it is zero for a closed path.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M01",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The rotational kinetic energy of a body with moment of inertia I and angular speed ω is:",
+   "o": [
+    "½Iω²",
+    "½Iω",
+    "½mω²",
+    "Iω"
+   ],
+   "a": 0,
+   "why": "Rotational KE = ½Iω², the rotational form of ½mv².",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The relation between linear speed v and angular speed ω for a point at distance r from the axis is:",
+   "o": [
+    "v = rω",
+    "v = r/ω",
+    "v = r²ω",
+    "v = ω/r"
+   ],
+   "a": 0,
+   "why": "Arc length S = rθ, so dividing by time gives v = rω.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The centripetal acceleration of a body moving with speed v in a circle of radius r is:",
+   "o": [
+    "v/r",
+    "v²r",
+    "vr",
+    "v²/r"
+   ],
+   "a": 3,
+   "why": "a_c = v²/r, directed towards the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "If the speed of a body in a circular path is doubled and the radius is halved, the centripetal force becomes:",
+   "o": [
+    "two times",
+    "four times",
+    "unchanged",
+    "eight times"
+   ],
+   "a": 3,
+   "why": "F = mv²/r: (2)²/(½) = 8 times.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The rotational analogue of mass is:",
+   "o": [
+    "moment of inertia",
+    "angular velocity",
+    "angular momentum",
+    "torque"
+   ],
+   "a": 0,
+   "why": "Moment of inertia measures resistance to change in rotational motion, as mass does for linear motion.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "A diver tucks in the arms and legs during a dive and starts spinning faster. This happens because:",
+   "o": [
+    "the moment of inertia decreases while the angular momentum stays constant",
+    "the rotational kinetic energy stays constant",
+    "the torque due to gravity increases",
+    "the angular momentum increases"
+   ],
+   "a": 0,
+   "why": "With no external torque Iω is constant, so a smaller I gives a larger ω.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M07",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The orbital period of a geostationary satellite is:",
+   "o": [
+    "27.3 days",
+    "24 hours",
+    "12 hours",
+    "1 hour"
+   ],
+   "a": 1,
+   "why": "It turns with the Earth, completing one orbit per day.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-M08",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The apparent weight of a person in a freely falling lift is:",
+   "o": [
+    "mg",
+    "mg/2",
+    "2mg",
+    "zero"
+   ],
+   "a": 3,
+   "why": "In free fall a = g, so the floor's reaction is m(g − a) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "According to Stokes' law, the drag force on a small sphere of radius r moving with speed v through a fluid of viscosity η is:",
+   "o": [
+    "F = 6πηrv",
+    "F = 6πηr²v",
+    "F = 6πηrv²",
+    "F = πηrv"
+   ],
+   "a": 0,
+   "why": "Stokes' law states F = 6πηrv.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "When a sphere falling through a viscous fluid reaches its terminal velocity, its acceleration is:",
+   "o": [
+    "g/2",
+    "g",
+    "zero",
+    "increasing"
+   ],
+   "a": 2,
+   "why": "At terminal velocity the drag (with upthrust) balances the weight, so the net force is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The equation of continuity for fluid flow follows from the law of conservation of:",
+   "o": [
+    "charge",
+    "momentum",
+    "energy",
+    "mass"
+   ],
+   "a": 3,
+   "why": "The mass entering a tube per second equals the mass leaving it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Water flows steadily through a pipe. Where the cross-sectional area becomes half, the speed of water:",
+   "o": [
+    "stays the same",
+    "doubles",
+    "becomes four times",
+    "becomes half"
+   ],
+   "a": 1,
+   "why": "A₁v₁ = A₂v₂, so halving A doubles v.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-M05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Bernoulli's equation is a statement of the law of conservation of:",
+   "o": [
+    "momentum",
+    "energy",
+    "mass",
+    "angular momentum"
+   ],
+   "a": 1,
+   "why": "It relates pressure energy, kinetic energy and potential energy per unit volume.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "According to Torricelli's theorem, the speed of efflux of a liquid from a small hole at depth h below its free surface is:",
+   "o": [
+    "2gh",
+    "√(gh)",
+    "gh/2",
+    "√(2gh)"
+   ],
+   "a": 3,
+   "why": "Applying Bernoulli's equation between the surface and the hole gives v = √(2gh).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In simple harmonic motion the acceleration is directly proportional to the:",
+   "o": [
+    "displacement and is directed away from the mean position",
+    "displacement and is directed towards the mean position",
+    "velocity and is directed along the motion",
+    "time taken from the mean position"
+   ],
+   "a": 1,
+   "why": "SHM is defined by a = −ω²x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-M02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The time period of a simple pendulum does not depend on the:",
+   "o": [
+    "acceleration due to gravity",
+    "ratio of length to g",
+    "length of the pendulum",
+    "mass of the bob"
+   ],
+   "a": 3,
+   "why": "T = 2π√(l/g) contains no mass term.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-M03",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "In SHM, the kinetic energy of the oscillating body is maximum at the:",
+   "o": [
+    "mean position",
+    "extreme positions",
+    "same value at all points",
+    "half-amplitude points"
+   ],
+   "a": 0,
+   "why": "The speed is greatest at the mean position, where PE is zero.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-M04",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Resonance occurs when the:",
+   "o": [
+    "amplitude becomes zero",
+    "driving frequency equals the natural frequency",
+    "damping is very large",
+    "driving frequency is twice the natural frequency"
+   ],
+   "a": 1,
+   "why": "Energy transfer is maximum when the forcing frequency matches the natural frequency.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "A mass–spring system has a period T. If the mass is made four times larger, the new period is:",
+   "o": [
+    "4T",
+    "T",
+    "T/2",
+    "2T"
+   ],
+   "a": 3,
+   "why": "T = 2π√(m/k) ∝ √m, so 4 times the mass doubles the period.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The projection of a particle in uniform circular motion on a diameter of the circle executes:",
+   "o": [
+    "uniform linear motion",
+    "circular motion",
+    "projectile motion",
+    "simple harmonic motion"
+   ],
+   "a": 3,
+   "why": "The foot of the perpendicular moves as x = x₀ cos ωt, which is SHM.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Sound waves travelling through air are:",
+   "o": [
+    "longitudinal",
+    "electromagnetic",
+    "transverse",
+    "always stationary"
+   ],
+   "a": 0,
+   "why": "Air particles vibrate along the direction of travel, forming compressions and rarefactions.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-M02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Laplace corrected Newton's formula for the speed of sound by assuming that sound travels through air:",
+   "o": [
+    "at constant volume",
+    "isothermally",
+    "at constant pressure",
+    "adiabatically"
+   ],
+   "a": 3,
+   "why": "Compressions and rarefactions are too fast for heat exchange, so v = √(γP/ρ).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-M03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two tuning forks of frequencies 256 Hz and 260 Hz are sounded together. The number of beats heard per second is:",
+   "o": [
+    "2",
+    "516",
+    "258",
+    "4"
+   ],
+   "a": 3,
+   "why": "Beat frequency = 260 − 256 = 4 Hz.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-M04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The distance between two consecutive nodes in a stationary wave is:",
+   "o": [
+    "2λ",
+    "λ",
+    "λ/2",
+    "λ/4"
+   ],
+   "a": 2,
+   "why": "Nodes are separated by half a wavelength.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-M05",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "A pipe closed at one end and open at the other can produce:",
+   "o": [
+    "only odd harmonics",
+    "only even harmonics",
+    "no harmonics",
+    "all harmonics"
+   ],
+   "a": 0,
+   "why": "A closed pipe has fₙ = nv/4L with n = 1, 3, 5, …",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-M06",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "When a source of sound moves towards a stationary listener, the listener hears a frequency that is:",
+   "o": [
+    "higher than the source frequency",
+    "zero",
+    "lower than the source frequency",
+    "equal to the source frequency"
+   ],
+   "a": 0,
+   "why": "The waves are crowded together, so the wavelength reaching the listener is shorter (Doppler effect).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-M01",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "According to Huygens' principle, every point on a wavefront acts as a source of:",
+   "o": [
+    "longitudinal waves",
+    "stationary waves",
+    "secondary wavelets",
+    "primary rays"
+   ],
+   "a": 2,
+   "why": "The new wavefront is the envelope of the secondary wavelets.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-M02",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In Young's double-slit experiment, the fringe spacing is given by:",
+   "o": [
+    "dL/λ",
+    "λ/(Ld)",
+    "λd/L",
+    "λL/d"
+   ],
+   "a": 3,
+   "why": "Δy = λL/d, where L is the slit–screen distance and d the slit separation.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-M03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two sources of light are coherent if they have:",
+   "o": [
+    "a constant phase difference",
+    "a randomly changing phase difference",
+    "only equal intensities",
+    "different frequencies"
+   ],
+   "a": 0,
+   "why": "Coherent sources keep a fixed phase relation, so a steady interference pattern is formed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-M04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "The central spot of Newton's rings seen by reflected light is dark because:",
+   "o": [
+    "of the phase change of π on reflection at the denser glass surface",
+    "the lens absorbs light at the centre",
+    "light is diffracted away from the centre",
+    "the air film is thickest there"
+   ],
+   "a": 0,
+   "why": "At the centre the film thickness is zero, and the extra half-wave shift on reflection gives destructive interference.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-M05",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "For a diffraction grating with grating element d, the condition for the mth-order bright line is:",
+   "o": [
+    "d sin θ = (m + ½)λ",
+    "2d sin θ = mλ",
+    "d sin θ = mλ",
+    "d cos θ = mλ"
+   ],
+   "a": 2,
+   "why": "Waves from adjacent slits reinforce when their path difference d sin θ is a whole number of wavelengths.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-M06",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The polarization of light shows that light waves are:",
+   "o": [
+    "transverse",
+    "mechanical",
+    "stationary",
+    "longitudinal"
+   ],
+   "a": 0,
+   "why": "Only transverse waves can have their vibrations confined to one plane.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-M01",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The first law of thermodynamics is a statement of the law of conservation of:",
+   "o": [
+    "charge",
+    "energy",
+    "momentum",
+    "mass"
+   ],
+   "a": 1,
+   "why": "Q = ΔU + W: heat supplied is shared between internal energy and work.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-M02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an isothermal process, the change in internal energy of an ideal gas is:",
+   "o": [
+    "equal to the heat supplied",
+    "maximum",
+    "zero",
+    "equal to the work done on the gas"
+   ],
+   "a": 2,
+   "why": "The internal energy of an ideal gas depends only on temperature, which stays constant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-M03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "In an adiabatic process:",
+   "o": [
+    "the volume stays constant",
+    "the pressure stays constant",
+    "no heat enters or leaves the system",
+    "the temperature stays constant"
+   ],
+   "a": 2,
+   "why": "Adiabatic means Q = 0, so W = −ΔU.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-M04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "For one mole of an ideal gas, Cp − Cv is equal to:",
+   "o": [
+    "2R",
+    "R",
+    "R/γ",
+    "γ"
+   ],
+   "a": 1,
+   "why": "The extra heat at constant pressure does work PΔV = RΔT per mole per kelvin.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-M05",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "The efficiency of a Carnot engine working between 400 K and 300 K is:",
+   "o": [
+    "25%",
+    "75%",
+    "100%",
+    "33%"
+   ],
+   "a": 0,
+   "why": "η = 1 − T₂/T₁ = 1 − 300/400 = 0.25.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-M06",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "In every natural (irreversible) process, the total entropy of the system and its surroundings:",
+   "o": [
+    "remains constant",
+    "increases",
+    "becomes zero",
+    "decreases"
+   ],
+   "a": 1,
+   "why": "This is the entropy form of the second law of thermodynamics.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "KP11PH-C1-S01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Distinguish between random error and systematic error.",
+   "ans": "A random error makes repeated readings scatter on both sides of the true value; it arises from unpredictable changes (e.g. fluctuations in conditions or the observer's judgement) and is reduced by taking many readings and averaging. A systematic error shifts all readings in the same direction; it is caused by a faulty instrument, zero error or wrong method, and is removed by correcting the instrument or applying a correction, not by averaging.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-S02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Multiply 2.3 by 4.567 and write the answer with the correct number of significant figures. State the rule you used.",
+   "ans": "2.3 × 4.567 = 10.5041. In multiplication and division the answer must have as many significant figures as the quantity with the fewest significant figures. 2.3 has two significant figures, so the answer is rounded to 11 (i.e. 1.1 × 10¹).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-S03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Check the correctness of the equation v² = u² + 2aS using dimensions.",
+   "ans": "[v²] = [LT⁻¹]² = [L²T⁻²]; [u²] = [L²T⁻²]; [2aS] = [LT⁻²][L] = [L²T⁻²] (the number 2 has no dimensions). Every term has the same dimensions [L²T⁻²], so the equation is dimensionally correct (homogeneous).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between precision and accuracy of a measurement.",
+   "ans": "Precision tells how small the absolute uncertainty is, i.e. how finely a quantity is measured; it depends on the least count of the instrument. Accuracy tells how close a measurement is to the true value and is judged by the fractional (or percentage) uncertainty. For example, 25.0 ± 0.1 cm is less precise than 1.25 ± 0.01 cm but more accurate, because its percentage uncertainty (0.4%) is smaller than 0.8%.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Can a component of a vector be greater than the vector itself? Explain.",
+   "ans": "No. A rectangular component of a vector A is A cos θ or A sin θ. Since cos θ and sin θ are never greater than 1, a component can at most equal the magnitude of the vector (when θ = 0°), but can never be greater than it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-S02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the angle between the vectors A = 2î + 3ĵ and B = 3î − 2ĵ.",
+   "ans": "A · B = (2)(3) + (3)(−2) = 6 − 6 = 0. Since A · B = AB cos θ and A, B are not zero, cos θ = 0, so θ = 90°. The two vectors are perpendicular.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define torque. On what factors does it depend? Why is the handle of a door fixed far from its hinges?",
+   "ans": "Torque is the turning effect of a force, τ = r × F, with magnitude τ = rF sin θ. It depends on the magnitude of the force, the distance of its line of action from the axis (moment arm) and the angle between r and F. A handle far from the hinges gives a large moment arm, so a small force produces enough torque to open the door easily.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-S04",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the second condition of equilibrium. Give an example of a body that satisfies the first condition of equilibrium but not the second.",
+   "ans": "Second condition: the sum of all the torques acting on a body about any point must be zero (Στ = 0). Example: when two equal and opposite parallel forces (a couple) act on a steering wheel, the net force is zero (first condition met), but their torques add, so the wheel rotates and the second condition is not met.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-S01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain why a person jumping from a height onto sand is hurt less than one jumping onto a concrete floor.",
+   "ans": "The change in momentum (impulse) is the same in both cases, since the person is brought to rest from the same speed. Impulse = F × t, so F = Δp/t. Sand gives way and increases the stopping time, so the force on the body is smaller; concrete stops the body in a very short time, giving a large force and more injury.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-S02",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ball is thrown horizontally at 10 m s⁻¹ from the top of a building 20 m high. How far from the foot of the building does it land? (g = 9.8 m s⁻²)",
+   "ans": "Vertical motion: h = ½gt² ⇒ t = √(2h/g) = √(2 × 20/9.8) = 2.02 s.\nHorizontal distance x = vₓt = 10 × 2.02 ≈ 20.2 m from the foot of the building.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-S03",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that a projectile has the same range for angles of projection θ and (90° − θ).",
+   "ans": "R = v₀² sin 2θ / g. For angle (90° − θ): R′ = v₀² sin(180° − 2θ)/g. Since sin(180° − 2θ) = sin 2θ, R′ = R. So complementary angles such as 30° and 60° give the same range (though different heights and times of flight).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-S04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between elastic and inelastic collisions, giving one example of each.",
+   "ans": "In an elastic collision both momentum and kinetic energy are conserved, e.g. collisions between gas molecules or nearly between two steel balls. In an inelastic collision momentum is conserved but some kinetic energy changes into heat, sound or deformation, e.g. a ball of mud hitting a wall or two cars crashing and sticking together.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define work. When is the work done by a force negative? Give an example.",
+   "ans": "Work is the scalar product of force and displacement, W = F · d = Fd cos θ; its unit is the joule. Work is negative when the angle between force and displacement is greater than 90°, i.e. the force opposes the motion. Example: the work done by friction on a sliding block, or by gravity on a ball thrown upwards.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-S02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is escape velocity? Show that it equals √(2gR) and find its value for the Earth. (R = 6.4 × 10⁶ m)",
+   "ans": "Escape velocity is the minimum initial speed a body needs to leave the Earth's gravitational field. The KE given must equal the work against gravity to infinity: ½mv² = GMm/R ⇒ v = √(2GM/R). Since GM = gR², v = √(2gR) = √(2 × 9.8 × 6.4 × 10⁶) ≈ 1.12 × 10⁴ m s⁻¹ = 11.2 km s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-S03",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the work–energy principle. A car of mass 1000 kg slows down from 20 m s⁻¹ to 10 m s⁻¹. Find the work done by the brakes.",
+   "ans": "Work–energy principle: the work done on a body equals the change in its kinetic energy, W = ½mv_f² − ½mv_i².\nW = ½ × 1000 × (10² − 20²) = 500 × (−300) = −1.5 × 10⁵ J. The brakes do 1.5 × 10⁵ J of negative work (energy removed).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A person of mass 60 kg runs up a flight of stairs 4.0 m high in 8.0 s. Calculate the power developed. (g = 9.8 m s⁻²)",
+   "ans": "Work done against gravity W = mgh = 60 × 9.8 × 4.0 = 2352 J.\nPower P = W/t = 2352/8.0 = 294 W.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-S01",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Calculate the orbital speed of a satellite revolving close to the surface of the Earth. (R = 6.4 × 10⁶ m, g = 9.8 m s⁻²)",
+   "ans": "Gravity provides the centripetal force: mv²/R = mg ⇒ v = √(gR).\nv = √(9.8 × 6.4 × 10⁶) ≈ 7.92 × 10³ m s⁻¹ ≈ 7.9 km s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-S02",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain why an astronaut inside an orbiting satellite feels weightless.",
+   "ans": "The satellite and the astronaut are both falling freely towards the Earth with the same centripetal acceleration g′ = v²/r, which is provided by gravity. Since the astronaut and the floor accelerate equally, the floor exerts no reaction force on the astronaut. The apparent weight (the reaction) is zero, so the astronaut feels weightless, although gravity still acts.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-S03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the law of conservation of angular momentum and give two examples.",
+   "ans": "If no external torque acts on a system, its total angular momentum L = Iω remains constant. Examples: (1) a skater spinning with arms stretched out spins faster when the arms are pulled in, because I decreases and ω increases; (2) a diver tucks the body to spin faster and stretches out before entering the water to slow the spin. The Earth's spin about its axis is also nearly constant for the same reason.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A wheel rotates at 300 revolutions per minute. Find its angular speed in rad s⁻¹ and the linear speed of a point 0.2 m from the axis.",
+   "ans": "ω = 300 × 2π / 60 = 10π ≈ 31.4 rad s⁻¹.\nv = rω = 0.2 × 31.4 ≈ 6.28 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is terminal velocity? Why does a small raindrop fall more slowly than a large one?",
+   "ans": "Terminal velocity is the constant maximum speed reached by a body falling through a fluid when the viscous drag becomes equal to its weight. For a sphere, mg = 6πηrv_t gives v_t = 2ρgr²/9η, so v_t ∝ r². A small drop has a much smaller radius, so its terminal velocity is much smaller and it falls more slowly.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between streamline (laminar) flow and turbulent flow.",
+   "ans": "In streamline flow every particle passing a given point follows the same path with the same velocity; the layers of fluid slide smoothly over one another and streamlines never cross. In turbulent flow the motion is irregular, with eddies and whirlpools, and the velocity at a point keeps changing. Flow becomes turbulent at high speeds or around sharp obstacles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-S03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use Bernoulli's principle to explain how the wings of an aeroplane produce lift.",
+   "ans": "A wing (aerofoil) is curved more on top and tilted slightly, so air flows faster over the upper surface than under the lower surface. By Bernoulli's principle, where the speed is higher the pressure is lower. The pressure under the wing is therefore greater than above it, and this pressure difference across the wing area gives an upward force called lift.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-S04",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Water leaks out of a small hole 1.8 m below the water surface in a large open tank. Find the speed of the water coming out. (g = 9.8 m s⁻²)",
+   "ans": "By Torricelli's theorem v = √(2gh) = √(2 × 9.8 × 1.8) = √35.28 ≈ 5.94 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-S01",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is damping? Give one useful application of damping.",
+   "ans": "Damping is the gradual decrease in the amplitude of an oscillating system because its energy is lost to friction or air resistance. Application: shock absorbers in cars damp the oscillations of the body after a bump, so the ride is smooth (damping is also used in the needles of meters).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-S02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What happens to the time period of a simple pendulum if its length is made four times? Explain.",
+   "ans": "T = 2π√(l/g), so T ∝ √l. If l becomes 4l, the new period T′ = 2π√(4l/g) = 2 × 2π√(l/g) = 2T. The period is doubled.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-S03",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain resonance with two examples from daily life.",
+   "ans": "Resonance is the large increase in amplitude when a system is driven at a frequency equal to its natural frequency. Examples: (1) tuning a radio — the circuit's natural frequency is adjusted to match the frequency of the wanted station, which then gives a strong signal; (2) in a microwave oven, the waves have a frequency close to the natural frequency of water molecules, which absorb energy strongly and heat the food. A child on a swing pushed at the right moments is another example.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-S04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A body executes SHM with an amplitude of 0.04 m and a frequency of 5 Hz. Find its maximum speed and maximum acceleration.",
+   "ans": "ω = 2πf = 2π × 5 = 31.4 rad s⁻¹.\nv_max = ωx₀ = 31.4 × 0.04 ≈ 1.26 m s⁻¹.\na_max = ω²x₀ = (31.4)² × 0.04 ≈ 39.5 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-S01",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The speed of sound in air at 0 °C is 332 m s⁻¹. Find the speed of sound at 30 °C.",
+   "ans": "The speed of sound increases by about 0.61 m s⁻¹ for each 1 °C rise in temperature: v_t = v₀ + 0.61t.\nv₃₀ = 332 + 0.61 × 30 = 332 + 18.3 = 350.3 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-S02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are beats? How can beats be used to find the unknown frequency of a tuning fork?",
+   "ans": "Beats are the regular rise and fall in loudness heard when two sound waves of slightly different frequencies superpose; the number of beats per second equals the difference of the frequencies. The unknown fork is sounded with a fork of known frequency f and the beats counted, giving f ± n. A little wax is then put on the unknown fork (which lowers its frequency); if the beats increase its frequency is f − n, and if they decrease it is f + n.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-S03",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A string 1.0 m long is fixed at both ends. Waves travel along it at 200 m s⁻¹. Find the frequency of its fundamental mode and of its third harmonic.",
+   "ans": "For a string fixed at both ends fₙ = nv/2L.\nFundamental: f₁ = 200/(2 × 1.0) = 100 Hz. Third harmonic: f₃ = 3f₁ = 300 Hz.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-S04",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Give any two applications of the Doppler effect.",
+   "ans": "(1) Radar speed guns: microwaves reflected from a moving car return with a shifted frequency, from which its speed is found. (2) In medicine, Doppler ultrasound measures the speed of blood flow in arteries and the heart. (Also: the red shift of light from distant galaxies shows that they are moving away from us; tracking satellites.)",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-S05",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between transverse and longitudinal waves, giving one example of each.",
+   "ans": "In a transverse wave the particles of the medium vibrate perpendicular to the direction in which the wave travels, forming crests and troughs, e.g. waves on a stretched string or light waves. In a longitudinal wave the particles vibrate parallel to the direction of travel, forming compressions and rarefactions, e.g. sound waves in air.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-S01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In Young's double-slit experiment the slits are 0.5 mm apart and the screen is 1.0 m away. The fringe spacing is 1.18 mm. Find the wavelength of the light.",
+   "ans": "Δy = λL/d ⇒ λ = Δy × d / L = (1.18 × 10⁻³)(0.5 × 10⁻³)/1.0 = 5.9 × 10⁻⁷ m = 590 nm (yellow light).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-S02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why do thin films of oil on water show beautiful colours in sunlight?",
+   "ans": "Light is reflected from both the upper (air–oil) and lower (oil–water) surfaces of the thin film. The two reflected rays interfere. The path difference depends on the film's thickness and the viewing angle, so at each point some wavelengths interfere constructively and others destructively. Since white light contains many wavelengths, different colours are reinforced at different places, producing coloured bands.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-S03",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is plane-polarized light? Can sound waves be polarized? Explain.",
+   "ans": "Plane-polarized light is light in which the electric field vibrates in one plane only, e.g. light passed through a Polaroid. Sound waves cannot be polarized because they are longitudinal: their vibrations are along the direction of travel, so there is no perpendicular direction of vibration that can be selected.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-S04",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is the diffraction of sound waves more easily observed than the diffraction of light waves?",
+   "ans": "Diffraction is noticeable only when the size of the obstacle or opening is comparable to the wavelength. Sound waves have wavelengths from a few centimetres to several metres, similar to doors and walls, so sound bends round them easily. Light has a wavelength of only about 4–7 × 10⁻⁷ m, so it diffracts noticeably only at very narrow slits or tiny obstacles.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-S01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Is it possible to convert internal energy into mechanical energy? Explain with an example.",
+   "ans": "Yes. In a heat engine such as a car engine, burning fuel raises the internal energy of the gases in the cylinder. The hot gases expand and push the piston, doing mechanical work, and their internal energy falls. Similarly, steam in a steam engine converts part of its internal energy into work.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-S02",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the second law of thermodynamics in the Kelvin and Clausius forms.",
+   "ans": "Kelvin statement: it is impossible to construct a heat engine, working in a cycle, that takes heat from a hot source and converts all of it into work without rejecting some heat to a colder sink. Clausius statement: heat cannot flow by itself from a colder body to a hotter body; work must be done (as in a refrigerator) to make it do so.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-S03",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is the molar specific heat of a gas at constant pressure greater than that at constant volume?",
+   "ans": "At constant volume all the heat supplied increases the internal energy (temperature) of the gas. At constant pressure the gas expands as it is heated, so part of the heat is used to do work against the external pressure, and more heat is needed to produce the same rise in temperature. Hence Cp > Cv, and for one mole Cp − Cv = R.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-S04",
+   "ch": 10,
+   "sec": "10.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Calculate the change in entropy when 1.0 kg of ice at 0 °C melts into water at 0 °C. (latent heat of fusion = 3.36 × 10⁵ J kg⁻¹)",
+   "ans": "Heat absorbed Q = mL = 1.0 × 3.36 × 10⁵ = 3.36 × 10⁵ J at T = 273 K.\nΔS = Q/T = 3.36 × 10⁵/273 ≈ 1.23 × 10³ J K⁻¹ (an increase in entropy).",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "KP11PH-C1-L01",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State the principle of homogeneity of dimensions. Using dimensional analysis, derive a formula for the time period of a simple pendulum, assuming that it depends on the mass of the bob, the length of the pendulum and the acceleration due to gravity.",
+   "ans": "Principle: a physical equation is correct only if the dimensions of every term on both sides are the same.\nLet T ∝ mᵃ lᵇ gᶜ, so T = k mᵃ lᵇ gᶜ, where k is a dimensionless constant.\nDimensions: [T] = [M]ᵃ [L]ᵇ [LT⁻²]ᶜ = [Mᵃ L^(b+c) T^(−2c)].\nComparing powers: M: a = 0; L: b + c = 0; T: −2c = 1 ⇒ c = −½, b = ½.\nSo T = k l^½ g^(−½) = k√(l/g). Experiment gives k = 2π, so T = 2π√(l/g).\nResult: the period does not depend on the mass of the bob. Limitation: the method cannot give the value of k.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C1-L02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In an experiment to find g, the length of a simple pendulum is measured as 100.0 cm ± 0.1 cm and the time for 20 vibrations is 40.2 s ± 0.1 s. Calculate g and its uncertainty, using g = 4π²l/T².",
+   "ans": "T = 40.2/20 = 2.01 s; uncertainty in T = 0.1/20 = 0.005 s.\ng = 4π² × 1.000 / (2.01)² = 9.77 m s⁻².\n% uncertainty in l = (0.1/100.0) × 100 = 0.1%; % uncertainty in T = (0.005/2.01) × 100 ≈ 0.25%.\n% uncertainty in g = 0.1% + 2 × 0.25% = 0.6%.\nAbsolute uncertainty = 0.6% of 9.77 ≈ 0.06 m s⁻². Result: g = 9.77 ± 0.06 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain how the resultant of a number of vectors is found by the method of rectangular components. Write expressions for the magnitude and direction of the resultant.",
+   "ans": "1. Resolve each vector A₁, A₂, A₃, … into x- and y-components: Aₓ = A cos θ, A_y = A sin θ (θ measured from the +x-axis).\n2. Add the x-components: Rₓ = A₁ₓ + A₂ₓ + A₃ₓ + … ; add the y-components: R_y = A₁y + A₂y + A₃y + … .\n3. Magnitude of the resultant: R = √(Rₓ² + R_y²).\n4. Direction: φ = tan⁻¹|R_y / Rₓ|; the actual angle θ with the +x-axis depends on the quadrant: first quadrant θ = φ (Rₓ, R_y both +), second θ = 180° − φ (Rₓ −, R_y +), third θ = 180° + φ (both −), fourth θ = 360° − φ (Rₓ +, R_y −).\n5. In vector form R = Rₓ î + R_y ĵ.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C2-L02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A 10 kg block hangs at rest from two strings. One string makes an angle of 30° with the horizontal and the other makes 60° with the horizontal. Find the tension in each string. (g = 9.8 m s⁻²)",
+   "ans": "Weight W = 10 × 9.8 = 98 N. Applying ΣFₓ = 0: T₁ cos 30° = T₂ cos 60° ⇒ T₂ = √3 T₁.\nΣF_y = 0: T₁ sin 30° + T₂ sin 60° = 98 ⇒ 0.5T₁ + √3T₁(√3/2) = 98 ⇒ 2T₁ = 98.\nT₁ = 49 N (string at 30°), T₂ = √3 × 49 ≈ 84.9 N (string at 60°).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-L01",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is projectile motion? A projectile is launched with velocity v₀ at an angle θ above the horizontal. Derive expressions for (i) its maximum height, (ii) its time of flight and (iii) its horizontal range.",
+   "ans": "Projectile motion is the two-dimensional motion of a body thrown into the air, moving under gravity alone: uniform velocity horizontally and uniformly accelerated (−g) motion vertically.\nComponents: vₓ = v₀ cos θ (constant); v_y initially = v₀ sin θ.\n(i) Maximum height: at the top v_y = 0. Using v_f² = v_i² + 2aS: 0 = v₀²sin²θ − 2gH ⇒ H = v₀² sin²θ / 2g.\n(ii) Time of flight: vertical displacement is zero on landing: 0 = v₀ sin θ t − ½gt² ⇒ T = 2v₀ sin θ / g (time to the top is v₀ sin θ / g).\n(iii) Range: R = vₓ × T = v₀ cos θ × 2v₀ sin θ / g = v₀² sin 2θ / g. R is maximum (v₀²/g) at θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-L02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Two smooth balls of masses m₁ and m₂ moving along a straight line with velocities u₁ and u₂ collide elastically. Derive expressions for their velocities after the collision. Discuss the case when m₁ = m₂.",
+   "ans": "Momentum conservation: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ ⇒ m₁(u₁ − v₁) = m₂(v₂ − u₂) … (1)\nKE conservation: ½m₁u₁² + ½m₂u₂² = ½m₁v₁² + ½m₂v₂² ⇒ m₁(u₁² − v₁²) = m₂(v₂² − u₂²) … (2)\nDividing (2) by (1): u₁ + v₁ = v₂ + u₂ ⇒ u₁ − u₂ = v₂ − v₁ (relative speed of approach = relative speed of separation).\nSo v₂ = u₁ − u₂ + v₁. Substituting in (1) and solving:\nv₁ = [(m₁ − m₂)/(m₁ + m₂)]u₁ + [2m₂/(m₁ + m₂)]u₂;  v₂ = [2m₁/(m₁ + m₂)]u₁ + [(m₂ − m₁)/(m₁ + m₂)]u₂.\nCase m₁ = m₂: v₁ = u₂ and v₂ = u₁, i.e. the balls exchange velocities. If the second ball was at rest, the first stops and the second moves on with velocity u₁.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-L03",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define linear momentum and state the law of conservation of momentum. Use the law to explain rocket propulsion, and write an expression for the thrust on a rocket.",
+   "ans": "Linear momentum p = mv is the product of mass and velocity; it is a vector, unit kg m s⁻¹ (N s).\nLaw: the total momentum of an isolated system (no external force) remains constant.\nRocket: fuel burns in the combustion chamber and hot gases are thrown out of the nozzle at very high speed. Before firing the total momentum is zero; the gases carry momentum backwards, so the rocket gains an equal momentum forwards and accelerates. It does not need air to push against, so it works in space.\nIf mass Δm of gas is ejected in time Δt with speed v relative to the rocket, the thrust is F = (Δm/Δt) v.\nAcceleration of the rocket a = F/M, which increases as fuel is used up and M decreases. Multi-stage rockets drop empty stages to reduce mass further.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-L04",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A football is kicked with a speed of 30 m s⁻¹ at an angle of 30° above the horizontal. Find (i) the maximum height reached, (ii) the time of flight and (iii) the horizontal range. (g = 9.8 m s⁻²)",
+   "ans": "v₀ sin θ = 30 × 0.5 = 15 m s⁻¹.\n(i) H = (v₀ sin θ)²/2g = 15²/(2 × 9.8) = 225/19.6 ≈ 11.5 m.\n(ii) T = 2v₀ sin θ / g = 2 × 15/9.8 ≈ 3.06 s.\n(iii) R = v₀² sin 2θ / g = 900 × sin 60°/9.8 = 900 × 0.866/9.8 ≈ 79.5 m.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-L05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A ball of mass 0.2 kg moving at 4 m s⁻¹ collides head-on elastically with a stationary ball of mass 0.3 kg. Find the velocities of both balls after the collision and show that kinetic energy is conserved.",
+   "ans": "v₁ = [(m₁ − m₂)/(m₁ + m₂)]u₁ = (−0.1/0.5) × 4 = −0.8 m s⁻¹ (the 0.2 kg ball rebounds).\nv₂ = [2m₁/(m₁ + m₂)]u₁ = (0.4/0.5) × 4 = 3.2 m s⁻¹ (forward).\nCheck momentum: before 0.2 × 4 = 0.8 kg m s⁻¹; after 0.2(−0.8) + 0.3(3.2) = −0.16 + 0.96 = 0.8 kg m s⁻¹.\nKE before = ½ × 0.2 × 4² = 1.6 J; KE after = ½(0.2)(0.8)² + ½(0.3)(3.2)² = 0.064 + 1.536 = 1.6 J. KE is conserved.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C3-L06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Water comes out of a hose pipe at the rate of 3 kg s⁻¹ with a speed of 20 m s⁻¹ and strikes a wall horizontally, coming to rest without bouncing back. Find the force exerted by the water on the wall.",
+   "ans": "Change in momentum per second = (mass per second) × change in velocity.\nF = (m/t)(v_f − v_i) = 3 × (0 − 20) = −60 N; this is the force of the wall on the water.\nBy Newton's third law the water exerts a force of 60 N on the wall, in the direction of flow.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-L01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is meant by absolute potential energy? Derive the expression U = −GMm/r for the absolute gravitational potential energy of a body of mass m at a distance r from the centre of the Earth.",
+   "ans": "Absolute PE of a body at a point is the work done by the gravitational force in moving it from that point to infinity (where PE is taken as zero).\nGravity is not constant over large distances, so divide the path from r₁ = r to infinity into small steps Δr. For a step from r₁ to r₂ the average force is F = GMm/(r₁r₂) (using the geometric mean distance √(r₁r₂)).\nWork in that step: ΔW = −F(r₂ − r₁) = −GMm(r₂ − r₁)/(r₁r₂) = −GMm(1/r₁ − 1/r₂) (negative, as force and displacement are opposite).\nAdding all steps: W = −GMm[(1/r₁ − 1/r₂) + (1/r₂ − 1/r₃) + … + (1/r_(N−1) − 1/r_N)] = −GMm(1/r₁ − 1/r_N).\nAs r_N → ∞, 1/r_N → 0, so W = −GMm/r. Hence U = −GMm/r.\nThe negative sign shows the body is bound to the Earth; U increases (becomes less negative) as r increases. At the surface U = −GMm/R.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C4-L02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "An electric motor pumps 1200 kg of water per minute into a tank 15 m above the ground. Calculate (i) the useful power output of the motor and (ii) the electrical power input if the efficiency of the motor is 70%. (g = 9.8 m s⁻²)",
+   "ans": "(i) Work per minute = mgh = 1200 × 9.8 × 15 = 1.764 × 10⁵ J.\nPower output = 1.764 × 10⁵ / 60 = 2940 W ≈ 2.94 kW.\n(ii) Efficiency = output/input ⇒ input = 2940/0.70 = 4200 W = 4.2 kW.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-L01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is centripetal force? Show that the centripetal acceleration of a body moving with uniform speed v in a circle of radius r is v²/r, directed towards the centre.",
+   "ans": "Centripetal force is the force needed to keep a body moving in a circle; it acts along the radius towards the centre, F_c = mv²/r.\nDerivation: let the body move from A to B in a small time Δt, turning through a small angle Δθ. Its velocity changes from v₁ to v₂, with |v₁| = |v₂| = v but different directions.\nThe triangle of position vectors (OAB, sides r, r, Δs) and the triangle of velocities (sides v, v, Δv) are similar, since both have the same angle Δθ between equal sides. Hence Δv/v = Δs/r ⇒ Δv = vΔs/r.\nDividing by Δt: a = Δv/Δt = (v/r)(Δs/Δt) = v × v/r = v²/r.\nAs Δt → 0, Δv becomes perpendicular to v, i.e. along the radius towards the centre. Also a_c = rω² since v = rω.\nSo F_c = ma_c = mv²/r = mrω².",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-L02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define rotational kinetic energy. A disc and a hoop of the same mass and radius roll down an inclined plane of height h from rest without slipping. Derive expressions for their speeds at the bottom and state which reaches first.",
+   "ans": "Rotational KE: the energy of a body due to its rotation, K_rot = ½Iω².\nEnergy conservation for rolling: mgh = ½mv² + ½Iω², with ω = v/r.\nDisc: I = ½mr² ⇒ mgh = ½mv² + ¼mv² = ¾mv² ⇒ v = √(4gh/3).\nHoop: I = mr² ⇒ mgh = ½mv² + ½mv² = mv² ⇒ v = √(gh).\nSince √(4/3) > 1, the disc has the greater speed at the bottom and reaches first: a larger fraction of the hoop's energy goes into rotation because its mass is all at the rim.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-L03",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Derive an expression for the orbital speed of an artificial satellite revolving around the Earth at radius r. Explain what is meant by a geostationary satellite and derive the expression for the radius of its orbit.",
+   "ans": "The gravitational force provides the centripetal force: GMm/r² = mv²/r ⇒ v = √(GM/r). Close to the Earth (r ≈ R), GM = gR², so v = √(gR) ≈ 7.9 km s⁻¹. The speed does not depend on the satellite's mass.\nGeostationary satellite: a satellite in an equatorial orbit that moves in the same direction as the Earth's rotation with a period of 24 h, so it appears fixed above one point on the equator; it is used for communication.\nPeriod T = 2πr/v ⇒ v = 2πr/T. Equating: (2πr/T)² = GM/r ⇒ r³ = GMT²/4π² ⇒ r = (GMT²/4π²)^(1/3).\nWith T = 24 h = 86400 s and M = 6.0 × 10²⁴ kg, r ≈ 4.23 × 10⁷ m, i.e. about 36 000 km above the Earth's surface.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-L04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A car of mass 1000 kg moves at 20 m s⁻¹ round a level curve of radius 50 m. Find (i) the centripetal force needed and (ii) the minimum coefficient of friction between the tyres and the road to avoid skidding. (g = 9.8 m s⁻²)",
+   "ans": "(i) F_c = mv²/r = 1000 × 20²/50 = 8000 N.\n(ii) Friction provides this force: μmg = mv²/r ⇒ μ = v²/(rg) = 400/(50 × 9.8) ≈ 0.82.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-L05",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A solid disc rolls without slipping down an inclined plane starting from rest at a height of 2.0 m. Find its speed at the bottom. What would be the speed of a hoop rolling down the same incline? (g = 9.8 m s⁻²)",
+   "ans": "Disc: v = √(4gh/3) = √(4 × 9.8 × 2.0/3) = √26.13 ≈ 5.11 m s⁻¹.\nHoop: v = √(gh) = √(9.8 × 2.0) = √19.6 ≈ 4.43 m s⁻¹.\nThe disc is faster at the bottom.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C5-L06",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A space station is in the form of a large ring of radius 500 m. At what frequency (in rev per minute) must it rotate about its axis so that astronauts on its rim feel artificial gravity equal to g = 9.8 m s⁻²?",
+   "ans": "Required: rω² = g ⇒ ω = √(g/r) = √(9.8/500) = 0.14 rad s⁻¹.\nf = ω/2π = 0.14/(2π) ≈ 0.0223 Hz.\nIn rev per minute: 0.0223 × 60 ≈ 1.34 rpm (one turn in about 45 s).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-L01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State Bernoulli's equation and derive it for the steady, non-viscous, incompressible flow of a fluid through a pipe of varying cross-section and height.",
+   "ans": "Statement: P + ½ρv² + ρgh = constant along a streamline.\nConsider fluid flowing through a pipe from section 1 (area A₁, pressure P₁, speed v₁, height h₁) to section 2 (A₂, P₂, v₂, h₂). In time Δt, the fluid at 1 moves Δx₁ = v₁Δt and at 2 moves Δx₂ = v₂Δt; the same volume V = A₁Δx₁ = A₂Δx₂ (continuity) and mass m = ρV enter and leave.\nNet work done by pressure forces: W = P₁A₁Δx₁ − P₂A₂Δx₂ = (P₁ − P₂)V.\nThis work changes the KE and PE of the mass m: ΔK = ½m(v₂² − v₁²), ΔU = mg(h₂ − h₁).\n(P₁ − P₂)V = ½ρV(v₂² − v₁²) + ρVg(h₂ − h₁).\nDividing by V and rearranging: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂, i.e. P + ½ρv² + ρgh = constant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C6-L02",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Water flows through a horizontal pipe whose cross-sectional area decreases from 40 cm² to 10 cm². The speed of water in the wider part is 2.0 m s⁻¹. Find (i) the speed in the narrow part and (ii) the pressure difference between the two parts. (density of water = 1000 kg m⁻³)",
+   "ans": "(i) Continuity: A₁v₁ = A₂v₂ ⇒ v₂ = 40 × 2.0/10 = 8.0 m s⁻¹.\n(ii) Horizontal pipe, Bernoulli: P₁ − P₂ = ½ρ(v₂² − v₁²) = ½ × 1000 × (64 − 4) = 3.0 × 10⁴ Pa.\nThe pressure is 3.0 × 10⁴ Pa lower in the narrow part.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-L01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Show that the motion of a mass attached to a horizontal spring on a frictionless surface is simple harmonic. Derive expressions for its angular frequency and time period.",
+   "ans": "When the mass m is pulled a distance x from equilibrium, the spring exerts a restoring force F = −kx (Hooke's law), where k is the spring constant and the minus sign shows the force is towards the mean position.\nNewton's second law: ma = −kx ⇒ a = −(k/m)x.\nSince k/m is constant, a ∝ −x: the acceleration is proportional to displacement and directed towards the mean position, so the motion is SHM.\nComparing with a = −ω²x: ω² = k/m ⇒ ω = √(k/m).\nTime period T = 2π/ω = 2π√(m/k); frequency f = (1/2π)√(k/m).\nThe period depends only on m and k, not on the amplitude.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-L02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is a simple pendulum? Show that its motion is simple harmonic for small amplitudes and derive the expression for its time period.",
+   "ans": "A simple pendulum is a small heavy bob of mass m hung by a light, inextensible string of length l from a rigid support.\nWhen displaced through angle θ, the weight mg has components mg cos θ along the string (balanced by tension T) and mg sin θ along the arc towards the mean position (restoring force): F = −mg sin θ.\nFor small θ (in radians), sin θ ≈ θ = x/l, where x is the arc displacement. So F = −mgx/l and a = −(g/l)x.\nSince g/l is constant, a ∝ −x, so the motion is SHM with ω² = g/l, ω = √(g/l).\nT = 2π/ω = 2π√(l/g).\nThe period is independent of the mass and (for small angles) of the amplitude; it depends on l and g, so a pendulum can be used to find g.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-L03",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Discuss energy conservation in simple harmonic motion for a mass–spring system. Derive expressions for the potential energy and kinetic energy at displacement x and show that the total energy remains constant.",
+   "ans": "Potential energy: the work done to stretch the spring by x against the force kx is the area under the F–x graph: PE = ½kx².\nKinetic energy: the speed at displacement x is v = ω√(x₀² − x²), with ω² = k/m. So KE = ½mv² = ½mω²(x₀² − x²) = ½k(x₀² − x²).\nTotal energy E = PE + KE = ½kx² + ½k(x₀² − x²) = ½kx₀², which is constant (independent of x).\nAt the mean position (x = 0): KE = ½kx₀² (maximum), PE = 0. At the extremes (x = ±x₀): PE = ½kx₀² (maximum), KE = 0.\nEnergy continuously changes from KE to PE and back, but in the absence of friction the total stays ½kx₀²; the graphs of PE and KE against x are parabolas whose sum is a horizontal line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-L04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A 0.5 kg mass attached to a spring of spring constant 200 N m⁻¹ oscillates with an amplitude of 0.10 m. Find (i) the time period, (ii) the maximum speed and (iii) the maximum acceleration.",
+   "ans": "ω = √(k/m) = √(200/0.5) = 20 rad s⁻¹.\n(i) T = 2π/ω = 2π/20 ≈ 0.314 s.\n(ii) v_max = ωx₀ = 20 × 0.10 = 2.0 m s⁻¹.\n(iii) a_max = ω²x₀ = 400 × 0.10 = 40 m s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-L05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A second's pendulum has a period of 2.0 s on the Earth. Find its length. What would be its period on the Moon, where g = 1.6 m s⁻²? (g on the Earth = 9.8 m s⁻²)",
+   "ans": "On the Earth: l = gT²/4π² = 9.8 × 2.0²/(4π²) ≈ 0.993 m.\nOn the Moon: T = 2π√(l/g) = 2π√(0.993/1.6) ≈ 4.95 s.\nThe pendulum swings much more slowly on the Moon.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C7-L06",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A 0.20 kg body attached to a spring of constant 80 N m⁻¹ oscillates with an amplitude of 0.05 m. Find (i) its total energy, (ii) its potential and kinetic energies when the displacement is 0.03 m, and (iii) its speed at that point.",
+   "ans": "(i) E = ½kx₀² = ½ × 80 × (0.05)² = 0.10 J.\n(ii) PE = ½kx² = ½ × 80 × (0.03)² = 0.036 J; KE = E − PE = 0.10 − 0.036 = 0.064 J.\n(iii) ½mv² = 0.064 ⇒ v = √(2 × 0.064/0.20) = √0.64 = 0.80 m s⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-L01",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the formation of stationary waves in an air column. Derive expressions for the frequencies of the harmonics produced in (i) a pipe open at both ends and (ii) a pipe closed at one end.",
+   "ans": "When a sound wave travels down a pipe it is reflected at the end; the incident and reflected waves of the same frequency and amplitude superpose to form a stationary wave. A closed end is always a node (air cannot move); an open end is always an antinode.\n(i) Open pipe (antinodes at both ends): the simplest mode has one node in the middle, so L = λ₁/2 ⇒ λ₁ = 2L, f₁ = v/2L. Next modes: L = λ₂, L = 3λ₃/2, … In general λₙ = 2L/n and fₙ = nv/2L = nf₁, n = 1, 2, 3, … — all harmonics are present.\n(ii) Closed pipe (node at the closed end, antinode at the open end): simplest mode L = λ₁/4 ⇒ f₁ = v/4L. Next modes: L = 3λ/4, 5λ/4, … So fₙ = nv/4L with n = 1, 3, 5, … — only odd harmonics are present.\nFor the same length, the fundamental of a closed pipe is half that of an open pipe.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C8-L02",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A train approaches a stationary listener at 30 m s⁻¹ while sounding a whistle of frequency 500 Hz. Find the frequency heard by the listener (i) as the train approaches and (ii) after it has passed and is moving away. (speed of sound = 340 m s⁻¹)",
+   "ans": "(i) Source approaching: f′ = f × v/(v − u_s) = 500 × 340/(340 − 30) = 500 × 340/310 ≈ 548 Hz.\n(ii) Source receding: f″ = f × v/(v + u_s) = 500 × 340/370 ≈ 459 Hz.\nThe pitch drops by about 89 Hz as the train passes.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-L01",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe Young's double-slit experiment. Derive the conditions for bright and dark fringes and an expression for the fringe spacing.",
+   "ans": "Monochromatic light from a single slit falls on two narrow parallel slits S₁ and S₂, a distance d apart, which act as coherent sources. Their waves overlap and form alternate bright and dark fringes on a screen at distance L.\nFor a point P at distance y from the centre O, the path difference S₂P − S₁P = d sin θ, and for small θ, sin θ ≈ tan θ = y/L.\nBright fringe (constructive): d sin θ = mλ ⇒ y_m = mλL/d, m = 0, 1, 2, …\nDark fringe (destructive): d sin θ = (m + ½)λ ⇒ y_m = (m + ½)λL/d.\nFringe spacing: Δy = y_(m+1) − y_m = λL/d. The fringes are equally spaced; the spacing increases with λ and L and decreases as d increases. Measuring Δy, L and d gives the wavelength λ = Δy d/L.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C9-L02",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Light of wavelength 589 nm falls normally on a diffraction grating having 5000 lines per cm. Find (i) the angle of the first-order bright image and (ii) the highest order that can be seen.",
+   "ans": "Grating element d = 1/5000 cm = 2.0 × 10⁻⁴ cm = 2.0 × 10⁻⁶ m.\n(i) sin θ₁ = λ/d = 589 × 10⁻⁹/2.0 × 10⁻⁶ = 0.2945 ⇒ θ₁ ≈ 17.1°.\n(ii) Maximum sin θ = 1 ⇒ m_max = d/λ = 2.0 × 10⁻⁶/589 × 10⁻⁹ ≈ 3.4, so the highest order seen is the 3rd.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-L01",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define the molar specific heats Cv and Cp of a gas. Show that for an ideal gas Cp − Cv = R.",
+   "ans": "Cv is the heat needed to raise the temperature of one mole of a gas by 1 K at constant volume; Cp is the heat needed for the same rise at constant pressure.\nConstant volume: no work is done (ΔV = 0), so by the first law Q_v = ΔU. For n moles heated by ΔT: Q_v = nCvΔT = ΔU.\nConstant pressure: Q_p = nCpΔT = ΔU + PΔV.\nThe internal energy of an ideal gas depends only on temperature, so ΔU is the same for the same ΔT: ΔU = nCvΔT.\nSo nCpΔT = nCvΔT + PΔV.\nFrom PV = nRT at constant pressure: PΔV = nRΔT.\nnCpΔT = nCvΔT + nRΔT ⇒ Cp − Cv = R (= 8.314 J mol⁻¹ K⁻¹).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-L02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "State the first law of thermodynamics and write its equation with the sign convention. Apply it to (i) an isothermal process and (ii) an adiabatic process, and sketch their P–V curves.",
+   "ans": "First law: when heat Q is supplied to a system, part of it increases the internal energy (ΔU) and the rest is used to do external work W: Q = ΔU + W. Sign convention: Q positive when heat is added; W positive when work is done by the system (expansion).\n(i) Isothermal (constant temperature, e.g. slow change in a conducting cylinder): T constant ⇒ ΔU = 0 for an ideal gas, so Q = W. All heat supplied is used to do work. Boyle's law PV = constant holds; the P–V curve is a hyperbola (isotherm).\n(ii) Adiabatic (no heat exchange, e.g. rapid change in an insulated cylinder): Q = 0 ⇒ W = −ΔU. In expansion the gas does work at the cost of internal energy and cools; in compression it warms (e.g. a bicycle pump gets hot). PV^γ = constant; the P–V curve (adiabat) is steeper than the isotherm.\nSketch: two falling curves on P–V axes, the adiabat falling more steeply than the isotherm through the same point.",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-L03",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is a Carnot engine? Describe the four steps of the Carnot cycle with a P–V diagram, and write the expression for its efficiency.",
+   "ans": "A Carnot engine is an ideal reversible heat engine working between a hot source at T₁ and a cold sink at T₂, using an ideal gas in a cylinder with a frictionless, perfectly insulating piston.\n1. Isothermal expansion (A → B) at T₁: the gas absorbs heat Q₁ from the source and does work.\n2. Adiabatic expansion (B → C): the cylinder is insulated; the gas does work and cools from T₁ to T₂.\n3. Isothermal compression (C → D) at T₂: work is done on the gas and it rejects heat Q₂ to the sink.\n4. Adiabatic compression (D → A): the gas is compressed and its temperature rises back to T₁.\nP–V diagram: a closed loop ABCDA of two isotherms and two adiabats; the enclosed area equals the net work W = Q₁ − Q₂.\nEfficiency η = W/Q₁ = 1 − Q₂/Q₁ = 1 − T₂/T₁.\nη depends only on the two temperatures, and is less than 100% since T₂ cannot be 0 K. No real engine working between the same temperatures can be more efficient (Carnot's theorem).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-L04",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "For a certain gas Cv = 20.8 J mol⁻¹ K⁻¹. Find (i) Cp, (ii) the heat needed to raise the temperature of 2 moles of the gas by 50 K at constant pressure, and (iii) the work done by the gas during this heating. (R = 8.314 J mol⁻¹ K⁻¹)",
+   "ans": "(i) Cp = Cv + R = 20.8 + 8.314 ≈ 29.1 J mol⁻¹ K⁻¹.\n(ii) Q_p = nCpΔT = 2 × 29.114 × 50 ≈ 2.91 × 10³ J.\n(iii) W = PΔV = nRΔT = 2 × 8.314 × 50 ≈ 831 J (check: ΔU = nCvΔT = 2080 J and 2080 + 831 ≈ 2911 J).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-L05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A gas absorbs 2000 J of heat and expands at a constant pressure of 1.0 × 10⁵ Pa from a volume of 0.010 m³ to 0.015 m³. Find (i) the work done by the gas and (ii) the change in its internal energy.",
+   "ans": "(i) W = PΔV = 1.0 × 10⁵ × (0.015 − 0.010) = 500 J.\n(ii) First law: ΔU = Q − W = 2000 − 500 = 1500 J (internal energy increases).",
+   "status": "draft"
+  },
+  {
+   "id": "KP11PH-C10-L06",
+   "ch": 10,
+   "sec": "10.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "A Carnot engine works between a source at 227 °C and a sink at 27 °C. It absorbs 5000 J of heat from the source in each cycle. Find (i) its efficiency, (ii) the work done per cycle and (iii) the heat rejected to the sink per cycle.",
+   "ans": "T₁ = 227 + 273 = 500 K; T₂ = 27 + 273 = 300 K.\n(i) η = 1 − T₂/T₁ = 1 − 300/500 = 0.40 = 40%.\n(ii) W = ηQ₁ = 0.40 × 5000 = 2000 J.\n(iii) Q₂ = Q₁ − W = 5000 − 2000 = 3000 J.",
+   "status": "draft"
+  }
+ ]
+}
