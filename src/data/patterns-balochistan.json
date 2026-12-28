@@ -2141,12 +2141,12 @@
    "subject": "chemistry",
    "label": "Chemistry",
    "class": 10,
-   "total": 60,
+   "total": 63,
    "time": {
     "objective_min": 20,
     "subjective_min": 160
    },
-   "source": "BBISE Quetta SSC-II model paper; BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)",
+   "source": "BBISE Quetta SSC Chemistry 10th annual papers (2023 and 2024 layout, 63 marks); BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)",
    "chapters": [
     {
      "no": 9,
@@ -2195,13 +2195,13 @@
      "part": "objective",
      "type": "mcq",
      "marks_each": 1,
-     "given": 12,
-     "attempt": 12,
+     "given": 10,
+     "attempt": 10,
      "from_chapters": {
-      "9": 2,
+      "9": 1,
       "10": 2,
       "11": 1,
-      "12": 2,
+      "12": 1,
       "13": 1,
       "14": 2,
       "15": 1,
@@ -2212,6 +2212,24 @@
      "id": "Q2",
      "part": "subjective",
      "type": "short",
+     "marks_each": 1,
+     "given": 5,
+     "attempt": 5,
+     "from_chapters": {
+      "9": 1,
+      "11": 1,
+      "13": 1,
+      "14": 1,
+      "16": 1
+     },
+     "kind": "blank",
+     "title": "Fill in the blanks with suitable words.",
+     "title_ur": "خالی جگہ کو مناسب الفاظ سے پُر کریں۔"
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
      "marks_each": 3,
      "given": 12,
      "attempt": 10,
@@ -2219,39 +2237,26 @@
       "9": 2,
       "10": 2,
       "11": 1,
-      "12": 1,
+      "12": 2,
       "13": 1,
-      "14": 1,
-      "15": 2,
-      "16": 2
-     }
-    },
-    {
-     "id": "Q3",
-     "part": "subjective",
-     "type": "long",
-     "group": "long",
-     "parts": [
-      {
-       "label": "a",
-       "chapters": [
-        9
-       ],
-       "marks": 6
-      }
-     ],
-     "marks_each": 6,
-     "rule": "one whole question"
+      "14": 2,
+      "15": 1,
+      "16": 1
+     },
+     "kind": "short",
+     "title": "Give short answers to any ten questions.",
+     "title_ur": "درج ذیل میں سے کسی دس سوالات کے مختصر جوابات تحریر کریں۔"
     },
     {
      "id": "Q4",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long1",
      "parts": [
       {
        "label": "a",
        "chapters": [
+        9,
         10
        ],
        "marks": 6
@@ -2264,11 +2269,12 @@
      "id": "Q5",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long1",
      "parts": [
       {
        "label": "a",
        "chapters": [
+        11,
         12
        ],
        "marks": 6
@@ -2281,12 +2287,12 @@
      "id": "Q6",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long1",
      "parts": [
       {
        "label": "a",
        "chapters": [
-        14
+        13
        ],
        "marks": 6
       }
@@ -2298,11 +2304,12 @@
      "id": "Q7",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long1",
      "parts": [
       {
        "label": "a",
        "chapters": [
+        14,
         15
        ],
        "marks": 6
@@ -2315,7 +2322,7 @@
      "id": "Q8",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long1",
      "parts": [
       {
        "label": "a",
@@ -2330,10 +2337,9 @@
     }
    ],
    "choice_groups": {
-    "long": {
+    "long1": {
      "attempt": 3,
      "of": [
-      "Q3",
       "Q4",
       "Q5",
       "Q6",

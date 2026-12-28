@@ -201,12 +201,17 @@ CH10_UNITS = [(9, "Chemical Equilibrium"), (10, "Acids, Bases and Salts"), (11, 
 
 
 def chem10():
-    # BBISE Quetta SSC-II Chemistry: 60 marks. A: 12 MCQs. B: any 10 of 12 short x3 = 30. C: any 3 of 6 long x6 = 18.
-    mcq = {9: 2, 10: 2, 11: 1, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1}
-    short = {9: 2, 10: 2, 11: 1, 12: 1, 13: 1, 14: 1, 15: 2, 16: 2}
-    return chapter_paper("chemistry", "Chemistry", 10, CH10_UNITS, 60, mcq, short, 12, 10, 3,
-                         [[9], [10], [12], [14], [15], [16]], 3, 6,
-                         "BBISE Quetta SSC-II model paper; BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)")
+    # BBISE SSC Chemistry 10th (annual 2023 and 2024 papers): 63 marks, 3 hours, printed in Urdu and English.
+    # Q1 (a) 10 MCQs; (b) fill in the blanks 5 x 1. Q2 any 10 of 12-13 short answers x 3 = 30.
+    # Part III any 3 of 5 detailed questions (Q3-Q7) x 6 = 18 (Q7 is short notes on any two of three).
+    return blocks_paper("chemistry", "Chemistry", 10, CH10_UNITS, 63,
+                        {9: 1, 10: 2, 11: 1, 12: 1, 13: 1, 14: 2, 15: 1, 16: 1},
+                        [dict(**{"from": {9: 1, 11: 1, 13: 1, 14: 1, 16: 1}}, attempt=5, marks=1, kind="blank",
+                              title="Fill in the blanks with suitable words.", title_ur="خالی جگہ کو مناسب الفاظ سے پُر کریں۔"),
+                         dict(**{"from": {9: 2, 10: 2, 11: 1, 12: 2, 13: 1, 14: 2, 15: 1, 16: 1}}, attempt=10, marks=3, kind="short",
+                              title="Give short answers to any ten questions.", title_ur="درج ذیل میں سے کسی دس سوالات کے مختصر جوابات تحریر کریں۔")],
+                        [dict(groups=[[9, 10], [11, 12], [13], [14, 15], [16]], attempt=3, marks=6)],
+                        "BBISE Quetta SSC Chemistry 10th annual papers (2023 and 2024 layout, 63 marks); BTBB Chemistry 10 (National Curriculum 2006 edition, currently prescribed)")
 
 
 PS10_UNITS = [(1, "History of Pakistan (Period-II)"), (2, "Pakistan in World Affairs"), (3, "Economic Developments (Part-I)"),

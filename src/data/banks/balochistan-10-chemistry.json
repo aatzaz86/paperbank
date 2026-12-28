@@ -439,7 +439,8 @@
    "diff": "easy",
    "q": "Define a reversible reaction with one example.",
    "ans": "A reversible reaction is one in which products can react to re-form the reactants, so it proceeds in both directions, e.g. N₂ + 3H₂ ⇌ 2NH₃.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C9-S02",
@@ -449,7 +450,8 @@
    "diff": "medium",
    "q": "What is dynamic equilibrium?",
    "ans": "Dynamic equilibrium is the state of a reversible reaction at which the forward and backward reactions occur at the same rate, so the concentrations of reactants and products stay constant although both reactions continue.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C9-S03",
@@ -459,7 +461,63 @@
    "diff": "medium",
    "q": "State the law of mass action.",
    "ans": "The law of mass action states that the rate of a chemical reaction is directly proportional to the product of the molar concentrations of the reactants, each raised to the power of its coefficient in the balanced equation.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C9-S04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the equilibrium constant (Kc) expression for the reaction H₂ + I₂ ⇌ 2HI.",
+   "ans": "Kc = [HI]² / ([H₂][I₂]). Here Kc has no unit because the number of moles is the same on both sides.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C9-S05",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What does a very large value of Kc tell us about a reaction?",
+   "ans": "A very large Kc means that at equilibrium the concentration of products is much greater than that of reactants, so the forward reaction goes almost to completion.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C9-S06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "At dynamic equilibrium, the rates of the forward and reverse reactions are ______.",
+   "ans": "equal",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C9-S07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A reaction that proceeds in one direction only and goes to completion is called an ______ reaction.",
+   "ans": "irreversible",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C9-S08",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The law of mass action was put forward by Guldberg and ______.",
+   "ans": "Waage",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C10-S01",
@@ -469,7 +527,8 @@
    "diff": "easy",
    "q": "Define an acid and a base according to the Brønsted–Lowry concept.",
    "ans": "According to Brønsted–Lowry, an acid is a substance that donates a proton (H⁺) and a base is a substance that accepts a proton.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C10-S02",
@@ -479,7 +538,8 @@
    "diff": "medium",
    "q": "What is the pH scale? Give the pH range of acids and bases.",
    "ans": "The pH scale measures acidity or basicity from 0 to 14. Acids have pH less than 7, a neutral solution has pH 7, and bases have pH greater than 7.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C10-S03",
@@ -489,7 +549,63 @@
    "diff": "medium",
    "q": "What is a salt? How is it formed?",
    "ans": "A salt is an ionic compound formed when the hydrogen of an acid is replaced by a metal (or ammonium) ion; it is produced by the neutralization of an acid with a base, e.g. HCl + NaOH → NaCl + H₂O.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the Arrhenius concept of acids and bases.",
+   "ans": "An Arrhenius acid gives hydrogen ions (H⁺) in water, e.g. HCl; an Arrhenius base gives hydroxide ions (OH⁻) in water, e.g. NaOH.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C10-S05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a neutralization reaction? Write one equation.",
+   "ans": "Neutralization is the reaction of an acid with a base to form a salt and water, e.g. HCl + NaOH → NaCl + H₂O.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C10-S06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A solution with pH 7 is ______.",
+   "ans": "neutral",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C10-S07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "According to Arrhenius, an acid gives ______ ions in water.",
+   "ans": "hydrogen (H⁺)",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C10-S08",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The reaction of an acid with a base to form salt and water is called ______.",
+   "ans": "neutralization",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C11-S01",
@@ -499,7 +615,8 @@
    "diff": "easy",
    "q": "What is organic chemistry?",
    "ans": "Organic chemistry is the branch of chemistry that deals with the compounds of carbon, especially hydrocarbons and their derivatives.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C11-S02",
@@ -509,7 +626,8 @@
    "diff": "medium",
    "q": "What is a functional group? Give one example.",
    "ans": "A functional group is an atom or group of atoms that gives an organic compound its characteristic chemical properties, e.g. the hydroxyl group –OH in alcohols.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C11-S03",
@@ -519,7 +637,63 @@
    "diff": "medium",
    "q": "Name two natural sources of organic compounds.",
    "ans": "Petroleum (crude oil) and natural gas; coal and living organisms (plants and animals) are also sources of organic compounds.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C11-S04",
+   "ch": 11,
+   "sec": "11.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an alkyl radical? Give one example.",
+   "ans": "An alkyl radical is the group left when one hydrogen atom is removed from an alkane, e.g. methyl (–CH₃) from methane.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C11-S05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Give any two uses of organic compounds.",
+   "ans": "Organic compounds are used as fuels (natural gas, petrol), food (carbohydrates, proteins, fats), clothing (cotton, nylon), medicines and plastics (any two).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C11-S06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The first organic compound prepared in a laboratory by Wöhler was ______.",
+   "ans": "urea",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C11-S07",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The functional group of alcohols is ______.",
+   "ans": "hydroxyl (–OH)",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C11-S08",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Coal is formed from the remains of ______ buried under the earth for millions of years.",
+   "ans": "plants (trees)",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C12-S01",
@@ -529,7 +703,8 @@
    "diff": "easy",
    "q": "Differentiate between saturated and unsaturated hydrocarbons.",
    "ans": "Saturated hydrocarbons (alkanes) contain only single carbon–carbon bonds; unsaturated hydrocarbons contain one or more double (alkenes) or triple (alkynes) carbon–carbon bonds.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C12-S02",
@@ -539,7 +714,63 @@
    "diff": "medium",
    "q": "Write the general formulae of alkanes, alkenes and alkynes.",
    "ans": "Alkanes: CₙH₂ₙ₊₂; alkenes: CₙH₂ₙ; alkynes: CₙH₂ₙ₋₂.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C12-S03",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "How is ethene prepared from ethanol? Write the equation.",
+   "ans": "Ethene is prepared by heating ethanol with excess concentrated sulphuric acid at about 170 °C (dehydration): CH₃CH₂OH → CH₂=CH₂ + H₂O.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C12-S04",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Give any two uses of ethyne (acetylene).",
+   "ans": "Ethyne is used in the oxy-acetylene flame for welding and cutting metals, for ripening fruits, and for making plastics such as PVC and other organic compounds (any two).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C12-S05",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Alkenes contain at least one carbon–carbon ______ bond.",
+   "ans": "double",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C12-S06",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Ethyne is commonly known as ______.",
+   "ans": "acetylene",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C12-S07",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The general formula of alkynes is ______.",
+   "ans": "CₙH₂ₙ₋₂",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C13-S01",
@@ -549,7 +780,8 @@
    "diff": "easy",
    "q": "Name the main classes of biomolecules.",
    "ans": "Carbohydrates, proteins, lipids (fats) and nucleic acids; vitamins are also important biomolecules.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C13-S02",
@@ -559,7 +791,74 @@
    "diff": "medium",
    "q": "What are lipids? State one function.",
    "ans": "Lipids are organic compounds (fats and oils) made of fatty acids and glycerol; they store energy, form part of cell membranes and protect body organs.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C13-S03",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are carbohydrates? Give two examples.",
+   "ans": "Carbohydrates are compounds of carbon, hydrogen and oxygen (polyhydroxy aldehydes or ketones) that give energy, e.g. glucose, sucrose and starch.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C13-S04",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the two types of nucleic acids.",
+   "ans": "The two types are deoxyribonucleic acid (DNA) and ribonucleic acid (RNA).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C13-S05",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between fat-soluble and water-soluble vitamins with examples.",
+   "ans": "Fat-soluble vitamins (A, D, E and K) dissolve in fats and can be stored in the body; water-soluble vitamins (B-complex and C) dissolve in water, are not stored and must be taken daily.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C13-S06",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Glucose and fructose are examples of ______.",
+   "ans": "monosaccharides",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C13-S07",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Proteins are polymers of ______.",
+   "ans": "amino acids",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C13-S08",
+   "ch": 13,
+   "sec": "13.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Deficiency of vitamin D causes ______ in children.",
+   "ans": "rickets",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C14-S01",
@@ -569,7 +868,8 @@
    "diff": "easy",
    "q": "What is the composition of the atmosphere (main gases)?",
    "ans": "The atmosphere is mainly nitrogen (about 78%) and oxygen (about 21%), with small amounts of argon, carbon dioxide and traces of other gases and water vapour.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C14-S02",
@@ -579,7 +879,63 @@
    "diff": "medium",
    "q": "What causes acid rain and state one of its harmful effects.",
    "ans": "Acid rain is caused by sulphur dioxide and nitrogen oxides (from burning fossil fuels) dissolving in rainwater to form acids; it damages buildings, soil, forests and aquatic life.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C14-S03",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the layers of the atmosphere.",
+   "ans": "Starting from the Earth: troposphere, stratosphere, mesosphere and thermosphere (followed by the exosphere).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C14-S04",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why is the ozone layer important for life on Earth?",
+   "ans": "The ozone layer absorbs most of the Sun's harmful ultraviolet radiation, which would otherwise cause skin cancer, eye damage and harm to plants and animals.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C14-S05",
+   "ch": 14,
+   "sec": "14.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The percentage of nitrogen in dry air is about ______.",
+   "ans": "78%",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C14-S06",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The ozone layer lies in the ______.",
+   "ans": "stratosphere",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C14-S07",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Depletion of the ozone layer is mainly caused by ______.",
+   "ans": "chlorofluorocarbons (CFCs)",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C15-S01",
@@ -589,7 +945,8 @@
    "diff": "easy",
    "q": "Differentiate between hard water and soft water.",
    "ans": "Hard water contains dissolved calcium and magnesium salts and does not easily form lather with soap; soft water is free of these salts and lathers easily with soap.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C15-S02",
@@ -599,7 +956,63 @@
    "diff": "medium",
    "q": "Name any two methods of removing hardness of water.",
    "ans": "Temporary hardness can be removed by boiling or by adding slaked lime (Clark's method); permanent hardness can be removed by adding washing soda or by the ion-exchange (zeolite) method.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C15-S03",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why is water called a universal solvent?",
+   "ans": "Water dissolves more substances than any other liquid because its molecules are polar and can surround ions and form hydrogen bonds with polar molecules.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C15-S04",
+   "ch": 15,
+   "sec": "15.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name any two waterborne diseases.",
+   "ans": "Cholera, typhoid, diarrhoea, dysentery, hepatitis and jaundice (any two).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C15-S05",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Water is called a universal ______.",
+   "ans": "solvent",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C15-S06",
+   "ch": 15,
+   "sec": "15.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Temporary hardness of water is caused by dissolved ______ of calcium and magnesium.",
+   "ans": "bicarbonates (hydrogencarbonates)",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C15-S07",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Permanent hardness of water can be removed by adding ______ (washing soda).",
+   "ans": "sodium carbonate (Na₂CO₃)",
+   "status": "draft",
+   "kind": "blank"
   },
   {
    "id": "BQ10CH-C16-S01",
@@ -609,7 +1022,8 @@
    "diff": "easy",
    "q": "What is metallurgy?",
    "ans": "Metallurgy is the branch of chemistry and industry concerned with extracting metals from their ores and refining them for use.",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
   },
   {
    "id": "BQ10CH-C16-S02",
@@ -619,7 +1033,63 @@
    "diff": "medium",
    "q": "What is petroleum? Name any two products obtained from it.",
    "ans": "Petroleum (crude oil) is a natural mixture of hydrocarbons found underground; by fractional distillation it gives products such as petrol, diesel, kerosene oil, LPG and lubricating oil (any two).",
-   "status": "draft"
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C16-S03",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write any two uses of urea.",
+   "ans": "Urea is used as a nitrogenous fertilizer, in making plastics (urea-formaldehyde resins), as a protein supplement in cattle feed, and in some medicines (any two).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C16-S04",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by roasting of an ore?",
+   "ans": "Roasting is heating a concentrated ore strongly in excess air below its melting point, so that sulphide ores change to oxides and impurities such as sulphur and arsenic are removed as volatile oxides.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CH-C16-S05",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The first step in metallurgical operations is the ______ of the ore.",
+   "ans": "concentration",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C16-S06",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Urea is manufactured from ammonia and ______.",
+   "ans": "carbon dioxide",
+   "status": "draft",
+   "kind": "blank"
+  },
+  {
+   "id": "BQ10CH-C16-S07",
+   "ch": 16,
+   "sec": "16.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The raw materials of the Solvay process are brine, limestone and ______.",
+   "ans": "ammonia",
+   "status": "draft",
+   "kind": "blank"
   }
  ],
  "long": [
@@ -637,6 +1107,32 @@
    "status": "draft"
   },
   {
+   "id": "BQ10CH-C9-L02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are reversible and irreversible reactions? Explain dynamic equilibrium with the help of an example.",
+   "ans": "An irreversible reaction goes in one direction only and goes to completion, e.g. burning of wood. A reversible reaction goes in both directions; the products can react to re-form the reactants, e.g. N₂ + 3H₂ ⇌ 2NH₃. In a closed vessel the forward rate is high at first and falls as reactants are used up, while the reverse rate rises as products form. When the two rates become equal, the amounts of reactants and products stop changing. This state is called dynamic equilibrium: it is dynamic because both reactions are still going on at the same rate. Example: H₂ + I₂ ⇌ 2HI in a closed flask, where the purple colour of iodine stops changing at equilibrium.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C9-L03",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the importance of the equilibrium constant. How does the value of Kc help to predict the direction and extent of a reaction?",
+   "ans": "Kc tells us how far a reaction goes and in which direction it moves. Extent: a very large Kc means products are favoured and the reaction goes nearly to completion; a very small Kc means reactants are favoured and very little product forms; a moderate Kc means both reactants and products are present in comparable amounts. Direction: the reaction quotient Qc is worked out from the concentrations at any moment. If Qc < Kc the reaction moves forward, if Qc > Kc it moves backward, and if Qc = Kc the system is at equilibrium. Kc can also be used to work out the equilibrium concentrations of substances.",
+   "status": "draft"
+  },
+  {
    "id": "BQ10CH-C10-L01",
    "ch": 10,
    "sec": "10.2",
@@ -647,6 +1143,71 @@
    "kind": "descriptive",
    "q": "A solution has a hydrogen-ion concentration [H⁺] = 1×10⁻³ mol dm⁻³. Calculate its pH and state whether it is acidic or basic.",
    "ans": "pH = −log[H⁺] = −log(1×10⁻³) = 3. Since the pH (3) is less than 7, the solution is acidic.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C10-L02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the Arrhenius and Lewis concepts of acids and bases with one example of each.",
+   "ans": "Arrhenius concept: an acid is a substance that gives hydrogen ions (H⁺) in water, e.g. HCl → H⁺ + Cl⁻; a base gives hydroxide ions (OH⁻) in water, e.g. NaOH → Na⁺ + OH⁻. Its limitation is that it applies only to water solutions. Lewis concept: an acid is an electron-pair acceptor and a base is an electron-pair donor. For example, in BF₃ + NH₃ → F₃B←NH₃, ammonia donates its lone pair (Lewis base) and boron trifluoride accepts it (Lewis acid). The Lewis concept also covers reactions that do not involve H⁺ ions.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C10-L03",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are salts? Describe any two methods for the preparation of salts with equations.",
+   "ans": "A salt is an ionic compound formed when the hydrogen ion of an acid is replaced by a metal ion or ammonium ion, e.g. NaCl. Methods (any two): (1) Acid and base (neutralization): HCl + NaOH → NaCl + H₂O. (2) Acid and metal: Zn + H₂SO₄ → ZnSO₄ + H₂. (3) Acid and carbonate: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. (4) Acid and metal oxide: CuO + H₂SO₄ → CuSO₄ + H₂O. (5) Precipitation from two solutions: AgNO₃ + NaCl → AgCl↓ + NaNO₃.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C11-L01",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is meant by a functional group? Explain any four functional groups with one example each.",
+   "ans": "A functional group is an atom or group of atoms in an organic molecule that decides its characteristic chemical properties. Examples (any four): (1) Hydroxyl group –OH in alcohols, e.g. ethanol CH₃CH₂OH. (2) Aldehyde group –CHO, e.g. methanal (formaldehyde) HCHO. (3) Ketone group >C=O, e.g. propanone (acetone) CH₃COCH₃. (4) Carboxyl group –COOH in carboxylic acids, e.g. ethanoic (acetic) acid CH₃COOH. (5) Amino group –NH₂ in amines, e.g. methylamine CH₃NH₂. (6) Halo group –X in alkyl halides, e.g. chloromethane CH₃Cl. (7) Ester group –COOR, e.g. ethyl ethanoate CH₃COOC₂H₅.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C11-L02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the general characteristics of organic compounds.",
+   "ans": "(1) All organic compounds contain carbon, usually with hydrogen and often oxygen, nitrogen, halogens etc. (2) They are mostly covalent compounds. (3) Most are insoluble in water but dissolve in organic solvents such as alcohol, ether and benzene. (4) They generally have low melting and boiling points. (5) Most are combustible and burn to give carbon dioxide and water. (6) Their reactions are usually slow. (7) They are poor conductors of electricity. (8) Carbon can form long chains and rings (catenation), so organic compounds are very large in number, and many show isomerism.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C11-L03",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe coal as a source of organic compounds. Name the types of coal and give their approximate carbon content.",
+   "ans": "Coal is a black solid fuel formed from the remains of plants buried under the earth for millions of years, under high pressure and temperature, in the absence of air (carbonization). Types of coal and approximate carbon content: peat about 60%, lignite about 70%, bituminous (soft coal) about 80%, anthracite (hard coal) about 90%. When coal is heated strongly in the absence of air (destructive distillation) it gives coke, coal gas, ammoniacal liquor and coal tar; coal tar is a source of many organic compounds such as benzene, toluene, phenol and naphthalene, used to make dyes, drugs and plastics.",
    "status": "draft"
   },
   {
@@ -663,6 +1224,71 @@
    "status": "draft"
   },
   {
+   "id": "BQ10CH-C12-L02",
+   "ch": 12,
+   "sec": "12.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are alkynes? Describe the preparation of ethyne and any two of its chemical reactions.",
+   "ans": "Alkynes are unsaturated hydrocarbons that contain at least one carbon–carbon triple bond; general formula CₙH₂ₙ₋₂. Preparation of ethyne: (1) by adding water to calcium carbide: CaC₂ + 2H₂O → HC≡CH + Ca(OH)₂; or (2) by heating 1,2-dibromoethane with alcoholic KOH: BrCH₂CH₂Br + 2KOH → HC≡CH + 2KBr + 2H₂O. Reactions (any two): (a) Hydrogenation with Ni catalyst: HC≡CH + H₂ → CH₂=CH₂, and further to ethane. (b) Halogenation: HC≡CH + 2Br₂ → CHBr₂–CHBr₂ (the red-brown colour of bromine water disappears). (c) Combustion: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O + heat, used in the oxy-acetylene flame. (d) Oxidation with KMnO₄ gives oxalic acid.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C12-L03",
+   "ch": 12,
+   "sec": "12.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are alkenes? Describe the preparation of ethene and any two of its chemical reactions.",
+   "ans": "Alkenes are unsaturated hydrocarbons that contain at least one carbon–carbon double bond; general formula CₙH₂ₙ. Preparation of ethene: (1) dehydration of ethanol with excess concentrated H₂SO₄ at about 170 °C: CH₃CH₂OH → CH₂=CH₂ + H₂O; or (2) dehydrohalogenation of ethyl bromide with alcoholic KOH: CH₃CH₂Br + KOH → CH₂=CH₂ + KBr + H₂O. Reactions (any two): (a) Hydrogenation with Ni catalyst: CH₂=CH₂ + H₂ → CH₃–CH₃. (b) Halogenation: CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br (bromine water is decolourized; a test for unsaturation). (c) Combustion: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. (d) Oxidation with cold dilute KMnO₄ gives ethylene glycol and the purple colour disappears.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C13-L01",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are carbohydrates? Describe monosaccharides, oligosaccharides and polysaccharides with examples.",
+   "ans": "Carbohydrates are polyhydroxy aldehydes or ketones, or compounds that give them on hydrolysis; they contain carbon, hydrogen and oxygen and are the main source of energy. (1) Monosaccharides are the simplest sugars and cannot be hydrolysed further; they are sweet, crystalline and soluble in water, e.g. glucose and fructose (C₆H₁₂O₆). (2) Oligosaccharides give 2 to 9 monosaccharide units on hydrolysis; the most common are disaccharides such as sucrose (C₁₂H₂₂O₁₁), which gives glucose and fructose, maltose and lactose. They are sweet and soluble in water. (3) Polysaccharides are made of a large number of monosaccharide units; they are not sweet and are mostly insoluble in water, e.g. starch, cellulose and glycogen. Starch stores energy in plants and cellulose forms plant cell walls.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C13-L02",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are proteins? Describe their sources and their importance for the human body.",
+   "ans": "Proteins are large molecules (polymers) made of amino acids joined by peptide bonds; they contain carbon, hydrogen, oxygen and nitrogen, and some contain sulphur. Sources: meat, fish, eggs, milk and cheese (animal sources), and pulses, beans, nuts and cereals (plant sources). Importance: (1) they build and repair body tissues such as muscles, skin and hair; (2) enzymes are proteins and speed up body reactions; (3) some hormones such as insulin are proteins; (4) haemoglobin carries oxygen; (5) antibodies that fight disease are proteins; (6) they can also give energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C13-L03",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are lipids? Describe their sources and uses.",
+   "ans": "Lipids are fats and oils; they are esters of fatty acids and glycerol, are insoluble in water and soluble in organic solvents. Fats are solid at room temperature and oils are liquid. Sources: animal sources such as butter, ghee, cream, meat and fish oil; plant sources such as seeds of cotton, sunflower, mustard, olive and coconut. Uses: (1) they give about twice as much energy per gram as carbohydrates; (2) they are stored under the skin and insulate the body; (3) they protect organs; (4) they form part of cell membranes; (5) they help absorb fat-soluble vitamins A, D, E and K; (6) they are used to make soap, ghee and cooking oil.",
+   "status": "draft"
+  },
+  {
    "id": "BQ10CH-C14-L01",
    "ch": 14,
    "sec": "14.4",
@@ -673,6 +1299,32 @@
    "kind": "descriptive",
    "q": "What are air pollutants? Name any three and state their harmful effects.",
    "ans": "Air pollutants are harmful substances released into the air. Carbon monoxide (CO) is poisonous and reduces oxygen in the blood; sulphur dioxide (SO₂) and nitrogen oxides (NOₓ) cause acid rain and breathing problems; carbon dioxide (CO₂) in excess causes the greenhouse effect and global warming; and chlorofluorocarbons (CFCs) damage the ozone layer.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C14-L02",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is acid rain? Explain how it is formed and describe its effects.",
+   "ans": "Acid rain is rain whose pH is below about 5.6 because acids are dissolved in it. Formation: burning of coal and petroleum in factories, power stations and vehicles releases sulphur dioxide and oxides of nitrogen. In the air, SO₂ is oxidized to SO₃, which dissolves in rainwater to give sulphuric acid (SO₃ + H₂O → H₂SO₄); nitrogen dioxide dissolves to give nitric acid (4NO₂ + O₂ + 2H₂O → 4HNO₃). Effects: (1) it corrodes buildings, statues and metal structures, especially those of marble and limestone; (2) it makes lakes and rivers acidic and kills fish and other aquatic life; (3) it washes nutrients out of soil and damages crops and forests; (4) it releases toxic metals such as aluminium into water; (5) it irritates the eyes and causes breathing problems in humans.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C14-L03",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is the ozone layer? Explain how it is depleted and describe the effects of its depletion.",
+   "ans": "The ozone layer is a layer of ozone gas (O₃) in the stratosphere that absorbs most of the Sun's harmful ultraviolet (UV) radiation. Depletion: chlorofluorocarbons (CFCs) used in refrigerators, air conditioners and aerosol sprays rise to the stratosphere, where UV light breaks them to give chlorine atoms. A chlorine atom reacts with ozone (Cl + O₃ → ClO + O₂), and ClO reacts with an oxygen atom to set the chlorine free again (ClO + O → Cl + O₂), so one chlorine atom can destroy thousands of ozone molecules. Effects: more UV radiation reaches the Earth, causing skin cancer, sunburn and eye cataracts, weakening the immune system, reducing crop yields and harming aquatic life.",
    "status": "draft"
   },
   {
@@ -689,6 +1341,19 @@
    "status": "draft"
   },
   {
+   "id": "BQ10CH-C15-L02",
+   "ch": 15,
+   "sec": "15.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is water pollution? Describe its main causes and its effects.",
+   "ans": "Water pollution is the presence of harmful substances in water that make it unfit for drinking and for living things. Causes: (1) industrial waste containing toxic metals such as lead, mercury and cadmium, acids and dyes; (2) household sewage and detergents; (3) fertilizers and pesticides washed from fields; (4) oil spills from ships; (5) dumping of garbage and plastics into rivers and the sea. Effects: (1) waterborne diseases such as cholera, typhoid, diarrhoea and hepatitis; (2) toxic metals damage the kidneys, nerves and brain; (3) fertilizers cause excessive growth of algae, which uses up dissolved oxygen and kills fish; (4) oil spills kill sea birds and marine life; (5) polluted water damages crops and soil.",
+   "status": "draft"
+  },
+  {
    "id": "BQ10CH-C16-L01",
    "ch": 16,
    "sec": "16.2",
@@ -699,6 +1364,45 @@
    "kind": "descriptive",
    "q": "Give an outline of the Solvay process for the manufacture of sodium carbonate.",
    "ans": "In the Solvay process, ammonia and carbon dioxide are passed into a concentrated solution of sodium chloride (brine). Ammonium bicarbonate forms and reacts with the salt to give sodium bicarbonate, which is only slightly soluble and separates out. The sodium bicarbonate is then heated (calcined) to produce sodium carbonate, water and carbon dioxide (which is reused). Ammonia is also recovered and reused, making the process economical.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C16-L02",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Why are fertilizers needed for better crops? Describe the manufacture of urea.",
+   "ans": "Plants take nitrogen, phosphorus and potassium from the soil. Repeated cropping uses up these nutrients, so fertilizers are added to restore them, giving more and healthier crops; nitrogen helps leaf and stem growth. Urea, NH₂CONH₂, contains about 46% nitrogen and is a cheap nitrogenous fertilizer. Manufacture: (1) Ammonia is made by the Haber process from nitrogen and hydrogen. (2) Ammonia and carbon dioxide react under high pressure (about 200 atm) and temperature (about 180–200 °C) to form ammonium carbamate: 2NH₃ + CO₂ → NH₂COONH₄. (3) Ammonium carbamate loses water to give urea: NH₂COONH₄ → NH₂CONH₂ + H₂O. (4) The urea solution is concentrated and sprayed down a tower (prilling) against a current of air to form small solid granules, which are packed.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C16-L03",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the metallurgy of copper (the extraction of copper from its ore).",
+   "ans": "The main ore of copper is copper pyrite (CuFeS₂). (1) Concentration: the crushed ore is concentrated by the froth flotation process, in which the sulphide ore sticks to oil froth while earthy impurities sink. (2) Roasting: the concentrated ore is heated in excess air; sulphur, arsenic and other volatile impurities are removed and part of the ore changes to oxides. (3) Smelting: the roasted ore is heated with sand (silica) and coke in a furnace; iron oxide combines with silica to form slag (FeSiO₃), and a molten mixture of Cu₂S and FeS called matte is obtained. (4) Bessemerization: air is blown through the molten matte in a Bessemer converter; the remaining iron is removed as slag and Cu₂S changes to copper (2Cu₂O + Cu₂S → 6Cu + SO₂). This copper is about 98% pure and is called blister copper. (5) Electrolytic refining: blister copper is made the anode and a thin sheet of pure copper the cathode in copper sulphate solution; on passing current, pure copper (about 99.9%) is deposited on the cathode.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CH-C16-L04",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is petroleum? Describe the fractional distillation of petroleum and name its main fractions.",
+   "ans": "Petroleum (crude oil) is a dark, thick natural liquid found under the earth, made mainly of hydrocarbons; it formed from the remains of tiny sea plants and animals over millions of years. Fractional distillation: crude oil is heated to about 400 °C in a furnace and the vapours enter a tall fractionating column, which is hot at the bottom and cooler at the top. Vapours rise and condense at different heights according to their boiling points; heavier fractions with higher boiling points condense lower down and lighter ones higher up, and are drawn off separately. Main fractions from top to bottom: petroleum gas (LPG), petrol (gasoline), naphtha, kerosene oil, diesel oil, fuel oil, lubricating oil and paraffin wax, with bitumen (asphalt) left at the bottom.",
    "status": "draft"
   }
  ]

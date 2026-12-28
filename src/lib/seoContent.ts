@@ -1,7 +1,7 @@
 // Turns a board paper pattern into human-readable SEO content: a marks overview, an intro,
 // and FAQ entries. All numbers come straight from the official pattern, so pages stay accurate.
 
-import type { BoardPattern } from "./types";
+import type { BoardPattern, McqOrShortSection } from "./types";
 import { boardInfo, getPattern } from "./bank";
 import { classTitle, classContext } from "./seo";
 
@@ -59,7 +59,17 @@ export function paperOverview(p: BoardPattern): PaperOverview {
       marks: Math.round(mcqCount * mcqEach),
     });
   }
-  if (shortGiven) {
+  // short blocks with their own marks (Balochistan Class 10 chemistry: 5 blanks at 1 mark, then any 10 of 12 at 3 marks)
+  const shortSecs = p.sections.filter((s) => s.type === "short") as McqOrShortSection[];
+  if (shortGiven && new Set(shortSecs.map((s) => s.marks_each)).size > 1) {
+    const labelOf = (k?: string) => (k === "blank" ? "Fill in the Blanks" : k === "term" ? "Define the Terms" : "Short Questions");
+    for (const s of shortSecs)
+      rows.push({
+        label: labelOf(s.kind),
+        detail: s.attempt === s.given ? `${s.given} questions, ${s.marks_each} mark${s.marks_each === 1 ? "" : "s"} each` : `Attempt any ${s.attempt} of ${s.given}, ${s.marks_each} marks each`,
+        marks: s.attempt * s.marks_each,
+      });
+  } else if (shortGiven) {
     rows.push({
       label: "Short Questions",
       detail: `Attempt any ${shortAttempt} of ${shortGiven}`,

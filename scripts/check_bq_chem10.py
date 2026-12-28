@@ -17,4 +17,9 @@ chk("alkane n=2 -> H6", 2*2 + 2, 6)
 chk("alkane n=3 -> H8", 2*3 + 2, 8)
 chk("alkene CnH2n n=2 -> H4", 2*2, 4)
 
+# Ch 16 urea NH2CONH2: N = 28 of 60 -> about 46-47% nitrogen ("about 46%" in the answer)
+chk("urea nitrogen % in 46..47", 46 <= 28 / (2*14 + 4*1 + 12 + 16) * 100 <= 47, True)
+# Ch 13 sucrose C12H22O11 = glucose + fructose - water
+chk("sucrose formula", (2*6, 2*12 - 2, 2*6 - 1), (12, 22, 11))
+
 print(f"ALL OK ({c} checks)")
