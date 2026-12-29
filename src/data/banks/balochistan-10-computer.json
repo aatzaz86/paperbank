@@ -1,0 +1,1692 @@
+{
+ "board": "balochistan",
+ "class": 10,
+ "subject": "computer",
+ "textbook": "Computer Science 10 (current BBISE SSC-II course); topics as asked in the BBISE 2022-2024 annual papers (the BTBB book could not be found online)",
+ "mcq": [
+  {
+   "id": "BQ10CS-C1-M01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is represented by an oval in a flowchart?",
+   "o": [
+    "Start/Stop",
+    "Input/Output",
+    "Processing",
+    "Decision"
+   ],
+   "a": 0,
+   "why": "An oval (terminal) marks the start or end of a flowchart.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which symbol is used for processing in a flowchart?",
+   "o": [
+    "Diamond",
+    "Oval",
+    "Rectangle",
+    "Parallelogram"
+   ],
+   "a": 2,
+   "why": "A rectangle shows a processing step such as a calculation.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is represented by a parallelogram in a flowchart?",
+   "o": [
+    "Start/Stop",
+    "Processing",
+    "Input/Output",
+    "Decision"
+   ],
+   "a": 2,
+   "why": "A parallelogram shows reading input or printing output.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which flowchart symbol is used to take a decision?",
+   "o": [
+    "Oval",
+    "Diamond",
+    "Small circle",
+    "Rectangle"
+   ],
+   "a": 1,
+   "why": "A diamond has one entry and two exits (yes / no).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is represented by a small circle in a flowchart?",
+   "o": [
+    "Decision",
+    "Processing",
+    "Start/Stop",
+    "Connector"
+   ],
+   "a": 3,
+   "why": "A small circle joins parts of a flowchart, e.g. across pages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A step-by-step procedure to solve a problem is called:",
+   "o": [
+    "Flowchart",
+    "Algorithm",
+    "Compiler",
+    "Program"
+   ],
+   "a": 1,
+   "why": "An algorithm is a finite list of steps that solves a problem.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M07",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The first step of problem solving is to:",
+   "o": [
+    "Write the program",
+    "Test the program",
+    "Define the problem",
+    "Draw the flowchart"
+   ],
+   "a": 2,
+   "why": "A problem must be understood and defined before it can be solved.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-M08",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The pictorial (graphical) form of an algorithm is called a:",
+   "o": [
+    "Pseudocode",
+    "Table",
+    "Flowchart",
+    "Program"
+   ],
+   "a": 2,
+   "why": "A flowchart shows an algorithm with standard symbols.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What defines the rules of valid statements in programming?",
+   "o": [
+    "Interpreter",
+    "Syntax",
+    "Semantics",
+    "Compiler"
+   ],
+   "a": 1,
+   "why": "Syntax is the set of grammar rules of a programming language.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The meaning of a valid statement in a program is called its:",
+   "o": [
+    "Syntax",
+    "Header",
+    "Semantics",
+    "Comment"
+   ],
+   "a": 2,
+   "why": "Semantics is what a correct statement means / does.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which character terminates a C statement?",
+   "o": [
+    "Period",
+    "Semicolon",
+    "Comma",
+    "Colon"
+   ],
+   "a": 1,
+   "why": "Every C statement ends with ;",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many bytes are set aside by the compiler for a variable of type float?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "why": "A float occupies 4 bytes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a valid variable name in C?",
+   "o": [
+    "float",
+    "2total",
+    "total marks",
+    "total_marks"
+   ],
+   "a": 3,
+   "why": "A name may contain letters, digits and _, must not start with a digit, contain spaces or be a keyword.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A set of instructions given to a computer to solve a problem is called a:",
+   "o": [
+    "Program",
+    "Algorithm",
+    "Flowchart",
+    "Truth table"
+   ],
+   "a": 0,
+   "why": "A computer program is a sequence of instructions in a programming language.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a high-level language?",
+   "o": [
+    "Machine language",
+    "Assembly language",
+    "Java",
+    "Binary code"
+   ],
+   "a": 2,
+   "why": "Java, C and Visual Basic are high-level (English-like) languages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M08",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which software translates a whole C program into machine code at once?",
+   "o": [
+    "Compiler",
+    "Assembler",
+    "Linker",
+    "Interpreter"
+   ],
+   "a": 0,
+   "why": "A compiler translates the whole source program before it runs.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M09",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which header file is needed for printf() and scanf()?",
+   "o": [
+    "string.h",
+    "conio.h",
+    "math.h",
+    "stdio.h"
+   ],
+   "a": 3,
+   "why": "stdio.h declares the standard input / output functions.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-M10",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which data type is used to store a single character in C?",
+   "o": [
+    "int",
+    "float",
+    "char",
+    "double"
+   ],
+   "a": 2,
+   "why": "char stores one character.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M01",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an arithmetic operator?",
+   "o": [
+    "+=",
+    "&&",
+    "<=",
+    "%"
+   ],
+   "a": 3,
+   "why": "% (remainder) is an arithmetic operator.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an increment operator?",
+   "o": [
+    "++",
+    "+=",
+    "+",
+    "=+"
+   ],
+   "a": 0,
+   "why": "++ increases a variable by 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which format specifier is used to print an integer?",
+   "o": [
+    "%f",
+    "%c",
+    "%d",
+    "%s"
+   ],
+   "a": 2,
+   "why": "%d is for int.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which function is used to get input from the keyboard in C?",
+   "o": [
+    "clrscr()",
+    "scanf()",
+    "main()",
+    "printf()"
+   ],
+   "a": 1,
+   "why": "scanf() reads formatted input.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which escape sequence moves the cursor to a new line?",
+   "o": [
+    "\\n",
+    "\\t",
+    "\\b",
+    "\\a"
+   ],
+   "a": 0,
+   "why": "\\n is newline.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of 17 % 5 is:",
+   "o": [
+    "3",
+    "5",
+    "3.4",
+    "2"
+   ],
+   "a": 3,
+   "why": "17 = 5 × 3 + 2, so the remainder is 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a relational operator?",
+   "o": [
+    "<=",
+    "&&",
+    "++",
+    "%"
+   ],
+   "a": 0,
+   "why": "<= compares two values.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-M08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which is the logical AND operator in C?",
+   "o": [
+    "!",
+    "&&",
+    "&",
+    "||"
+   ],
+   "a": 1,
+   "why": "&& is logical AND.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "For which purpose is the if structure used in programming?",
+   "o": [
+    "Repetition",
+    "Sequence",
+    "Selection",
+    "Input of data"
+   ],
+   "a": 2,
+   "why": "if selects which statements to run.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an if-else statement, the else part runs when the condition is:",
+   "o": [
+    "Zero or true",
+    "False",
+    "Missing",
+    "True"
+   ],
+   "a": 1,
+   "why": "else runs only when the condition is false.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-M03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which keyword is used to leave a switch statement?",
+   "o": [
+    "stop",
+    "exit",
+    "break",
+    "end"
+   ],
+   "a": 2,
+   "why": "break ends the switch.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-M04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A condition in an if statement is written using:",
+   "o": [
+    "Relational / logical operators",
+    "Escape sequences",
+    "Format specifiers",
+    "Comments"
+   ],
+   "a": 0,
+   "why": "Conditions compare values with relational and logical operators.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is also called a counter loop?",
+   "o": [
+    "while",
+    "do-while",
+    "if-else",
+    "for"
+   ],
+   "a": 3,
+   "why": "A for loop runs a fixed number of times using a counter.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-M02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which loop runs its body at least once?",
+   "o": [
+    "while",
+    "None of these",
+    "do-while",
+    "for"
+   ],
+   "a": 2,
+   "why": "do-while checks its condition after the body.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many times will this loop run? for (i = 1; i <= 5; i++)",
+   "o": [
+    "4",
+    "Infinite",
+    "6",
+    "5"
+   ],
+   "a": 3,
+   "why": "i takes the values 1, 2, 3, 4, 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A loop whose condition never becomes false is called:",
+   "o": [
+    "Sequence",
+    "Infinite loop",
+    "Nested loop",
+    "Counter loop"
+   ],
+   "a": 1,
+   "why": "It never stops.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-M01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which operation is represented by the \"+\" sign in Boolean algebra?",
+   "o": [
+    "OR",
+    "AND",
+    "NOT",
+    "NAND"
+   ],
+   "a": 0,
+   "why": "A + B means A OR B.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which operation is represented by the \".\" (dot) sign in Boolean algebra?",
+   "o": [
+    "OR",
+    "XOR",
+    "AND",
+    "NOT"
+   ],
+   "a": 2,
+   "why": "A.B means A AND B.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The output of an AND gate is 1 when:",
+   "o": [
+    "Any input is 0",
+    "Any input is 1",
+    "All inputs are 0",
+    "All inputs are 1"
+   ],
+   "a": 3,
+   "why": "AND gives 1 only if every input is 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which gate has only one input?",
+   "o": [
+    "OR",
+    "NAND",
+    "AND",
+    "NOT"
+   ],
+   "a": 3,
+   "why": "NOT (inverter) has one input.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-M05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A truth table of a 2-input gate has how many rows?",
+   "o": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "a": 2,
+   "why": "2 inputs give 2² = 4 combinations.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-M01",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which language is used for creating web pages?",
+   "o": [
+    "URL",
+    "HTML",
+    "Web browser",
+    "C language"
+   ],
+   "a": 1,
+   "why": "HTML (HyperText Markup Language) builds web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which software is used to view web pages?",
+   "o": [
+    "Spreadsheet",
+    "Web browser",
+    "Word processor",
+    "Compiler"
+   ],
+   "a": 1,
+   "why": "A browser such as Chrome shows web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The address of a web page on the internet is called:",
+   "o": [
+    "URL",
+    "ISP",
+    "HTML",
+    "HTTP"
+   ],
+   "a": 0,
+   "why": "URL = Uniform Resource Locator.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-M04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "HTML tags are written between:",
+   "o": [
+    "< and >",
+    "( and )",
+    "[ and ]",
+    "{ and }"
+   ],
+   "a": 0,
+   "why": "e.g. <html>, <body>.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A computer that stores websites and sends web pages to users is a:",
+   "o": [
+    "Web server",
+    "Modem",
+    "Web browser",
+    "Search engine"
+   ],
+   "a": 0,
+   "why": "A web server hosts and delivers web pages.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "BQ10CS-C1-S01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a flowchart?",
+   "ans": "A flowchart is a diagram that shows the steps of an algorithm in order using standard symbols (oval, parallelogram, rectangle, diamond) joined by arrows.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C1-S02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define an algorithm.",
+   "ans": "An algorithm is a finite, step-by-step set of clear instructions for solving a problem; each step is precise and the steps end after a finite time.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C1-S03",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the steps involved in problem solving.",
+   "ans": "Define the problem, analyse it, plan the solution (choose and design a method, e.g. an algorithm), carry out (implement) the solution, and review / test the result.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C1-S04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name any four flowchart symbols and their use.",
+   "ans": "Oval: start / stop; parallelogram: input / output; rectangle: processing; diamond: decision. (Arrows show the flow; a small circle is a connector.)",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C1-S05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any two characteristics of a good algorithm.",
+   "ans": "It must be precise and unambiguous (each step is clear), and it must be finite (it ends after a limited number of steps); it should also take input and give the required output.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C1-S06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Give any two advantages of a flowchart.",
+   "ans": "A flowchart shows the logic of a solution clearly so it is easy to understand and explain, and it helps in finding errors and in writing the program.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define the computer.",
+   "ans": "A computer is an electronic machine that takes data as input, processes it according to a set of instructions (program) and gives results as output; it can also store data and instructions.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define computer program.",
+   "ans": "A computer program is a set of instructions written in a programming language that tells the computer how to perform a task or solve a problem.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between syntax and semantics.",
+   "ans": "Syntax is the set of rules for writing statements correctly in a language (grammar); semantics is the meaning of a correct statement — what it does. A statement can be syntactically right but give a wrong (semantic) result.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S04",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Why are comments used in programs?",
+   "ans": "Comments explain the code to the reader (purpose of statements, author, date). The compiler ignores them; in C they are written as /* ... */ or // ...",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S05",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a variable? Give an example.",
+   "ans": "A variable is a named memory location whose value can change while the program runs, e.g. int marks; declares a variable marks of type int.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a constant? Name its types.",
+   "ans": "A constant is a value that does not change during program execution. Types: numeric constants (integer and real / floating-point) and character constants (single character and string).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an IDE?",
+   "ans": "An Integrated Development Environment is software that provides all tools to write, edit, compile, link, run and debug a program in one place, e.g. Turbo C++ / Code::Blocks for C.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S08",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a compiler and an interpreter.",
+   "ans": "A compiler translates the whole program into machine code at once and then reports errors; an interpreter translates and executes one statement at a time and stops at the first error.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S09",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name the basic data types of C.",
+   "ans": "int (whole numbers), float (real numbers), double (larger / more precise real numbers) and char (single characters).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C2-S10",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a high-level language? Give two examples.",
+   "ans": "A high-level language is close to human (English-like) language and is independent of the machine, so it is easy to learn and use; e.g. C, Java, Visual Basic, Python.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the purpose of printf() function? Explain with an example.",
+   "ans": "printf() displays text and values on the screen in a given format, e.g. printf(\"Sum = %d\", sum); prints Sum = followed by the value of sum.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between printf() and scanf() functions.",
+   "ans": "printf() is an output function that displays data on the screen; scanf() is an input function that reads data from the keyboard into variables (using & before variable names), e.g. scanf(\"%d\", &n);",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is an escape sequence used? Explain with examples.",
+   "ans": "An escape sequence is a backslash followed by a character used inside printf() to give special output that cannot be typed directly, e.g. \\n (new line), \\t (tab), \\a (beep).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a format specifier? Give two examples.",
+   "ans": "A format specifier tells printf() / scanf() the type of data to print or read; it begins with %, e.g. %d for int, %f for float, %c for char.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the difference between = and == operators?",
+   "ans": "= is the assignment operator; it stores a value in a variable (a = 5). == is a relational operator; it compares two values and gives true or false (a == 5).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are arithmetic operators? Name them.",
+   "ans": "Operators that perform calculations: + addition, - subtraction, * multiplication, / division and % remainder (modulus).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C3-S07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\a",
+   "ans": "Alert (bell / beep).",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\b",
+   "ans": "Backspace: moves the cursor one place back.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\n",
+   "ans": "New line: moves the cursor to the start of the next line.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S10",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\r",
+   "ans": "Carriage return: moves the cursor to the start of the same line.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S11",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\t",
+   "ans": "Horizontal tab: moves the cursor to the next tab stop.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S12",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\\\",
+   "ans": "Prints a backslash \\.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S13",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\\"",
+   "ans": "Prints a double quotation mark.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S14",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "\\'",
+   "ans": "Prints a single quotation mark.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S15",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "~",
+   "ans": "Tilde: bitwise NOT (complement) operator.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S16",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "!",
+   "ans": "Logical NOT operator.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S17",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "#",
+   "ans": "Hash: starts a preprocessor directive, e.g. #include.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S18",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "%",
+   "ans": "Modulus (remainder) operator; also starts a format specifier such as %d.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S19",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "&",
+   "ans": "Address-of operator (used in scanf); also bitwise AND.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C3-S20",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": ";",
+   "ans": "Semicolon: terminates a statement.",
+   "status": "draft",
+   "kind": "symbol"
+  },
+  {
+   "id": "BQ10CS-C4-S01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between if and if-else selection structures.",
+   "ans": "if runs a block only when its condition is true and does nothing otherwise; if-else runs one block when the condition is true and another block (else) when it is false.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a control structure? Name its types.",
+   "ans": "A control structure decides the order in which statements run. Types: sequence, selection (if, if-else, switch) and repetition / loop (for, while, do-while).",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C4-S03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the use of a switch statement?",
+   "ans": "switch selects one of many blocks by comparing a variable with case values; break ends each case and default runs when no case matches.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a nested if statement?",
+   "ans": "An if statement placed inside another if (or else) block; the inner condition is tested only when the outer condition is true.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a loop? Name the loop structures of C.",
+   "ans": "A loop repeats a set of statements while a condition is true. C has for, while and do-while loops.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C5-S02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between while and do-while loops.",
+   "ans": "while checks the condition before the body, so the body may not run at all; do-while checks it after the body, so the body runs at least once.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C5-S03",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a nested loop?",
+   "ans": "A loop inside the body of another loop; the inner loop completes all its turns for every turn of the outer loop.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C5-S04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the syntax of the for loop.",
+   "ans": "for (initialization; condition; increment / decrement) { statements; }",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C6-S01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define truth table.",
+   "ans": "A truth table lists all possible combinations of the inputs of a logic circuit / expression with the output for each combination.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a logic gate?",
+   "ans": "A logic gate is an electronic circuit that takes one or more binary inputs (0 / 1) and gives one binary output according to a logical rule, e.g. AND, OR, NOT.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Draw the truth table of the OR gate.",
+   "ans": "A B | A+B: 0 0 | 0; 0 1 | 1; 1 0 | 1; 1 1 | 1.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a NOT gate?",
+   "ans": "A NOT gate (inverter) has one input and gives the opposite output: input 0 gives 1, input 1 gives 0 (A').",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C6-S05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is Boolean algebra?",
+   "ans": "The algebra of logic in which variables have only two values, 0 (false) and 1 (true), and the operations are AND, OR and NOT.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C7-S01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between website and web server.",
+   "ans": "A website is a collection of related web pages under one domain name (e.g. a school's site); a web server is the computer / software that stores websites and sends their pages to users' browsers on request.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C7-S02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Describe HTML.",
+   "ans": "HTML (HyperText Markup Language) is the language used to create web pages; it uses tags such as <html>, <head>, <body>, <p> to arrange text, images and links, and a browser displays the result.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C7-S03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the World Wide Web (WWW)?",
+   "ans": "The WWW is a system of interlinked web pages stored on servers around the world and accessed over the internet using a browser and hyperlinks.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C7-S04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a URL? Give an example.",
+   "ans": "A URL (Uniform Resource Locator) is the unique address of a web page or file on the internet, e.g. https://www.example.com/index.html.",
+   "status": "draft",
+   "kind": "short"
+  },
+  {
+   "id": "BQ10CS-C7-S05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a web browser? Name two.",
+   "ans": "A web browser is software used to find, open and display web pages, e.g. Google Chrome, Mozilla Firefox, Microsoft Edge.",
+   "status": "draft",
+   "kind": "short"
+  }
+ ],
+ "long": [
+  {
+   "id": "BQ10CS-C1-L01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe the steps involved in problem solving.",
+   "ans": "1. Define the problem: understand exactly what is required. 2. Analyse the problem: identify the input, the required output and the processing needed. 3. Plan the solution: think of possible ways, choose the best one and design it as an algorithm or flowchart. 4. Carry out the solution: follow the plan / write the program. 5. Review (evaluate) the solution: test it with sample data, check that it gives correct results and improve it if needed.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-L02",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write an algorithm to calculate the area of a rectangle for a given length and breadth.",
+   "ans": "Step 1: Start. Step 2: Input length L. Step 3: Input breadth B. Step 4: Area = L × B. Step 5: Print Area. Step 6: Stop.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-L03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write an algorithm to find whether a given number is even or odd.",
+   "ans": "Step 1: Start. Step 2: Input N. Step 3: If N mod 2 = 0 then print \"Even\", else print \"Odd\". Step 4: Stop.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-L04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Draw a flowchart to find the larger of two numbers. Also explain the symbols used.",
+   "ans": "Oval (Start) → parallelogram (Input A, B) → diamond (Is A > B?) — Yes: parallelogram (Print A); No: parallelogram (Print B) → oval (Stop). Symbols: oval = start / stop, parallelogram = input / output, diamond = decision with yes / no exits, arrows = direction of flow.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C1-L05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is an algorithm? Write an algorithm to find the sum and average of three numbers.",
+   "ans": "An algorithm is a finite step-by-step procedure to solve a problem. Step 1: Start. Step 2: Input A, B, C. Step 3: Sum = A + B + C. Step 4: Avg = Sum / 3. Step 5: Print Sum, Avg. Step 6: Stop.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is the C language IDE? Explain its modules in detail.",
+   "ans": "The IDE of C (e.g. Turbo C) is a single environment with all tools to develop a program. Its main modules: Text editor — used to type and edit the source program and save it as a .c file. Compiler — translates the source program into object code and reports syntax errors. Linker — joins the object code with library functions to make an executable (.exe) file. Loader — loads the executable into memory for execution. Debugger — helps to find and remove logical / run-time errors by running the program step by step and watching variables.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-L02",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are the rules for specifying a variable name in C language?",
+   "ans": "1. A name may contain letters (A-Z, a-z), digits (0-9) and the underscore _. 2. It must begin with a letter or an underscore, not a digit. 3. Blank spaces are not allowed. 4. Special characters such as #, $, %, @ are not allowed. 5. A reserved word (keyword) such as int, float, if cannot be used. 6. C is case-sensitive: Marks and marks are different. 7. The name should be meaningful, and only the first 31 characters are significant. Examples: valid — total_marks, avg1; invalid — 1avg, total marks, float.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-L03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a high-level language? Describe Visual Basic and Java high-level languages.",
+   "ans": "A high-level language uses English-like words and mathematical symbols, is machine-independent and must be translated (compiled / interpreted) into machine code. Visual Basic: developed by Microsoft; an event-driven, visual programming language used to build Windows applications by drawing forms and controls and writing code for events. Java: developed by Sun Microsystems (James Gosling); an object-oriented, platform-independent language — its compiled bytecode runs on any machine with the Java Virtual Machine; used for web, mobile (Android) and desktop applications.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-L04",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are data types? Describe the basic data types of C with examples.",
+   "ans": "A data type tells the compiler the kind of value a variable can hold and how much memory it needs. int: whole numbers, e.g. int age = 15; float: real numbers with a decimal point, 4 bytes, e.g. float avg = 72.5; double: real numbers with greater range and precision, e.g. double d = 3.14159265; char: a single character, 1 byte, e.g. char grade = 'A';",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C2-L05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe the structure of a C program with an example.",
+   "ans": "A C program has: 1. Preprocessor directives, e.g. #include <stdio.h> to include header files. 2. The main() function, where execution starts. 3. The body of main between { and }, containing declarations and statements, each ending with ;. Example:\n```\n#include <stdio.h>\nvoid main()\n{\n    printf(\"Hello\");\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-L01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write a program that reads three numbers and prints their sum, product and average.",
+   "ans": "```\n#include <stdio.h>\nvoid main()\n{\n    float a, b, c, sum, product, avg;\n    printf(\"Enter three numbers: \");\n    scanf(\"%f %f %f\", &a, &b, &c);\n    sum = a + b + c;\n    product = a * b * c;\n    avg = sum / 3;\n    printf(\"Sum = %f\\n\", sum);\n    printf(\"Product = %f\\n\", product);\n    printf(\"Average = %f\", avg);\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-L02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are operators? Explain arithmetic, relational and logical operators of C with examples.",
+   "ans": "Operators are symbols that perform operations on data. Arithmetic: + - * / % do calculations, e.g. 7 % 2 = 1. Relational: < > <= >= == != compare two values and give true (1) or false (0), e.g. a > b. Logical: && (AND), || (OR), ! (NOT) combine or reverse conditions, e.g. (a > 0 && b > 0) is true only if both are true.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-L03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are escape sequences? Explain any five with examples.",
+   "ans": "An escape sequence is a backslash \\ followed by a character, used in printf() for special output. \\n — new line: printf(\"A\\nB\"); prints A and B on separate lines. \\t — tab. \\a — alert / beep. \\b — backspace. \\r — carriage return to the start of the line. \\\\ — prints a backslash. \\\" — prints a double quote.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C3-L04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write a program that reads the radius of a circle and prints its area.",
+   "ans": "```\n#include <stdio.h>\nvoid main()\n{\n    float r, area;\n    printf(\"Enter radius: \");\n    scanf(\"%f\", &r);\n    area = 3.14 * r * r;\n    printf(\"Area = %f\", area);\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-L01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the if-else structure with its syntax and an example program.",
+   "ans": "Syntax:\n```\nif (condition)\n    statement(s) 1;\nelse\n    statement(s) 2;\n```\nIf the condition is true, block 1 runs; otherwise block 2 runs. Example:\n```\n#include <stdio.h>\nvoid main()\n{\n    int n;\n    scanf(\"%d\", &n);\n    if (n % 2 == 0)\n        printf(\"Even\");\n    else\n        printf(\"Odd\");\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-L02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write a program that reads marks and prints \"Pass\" if marks are 33 or more, otherwise \"Fail\".",
+   "ans": "```\n#include <stdio.h>\nvoid main()\n{\n    int marks;\n    printf(\"Enter marks: \");\n    scanf(\"%d\", &marks);\n    if (marks >= 33)\n        printf(\"Pass\");\n    else\n        printf(\"Fail\");\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C4-L03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the switch statement with its syntax and an example.",
+   "ans": "switch compares an expression with several constant case values and runs the matching case; break leaves the switch; default runs if no case matches.\n```\nswitch (day)\n{\n    case 1: printf(\"Monday\"); break;\n    case 2: printf(\"Tuesday\"); break;\n    default: printf(\"Other day\");\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a looping structure? Explain the for loop with examples.",
+   "ans": "A looping structure repeats statements while a condition is true. The for loop is used when the number of repetitions is known. Syntax: for (initialization; condition; increment) { body }. Initialization runs once, the condition is checked before every turn, the body runs while it is true, and then the increment runs. Example:\n```\nfor (i = 1; i <= 10; i++)\n    printf(\"%d\\n\", i);\n```\nprints 1 to 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-L02",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain while and do-while loops with syntax and examples.",
+   "ans": "while (condition) { body } — the condition is checked first; the body repeats while it is true.\n```\ni = 1;\nwhile (i <= 5) { printf(\"%d\", i); i++; }\n```\ndo { body } while (condition); — the body runs first and the condition is checked after it, so it runs at least once.\n```\ni = 1;\ndo { printf(\"%d\", i); i++; } while (i <= 5);\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-L03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write a program to print the table of a number entered by the user (up to 10).",
+   "ans": "```\n#include <stdio.h>\nvoid main()\n{\n    int n, i;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    for (i = 1; i <= 10; i++)\n        printf(\"%d x %d = %d\\n\", n, i, n * i);\n}\n```",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C5-L04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write a program to find the sum of the first 100 natural numbers using a loop.",
+   "ans": "```\n#include <stdio.h>\nvoid main()\n{\n    int i, sum = 0;\n    for (i = 1; i <= 100; i++)\n        sum = sum + i;\n    printf(\"Sum = %d\", sum);\n}\n```\nOutput: Sum = 5050",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-L01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are logic gates? Explain AND, OR and NOT gates with their symbols and truth tables.",
+   "ans": "Logic gates are circuits that perform logical operations on binary inputs. AND (A.B): output 1 only when all inputs are 1 — 00→0, 01→0, 10→0, 11→1; symbol: D-shaped. OR (A+B): output 1 when any input is 1 — 00→0, 01→1, 10→1, 11→1; symbol: curved shield shape. NOT (A'): one input, output is the opposite — 0→1, 1→0; symbol: triangle with a small circle.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C6-L02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain NAND and NOR gates with truth tables.",
+   "ans": "NAND = NOT of AND: output 0 only when all inputs are 1 — 00→1, 01→1, 10→1, 11→0. NOR = NOT of OR: output 1 only when all inputs are 0 — 00→1, 01→0, 10→0, 11→0. Their symbols are the AND / OR symbols with a small circle at the output. They are called universal gates because any circuit can be built from them alone.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-L01",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe any four types of websites.",
+   "ans": "1. Educational websites: provide learning material, courses and results (e.g. a board or university site). 2. News websites: give the latest news and articles (e.g. a newspaper's site). 3. E-commerce (business) websites: sell products and services online with shopping carts and payment. 4. Social networking websites: let people connect and share messages, photos and videos. Others: entertainment, search engine, government and personal / blog websites.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-L02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is HTML? Write the basic structure of an HTML document.",
+   "ans": "HTML is the markup language for web pages; tags tell the browser how to show content.\n```\n<html>\n  <head>\n    <title>My Page</title>\n  </head>\n  <body>\n    <h1>Welcome</h1>\n    <p>This is my first web page.</p>\n  </body>\n</html>\n```\n<html> encloses the document, <head> holds the title, <body> holds the visible content.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ10CS-C7-L03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is the internet? Explain the WWW, web browser and search engine.",
+   "ans": "The internet is a worldwide network of computer networks. WWW: the collection of linked web pages on web servers, reached with hyperlinks. Web browser: software (e.g. Chrome) that requests and displays web pages. Search engine: a website (e.g. Google) that finds web pages matching the words we type.",
+   "status": "draft"
+  }
+ ]
+}

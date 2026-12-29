@@ -89,6 +89,21 @@ SUBJECTS = {
               "14.4": "Acid rain", "14.5": "Ozone depletion", "15.2": "Water as a solvent", "15.3": "Soft and hard water",
               "15.4": "Types of hardness", "15.5": "Removing hardness", "15.7": "Water pollution",
               "16.1": "Basic metallurgical operations", "16.2": "Solvay process", "16.3": "Urea", "16.4": "Petroleum industry"}),
+    "computer": dict(
+        module="bq_cs10", pre="BQ10CS", short_kind="short", english_only=True,
+        long_marks={"descriptive": 10},
+        textbook="Computer Science 10 (current BBISE SSC-II course); topics as asked in the BBISE 2022-2024 annual papers (the BTBB book could not be found online)",
+        book="Computer Science 10, Balochistan (topics from BBISE annual papers)",
+        units={1: "Problem Solving", 2: "Programming in C", 3: "Input / Output Handling", 4: "Control Structures",
+               5: "Loop Structures", 6: "Computer Logic and Gates", 7: "World Wide Web"},
+        secs={"1.1": "Steps of problem solving", "1.2": "Algorithms", "1.3": "Flowcharts",
+              "2.1": "Computer programs and programming languages", "2.2": "C language IDE", "2.3": "Syntax and semantics",
+              "2.4": "Variables, constants and data types", "2.5": "Structure of a C program and comments",
+              "3.1": "Output: printf() and format specifiers", "3.2": "Input: scanf()", "3.3": "Escape sequences and special characters",
+              "3.4": "Operators", "4.1": "Selection: if", "4.2": "if-else and nested if", "4.3": "switch",
+              "5.1": "for loop", "5.2": "while loop", "5.3": "do-while loop", "5.4": "Nested loops",
+              "6.1": "Boolean algebra", "6.2": "Logic gates", "6.3": "Truth tables",
+              "7.1": "Internet, WWW, URL and browsers", "7.2": "Websites and web servers", "7.3": "HTML", "7.4": "Types of websites"}),
 }
 
 
@@ -99,7 +114,11 @@ def build(name):
     key = f"balochistan-10-{name}"
     mcq, short, long_, ur = [], [], [], {}
 
+    eng = cfg.get("english_only", False)
+
     def tr(en, urd):
+        if eng:
+            return
         assert en and urd, en
         if en in ur and ur[en] != urd:
             print("  same English, other Urdu kept first:", en, "|", urd)
@@ -111,7 +130,8 @@ def build(name):
 
     for u in sorted(d.U):
         dom = d.U[u]
-        for i, (sec, diff, q, qu, opts, ou, why) in enumerate(dom["MCQ"], 1):
+        for i, t in enumerate(dom["MCQ"], 1):
+            sec, diff, q, qu, opts, ou, why = (t[0], t[1], t[2], None, t[3], [None] * 4, t[4]) if eng else t
             check(sec, u, q)
             assert len(opts) == 4 == len(ou) and len(set(opts)) == 4, q
             order = list(range(4)); random.Random(f"{pre}-{q}").shuffle(order)
@@ -119,8 +139,9 @@ def build(name):
             mcq.append(dict(id=f"{pre}-C{u}-M{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, o=o, a=order.index(0), why=why, status="draft"))
             tr(q, qu); [tr(x, y) for x, y in zip(opts, ou)]
         n = 0
-        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term"), ("BLANK", "blank")):
-            for (sec, diff, q, qu, ans) in dom.get(lst, []):
+        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term"), ("BLANK", "blank"), ("SYM", "symbol")):
+            for t in dom.get(lst, []):
+                sec, diff, q, qu, ans = (t[0], t[1], t[2], None, t[3]) if eng else t
                 check(sec, u, q)
                 n += 1
                 item = dict(id=f"{pre}-C{u}-S{n:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, ans=ans, status="draft")
@@ -129,7 +150,8 @@ def build(name):
                 short.append(item); tr(q, qu)
         n = 0
         for lst, kind in (("LONG", "descriptive"), ("NUM", "numerical")):
-            for (sec, diff, q, qu, ans) in dom.get(lst, []):
+            for t in dom.get(lst, []):
+                sec, diff, q, qu, ans = (t[0], t[1], t[2], None, t[3]) if eng else t
                 check(sec, u, q)
                 n += 1
                 marks = cfg["long_marks"](u) if callable(cfg["long_marks"]) else cfg["long_marks"][kind]
