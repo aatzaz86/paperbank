@@ -73,6 +73,10 @@ import kpMath9 from "@/data/banks/kpk-9-mathematics.json";
 import kpEng9 from "@/data/banks/kpk-9-english.json";
 import kpUrd9 from "@/data/banks/kpk-9-urdu.json";
 import kpMq9 from "@/data/banks/kpk-9-mutalea-quran.json";
+import kpMath10 from "@/data/banks/kpk-10-mathematics.json";
+import kpCs9 from "@/data/banks/kpk-9-computer.json";
+import kpCs10 from "@/data/banks/kpk-10-computer.json";
+import kpUrd10 from "@/data/banks/kpk-10-urdu.json";
 import bqPh9 from "@/data/banks/balochistan-9-physics.json";
 import bqMath9 from "@/data/banks/balochistan-9-mathematics.json";
 import bqChem9 from "@/data/banks/balochistan-9-chemistry.json";
@@ -301,6 +305,10 @@ const BANKS: Record<string, QuestionBank> = {
   "kpk-9-english": kpEng9 as unknown as QuestionBank,
   "kpk-9-urdu": kpUrd9 as unknown as QuestionBank,
   "kpk-9-mutalea-quran": kpMq9 as unknown as QuestionBank,
+  "kpk-10-mathematics": kpMath10 as unknown as QuestionBank,
+  "kpk-9-computer": kpCs9 as unknown as QuestionBank,
+  "kpk-10-computer": kpCs10 as unknown as QuestionBank,
+  "kpk-10-urdu": kpUrd10 as unknown as QuestionBank,
   "balochistan-9-physics": bqPh9 as unknown as QuestionBank,
   "balochistan-9-mathematics": bqMath9 as unknown as QuestionBank,
   "balochistan-9-chemistry": bqChem9 as unknown as QuestionBank,

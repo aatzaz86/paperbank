@@ -155,6 +155,10 @@ import topicsKpMath9 from "@/data/topics-kpk-9-mathematics.json";
 import topicsKpEn9 from "@/data/topics-kpk-9-english.json";
 import topicsKpUr9 from "@/data/topics-kpk-9-urdu.json";
 import topicsKpMq9 from "@/data/topics-kpk-9-mutalea-quran.json";
+import topicsKpMath10 from "@/data/topics-kpk-10-mathematics.json";
+import topicsKpCs9 from "@/data/topics-kpk-9-computer.json";
+import topicsKpCs10 from "@/data/topics-kpk-10-computer.json";
+import topicsKpUr10 from "@/data/topics-kpk-10-urdu.json";
 import topicsBqPh9 from "@/data/topics-balochistan-9-physics.json";
 import topicsBqMath9 from "@/data/topics-balochistan-9-mathematics.json";
 import topicsBqChem9 from "@/data/topics-balochistan-9-chemistry.json";
@@ -260,6 +264,7 @@ import urKpMath9 from "@/data/urdu/kpk-9-mathematics.json";
 import urKpEn9 from "@/data/urdu/kpk-9-english.json";
 import urKpUr9 from "@/data/urdu/kpk-9-urdu.json";
 import urKpMq9 from "@/data/urdu/kpk-9-mutalea-quran.json";
+import urKpMath10 from "@/data/urdu/kpk-10-mathematics.json";
 import urBqPh9 from "@/data/urdu/balochistan-9-physics.json";
 import urBqMath9 from "@/data/urdu/balochistan-9-mathematics.json";
 import urBqChem9 from "@/data/urdu/balochistan-9-chemistry.json";
@@ -792,6 +797,26 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsKpMq9 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: urKpMq9 as Record<string, string>,
+  },
+  "kpk-10-mathematics": {
+    topics: (topicsKpMath10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urKpMath10 as Record<string, string>,
+  },
+  "kpk-9-computer": {
+    topics: (topicsKpCs9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-10-computer": {
+    topics: (topicsKpCs10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-10-urdu": {
+    topics: (topicsKpUr10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
   },
   "balochistan-9-physics": {
     topics: (topicsBqPh9 as { chapters: Record<string, Topic[]> }).chapters,
