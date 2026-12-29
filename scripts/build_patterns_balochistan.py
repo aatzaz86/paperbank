@@ -535,6 +535,31 @@ def cs10():
     return p
 
 
+CS11_UNITS = [(1, "Computer Systems and Digital Logic"), (2, "Software Development"), (3, "Computer Networks"), (4, "Cybersecurity"),
+              (5, "Computational Thinking and Algorithms"), (6, "Programming in Python"), (7, "Data Analysis and Statistics"),
+              (8, "Emerging Technologies"), (9, "Digital Literacy"), (10, "Entrepreneurship in the Digital Age")]
+
+
+def cs11():
+    # BBISE Quetta HSSC-I Computer Science model paper (National Curriculum 2022-23 course): 80 written + 10 practical, 3 hours,
+    # printed in English. Section I: 17 MCQs x1. Section II: any 13 of 17 short x3 = 39. Section III: Q3-Q6, each one of two x6 = 24.
+    # Section IV (practical-based questions 8 + practical write-up 2) is not generated. The BTBB book was not found online,
+    # so the ten topic groups are the curriculum's HSSC-I domains as the model paper asks them.
+    p = blocks_paper("computer", "Computer Science", 11, CS11_UNITS, 80,
+                     {1: 3, 2: 1, 3: 1, 4: 1, 5: 2, 6: 2, 7: 3, 8: 2, 9: 1, 10: 1},
+                     [dict(**{"from": {1: 1, 2: 1, 3: 2, 4: 1, 5: 3, 6: 4, 7: 1, 8: 2, 9: 1, 10: 1}}, attempt=13, marks=3, kind="short",
+                           title="Write short answers to any THIRTEEN of the following questions.")],
+                     [dict(groups=[[1], [4]], attempt=1, marks=6, kind="descriptive"),
+                      dict(groups=[[1], [6]], attempt=1, marks=6, kind="descriptive"),
+                      dict(groups=[[6], [5]], attempt=1, marks=6, kind="descriptive"),
+                      dict(groups=[[9], [8]], attempt=1, marks=6, kind="descriptive")],
+                     "BBISE Quetta HSSC-I Computer Science model paper (80 + 10 practical); National Curriculum 2022-23 topics (BTBB book not found online)",
+                     time=(20, 160))
+    p["syllabus_note"] = "The Balochistan Textbook Board book for Computer Science 11 was not available online, so these ten topic groups are the National Curriculum 2022-23 topics that the BBISE HSSC-I model paper asks about, not the book's own chapter numbers. The paper here is the 80-mark written part; the board's 10 practical marks are not included."
+    p["notes"] = "Total 80 written marks (the board adds 10 practical marks). Section I: 17 MCQs. Section II: any 13 of 17 short questions, 3 marks each. Section III: four questions, attempt one of the two choices in each, 6 marks each. English only."
+    return p
+
+
 UR10_UNITS = [(0, "قواعد و انشا"), (1, "پاکستان کی نظریاتی بنیادیں"), (2, "اردو زبان کا آغاز و ارتقا"), (3, "اپنی مدد آپ"),
               (4, "دو بیل"), (5, "مولوی عبدالحق"), (6, "حکیم محمد سعید"), (7, "احسان دانش کا بچپن"), (8, "جگر مراد آبادی"),
               (9, "چین"), (10, "ہندوستان میں مسلمانوں کی آمد"), (11, "سفارش"), (12, "نئی بستی"), (13, "آرام و سکون"),
@@ -699,7 +724,7 @@ def chem11():
 
 
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), cs10(), urdu10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), cs10(), urdu10(), cs11(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

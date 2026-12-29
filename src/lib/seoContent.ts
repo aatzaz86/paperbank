@@ -86,6 +86,13 @@ export function paperOverview(p: BoardPattern): PaperOverview {
       if (!secs.length) continue;
       rows.push({ label: "Long Questions", detail: `Attempt any ${g.attempt} of ${secs.length}, ${secs[0].marks_each} marks each`, marks: g.attempt * secs[0].marks_each });
     }
+  } else if (longCount && groups.length > 1 && groups.every((g) => g.attempt === 1 && g.of.length === 2)) {
+    // every long question is one of two choices (Balochistan Class 11 computer, Class 10 biology)
+    rows.push({
+      label: "Long Questions",
+      detail: `${groups.length} questions, one of two choices in each, ${perLong} marks each`,
+      marks: perLong * longAttempt,
+    });
   } else if (longCount) {
     rows.push({
       label: "Long Questions",
