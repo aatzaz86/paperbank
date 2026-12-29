@@ -77,6 +77,9 @@ import kpMath10 from "@/data/banks/kpk-10-mathematics.json";
 import kpCs9 from "@/data/banks/kpk-9-computer.json";
 import kpCs10 from "@/data/banks/kpk-10-computer.json";
 import kpUrd10 from "@/data/banks/kpk-10-urdu.json";
+import kpIsl9 from "@/data/banks/kpk-9-islamiat.json";
+import kpIsl10 from "@/data/banks/kpk-10-islamiat.json";
+import kpMq10 from "@/data/banks/kpk-10-mutalea-quran.json";
 import bqPh9 from "@/data/banks/balochistan-9-physics.json";
 import bqMath9 from "@/data/banks/balochistan-9-mathematics.json";
 import bqChem9 from "@/data/banks/balochistan-9-chemistry.json";
@@ -309,6 +312,9 @@ const BANKS: Record<string, QuestionBank> = {
   "kpk-9-computer": kpCs9 as unknown as QuestionBank,
   "kpk-10-computer": kpCs10 as unknown as QuestionBank,
   "kpk-10-urdu": kpUrd10 as unknown as QuestionBank,
+  "kpk-9-islamiat": kpIsl9 as unknown as QuestionBank,
+  "kpk-10-islamiat": kpIsl10 as unknown as QuestionBank,
+  "kpk-10-mutalea-quran": kpMq10 as unknown as QuestionBank,
   "balochistan-9-physics": bqPh9 as unknown as QuestionBank,
   "balochistan-9-mathematics": bqMath9 as unknown as QuestionBank,
   "balochistan-9-chemistry": bqChem9 as unknown as QuestionBank,

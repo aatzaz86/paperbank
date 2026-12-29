@@ -159,6 +159,9 @@ import topicsKpMath10 from "@/data/topics-kpk-10-mathematics.json";
 import topicsKpCs9 from "@/data/topics-kpk-9-computer.json";
 import topicsKpCs10 from "@/data/topics-kpk-10-computer.json";
 import topicsKpUr10 from "@/data/topics-kpk-10-urdu.json";
+import topicsKpIsl9 from "@/data/topics-kpk-9-islamiat.json";
+import topicsKpIsl10 from "@/data/topics-kpk-10-islamiat.json";
+import topicsKpMq10 from "@/data/topics-kpk-10-mutalea-quran.json";
 import topicsBqPh9 from "@/data/topics-balochistan-9-physics.json";
 import topicsBqMath9 from "@/data/topics-balochistan-9-mathematics.json";
 import topicsBqChem9 from "@/data/topics-balochistan-9-chemistry.json";
@@ -815,6 +818,21 @@ const SOURCES: Record<string, Sources> = {
   },
   "kpk-10-urdu": {
     topics: (topicsKpUr10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-9-islamiat": {
+    topics: (topicsKpIsl9 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-10-islamiat": {
+    topics: (topicsKpIsl10 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "kpk-10-mutalea-quran": {
+    topics: (topicsKpMq10 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
   },

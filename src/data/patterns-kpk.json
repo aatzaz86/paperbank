@@ -7349,6 +7349,579 @@
     }
    ],
    "notes": "کل ۷۵ نمبر۔ سیکشن الف: ۱۵ معروضی سوالات (قواعد اور ادبی اصطلاحات)۔ سیکشن ب (۳۶): عبارت پر سوالات، کوئی آٹھ (۱۶)؛ اشعار پر سوالات، کوئی پانچ (۱۰)؛ قواعد کے سوالات، کوئی پانچ (۱۰)۔ سیکشن ج (۲۴): نثر پارے کی تشریح (۵)، نظم کی تشریح (۵)، غزل کے شعر کی تشریح (۵)، مضمون (۹)۔ عبارتیں ہماری اپنی لکھی ہوئی ہیں اور اشعار کلاسیکی شعرا کے ہیں؛ بورڈ کا پرچہ درسی کتاب کی عبارتوں اور اشعار سے آتا ہے۔ پرچہ اردو میں چھپتا ہے۔"
+  },
+  {
+   "subject": "islamiat",
+   "label": "Islamiat",
+   "class": 9,
+   "total": 50,
+   "strict_units": true,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 90
+   },
+   "source": "KP boards SSC Islamiyat (Compulsory) Grade-9 model paper and ToS (BISE Malakand) and BISE Malakand 2026 paper; KPTBB Islamiyat 9",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "سورۃ الانفال (آیات ۱ تا ۴۰)",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "سورۃ الانفال (آیات ۴۱ تا ۷۵)",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "قرآن مجید کا تعارف",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "حدیث",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "ایمانیات و عبادات",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "سیرتِ طیبہ و اخلاق",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "سوال نمبر ۱:",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "imcq",
+       "units": [
+        1
+       ],
+       "n": 2
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        2
+       ],
+       "n": 2
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        4
+       ],
+       "n": 2
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        5
+       ],
+       "n": 2
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ الف"
+    },
+    {
+     "id": "Q2",
+     "label": "سوال نمبر ۲:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے چھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)",
+     "marks_each": 4,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "isrq",
+       "units": [
+        1
+       ],
+       "n": 2
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        2
+       ],
+       "n": 2
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ ب"
+    },
+    {
+     "id": "Q3",
+     "label": "سوال نمبر ۳:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے دو سوالات کے جوابات تحریر کیجیے۔ ہر سوال کے دو حصے ہیں۔ (ہر سوال کے آٹھ نمبر)",
+     "marks_each": 8,
+     "given": 3,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "ierq",
+       "units": [
+        1,
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "ierq",
+       "units": [
+        4,
+        6
+       ],
+       "n": 1
+      },
+      {
+       "kind": "ierq",
+       "units": [
+        3,
+        5
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ ج"
+    }
+   ],
+   "syllabus_note": "Units are grouped from the topics the KP boards' 2026 papers and model papers ask, not from the KPTBB book's own lesson numbers.",
+   "notes": "کل ۵۰ نمبر۔ حصہ الف: ۱۰ معروضی سوالات۔ حصہ ب: آٹھ میں سے کوئی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ ج: تین میں سے کوئی دو سوالات (ہر ایک ۸ نمبر، دو حصے)۔ پرچہ اردو میں چھپتا ہے۔"
+  },
+  {
+   "subject": "islamiat",
+   "label": "Islamiat",
+   "class": 10,
+   "total": 50,
+   "strict_units": true,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 90
+   },
+   "source": "KP boards SSC Islamiyat (Compulsory) Grade-10 model paper and ToS (BISE Malakand) and BISE Malakand 2026 paper; KPTBB Islamiyat 10",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "سورۃ الاحزاب",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "سورۃ الممتحنہ",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "حدیث اور خطبہ حجۃ الوداع",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "عبادات: زکوٰۃ اور جمعہ",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "جہاد اور ہجرت",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "اخلاق و معاشرت",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "سوال نمبر ۱:",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "imcq",
+       "units": [
+        1
+       ],
+       "n": 3
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        4
+       ],
+       "n": 2
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "imcq",
+       "units": [
+        6
+       ],
+       "n": 2
+      }
+     ],
+     "head": "حصہ الف"
+    },
+    {
+     "id": "Q2",
+     "label": "سوال نمبر ۲:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے چھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)",
+     "marks_each": 4,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "isrq",
+       "units": [
+        1
+       ],
+       "n": 3
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        3
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        5
+       ],
+       "n": 1
+      },
+      {
+       "kind": "isrq",
+       "units": [
+        6
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ ب"
+    },
+    {
+     "id": "Q3",
+     "label": "سوال نمبر ۳:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے دو سوالات کے جوابات تحریر کیجیے۔ ہر سوال کے دو حصے ہیں۔ (ہر سوال کے آٹھ نمبر)",
+     "marks_each": 8,
+     "given": 3,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "ierq",
+       "units": [
+        1,
+        2
+       ],
+       "n": 1
+      },
+      {
+       "kind": "ierq",
+       "units": [
+        3,
+        4
+       ],
+       "n": 1
+      },
+      {
+       "kind": "ierq",
+       "units": [
+        5,
+        6
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ ج"
+    }
+   ],
+   "syllabus_note": "Units are grouped from the topics the KP boards' 2026 papers and model papers ask, not from the KPTBB book's own lesson numbers.",
+   "notes": "کل ۵۰ نمبر۔ حصہ الف: ۱۰ معروضی سوالات۔ حصہ ب: آٹھ میں سے کوئی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ ج: تین میں سے کوئی دو سوالات (ہر ایک ۸ نمبر، دو حصے)۔ پرچہ اردو میں چھپتا ہے۔"
+  },
+  {
+   "subject": "mutalea-quran",
+   "label": "مطالعہ قرآن حکیم",
+   "class": 10,
+   "total": 50,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 15,
+    "subjective_min": 105
+   },
+   "source": "BISE Malakand MQH 10th model paper 2024 (MCQ, RRQ and ERQ); KPTBB مطالعہ قرآن حکیم جماعت دہم",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "سورۃ الانعام",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "سورۃ یونس",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "سورۃ الرعد",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "سورۃ ابراہیم",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "سورۃ الحجر",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "سورۃ النحل",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "سورۃ بنی اسرائیل",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "سورۃ الزمر",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "سورۃ المؤمن",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "واقعۂ معراج",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "تاریخِ بنی اسرائیل",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "1.",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔",
+     "marks_each": 1,
+     "given": 10,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "tmcq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 10
+      }
+     ],
+     "head": "حصہ الف"
+    },
+    {
+     "id": "Q2",
+     "label": "2.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے چھ سوالات کے جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)",
+     "marks_each": 4,
+     "given": 8,
+     "attempt": 6,
+     "pick": [
+      {
+       "kind": "tsq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 8
+      }
+     ],
+     "head": "حصہ ب"
+    },
+    {
+     "id": "Q3",
+     "label": "3.",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل میں سے کوئی سے دو سوالات کے جوابات تحریر کیجیے۔ (ہر سوال کے آٹھ نمبر)",
+     "marks_each": 8,
+     "given": 4,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "terq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "n": 4
+      }
+     ],
+     "head": "حصہ ج"
+    }
+   ],
+   "syllabus_note": "The surah list follows the contents of the KPTBB Class 10 teacher guide (Al-An'am, Yunus, Ar-Ra'd, Ibrahim, Al-Hijr, An-Nahl, Bani Isra'il, Az-Zumar, Al-Mu'min, the Mi'raj and the history of Bani Isra'il); the book itself could not be checked online. Arabic text, where printed, is the Tanzil text with Fateh Muhammad Jalandhari's translation.",
+   "notes": "کل ۵۰ نمبر۔ حصہ الف: ۱۰ معروضی سوالات۔ حصہ ب: آٹھ میں سے کوئی چھ سوالات (ترجمہ اور مختصر سوال، ہر ایک ۴ نمبر)۔ حصہ ج: چار میں سے کوئی دو سوالات (ہر ایک ۸ نمبر، دو حصے)۔ پرچہ اردو میں چھپتا ہے۔"
   }
  ]
 }

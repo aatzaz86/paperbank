@@ -822,11 +822,80 @@ def ur10():
             "notes": "کل ۷۵ نمبر۔ سیکشن الف: ۱۵ معروضی سوالات (قواعد اور ادبی اصطلاحات)۔ سیکشن ب (۳۶): عبارت پر سوالات، کوئی آٹھ (۱۶)؛ اشعار پر سوالات، کوئی پانچ (۱۰)؛ قواعد کے سوالات، کوئی پانچ (۱۰)۔ سیکشن ج (۲۴): نثر پارے کی تشریح (۵)، نظم کی تشریح (۵)، غزل کے شعر کی تشریح (۵)، مضمون (۹)۔ عبارتیں ہماری اپنی لکھی ہوئی ہیں اور اشعار کلاسیکی شعرا کے ہیں؛ بورڈ کا پرچہ درسی کتاب کی عبارتوں اور اشعار سے آتا ہے۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
+# ─────────── KP Class 9 and 10: Islamiyat (Compulsory) 9 and 10, Mutala-e-Quran Hakeem 10 ───────────
+# Islamiyat: BISE Malakand SSC model papers + ToS (Islamiat Compulsory 9th and 10th) and the BISE Malakand annual papers
+# IC-9th / IC-10th 2026: 50 marks = 10 MCQs + any 6 of 8 short x4 + any 2 of 3 long x8 (each long in two parts of 4).
+# Mutala-e-Quran 10: BISE Malakand "MQH 10th Model Paper 2024" (MCQ + RRQ/ERQ): 50 = 10 MCQs + any 6 of 8 x4 + any 2 of 4 x8.
+# BISE Peshawar notification: Mutaliae-Quran-e-Hakeem is a 50-mark compulsory paper in Class 10 from 2023-24.
+
+ISL9_KP_UNITS = [(1, "سورۃ الانفال (آیات ۱ تا ۴۰)"), (2, "سورۃ الانفال (آیات ۴۱ تا ۷۵)"), (3, "قرآن مجید کا تعارف"),
+                 (4, "حدیث"), (5, "ایمانیات و عبادات"), (6, "سیرتِ طیبہ و اخلاق")]
+ISL10_KP_UNITS = [(1, "سورۃ الاحزاب"), (2, "سورۃ الممتحنہ"), (3, "حدیث اور خطبہ حجۃ الوداع"), (4, "عبادات: زکوٰۃ اور جمعہ"),
+                  (5, "جہاد اور ہجرت"), (6, "اخلاق و معاشرت")]
+
+
+def isl_ssc(cls, units, mcq_units, srq_units, erq_groups, source):
+    secs = [
+        task_sec("A", "سوال نمبر ۱:", [("imcq", [u], n) for u, n in mcq_units], 1, 10, 10, "mcq",
+                 "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ الف", "objective", "mcq"),
+        task_sec("Q2", "سوال نمبر ۲:", [("isrq", [u], n) for u, n in srq_units], 4, 8, 6, "list",
+                 "درج ذیل میں سے کوئی سے چھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)", "حصہ ب"),
+        task_sec("Q3", "سوال نمبر ۳:", [("ierq", g, 1) for g in erq_groups], 8, 3, 2, "list",
+                 "درج ذیل میں سے کوئی سے دو سوالات کے جوابات تحریر کیجیے۔ ہر سوال کے دو حصے ہیں۔ (ہر سوال کے آٹھ نمبر)", "حصہ ج"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    assert sum(n for _, n in mcq_units) == 10 and sum(n for _, n in srq_units) == 8
+    return {"subject": "islamiat", "label": "Islamiat", "class": cls, "total": 50, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 90}, "source": source,
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in units], "sections": secs,
+            "syllabus_note": "Units are grouped from the topics the KP boards' 2026 papers and model papers ask, not from the KPTBB book's own lesson numbers.",
+            "notes": "کل ۵۰ نمبر۔ حصہ الف: ۱۰ معروضی سوالات۔ حصہ ب: آٹھ میں سے کوئی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ ج: تین میں سے کوئی دو سوالات (ہر ایک ۸ نمبر، دو حصے)۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
+def isl9():
+    # IC-9th 2026 (BISE Malakand): Q2 Anfal x4, hadith, Quran (revelation/compilation), Quran (followers), ghusl;
+    # Q3 Anfal/Badr + love of the Prophet; Durood + good character; belief + hadith on cleanliness.
+    return isl_ssc(9, ISL9_KP_UNITS, [(1, 2), (2, 2), (3, 1), (4, 2), (5, 2), (6, 1)],
+                   [(1, 2), (2, 2), (3, 1), (4, 1), (5, 1), (6, 1)], [[1, 2], [4, 6], [3, 5]],
+                   "KP boards SSC Islamiyat (Compulsory) Grade-9 model paper and ToS (BISE Malakand) and BISE Malakand 2026 paper; KPTBB Islamiyat 9")
+
+
+def isl10():
+    # IC-10th 2026 (BISE Malakand): Q2 Ahzab x3, Mumtahina, jihad x2, zakat, family (An-Nisa 34);
+    # Q3 Quran + Ahzab; Mumtahina + Juma; sabr + Hajjatul Wida.
+    return isl_ssc(10, ISL10_KP_UNITS, [(1, 3), (2, 1), (3, 1), (4, 2), (5, 1), (6, 2)],
+                   [(1, 3), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1)], [[1, 2], [3, 4], [5, 6]],
+                   "KP boards SSC Islamiyat (Compulsory) Grade-10 model paper and ToS (BISE Malakand) and BISE Malakand 2026 paper; KPTBB Islamiyat 10")
+
+
+MQ10_UNITS = [(1, "سورۃ الانعام"), (2, "سورۃ یونس"), (3, "سورۃ الرعد"), (4, "سورۃ ابراہیم"), (5, "سورۃ الحجر"),
+              (6, "سورۃ النحل"), (7, "سورۃ بنی اسرائیل"), (8, "سورۃ الزمر"), (9, "سورۃ المؤمن"), (10, "واقعۂ معراج"),
+              (11, "تاریخِ بنی اسرائیل")]
+
+
+def mq10():
+    all_ = [n for n, _ in MQ10_UNITS]
+    secs = [
+        task_sec("A", "1.", [("tmcq", all_, 10)], 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ الف", "objective", "mcq"),
+        task_sec("Q2", "2.", [("tsq", all_, 8)], 4, 8, 6, "list",
+                 "درج ذیل میں سے کوئی سے چھ سوالات کے جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)", "حصہ ب"),
+        task_sec("Q3", "3.", [("terq", all_, 4)], 8, 4, 2, "list",
+                 "درج ذیل میں سے کوئی سے دو سوالات کے جوابات تحریر کیجیے۔ (ہر سوال کے آٹھ نمبر)", "حصہ ج"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
+    return {"subject": "mutalea-quran", "label": "مطالعہ قرآن حکیم", "class": 10, "total": 50, "print_lang": "ur",
+            "time": {"objective_min": 15, "subjective_min": 105},
+            "source": "BISE Malakand MQH 10th model paper 2024 (MCQ, RRQ and ERQ); KPTBB مطالعہ قرآن حکیم جماعت دہم",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in MQ10_UNITS], "sections": secs,
+            "syllabus_note": "The surah list follows the contents of the KPTBB Class 10 teacher guide (Al-An'am, Yunus, Ar-Ra'd, Ibrahim, Al-Hijr, An-Nahl, Bani Isra'il, Az-Zumar, Al-Mu'min, the Mi'raj and the history of Bani Isra'il); the book itself could not be checked online. Arabic text, where printed, is the Tanzil text with Fateh Muhammad Jalandhari's translation.",
+            "notes": "کل ۵۰ نمبر۔ حصہ الف: ۱۰ معروضی سوالات۔ حصہ ب: آٹھ میں سے کوئی چھ سوالات (ترجمہ اور مختصر سوال، ہر ایک ۴ نمبر)۔ حصہ ج: چار میں سے کوئی دو سوالات (ہر ایک ۸ نمبر، دو حصے)۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
 def build():
     patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9(), ph10(), ch10(), bio10(), en10(), ps9(), ps10(),
                 ph11(), ch11(), bio11(), math11(), cs11(), ph12(), ch12(), bio12(), math12(), cs12(),
                 en11(), ur11(), isl11(), en12(), ur12(), ps12(),
-                math10(), cs9(), cs10(), ur10()]
+                math10(), cs9(), cs10(), ur10(), isl9(), isl10(), mq10()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
