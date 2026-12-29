@@ -195,6 +195,7 @@ export default async function SubjectPage({
               Papers are generated from the following chapters. Chapters removed from the 2027 syllabus are marked and
               excluded by default.
             </p>
+            {pattern?.syllabus_note && <p className="pair-note">{pattern.syllabus_note}</p>}
             <div className="chips">
               {chapters.map((c) => {
                 const href = chapterPath.get(c.no);

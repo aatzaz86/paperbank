@@ -3959,6 +3959,543 @@
    }
   },
   {
+   "subject": "computer",
+   "label": "Computer Science",
+   "class": 10,
+   "total": 56,
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta SSC-II Computer Science annual papers 2023 and 2024; topics from these papers (BTBB book not found online)",
+   "chapters": [
+    {
+     "no": 1,
+     "name": "Problem Solving",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "Programming in C",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "Input / Output Handling",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "Control Structures",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "Loop Structures",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "Computer Logic and Gates",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "World Wide Web",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "Q1",
+     "part": "objective",
+     "type": "mcq",
+     "marks_each": 1,
+     "given": 8,
+     "attempt": 8,
+     "from_chapters": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1
+     }
+    },
+    {
+     "id": "Q2",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 1,
+     "given": 4,
+     "attempt": 4,
+     "from_chapters": {
+      "3": 4
+     },
+     "kind": "symbol",
+     "title": "Write the meaning of the following escape sequences / special characters used in C language."
+    },
+    {
+     "id": "Q3",
+     "part": "subjective",
+     "type": "short",
+     "marks_each": 2,
+     "given": 10,
+     "attempt": 7,
+     "from_chapters": {
+      "1": 2,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 2
+     },
+     "kind": "short"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 10,
+       "kind": "descriptive"
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q5",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        1
+       ],
+       "marks": 10,
+       "kind": "descriptive"
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q6",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        2
+       ],
+       "marks": 10,
+       "kind": "descriptive"
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q7",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        3
+       ],
+       "marks": 10,
+       "kind": "descriptive"
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        4,
+        5
+       ],
+       "marks": 10,
+       "kind": "descriptive"
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        6,
+        7
+       ],
+       "marks": 10,
+       "kind": "descriptive"
+      }
+     ],
+     "marks_each": 10,
+     "rule": "one whole question"
+    }
+   ],
+   "choice_groups": {
+    "long1": {
+     "attempt": 3,
+     "of": [
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9"
+     ]
+    }
+   },
+   "syllabus_note": "The Balochistan Textbook Board book for Computer Science 10 was not available online, so these seven topic groups are the topics that the BBISE 2022-2024 annual papers ask about, not the book's own chapter numbers."
+  },
+  {
+   "subject": "urdu",
+   "label": "Urdu",
+   "class": 10,
+   "total": 75,
+   "strict_units": false,
+   "print_lang": "ur",
+   "time": {
+    "objective_min": 20,
+    "subjective_min": 160
+   },
+   "source": "BBISE Quetta SSC-II Urdu annual papers 2022-2024; lessons from these papers (BTBB book not found online)",
+   "chapters": [
+    {
+     "no": 0,
+     "name": "قواعد و انشا",
+     "excluded": false
+    },
+    {
+     "no": 1,
+     "name": "پاکستان کی نظریاتی بنیادیں",
+     "excluded": false
+    },
+    {
+     "no": 2,
+     "name": "اردو زبان کا آغاز و ارتقا",
+     "excluded": false
+    },
+    {
+     "no": 3,
+     "name": "اپنی مدد آپ",
+     "excluded": false
+    },
+    {
+     "no": 4,
+     "name": "دو بیل",
+     "excluded": false
+    },
+    {
+     "no": 5,
+     "name": "مولوی عبدالحق",
+     "excluded": false
+    },
+    {
+     "no": 6,
+     "name": "حکیم محمد سعید",
+     "excluded": false
+    },
+    {
+     "no": 7,
+     "name": "احسان دانش کا بچپن",
+     "excluded": false
+    },
+    {
+     "no": 8,
+     "name": "جگر مراد آبادی",
+     "excluded": false
+    },
+    {
+     "no": 9,
+     "name": "چین",
+     "excluded": false
+    },
+    {
+     "no": 10,
+     "name": "ہندوستان میں مسلمانوں کی آمد",
+     "excluded": false
+    },
+    {
+     "no": 11,
+     "name": "سفارش",
+     "excluded": false
+    },
+    {
+     "no": 12,
+     "name": "نئی بستی",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "آرام و سکون",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "آزادی",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "واپسی",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "کسان (نظم)",
+     "excluded": false
+    },
+    {
+     "no": 17,
+     "name": "اشعار (حمد، غزل، نظم)",
+     "excluded": false
+    }
+   ],
+   "sections": [
+    {
+     "id": "A",
+     "label": "سوال نمبر ۱:",
+     "part": "objective",
+     "type": "task",
+     "base": "mcq",
+     "style": "mcq",
+     "title": "ہر سوال کے چار ممکنہ جوابات دیے گئے ہیں۔ درسی کتاب کے مطابق درست جواب کا انتخاب کریں۔",
+     "marks_each": 1,
+     "given": 15,
+     "attempt": 15,
+     "pick": [
+      {
+       "kind": "mcq_n",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "n": 9
+      },
+      {
+       "kind": "sarf",
+       "units": [
+        0
+       ],
+       "n": 2
+      },
+      {
+       "kind": "gender",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "number",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "antonym",
+       "units": [
+        0
+       ],
+       "n": 1
+      },
+      {
+       "kind": "idiom",
+       "units": [
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "head": "حصہ اول"
+    },
+    {
+     "id": "Q2",
+     "label": "سوال نمبر ۲:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "مندرجہ ذیل سوالات میں سے دس (۱۰) کے مختصر جوابات تحریر کیجیے۔",
+     "marks_each": 3,
+     "given": 12,
+     "attempt": 10,
+     "pick": [
+      {
+       "kind": "sq",
+       "units": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "n": 9
+      },
+      {
+       "kind": "sq",
+       "units": [
+        0
+       ],
+       "n": 3
+      }
+     ],
+     "head": "حصہ دوم"
+    },
+    {
+     "id": "Q3",
+     "label": "سوال نمبر ۳:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک نثر پارے کی سلیس اردو میں تشریح کیجیے۔ (۱+۱+۳=۵)",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "unasr",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ],
+     "head": "حصہ سوم"
+    },
+    {
+     "id": "Q4",
+     "label": "سوال نمبر ۴:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک کا خلاصہ تحریر کیجیے۔",
+     "marks_each": 5,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "khulasa",
+       "units": [
+        3,
+        4,
+        12,
+        13,
+        14,
+        15
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "Q5",
+     "label": "سوال نمبر ۵:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "list",
+     "title": "درج ذیل اشعار میں سے صرف دو (۲) کی تشریح کیجیے۔ نیز شاعر اور نظم کا نام بھی تحریر کیجیے۔ (۱+۱+۳=۵)",
+     "marks_each": 5,
+     "given": 3,
+     "attempt": 2,
+     "pick": [
+      {
+       "kind": "sher",
+       "units": [
+        17
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "Q6",
+     "label": "سوال نمبر ۶:",
+     "part": "subjective",
+     "type": "task",
+     "base": "short",
+     "style": "or",
+     "title": "درج ذیل میں سے کسی ایک عنوان پر مضمون تحریر کیجیے۔",
+     "marks_each": 10,
+     "given": 2,
+     "attempt": 1,
+     "pick": [
+      {
+       "kind": "mazmoon",
+       "units": [
+        0
+       ],
+       "n": 2
+      }
+     ]
+    }
+   ],
+   "syllabus_note": "The Balochistan Textbook Board book for Urdu 10 was not available online, so these are the lessons that the BBISE 2022-2024 annual papers ask about. Prose passages for explanation are practice passages.",
+   "notes": "کل ۷۵ نمبر۔ حصہ اول: ۱۵ معروضی سوالات۔ حصہ دوم: بارہ میں سے دس مختصر سوالات (۳۰)۔ حصہ سوم: نثر پارے کی تشریح (۵)، خلاصہ (۵)، دو اشعار کی تشریح (۱۰) اور مضمون (۱۰)۔ اسباق BBISE کے 2022-2024 کے سالانہ پرچوں سے لیے گئے ہیں کیونکہ BTBB کی کتاب آن لائن نہیں ملی؛ تشریح کی نثری عبارتیں مشق کے لیے ہیں۔"
+  },
+  {
    "subject": "biology",
    "label": "Biology",
    "class": 11,

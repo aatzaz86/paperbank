@@ -515,6 +515,64 @@ def urdu11():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"}
 
 
+CS10_UNITS = [(1, "Problem Solving"), (2, "Programming in C"), (3, "Input / Output Handling"), (4, "Control Structures"),
+              (5, "Loop Structures"), (6, "Computer Logic and Gates"), (7, "World Wide Web")]
+
+
+def cs10():
+    # BBISE SSC Computer Science 10th (annual 2023 and 2024): 56 marks (theory), 3 hours, printed in English.
+    # Part I: Q1(a) 8 MCQs x1, (b) meaning of 4 escape sequences / special characters of C x1.
+    # Part II: any 7 of 10 short answers x2 = 14. Part III: any 3 of 6 whole questions x10 = 30.
+    # The BTBB book was not found online, so the seven topic groups follow what these papers ask.
+    p = blocks_paper("computer", "Computer Science", 10, CS10_UNITS, 56,
+                        {1: 1, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1},
+                        [dict(**{"from": {3: 4}}, attempt=4, marks=1, kind="symbol",
+                              title="Write the meaning of the following escape sequences / special characters used in C language."),
+                         dict(**{"from": {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 2}}, attempt=7, marks=2, kind="short")],
+                        [dict(groups=[[1], [1], [2], [3], [4, 5], [6, 7]], attempt=3, marks=10, kind="descriptive")],
+                        "BBISE Quetta SSC-II Computer Science annual papers 2023 and 2024; topics from these papers (BTBB book not found online)")
+    p["syllabus_note"] = "The Balochistan Textbook Board book for Computer Science 10 was not available online, so these seven topic groups are the topics that the BBISE 2022-2024 annual papers ask about, not the book's own chapter numbers."
+    return p
+
+
+UR10_UNITS = [(0, "قواعد و انشا"), (1, "پاکستان کی نظریاتی بنیادیں"), (2, "اردو زبان کا آغاز و ارتقا"), (3, "اپنی مدد آپ"),
+              (4, "دو بیل"), (5, "مولوی عبدالحق"), (6, "حکیم محمد سعید"), (7, "احسان دانش کا بچپن"), (8, "جگر مراد آبادی"),
+              (9, "چین"), (10, "ہندوستان میں مسلمانوں کی آمد"), (11, "سفارش"), (12, "نئی بستی"), (13, "آرام و سکون"),
+              (14, "آزادی"), (15, "واپسی"), (16, "کسان (نظم)"), (17, "اشعار (حمد، غزل، نظم)")]
+
+
+def urdu10():
+    # BBISE SSC-II Urdu (annual 2022, 2023, 2024): 75 marks, 3 hours, textbook-based, printed in Urdu.
+    # Q1 15 MCQ x1. Q2 any 10 of 12 short x3 = 30. Q3 one of two prose extracts (1+1+3) = 5.
+    # Q4 summary of one of two lessons = 5. Q5 two of three couplets (1+1+3 each) = 10. Q6 essay, one of two = 10.
+    # The BTBB book was not found online: units are the lessons those papers ask about; prose extracts are practice texts.
+    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+        if head: s["head"] = head
+        return s
+    lessons = list(range(1, 17))
+    secs = [
+        sec("A", "سوال نمبر ۱:", [("mcq_n", lessons, 9), ("sarf", [0], 2), ("gender", [0], 1), ("number", [0], 1), ("antonym", [0], 1), ("idiom", [0], 1)],
+            1, 15, 15, "mcq", "ہر سوال کے چار ممکنہ جوابات دیے گئے ہیں۔ درسی کتاب کے مطابق درست جواب کا انتخاب کریں۔", "حصہ اول", "objective", "mcq"),
+        sec("Q2", "سوال نمبر ۲:", [("sq", lessons, 9), ("sq", [0], 3)], 3, 12, 10, "list",
+            "مندرجہ ذیل سوالات میں سے دس (۱۰) کے مختصر جوابات تحریر کیجیے۔", "حصہ دوم"),
+        sec("Q3", "سوال نمبر ۳:", [("unasr", [0], 2)], 5, 2, 1, "or",
+            "درج ذیل میں سے کسی ایک نثر پارے کی سلیس اردو میں تشریح کیجیے۔ (۱+۱+۳=۵)", "حصہ سوم"),
+        sec("Q4", "سوال نمبر ۴:", [("khulasa", [3, 4, 12, 13, 14, 15], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک کا خلاصہ تحریر کیجیے۔"),
+        sec("Q5", "سوال نمبر ۵:", [("sher", [17], 3)], 5, 3, 2, "list",
+            "درج ذیل اشعار میں سے صرف دو (۲) کی تشریح کیجیے۔ نیز شاعر اور نظم کا نام بھی تحریر کیجیے۔ (۱+۱+۳=۵)"),
+        sec("Q6", "سوال نمبر ۶:", [("mazmoon", [0], 2)], 10, 2, 1, "or", "درج ذیل میں سے کسی ایک عنوان پر مضمون تحریر کیجیے۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "urdu", "label": "Urdu", "class": 10, "total": 75, "strict_units": False, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "BBISE Quetta SSC-II Urdu annual papers 2022-2024; lessons from these papers (BTBB book not found online)",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR10_UNITS], "sections": secs,
+            "syllabus_note": "The Balochistan Textbook Board book for Urdu 10 was not available online, so these are the lessons that the BBISE 2022-2024 annual papers ask about. Prose passages for explanation are practice passages.",
+            "notes": "کل ۷۵ نمبر۔ حصہ اول: ۱۵ معروضی سوالات۔ حصہ دوم: بارہ میں سے دس مختصر سوالات (۳۰)۔ حصہ سوم: نثر پارے کی تشریح (۵)، خلاصہ (۵)، دو اشعار کی تشریح (۱۰) اور مضمون (۱۰)۔ اسباق BBISE کے 2022-2024 کے سالانہ پرچوں سے لیے گئے ہیں کیونکہ BTBB کی کتاب آن لائن نہیں ملی؛ تشریح کی نثری عبارتیں مشق کے لیے ہیں۔"}
+
+
 # ═══════════════════════ CLASS 12 (HSSC-II, National Curriculum 2006 edition, currently prescribed) ═══════════════════════
 
 BIO12_UNITS = [(14, "Respiration"), (15, "Homeostasis"), (16, "Support and Movement"), (17, "Nervous Coordination"),
@@ -641,7 +699,7 @@ def chem11():
 
 
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), cs10(), urdu10(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

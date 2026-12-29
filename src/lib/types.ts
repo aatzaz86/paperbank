@@ -138,6 +138,8 @@ export interface BoardPattern {
   sections: PatternSection[];
   choice_groups?: Record<string, { attempt: number; of: string[] }>;
   notes?: string;
+  /** Shown under the syllabus on the subject page when the chapter list does not come from the book itself. */
+  syllabus_note?: string;
   /** Print all long questions as ONE question with parts (i), (ii)... (Pakistan Studies: Q5, attempt any 3 of 5). */
   long_as_one?: boolean;
   /** A test on chosen units never takes questions from other units; places it cannot fill are dropped (Federal Board). */
