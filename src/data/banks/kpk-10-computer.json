@@ -1,0 +1,2533 @@
+{
+ "board": "kpk",
+ "class": 10,
+ "subject": "computer",
+ "textbook": "Computer Science 10, Khyber Pakhtunkhwa Textbook Board (KPTBB), Peshawar (National Curriculum 2006)",
+ "mcq": [
+  {
+   "id": "KP10CS-C1-M01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which flowchart symbol shows a process?",
+   "o": [
+    "Diamond",
+    "Parallelogram",
+    "Rectangle",
+    "Oval"
+   ],
+   "a": 2,
+   "why": "A rectangle (process box) shows a calculation or any processing step.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which flowchart symbol is used to show a decision?",
+   "o": [
+    "Rectangle",
+    "Parallelogram",
+    "Oval",
+    "Diamond"
+   ],
+   "a": 3,
+   "why": "A diamond holds a condition and has two exits, such as Yes and No.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a flowchart, the parallelogram symbol is used for:",
+   "o": [
+    "Processing",
+    "Start or stop",
+    "Decision",
+    "Input or output"
+   ],
+   "a": 3,
+   "why": "Reading data and displaying results are shown in a parallelogram.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a flowchart, a small circle is used as a:",
+   "o": [
+    "Terminal",
+    "Connector",
+    "Decision box",
+    "Process box"
+   ],
+   "a": 1,
+   "why": "A small circle joins two parts of a flowchart, for example when it continues elsewhere on the page.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A finite sequence of clear, step-by-step instructions for solving a problem is called:",
+   "o": [
+    "A compiler",
+    "An algorithm",
+    "Hardware",
+    "A flowchart"
+   ],
+   "a": 1,
+   "why": "An algorithm lists the steps of a solution in order; a flowchart is its pictorial form.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Writing the logic of a program in simple English-like statements, without following the strict rules of any language, is called:",
+   "o": [
+    "Pseudo code",
+    "Machine code",
+    "Object code",
+    "Source code"
+   ],
+   "a": 0,
+   "why": "Pseudo code is an informal description of an algorithm that is easy to convert into a program.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M07",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The language whose instructions are written only in 0s and 1s is:",
+   "o": [
+    "Machine language",
+    "Assembly language",
+    "High-level language",
+    "C language"
+   ],
+   "a": 0,
+   "why": "Machine language is binary code that the CPU executes directly.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M08",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Assembly language uses short symbolic codes such as ADD and MOV, which are called:",
+   "o": [
+    "Binary digits",
+    "Pseudo codes",
+    "Hyperlinks",
+    "Mnemonics"
+   ],
+   "a": 3,
+   "why": "A mnemonic is an easy-to-remember symbol for a machine instruction.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M09",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which translator converts an assembly language program into machine language?",
+   "o": [
+    "Interpreter",
+    "Linker",
+    "Compiler",
+    "Assembler"
+   ],
+   "a": 3,
+   "why": "An assembler translates mnemonics into machine code.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M10",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which translator translates and executes a high-level program one statement at a time?",
+   "o": [
+    "Assembler",
+    "Compiler",
+    "Interpreter",
+    "Loader"
+   ],
+   "a": 2,
+   "why": "An interpreter works line by line and stops at the first error.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M11",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which programming approach organises a program around objects that combine data and the functions that work on it?",
+   "o": [
+    "Assembly programming",
+    "Object-oriented programming",
+    "Machine-level programming",
+    "Procedural programming"
+   ],
+   "a": 1,
+   "why": "In OOP, data and functions are packed together into objects created from classes.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-M12",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the first step in solving a problem with a computer?",
+   "o": [
+    "Defining and understanding the problem",
+    "Writing the program",
+    "Writing the documentation",
+    "Testing the program"
+   ],
+   "a": 0,
+   "why": "A problem cannot be solved until it is clearly understood: what is given and what is required.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which type of file contains the declarations of predefined library functions?",
+   "o": [
+    "Header file",
+    "Executable file",
+    "Object file",
+    "Source file"
+   ],
+   "a": 0,
+   "why": "Header files such as stdio.h are added with #include so that library functions can be used.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "In C, which operator gives the remainder of an integer division?",
+   "o": [
+    "*",
+    "/",
+    "%",
+    "&"
+   ],
+   "a": 2,
+   "why": "% is the modulus operator; for example 17 % 5 gives 2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Every statement in a C program ends with a:",
+   "o": [
+    "Full stop",
+    "Comma",
+    "Semicolon",
+    "Colon"
+   ],
+   "a": 2,
+   "why": "The semicolon (;) is the statement terminator in C.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Execution of every C program starts from the function:",
+   "o": [
+    "include()",
+    "printf()",
+    "main()",
+    "start()"
+   ],
+   "a": 2,
+   "why": "main() is the entry point of every C program.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which part of the C environment combines the object code of a program with library code to make an executable file?",
+   "o": [
+    "Linker",
+    "Debugger",
+    "Loader",
+    "Editor"
+   ],
+   "a": 0,
+   "why": "The linker joins object files and library functions into one executable program.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which part of the C environment places the executable program in main memory for running?",
+   "o": [
+    "Compiler",
+    "Loader",
+    "Linker",
+    "Editor"
+   ],
+   "a": 1,
+   "why": "The loader copies the executable file from disk into RAM so that the CPU can run it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "An error caused by breaking the grammar rules of C, such as a missing semicolon, is called a:",
+   "o": [
+    "Logical error",
+    "Syntax error",
+    "Run-time error",
+    "Hardware error"
+   ],
+   "a": 1,
+   "why": "Syntax errors are found by the compiler and must be removed before the program can run.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M08",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a valid variable name in C?",
+   "o": [
+    "float",
+    "total_marks",
+    "roll no",
+    "2ndNum"
+   ],
+   "a": 1,
+   "why": "A name may not start with a digit, contain a space or be a reserved word.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M09",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many bytes are used to store a char variable in C?",
+   "o": [
+    "8",
+    "2",
+    "4",
+    "1"
+   ],
+   "a": 3,
+   "why": "A char holds one character (its ASCII code) in one byte.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M10",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the value of x after these statements execute?  int x = 10;  x += 5;",
+   "o": [
+    "5",
+    "10",
+    "15",
+    "50"
+   ],
+   "a": 2,
+   "why": "x += 5 means x = x + 5, so x becomes 15.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M11",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is the value of the C expression 2 + 3 * 4?",
+   "o": [
+    "14",
+    "24",
+    "20",
+    "9"
+   ],
+   "a": 0,
+   "why": "Multiplication has higher precedence than addition: 3 * 4 = 12, then 2 + 12 = 14.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-M12",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "If a and b are int variables with a = 7 and b = 2, what is the value of a / b?",
+   "o": [
+    "4",
+    "3",
+    "3.5",
+    "1"
+   ],
+   "a": 1,
+   "why": "Dividing two integers gives an integer result; the fraction part is discarded.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M01",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which format specifier is used to print a float value with printf()?",
+   "o": [
+    "%d",
+    "%f",
+    "%c",
+    "%s"
+   ],
+   "a": 1,
+   "why": "%f is used for float values; %d is for int, %c for char and %s for strings.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The format specifier %c is used for:",
+   "o": [
+    "A string",
+    "An integer",
+    "A real number",
+    "A single character"
+   ],
+   "a": 3,
+   "why": "%c reads or prints one character.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which escape sequence moves the cursor to the beginning of the next line?",
+   "o": [
+    "\\n",
+    "\\\\",
+    "\\a",
+    "\\t"
+   ],
+   "a": 0,
+   "why": "\\n is the newline escape sequence.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M04",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The escape sequence \\t is used to:",
+   "o": [
+    "Produce a beep",
+    "Print a backslash",
+    "Move to a new line",
+    "Insert a horizontal tab"
+   ],
+   "a": 3,
+   "why": "\\t moves the cursor to the next tab stop.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M05",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which escape sequence produces a beep (alert) sound?",
+   "o": [
+    "\\a",
+    "\\t",
+    "\\b",
+    "\\n"
+   ],
+   "a": 0,
+   "why": "\\a stands for alert; \\b is backspace.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which function is used to read formatted input from the keyboard?",
+   "o": [
+    "printf()",
+    "main()",
+    "puts()",
+    "scanf()"
+   ],
+   "a": 3,
+   "why": "scanf() reads values from the keyboard according to format specifiers.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the statement scanf(\"%d\", &n); the symbol & is the:",
+   "o": [
+    "Modulus operator",
+    "Address-of operator",
+    "Logical AND operator",
+    "Increment operator"
+   ],
+   "a": 1,
+   "why": "&n gives the memory address of n, where scanf() stores the value read.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M08",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which function reads a single character from the keyboard without showing it on the screen and without waiting for the Enter key?",
+   "o": [
+    "getche()",
+    "getchar()",
+    "scanf()",
+    "getch()"
+   ],
+   "a": 3,
+   "why": "getch() does not echo the character; getche() echoes it; getchar() waits for Enter.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M09",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The functions getch() and getche() are declared in which header file?",
+   "o": [
+    "conio.h",
+    "stdio.h",
+    "string.h",
+    "math.h"
+   ],
+   "a": 0,
+   "why": "They are console input functions provided in conio.h by compilers such as Turbo C.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M10",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which header file must be included to use printf() and scanf()?",
+   "o": [
+    "conio.h",
+    "string.h",
+    "stdio.h",
+    "math.h"
+   ],
+   "a": 2,
+   "why": "stdio.h is the standard input/output header file.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M11",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is displayed by the statement printf(\"%.2f\", 3.14159); ?",
+   "o": [
+    "3.15",
+    "3.1",
+    "3.141590",
+    "3.14"
+   ],
+   "a": 3,
+   "why": ".2 sets the precision to two digits after the decimal point, and the value is rounded to 3.14.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-M12",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which function displays a string and then moves the cursor to the next line automatically?",
+   "o": [
+    "scanf()",
+    "getch()",
+    "puts()",
+    "gets()"
+   ],
+   "a": 2,
+   "why": "puts() prints a string followed by a newline.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which control structure executes statements one after another in the order in which they are written?",
+   "o": [
+    "Selection",
+    "Sequence",
+    "Repetition",
+    "Iteration"
+   ],
+   "a": 1,
+   "why": "In a sequence structure each statement runs once, in order.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which statement is used in C to execute a statement only when a condition is true?",
+   "o": [
+    "printf",
+    "while",
+    "for",
+    "if"
+   ],
+   "a": 3,
+   "why": "The if statement tests a condition and runs its body only if the condition is true.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M03",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which keyword is used inside a switch statement to transfer control out of the switch?",
+   "o": [
+    "default",
+    "break",
+    "switch",
+    "case"
+   ],
+   "a": 1,
+   "why": "break ends the switch so that the following cases are not executed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M04",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "In a switch statement, the statements that run when no case value matches are written under:",
+   "o": [
+    "break",
+    "otherwise",
+    "default",
+    "else"
+   ],
+   "a": 2,
+   "why": "The optional default label handles every value not listed in the cases.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M05",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "The conditional (ternary) operator in C is written as:",
+   "o": [
+    "::",
+    "==",
+    "?:",
+    "&&"
+   ],
+   "a": 2,
+   "why": "It has three operands: condition ? value1 : value2.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an if-else statement, the else block is executed when the condition is:",
+   "o": [
+    "Greater than one",
+    "True",
+    "False",
+    "A character"
+   ],
+   "a": 2,
+   "why": "If the condition is true the if block runs; otherwise the else block runs.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M07",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The expression tested by a switch statement must be of type:",
+   "o": [
+    "double",
+    "float",
+    "string",
+    "int or char"
+   ],
+   "a": 3,
+   "why": "switch works only with integer-type values, which include characters; real numbers and strings are not allowed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "An if statement written inside the body of another if statement is called a:",
+   "o": [
+    "Compound operator",
+    "Loop",
+    "Nested if",
+    "Switch statement"
+   ],
+   "a": 2,
+   "why": "Placing one if inside another is called nesting.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M09",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is the value of max after these statements?  int a = 8, b = 12, max;  max = (a > b) ? a : b;",
+   "o": [
+    "1",
+    "8",
+    "12",
+    "0"
+   ],
+   "a": 2,
+   "why": "a > b is false, so the value after the colon, b = 12, is assigned.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M10",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is printed by this code?  int x = 5;  if (x = 0) printf(\"A\"); else printf(\"B\");",
+   "o": [
+    "AB",
+    "Nothing",
+    "B",
+    "A"
+   ],
+   "a": 2,
+   "why": "x = 0 is an assignment, not a comparison; its value is 0 (false), so the else part prints B.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M11",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "If the break statement is left out at the end of a matching case in a switch statement:",
+   "o": [
+    "The program stops immediately",
+    "The compiler gives a syntax error",
+    "Only the default case is executed",
+    "Execution falls through to the statements of the following cases"
+   ],
+   "a": 3,
+   "why": "Without break, control continues into the next case until a break or the end of switch is reached.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-M12",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which structure is most suitable for assigning grades from ranges of marks, such as 80 and above, 70 to 79 and so on?",
+   "o": [
+    "Simple if",
+    "switch with float cases",
+    "do-while loop",
+    "else-if ladder"
+   ],
+   "a": 3,
+   "why": "Ranges are tested with relational conditions one after another in an else-if ladder; switch cannot test ranges.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A control structure that executes a set of statements repeatedly is called a:",
+   "o": [
+    "Format specifier",
+    "Loop",
+    "Selection",
+    "Header file"
+   ],
+   "a": 1,
+   "why": "Loops (for, while, do-while) repeat statements while a condition is true.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which loop executes its body at least once even if the condition is false at the start?",
+   "o": [
+    "None of them",
+    "while",
+    "for",
+    "do-while"
+   ],
+   "a": 3,
+   "why": "do-while tests its condition after the body, so the body runs at least once.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which loop is most suitable when the number of repetitions is known in advance?",
+   "o": [
+    "do-while loop",
+    "for loop",
+    "switch statement",
+    "while loop"
+   ],
+   "a": 1,
+   "why": "The for loop keeps initialisation, condition and increment together in one line, which suits counter-controlled repetition.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A semicolon must be written after the condition of which loop?",
+   "o": [
+    "while",
+    "nested for",
+    "for",
+    "do-while"
+   ],
+   "a": 3,
+   "why": "The do-while loop ends with while (condition); including a semicolon.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M05",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which statement skips the remaining statements of the current iteration and starts the next iteration of the loop?",
+   "o": [
+    "continue",
+    "break",
+    "return",
+    "default"
+   ],
+   "a": 0,
+   "why": "continue jumps to the next iteration; break leaves the loop.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M06",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which statement ends a loop immediately, even if the loop condition is still true?",
+   "o": [
+    "break",
+    "continue",
+    "case",
+    "default"
+   ],
+   "a": 0,
+   "why": "break transfers control to the first statement after the loop.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many times does the body of the loop  for (i = 1; i <= 10; i++)  execute?",
+   "o": [
+    "9",
+    "11",
+    "Infinite",
+    "10"
+   ],
+   "a": 3,
+   "why": "i takes the values 1 to 10, which is ten times.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is printed by:  for (i = 1; i <= 10; i += 3) printf(\"%d \", i);",
+   "o": [
+    "1 4 7 10",
+    "1 4 7",
+    "1 3 5 7 9",
+    "3 6 9"
+   ],
+   "a": 0,
+   "why": "i starts at 1 and increases by 3: 1, 4, 7, 10; the next value 13 fails the condition.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "What is printed by:  int n = 5;  while (n > 0) { printf(\"%d\", n); n -= 2; }",
+   "o": [
+    "5310",
+    "54321",
+    "531",
+    "53"
+   ],
+   "a": 2,
+   "why": "n takes the values 5, 3 and 1; it then becomes -1 and the loop stops.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M10",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A loop written inside the body of another loop is called a:",
+   "o": [
+    "Counter",
+    "Sentinel",
+    "Infinite loop",
+    "Nested loop"
+   ],
+   "a": 3,
+   "why": "In a nested loop the inner loop completes all its iterations for every iteration of the outer loop.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M11",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "How many stars are printed by:  for (i = 1; i <= 3; i++) for (j = 1; j <= 4; j++) printf(\"*\");",
+   "o": [
+    "12",
+    "4",
+    "3",
+    "7"
+   ],
+   "a": 0,
+   "why": "The inner loop prints 4 stars for each of the 3 outer iterations: 3 × 4 = 12.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-M12",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A loop whose condition never becomes false is called:",
+   "o": [
+    "A counter loop",
+    "A do-while loop",
+    "An infinite loop",
+    "A nested loop"
+   ],
+   "a": 2,
+   "why": "An infinite loop never ends unless break or some other jump is used.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which logic gate gives an output of 1 only when all of its inputs are 1?",
+   "o": [
+    "AND",
+    "NAND",
+    "OR",
+    "XOR"
+   ],
+   "a": 0,
+   "why": "The AND gate is true only if every input is true.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The NOT gate is also called:",
+   "o": [
+    "An adder",
+    "An inverter",
+    "A decoder",
+    "A multiplexer"
+   ],
+   "a": 1,
+   "why": "A NOT gate inverts its single input: 0 becomes 1 and 1 becomes 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which gate gives an output of 0 only when all of its inputs are 1?",
+   "o": [
+    "NOR",
+    "AND",
+    "XNOR",
+    "NAND"
+   ],
+   "a": 3,
+   "why": "NAND is AND followed by NOT, so its output is 0 only for all-1 inputs.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which two-input gate gives an output of 1 only when its inputs are different?",
+   "o": [
+    "NOR",
+    "XOR",
+    "XNOR",
+    "AND"
+   ],
+   "a": 1,
+   "why": "Exclusive OR is 1 for inputs 01 and 10.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "NAND and NOR gates are called universal gates because:",
+   "o": [
+    "They can have unlimited inputs",
+    "They work without electric power",
+    "Any other gate can be made using only one of these types",
+    "They are used in every computer"
+   ],
+   "a": 2,
+   "why": "AND, OR and NOT, and therefore every circuit, can be built from NAND gates alone or NOR gates alone.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M06",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 0,
+   "diff": "easy",
+   "q": "A Karnaugh map for n variables has how many cells?",
+   "o": [
+    "n²",
+    "2n",
+    "n",
+    "2ⁿ"
+   ],
+   "a": 3,
+   "why": "Each cell stands for one input combination, and n variables have 2ⁿ combinations.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M07",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many cells are there in a Karnaugh map of three variables?",
+   "o": [
+    "6",
+    "4",
+    "16",
+    "8"
+   ],
+   "a": 3,
+   "why": "2³ = 8 cells.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M08",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to the laws of Boolean algebra, A + 1 is equal to:",
+   "o": [
+    "0",
+    "1",
+    "A'",
+    "A"
+   ],
+   "a": 1,
+   "why": "OR with 1 always gives 1 (null or dominance law).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M09",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Using ' for NOT, the Boolean expression A · A' is equal to:",
+   "o": [
+    "A",
+    "0",
+    "1",
+    "A'"
+   ],
+   "a": 1,
+   "why": "A variable ANDed with its complement is always 0 (complement law).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M10",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Using ' for NOT, De Morgan's law states that (A + B)' is equal to:",
+   "o": [
+    "(A · B)'",
+    "A · B",
+    "A' + B'",
+    "A' · B'"
+   ],
+   "a": 3,
+   "why": "The complement of a sum equals the product of the complements.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M11",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In binary logic, a variable can have only two values, which are:",
+   "o": [
+    "Positive and negative",
+    "0 to 9",
+    "True and false (1 and 0)",
+    "A to F"
+   ],
+   "a": 2,
+   "why": "Binary logic works with two states, 1 (true/on) and 0 (false/off).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-M12",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many rows of input combinations are there in the truth table of a 3-input logic circuit?",
+   "o": [
+    "8",
+    "9",
+    "3",
+    "6"
+   ],
+   "a": 0,
+   "why": "Number of rows = 2ⁿ = 2³ = 8.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "URL stands for:",
+   "o": [
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Uniform Reference Locator",
+    "Universal Routing Language"
+   ],
+   "a": 0,
+   "why": "A URL is the unique address of a resource on the web.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "HTML stands for:",
+   "o": [
+    "High Text Machine Language",
+    "HyperText Markup Language",
+    "HyperText Making Language",
+    "Hyperlink Transfer Markup Language"
+   ],
+   "a": 1,
+   "why": "HTML is the markup language used to create web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A program used to open and view web pages is called a:",
+   "o": [
+    "Web server",
+    "Compiler",
+    "Web browser",
+    "Search engine"
+   ],
+   "a": 2,
+   "why": "Chrome, Firefox and Edge are web browsers.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M04",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which HTML tag is used to create a hyperlink?",
+   "o": [
+    "<a>",
+    "<img>",
+    "<hr>",
+    "<p>"
+   ],
+   "a": 0,
+   "why": "The anchor tag <a> with the href attribute makes a link.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M05",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which HTML tag inserts a line break?",
+   "o": [
+    "<b>",
+    "<p>",
+    "<hr>",
+    "<br>"
+   ],
+   "a": 3,
+   "why": "<br> moves the following text to the next line; <hr> draws a horizontal line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M06",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which HTML tag displays the largest heading?",
+   "o": [
+    "<title>",
+    "<h6>",
+    "<head>",
+    "<h1>"
+   ],
+   "a": 3,
+   "why": "Headings run from <h1> (largest) to <h6> (smallest).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M07",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which attribute of the <img> tag gives the name or path of the image file?",
+   "o": [
+    "alt",
+    "border",
+    "src",
+    "href"
+   ],
+   "a": 2,
+   "why": "src (source) tells the browser where the picture is stored.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M08",
+   "ch": 7,
+   "sec": "7.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which HTML tag creates a numbered (ordered) list?",
+   "o": [
+    "<ul>",
+    "<ol>",
+    "<li>",
+    "<dl>"
+   ],
+   "a": 1,
+   "why": "<ol> numbers its items; <ul> shows bullets; <li> is each list item.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M09",
+   "ch": 7,
+   "sec": "7.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an HTML table, an ordinary data cell is created with the tag:",
+   "o": [
+    "<td>",
+    "<table>",
+    "<caption>",
+    "<tr>"
+   ],
+   "a": 0,
+   "why": "<tr> makes a row and <td> makes a data cell inside the row.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M10",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The text written between <title> and </title> is displayed:",
+   "o": [
+    "At the bottom of the page",
+    "In the title bar or tab of the browser",
+    "As a hyperlink",
+    "As the main heading of the page"
+   ],
+   "a": 1,
+   "why": "The title is part of the head section and appears in the browser tab.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M11",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Websites that publish daily news and current affairs, such as those of newspapers and TV channels, are called:",
+   "o": [
+    "Web browsers",
+    "Web servers",
+    "News websites",
+    "Search engines"
+   ],
+   "a": 2,
+   "why": "News websites provide up-to-date news, articles and videos.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-M12",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A website that finds web pages containing the keywords typed by the user is a:",
+   "o": [
+    "Hyperlink",
+    "Web server",
+    "Search engine",
+    "Web browser"
+   ],
+   "a": 2,
+   "why": "Google and Bing are search engines.",
+   "status": "draft"
+  }
+ ],
+ "short": [
+  {
+   "id": "KP10CS-C1-S01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Draw a flowchart to find the average of three numbers.",
+   "ans": "The flowchart has these symbols, joined from top to bottom by arrows (flow lines):\n1. Oval: Start\n2. Parallelogram: Input A, B, C\n3. Rectangle: Sum = A + B + C\n4. Rectangle: Avg = Sum / 3\n5. Parallelogram: Print Avg\n6. Oval: Stop",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S02",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain machine language and assembly language.",
+   "ans": "Machine language is the lowest-level language. Its instructions are written in binary (0s and 1s) and are executed directly by the CPU, so it needs no translator and runs fast, but it is very hard to write, read and debug, and it is machine dependent.\nAssembly language uses mnemonics such as ADD, SUB and MOV in place of binary codes. It is easier than machine language but is still machine dependent, and an assembler is needed to translate it into machine code.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an algorithm? Write an algorithm to find the area of a rectangle.",
+   "ans": "An algorithm is a finite, ordered set of clear steps for solving a problem.\nAlgorithm:\nStep 1: Start\nStep 2: Input length L and width W\nStep 3: Area = L × W\nStep 4: Print Area\nStep 5: Stop",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S04",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is pseudo code? Write pseudo code to check whether a number is even or odd.",
+   "ans": "Pseudo code is a way of writing the logic of a program in simple English-like statements that do not follow the syntax of any programming language. It helps the programmer plan the program before coding.\nBEGIN\n  READ N\n  IF N MOD 2 = 0 THEN\n    PRINT \"Even\"\n  ELSE\n    PRINT \"Odd\"\n  END IF\nEND",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S05",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a compiler and an interpreter.",
+   "ans": "A compiler translates the whole high-level program into machine code in one go and produces an object/executable file; errors are listed after the whole program is checked, and the compiled program runs fast without the compiler.\nAn interpreter translates and executes the program one statement at a time, stops at the first error and makes no object file, so the program must be translated every time it runs and executes more slowly. C uses a compiler; BASIC and Python commonly use interpreters.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S06",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between low-level and high-level languages.",
+   "ans": "Low-level languages (machine and assembly language) are close to the hardware. They are machine dependent, hard to learn and debug, but programs run fast and use memory efficiently.\nHigh-level languages (C, Pascal, Java, Python) use English-like words and mathematical symbols. They are easy to learn, write and debug and are machine independent (portable), but a compiler or interpreter is needed to translate them into machine code.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S07",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "List the main steps of problem solving.",
+   "ans": "1. Define and understand the problem (input and required output).\n2. Analyse the problem: find what data and processing are needed.\n3. Plan the solution: design an algorithm, flowchart or pseudo code; choose the best of the possible solutions.\n4. Write the program (coding) in a programming language.\n5. Test and debug the program to remove errors.\n6. Document the program for users and future programmers.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-S08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a flowchart? Name four flowchart symbols and state the use of each.",
+   "ans": "A flowchart is a diagram that shows the steps of an algorithm using standard symbols joined by arrows.\nOval (terminal): start or stop. Parallelogram: input or output. Rectangle: processing or calculation. Diamond: decision (condition). Arrows (flow lines) show the direction of flow; a small circle is a connector.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a C program to print the sum and product of 10 and 20.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int a = 10, b = 20;\n    printf(\"Sum = %d\\n\", a + b);\n    printf(\"Product = %d\\n\", a * b);\n    return 0;\n}\n```\nOutput:\nSum = 30\nProduct = 200",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "If A = 24 and B = 5 are int variables, find the values of A % B, A / B and A + B * 2.",
+   "ans": "A % B = 24 % 5 = 4 (remainder of 24 ÷ 5).\nA / B = 24 / 5 = 4 (integer division drops the fraction).\nA + B * 2 = 24 + 10 = 34 (multiplication is done before addition).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the rules for naming variables (identifiers) in C.",
+   "ans": "1. A name may contain letters (A–Z, a–z), digits (0–9) and the underscore (_).\n2. It must begin with a letter or an underscore, not a digit.\n3. No spaces or special symbols such as $, # or - are allowed.\n4. A reserved word such as int or while cannot be used as a name.\n5. C is case sensitive, so Total and total are different names.\n6. Names should be meaningful, e.g. marks, not m1x.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a syntax error and a logical error.",
+   "ans": "A syntax error occurs when a statement breaks the grammar rules of C, e.g. a missing semicolon or a misspelt keyword. The compiler detects it and the program does not run until it is corrected.\nA logical error is a mistake in the logic of the program, e.g. writing Avg = a + b / 2 instead of Avg = (a + b) / 2. The program compiles and runs but gives wrong results; the compiler cannot detect it, so the programmer must find it by testing.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are preprocessor directives? Explain the #include directive.",
+   "ans": "Preprocessor directives are instructions to the preprocessor that are processed before the program is compiled. They start with the # sign and do not end with a semicolon.\n#include tells the preprocessor to insert the contents of a header file into the program. For example, #include <stdio.h> makes standard input/output functions such as printf() and scanf() available. #define is another directive, used to make a named constant.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between a variable and a constant.",
+   "ans": "A variable is a named memory location whose value can change while the program runs, e.g. int marks; marks = 75;\nA constant is a value that cannot change during execution. It may be a literal such as 3.14, 'A' or \"Pakistan\", or a named constant made with const (const float PI = 3.14;) or #define (#define PI 3.14).",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain the increment and decrement operators, with their prefix and postfix forms.",
+   "ans": "++ adds 1 to a variable and -- subtracts 1 from it.\nPrefix form (++x, --x): the variable is changed first, then its new value is used.\nPostfix form (x++, x--): the current value is used first, then the variable is changed.\nExample: int x = 5, y; y = ++x; gives x = 6, y = 6. But int x = 5, y; y = x++; gives y = 5, x = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-S08",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are reserved words in C? Give examples.",
+   "ans": "Reserved words (keywords) are words whose meaning is already fixed in the C language. They are written in lowercase and cannot be used as names of variables or functions. ANSI C has 32 keywords, for example int, float, char, double, if, else, switch, case, for, while, do, break, continue, return and void.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S01",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between getch(), getche() and getchar().",
+   "ans": "All three read a single character from the keyboard.\ngetch(): reads a character without displaying (echoing) it on the screen and does not wait for Enter. Declared in conio.h.\ngetche(): reads a character, displays it on the screen and does not wait for Enter (the e stands for echo). Declared in conio.h.\ngetchar(): reads a character, displays it, and the input is taken only after the Enter key is pressed. Declared in stdio.h.\nExample: ch = getch(); ch = getche(); ch = getchar();",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S02",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are escape sequences? Explain any four escape sequences.",
+   "ans": "An escape sequence is a backslash (\\) followed by a character, used inside a string to give a special instruction or print a special character that cannot be typed directly. It is counted as a single character.\n\\n: new line; moves the cursor to the start of the next line.\n\\t: horizontal tab; moves the cursor to the next tab stop.\n\\a: alert; produces a beep sound.\n\\\\: prints a backslash.\n\\\": prints a double quote.\n\\b: backspace; moves the cursor one place back.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are format specifiers? Write the format specifiers used for int, float, double, char and string data.",
+   "ans": "A format specifier is a code beginning with % that tells printf() or scanf() the type of value to be printed or read and its format.\nint: %d (or %i)\nfloat: %f (%e prints it in exponential form)\ndouble: %lf in scanf(), %f in printf()\nchar: %c\nstring: %s\nExample: printf(\"%d %f %c\", 10, 2.5, 'A');",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a C program that inputs two integers from the user and prints their sum.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int a, b, sum;\n    printf(\"Enter two numbers: \");\n    scanf(\"%d %d\", &a, &b);\n    sum = a + b;\n    printf(\"Sum = %d\\n\", sum);\n    return 0;\n}\n```\nSample run: Enter two numbers: 7 9\nSum = 16",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S05",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the output of the following C statements:\n```\nprintf(\"KP\\tBoard\\n\");\nprintf(\"Class \\\"10\\\"\\n\");\nprintf(\"C:\\\\TC\\\\BIN\\n\");\n```",
+   "ans": "KP      Board\nClass \"10\"\nC:\\TC\\BIN\nExplanation: \\t puts a tab between KP and Board, \\\" prints a double quote, \\\\ prints a single backslash and \\n moves to the next line.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain the scanf() function with its syntax and an example.",
+   "ans": "scanf() is a standard library function (stdio.h) used to read formatted input from the keyboard and store it in variables.\nSyntax: scanf(\"format string\", &var1, &var2, ...);\nThe format string contains format specifiers such as %d, %f and %c, one for each variable. The & (address-of) operator gives the address of each variable where the value is stored.\nExample: int age; float height; scanf(\"%d %f\", &age, &height); reads an integer and a real number typed by the user.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Explain field width and precision in printf() with examples. What do printf(\"%5d\", 42); and printf(\"%6.2f\", 25.5); display?",
+   "ans": "Field width is a number written after % that gives the minimum number of columns for the value; if the value is shorter, spaces are added on the left (right alignment). Precision is written after a dot and gives the number of digits after the decimal point for real numbers.\nprintf(\"%5d\", 42); prints 42 in 5 columns: three spaces followed by 42, i.e. \"   42\".\nprintf(\"%6.2f\", 25.5); prints 25.50 (two decimal places, 5 characters) in 6 columns: one space then 25.50, i.e. \" 25.50\".",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-S08",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between the gets() and puts() functions.",
+   "ans": "gets() reads a whole string, including spaces, from the keyboard until Enter is pressed and stores it in a character array, e.g. gets(name);\nputs() displays a string on the screen and automatically moves the cursor to the next line, e.g. puts(name);\nSo gets() is an input function and puts() is an output function; both are declared in stdio.h. (gets() is unsafe because it does not check the array size, so newer C standards replace it with fgets().)",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S01",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain the switch statement with its syntax and an example.",
+   "ans": "The switch statement selects one of many blocks of statements according to the value of an integer or character expression.\nSyntax:\n```\nswitch (expression)\n{\n    case value1:\n        statements;\n        break;\n    case value2:\n        statements;\n        break;\n    default:\n        statements;\n}\n```\nThe value of the expression is compared with each case value. The matching case is executed and break takes control out of the switch. If no case matches, default is executed.\nExample: switch (day) { case 1: printf(\"Monday\"); break; case 2: printf(\"Tuesday\"); break; default: printf(\"Other day\"); }",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S02",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a C program that inputs a number and tells whether it is even or odd.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int n;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    if (n % 2 == 0)\n        printf(\"%d is even\\n\", n);\n    else\n        printf(\"%d is odd\\n\", n);\n    return 0;\n}\n```\nSample run: Enter a number: 17\n17 is odd",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S03",
+   "ch": 4,
+   "sec": "4.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the conditional operator? Write a statement that uses it to store the larger of two numbers a and b in big.",
+   "ans": "The conditional (ternary) operator ?: is a short form of a simple if-else statement. It has three operands.\nSyntax: condition ? expression1 : expression2\nIf the condition is true, the result is expression1; otherwise it is expression2.\nStatement: big = (a > b) ? a : b;\nFor a = 4 and b = 9, big becomes 9.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a nested if statement? Give an example.",
+   "ans": "When an if or if-else statement is written inside another if or else block, it is called a nested if. The inner condition is checked only when the outer condition allows control to reach it.\nExample:\n```\nif (marks >= 33)\n{\n    if (marks >= 80)\n        printf(\"Passed with A1 grade\");\n    else\n        printf(\"Passed\");\n}\nelse\n    printf(\"Failed\");\n```",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between the if statement and the if-else statement.",
+   "ans": "The if statement executes a statement or block only when the condition is true; when it is false nothing is done and control moves to the next statement. Example: if (marks >= 33) printf(\"Pass\");\nThe if-else statement has two blocks: the if block runs when the condition is true and the else block runs when it is false, so one of the two always runs. Example: if (marks >= 33) printf(\"Pass\"); else printf(\"Fail\");",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a C program that inputs a year and checks whether it is a leap year.",
+   "ans": "A year is a leap year if it is divisible by 4 but not by 100, or if it is divisible by 400.\n```\n#include <stdio.h>\n\nint main(void)\n{\n    int y;\n    printf(\"Enter a year: \");\n    scanf(\"%d\", &y);\n    if ((y % 4 == 0 && y % 100 != 0) || y % 400 == 0)\n        printf(\"%d is a leap year\\n\", y);\n    else\n        printf(\"%d is not a leap year\\n\", y);\n    return 0;\n}\n```\nSample runs: 2024 is a leap year; 1900 is not a leap year; 2000 is a leap year.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S07",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Differentiate between the switch statement and the else-if ladder.",
+   "ans": "1. switch tests only equality of one integer or character expression with constant case values; else-if can test any condition, including ranges and logical expressions such as marks >= 80 && marks <= 100.\n2. switch cannot work with float values or strings; else-if can test conditions on any type.\n3. switch needs break to stop falling into the next case; else-if needs no break.\n4. When there are many fixed choices (menus, day numbers), switch is easier to read; else-if is better for ranges.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-S08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the output of the following code:\n```\nint a = 10, b = 20;\nif (a > b)\n    printf(\"X\");\nif (a != b)\n    printf(\"Y\");\nelse\n    printf(\"Z\");\nif (b % a == 0)\n    printf(\"W\");\n```",
+   "ans": "Output: YW\nThe first condition 10 > 20 is false, so X is not printed. 10 != 20 is true, so Y is printed and the else part is skipped. 20 % 10 = 0, so the last condition is true and W is printed.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a for loop? Write its syntax with an example.",
+   "ans": "The for loop repeats a statement or block a fixed number of times. Initialisation, condition and increment/decrement are written together in one line.\nSyntax: for (initialisation; condition; increment/decrement) { statements; }\nWorking: the initialisation runs once; then the condition is tested; if it is true the body runs, then the increment is done and the condition is tested again. The loop ends when the condition becomes false.\nExample: for (i = 1; i <= 5; i++) printf(\"%d \", i); prints 1 2 3 4 5",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between the while and do-while loops.",
+   "ans": "1. while tests the condition before executing the body (entry-controlled); do-while tests it after executing the body (exit-controlled).\n2. The body of a while loop may not run at all if the condition is false at the start; the body of do-while always runs at least once.\n3. Syntax: while (condition) { body } has no semicolon after the condition; do { body } while (condition); needs a semicolon.\nExample: int i = 10; while (i < 5) printf(\"A\"); prints nothing, but do { printf(\"A\"); } while (i < 5); prints A once.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S03",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between the break and continue statements with examples.",
+   "ans": "break ends the loop (or switch) immediately and control moves to the statement after the loop.\ncontinue skips the remaining statements of the current iteration and starts the next iteration.\nExample: for (i = 1; i <= 5; i++) { if (i == 3) break; printf(\"%d \", i); } prints 1 2\nfor (i = 1; i <= 5; i++) { if (i == 3) continue; printf(\"%d \", i); } prints 1 2 4 5",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a C program that inputs a number and prints its multiplication table up to 10.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int n, i;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    for (i = 1; i <= 10; i++)\n        printf(\"%d x %d = %d\\n\", n, i, n * i);\n    return 0;\n}\n```\nFor n = 7 the output starts 7 x 1 = 7, 7 x 2 = 14 and ends 7 x 10 = 70.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a C program to find the sum of the first 100 natural numbers using a for loop.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int i, sum = 0;\n    for (i = 1; i <= 100; i++)\n        sum = sum + i;\n    printf(\"Sum = %d\\n\", sum);\n    return 0;\n}\n```\nOutput: Sum = 5050",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S06",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a nested loop? Write the output of this code:\n```\nfor (i = 1; i <= 4; i++)\n{\n    for (j = 1; j <= i; j++)\n        printf(\"%d\", j);\n    printf(\"\\n\");\n}\n```",
+   "ans": "A nested loop is a loop placed inside the body of another loop. For each iteration of the outer loop, the inner loop runs completely.\nOutput:\n1\n12\n123\n1234\nThe outer loop controls the rows (i = 1 to 4) and the inner loop prints the numbers 1 to i in each row.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Rewrite the following for loop as a while loop:  for (i = 10; i >= 1; i--) printf(\"%d \", i);",
+   "ans": "```\ni = 10;\nwhile (i >= 1)\n{\n    printf(\"%d \", i);\n    i--;\n}\n```\nBoth loops print 10 9 8 7 6 5 4 3 2 1. The initialisation is written before the while loop and the decrement is written as the last statement of its body.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-S08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the output of the following code and state how many times the loop body executes:\n```\nint i = 1, s = 0;\ndo\n{\n    s = s + i;\n    i = i + 2;\n} while (i < 10);\nprintf(\"%d %d\", s, i);\n```",
+   "ans": "The body runs for i = 1, 3, 5, 7 and 9, i.e. 5 times.\ns = 1 + 3 + 5 + 7 + 9 = 25 and after the last iteration i = 11, which makes the condition false.\nOutput: 25 11",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write four properties of a truth table.",
+   "ans": "1. It lists all possible combinations of the input values; for n inputs there are 2ⁿ rows.\n2. Each input and the output has its own column, and the entries are only 0 and 1.\n3. The input combinations are usually written in binary counting order, from 00...0 to 11...1.\n4. Each row shows the output for that particular combination of inputs, so the table completely describes the logic gate or expression.\n5. Two expressions are equal if their truth tables give the same output in every row.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe the symbol of a NAND gate and give its Boolean expression and truth table.",
+   "ans": "Symbol: an AND-gate shape (flat input side and a curved, D-shaped output side) with a small circle (bubble) at the output, showing inversion.\nExpression: X = (A · B)'\nTruth table (A B → X):\n0 0 → 1\n0 1 → 1\n1 0 → 1\n1 1 → 0\nThe output is 0 only when both inputs are 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between XOR and XNOR gates with the help of their truth tables.",
+   "ans": "XOR (exclusive OR) gives 1 when its inputs are different; X = A ⊕ B = A'B + AB'.\nXNOR (exclusive NOR) is the complement of XOR; it gives 1 when its inputs are the same; X = (A ⊕ B)' = A'B' + AB.\nA B | XOR | XNOR\n0 0 |  0  |  1\n0 1 |  1  |  0\n1 0 |  1  |  0\n1 1 |  0  |  1\nThe XNOR symbol is the XOR symbol with a bubble at the output.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S04",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "State De Morgan's laws and prove the first law with a truth table.",
+   "ans": "First law: (A + B)' = A' · B' (the complement of a sum is the product of the complements).\nSecond law: (A · B)' = A' + B' (the complement of a product is the sum of the complements).\nProof of the first law:\nA B | A+B | (A+B)' | A' | B' | A'·B'\n0 0 |  0  |   1    | 1  | 1  |  1\n0 1 |  1  |   0    | 1  | 0  |  0\n1 0 |  1  |   0    | 0  | 1  |  0\n1 1 |  1  |   0    | 0  | 0  |  0\nThe columns (A + B)' and A' · B' are the same in every row, so the law is proved.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S05",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Using the laws of Boolean algebra, show that A + A · B = A and A · (A + B) = A.",
+   "ans": "A + A·B = A·1 + A·B (identity law, A = A·1)\n= A·(1 + B) (distributive law)\n= A·1 (since 1 + B = 1)\n= A\nA·(A + B) = A·A + A·B (distributive law)\n= A + A·B (since A·A = A)\n= A (result proved above)\nThese results are called the absorption laws.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S06",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "A truth table of two inputs A and B gives output F = 1 only for the input combinations A = 0, B = 1 and A = 1, B = 0. Write the Boolean expression for F in sum-of-products form and name the gate it represents.",
+   "ans": "For each row where F = 1, write a product (minterm), complementing a variable that is 0:\nA = 0, B = 1 → A'B\nA = 1, B = 0 → AB'\nF = A'B + AB'\nThis is the expression of the XOR (exclusive OR) gate, F = A ⊕ B.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Construct the truth table of the Boolean expression F = A · B + C'.",
+   "ans": "A B C | A·B | C' | F\n0 0 0 |  0  | 1  | 1\n0 0 1 |  0  | 0  | 0\n0 1 0 |  0  | 1  | 1\n0 1 1 |  0  | 0  | 0\n1 0 0 |  0  | 1  | 1\n1 0 1 |  0  | 0  | 0\n1 1 0 |  1  | 1  | 1\n1 1 1 |  1  | 0  | 1\nF is 1 whenever C = 0, and also when A = B = C = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-S08",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is binary logic? Why is it used in digital computers?",
+   "ans": "Binary logic deals with variables that have only two values, 1 and 0 (true and false), and with logical operations such as AND, OR and NOT on these values. It was developed by George Boole and is called Boolean algebra.\nIt is used in computers because their electronic circuits have two stable states, such as on and off or high and low voltage, which represent 1 and 0. All data and every operation inside a computer are carried out by logic circuits built from gates using binary logic.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the internet? Differentiate between a web page, a web browser and a web server.",
+   "ans": "The internet is a worldwide network of interconnected computer networks that exchange data using common protocols (TCP/IP).\nWeb page: a single document on the web, written in HTML, that can contain text, images and links.\nWeb browser: a program on the user's computer that requests web pages and displays them, e.g. Google Chrome, Mozilla Firefox, Microsoft Edge.\nWeb server: a computer (with server software) that stores websites and sends the requested web pages to browsers over the internet.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the basic structure of an HTML document and explain its parts.",
+   "ans": "```\n<html>\n<head>\n<title>My First Page</title>\n</head>\n<body>\nContents of the page\n</body>\n</html>\n```\n<html> ... </html>: encloses the whole document.\n<head> ... </head>: contains information about the page, such as the title, which is not shown in the page itself.\n<title> ... </title>: text shown in the browser's title bar or tab.\n<body> ... </body>: contains everything displayed in the browser window: text, images, lists, tables and links.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a URL? Explain its parts with an example.",
+   "ans": "A URL (Uniform Resource Locator) is the complete address of a web page or file on the internet.\nExample: https://www.example.com/news/index.html\nhttps: the protocol, i.e. the rules used to transfer the page (HTTP or secure HTTPS).\nwww.example.com: the domain name of the web server; .com is the top-level domain.\n/news/index.html: the path, i.e. the folder (news) and the file name (index.html) on the server.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S04",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write HTML code to display an image and to create a hyperlink to a website.",
+   "ans": "Image:\n<img src=\"flower.jpg\" alt=\"A red flower\" width=\"300\" height=\"200\">\nsrc gives the image file, alt gives text shown if the image cannot be displayed, and width and height set its size in pixels.\nHyperlink:\n<a href=\"https://www.example.com\">Visit our website</a>\nhref gives the address of the linked page, and the text between <a> and </a> is shown underlined; clicking it opens that page.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S05",
+   "ch": 7,
+   "sec": "7.7",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between ordered and unordered lists in HTML with examples.",
+   "ans": "An ordered list shows its items with numbers or letters and is made with <ol>; an unordered list shows its items with bullets and is made with <ul>.\nEach item in both lists is written with <li>.\nOrdered list:\n```\n<ol>\n<li>Physics</li>\n<li>Chemistry</li>\n</ol>\n```\ndisplays 1. Physics 2. Chemistry\nUnordered list:\n```\n<ul>\n<li>Physics</li>\n<li>Chemistry</li>\n</ul>\n```\ndisplays the items with bullet marks. The type attribute can change the style, e.g. <ol type=\"A\"> or <ul type=\"square\">.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a search engine? Name two search engines and explain how one is used.",
+   "ans": "A search engine is a website that helps users find information on the World Wide Web. It keeps an index of millions of web pages and shows a list of links to pages that match the keywords typed by the user.\nExamples: Google, Bing, Yahoo.\nUse: open the search engine in a browser, type keywords (e.g. \"BISE Peshawar date sheet\") in the search box and press Enter; then click a link in the results to open that page.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S07",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is an HTML tag? Differentiate between container tags and empty tags. What is an attribute?",
+   "ans": "A tag is an HTML command written inside angle brackets, such as <p>, that tells the browser how to display content.\nContainer (paired) tags have an opening and a closing tag and enclose content, e.g. <b>Bold</b>, <p> ... </p>.\nEmpty (single) tags have no closing tag and enclose no content, e.g. <br>, <hr>, <img>.\nAn attribute gives extra information about a tag and is written inside the opening tag as name=\"value\", e.g. <img src=\"logo.png\" width=\"100\"> or <a href=\"page2.html\">.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-S08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are informational and news websites? Give examples.",
+   "ans": "Informational websites provide facts and knowledge on different topics, such as education, health, science or government services, e.g. online encyclopedias like Wikipedia, educational and board websites, and government portals.\nNews websites publish current news, articles, pictures and videos that are updated many times a day, e.g. the websites of newspapers and TV channels such as Dawn, The News and BBC News. They let users read the latest news at any time and often keep archives of older news.",
+   "status": "draft"
+  }
+ ],
+ "long": [
+  {
+   "id": "KP10CS-C1-L01",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define a flowchart. Explain the standard flowchart symbols. Draw a flowchart that inputs two numbers and prints the larger one.",
+   "ans": "A flowchart is a pictorial representation of an algorithm in which standard symbols, connected by arrows, show the steps and their order.\nSymbols:\n- Oval (terminal): marks Start and Stop.\n- Parallelogram: input (read) or output (print).\n- Rectangle: processing, e.g. Sum = A + B.\n- Diamond: decision; it contains a condition and has two exits, Yes and No.\n- Arrows (flow lines): show the direction of flow.\n- Small circle (connector): joins parts of a flowchart.\nFlowchart for the larger of two numbers (described in words):\n1. Oval: Start\n2. Parallelogram: Input A, B\n3. Diamond: Is A > B?\n4. Yes branch: Parallelogram: Print \"A is larger\"\n5. No branch: Parallelogram: Print \"B is larger\"\n6. Both branches join and lead to Oval: Stop",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-L02",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Define computer program, programmer, syntax and semantics. Also differentiate between procedural and object-oriented programming languages.",
+   "ans": "Computer program: a set of instructions written in a programming language that tells the computer how to perform a task.\nProgrammer: a person who designs, writes, tests and maintains computer programs.\nSyntax: the grammar rules of a programming language that tell how statements must be written, e.g. every C statement ends with a semicolon. Breaking these rules gives a syntax error.\nSemantics: the meaning of a statement, i.e. what it makes the computer do. A statement can be correct in syntax but wrong in meaning, which causes a logical error.\nProcedural languages (C, Pascal, FORTRAN) divide a program into procedures or functions that are executed step by step; data and functions are kept separate, and the focus is on the procedure.\nObject-oriented languages (C++, Java, Python) organise a program into objects that combine data and functions. They support classes, inheritance, encapsulation and polymorphism, which make code reusable and large programs easier to manage.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-L03",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a language translator? Explain the working of an assembler, a compiler and an interpreter. Why do we need translators?",
+   "ans": "A language translator is system software that converts a program written in assembly or a high-level language (source code) into machine language (object code).\nNeed: the CPU understands only machine language, while programmers write in easier languages, so every such program must be translated before it can run.\nAssembler: translates assembly language mnemonics (ADD, MOV) into machine code; usually one mnemonic becomes one machine instruction.\nCompiler: translates the whole high-level program at once into an object/executable file. It reports all errors together after translation. Once compiled, the program runs quickly without the compiler. C and C++ use compilers.\nInterpreter: translates one statement, executes it, then moves to the next. It stops at the first error, makes no object file and must translate the program every time it runs, so execution is slower but finding errors is easier. BASIC and Python use interpreters.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-L04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write an algorithm and describe a flowchart that inputs a number and prints whether it is positive, negative or zero. Also give two differences between an algorithm and a flowchart.",
+   "ans": "Algorithm:\nStep 1: Start\nStep 2: Input N\nStep 3: If N > 0, print \"Positive\" and go to Step 6\nStep 4: If N < 0, print \"Negative\" and go to Step 6\nStep 5: Print \"Zero\"\nStep 6: Stop\nFlowchart (in words): Oval Start → Parallelogram Input N → Diamond \"N > 0?\". Yes → Parallelogram Print \"Positive\" → Stop. No → second Diamond \"N < 0?\". Yes → Print \"Negative\" → Stop. No → Print \"Zero\" → Oval Stop.\nDifferences:\n1. An algorithm is written in numbered steps in plain language; a flowchart is a diagram made of standard symbols.\n2. An algorithm is easy to write and change; a flowchart takes more time to draw but shows the flow of logic more clearly.\n3. Large problems are easier to express as algorithms; flowcharts become big and complicated for large problems.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C1-L05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the steps of problem solving in detail. Illustrate them with the problem of finding the area of a circle.",
+   "ans": "1. Defining the problem: understand what is given and what is required. Example: the radius is given; the area is required.\n2. Analysing the problem: decide the input, the processing and the output. Input: radius r. Processing: Area = 3.14 × r × r. Output: Area.\n3. Planning the solution: think of possible solutions, select the best one and write it as an algorithm, flowchart or pseudo code. Algorithm: Start; input r; Area = 3.14 × r × r; print Area; stop.\n4. Coding: convert the algorithm into a program in a language such as C.\n5. Testing and debugging: run the program with known data (r = 2 should give 12.56) and correct any syntax or logical errors.\n6. Documentation: write comments in the program and a short user guide so that others can use and update it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is an IDE? Describe the modules of the C programming environment.",
+   "ans": "An IDE (Integrated Development Environment) is software that provides all the tools needed to write, translate, run and test a program in one place, usually through menus. Turbo C++, Code::Blocks and Dev-C++ are examples of IDEs for C.\nModules of the C programming environment:\n1. Text editor: used to type and edit the source program, which is saved with the extension .c.\n2. Preprocessor: handles directives such as #include and #define before compilation.\n3. Compiler: checks the source program for syntax errors and translates it into machine code, producing an object file (.obj or .o).\n4. Linker: combines the object file with the code of library functions (e.g. printf) and produces an executable file (.exe).\n5. Loader: copies the executable program from disk into main memory so that it can run.\n6. Debugger: helps find and remove errors by running the program step by step and showing the values of variables.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the structure of a C program with the help of an example.",
+   "ans": "A C program has the following parts:\n1. Preprocessor directives: lines starting with #, such as #include <stdio.h>, that include header files or define constants.\n2. The main() function: every C program must have one main() function; execution starts here. int main(void) returns an integer to the operating system.\n3. Body of main(): enclosed in braces { }. It contains variable declarations and statements; each statement ends with a semicolon.\n4. Comments: notes for the reader written between /* and */; the compiler ignores them.\nExample:\n```\n/* Program to show the structure of C */\n#include <stdio.h>\n\nint main(void)\n{\n    int age = 15;\n    printf(\"My age is %d\\n\", age);\n    return 0;\n}\n```\nHere #include <stdio.h> is the preprocessor directive, int age = 15; is a declaration, printf(...) is an output statement and return 0; ends the program.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a data type? Explain the data types int, float, double and char with their memory size and range.",
+   "ans": "A data type tells the compiler what kind of value a variable will hold, how much memory to reserve for it and which operations are allowed on it.\n1. int: stores whole numbers without a decimal point, e.g. 25 or -300. In Turbo C it takes 2 bytes with range -32768 to 32767; most modern compilers use 4 bytes with range -2147483648 to 2147483647. Format specifier %d.\n2. float: stores real numbers with a decimal point, e.g. 3.75. It takes 4 bytes, range about 3.4E-38 to 3.4E+38, with about 6 digits of precision. Specifier %f.\n3. double: stores real numbers with double precision. It takes 8 bytes, range about 1.7E-308 to 1.7E+308, with about 15 digits of precision. Specifier %lf in scanf and %f in printf.\n4. char: stores a single character written in single quotes, e.g. 'A'. It takes 1 byte; signed char ranges from -128 to 127. Specifier %c.\nExample declarations: int marks = 450; float percent = 81.8; double big = 12345.6789; char grade = 'A';",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L04",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is an operator? Explain arithmetic, relational and logical operators in C with examples.",
+   "ans": "An operator is a symbol that tells the computer to perform an operation on one or more values (operands).\n1. Arithmetic operators perform calculations: + addition, - subtraction, * multiplication, / division and % remainder (integers only). With a = 17 and b = 5: a + b = 22, a - b = 12, a * b = 85, a / b = 3, a % b = 2.\n2. Relational operators compare two values and give 1 (true) or 0 (false): < less than, > greater than, <= less than or equal, >= greater than or equal, == equal to, != not equal. With a = 17, b = 5: a > b gives 1, a == b gives 0, a != b gives 1.\n3. Logical operators combine conditions: && (AND) is true only if both conditions are true; || (OR) is true if at least one is true; ! (NOT) reverses a condition. Example: (a > 10 && b > 10) gives 0, (a > 10 || b > 10) gives 1, !(a > b) gives 0.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L05",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is meant by operator precedence? Give the order of precedence of C operators. If int a = 10, b = 4, c = 3; evaluate: (i) a + b * c (ii) (a + b) * c (iii) a % b + c (iv) a / b * c (v) a > b && b > c (vi) !(a < c) || b == 5",
+   "ans": "Operator precedence is the order in which operators in an expression are evaluated. Operators of equal precedence are evaluated from left to right (for arithmetic operators), and parentheses ( ) can be used to change the order.\nOrder (highest to lowest): ( ) → ! ++ -- (unary) → * / % → + - → < <= > >= → == != → && → || → = += -= *= /= %=\n(i) a + b * c = 10 + 12 = 22\n(ii) (a + b) * c = 14 * 3 = 42\n(iii) a % b + c = 2 + 3 = 5\n(iv) a / b * c = 2 * 3 = 6 (10 / 4 = 2 in integer division)\n(v) a > b && b > c = 1 && 1 = 1 (true)\n(vi) !(a < c) || b == 5 = !0 || 0 = 1 || 0 = 1 (true)",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L06",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that stores the length 12 and width 8 of a rectangle in variables and prints its area and perimeter. Explain each line of the program.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int length = 12, width = 8;\n    int area, perimeter;\n\n    area = length * width;\n    perimeter = 2 * (length + width);\n    printf(\"Area = %d\\n\", area);\n    printf(\"Perimeter = %d\\n\", perimeter);\n    return 0;\n}\n```\nOutput:\nArea = 96\nPerimeter = 40\nExplanation: #include <stdio.h> adds the header file needed for printf(). int main(void) is where execution begins. The first two lines in the body declare int variables; length and width are initialised. The next two assignment statements calculate the area (length × width) and perimeter (2 × (length + width)). printf() displays the results, %d is replaced by each integer value and \\n moves to the next line. return 0; ends main() and tells the operating system the program finished normally.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C2-L07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Differentiate between the = and == operators. Explain the compound assignment operators. If int x = 20; find the value of x after each of these statements is executed one after another: x += 5; x -= 3; x *= 2; x /= 4; x %= 3;",
+   "ans": "= is the assignment operator; it stores the value on its right in the variable on its left, e.g. x = 5; makes x equal to 5.\n== is a relational operator; it compares two values and gives 1 if they are equal and 0 otherwise, e.g. if (x == 5).\nUsing = in place of == in a condition is a common logical error.\nCompound assignment operators combine an arithmetic operation with assignment: x += y means x = x + y; x -= y means x = x - y; x *= y means x = x * y; x /= y means x = x / y; x %= y means x = x % y. They make statements shorter.\nStarting with x = 20:\nx += 5 → x = 25\nx -= 3 → x = 22\nx *= 2 → x = 44\nx /= 4 → x = 11 (integer division)\nx %= 3 → x = 2",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L01",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs a temperature in Fahrenheit and converts it into Celsius. Use the formula C = (F - 32) × 5 / 9.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    float f, c;\n    printf(\"Enter temperature in Fahrenheit: \");\n    scanf(\"%f\", &f);\n    c = (f - 32) * 5 / 9;\n    printf(\"Temperature in Celsius = %.2f\\n\", c);\n    return 0;\n}\n```\nSample run:\nEnter temperature in Fahrenheit: 98.6\nTemperature in Celsius = 37.00\nExplanation: f and c are declared as float because temperatures can have fractions. scanf() reads F, the formula is applied with the\nparentheses so that 32 is subtracted first, and printf() shows the answer to two decimal places using %.2f.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs the radius of a circle and prints its area and circumference. Use #define to make PI a constant.",
+   "ans": "```\n#include <stdio.h>\n#define PI 3.14159\n\nint main(void)\n{\n    float r, area, circum;\n    printf(\"Enter radius: \");\n    scanf(\"%f\", &r);\n    area = PI * r * r;\n    circum = 2 * PI * r;\n    printf(\"Area = %.2f\\n\", area);\n    printf(\"Circumference = %.2f\\n\", circum);\n    return 0;\n}\n```\nSample run:\nEnter radius: 7\nArea = 153.94\nCircumference = 43.98\n#define PI 3.14159 is a preprocessor directive that replaces the name PI by 3.14159 everywhere before compilation.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the printf() function with its syntax. Describe how format specifiers and escape sequences are used in it, with examples.",
+   "ans": "printf() is the standard output function declared in stdio.h. It displays text and the values of variables or expressions on the screen.\nSyntax: printf(\"format string\", var1, var2, ...);\nThe format string (control string) is written in double quotes. It may contain:\n1. Ordinary text, which is printed as it is, e.g. printf(\"Welcome to C\");\n2. Format specifiers, which start with % and are replaced by the values of the variables listed after the string, in order:\n%d int, %f float/double, %c char, %s string, %e exponential form. Field width and precision can be added, e.g. %8.2f.\n3. Escape sequences, which start with \\ and control the display: \\n new line, \\t tab, \\a beep, \\\\ backslash, \\\" double quote.\nExample:\n```\n#include <stdio.h>\n\nint main(void)\n{\n    int roll = 12;\n    float marks = 452.5;\n    char grade = 'A';\n    printf(\"Roll No:\\t%d\\n\", roll);\n    printf(\"Marks:\\t%.1f\\n\", marks);\n    printf(\"Grade:\\t%c\\n\", grade);\n    return 0;\n}\n```\nOutput (values separated by tabs):\nRoll No:        12\nMarks:  452.5\nGrade:  A",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs the marks of five subjects (each out of 100) and prints the total marks and the percentage.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int m1, m2, m3, m4, m5, total;\n    float percent;\n    printf(\"Enter marks of five subjects: \");\n    scanf(\"%d %d %d %d %d\", &m1, &m2, &m3, &m4, &m5);\n    total = m1 + m2 + m3 + m4 + m5;\n    percent = total * 100.0 / 500;\n    printf(\"Total marks = %d\\n\", total);\n    printf(\"Percentage = %.2f%%\\n\", percent);\n    return 0;\n}\n```\nSample run:\nEnter marks of five subjects: 85 78 90 66 72\nTotal marks = 391\nPercentage = 78.20%\nNote: 100.0 is used so that the division is done in real numbers; %% prints the % sign.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the character input/output functions getch(), getche(), getchar() and the string functions gets() and puts(). Write a C program that reads a character and prints the character and its ASCII code.",
+   "ans": "getch(): reads one character from the keyboard without showing it and without waiting for Enter (conio.h). Often used to pause the output screen.\ngetche(): reads one character, shows (echoes) it on the screen and does not wait for Enter (conio.h).\ngetchar(): reads one character, shows it and accepts it only after Enter is pressed (stdio.h).\ngets(): reads a complete line of text, including spaces, into a character array until Enter is pressed (stdio.h); it is unsafe because it\ndoes not check the size of the array, so fgets() is preferred in newer C.\nputs(): displays a string and then moves the cursor to the next line (stdio.h).\nProgram:\n```\n#include <stdio.h>\n\nint main(void)\n{\n    char ch;\n    puts(\"Type a character and press Enter:\");\n    ch = getchar();\n    printf(\"You typed %c\\n\", ch);\n    printf(\"Its ASCII code is %d\\n\", ch);\n    return 0;\n}\n```\nSample run: typing A gives\nYou typed A\nIts ASCII code is 65",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs a time in seconds and converts it into hours, minutes and seconds. For example, 3725 seconds is 1 hour, 2 minutes and 5 seconds.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    long total;\n    int h, m, s;\n    printf(\"Enter time in seconds: \");\n    scanf(\"%ld\", &total);\n    h = total / 3600;\n    m = (total % 3600) / 60;\n    s = total % 60;\n    printf(\"%d hours, %d minutes, %d seconds\\n\", h, m, s);\n    return 0;\n}\n```\nSample run:\nEnter time in seconds: 3725\n1 hours, 2 minutes, 5 seconds\nWorking: 3725 / 3600 = 1 hour; 3725 % 3600 = 125 and 125 / 60 = 2 minutes; 3725 % 60 = 5 seconds.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C3-L07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs two numbers and swaps (exchanges) their values without using a third variable. Show the values before and after swapping.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int a, b;\n    printf(\"Enter two numbers: \");\n    scanf(\"%d %d\", &a, &b);\n    printf(\"Before swapping: a = %d, b = %d\\n\", a, b);\n    a = a + b;\n    b = a - b;\n    a = a - b;\n    printf(\"After swapping: a = %d, b = %d\\n\", a, b);\n    return 0;\n}\n```\nSample run:\nEnter two numbers: 15 40\nBefore swapping: a = 15, b = 40\nAfter swapping: a = 40, b = 15\nWorking: a = 15 + 40 = 55; b = 55 - 40 = 15; a = 55 - 15 = 40.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-L01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs the marks of a student (out of 100) and prints the grade using an else-if ladder: 80 and above A1, 70–79 A, 60–69 B, 50–59 C, 40–49 D, 33–39 E and below 33 Fail.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int marks;\n    printf(\"Enter marks: \");\n    scanf(\"%d\", &marks);\n    if (marks < 0 || marks > 100)\n        printf(\"Invalid marks\\n\");\n    else if (marks >= 80)\n        printf(\"Grade A1\\n\");\n    else if (marks >= 70)\n        printf(\"Grade A\\n\");\n    else if (marks >= 60)\n        printf(\"Grade B\\n\");\n    else if (marks >= 50)\n        printf(\"Grade C\\n\");\n    else if (marks >= 40)\n        printf(\"Grade D\\n\");\n    else if (marks >= 33)\n        printf(\"Grade E\\n\");\n    else\n        printf(\"Fail\\n\");\n    return 0;\n}\n```\nSample run: Enter marks: 67\nGrade B\nThe conditions are tested from top to bottom; the first true condition prints its grade and the rest of the ladder is skipped.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-L02",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that works as a simple calculator. It inputs two numbers and an operator (+, -, *, /) and uses a switch statement to print the result.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    float a, b;\n    char op;\n    printf(\"Enter first number, operator and second number: \");\n    scanf(\"%f %c %f\", &a, &op, &b);\n    switch (op)\n    {\n        case '+':\n            printf(\"Result = %.2f\\n\", a + b);\n            break;\n        case '-':\n            printf(\"Result = %.2f\\n\", a - b);\n            break;\n        case '*':\n            printf(\"Result = %.2f\\n\", a * b);\n            break;\n        case '/':\n            if (b != 0)\n                printf(\"Result = %.2f\\n\", a / b);\n            else\n                printf(\"Division by zero is not allowed\\n\");\n            break;\n        default:\n            printf(\"Invalid operator\\n\");\n    }\n    return 0;\n}\n```\nSample run: Enter first number, operator and second number: 12 * 3\nResult = 36.00",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-L03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What are control structures? Explain sequence, selection and repetition structures. Describe the if and if-else statements with their syntax, the working of each in words (as a flowchart would show it) and an example.",
+   "ans": "Control structures decide the order in which the statements of a program are executed.\n1. Sequence: statements run one after another in the order written.\n2. Selection (decision): a condition is tested and one of the paths is chosen, e.g. if, if-else, else-if, switch.\n3. Repetition (loop): a set of statements is repeated while a condition is true, e.g. for, while, do-while.\nif statement:\nSyntax: if (condition) { statements; }\nWorking: the condition (a diamond in a flowchart) is tested. If it is true, the block is executed and control moves to the next statement; if it is false, the block is skipped.\nExample: if (age >= 18) printf(\"You can vote\");\nif-else statement:\nSyntax: if (condition) { statements-1; } else { statements-2; }\nWorking: the condition is tested. The true path executes block 1, the false path executes block 2; both paths then join and the program continues. Exactly one of the two blocks runs.\nExample: if (n > 0) printf(\"Positive\"); else printf(\"Not positive\");",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-L04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs three numbers and finds the largest using nested if statements. Explain how it works.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int a, b, c, large;\n    printf(\"Enter three numbers: \");\n    scanf(\"%d %d %d\", &a, &b, &c);\n    if (a > b)\n    {\n        if (a > c)\n            large = a;\n        else\n            large = c;\n    }\n    else\n    {\n        if (b > c)\n            large = b;\n        else\n            large = c;\n    }\n    printf(\"Largest = %d\\n\", large);\n    return 0;\n}\n```\nSample run: Enter three numbers: 14 35 22\nLargest = 35\nWorking: the outer if compares a and b. If a is bigger, the inner if compares a with c; otherwise the inner if in the else part compares b with c.\nThe bigger value of the inner comparison is the largest of the three.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C4-L05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs the coefficients a, b and c of a quadratic equation ax² + bx + c = 0 and, using the discriminant b² - 4ac, prints whether the roots are real and different, real and equal, or imaginary. Also print the real roots.",
+   "ans": "```\n#include <stdio.h>\n#include <math.h>\n\nint main(void)\n{\n    float a, b, c, d, r1, r2;\n    printf(\"Enter a, b and c: \");\n    scanf(\"%f %f %f\", &a, &b, &c);\n    d = b * b - 4 * a * c;\n    if (d > 0)\n    {\n        r1 = (-b + sqrt(d)) / (2 * a);\n        r2 = (-b - sqrt(d)) / (2 * a);\n        printf(\"Roots are real and different: %.2f and %.2f\\n\", r1, r2);\n    }\n    else if (d == 0)\n    {\n        r1 = -b / (2 * a);\n        printf(\"Roots are real and equal: %.2f\\n\", r1);\n    }\n    else\n        printf(\"Roots are imaginary\\n\");\n    return 0;\n}\n```\nSample runs:\n1 -5 6 gives: Roots are real and different: 3.00 and 2.00\n1 -4 4 gives: Roots are real and equal: 2.00\n1 2 5 gives: Roots are imaginary\nmath.h is included for sqrt(); a is assumed to be non-zero.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program to find the factorial of a number entered by the user. Explain the working of the loop.",
+   "ans": "The factorial of n is n! = 1 × 2 × 3 × ... × n, and 0! = 1.\n```\n#include <stdio.h>\n\nint main(void)\n{\n    int n, i;\n    long fact = 1;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    if (n < 0)\n        printf(\"Factorial of a negative number does not exist\\n\");\n    else\n    {\n        for (i = 1; i <= n; i++)\n            fact = fact * i;\n        printf(\"Factorial of %d = %ld\\n\", n, fact);\n    }\n    return 0;\n}\n```\nSample run: Enter a number: 5\nFactorial of 5 = 120\nWorking: fact starts at 1. For i = 1 to 5 it becomes 1, 2, 6, 24 and 120. long is used because factorials grow very quickly;\na 4-byte long can hold factorials up to 12!.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Differentiate between the for, while and do-while loops. Give the syntax of each and write a program fragment that prints 1 to 5 with each loop.",
+   "ans": "for loop: initialisation, condition and increment are written together; it is used when the number of repetitions is known. Syntax: for (init; condition; increment) { body }\nwhile loop: only the condition is written in the loop heading; initialisation comes before it and the update is written in the body. It checks the condition first (entry-controlled), so the body may run zero times. Used when repetition depends on a condition. Syntax: while (condition) { body }\ndo-while loop: the body is written first and the condition is tested at the end (exit-controlled), so the body runs at least once. A semicolon follows the condition. Syntax: do { body } while (condition);\nFragments (each prints 1 2 3 4 5):\n```\nfor (i = 1; i <= 5; i++)\n    printf(\"%d \", i);\n\ni = 1;\nwhile (i <= 5)\n{\n    printf(\"%d \", i);\n    i++;\n}\n\ni = 1;\ndo\n{\n    printf(\"%d \", i);\n    i++;\n} while (i <= 5);\n```",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs 10 numbers and counts how many of them are even and how many are odd.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int i, n, even = 0, odd = 0;\n    printf(\"Enter 10 numbers:\\n\");\n    for (i = 1; i <= 10; i++)\n    {\n        scanf(\"%d\", &n);\n        if (n % 2 == 0)\n            even++;\n        else\n            odd++;\n    }\n    printf(\"Even numbers = %d\\n\", even);\n    printf(\"Odd numbers = %d\\n\", odd);\n    return 0;\n}\n```\nSample run: for the input 3 8 12 7 5 10 21 4 9 6 the output is\nEven numbers = 5\nOdd numbers = 5",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that inputs a positive integer n and finds the sum of the series 1 + 1/2 + 1/3 + ... + 1/n.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int n, i;\n    float sum = 0;\n    printf(\"Enter n: \");\n    scanf(\"%d\", &n);\n    for (i = 1; i <= n; i++)\n        sum = sum + 1.0 / i;\n    printf(\"Sum of the series = %.4f\\n\", sum);\n    return 0;\n}\n```\nSample run: Enter n: 5\nSum of the series = 2.2833\nNote: 1.0 / i is used instead of 1 / i, because 1 / i with two integers gives 0 for every i greater than 1.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L05",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a nested loop? Write a C program that uses nested loops to print the following pattern of 5 rows: row 1 has one star, row 2 has two stars, and so on up to five stars in row 5.",
+   "ans": "A nested loop is a loop inside the body of another loop. For every single iteration of the outer loop, the inner loop runs all of its iterations.\nIn a pattern, the outer loop usually controls the rows and the inner loop controls the columns (stars in each row).\n```\n#include <stdio.h>\n\nint main(void)\n{\n    int i, j;\n    for (i = 1; i <= 5; i++)\n    {\n        for (j = 1; j <= i; j++)\n            printf(\"*\");\n        printf(\"\\n\");\n    }\n    return 0;\n}\n```\nOutput:\n*\n**\n***\n****\n*****\nIn row i the inner loop runs i times, so 1 + 2 + 3 + 4 + 5 = 15 stars are printed in all.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a C program that keeps reading numbers until the user enters 0, and then prints how many numbers were entered and their sum. Use a while loop and explain why it suits this problem.",
+   "ans": "```\n#include <stdio.h>\n\nint main(void)\n{\n    int n, count = 0, sum = 0;\n    printf(\"Enter numbers (0 to stop): \");\n    scanf(\"%d\", &n);\n    while (n != 0)\n    {\n        sum = sum + n;\n        count++;\n        scanf(\"%d\", &n);\n    }\n    printf(\"Numbers entered = %d\\n\", count);\n    printf(\"Sum = %d\\n\", sum);\n    return 0;\n}\n```\nSample run: Enter numbers (0 to stop): 4 9 15 2 0\nNumbers entered = 4\nSum = 30\nThe while loop suits this problem because the number of repetitions is not known in advance; the loop continues as long as the\ncondition n != 0 is true. 0 works as a sentinel (end marker) value and is not added.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C5-L07",
+   "ch": 5,
+   "sec": "5.6",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the break and continue statements. Write a C program that inputs a number and checks whether it is prime, using break to stop the loop as soon as a factor is found.",
+   "ans": "break: ends the loop immediately and control passes to the statement after the loop.\ncontinue: skips the rest of the current iteration and moves to the next iteration of the loop.\nA prime number is greater than 1 and has no factors other than 1 and itself.\n```\n#include <stdio.h>\n\nint main(void)\n{\n    int n, i, prime = 1;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    if (n < 2)\n        prime = 0;\n    for (i = 2; i * i <= n; i++)\n    {\n        if (n % i == 0)\n        {\n            prime = 0;\n            break;\n        }\n    }\n    if (prime)\n        printf(\"%d is a prime number\\n\", n);\n    else\n        printf(\"%d is not a prime number\\n\", n);\n    return 0;\n}\n```\nSample runs: 29 is a prime number; 91 is not a prime number (91 = 7 x 13, so the loop breaks at i = 7).\nChecking divisors only while i * i <= n is enough, because a factor larger than the square root has a partner smaller than it.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-L01",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a logic gate? Explain the AND, OR and NOT gates with their symbols, Boolean expressions and truth tables.",
+   "ans": "A logic gate is an electronic circuit that performs a logical operation on one or more binary inputs and produces a single binary output. Gates are the basic building blocks of digital circuits.\n1. AND gate: output is 1 only when all inputs are 1. Expression X = A · B. Symbol: a D shape with a flat input side and a curved output side.\nA B → X: 0 0 → 0; 0 1 → 0; 1 0 → 0; 1 1 → 1\n2. OR gate: output is 1 when at least one input is 1. Expression X = A + B. Symbol: a curved, shield-like shape with a concave input side and a pointed output.\nA B → X: 0 0 → 0; 0 1 → 1; 1 0 → 1; 1 1 → 1\n3. NOT gate (inverter): has one input and gives its opposite. Expression X = A'. Symbol: a triangle with a small circle (bubble) at the output.\nA → X: 0 → 1; 1 → 0",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-L02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the NAND, NOR and XOR gates with their expressions and truth tables. Why are NAND and NOR called universal gates? Show how a NOT gate and an AND gate can be made using only NAND gates.",
+   "ans": "NAND gate: AND followed by NOT; X = (A · B)'. Output is 0 only when all inputs are 1.\nNOR gate: OR followed by NOT; X = (A + B)'. Output is 1 only when all inputs are 0.\nXOR gate: X = A ⊕ B = A'B + AB'. Output is 1 when the inputs are different.\nA B | NAND | NOR | XOR\n0 0 |  1   |  1  |  0\n0 1 |  1   |  0  |  1\n1 0 |  1   |  0  |  1\n1 1 |  0   |  0  |  0\nUniversal gates: NAND and NOR are called universal because the basic gates AND, OR and NOT, and therefore any logic circuit, can be built using only NAND gates or only NOR gates. This makes manufacturing chips simpler and cheaper.\nNOT from NAND: join both inputs of a NAND gate to A; X = (A · A)' = A'.\nAND from NAND: pass A and B through one NAND gate to get (A · B)', then feed this into a second NAND gate used as a NOT gate; X = ((A · B)')' = A · B.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-L03",
+   "ch": 6,
+   "sec": "6.7",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a Karnaugh map? Simplify the three-variable function F(A, B, C) = Σm(0, 2, 4, 5, 6) using a K-map, describing the map and the groups.",
+   "ans": "A Karnaugh map (K-map) is a grid of 2ⁿ cells, one for each input combination, used to simplify Boolean expressions. Adjacent cells differ in only one variable (the columns are in Gray code order 00, 01, 11, 10), so neighbouring 1s can be grouped in pairs, quads or eights to remove variables. The left and right edges are also adjacent.\nMap (rows A = 0, 1; columns BC = 00, 01, 11, 10):\nA = 0: m0 = 1, m1 = 0, m3 = 0, m2 = 1\nA = 1: m4 = 1, m5 = 1, m7 = 0, m6 = 1\nGroups:\n1. Quad of m0, m2, m4, m6 (the first and last columns, joined by wrapping round the edges). A and B change; C = 0 throughout → C'.\n2. Pair of m4, m5 (row A = 1, columns 00 and 01). A = 1, B = 0 throughout; C changes → A · B'.\nSimplified expression: F = C' + A · B'\nCheck: the expression is 1 for 000, 010, 100, 101 and 110, exactly the minterms 0, 2, 4, 5, 6.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-L04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "State the main laws of Boolean algebra. Use them to simplify F = A · B + A · B' + A' · B.",
+   "ans": "Using ' for NOT:\nIdentity laws: A + 0 = A; A · 1 = A\nNull (dominance) laws: A + 1 = 1; A · 0 = 0\nIdempotent laws: A + A = A; A · A = A\nComplement laws: A + A' = 1; A · A' = 0\nInvolution (double complement): (A')' = A\nCommutative laws: A + B = B + A; A · B = B · A\nAssociative laws: A + (B + C) = (A + B) + C; A · (B · C) = (A · B) · C\nDistributive laws: A · (B + C) = A·B + A·C; A + B·C = (A + B)·(A + C)\nAbsorption laws: A + A·B = A; A·(A + B) = A\nSimplification:\nF = A·B + A·B' + A'·B\n= A·(B + B') + A'·B (distributive law)\n= A·1 + A'·B (complement law)\n= A + A'·B (identity law)\n= (A + A')·(A + B) (distributive law)\n= 1·(A + B)\n= A + B\nSo the expression is equivalent to a single OR gate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C6-L05",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "A three-input circuit gives output F = 1 when at least two of its inputs A, B and C are 1 (input combinations 011, 101, 110 and 111), and 0 otherwise. Make its truth table, write the sum-of-products expression, and simplify it using a K-map.",
+   "ans": "Truth table (A B C → F): 000 → 0; 001 → 0; 010 → 0; 011 → 1; 100 → 0; 101 → 1; 110 → 1; 111 → 1\nSum of products (one minterm for each 1 output):\nF = A'BC + AB'C + ABC' + ABC\nK-map (rows A = 0, 1; columns BC = 00, 01, 11, 10):\nA = 0: 0 0 1 0\nA = 1: 0 1 1 1\nGroups (each is a pair that shares the 1 in cell ABC = 111):\n1. m3 and m7 (column BC = 11): B·C\n2. m5 and m7 (row A = 1, columns 01 and 11): A·C\n3. m7 and m6 (row A = 1, columns 11 and 10): A·B\nSimplified expression: F = A·B + B·C + A·C\nThis is called a majority circuit; it needs three 2-input AND gates and one 3-input OR gate.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-L01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the internet and the World Wide Web. Define the following: web page, website, web browser, web server, URL and hyperlink.",
+   "ans": "Internet: a global network of millions of computers and networks connected together, which communicate using the TCP/IP protocols. It provides services such as the web, e-mail, file transfer, chatting and video calls.\nWorld Wide Web (WWW): a service of the internet consisting of a huge collection of linked documents (web pages) stored on web servers around the world and accessed through browsers using HTTP. It was developed by Tim Berners-Lee in 1989. The internet is the network; the WWW is one service that runs on it.\nWeb page: a single document on the WWW, written in HTML, containing text, images, audio, video and links.\nWebsite: a collection of related web pages under one domain name, e.g. a school's site; its first page is the home page.\nWeb browser: a program used to request and display web pages, e.g. Chrome, Firefox, Edge.\nWeb server: a computer that stores websites and sends web pages to browsers when they request them.\nURL: the unique address of a web page, e.g. https://www.example.com/index.html.\nHyperlink: a text or image on a web page that, when clicked, opens another page or another part of the same page; link text is usually underlined and blue.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-L02",
+   "ch": 7,
+   "sec": "7.7",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the HTML tags used to create a table. Write HTML code for a table with a border, having the column headings Name, Class and Marks and the records of three students.",
+   "ans": "<table> ... </table>: creates the table; the border attribute draws lines around the cells.\n<tr> ... </tr>: creates a table row.\n<th> ... </th>: creates a heading cell (bold and centred).\n<td> ... </td>: creates a data cell.\n<caption>: gives a title to the table.\n```\n<html>\n<head>\n<title>Result</title>\n</head>\n<body>\n<table border=\"1\">\n<caption>Class 10 Result</caption>\n<tr>\n<th>Name</th>\n<th>Class</th>\n<th>Marks</th>\n</tr>\n<tr>\n<td>Ahmad</td>\n<td>10</td>\n<td>945</td>\n</tr>\n<tr>\n<td>Ayesha</td>\n<td>10</td>\n<td>1012</td>\n</tr>\n<tr>\n<td>Bilal</td>\n<td>10</td>\n<td>880</td>\n</tr>\n</table>\n</body>\n</html>\n```\nThe browser shows a table with a border, a caption, one heading row and three data rows.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-L03",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Explain the following HTML formatting tags with examples: <h1> to <h6>, <p>, <br>, <hr>, <b>, <i> and <u>. Write a short web page that uses them.",
+   "ans": "<h1> to <h6>: headings; <h1> is the largest and <h6> the smallest.\n<p>: makes a paragraph; the browser leaves a blank line before and after it.\n<br>: line break; starts a new line without a blank line (empty tag).\n<hr>: draws a horizontal line (rule) across the page (empty tag).\n<b>: makes text bold. <i>: makes text italic. <u>: underlines text.\n```\n<html>\n<head>\n<title>Formatting</title>\n</head>\n<body>\n<h1>Khyber Pakhtunkhwa</h1>\n<h3>Famous Places</h3>\n<hr>\n<p>Swat is called the <b>Switzerland of the East</b>.</p>\n<p><i>Peshawar</i> is one of the oldest cities.<br>\nThe <u>Khyber Pass</u> is near Peshawar.</p>\n</body>\n</html>\n```",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-L04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "Write a complete HTML document for a page titled \"My School\". It should have a main heading, a paragraph about the school, an image of the school (file school.jpg), an ordered list of three subjects and a link to the website https://www.example.com. Explain the main tags you use.",
+   "ans": "```\n<html>\n<head>\n<title>My School</title>\n</head>\n<body>\n<h1>Government High School</h1>\n<p>Our school was founded in 1975. It has science labs, a computer lab and a big playground.</p>\n<img src=\"school.jpg\" alt=\"Picture of the school\" width=\"400\" height=\"250\">\n<h2>Subjects</h2>\n<ol>\n<li>Computer Science</li>\n<li>Physics</li>\n<li>Mathematics</li>\n</ol>\n<p>For more information <a href=\"https://www.example.com\">click here</a>.</p>\n</body>\n</html>\n```\nExplanation:\n<html> encloses the document; <head> holds the <title>, which appears in the browser tab.\n<body> contains the visible content. <h1> and <h2> make headings, and <p> makes paragraphs.\n<img> displays the picture; src names the file, alt gives replacement text, and width and height set the size.\n<ol> with <li> makes a numbered list of subjects.\n<a href=\"...\"> creates a hyperlink; the text \"click here\" opens the given website when clicked.",
+   "status": "draft"
+  },
+  {
+   "id": "KP10CS-C7-L05",
+   "ch": 7,
+   "sec": "7.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 8,
+   "kind": "descriptive",
+   "q": "What is a hyperlink? Explain the anchor tag and its href attribute. How can you make (i) a link to another website, (ii) a link to another page of the same website, (iii) an e-mail link and (iv) an image that works as a link? Give HTML code for each.",
+   "ans": "A hyperlink is text or an image on a web page that opens another web page, file or part of a page when it is clicked. Text links are\nusually shown underlined and in blue.\nThe anchor tag <a> ... </a> creates a hyperlink. Its href (hypertext reference) attribute holds the address of the destination; the\ncontent between the opening and closing tags is what the user clicks. The target=\"_blank\" attribute opens the link in a new tab.\n(i) Link to another website (absolute URL):\n<a href=\"https://www.example.com\">Visit Example</a>\n(ii) Link to another page of the same website (relative address):\n<a href=\"contact.html\">Contact Us</a>\n(iii) E-mail link (opens the e-mail program):\n<a href=\"mailto:info@example.com\">Send us an e-mail</a>\n(iv) Image as a link (an <img> tag placed inside <a>):\n<a href=\"gallery.html\"><img src=\"photo.jpg\" alt=\"Open gallery\" width=\"150\"></a>",
+   "status": "draft"
+  }
+ ]
+}

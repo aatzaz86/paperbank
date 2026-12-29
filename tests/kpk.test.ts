@@ -1,4 +1,4 @@
-// KP boards, Class 11 and 12 (HSSC): every board paper and full-book test carries the full marks of the BISE Peshawar
+// KP boards, Class 11 and 12 (HSSC), plus SSC Mathematics 10 and Computer Science 9 and 10: every board paper and full-book test carries the full marks of the BISE Peshawar
 // model paper, every board paper is filled (no empty slot), each long question's parts keep the pattern's marks,
 // and a chapter test works for every chapter that has questions.
 import assert from "node:assert/strict";
@@ -10,6 +10,7 @@ import { buildCustomPaper, pickTest, testSetupFor } from "../src/lib/custom";
 const TOTAL: Record<string, number> = {
   "11-physics": 85, "11-chemistry": 85, "11-biology": 85, "11-mathematics": 100, "11-computer": 75,
   "12-physics": 85, "12-chemistry": 85, "12-biology": 85, "12-mathematics": 100, "12-computer": 75, "12-pakstudies": 50,
+  "10-mathematics": 75, "9-computer": 55, "10-computer": 55,
 };
 for (const [key, want] of Object.entries(TOTAL)) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
@@ -39,7 +40,7 @@ for (const [key, want] of Object.entries(TOTAL)) {
   }
   // marks of each long part stay the same through the bank (catalog uses one value per part)
   for (const part of ["a", "b"]) assert.ok(new Set(bank.long.filter((q) => q.part === part).map((q) => q.marks)).size <= 1, `kpk ${key} part ${part} marks`);
-  if (subject === "pakstudies") {
+  if (subject === "pakstudies" || key === "10-mathematics") {
     for (const k of ["mcq", "short", "long"] as const)
       for (const q of bank[k]) {
         assert.ok(cat.urdu[q.q], `kpk ${key} Urdu missing: ${q.q}`);

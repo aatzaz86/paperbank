@@ -741,10 +741,92 @@ def ps12():
                          time=(15, 120))
 
 
+# ─────────── KP Class 9 and 10: Mathematics 10, Computer Science 9 and 10, Urdu 10 (BISE Malakand SSC model papers + ToS) ───────────
+# Sources (read Dec 2026): BISE Malakand "SSC Model Papers, TOS and Rubrics" (web.bisemalakand.edu.pk/downloadforms):
+# MATHEMATICS_TABLE_OF_SPECIFICATION_CLASS_10 + MATHEMATICS_MODEL_PAPER_10; CS_TOS_10Th + CS_Model_Paper_10Th;
+# Table_of_Specification_CS_9th + TOS_CS_Model_Paper_9th + Computer_Science_Model_Paper_9TH;
+# URDU_TABLE_OF_SPECIFICATIONS_10th + Urdu_Model_Paper_10. BISE Peshawar SSC Annual-I 2026 date sheet lists all four papers
+# (Computer Science 2 1/2 hours theory + 20 practical marks).
+
+M10_UNITS = [(1, "Quadratic Equations"), (2, "Theory of Quadratic Equations"), (3, "Variations"), (4, "Partial Fractions"),
+             (5, "Sets and Functions"), (6, "Basic Statistics"), (7, "Introduction to Trigonometry"),
+             (8, "Projection of a Side of a Triangle"), (9, "Chords of a Circle"), (10, "Tangent to a Circle"),
+             (11, "Chords and Arcs"), (12, "Angle in a Segment of a Circle"), (13, "Practical Geometry \u2014 Circles")]
+
+
+def math10():
+    # KP SSC Mathematics 10: 75 marks. A: 15 MCQs x1. B: any 9 of 12 RRQs x4 = 36. C: any 3 of 4 ERQs x8 = 24 (whole questions).
+    # ToS (BISE Malakand, class 10): MCQ {1:2,2:2,3:2,4:1,5:3,6:2,7:2,9:1}; RRQ {1:2,2:2,3:1,4:1,5:1,6:1,7:2,10:1,11:1};
+    # ERQ one each from units 8, 9, 12, 13 (model paper: projection, chord theorem, angle in a semicircle, circumcircle).
+    mcq = {1: 2, 2: 2, 3: 2, 4: 1, 5: 3, 6: 2, 7: 2, 9: 1}
+    short = {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 2, 10: 1, 11: 1}
+    return chapter_paper("mathematics", "Mathematics", 10, M10_UNITS, 75, mcq, short, 12, 9, 4,
+                         [[8], [9], [12], [13]], 3, 8,
+                         "KP boards SSC Mathematics Grade-10 Table of Specification and model paper (BISE Malakand); KPTBB Mathematics 10 (National Curriculum 2006)")
+
+
+CS9_UNITS = [(1, "Fundamentals of Computer"), (2, "Fundamentals of Operating System"), (3, "Office Automation"),
+             (4, "Data Communication"), (5, "Computer Networks"), (6, "Computer Security and Ethics")]
+
+
+def cs9():
+    # KP SSC Computer Science 9: theory 55 marks (+20 practical). A: 11 MCQs x1. B: any 7 of 9 RRQs x4 = 28.
+    # C: any 2 of 3 ERQs x8 = 16. ToS (BISE Malakand): MCQ {1:2,2:2,3:3,4:2,5:1,6:1}; RRQ {1:1,2:1,3:3,4:2,5:1,6:1};
+    # ERQ from units 2, 4, 5. English only (the board paper is set in English).
+    mcq = {1: 2, 2: 2, 3: 3, 4: 2, 5: 1, 6: 1}
+    short = {1: 1, 2: 1, 3: 3, 4: 2, 5: 1, 6: 1}
+    return chapter_paper("computer", "Computer Science", 9, CS9_UNITS, 55, mcq, short, 9, 7, 4,
+                         [[2], [4], [5]], 2, 8,
+                         "KP boards SSC Computer Science Grade-9 Table of Specification and model paper (BISE Malakand); KPTBB Computer Science 9 (theory 55 + practical 20)",
+                         time=(15, 135))
+
+
+CS10_UNITS = [(1, "Programming Techniques"), (2, "Programming in C"), (3, "Input and Output Handling"),
+              (4, "Control Structure"), (5, "Loop Structure"), (6, "Computer Logic and Gates"), (7, "World Wide Web and HTML")]
+
+
+def cs10():
+    # KP SSC Computer Science 10: theory 55 marks (+20 practical). A: 11 MCQs x1. B: any 7 of 9 RRQs x4 = 28.
+    # C: any 2 of 3 ERQs x8 = 16. ToS (BISE Malakand): MCQ {1:1,2:2,3:2,4:2,5:2,6:1,7:1}; RRQ {1:1,2:2,3:2,4:1,5:1,6:1,7:1};
+    # ERQ from units 2, 3, 5 (model paper: IDE, Fahrenheit to Celsius program, factorial program). English only.
+    mcq = {1: 1, 2: 2, 3: 2, 4: 2, 5: 2, 6: 1, 7: 1}
+    short = {1: 1, 2: 2, 3: 2, 4: 1, 5: 1, 6: 1, 7: 1}
+    return chapter_paper("computer", "Computer Science", 10, CS10_UNITS, 55, mcq, short, 9, 7, 4,
+                         [[2], [3], [5]], 2, 8,
+                         "KP boards SSC Computer Science Grade-10 Table of Specification and model paper (BISE Malakand); KPTBB Computer Science 10 (theory 55 + practical 20)",
+                         time=(15, 135))
+
+
+def ur10():
+    # KP SSC Urdu 10 (BISE Malakand ToS + model paper): 75 marks, prints in Urdu.
+    # A (20 min): 15 MCQs on grammar and literary devices (lexical). B: Q1(a) a prose passage with 9 questions, any 8 x2 = 16;
+    # (b) a poem extract with 6 questions, any 5 x2 = 10; (c) 6 grammar questions, any 5 x2 = 10.
+    # C: Q2 one of two prose extracts, explain with author and context (5); Q3 one of two nazm extracts (5);
+    # Q4 one of two ghazal shers (5); Q5 an essay of 200-300 words on one of two topics (9).
+    secs = [
+        task_sec("A", "۱۔", [("umcq", [3], 15)], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "سیکشن الف", "objective", "mcq"),
+        task_sec("Q1a", "۱۔ (الف)", [("upassage", [1], 1)], 16, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات میں سے کوئی سے آٹھ کے جوابات اپنے الفاظ میں تحریر کریں۔ (ہر سوال کے دو نمبر)", "سیکشن ب"),
+        task_sec("Q1b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور آخر میں دیے گئے سوالات میں سے کوئی سے پانچ کے جوابات تحریر کریں۔ (ہر سوال کے دو نمبر)"),
+        task_sec("Q1c", "(ج)", [("ugram", [3], 6)], 2, 6, 5, "list", "درج ذیل میں سے کوئی سے پانچ سوالات کے جوابات تحریر کریں۔ (ہر سوال کے دو نمبر)"),
+        task_sec("Q2", "۲۔", [("unasr", [1], 2)], 5, 2, 1, "or", "مصنف اور سیاق و سباق کے حوالے سے کسی ایک جز کی تشریح کریں۔", "سیکشن ج"),
+        task_sec("Q3", "۳۔", [("unazm", [2], 2)], 5, 2, 1, "or", "نظم اور شاعر کا حوالہ دے کر درج ذیل میں سے کسی ایک جز کی تشریح کریں۔"),
+        task_sec("Q4", "۴۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "کسی ایک غزل کے شعر کی تشریح کریں اور شاعر کا حوالہ دیں۔"),
+        task_sec("Q5", "۵۔", [("umazmoon", [4], 2)], 9, 2, 1, "or", "درج ذیل میں سے کسی ایک موضوع پر دو سو سے تین سو الفاظ پر مشتمل مضمون لکھیں۔"),
+    ]
+    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
+    return {"subject": "urdu", "label": "Urdu", "class": 10, "total": 75, "strict_units": True, "print_lang": "ur",
+            "time": {"objective_min": 20, "subjective_min": 160},
+            "source": "KP boards SSC Urdu Grade-10 Table of Specification and model paper (BISE Malakand); KPTBB اردو جماعت دہم",
+            "syllabus_note": "The KPTBB Urdu 10 book's lesson list could not be found online, so this paper follows the board's Table of Specification and model paper with our own prose passages and classical poetry (Mir, Ghalib, Hali, Nazir, Iqbal's Bang-e-Dara and others). In the board exam, the passages and verses for explanation come from the textbook.",
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR_KP_UNITS], "sections": secs,
+            "notes": "کل ۷۵ نمبر۔ سیکشن الف: ۱۵ معروضی سوالات (قواعد اور ادبی اصطلاحات)۔ سیکشن ب (۳۶): عبارت پر سوالات، کوئی آٹھ (۱۶)؛ اشعار پر سوالات، کوئی پانچ (۱۰)؛ قواعد کے سوالات، کوئی پانچ (۱۰)۔ سیکشن ج (۲۴): نثر پارے کی تشریح (۵)، نظم کی تشریح (۵)، غزل کے شعر کی تشریح (۵)، مضمون (۹)۔ عبارتیں ہماری اپنی لکھی ہوئی ہیں اور اشعار کلاسیکی شعرا کے ہیں؛ بورڈ کا پرچہ درسی کتاب کی عبارتوں اور اشعار سے آتا ہے۔ پرچہ اردو میں چھپتا ہے۔"}
+
+
 def build():
     patterns = [ph9(), ch9(), bio9(), math9(), en9(), ur9(), mq9(), ph10(), ch10(), bio10(), en10(), ps9(), ps10(),
                 ph11(), ch11(), bio11(), math11(), cs11(), ph12(), ch12(), bio12(), math12(), cs12(),
-                en11(), ur11(), isl11(), en12(), ur12(), ps12()]
+                en11(), ur11(), isl11(), en12(), ur12(), ps12(),
+                math10(), cs9(), cs10(), ur10()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-kpk.json")
     data = {"board": "kpk", "exam": "annual 2027", "generated": "scripts/build_patterns_kpk.py", "patterns": patterns}
     json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
