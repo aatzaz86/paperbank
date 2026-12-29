@@ -1,5 +1,5 @@
 // Balochistan Class 10 (BBISE SSC-II, current 2006-curriculum course): physics and biology papers are 63 marks,
-// mathematics 75, computer 56 (English only), with blocks of different marks (2024 annual papers). Every board paper and full-book test carries
+// mathematics 75, computer 56 (English only), and Class 11 computer 80 (BBISE HSSC-I model paper, English only), with blocks of different marks (2024 annual papers). Every board paper and full-book test carries
 // those marks, every place is filled with a question of the right kind, and a chapter test works for each chapter.
 import assert from "node:assert/strict";
 import { getBank, getPattern } from "../src/lib/bank";
@@ -7,7 +7,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateBoardPaper, swapSlot } from "../src/lib/generator";
 import { buildCustomPaper, pickTest, testSetupFor } from "../src/lib/custom";
 
-const TOTAL: Record<string, number> = { "10-physics": 63, "10-biology": 63, "10-mathematics": 75, "10-chemistry": 63, "10-computer": 56 };
+const TOTAL: Record<string, number> = { "10-physics": 63, "10-biology": 63, "10-mathematics": 75, "10-chemistry": 63, "10-computer": 56, "11-computer": 80 };
 for (const [key, want] of Object.entries(TOTAL)) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
   const pattern = getPattern(subject, cls, "balochistan")!;

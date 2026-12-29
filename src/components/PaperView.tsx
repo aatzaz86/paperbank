@@ -466,7 +466,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
                 </>
               ) : (
                 <>
-                  <div className="p-q"><span>{dual("Section II", UR.sectionII)}</span><span className="mk">{isUr ? <Ur s={urLongNote(longAttemptNote)} /> : longAttemptNote}</span></div>
+                  <div className="p-q"><span>{dual("Section II", UR.sectionII)}</span><span className={longAttemptNote.length > 45 ? "mk wrap" : "mk"}>{isUr ? <Ur s={urLongNote(longAttemptNote)} /> : longAttemptNote}</span></div>
                   {isBoth && <div className="p-q sub"><span /><Ur s={urLongNote(longAttemptNote)} /></div>}
                   {longs.map(longSection)}
                 </>

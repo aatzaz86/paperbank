@@ -6,7 +6,8 @@ for Class 10 in Balochistan). Bilingual chapter engine (English / Urdu / Both).
 The BBISE Class 10 papers have blocks of different marks (see build_patterns_balochistan.py), so the drafts keep
 them apart: SHORT (short answers; biology kind "short"), TERM (biology: define the term, kind "term"),
 BLANK (chemistry: fill in the blank, kind "blank", 1 mark), LONG (whole detailed questions, kind "descriptive") and NUM (physics: whole numerical questions, kind "numerical").
-Usage: python3 scripts/build_bq_sci10.py [physics|chemistry|biology|mathematics]"""
+Usage: python3 scripts/build_bq_sci10.py [physics|chemistry|biology|mathematics|computer|computer11]
+"computer11" builds Balochistan Class 11 Computer Science (scripts/drafts/bq_cs11.py, English only)."""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
 
@@ -104,6 +105,25 @@ SUBJECTS = {
               "5.1": "for loop", "5.2": "while loop", "5.3": "do-while loop", "5.4": "Nested loops",
               "6.1": "Boolean algebra", "6.2": "Logic gates", "6.3": "Truth tables",
               "7.1": "Internet, WWW, URL and browsers", "7.2": "Websites and web servers", "7.3": "HTML", "7.4": "Types of websites"}),
+    "computer11": dict(
+        module="bq_cs11", pre="BQ11CS", short_kind="short", english_only=True, cls=11, subject="computer",
+        long_marks={"descriptive": 6},
+        textbook="Computer Science 11 (BBISE HSSC-I, National Curriculum 2022-23 course); topics as asked in the BBISE HSSC-I model paper (the BTBB book could not be found online)",
+        book="Computer Science 11, Balochistan (National Curriculum 2022-23 topics, from the BBISE model paper)",
+        units={1: "Computer Systems and Digital Logic", 2: "Software Development", 3: "Computer Networks", 4: "Cybersecurity",
+               5: "Computational Thinking and Algorithms", 6: "Programming in Python", 7: "Data Analysis and Statistics",
+               8: "Emerging Technologies", 9: "Digital Literacy", 10: "Entrepreneurship in the Digital Age"},
+        secs={"1.1": "Data representation and number systems", "1.2": "Analog and digital signals", "1.3": "Logic gates and truth tables",
+              "1.4": "Boolean algebra and Karnaugh maps", "2.1": "Software development life cycle", "2.2": "Development methodologies and testing",
+              "3.1": "Network topologies", "3.2": "Network devices, scalability and reliability", "4.1": "Cybersecurity and threats",
+              "4.2": "Encryption, firewalls and authentication", "5.1": "Computational thinking", "5.2": "Algorithms, pseudocode and flowcharts",
+              "5.3": "Searching and sorting", "6.1": "Python basics: variables, data types, operators, input/output", "6.2": "Selection and loops",
+              "6.3": "Lists", "6.4": "Functions and scope", "6.5": "Errors and debugging",
+              "7.1": "Data collection, sampling and experimental design", "7.2": "Summary statistics and visualisation",
+              "7.3": "Statistical modelling and regression", "8.1": "Artificial intelligence and machine learning",
+              "8.2": "Internet of Things and cloud computing", "8.3": "Blockchain", "9.1": "Primary and secondary information",
+              "9.2": "Evaluating information, bias and misinformation", "9.3": "Digital citizenship, digital divide and assistive technology",
+              "10.1": "Business ideas and digital entrepreneurship", "10.2": "Prototypes and minimum viable products"}),
 }
 
 
@@ -111,7 +131,8 @@ def build(name):
     cfg = SUBJECTS[name]
     d = __import__(cfg["module"])
     units, secs, pre = cfg["units"], cfg["secs"], cfg["pre"]
-    key = f"balochistan-10-{name}"
+    cls, subject = cfg.get("cls", 10), cfg.get("subject", name)
+    key = f"balochistan-{cls}-{subject}"
     mcq, short, long_, ur = [], [], [], {}
 
     eng = cfg.get("english_only", False)
@@ -159,7 +180,7 @@ def build(name):
                                   q=q, ans=ans, status="draft"))
                 tr(q, qu)
     assert len({x["q"] for x in mcq + short + long_}) == len(mcq + short + long_), "duplicate question"
-    json.dump(dict(board="balochistan", **{"class": 10}, subject=name, textbook=cfg["textbook"], mcq=mcq, short=short, long=long_),
+    json.dump(dict(board="balochistan", **{"class": cls}, subject=subject, textbook=cfg["textbook"], mcq=mcq, short=short, long=long_),
               open(f"src/data/banks/{key}.json", "w"), indent=1, ensure_ascii=False)
     chapters = {}
     for u in units:
