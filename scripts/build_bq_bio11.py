@@ -34,4 +34,4 @@ if __name__ == "__main__":
     os.chdir(os.path.join(os.path.dirname(__file__), ".."))
     build([d], UNITS, SECS, KEY, PRE,
           "Biology Grade 11 (Based on National Curriculum 2022-23), Balochistan Textbook Board (BTBB), Quetta",
-          "Biology Grade 11, Balochistan Textbook Board (BTBB), Quetta", long_marks=8)
+          "Biology Grade 11, Balochistan Textbook Board (BTBB), Quetta", long_marks=6)
