@@ -73,8 +73,8 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
         title={<>{bname} {classTitle(n)} Past Papers &amp; Model Papers (2027)</>}
         lede={<>
           Generate board-pattern papers, model papers and chapter-wise tests for {bname} {classTitle(n)} (
-          {classContext(n)}). Every paper is built on the {b.syllabus} and follows the exact marks distribution of the
-          real examination.
+          {classContext(n)}). Every paper is built on the {b.syllabus} and{" "}
+          {b.id === "punjab" ? "follows the exact marks distribution of the real examination." : "follows the board's paper pattern."}
         </>}
       />
 

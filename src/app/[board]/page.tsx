@@ -89,12 +89,12 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
               <h1>{b.name} Past Papers, Model Papers &amp; Online Tests (2027)</h1>
               <p className="lede">
                 Generate board-pattern papers, model papers and chapter-wise tests for {b.full}. Every paper is built on the{" "}
-                {b.syllabus} and follows the exact marks distribution of the real examination.
+                {b.syllabus} and {id === "punjab" ? "follows the exact marks distribution of the real examination." : "follows the board's paper pattern; the Paper Pattern page says which parts come from the board."}
               </p>
               <div className="cta-row">
                 <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
                 {id !== "pctb" && (
-                  <Link href={`/${board}/pairing-scheme`} className="btn btn-lg btn-ghost">Pairing Scheme 2027</Link>
+                  <Link href={`/${board}/pairing-scheme`} className="btn btn-lg btn-ghost">{id === "punjab" ? "Pairing Scheme 2027" : "Paper Pattern 2027"}</Link>
                 )}
               </div>
             </div>
@@ -235,7 +235,7 @@ function boardIntro(
 ): { h2: string; paras: string[]; boards: string[] } {
   const medium = boardMediumText(id);
   const common = (what: string) =>
-    `Generate model papers, guess papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. ${what} Every paper follows the exact marks distribution and pairing scheme of the real examination and downloads as a print-ready PDF or Word file, ${medium}.`;
+    `Generate model papers, guess papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. ${what} ${id === "punjab" ? "Every paper follows the exact marks distribution and pairing scheme of the real examination" : "Every paper follows the board's paper pattern"} and downloads as a print-ready PDF or Word file, ${medium}.`;
 
   if (id === "punjab")
     return {

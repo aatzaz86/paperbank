@@ -7411,7 +7411,7 @@
     "objective_min": 20,
     "subjective_min": 160
    },
-   "source": "Sindh HSSC-II Pakistan Studies (compulsory): 50 marks = Section A 10 MCQs, Section B short answers, Section C detailed answers; Sindh revised curriculum. (Exact ZUEB marks grid could not be fetched; realign if it differs.)",
+   "source": "BIEK Karachi Model Paper 2026, Pakistan Studies (Compulsory): 50 marks = Section A 10 MCQs, Section B any 5 of 8 short (4 each), Section C any 2 of 3 detailed questions (10 each)",
    "chapters": [
     {
      "no": 1,
@@ -7512,7 +7512,8 @@
        "label": "a",
        "chapters": [
         3,
-        4
+        4,
+        5
        ],
        "marks": 10
       }
@@ -7529,24 +7530,7 @@
       {
        "label": "a",
        "chapters": [
-        5,
-        6
-       ],
-       "marks": 10
-      }
-     ],
-     "marks_each": 10,
-     "rule": "one whole question"
-    },
-    {
-     "id": "Q6",
-     "part": "subjective",
-     "type": "long",
-     "group": "long",
-     "parts": [
-      {
-       "label": "a",
-       "chapters": [
+        6,
         7
        ],
        "marks": 10
@@ -7562,8 +7546,7 @@
      "of": [
       "Q3",
       "Q4",
-      "Q5",
-      "Q6"
+      "Q5"
      ]
     }
    }

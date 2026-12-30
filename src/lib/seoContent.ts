@@ -119,8 +119,11 @@ export function subjectIntro(boardId: string, cls: number, label: string, ov: Pa
     `Prepare for your ${b.name} ${classTitle(cls)} ${label} examination with PaperBank. ` +
     `Generate unlimited board-pattern papers, model papers and chapter-wise tests for ${label} ` +
     `(${classContext(cls)}), all set to the ${b.syllabus}. ` +
-    `Each paper carries the full ${ov.totalMarks} marks and uses the same marks distribution and ` +
-    `pairing scheme as the real ${b.name} exam, ready to download, print or solve online.`
+    (boardId === "punjab"
+      ? `Each paper carries the full ${ov.totalMarks} marks and uses the same marks distribution and ` +
+        `pairing scheme as the real ${b.name} exam, ready to download, print or solve online.`
+      : `Each paper carries the full ${ov.totalMarks} marks and follows the ${b.name} paper pattern, ` +
+        `ready to download, print or solve online.`)
   );
 }
 
@@ -140,7 +143,9 @@ export function subjectFaqs(
     a: ov
       ? `The ${b.name} ${classTitle(cls)} ${label} paper is of ${ov.totalMarks} marks` +
         (ov.mcqCount ? `, including ${ov.mcqCount} MCQs` : "") +
-        `, and follows the official ${b.syllabus}. PaperBank generates papers that match this exact pattern.`
+        (boardId === "punjab"
+          ? `, and follows the official ${b.syllabus}. PaperBank generates papers that match this exact pattern.`
+          : `, built on the ${b.syllabus}. PaperBank generates papers on this pattern; its Paper Pattern page says which parts come from the board.`)
       : `PaperBank generates ${label} papers that follow the official ${b.syllabus} for ${b.name} ${classTitle(cls)}.`,
   });
 

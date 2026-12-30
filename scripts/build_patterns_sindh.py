@@ -570,12 +570,12 @@ PS12_UNITS = [(1, "Ideology of Pakistan"), (2, "The Pakistan Movement"), (3, "La
 
 
 def ps12():
-    # Sindh HSSC-II Pakistan Studies (compulsory): 50 marks (Section A 10 MCQs, Section B 20, Section C 20).
-    # Here: 10 MCQ + any 5 of 8 short (4 each) + any 2 of 4 whole long questions (10 each). Printed in Urdu and English medium.
+    # BIEK (Karachi intermediate board) Model Paper 2026, Pakistan Studies (Compulsory): Section A 10 MCQs; Section B
+    # any 5 of 8 short x4 = 20; Section C any 2 of 3 detailed questions x10 = 20 (B + C = 40, 1 h 45 min). Printed in Urdu and English medium.
     mcq = {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 2}
     short = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 2}
-    return chapter_paper("pakstudies", "Pakistan Studies", 12, PS12_UNITS, 50, mcq, short, 8, 5, 4, [[1, 2], [3, 4], [5, 6], [7]], 2, 10,
-                         "Sindh HSSC-II Pakistan Studies (compulsory): 50 marks = Section A 10 MCQs, Section B short answers, Section C detailed answers; Sindh revised curriculum. (Exact ZUEB marks grid could not be fetched; realign if it differs.)")
+    return chapter_paper("pakstudies", "Pakistan Studies", 12, PS12_UNITS, 50, mcq, short, 8, 5, 4, [[1, 2], [3, 4, 5], [6, 7]], 2, 10,
+                         "BIEK Karachi Model Paper 2026, Pakistan Studies (Compulsory): 50 marks = Section A 10 MCQs, Section B any 5 of 8 short (4 each), Section C any 2 of 3 detailed questions (10 each)")
 
 
 out = {"board": "sindh", "exam": "annual 2027", "generated": "scripts/build_patterns_sindh.py", "patterns": [ph9(), ch9(), bio9(), m9(), cs9(), en9(), ur9(), is9(), ph10(), ch10(), bio10(), m10(), cs10(), ps10(), en10(), ur10(), ph11(), ch11(), m11(), bio11(), cs11(), en11(), is11(), ur11(), ph12(), ch12(), bio12(), m12(), cs12(), en12(), ur12(), ps12()]}

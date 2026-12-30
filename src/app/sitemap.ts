@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE, seoBoards, seoClasses, allSeoSubjects, COMING_SOON_BOARDS } from "@/lib/seo";
 import { pastPaperSubjects, guessPaperSubjects, allPastPaperPages } from "@/lib/seoPapers";
 import { chapterEngineSubjects, seoChaptersFor } from "@/lib/seoChapters";
+import { patternNeedsUpdate } from "@/lib/patternBasis";
 
 export const dynamic = "force-static";
 
@@ -35,7 +36,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   for (const s of allSeoSubjects()) {
     urls.push(entry(s.path, 0.8, "weekly"));
-    if (!s.key.startsWith("pctb-")) urls.push(entry(`${s.path}/pairing-scheme`, 0.6, "monthly"));
+    // Pairing pages that don't match the board's own model paper yet are noindex, so keep them out of the sitemap.
+    if (!s.key.startsWith("pctb-") && !patternNeedsUpdate(s.board, s.cls, s.subject)) urls.push(entry(`${s.path}/pairing-scheme`, 0.6, "monthly"));
   }
   for (const s of chapterEngineSubjects()) for (const c of seoChaptersFor(s)) urls.push(entry(c.path, 0.6, "monthly"));
   for (const s of pastPaperSubjects()) urls.push(entry(`${s.path}/past-papers`, 0.8, "weekly"));

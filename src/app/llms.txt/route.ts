@@ -13,8 +13,9 @@ export function GET() {
     `${SITE.name} (${SITE.url}) is a free education platform for Pakistani students and teachers. ` +
       `It generates board-pattern exam papers, model papers, guess papers and online tests based on the ` +
       `official 2027 syllabus (ALP / Smart Syllabus for Punjab, FBISE Assessment Framework for Federal, ` +
-      `and the Sindh Uniform Examination Syllabus). Every paper follows the exact marks distribution and ` +
-      `pairing scheme of the real board examination.`,
+      `and the Sindh Uniform Examination Syllabus). Punjab papers follow PECTAA's official 2027 pairing scheme; ` +
+      `the other boards publish no pairing scheme under that name, so their papers follow the board's model paper, ` +
+      `Table of Specification or past papers, as each board's paper pattern page states.`,
   );
   lines.push("");
   lines.push("## Boards covered");

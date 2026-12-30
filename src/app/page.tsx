@@ -30,7 +30,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FEATURES = [
-  { icon: "📝", title: "Exact Board Pattern", desc: "Every paper matches the real exam: the same marks, sections and pairing scheme used by the board." },
+  { icon: "📝", title: "Exact Board Pattern", desc: "Every paper matches the real exam's marks and sections, and Punjab papers follow the official 2027 pairing scheme." },
   { icon: "🎲", title: "Unlimited Papers", desc: "Generate a fresh paper on every click. No two papers are ever the same." },
   { icon: "🖨️", title: "Print-Ready PDF & Word", desc: "Download clean, print-ready papers with proper Urdu fonts, ready for the classroom in seconds." },
   { icon: "🎯", title: "Chapter-Wise Tests", desc: "Build full board papers, half-book tests or short chapter-wise class tests, one topic at a time." },
