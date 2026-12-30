@@ -82,6 +82,10 @@ const T = {
   classTeacher: { en: "Class incharge", ur: "انچارج" }, principal: { en: "Principal", ur: "پرنسپل" },
   timetable: { en: "Timetable", ur: "ٹائم ٹیبل" }, session: { en: "Session", ur: "سیشن" }, class: { en: "Class", ur: "جماعت" },
 } as const;
+// Whether school / teacher names print in Urdu: always on an Urdu paper, never on an English paper,
+// and on a Both paper only when its "in Urdu" box is ticked.
+const urOn = (s: Pick<State, "lang" | "schoolUr" | "teacherUr">, k: "schoolUr" | "teacherUr") =>
+  s.lang === "ur" || (s.lang === "both" && !!s[k]);
 const lbl = (k: keyof typeof T, lang: Lang) => (lang === "both" ? `${T[k].en} / ${T[k].ur}` : T[k][lang === "ur" ? "ur" : "en"]);
 const dayLbl = (d: Day, lang: Lang) => (lang === "both" ? `${DAY_LABEL.en[d]} / ${DAY_LABEL.ur[d]}` : DAY_LABEL[lang === "ur" ? "ur" : "en"][d]);
 const fmt = (t: string) => { if (!t) return ""; const [h, m] = t.split(":").map(Number); const ap = h < 12 ? "AM" : "PM"; return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${ap}`; };
@@ -170,9 +174,13 @@ export function TimetableMaker() {
   const dsp = (s: string) => (s && st.lang === "ur" ? toUr(s) : s);
   // Subjects: proper Urdu from the known list, else phonetic — when the paper is in Urdu.
   const dspSub = (s: string) => (s && st.lang === "ur" ? (SUBJECT_UR[s.trim().toLowerCase()] ?? toUr(s)) : s);
-  // Teacher names: Urdu when the "Teacher names in Urdu" option is on, or the paper is in Urdu.
+  // The paper language decides what prints. English: everything exactly as typed. Urdu: school and
+  // teacher names in Urdu too. Both: the two "in Urdu" ticks choose (the only place they show).
+  const schoolUrOn = urOn(st, "schoolUr");
+  const teacherUrOn = urOn(st, "teacherUr");
+  // Teacher names: Urdu when the paper is in Urdu, or "show in Urdu" is ticked on a Both paper.
   const teaUr = (s: string) => (st.tUr && st.tUr[s] ? st.tUr[s] : toUr(s));
-  const dspT = (s: string) => (s && (st.teacherUr || st.lang === "ur") ? teaUr(s) : s);
+  const dspT = (s: string) => (s && teacherUrOn ? teaUr(s) : s);
   const active = st.classes.find((c) => c.id === st.activeClass) ?? st.classes[0];
   const setActive = (patch: Partial<Klass>) => setSt((s) => ({ ...s, classes: s.classes.map((c) => (c.id === active.id ? { ...c, ...patch } : c)) }));
   const entriesOf = (c: Klass, pid: string) => c.periods[pid] ?? [];
@@ -220,7 +228,7 @@ export function TimetableMaker() {
     setSt((s) => {
       if ((s.teachers ?? []).some((x) => x.toLowerCase() === t.toLowerCase())) return s;
       const tUr = { ...(s.tUr ?? {}) };
-      if ((s.teacherUr || s.lang === "ur") && !/[\u0600-\u06FF]/.test(t)) tUr[t] = toUr(t);
+      if (urOn(s, "teacherUr") && !/[\u0600-\u06FF]/.test(t)) tUr[t] = toUr(t);
       return { ...s, teachers: [...(s.teachers ?? []), t], tUr };
     });
   };
@@ -229,11 +237,21 @@ export function TimetableMaker() {
     if (t && !(st.teachers ?? []).some((x) => x.toLowerCase() === t.toLowerCase())) {
       setSt((s) => {
         const tUr = { ...(s.tUr ?? {}) };
-        if ((s.teacherUr || s.lang === "ur") && !/[\u0600-\u06FF]/.test(t)) tUr[t] = toUr(t);
+        if (urOn(s, "teacherUr") && !/[\u0600-\u06FF]/.test(t)) tUr[t] = toUr(t);
         return { ...s, teachers: [...(s.teachers ?? []), t], tUr };
       });
     }
     setNewTeacher("");
+  };
+
+  // Shared school computers: wipe everything saved in this browser and start a fresh timetable.
+  const clearAll = () => {
+    let ok = true;
+    try { ok = window.confirm("Clear this whole timetable? The school name, classes, teachers and periods saved in this browser will be removed, so the next person starts fresh."); } catch { /* no dialog: clear */ }
+    if (!ok) return;
+    try { localStorage.removeItem(KEY); } catch { /* ignore */ }
+    setNewTeacher(""); setFocusTea(null); setShowUrKbd(false); setShowUrKbdS(false);
+    setSt(DEFAULT_STATE());
   };
 
   // Save the current view as a black-and-white PDF (download), matching the chosen paper size.
@@ -253,10 +271,15 @@ export function TimetableMaker() {
       for (let i = 0; i < sheets.length; i++) {
         // Put the black-and-white class ON the sheet being captured (html2canvas clones only this
         // element, so rules keyed to a parent would be lost).
+        // On a phone the table is wider than the screen and the sheet only as wide as the screen, so
+        // widen the sheet to the table's full width while capturing; otherwise the PDF cuts off periods.
+        const fullW = Math.ceil(Math.max(sheets[i].scrollWidth, sheets[i].getBoundingClientRect().width));
+        sheets[i].style.width = `${fullW}px`;
         sheets[i].classList.add("tt-bw");
         await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-        const canvas = await h2c(sheets[i], { scale: 2, backgroundColor: "#ffffff" });
+        const canvas = await h2c(sheets[i], { scale: 2, backgroundColor: "#ffffff", windowWidth: Math.max(window.innerWidth, fullW + 40) });
         sheets[i].classList.remove("tt-bw");
+        sheets[i].style.width = "";
         const img = canvas.toDataURL("image/jpeg", 0.92);
         let w = pw - M * 2, h = (canvas.height * w) / canvas.width;
         if (h > ph - M * 2) { h = ph - M * 2; w = (canvas.width * h) / canvas.height; }
@@ -264,7 +287,7 @@ export function TimetableMaker() {
         pdf.addImage(img, "JPEG", (pw - w) / 2, M, w, h);
       }
       pdf.save(`${(st.school || "Timetable").trim()} timetable.pdf`);
-    } catch { window.print(); } finally { sheets.forEach((s) => s.classList.remove("tt-bw")); setPdfBusy(false); }
+    } catch (err) { console.error("PDF failed, opening print instead:", err); window.print(); } finally { sheets.forEach((s) => { s.classList.remove("tt-bw"); s.style.width = ""; }); setPdfBusy(false); }
   };
 
   // ---- Flatten every slot (one per class × period × teaching-day) for teacher view + clash detection ----
@@ -338,7 +361,7 @@ export function TimetableMaker() {
 
   const SheetHead = ({ sub }: { sub?: string }) => (
     <div className="tt-sheethead">
-      <h2>{st.school ? (st.schoolUr ? (st.schoolUrText || toUr(st.school)) : st.school) : "School Name"}</h2>
+      <h2 className={st.school && schoolUrOn ? "tt-urtext" : undefined}>{st.school ? (schoolUrOn ? (st.schoolUrText || toUr(st.school)) : st.school) : "School Name"}</h2>
       <p>{sub ? sub : ""}{st.session ? `${sub ? " · " : ""}${lbl("session", st.lang)}: ${st.session}` : ""}</p>
     </div>
   );
@@ -370,8 +393,8 @@ export function TimetableMaker() {
           <label className="tt-field"><span>School name</span>
             <input value={st.school} onChange={(e) => setSt((s) => ({ ...s, school: e.target.value }))} placeholder="e.g. GHS Dharowali" />
           </label>
-          <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.schoolUr} onChange={(e) => setSt((s) => ({ ...s, schoolUr: e.target.checked }))} /> School name in Urdu</label>
-          {st.schoolUr && (
+          {st.lang === "both" && <label className="tt-chk tt-urchk"><input type="checkbox" checked={st.schoolUr} onChange={(e) => setSt((s) => ({ ...s, schoolUr: e.target.checked }))} /> School name in Urdu</label>}
+          {schoolUrOn && (
             <div className="tt-schoolur" style={{ flexBasis: "100%" }}>
               <label className="tt-field"><span>School name in Urdu (apni marzi se theek karein)</span>
                 <input dir="rtl" className="tt-schoolur-in" placeholder="اسکول کا نام (اردو)" value={curSchoolUr()}
@@ -444,14 +467,14 @@ export function TimetableMaker() {
 
         <div className="tt-field">
           <span>Teachers (add your own, English or Urdu)
-            <label className="tt-chk tt-urchk2"><input type="checkbox" checked={st.teacherUr} onChange={(e) => setSt((s) => ({ ...s, teacherUr: e.target.checked }))} /> show in Urdu</label>
+            {st.lang === "both" && <label className="tt-chk tt-urchk2"><input type="checkbox" checked={st.teacherUr} onChange={(e) => setSt((s) => ({ ...s, teacherUr: e.target.checked }))} /> show in Urdu</label>}
           </span>
           <div className="tt-row tt-mini">
             <input value={newTeacher} placeholder="Teacher name / استاد کا نام" onChange={(e) => setNewTeacher(e.target.value)}
               onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); addTeacher(); } }} style={{ flex: "1 1 220px", padding: "9px 11px", border: "1px solid #cfd6d2", borderRadius: 9 }} />
             <button type="button" className="tt-btn sm" onClick={addTeacher}>+ Add teacher</button>
           </div>
-          {st.teacherUr && (st.teachers ?? []).length > 0 && (
+          {teacherUrOn && (st.teachers ?? []).length > 0 && (
             <p className="tt-tnote">Urdu theek karein — naam par click kar ke khud likh/badal sakte hain. Phone mein Urdu keyboard na ho to neeche “اردو کی بورڈ” kھول lein.</p>
           )}
           {(st.teachers ?? []).length > 0 && (
@@ -459,7 +482,7 @@ export function TimetableMaker() {
               {st.teachers.map((t) => (
                 <span key={t} className={`tt-tchip ${focusTea === t ? "on" : ""}`}>
                   <span className="tt-tchip-en">{t}</span>
-                  {st.teacherUr && (
+                  {teacherUrOn && (
                     <input className="tt-tchip-ur" dir="rtl" placeholder="اردو نام"
                       value={curTeaUr(t)}
                       onFocus={() => setFocusTea(t)}
@@ -470,7 +493,7 @@ export function TimetableMaker() {
               ))}
             </div>
           )}
-          {st.teacherUr && (st.teachers ?? []).length > 0 && (
+          {teacherUrOn && (st.teachers ?? []).length > 0 && (
             <div className="tt-urkbd-wrap">
               <button type="button" className="tt-btn sm" onClick={() => setShowUrKbd((v) => !v)}>⌨ {showUrKbd ? "اردو کی بورڈ بند کریں" : "اردو کی بورڈ"}</button>
               {showUrKbd && (
@@ -508,9 +531,11 @@ export function TimetableMaker() {
       <div className="tt-actions no-print">
         <button type="button" className="tt-btn tt-print-btn" onClick={savePdf} disabled={pdfBusy}>{pdfBusy ? "… PDF" : "📄 Save PDF"}</button>
         <button type="button" className="tt-btn tt-print-btn" onClick={() => window.print()}>🖨️ Print</button>
+        <button type="button" className="tt-btn ghost tt-clear-btn" onClick={clearAll}>🗑️ New / Clear</button>
       </div>
+      <p className="tt-savednote no-print">Your timetable is saved in this browser only. On a shared computer, press <b>New / Clear</b> when you finish.</p>
       <p className="tt-scrollhint no-print">↔ Swipe the table sideways to see all periods (or turn your phone sideways).</p>
-      <div className={`tt-preview ${rtl ? "rtl" : ""}`} dir={rtl ? "rtl" : "ltr"}>
+      <div className={`tt-preview tt-lang-${st.lang} ${rtl ? "rtl" : ""}`} dir={rtl ? "rtl" : "ltr"}>
         {/* ① WHOLE SCHOOL — editable: rows = classes, cols = periods */}
         {st.view === "school" && (
           <section className="tt-sheet">
@@ -626,7 +651,7 @@ export function TimetableMaker() {
                       <tbody>
                         {st.days.map((d, di) => (
                           <tr key={d}>
-                            <th className="tt-day">{DAY_LABEL.en[d].slice(0, 3)}</th>
+                            <th className="tt-day">{st.lang === "ur" ? DAY_LABEL.ur[d] : DAY_LABEL.en[d].slice(0, 3)}</th>
                             {st.periods.map((p) => {
                               if (p.isBreak) return di === 0 ? <td key={p.id} rowSpan={st.days.length} className="tt-break tt-breakcell">{lbl("break", st.lang)}</td> : null;
                               const items = t.grid[`${di + 1}|${p.id}`] ?? [];
