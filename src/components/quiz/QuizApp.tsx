@@ -119,7 +119,7 @@ export function QuizApp({ embedded = false }: { embedded?: boolean }) {
           <>
             <h1>Student Online Test</h1>
             <p className="quiz-intro">
-              Free MCQ tests for Punjab, Federal and Sindh boards. Pick your subject, answer the questions, and get your
+              Free MCQ tests for Punjab, Federal, Sindh, KPK and Balochistan boards. Pick your subject, answer the questions, and get your
               score instantly with the correct answers and explanations.
             </p>
           </>
