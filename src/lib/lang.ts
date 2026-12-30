@@ -213,7 +213,7 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   review: { t: "Write a critical review.", choice: true }, precis: { t: "Write a précis and suggest a title.", choice: true },
   rpara: { t: "Write a reflective paragraph.", choice: true }, femail: { t: "Write a formal email.", choice: true },
   errcorr: { t: "Correct the errors in the paragraph and rewrite it.", choice: true },
-  ukhulasa: { t: "عبارت کا خلاصہ لکھیے اور عنوان تجویز کیجیے۔", choice: true }, istilah: { t: "درج ذیل ادبی اصطلاح کی وضاحت کیجیے۔", choice: true },
+  ukhulasa: { t: "عبارت کا خلاصہ لکھیے اور عنوان تجویز کیجیے۔", choice: true }, uistilah: { t: "درج ذیل ادبی اصطلاح کی وضاحت کیجیے۔", choice: true },
   khaka: { t: "خاکہ لکھیے۔", choice: true }, ulmcq: { t: "درست جواب کا انتخاب کیجیے۔" }, ulsq: { t: "درج ذیل سوالات کے مختصر جوابات لکھیے۔" },
   unasr: { t: "کسی ایک عبارت کی تشریح کریں۔", choice: true }, unazm: { t: "کسی ایک نظمیہ جز کی تشریح کریں۔", choice: true },
   ughazal: { t: "کسی ایک غزلیہ جز کی تشریح کیجیے۔", choice: true },

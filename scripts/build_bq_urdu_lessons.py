@@ -12,7 +12,7 @@ TOPIC = {"tazkeer": "تذکیر و تانیث", "wahid": "واحد جمع", "ism
          "nasr": "اصنافِ نثر", "tashbih": "علمِ بیان و بدیع", "imla": "املا"}
 NOTE = "جوابات مختلف ہو سکتے ہیں؛ ترتیب، مواد اور زبان دیکھی جائے۔"
 SEC_NAMES = {"unasr": "نثری عبارت کی تشریح", "ukhulasa": "عبارت کا خلاصہ", "unazm": "نظمیہ اشعار کی تشریح",
-             "ughazal": "غزلیہ اشعار کی تشریح", "ugram": "قواعد اور ادبی اصطلاحات: مختصر سوالات", "istilah": "ادبی اصطلاحات: تفصیلی سوالات",
+             "ughazal": "غزلیہ اشعار کی تشریح", "ugram": "قواعد اور ادبی اصطلاحات: مختصر سوالات", "uistilah": "ادبی اصطلاحات: تفصیلی سوالات",
              "app": "درخواستیں", "khat": "خطوط", "khaka": "خاکہ نگاری", "mukalma": "مکالمہ", "roodad": "روداد", "umazmoon": "مضمون"}
 
 
@@ -42,7 +42,7 @@ def build(u, cls, pre, writing, textbook):
     for title, text, ans in u.KHULASA: S("ukhulasa", 1, "ukhulasa", text, ans, title=title)
     for title, poet, lines, ans in u.NAZM: S("unazm", 2, "unazm", lines, f"{title} ({poet}): {ans}", title=f"{title} ({poet})")
     for title, poet, lines, ans in u.GHAZAL: S("ughazal", 2, "ughazal", lines, f"{poet}: {ans}", title=f"{title} ({poet})")
-    for q, ans in getattr(u, "ISTILAH", []): S("istilah", 3, "istilah", q, ans)
+    for q, ans in getattr(u, "ISTILAH", []): S("uistilah", 3, "uistilah", q, ans)
     for kind, rows in writing:
         for t in rows: S(kind, 4, kind, t, NOTE)
     assert len({x["q"] + "|".join(x.get("o", [])) for x in mcq + short}) == len(mcq + short), "duplicate question"
@@ -55,7 +55,7 @@ def build(u, cls, pre, writing, textbook):
     for s in ("unasr", "ukhulasa"): add(1, s, SEC_NAMES[s])
     for s in ("unazm", "ughazal"): add(2, s, SEC_NAMES[s])
     for k, v in TOPIC.items(): add(3, "umcq-" + k, v)
-    for s in ("ugram", "istilah"): add(3, s, SEC_NAMES[s])
+    for s in ("ugram", "uistilah"): add(3, s, SEC_NAMES[s])
     for kind, _ in writing: add(4, kind, SEC_NAMES[kind])
     used = {x["sec"] for x in mcq + short}
     topics = {k: [t for t in v if t["sec"] in used] for k, v in topics.items()}
