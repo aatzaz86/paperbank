@@ -9,7 +9,7 @@ import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
 import { boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, boardLabel } from "@/lib/bank";
-import { pastPaperSubjects, pastPapersList, seoSubjectByParts } from "@/lib/seoPapers";
+import { guessPaperSubjects, pastPaperSubjects, pastPapersList, seoSubjectByParts } from "@/lib/seoPapers";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
 export const dynamicParams = false;
@@ -65,6 +65,7 @@ export default async function PastPapersPage({
   const { id, n, sub, papers } = r;
   const b = boardInfo(id);
   const label = sub.label;
+  const hasGuess = guessPaperSubjects().some((s) => s.key === sub.key);
   const yrs = papers.map((p) => p.year);
   const range = `${Math.min(...yrs)}–${Math.max(...yrs)}`;
   const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}&view=oldpapers`;
@@ -141,11 +142,16 @@ export default async function PastPapersPage({
         <p>
           Every past paper can be printed exactly as the board set it, which is perfect for timed practice. You can also{" "}
           <b>remix</b> any paper: PaperBank keeps the same structure and chapters but swaps in fresh questions from the
-          2027 syllabus, so students never run out of practice. You can also generate a brand-new{" "}
-          <Link href={`/${board}/${cls}/${subject}/guess-paper`} className="inline">
-            guess paper of the most important questions
-          </Link>
-          .
+          2027 syllabus, so students never run out of practice.
+          {hasGuess && (
+            <>
+              {" "}You can also generate a brand-new{" "}
+              <Link href={`/${board}/${cls}/${subject}/guess-paper`} className="inline">
+                guess paper of the most important questions
+              </Link>
+              .
+            </>
+          )}
         </p>
 
         <h2>Frequently Asked Questions</h2>

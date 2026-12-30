@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function DisclaimerPage() {
   return (
-    <DocPage title="Disclaimer" path="/disclaimer" updated="6 December 2026">
+    <DocPage title="Disclaimer" path="/disclaimer" updated="30 December 2026">
       <p className="lede">
         {SITE.name} is an independent educational tool. Please read this disclaimer before relying on any content from
         the site.
@@ -22,7 +22,7 @@ export default function DisclaimerPage() {
       <h2>Not affiliated with any board</h2>
       <p>
         PaperBank is not affiliated with, endorsed by, or connected to any examination board or textbook authority,
-        including PECTAA / the Punjab boards, FBISE (Federal Board), the Sindh boards, or any other board. All board and
+        including PECTAA / the Punjab boards, FBISE (Federal Board), the Sindh boards, the KPK boards, the Balochistan board (BBISE), PCTB, or any other board. All board and
         organisation names are used only to describe which syllabus and paper pattern a paper follows.
       </p>
 
@@ -46,6 +46,14 @@ export default function DisclaimerPage() {
       <p>
         Some pages may link to other websites (for example official board sites). We are not responsible for the content
         or policies of those external sites.
+      </p>
+
+      <h2>Advertisements</h2>
+      <p>
+        PaperBank shows ads served by Google AdSense. Ads are chosen by Google, not by us, and an ad on our site does not
+        mean we recommend that product or service. Please check any offer yourself before you buy. Our{" "}
+        <Link className="inline" href="/privacy-policy#advertising">Privacy Policy</Link> explains how ads use cookies
+        and how to turn off personalised ads.
       </p>
 
       <h2>Contact</h2>

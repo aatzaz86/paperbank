@@ -58,7 +58,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="wrap foot-base">
-        <p>© {new Date().getFullYear()} PaperBank. Board-pattern papers for Punjab, Federal &amp; Sindh boards.</p>
+        <p>© {new Date().getFullYear()} PaperBank. Board-pattern papers for Punjab, Federal, Sindh, KPK &amp; Balochistan boards.</p>
         <p>Made for Pakistani classrooms.</p>
       </div>
     </footer>
