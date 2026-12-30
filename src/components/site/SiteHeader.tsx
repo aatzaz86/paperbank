@@ -81,9 +81,6 @@ export function SiteHeader({ variant = "solid" }: { variant?: "hero" | "solid" }
             <Link href="/generator">Paper Generator</Link>
           </nav>
           <div className="bar-end">
-            <Link href="/generator" className="login">
-              Log In
-            </Link>
             <Link href="/generator" className="btn btn-sm">
               Create Paper
             </Link>

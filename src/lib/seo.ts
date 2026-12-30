@@ -66,6 +66,11 @@ export function classContext(cls: number): string {
   );
 }
 
+/** The same context for use inside brackets: "SSC Part 2, Matric" (no brackets inside brackets). */
+export function classContextFlat(cls: number): string {
+  return classContext(cls).replace(" (", ", ").replace(/\)$/, "");
+}
+
 // ---- Subject slugs (subject keys are already clean) ----
 export const subjectSlug = (subject: string) => subject;
 

@@ -115,7 +115,7 @@ export default async function SubjectPage({
           <h3>
             Generate a {label} paper now
           </h3>
-          <p>Full board pattern, fresh questions every time. First paper free.</p>
+          <p>Full board pattern, fresh questions every time. 1 free paper every day.</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
             <Link href={genHref} className="btn-primary btn-lg">
               Create {label} Paper →
@@ -192,6 +192,7 @@ export default async function SubjectPage({
               {label} Syllabus for {classTitle(n)} ({bname})
             </h2>
             <p>
+              {/* TODO(Mian): your call, left as it is: "Chapters removed from the 2027 syllabus are marked and excluded by default." */}
               Papers are generated from the following chapters. Chapters removed from the 2027 syllabus are marked and
               excluded by default.
             </p>
