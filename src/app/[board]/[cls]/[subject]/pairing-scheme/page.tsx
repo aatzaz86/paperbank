@@ -111,7 +111,7 @@ export default async function SubjectPairingPage({
           <p className="lede">
             {official
               ? `The official pairing scheme for ${label}: total marks, time, and exactly which chapters each question comes from. Based on the ${b.syllabus}.`
-              : `The 2027 paper pattern for ${label}: total marks, time and sections. ${b.name} publishes no official chapter-wise pairing scheme for it, so the box below says what comes from the board and what is PaperBank's.`}
+              : `The 2027 paper pattern for ${label}: total marks, time and sections. The board publishes no official chapter-wise pairing scheme for it, so the box below says what comes from the board and what is PaperBank's.`}
           </p>
           <div className="cta-row">
             <Link href={genHref} className="btn btn-lg">Make a {label} paper</Link>
