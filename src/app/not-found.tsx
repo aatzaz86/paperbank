@@ -5,10 +5,9 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteScripts } from "@/components/site/SiteScripts";
 
-// Shown for any address the site does not have (the static build writes it as 404.html).
+// Shown for any address the site does not have. Next.js adds the noindex tag to 404 pages itself.
 export const metadata: Metadata = {
   title: "Page not found | PaperBank",
-  robots: { index: false, follow: true },
 };
 
 export default function NotFound() {

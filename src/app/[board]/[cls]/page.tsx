@@ -73,9 +73,9 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
         title={<>{bname} {classTitle(n)} Past Papers &amp; Model Papers (2027)</>}
         lede={<>
           Generate board-pattern papers, model papers and chapter-wise tests for {bname} {classTitle(n)} (
-          {classContextFlat(n)}). Every paper is built on the {b.syllabus}, and{" "}
+          {classContextFlat(n)}). Every paper is built on the {b.syllabus}
           {/* TODO(Mian): your call, left as it is: "follows the exact marks distribution of the real examination" */}
-          {b.id === "punjab" ? "follows the exact marks distribution of the real examination." : "follows the board's paper pattern."}
+          {b.id === "punjab" ? ", and follows the exact marks distribution of the real examination." : b.syllabus.includes("paper pattern") ? "." : ", and follows the board's paper pattern."}
         </>}
       />
 

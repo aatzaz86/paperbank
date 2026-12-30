@@ -104,7 +104,7 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
               <p className="lede">
                 {/* TODO(Mian): "follows the exact marks distribution of the real examination" is a claim for you to decide on. */}
                 Generate board-pattern papers, model papers and chapter-wise tests for the {b.full}. Every paper is built on the{" "}
-                {b.syllabus}, and {id === "punjab" ? "follows the exact marks distribution of the real examination." : "follows the board's paper pattern; the Paper Pattern page says which parts come from the board."}
+                {b.syllabus}{id === "punjab" ? ", and follows the exact marks distribution of the real examination." : b.syllabus.includes("paper pattern") ? ". The Paper Pattern page says which parts come from the board." : ", and follows the board's paper pattern; the Paper Pattern page says which parts come from the board."}
               </p>
               )}
               <div className="cta-row">
