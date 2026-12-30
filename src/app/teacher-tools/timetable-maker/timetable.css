@@ -190,3 +190,11 @@
 .tt-urk.wide { min-width: 64px; font-size: 13px; direction: ltr; font-weight: 600; }
 .tt-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; margin: 16px 0 6px; }
 @media (max-width: 760px) { .tt-actions { justify-content: stretch; } .tt-actions .tt-btn { flex: 1; } }
+.tt-savednote { margin: 0 0 6px; font-size: 12.5px; color: #5b6a62; text-align: right; }
+@media (max-width: 760px) { .tt-savednote { text-align: left; } }
+/* Urdu text must not be letter-spaced (the PDF renderer then breaks the joined letters apart),
+   and vertical Urdu does not render, so the Break cell reads across on Urdu and Both papers. */
+.tt-sheethead h2.tt-urtext { letter-spacing: 0; line-height: 1.6; }
+.tt-lang-ur .tt-breakcell, .tt-lang-both .tt-breakcell { writing-mode: horizontal-tb; transform: none; letter-spacing: 0 !important; font-size: 16px; text-transform: none; }
+.tt-lang-ur .tt-grid.tt-mini .tt-breakcell, .tt-lang-both .tt-grid.tt-mini .tt-breakcell { font-size: 11px; }
+.tt-clear-btn { white-space: nowrap; }

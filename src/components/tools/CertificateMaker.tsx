@@ -594,6 +594,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           <button type="button" className="cm-btn gold" onClick={savePdf} disabled={busy}>{busy ? "Making PDF…" : "Save PDF"}</button>
           <button type="button" className="cm-btn" onClick={() => window.print()}>Print</button>
           <button type="button" className="cm-btn ghost sm" onClick={() => { if (confirmClear()) setSt({ ...DEFAULT_STATE(), show: st.show, school: st.school, address: st.address, phone: st.phone, emis: st.emis, logo: st.logo, principal: st.principal, lang: st.lang, paper: st.paper, frame: st.frame, kind: st.kind }); }}>New student</button>
+          <button type="button" className="cm-btn ghost sm" onClick={() => { if (confirmClearAll()) { try { localStorage.removeItem(KEY); } catch { /* ignore */ } setSt({ ...DEFAULT_STATE(), kind: st.kind }); } }}>New / Clear all</button>
         </div>
         {fit < 0.75 && <p className="cm-note">The text is long, so it has been made smaller to fit on one page. Shorter remarks will print larger.</p>}
       </div>
@@ -647,11 +648,15 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
           </div>
         </div>
       </div>
-      <p className="cm-saved no-print">Your entries are saved in this browser only. Nothing is uploaded.</p>
+      <p className="cm-saved no-print">Your entries are saved in this browser only. Nothing is uploaded. On a shared computer, press <b>New / Clear all</b> when you finish.</p>
     </div>
   );
 }
 
+// Shared school computers: wipe everything saved in this browser, school details and logo too.
+function confirmClearAll(): boolean {
+  try { return window.confirm("Clear everything, including the school details and logo? Everything saved in this browser for certificates will be removed, so the next person starts fresh."); } catch { return true; }
+}
 function confirmClear(): boolean {
   try { return window.confirm("Clear the student details for a new certificate? School details and logo stay."); } catch { return true; }
 }
