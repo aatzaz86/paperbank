@@ -37,7 +37,7 @@ const FEATURES = [
 ];
 
 const STEPS = [
-  { title: "Choose Board, Class & Subject", desc: "Pick your board, class and subject from the menu: Punjab, Federal, Sindh or PCTB textbooks." },
+  { title: "Choose Board, Class & Subject", desc: "Pick your board, class and subject from the menu: Punjab, Federal, Sindh, KPK, Balochistan or PCTB textbooks." },
   { title: "Generate Your Paper", desc: "Click generate, and a fresh board-pattern paper appears instantly, following the exact marks scheme." },
   { title: "Download & Print", desc: "Save it as a PDF or Word file, print it or share it. Done in under a minute." },
 ];
@@ -49,17 +49,17 @@ const PRICING = [
 ];
 
 const HOME_FAQS = [
-  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal and Sindh boards from Class 9 to 12, along with PCTB middle-school textbooks, all on the current 2027 course." },
-  { q: "Are the papers based on the latest 2027 syllabus?", a: "Yes. Every paper follows the official syllabus for its board: the ALP / Smart Syllabus for Punjab, the FBISE Assessment Framework for Federal, and the Sindh Uniform Examination Syllabus. Topics that have been removed are clearly marked." },
+  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal, Sindh, KPK and Balochistan boards from Class 9 to 12, along with PCTB middle-school textbooks, all on the current 2027 course." },
+  { q: "Are the papers based on the latest 2027 syllabus?", a: "Yes. Every paper follows the official syllabus for its board: the ALP / Smart Syllabus for Punjab, the FBISE Assessment Framework for Federal, the Sindh Uniform Examination Syllabus, and the KP and Balochistan textbook board books with each board's paper pattern. Topics that have been removed are clearly marked." },
   { q: "Is PaperBank free?", a: "You can generate your first paper free every day. For unlimited papers, no watermark and Word downloads, upgrade to the Teacher or School plan." },
-  { q: "Which boards and classes are supported?", a: "PaperBank currently supports Punjab Board, Federal Board (FBISE), Sindh boards and PCTB textbooks, for Class 6 to 12 across all major subjects. More boards are being added." },
+  { q: "Which boards and classes are supported?", a: "PaperBank currently supports Punjab Board, Federal Board (FBISE), Sindh boards, KPK boards, Balochistan Board and PCTB textbooks, for Class 6 to 12 across all major subjects. More boards are being added." },
   { q: "Can I download papers as PDF or Word?", a: "Yes. Every generated paper can be downloaded as a print-ready PDF or an editable Word file, with correct English and Urdu fonts." },
 ];
 
 /** Board → class → [subjectSlug, label] for the illustrative generator demo (real catalog data). */
 function demoSubjects(): Record<string, Record<string, [string, string][]>> {
   const out: Record<string, Record<string, [string, string][]>> = {};
-  for (const id of ["punjab", "federal", "sindh"]) {
+  for (const id of ["punjab", "federal", "sindh", "kpk", "balochistan"]) {
     const classes = seoClasses(id);
     if (!classes.length) continue;
     out[id] = {};
@@ -102,7 +102,7 @@ export default function HomePage() {
             Board-Pattern Papers, <span className="hl">Generated in Seconds</span>
           </h1>
           <p className="lede in-3">
-            Create exam papers, model papers and online tests for Punjab, Federal and Sindh boards.
+            Create exam papers, model papers and online tests for Punjab, Federal, Sindh, KPK and Balochistan boards.
             Every class and every subject, on the current 2027 syllabus. Free to start.
           </p>
           <p className="lede-ur in-3" dir="rtl" lang="ur">
@@ -133,7 +133,7 @@ export default function HomePage() {
                       {demoBoards.map((id, i) => (
                         <span key={id}>
                           <input type="radio" name="board" id={`b-${id}`} value={id} defaultChecked={i === 0} />
-                          <label htmlFor={`b-${id}`}>{{ punjab: "Punjab", federal: "Federal", sindh: "Sindh" }[id] ?? id}</label>
+                          <label htmlFor={`b-${id}`}>{{ punjab: "Punjab", federal: "Federal", sindh: "Sindh", kpk: "KPK", balochistan: "Balochistan" }[id] ?? id}</label>
                         </span>
                       ))}
                     </div>
@@ -201,7 +201,7 @@ export default function HomePage() {
         <div className="track">
           {[0, 1].map((n) => (
             <ul key={n}>
-              <li>Punjab Board</li><li>Federal Board (FBISE)</li><li>Sindh Boards</li><li>PCTB Textbooks</li>
+              <li>Punjab Board</li><li>Federal Board (FBISE)</li><li>Sindh Boards</li><li>KPK Boards</li><li>Balochistan Board</li><li>PCTB Textbooks</li>
               <li>Class 6–12</li><li>English · Urdu · Both</li><li>PDF &amp; Word</li><li>2027 Syllabus</li>
             </ul>
           ))}
@@ -261,7 +261,7 @@ export default function HomePage() {
             <div className="card rv">
               <div className="feat-ic" aria-hidden="true">📚</div>
               <h3>All Boards &amp; Classes</h3>
-              <p>Punjab, Federal, Sindh and PCTB. Every subject, on the latest syllabus.</p>
+              <p>Punjab, Federal, Sindh, KPK, Balochistan and PCTB. Every subject, on the latest syllabus.</p>
               <ul className="marks">
                 <li>Full board paper</li>
                 <li>Half-book test</li>

@@ -27,8 +27,8 @@ export function SiteScripts() {
     if (gen && subjectsEl) {
       type List = [string, string][];
       const data: Record<string, Record<string, List>> = JSON.parse(subjectsEl.textContent || "{}");
-      const names: Record<string, string> = { punjab: "Punjab Board", federal: "Federal Board", sindh: "Sindh Boards" };
-      const paths: Record<string, string> = { punjab: "punjab-board", federal: "federal-board", sindh: "sindh-board" };
+      const names: Record<string, string> = { punjab: "Punjab Board", federal: "Federal Board", sindh: "Sindh Boards", kpk: "KPK Boards", balochistan: "Balochistan Board" };
+      const paths: Record<string, string> = { punjab: "punjab-board", federal: "federal-board", sindh: "sindh-board", kpk: "kpk-board", balochistan: "balochistan-board" };
       const subj = $<HTMLSelectElement>("#subject");
       const sheet = $<HTMLElement>("#psheet");
       const val = (n: string) => ($<HTMLInputElement>(`input[name="${n}"]:checked`, gen) || { value: "" }).value;

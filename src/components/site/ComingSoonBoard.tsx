@@ -50,7 +50,7 @@ export function ComingSoonBoardPage({ board }: { board: CSB }) {
 
         <div className="cta-box">
           <h3>Need a paper right now?</h3>
-          <p>Punjab, Federal and Sindh boards are live today. Try the generator free.</p>
+          <p>Punjab, Federal, Sindh, KPK and Balochistan boards are live today. Try the generator free.</p>
           <Link href="/generator" className="btn-primary btn-lg">
             Open Paper Generator →
           </Link>

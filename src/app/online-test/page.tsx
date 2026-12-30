@@ -10,9 +10,9 @@ import { QuizApp } from "@/components/quiz/QuizApp";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Online Test: Free MCQ Tests for Punjab, Federal & Sindh Boards",
+  title: "Online Test: Free MCQ Tests for Punjab, Federal, Sindh, KPK & Balochistan Boards",
   description:
-    "Take free online MCQ tests for Punjab, Federal and Sindh boards, Class 9 to 12, every subject. Instant score, correct answers and explanations, chapter-wise or full-book, on the 2027 syllabus.",
+    "Take free online MCQ tests for Punjab, Federal, Sindh, KPK and Balochistan boards, Class 9 to 12, every subject. Instant score, correct answers and explanations, chapter-wise or full-book, on the 2027 syllabus.",
   path: "/online-test",
   keywords: [
     "online test", "MCQ test", "9th class online test", "10th class MCQ test",
@@ -24,7 +24,7 @@ export const metadata: Metadata = pageMetadata({
 
 const FAQS = [
   { q: "Are the online tests free?", a: "Yes. Every MCQ test is free. Pick a board, class and subject, answer the questions, and see your score with the correct answers at the end. No sign-up is needed to start." },
-  { q: "Which boards and classes are covered?", a: "Online tests cover Punjab, Federal and Sindh boards for Class 9 to 12, across all major subjects, built on the official 2027 syllabus and the real paper pattern." },
+  { q: "Which boards and classes are covered?", a: "Online tests cover Punjab, Federal, Sindh, KPK and Balochistan boards for Class 9 to 12, across all major subjects, built on the official 2027 syllabus and the real paper pattern." },
   { q: "Can I take a chapter-wise test?", a: "Yes. Choose one or more chapters before starting for a focused chapter-wise test, or leave chapters empty to be tested on the whole book." },
   { q: "Do I get the correct answers and explanations?", a: "After you finish, every question shows the correct option, and where available, a short explanation, so a test doubles as revision." },
   { q: "Is there a timed mode?", a: "Yes. You can switch on a timed test (45 seconds per question) to practise under real exam pressure, or take an untimed test to learn at your own pace." },
@@ -55,14 +55,14 @@ export default function OnlineTestPage() {
           </nav>
           <div className="ph-grid">
             <div>
-              <h1>Free Online MCQ Tests for Punjab, Federal &amp; Sindh Boards (2027)</h1>
+              <h1>Free Online MCQ Tests for Punjab, Federal, Sindh, KPK &amp; Balochistan Boards (2027)</h1>
               <p className="lede">
                 Practise multiple-choice questions for Class 9 to 12, chapter-wise or full-book. Answer at your own pace
                 or against the clock, then get your score instantly with the correct answers and explanations.
               </p>
             </div>
             <dl className="facts">
-              <div><dt>Boards</dt><dd>Punjab · Federal · Sindh</dd></div>
+              <div><dt>Boards</dt><dd>Punjab · Federal · Sindh · KPK · Balochistan</dd></div>
               <div><dt>Classes</dt><dd>9 – 12</dd></div>
               <div><dt>Result</dt><dd>Instant score</dd></div>
               <div><dt>Answers</dt><dd>With explanations</dd></div>
