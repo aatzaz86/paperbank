@@ -187,10 +187,10 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       {i.type === "long" && <span>{i.marks} marks</span>}
       {i.st === "rem" && <span className="not27">{NOT_2027}</span>}
       {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map((p) => paperLabel(p)).join(", ")})</span>}
-      {i.source === "board" && (i.asked ?? 0) < 2 && <span className="board">Board paper {paperLabel(i.papers![0])}</span>}
+      {i.source === "board" && (i.asked ?? 0) < 2 && <span className="bpaper">Board paper {paperLabel(i.papers![0])}</span>}
       {i.source === "bank" && !i.ex && <span className="bankt">Textbook p. {i.page}</span>}
       {i.ex && <span className="hot">Exercise{i.exn ? ` ${i.exn}` : ""} · textbook p. {i.page}</span>}
-      {i.ex && !!i.bp?.length && <span className="board">{pastPapers(i.bp)}</span>}
+      {i.ex && !!i.bp?.length && <span className="bpaper">{pastPapers(i.bp)}</span>}
     </span>
   );
 
