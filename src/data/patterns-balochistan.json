@@ -6309,71 +6309,91 @@
    "subject": "chemistry",
    "label": "Chemistry",
    "class": 11,
-   "total": 85,
+   "total": 80,
    "time": {
     "objective_min": 20,
     "subjective_min": 160
    },
-   "source": "BBISE Quetta HSSC-I model paper; BTBB Chemistry Grade 11 (National Curriculum 2006 edition, currently prescribed)",
+   "source": "BBISE Quetta HSSC-I Chemistry model paper (80 + 10 practical); National Curriculum 2022-23 topics (new BTBB book not found online)",
    "chapters": [
     {
      "no": 1,
-     "name": "Stoichiometry",
-     "excluded": false
-    },
-    {
-     "no": 2,
      "name": "Atomic Structure",
      "excluded": false
     },
     {
+     "no": 2,
+     "name": "Chemical Bonding",
+     "excluded": false
+    },
+    {
      "no": 3,
-     "name": "Theories of Covalent Bonding and Shapes of Molecules",
+     "name": "Stoichiometry",
      "excluded": false
     },
     {
      "no": 4,
-     "name": "States of Matter I: Gases",
+     "name": "States of Matter",
      "excluded": false
     },
     {
      "no": 5,
-     "name": "States of Matter II: Liquids",
+     "name": "Oxidation and Reduction",
      "excluded": false
     },
     {
      "no": 6,
-     "name": "States of Matter III: Solids",
+     "name": "Chemical Energetics",
      "excluded": false
     },
     {
      "no": 7,
-     "name": "Chemical Equilibrium",
+     "name": "Reaction Kinetics",
      "excluded": false
     },
     {
      "no": 8,
-     "name": "Acids, Bases and Salts",
+     "name": "Chemical Equilibrium",
      "excluded": false
     },
     {
      "no": 9,
-     "name": "Chemical Kinetics",
+     "name": "Acids and Bases",
      "excluded": false
     },
     {
      "no": 10,
-     "name": "Solutions and Colloids",
+     "name": "Periodic Table and Periodicity",
      "excluded": false
     },
     {
      "no": 11,
-     "name": "Thermochemistry",
+     "name": "Chemistry of Selected Elements",
      "excluded": false
     },
     {
      "no": 12,
-     "name": "Electrochemistry",
+     "name": "Environmental Chemistry",
+     "excluded": false
+    },
+    {
+     "no": 13,
+     "name": "Fundamentals of Organic Chemistry and Hydrocarbons",
+     "excluded": false
+    },
+    {
+     "no": 14,
+     "name": "Alkyl Halides and Alcohols",
+     "excluded": false
+    },
+    {
+     "no": 15,
+     "name": "Aldehydes, Ketones and Amines",
+     "excluded": false
+    },
+    {
+     "no": 16,
+     "name": "Fuels and Energy",
      "excluded": false
     }
    ],
@@ -6387,139 +6407,213 @@
      "attempt": 17,
      "from_chapters": {
       "1": 2,
-      "2": 2,
-      "3": 1,
+      "2": 1,
+      "3": 2,
       "4": 2,
-      "5": 1,
       "6": 1,
-      "7": 2,
-      "8": 1,
+      "7": 1,
       "9": 1,
       "10": 1,
-      "11": 2,
-      "12": 1
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 2,
+      "15": 1
      }
     },
     {
      "id": "Q2",
      "part": "subjective",
      "type": "short",
-     "marks_each": 2,
-     "given": 24,
-     "attempt": 22,
+     "marks_each": 3,
+     "given": 16,
+     "attempt": 13,
      "from_chapters": {
-      "1": 3,
-      "2": 3,
+      "1": 1,
+      "2": 2,
       "3": 2,
-      "4": 3,
-      "5": 2,
-      "6": 2,
-      "7": 2,
-      "8": 2,
-      "9": 1,
-      "10": 1,
-      "11": 2,
-      "12": 1
-     }
+      "4": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1
+     },
+     "title": "Write short answers to any THIRTEEN of the following questions."
     },
     {
      "id": "Q3",
      "part": "subjective",
      "type": "long",
-     "group": "long",
-     "parts": [
-      {
-       "label": "a",
-       "chapters": [
-        1
-       ],
-       "marks": 8
-      }
-     ],
-     "marks_each": 8,
-     "rule": "one whole question"
-    },
-    {
-     "id": "Q4",
-     "part": "subjective",
-     "type": "long",
-     "group": "long",
+     "group": "long1",
      "parts": [
       {
        "label": "a",
        "chapters": [
         4
        ],
-       "marks": 8
+       "marks": 6
       }
      ],
-     "marks_each": 8,
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q4",
+     "part": "subjective",
+     "type": "long",
+     "group": "long1",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        9
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
      "rule": "one whole question"
     },
     {
      "id": "Q5",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long2",
      "parts": [
       {
        "label": "a",
        "chapters": [
-        7
+        2
        ],
-       "marks": 8
+       "marks": 6
       }
      ],
-     "marks_each": 8,
+     "marks_each": 6,
      "rule": "one whole question"
     },
     {
      "id": "Q6",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long2",
      "parts": [
       {
        "label": "a",
        "chapters": [
-        11
+        8
        ],
-       "marks": 8
+       "marks": 6
       }
      ],
-     "marks_each": 8,
+     "marks_each": 6,
      "rule": "one whole question"
     },
     {
      "id": "Q7",
      "part": "subjective",
      "type": "long",
-     "group": "long",
+     "group": "long3",
      "parts": [
       {
        "label": "a",
        "chapters": [
         12
        ],
-       "marks": 8
+       "marks": 6
       }
      ],
-     "marks_each": 8,
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q8",
+     "part": "subjective",
+     "type": "long",
+     "group": "long3",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        13
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q9",
+     "part": "subjective",
+     "type": "long",
+     "group": "long4",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        15
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
+     "rule": "one whole question"
+    },
+    {
+     "id": "Q10",
+     "part": "subjective",
+     "type": "long",
+     "group": "long4",
+     "parts": [
+      {
+       "label": "a",
+       "chapters": [
+        14
+       ],
+       "marks": 6
+      }
+     ],
+     "marks_each": 6,
      "rule": "one whole question"
     }
    ],
    "choice_groups": {
-    "long": {
-     "attempt": 3,
+    "long1": {
+     "attempt": 1,
      "of": [
       "Q3",
-      "Q4",
+      "Q4"
+     ]
+    },
+    "long2": {
+     "attempt": 1,
+     "of": [
       "Q5",
-      "Q6",
-      "Q7"
+      "Q6"
+     ]
+    },
+    "long3": {
+     "attempt": 1,
+     "of": [
+      "Q7",
+      "Q8"
+     ]
+    },
+    "long4": {
+     "attempt": 1,
+     "of": [
+      "Q9",
+      "Q10"
      ]
     }
-   }
+   },
+   "syllabus_note": "From the 2026 session BBISE examines the new National Curriculum 2022-23 chemistry course. The new Balochistan Textbook Board book was not available online, so these 16 units are the curriculum topics that the BBISE HSSC-I model paper asks about, not the book's own chapter numbers. The paper here is the 80-mark written part; the board's 10 practical marks are not included.",
+   "notes": "Total 80 written marks (the board adds 10 practical marks). Section I: 17 MCQs. Section II: any 13 of 16 short questions, 3 marks each. Section III: four questions, attempt one of the two choices in each, 6 marks each. English only."
   },
   {
    "subject": "biology",
