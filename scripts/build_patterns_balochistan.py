@@ -717,20 +717,28 @@ def urdu12():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"}
 
 
-CH11_UNITS = [(1, "Stoichiometry"), (2, "Atomic Structure"), (3, "Theories of Covalent Bonding and Shapes of Molecules"),
-              (4, "States of Matter I: Gases"), (5, "States of Matter II: Liquids"), (6, "States of Matter III: Solids"),
-              (7, "Chemical Equilibrium"), (8, "Acids, Bases and Salts"), (9, "Chemical Kinetics"),
-              (10, "Solutions and Colloids"), (11, "Thermochemistry"), (12, "Electrochemistry")]
+CH11_UNITS = [(1, "Atomic Structure"), (2, "Chemical Bonding"), (3, "Stoichiometry"), (4, "States of Matter"),
+              (5, "Oxidation and Reduction"), (6, "Chemical Energetics"), (7, "Reaction Kinetics"), (8, "Chemical Equilibrium"),
+              (9, "Acids and Bases"), (10, "Periodic Table and Periodicity"), (11, "Chemistry of Selected Elements"),
+              (12, "Environmental Chemistry"), (13, "Fundamentals of Organic Chemistry and Hydrocarbons"),
+              (14, "Alkyl Halides and Alcohols"), (15, "Aldehydes, Ketones and Amines"), (16, "Fuels and Energy")]
 
 
 def chem11():
-    # BBISE Quetta HSSC-I Chemistry (theory): 85 marks. A: 17 MCQs. B: any 22 of 24 short x2 = 44.
-    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
-    mcq = {1: 2, 2: 2, 3: 1, 4: 2, 5: 1, 6: 1, 7: 2, 8: 1, 9: 1, 10: 1, 11: 2, 12: 1}
-    short = {1: 3, 2: 3, 3: 2, 4: 3, 5: 2, 6: 2, 7: 2, 8: 2, 9: 1, 10: 1, 11: 2, 12: 1}
-    return chapter_paper("chemistry", "Chemistry", 11, CH11_UNITS, 85, mcq, short, 24, 22, 2,
-                         [[1], [4], [7], [11], [12]], 3, 8,
-                         "BBISE Quetta HSSC-I model paper; BTBB Chemistry Grade 11 (National Curriculum 2006 edition, currently prescribed)")
+    # BBISE Quetta HSSC-I Chemistry model paper (National Curriculum 2022-23 course, from the 2026 session): 80 written
+    # + 10 practical, 3 hours, English. Section I: 17 MCQs. Section II: any 13 of 16 short x3 = 39. Section III: Q3-Q6,
+    # each one of two x6 = 24 (boiling point | Bronsted acids; sigma/pi bonds | Le Chatelier; atmosphere | bond fission;
+    # amines | preparing alcohols). Section IV (practical) is not generated. Was 85 on the old NC 2006 book until Dec 2026.
+    p = blocks_paper("chemistry", "Chemistry", 11, CH11_UNITS, 80,
+                     {1: 2, 2: 1, 3: 2, 4: 2, 6: 1, 7: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 2, 15: 1},
+                     [dict(**{"from": {1: 1, 2: 2, 3: 2, 4: 1, 6: 1, 7: 1, 8: 1, 10: 2, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1}},
+                           attempt=13, marks=3, title="Write short answers to any THIRTEEN of the following questions.")],
+                     [dict(groups=[[4], [9]], attempt=1, marks=6), dict(groups=[[2], [8]], attempt=1, marks=6),
+                      dict(groups=[[12], [13]], attempt=1, marks=6), dict(groups=[[15], [14]], attempt=1, marks=6)],
+                     "BBISE Quetta HSSC-I Chemistry model paper (80 + 10 practical); National Curriculum 2022-23 topics (new BTBB book not found online)")
+    p["syllabus_note"] = "From the 2026 session BBISE examines the new National Curriculum 2022-23 chemistry course. The new Balochistan Textbook Board book was not available online, so these 16 units are the curriculum topics that the BBISE HSSC-I model paper asks about, not the book's own chapter numbers. The paper here is the 80-mark written part; the board's 10 practical marks are not included."
+    p["notes"] = "Total 80 written marks (the board adds 10 practical marks). Section I: 17 MCQs. Section II: any 13 of 16 short questions, 3 marks each. Section III: four questions, attempt one of the two choices in each, 6 marks each. English only."
+    return p
 
 
 def build():

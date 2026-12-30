@@ -1,76 +1,62 @@
 {
- "book": "Chemistry Grade 11, Balochistan Textbook Board (BTBB), Quetta",
+ "book": "Chemistry 11, Balochistan (National Curriculum 2022-23 topics, from the BBISE model paper)",
  "chapters": {
   "1": [
    {
     "sec": "1.1",
     "label": "1.1",
-    "name": "Mole and Avogadro's number",
+    "name": "Subatomic particles and atomic models",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.2",
     "label": "1.2",
-    "name": "Mole calculations",
+    "name": "Quantum numbers, shells, subshells and orbitals",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.3",
     "label": "1.3",
-    "name": "Percentage composition",
+    "name": "Electronic configuration",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.4",
     "label": "1.4",
-    "name": "Excess and limiting reagents",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "1.5",
-    "label": "1.5",
-    "name": "Percentage yield",
+    "name": "Isotopes and ionisation energy",
     "page": 0,
     "removed": false
    }
   ],
   "2": [
    {
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Ionic, covalent and dative bonds",
+    "page": 0,
+    "removed": false
+   },
+   {
     "sec": "2.2",
     "label": "2.2",
-    "name": "Discovery of the nucleus",
+    "name": "VSEPR and shapes of molecules",
     "page": 0,
     "removed": false
    },
    {
     "sec": "2.3",
     "label": "2.3",
-    "name": "Planck's quantum theory",
+    "name": "Hybridisation and sigma/pi bonds",
     "page": 0,
     "removed": false
    },
    {
     "sec": "2.4",
     "label": "2.4",
-    "name": "Bohr's atomic model",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "2.6",
-    "label": "2.6",
-    "name": "Quantum numbers and orbitals",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "2.7",
-    "label": "2.7",
-    "name": "Electronic configuration",
+    "name": "Bond polarity, dipole moment and intermolecular forces",
     "page": 0,
     "removed": false
    }
@@ -79,28 +65,28 @@
    {
     "sec": "3.1",
     "label": "3.1",
-    "name": "Shapes of molecules",
+    "name": "Mole and Avogadro's number",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.2",
     "label": "3.2",
-    "name": "Resonance",
+    "name": "Empirical and molecular formulae",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.3",
     "label": "3.3",
-    "name": "Theories of covalent bonding",
+    "name": "Limiting reactant and percentage yield",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.4",
     "label": "3.4",
-    "name": "Bond characteristics",
+    "name": "Molar gas volume",
     "page": 0,
     "removed": false
    }
@@ -109,88 +95,74 @@
    {
     "sec": "4.1",
     "label": "4.1",
-    "name": "Kinetic molecular theory of gases",
+    "name": "Gas laws and the ideal gas equation",
     "page": 0,
     "removed": false
    },
    {
     "sec": "4.2",
     "label": "4.2",
-    "name": "Boyle's law",
+    "name": "Kinetic theory and real gases",
     "page": 0,
     "removed": false
    },
    {
     "sec": "4.3",
     "label": "4.3",
-    "name": "Charles's law",
+    "name": "Liquids, evaporation, vapour pressure and boiling point",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "4.5",
-    "label": "4.5",
-    "name": "Ideal gas equation",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "4.6",
-    "label": "4.6",
-    "name": "Deviation from ideal behaviour",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "4.8",
-    "label": "4.8",
-    "name": "Dalton's law of partial pressure",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "4.9",
-    "label": "4.9",
-    "name": "Graham's law",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "4.11",
-    "label": "4.11",
-    "name": "Plasma",
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Solids",
     "page": 0,
     "removed": false
    }
   ],
   "5": [
    {
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Oxidation numbers",
+    "page": 0,
+    "removed": false
+   },
+   {
     "sec": "5.2",
     "label": "5.2",
-    "name": "Intermolecular forces",
+    "name": "Redox reactions",
     "page": 0,
     "removed": false
    },
    {
     "sec": "5.3",
     "label": "5.3",
-    "name": "Physical properties of liquids",
+    "name": "Electrolysis",
     "page": 0,
     "removed": false
    }
   ],
   "6": [
    {
-    "sec": "6.2",
-    "label": "6.2",
-    "name": "Types of solids",
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "Exothermic and endothermic reactions",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "6.4",
-    "label": "6.4",
-    "name": "Crystal lattice and unit cell",
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Enthalpy changes",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "Hess's law and Born-Haber cycle",
     "page": 0,
     "removed": false
    }
@@ -199,65 +171,44 @@
    {
     "sec": "7.1",
     "label": "7.1",
-    "name": "Reversible reactions and dynamic equilibrium",
+    "name": "Rate of reaction",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.2",
     "label": "7.2",
-    "name": "Le-Chatelier's principle",
+    "name": "Factors affecting rate and catalysis",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.3",
     "label": "7.3",
-    "name": "Industrial application of Le-Chatelier's principle",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "7.4",
-    "label": "7.4",
-    "name": "Solubility product",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "7.5",
-    "label": "7.5",
-    "name": "Common ion effect",
+    "name": "Elementary reactions, order and activation energy",
     "page": 0,
     "removed": false
    }
   ],
   "8": [
    {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Reversible reactions and dynamic equilibrium",
+    "page": 0,
+    "removed": false
+   },
+   {
     "sec": "8.2",
     "label": "8.2",
-    "name": "Bronsted-Lowry acids and bases",
+    "name": "Equilibrium constant Kc",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "8.4",
-    "label": "8.4",
-    "name": "Strength of acids and bases (pH)",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "8.5",
-    "label": "8.5",
-    "name": "Lewis acids and bases",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "8.6",
-    "label": "8.6",
-    "name": "Buffer solutions",
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Le Chatelier's principle and industry",
     "page": 0,
     "removed": false
    }
@@ -266,51 +217,44 @@
    {
     "sec": "9.1",
     "label": "9.1",
-    "name": "Introduction to kinetics",
+    "name": "Arrhenius, Bronsted-Lowry and Lewis concepts",
     "page": 0,
     "removed": false
    },
    {
     "sec": "9.2",
     "label": "9.2",
-    "name": "Rates of reactions",
+    "name": "Strong and weak acids, pH",
     "page": 0,
     "removed": false
    },
    {
     "sec": "9.3",
     "label": "9.3",
-    "name": "Activation energy",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "9.4",
-    "label": "9.4",
-    "name": "Catalysis",
+    "name": "Salt hydrolysis and buffers",
     "page": 0,
     "removed": false
    }
   ],
   "10": [
    {
+    "sec": "10.1",
+    "label": "10.1",
+    "name": "Blocks, groups and periods",
+    "page": 0,
+    "removed": false
+   },
+   {
     "sec": "10.2",
     "label": "10.2",
-    "name": "Concentration units",
+    "name": "Periodic trends",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "10.4",
-    "label": "10.4",
-    "name": "Colligative properties",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "10.5",
-    "label": "10.5",
-    "name": "Colloids",
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Metals, non-metals and metalloids",
     "page": 0,
     "removed": false
    }
@@ -319,21 +263,21 @@
    {
     "sec": "11.1",
     "label": "11.1",
-    "name": "Energy in chemical reactions",
+    "name": "Halogens",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "11.4",
-    "label": "11.4",
-    "name": "First law of thermodynamics",
+    "sec": "11.2",
+    "label": "11.2",
+    "name": "Nitrogen, ammonia and the nitrogen cycle",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "11.8",
-    "label": "11.8",
-    "name": "Hess's law",
+    "sec": "11.3",
+    "label": "11.3",
+    "name": "Sulphur and its compounds",
     "page": 0,
     "removed": false
    }
@@ -342,28 +286,113 @@
    {
     "sec": "12.1",
     "label": "12.1",
-    "name": "Oxidation-reduction concepts",
+    "name": "Atmosphere and its layers",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "label": "12.2",
+    "name": "Air pollution and acid rain",
     "page": 0,
     "removed": false
    },
    {
     "sec": "12.3",
     "label": "12.3",
-    "name": "Electrochemical cells",
+    "name": "Ozone depletion and smog",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "13": [
+   {
+    "sec": "13.1",
+    "label": "13.1",
+    "name": "Organic compounds, catenation and functional groups",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "12.4",
-    "label": "12.4",
-    "name": "Standard cell potential",
+    "sec": "13.2",
+    "label": "13.2",
+    "name": "Bond fission and reaction intermediates",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "12.6",
-    "label": "12.6",
-    "name": "Corrosion",
+    "sec": "13.3",
+    "label": "13.3",
+    "name": "Alkanes, alkenes and alkynes",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "14": [
+   {
+    "sec": "14.1",
+    "label": "14.1",
+    "name": "Alkyl halides",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "14.2",
+    "label": "14.2",
+    "name": "Alcohols: classes and preparation",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "14.3",
+    "label": "14.3",
+    "name": "Reactions of alcohols",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "15": [
+   {
+    "sec": "15.1",
+    "label": "15.1",
+    "name": "Aldehydes and ketones",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "15.2",
+    "label": "15.2",
+    "name": "Tests for carbonyl compounds",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "15.3",
+    "label": "15.3",
+    "name": "Amines",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "16": [
+   {
+    "sec": "16.1",
+    "label": "16.1",
+    "name": "Petroleum and fractional distillation",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "16.2",
+    "label": "16.2",
+    "name": "Cracking",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "16.3",
+    "label": "16.3",
+    "name": "Renewable energy",
     "page": 0,
     "removed": false
    }
