@@ -62,7 +62,7 @@ export default function GeneratorPage() {
               </p>
             </div>
             <dl className="facts">
-              <div><dt>Boards</dt><dd>Punjab · Federal · Sindh · KPK · Balochistan</dd></div>
+              <div><dt>Boards</dt><dd><span className="nw">Punjab ·</span> <span className="nw">Federal ·</span> <span className="nw">Sindh ·</span> <span className="nw">KPK ·</span> <span className="nw">Balochistan</span></dd></div>
               <div><dt>Classes</dt><dd>6 – 12</dd></div>
               <div><dt>Download</dt><dd>PDF &amp; Word</dd></div>
               <div><dt>Syllabus</dt><dd>2027</dd></div>

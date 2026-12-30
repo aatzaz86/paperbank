@@ -62,7 +62,7 @@ export default function OnlineTestPage() {
               </p>
             </div>
             <dl className="facts">
-              <div><dt>Boards</dt><dd>Punjab · Federal · Sindh · KPK · Balochistan</dd></div>
+              <div><dt>Boards</dt><dd><span className="nw">Punjab ·</span> <span className="nw">Federal ·</span> <span className="nw">Sindh ·</span> <span className="nw">KPK ·</span> <span className="nw">Balochistan</span></dd></div>
               <div><dt>Classes</dt><dd>9 – 12</dd></div>
               <div><dt>Result</dt><dd>Instant score</dd></div>
               <div><dt>Answers</dt><dd>With explanations</dd></div>
