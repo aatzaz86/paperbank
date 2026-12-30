@@ -24,11 +24,12 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   if (!id) return {};
   const b = boardInfo(id);
   return pageMetadata({
-    title: `${b.name} Past Papers & Model Papers 2027`,
+    // PCTB Class 6-7 have no board exam, so there are no past papers to promise there.
+    title: id === "pctb" ? `${b.name} Term Papers & Model Papers 2027` : `${b.name} Past Papers & Model Papers 2027`,
     description: `Board-pattern papers, model papers and online tests for ${b.name}, for every class and subject, on the 2027 syllabus. Free to start on PaperBank.`,
     path: `/${board}`,
     noBrand: true,
-    keywords: [`${b.name} past papers`, `${b.name} model papers`, `${b.name} guess papers 2027`, `${b.name} online test`],
+    keywords: [id === "pctb" ? `${b.name} term papers` : `${b.name} past papers`, `${b.name} model papers`, `${b.name} guess papers 2027`, `${b.name} online test`],
   });
 }
 
@@ -92,8 +93,7 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
           </nav>
           <div className="ph-grid">
             <div>
-              {/* TODO(Mian): your call, left as it is: "Past Papers" in the PCTB title. */}
-              <h1>{b.name} Past Papers, Model Papers &amp; Online Tests (2027)</h1>
+              <h1>{b.name} {id === "pctb" ? "Term Papers" : "Past Papers"}, Model Papers &amp; Online Tests (2027)</h1>
               {id === "pctb" ? (
                 <p className="lede">
                   Generate term papers, model papers and chapter-wise tests for Class 6, 7 and 8 on the Punjab Curriculum &amp;
@@ -276,10 +276,9 @@ function boardIntro(
   if (id === "sindh")
     return {
       h2: "Which Sindh boards does this cover?",
-      // TODO(Mian): your call, left as it is: Karachi "BSEK" (BSEK holds Matric, BIEK holds Inter).
-      boards: ["Karachi (BSEK)", "Hyderabad", "Sukkur", "Larkana", "Mirpurkhas", "Shaheed Benazirabad"],
+      boards: ["Karachi Matric (BSEK)", "Karachi Inter (BIEK)", "Hyderabad", "Sukkur", "Larkana", "Mirpurkhas", "Shaheed Benazirabad"],
       paras: [
-        "PaperBank covers the Sindh boards: the Karachi Board (BSEK), Hyderabad Board, Sukkur Board, Larkana Board, Mirpurkhas Board and Shaheed Benazirabad (Nawabshah) Board. All Sindh boards set Class IX–X papers on one Sindh Uniform Examination Syllabus, so a single board-pattern paper fits every Sindh district, in English or Urdu medium.",
+        "PaperBank covers the Sindh boards: the two Karachi boards (BSEK for Matric and BIEK for Inter), Hyderabad Board, Sukkur Board, Larkana Board, Mirpurkhas Board and Shaheed Benazirabad (Nawabshah) Board. All Sindh boards set Class IX–X papers on one Sindh Uniform Examination Syllabus, so a single board-pattern paper fits every Sindh district, in English or Urdu medium.",
         common("Papers match the Karachi Board 2026 pattern used across the province."),
       ],
     };
@@ -315,7 +314,7 @@ const BOARD_ABOUT: Record<string, string> = {
   federal:
     "The Federal Board of Intermediate and Secondary Education (FBISE), Islamabad, holds the Matric and Intermediate exams for schools in Islamabad and Gilgit-Baltistan, cantonment and garrison schools across Pakistan, and FBISE schools abroad. Its papers follow the FBISE Assessment Framework (summative SLOs).",
   sindh:
-    "Sindh has six Boards of Intermediate and Secondary Education: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad. They set papers on the Sindh Textbook Board books and the Sindh Uniform Examination Syllabus, and PaperBank papers follow the Karachi Board 2026 paper pattern.",
+    "Sindh's exam boards are the two Karachi boards (BSEK holds Matric, BIEK holds Inter) and the Boards of Intermediate and Secondary Education at Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad. They set papers on the Sindh Textbook Board books and the Sindh Uniform Examination Syllabus, and PaperBank papers follow the Karachi Board 2026 paper pattern.",
   kpk:
     "The Khyber Pakhtunkhwa boards (BISE Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I. Khan and Malakand) hold the Matric and Intermediate exams in KP. They set papers on the Khyber Pakhtunkhwa Textbook Board (KPTBB) books, and PaperBank papers follow the KP boards' SSC and HSSC paper pattern.",
   balochistan:
