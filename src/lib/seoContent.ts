@@ -62,7 +62,7 @@ export function paperOverview(p: BoardPattern): PaperOverview {
   // short blocks with their own marks (Balochistan Class 10 chemistry: 5 blanks at 1 mark, then any 10 of 12 at 3 marks)
   const shortSecs = p.sections.filter((s) => s.type === "short") as McqOrShortSection[];
   if (shortGiven && new Set(shortSecs.map((s) => s.marks_each)).size > 1) {
-    const labelOf = (k?: string) => (k === "blank" ? "Fill in the Blanks" : k === "term" ? "Define the Terms" : k === "symbol" ? "Meanings of Symbols" : "Short Questions");
+    const labelOf = (k?: string) => (k === "blank" ? "Fill in the Blanks" : k === "term" ? "Define the Terms" : k === "symbol" ? "Meanings of Symbols" : k === "tf" ? "True / False" : k === "match" ? "Match the Columns" : "Short Questions");
     for (const s of shortSecs)
       rows.push({
         label: labelOf(s.kind),

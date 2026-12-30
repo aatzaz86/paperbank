@@ -31,6 +31,7 @@ export const PAPER_CSS = `
 .paper .p-q>span:first-child{flex:1}
 .paper .p-q.sub{margin-top:-4px}
 .paper .p-q .mk{font-weight:700;white-space:nowrap}
+.paper .p-colb{margin:.2em 0 .5em 1.6em}  /* Column B of a match-the-columns block (Balochistan Pakistan Studies 12) */
 .paper .p-q .mk.wrap{white-space:normal;text-align:right;max-width:72%}  /* several long-question choice rules (Balochistan 11 computer: four "1 of 2" pairs) */
 .paper ol{margin:0;padding:0;list-style:none}
 .paper li{margin:0 0 9px;display:flex;gap:.45em;align-items:baseline}

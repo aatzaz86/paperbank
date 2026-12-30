@@ -7,7 +7,9 @@ The BBISE Class 10 papers have blocks of different marks (see build_patterns_bal
 them apart: SHORT (short answers; biology kind "short"), TERM (biology: define the term, kind "term"),
 BLANK (chemistry: fill in the blank, kind "blank", 1 mark), LONG (whole detailed questions, kind "descriptive") and NUM (physics: whole numerical questions, kind "numerical").
 Usage: python3 scripts/build_bq_sci10.py [physics|chemistry|biology|mathematics|computer|computer11]
-"computer11" builds Balochistan Class 11 Computer Science (scripts/drafts/bq_cs11.py, English only)."""
+"computer11" builds Balochistan Class 11 Computer Science (scripts/drafts/bq_cs11.py, English only); "mathematics12", "computer12"
+(English only) and "pakstudies12" (bilingual) build Balochistan Class 12 from bq_math12.py, bq_cs12.py and bq_ps12.py.
+TF = true/false statements (kind "tf", 1 mark); MATCH = match-the-columns pairs (kind "match": q = Column A, ans = Column B)."""
 import json, os, random, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
 
@@ -124,6 +126,69 @@ SUBJECTS = {
               "8.2": "Internet of Things and cloud computing", "8.3": "Blockchain", "9.1": "Primary and secondary information",
               "9.2": "Evaluating information, bias and misinformation", "9.3": "Digital citizenship, digital divide and assistive technology",
               "10.1": "Business ideas and digital entrepreneurship", "10.2": "Prototypes and minimum viable products"}),
+    "mathematics12": dict(
+        module="bq_math12", pre="BQ12MA", short_kind="short", english_only=True, cls=12, subject="mathematics",
+        long_marks={"descriptive": 8},
+        textbook="Mathematics 12 (BBISE HSSC-II, National Curriculum 2006 course); topics as asked in the BBISE 2021 and 2023 annual papers (the BTBB book could not be found online)",
+        book="Mathematics 12, Balochistan (topics from BBISE annual papers)",
+        units={1: "Functions and Limits", 2: "Differentiation", 3: "Partial Differentiation", 4: "Integration",
+               5: "Differential Equations", 6: "Straight Lines", 7: "The Circle", 8: "Conic Sections"},
+        secs={"1.1": "Functions, domain and range", "1.2": "Composite and inverse functions", "1.3": "Limit of a function",
+              "1.4": "Important limits", "1.5": "Continuity", "1.6": "Limits of vector-valued functions",
+              "2.1": "Derivative from first principles", "2.2": "Rules of differentiation",
+              "2.3": "Derivatives of trigonometric and inverse trigonometric functions",
+              "2.4": "Exponential and logarithmic functions, logarithmic differentiation", "2.5": "Hyperbolic functions",
+              "2.6": "Higher derivatives", "2.7": "Increasing and decreasing functions, maxima and minima", "2.8": "Maclaurin and Taylor series",
+              "3.1": "Partial derivatives", "3.2": "Homogeneous functions and Euler's theorem",
+              "4.1": "Antiderivatives and standard integrals", "4.2": "Integration by substitution", "4.3": "Integration by parts",
+              "4.4": "Integration using partial fractions", "4.5": "Definite integrals", "4.6": "Area under a curve",
+              "5.1": "Order and degree", "5.2": "Variables separable", "5.3": "Equations reducible to separable form",
+              "6.1": "Distance formula, division of a join, centroid", "6.2": "Slope, parallel and perpendicular lines",
+              "6.3": "Equations of a straight line", "6.4": "Angle between two lines, distance of a point from a line",
+              "6.5": "Concurrent lines and area of a triangle", "7.1": "Equation of a circle", "7.2": "General equation, centre and radius",
+              "7.3": "Tangents and normals to a circle", "7.4": "Circle through three points and circle properties",
+              "8.1": "Conics and eccentricity", "8.2": "Parabola", "8.3": "Ellipse", "8.4": "Hyperbola", "8.5": "Tangents to conics"}),
+    "computer12": dict(
+        module="bq_cs12", pre="BQ12CS", short_kind="short", english_only=True, cls=12, subject="computer",
+        long_marks={"descriptive": 10},
+        textbook="Computer Science 12 (BBISE HSSC-II course: operating systems, SDLC and C++); topics as asked in the BBISE 2023 annual paper (the BTBB book could not be found online)",
+        book="Computer Science 12, Balochistan (topics from the BBISE annual paper)",
+        units={1: "Operating Systems", 2: "Systems Development Life Cycle", 3: "Fundamentals of C++", 4: "Control Structures",
+               5: "Arrays and Strings", 6: "Functions", 7: "Pointers", 8: "Classes and Objects", 9: "Inheritance and Polymorphism"},
+        secs={"1.1": "Operating system and its functions", "1.2": "Types of operating systems", "1.3": "Process management and process states",
+              "1.4": "Memory, file and device management", "2.1": "Systems and the SDLC", "2.2": "Planning, feasibility study and requirement analysis",
+              "2.3": "System design: algorithms, flowcharts and DFDs", "2.4": "Development, testing, deployment and maintenance",
+              "2.5": "Personnel involved in the SDLC", "3.1": "Object-oriented programming and structure of a C++ program",
+              "3.2": "Constants, variables and data types", "3.3": "Input and output", "3.4": "Operators and expressions",
+              "4.1": "if, if-else and nested if", "4.2": "switch statement", "4.3": "for loop", "4.4": "while and do-while loops",
+              "4.5": "break, continue and nested loops", "5.1": "One-dimensional arrays", "5.2": "Two-dimensional arrays", "5.3": "Strings",
+              "6.1": "Defining and calling functions", "6.2": "Passing arguments by value and by reference",
+              "6.3": "Default arguments, inline functions and overloading", "7.1": "Pointers, & and * operators",
+              "7.2": "Pointers and arrays, pointer arithmetic", "8.1": "Classes, objects and members", "8.2": "Access specifiers",
+              "8.3": "Constructors and destructors", "9.1": "Inheritance and its types", "9.2": "Access control in inheritance",
+              "9.3": "Polymorphism, overriding and virtual functions"}),
+    "pakstudies12": dict(
+        module="bq_ps12", pre="BQ12PS", short_kind="short", cls=12, subject="pakstudies",
+        long_marks={"descriptive": 8},
+        textbook="Pakistan Studies 12 (BBISE HSSC-II, compulsory); topics as asked in the BBISE 2023 annual paper (the BTBB book could not be found online)",
+        book="Pakistan Studies 12, Balochistan (topics from the BBISE annual paper)",
+        units={1: "Ideological Basis of Pakistan", 2: "Muslim Struggle for Pakistan", 3: "Establishment of Pakistan and Early Problems",
+               4: "Constitutional Development of Pakistan", 5: "Land and Environment of Pakistan", 6: "Economy of Pakistan",
+               7: "Society and Culture of Pakistan", 8: "Pakistan in World Affairs"},
+        secs={"1.1": "Ideology of Pakistan and Islam", "1.2": "Two-Nation Theory", "1.3": "Quaid-e-Azam and Allama Iqbal on the ideology",
+              "1.4": "Teachings of Islam", "2.1": "War of Independence 1857", "2.2": "Aligarh Movement and Sir Syed Ahmad Khan",
+              "2.3": "Congress, Partition of Bengal and Simla Deputation", "2.4": "All-India Muslim League and Lucknow Pact",
+              "2.5": "Khilafat Movement", "2.6": "Allahabad address, elections 1936-37 and Congress ministries",
+              "2.7": "Lahore Resolution 1940", "2.8": "Cripps Mission, Cabinet Mission and 3rd June Plan",
+              "3.1": "Radcliffe Award and boundary demarcation", "3.2": "Refugees and division of assets", "3.3": "Princely states",
+              "3.4": "Canal water dispute", "3.5": "Quaid-e-Azam as Governor-General", "4.1": "Objectives Resolution 1949",
+              "4.2": "Constitutions of 1956 and 1962", "4.3": "Separation of East Pakistan 1971", "4.4": "The 1973 Constitution",
+              "4.5": "Fundamental rights and principles of policy", "4.6": "Parliament: National Assembly and Senate",
+              "5.1": "Location and geographical importance", "5.2": "Physical features", "5.3": "Climate and water resources",
+              "5.4": "Natural resources", "6.1": "Agriculture", "6.2": "Industry", "6.3": "Trade, transport and communication", "6.4": "Tourism",
+              "7.1": "Ancient civilizations", "7.2": "Regional languages and literature", "7.3": "National integration and centrifugal forces",
+              "7.4": "Society and education", "8.1": "Foreign policy of Pakistan", "8.2": "Pakistan-China relations",
+              "8.3": "Relations with the Muslim world and neighbours", "8.4": "Pakistan and the United Nations"}),
 }
 
 
@@ -151,7 +216,7 @@ def build(name):
 
     for u in sorted(d.U):
         dom = d.U[u]
-        for i, t in enumerate(dom["MCQ"], 1):
+        for i, t in enumerate(dom.get("MCQ", []), 1):
             sec, diff, q, qu, opts, ou, why = (t[0], t[1], t[2], None, t[3], [None] * 4, t[4]) if eng else t
             check(sec, u, q)
             assert len(opts) == 4 == len(ou) and len(set(opts)) == 4, q
@@ -160,15 +225,23 @@ def build(name):
             mcq.append(dict(id=f"{pre}-C{u}-M{i:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, o=o, a=order.index(0), why=why, status="draft"))
             tr(q, qu); [tr(x, y) for x, y in zip(opts, ou)]
         n = 0
-        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term"), ("BLANK", "blank"), ("SYM", "symbol")):
+        for lst, kind in (("SHORT", cfg["short_kind"]), ("TERM", "term"), ("BLANK", "blank"), ("SYM", "symbol"), ("TF", "tf"), ("MATCH", "match")):
             for t in dom.get(lst, []):
-                sec, diff, q, qu, ans = (t[0], t[1], t[2], None, t[3]) if eng else t
+                ansu = None
+                if lst == "MATCH" and not eng:
+                    sec, diff, q, qu, ans, ansu = t
+                else:
+                    sec, diff, q, qu, ans = (t[0], t[1], t[2], None, t[3]) if eng else t
                 check(sec, u, q)
+                if lst == "TF":
+                    assert ans.startswith(("True", "False")), q
                 n += 1
                 item = dict(id=f"{pre}-C{u}-S{n:02d}", ch=u, sec=sec, page=0, diff=diff, q=q, ans=ans, status="draft")
                 if kind:
                     item["kind"] = kind
                 short.append(item); tr(q, qu)
+                if ansu:
+                    tr(ans, ansu)
         n = 0
         for lst, kind in (("LONG", "descriptive"), ("NUM", "numerical")):
             for t in dom.get(lst, []):
@@ -180,6 +253,8 @@ def build(name):
                                   q=q, ans=ans, status="draft"))
                 tr(q, qu)
     assert len({x["q"] for x in mcq + short + long_}) == len(mcq + short + long_), "duplicate question"
+    match = [x["ans"] for x in short if x.get("kind") == "match"]
+    assert len(set(match)) == len(match), "two match items share a Column B answer"
     json.dump(dict(board="balochistan", **{"class": cls}, subject=subject, textbook=cfg["textbook"], mcq=mcq, short=short, long=long_),
               open(f"src/data/banks/{key}.json", "w"), indent=1, ensure_ascii=False)
     chapters = {}

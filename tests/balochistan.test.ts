@@ -7,7 +7,7 @@ import { getCatalog } from "../src/lib/catalog";
 import { generateBoardPaper, swapSlot } from "../src/lib/generator";
 import { buildCustomPaper, pickTest, testSetupFor } from "../src/lib/custom";
 
-const TOTAL: Record<string, number> = { "10-physics": 63, "10-biology": 63, "10-mathematics": 75, "10-chemistry": 63, "10-computer": 56, "11-computer": 80, "11-physics": 80, "11-biology": 80, "11-chemistry": 80 };
+const TOTAL: Record<string, number> = { "10-physics": 63, "10-biology": 63, "10-mathematics": 75, "10-chemistry": 63, "10-computer": 56, "11-computer": 80, "11-physics": 80, "11-biology": 80, "11-chemistry": 80, "12-mathematics": 100, "12-computer": 75, "12-pakstudies": 50 };
 for (const [key, want] of Object.entries(TOTAL)) {
   const [cls, subject] = [Number(key.split("-")[0]), key.split("-")[1]];
   const pattern = getPattern(subject, cls, "balochistan")!;
@@ -66,7 +66,7 @@ for (const [key, want] of Object.entries(TOTAL)) {
     kindsOk(p, `chapter ${ch} test`);
   }
   // bilingual where the board paper is (computer prints in English only)
-  if (subject === "computer" || cls === 11) assert.deepEqual(cat.urdu, {}, `balochistan ${key} is English only`);
+  if (subject === "computer" || cls === 11 || key === "12-mathematics") assert.deepEqual(cat.urdu, {}, `balochistan ${key} is English only`);
   else for (const k of ["mcq", "short", "long"] as const)
     for (const q of bank[k]) {
       assert.ok(cat.urdu[q.q], `balochistan ${key} Urdu missing: ${q.q}`);

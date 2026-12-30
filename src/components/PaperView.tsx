@@ -2,7 +2,7 @@
 // Renders a generated paper in the Punjab Board layout, plus an optional answer key.
 import type { CSSProperties } from "react";
 import type { Paper, PaperSection, QItem, Slot } from "@/lib/types";
-import { longOrder, optionOrder, slotOrder } from "@/lib/generator";
+import { longOrder, matchColumn, optionOrder, slotOrder } from "@/lib/generator";
 import { formatMinutes, roman, SET_NAMES, titles, type SchoolDetails } from "@/lib/school";
 import { PAPER_CSS } from "./paperStyles";
 import type { PaperLang } from "@/lib/pageSetup";
@@ -195,6 +195,15 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
           );
         })}
       </ol>
+      {(() => {
+        const col = matchColumn(s, set, paper.seed, (id) => index.get(id));
+        return col ? (
+          <p className="p-colb">
+            {isUr ? <Ur s={`کالم (ب): ${col.map((a) => ur(a) ?? a).join(" · ")}`} /> : <><b>Column B:</b> {col.join(" · ")}</>}
+            {isBoth && <Ur s={`کالم (ب): ${col.map((a) => ur(a) ?? a).join(" · ")}`} block />}
+          </p>
+        ) : null;
+      })()}
     </section>
   );
 
@@ -448,7 +457,7 @@ export function PaperView({ paper, index, school, set, subjectLabel, showKey, on
         <div className={objective.length ? "break psubj" : "psubj"}>
           {objective.length > 0 ? header("Subjective") : header()}
           <div className="p-part">
-            {dual("Part II: Subjective", UR.subjective)}
+            {dual(objective.length ? "Part II: Subjective" : "Subjective", UR.subjective)}
             <span>{isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`}</span>
           </div>
           {isLang ? shorts.map(langTask) : (

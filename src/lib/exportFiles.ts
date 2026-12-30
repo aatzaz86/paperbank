@@ -2,7 +2,7 @@
 // PDF: the browser draws the paper (so Urdu letters join correctly), we cut it into pages between questions.
 // Word: built from the paper itself, so teachers can edit it in MS Word.
 import type { Paper, PaperSection, QItem } from "./types";
-import { longOrder, optionOrder, slotOrder } from "./generator";
+import { longOrder, matchColumn, optionOrder, slotOrder } from "./generator";
 import { formatMinutes, SET_NAMES, titles, type SchoolDetails } from "./school";
 import { contentHeightPx, contentWidthPx, FONT_PX, MARGIN_MM, PAGE_MM, type PageSetup, type PaperLang } from "./pageSetup";
 import { longAttemptOf, longOneTitle, splitLtr, UR, UR_LETTERS, urClass, urLongNote, urLongOneTitle, urMinutes, urShortTitle, urSubject } from "./paperLang";
@@ -417,7 +417,7 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
   const romanNo = (n: number) => ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi"][n] ?? String(n + 1);
   if (shorts.length || longs.length) {
     if (objective.length) body.push(...header(true));
-    body.push(...heading("Part II: Subjective", UR.subjective, isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`));
+    body.push(...heading(objective.length ? "Part II: Subjective" : "Subjective", UR.subjective, isUr ? `${UR.time}: ${urMinutes(paper.time.subjective_min)} · ${UR.marks}: ${subjMarks}` : `Time: ${formatMinutes(paper.time.subjective_min)} · Marks: ${subjMarks}`));
     if (shorts.length) body.push(...heading("Section I", UR.sectionI));
     for (const s of shorts) {
       body.push(...heading(`${s.id.replace("Q", "")}. ${s.title}`, `${s.id.replace("Q", "")}. ${s.titleUr ?? urShortTitle(s.attempt)}`, marksOf(s)));
@@ -425,6 +425,11 @@ export async function paperDocx(inp: DocxInput): Promise<Blob> {
         const q = sl.pick ? index.get(sl.pick) : undefined;
         if (q) body.push(...qParas(`(${romanNo(n)}) `, q.q, { indent: 280 }));
       });
+      const col = matchColumn(s, set, paper.seed, (id) => index.get(id));
+      if (col) {
+        if (!isUr) body.push(P([enRun("Column B: ", { bold: true }), enRun(col.join(" · "))], { indent: 280, after: isBoth ? 0 : 60 }));
+        if (isUr || isBoth) body.push(P([...urRuns("کالم (ب): ", { bold: true }), ...urRuns(col.map((a) => ur(a) ?? a).join(" · "))], { rtl: true, align: "right", indent: isUr ? 280 : undefined }));
+      }
     }
     if (longs.length && paper.longAsOne) {
       // one question with parts (i), (ii)... (Pakistan Studies board pattern)
