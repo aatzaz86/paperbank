@@ -146,6 +146,8 @@ export interface BoardPattern {
   strict_units?: boolean;
   /** Language paper written in Urdu: prints in Urdu, right to left. */
   print_lang?: "ur";
+  /** Task paper: attempt only some of these questions (BBISE Urdu 9: any four of Q3-Q7); the rest are left out of the total. */
+  task_choice?: { of: string[]; attempt: number };
 }
 
 // ---- Generated paper

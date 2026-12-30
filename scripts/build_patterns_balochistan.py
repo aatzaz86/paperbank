@@ -90,61 +90,61 @@ ISL9_UNITS = [(1, "قرآن مجید"), (2, "الحدیث"), (3, "ایمانیا
               (5, "اخلاق و آداب"), (6, "مشاہیرِ اسلام")]
 
 
+def _tsec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
+    s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
+         "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
+    if head: s["head"] = head
+    return s
+
+
 def isl9():
-    # BBISE Quetta SSC-I Islamiat (Lazmi): 100 marks, task paper printed in Urdu.
-    # A: 20 MCQ x1. Q2: 12 short x3 = 36. Q3-Q5: 3 detailed (ERQ) OR-pairs x10 = 30.
-    # Q6(a,b): 2 ahadith x7 (2+3+2) = 14. Total = 20+36+30+14 = 100.
-    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
-        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
-             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
-        if head: s["head"] = head
-        return s
-    mcq = [("imcq", [u], n) for u, n in {1: 4, 2: 3, 3: 4, 4: 4, 5: 3, 6: 2}.items()]
-    srq = [("isrq", [u], n) for u, n in {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2}.items()]
+    # BBISE Quetta SSC-I Islamiat (Lazmi) official model paper (new syllabus 2026): 100 marks, 3 hours, printed in Urdu.
+    # Part I: 19 MCQ x1. Part II: any 17 of 21 short x3 = 51. Part III: Q3-Q7, each one of two x6 = 30.
+    # (Until Dec 2026 this was 20 MCQ + 12 short + 3 detailed x10 + two ahadith.)
+    mcq = [("imcq", [u], n) for u, n in {1: 2, 2: 1, 3: 1, 4: 4, 5: 8, 6: 3}.items()]
+    srq = [("isrq", [u], n) for u, n in {1: 2, 2: 1, 3: 5, 4: 3, 5: 8, 6: 2}.items()]
     secs = [
-        sec("A", "سوال نمبر ۱:", mcq, 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
-        sec("Q2", "سوال نمبر ۲:", srq, 3, 12, 12, "list", "تمام سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
-        sec("Q3", "سوال نمبر ۳:", [("ierq", [3], 1), ("ierq", [5], 1)], 10, 2, 1, "or", "", "حصہ سوم (تفصیلی سوالات: ہر سوال میں کسی ایک کا جواب دیں)"),
-        sec("Q4", "سوال نمبر ۴:", [("ierq", [4], 1), ("ierq", [1], 1)], 10, 2, 1, "or", ""),
-        sec("Q5", "سوال نمبر ۵:", [("ierq", [5, 3], 1), ("ierq", [6, 1], 1)], 10, 2, 1, "or", ""),
-        sec("Q6a", "سوال نمبر ۶: (الف)", [("ihadith", [2], 1)], 7, 1, 1, "passage", "درج ذیل حدیثِ مبارکہ کو غور سے پڑھیں اور سوالات کے جوابات دیں۔", "حصہ چہارم"),
-        sec("Q6b", "(ب)", [("ihadith", [2], 1)], 7, 1, 1, "passage", "درج ذیل حدیثِ مبارکہ کو غور سے پڑھیں اور سوالات کے جوابات دیں۔"),
+        _tsec("A", "سوال نمبر ۱:", mcq, 1, 19, 19, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        _tsec("Q2", "سوال نمبر ۲:", srq, 3, 21, 17, "list", "درج ذیل میں سے کوئی سے سترہ (17) سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        _tsec("Q3", "سوال نمبر ۳:", [("ierq", [4], 1), ("ierq", [6], 1)], 6, 2, 1, "or", "", "حصہ سوم (ہر سوال کے دو متبادل دیے گئے ہیں، صرف ایک متبادل حل کریں۔ ہر سوال کے چھ نمبر)"),
+        _tsec("Q4", "سوال نمبر ۴:", [("ierq", [3], 1), ("ierq", [3], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q5", "سوال نمبر ۵:", [("ierq", [5], 1), ("ierq", [5], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q6", "سوال نمبر ۶:", [("ierq", [2], 1), ("ierq", [2], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q7", "سوال نمبر ۷:", [("ierq", [2], 1), ("ierq", [5], 1)], 6, 2, 1, "or", ""),
     ]
     assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
     return {"subject": "islamiat", "label": "Islamiat", "class": 9, "total": 100, "strict_units": True, "print_lang": "ur",
-            "time": {"objective_min": 30, "subjective_min": 150},
-            "source": "BBISE Quetta SSC-I Islamiat (Lazmi); BTBB Islamiat 9 (National Curriculum 2022-23)",
+            "time": {"objective_min": 25, "subjective_min": 155},
+            "source": "BBISE Quetta SSC-I Islamiat model paper (new syllabus 2026); BTBB Islamiat 9 (National Curriculum 2022-23)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in ISL9_UNITS], "sections": secs,
-            "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: ۱۲ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: ۳ تفصیلی سوالات (ہر ایک میں انتخاب، ۱۰ نمبر)۔ حصہ چہارم: دو احادیث (ترجمہ، تشریح اور عملی پہلو)۔ پرچہ اردو میں چھپتا ہے۔"}
+            "syllabus_note": "The new BTBB Islamiat 9 book was not checked page by page. Questions follow the topics that BBISE's SSC-I model paper asks, grouped into six units; they are not the book's own lesson numbers.",
+            "notes": "کل ۱۰۰ نمبر، وقت تین گھنٹے۔ حصہ اول: ۱۹ معروضی سوالات۔ حصہ دوم: ۲۱ میں سے کوئی سے ۱۷ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: پانچ سوالات، ہر سوال کے دو متبادل، ایک حل کریں (ہر ایک ۶ نمبر)۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
-UR9_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+UR9_UNITS = [(1, "نثر (اسباق اور مصنفین)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
 
 
 def urdu9():
-    # BBISE Quetta SSC-I Urdu: 75 marks, task paper printed in Urdu (curriculum-based, unseen texts).
-    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
-        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
-             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
-        if head: s["head"] = head
-        return s
+    # BBISE Quetta SSC-I Urdu official model paper (new syllabus 2026): 75 marks, 3 hours, printed in Urdu.
+    # Part I: 15 MCQ x1. Part II: 12 short x3 = 36 (all compulsory). Part III: five questions Q3-Q7, each with two
+    # alternatives; the heading says 24 = 6 x 4, so any four are attempted (the paper's printed total is 75).
     secs = [
-        sec("A", "۱۔", [("umcq", [3], 15)], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
-        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 16, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔ (ہر سوال کے دو نمبر)", "حصہ دوم"),
-        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔ (ہر سوال کے دو نمبر)"),
-        sec("Q2c", "(ج)", [("ugram", [3], 4)], 2, 4, 4, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
-        sec("Q3", "۳۔", [("unasr", [1], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
-        sec("Q4", "۴۔", [("unazm", [2], 2)], 5, 2, 1, "or", "درج ذیل نظمیہ اشعار میں سے کسی ایک کی تشریح کریں۔"),
-        sec("Q5", "۵۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔"),
-        sec("Q6", "۶۔", [("aapbeeti", [4], 1), ("roodad", [4], 1)], 6, 2, 1, "or", ""),
-        sec("Q7", "۷۔", [("umazmoon", [4], 1), ("email", [4], 1)], 5, 2, 1, "or", ""),
+        _tsec("A", "۱۔", [("ulmcq", [1, 2], 5), ("umcq", [3], 10)], 1, 15, 15, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        _tsec("Q2", "۲۔", [("ulsq", [1, 2], 4), ("ugram", [3], 8)], 3, 12, 12, "list", "درج ذیل سوالات کے جوابات مختصراً تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        _tsec("Q3", "۳۔", [("unasr", [1], 2)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی سیاق و سباق کے حوالے سے تشریح کیجیے۔",
+              "حصہ سوم (کوئی سے چار سوالات حل کیجیے۔ ہر سوال کے چھ نمبر: 24 = 6x4)"),
+        _tsec("Q4", "۴۔", [("unazm", [2], 1), ("ughazal", [2], 1)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک شعر کی حوالے کے ساتھ تشریح کیجیے۔"),
+        _tsec("Q5", "۵۔", [("app", [4], 1), ("khat", [4], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q6", "۶۔", [("khaka", [4], 1), ("uistilah", [3], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q7", "۷۔", [("ukhulasa", [1], 1), ("umazmoon", [4], 1)], 6, 2, 1, "or", ""),
     ]
-    assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
     return {"subject": "urdu", "label": "Urdu", "class": 9, "total": 75, "strict_units": True, "print_lang": "ur",
             "time": {"objective_min": 20, "subjective_min": 160},
-            "source": "BBISE Quetta SSC-I Urdu; BTBB Urdu 9 (National Curriculum 2022-23); unseen texts",
+            "source": "BBISE Quetta SSC-I Urdu model paper (new syllabus 2026); BTBB Urdu 9 (National Curriculum 2022-23)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR9_UNITS], "sections": secs,
-            "notes": "کل ۷۵ نمبر۔ حصہ اول: ۱۵ معروضی سوالات (قواعد و ادبی اصطلاحات)۔ حصہ دوم: غیر درسی عبارت (۱۶)، اشعار پر سوالات (۱۰)، قواعد کے ۴ سوالات (۸)۔ حصہ سوم: ایک نثری عبارت، ایک نظمیہ اور ایک غزلیہ جز کی تشریح، آپ بیتی یا روداد، مضمون یا ای میل۔ پرچہ اردو میں چھپتا ہے اور متون غیر درسی ہیں۔"}
+            "task_choice": {"of": ["Q3", "Q4", "Q5", "Q6", "Q7"], "attempt": 4},
+            "syllabus_note": "The new BTBB Urdu 9 book's lessons could not be checked, so lesson questions here come only from well-known texts and Urdu literature; the rest are grammar, literary terms, explanation of prose and verse, and writing, as in BBISE's SSC-I model paper. Verses are classical.",
+            "notes": "کل ۷۵ نمبر، وقت تین گھنٹے۔ حصہ اول: ۱۵ معروضی سوالات۔ حصہ دوم: ۱۲ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: پانچ سوالات (ہر ایک میں دو متبادل) میں سے کوئی سے چار (ہر ایک ۶ نمبر): عبارت کی تشریح، شعر کی تشریح، درخواست یا خط، خاکہ یا ادبی اصطلاح، خلاصہ یا مضمون۔"}
 
 
 PS9_UNITS = [(1, "Ideological Basis of Pakistan"), (2, "Establishment of Pakistan"), (3, "Land of Pakistan"),
@@ -163,34 +163,28 @@ def ps9():
                          "BBISE Quetta SSC-I model paper (new syllabus 2026); BTBB Pakistan Studies 9 (National Curriculum 2022-23)")
 
 
-EN9_UNITS = [(1, "Reading: unseen passages"), (2, "Poetry: unseen extracts"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+EN9_UNITS = [(1, "Prose lessons"), (2, "Poems"), (3, "Grammar and vocabulary"), (4, "Writing and translation")]
 
 
 def eng9():
-    # BBISE Quetta SSC-I English: 75 marks, task paper (curriculum-based, unseen texts).
-    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
-        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
-             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
-        if head: s["head"] = head
-        return s
+    # BBISE Quetta SSC-I English official model paper (new syllabus 2026): 75 marks.
+    # Part I: 15 MCQ x1. Part II: any 12 of 15 short x3 = 36. Part III: Q3 poem OR stanza summary, Q4 letter OR dialogue,
+    # Q5 passage with five questions (compulsory), Q6 translation into Urdu OR into English; 6 marks each = 24.
     secs = [
-        sec("A", "1.", "fmcq", [3], 15, 1, 15, 15, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
-        sec("Q2", "2.", "fpassage", [1], 1, 18, 1, 1, "passage", "Read the following passage carefully and answer any FIVE questions including Question No. (i). Question (i) carries 6 marks (summary 5 + title 1); the rest carry 3 marks each.", "SECTION – B"),
-        sec("Q3a", "3. (a)", "fstanza", [2], 2, 3, 2, 1, "or", "Paraphrase any ONE of the following stanzas:"),
-        sec("Q3b", "(b)", "fpoemq", [2], 2, 6, 2, 1, "or", "Read the following stanza carefully and answer the questions given at the end (2 marks each):"),
-        sec("Q4a", "4. (a)", "ftrans", [3], 1, 4, 1, 1, "list", "Fill any FOUR of the blanks in the passage using appropriate transitional devices given in the bar."),
-        sec("Q4b", "(b)", "fsent", [3], 8, 1, 8, 6, "list", "Attempt any SIX of the given sentences as per the direction given in the bracket."),
-        sec("Q4c", "(c)", "punct", [3], 1, 3, 1, 1, "list", "Punctuate the following para/line(s). Spot at least six mistakes and rewrite after correcting them."),
-        sec("Q5", "5.", "letter", [4], 2, 8, 2, 1, "or", "Write a letter/application on ONE of the following:", "SECTION – C"),
-        sec("Q6", "6.", "paragraph", [4], 2, 6, 2, 1, "or", "Write a paragraph of about 80 to 100 words on any ONE of the following topics:"),
-        sec("Q7", "7.", "dialogue", [4], 2, 6, 2, 1, "or", "Write a dialogue on ONE of the following (at least six sets of conversation; setting in brackets):"),
+        _tsec("A", "1.", [("lmcq", [1, 2], 6), ("fmcq", [3], 9)], 1, 15, 15, "mcq", "Choose the correct option. Each question carries 1 mark.", "PART – I", "objective", "mcq"),
+        _tsec("Q2", "2.", [("lsq", [1, 2], 7), ("gsq", [3], 8)], 3, 15, 12, "list", "Briefly state the answers of any TWELVE of the following. (3 marks each)", "PART – II"),
+        _tsec("Q3", "3.", [("poem", [2], 1), ("stanza", [2], 1)], 6, 2, 1, "or", "Write the summary of the poem OR of the stanza given below.", "PART – III"),
+        _tsec("Q4", "4.", [("letter", [4], 1), ("dialogue", [4], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q5", "5.", [("fpassage", [1], 1)], 6, 1, 1, "passage", "Read the following passage carefully and answer the questions given at the end."),
+        _tsec("Q6", "6.", [("tourdu", [4], 1), ("toenglish", [4], 1)], 6, 2, 1, "or", ""),
     ]
     assert sum(x["marks_each"] * x["attempt"] for x in secs) == 75
     return {"subject": "english", "label": "English", "class": 9, "total": 75, "strict_units": True,
             "time": {"objective_min": 20, "subjective_min": 160},
-            "source": "BBISE Quetta SSC-I English; BTBB English 9 (National Curriculum 2022-23); unseen texts",
+            "source": "BBISE Quetta SSC-I English model paper (new syllabus 2026); BTBB English 9 (National Curriculum 2022-23)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs,
-            "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage with summary and questions (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based, not textbook-based: passages and stanzas are unseen."}
+            "syllabus_note": "The new BTBB English 9 book is not online, so lesson questions cover only lessons named in BBISE's SSC-I model paper whose texts we know (Hazrat Bilal, the glass of water, From a Railway Carriage) and general topics; the rest are grammar, writing and translation, as in the model paper. Passages are original.",
+            "notes": "Total 75 marks. Part I: 15 MCQs. Part II: any 12 of 15 short questions, 3 marks each. Part III: summary of a poem or a stanza (6), letter or dialogue (6), passage with five questions (6), translation into Urdu or into English (6)."}
 
 
 # ═══════════════════════ CLASS 10 (National Curriculum 2006 edition, currently prescribed) ═══════════════════════
@@ -257,6 +251,9 @@ def isl10():
             "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: ۱۲ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: ۳ تفصیلی سوالات (ہر ایک میں انتخاب، ۱۰ نمبر)۔ حصہ چہارم: دو احادیث۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
+EN10_UNITS = [(1, "Reading: unseen passages"), (2, "Poetry: unseen extracts"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+
+
 def eng10():
     # BBISE Quetta SSC-II English: 75 marks, task paper (curriculum-based, unseen texts). Same layout as eng9().
     def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
@@ -280,7 +277,7 @@ def eng10():
     return {"subject": "english", "label": "English", "class": 10, "total": 75, "strict_units": True,
             "time": {"objective_min": 20, "subjective_min": 160},
             "source": "BBISE Quetta SSC-II English; BTBB English 10 (National Curriculum 2006 edition, currently prescribed); unseen texts",
-            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN9_UNITS], "sections": secs,
+            "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN10_UNITS], "sections": secs,
             "notes": "Total 75 marks. Section A: 15 MCQs (vocabulary and grammar). Section B: unseen passage (18), stanza paraphrase (3) and stanza questions (6), transitional devices (4), sentences as directed (6), punctuation (3). Section C: letter/application (8), paragraph (6), dialogue (6). The paper is curriculum-based: passages and stanzas are unseen."}
 
 
@@ -411,42 +408,47 @@ M11_UNITS = [(1, "Complex Numbers"), (2, "Matrices and Determinants"), (3, "Sequ
 
 
 def math11():
-    # BBISE Quetta HSSC-I Mathematics: 100 marks. A: 20 MCQs. B: any 20 of 24 short x2 = 40.
-    # C: any 4 of 6 long (whole 10-mark questions) = 40. (English medium.)
-    mcq = {1: 2, 2: 2, 3: 2, 4: 1, 5: 2, 6: 2, 7: 1, 8: 2, 9: 2, 10: 1, 11: 1, 12: 2}
-    short = {c: 2 for c in range(1, 13)}
-    return chapter_paper("mathematics", "Mathematics", 11, M11_UNITS, 100, mcq, short, 24, 20, 2,
-                         [[1], [3], [5], [6], [9], [12]], 4, 10,
-                         "BBISE Quetta HSSC-I model paper; BTBB Mathematics Grade 11 (National Curriculum 2022-23)")
+    # BBISE Quetta HSSC-I Mathematics official model paper (National Curriculum 2022-23): 100 marks, 3 hours, English.
+    # Section I: 19 MCQ x1. Section II: any 17 of 21 short x3 = 51. Section III: Q3-Q7, each one of two x6 = 30.
+    # Alternatives as in the model paper: Q3 complex numbers | matrices (Cramer), Q4 sequences | series, Q5 induction |
+    # binomial, Q6 polynomials | vectors, Q7 trigonometric identities | trigonometric equations.
+    # (Was 20 MCQ + 20 of 24 x2 + 4 of 6 x10 until Dec 2026.)
+    p = blocks_paper("mathematics", "Mathematics", 11, M11_UNITS, 100,
+                     {1: 2, 2: 2, 3: 2, 4: 1, 5: 2, 6: 1, 7: 1, 8: 2, 9: 2, 10: 1, 11: 2, 12: 1},
+                     [dict(**{"from": {1: 2, 2: 2, 3: 2, 4: 2, 5: 3, 6: 2, 7: 2, 8: 2, 9: 1, 10: 1, 11: 1, 12: 1}}, attempt=17, marks=3,
+                           title="Attempt any SEVENTEEN (17) questions. Answer concisely with relevant explanation.")],
+                     [dict(groups=[[1], [2]], attempt=1, marks=6), dict(groups=[[3], [4]], attempt=1, marks=6),
+                      dict(groups=[[6], [6]], attempt=1, marks=6), dict(groups=[[7], [8]], attempt=1, marks=6),
+                      dict(groups=[[9], [12]], attempt=1, marks=6)],
+                     "BBISE Quetta HSSC-I Mathematics model paper; BTBB Mathematics Grade 11 (National Curriculum 2022-23)", time=(25, 155))
+    p["notes"] = "Total 100 marks, 3 hours. Section I: 19 MCQs. Section II: any 17 of 21 short questions, 3 marks each. Section III: five questions, attempt one of the two alternatives in each, 6 marks each. English only."
+    return p
 
 
-EN11_UNITS = [(1, "Reading: unseen passages"), (2, "Poetry: unseen extracts"), (3, "Vocabulary and Grammar"), (4, "Writing")]
+EN11_UNITS = [(1, "Prose lessons"), (2, "Poems"), (3, "Grammar"), (4, "Writing")]
 
 
 def eng11():
-    # BBISE Quetta HSSC-I English: 100 marks, task paper (curriculum-based, unseen texts). English medium.
-    def sec(id, label, kind, units, n, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
-        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
-             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": kind, "units": units, "n": n}]}
-        if head: s["head"] = head
-        return s
+    # BBISE Quetta HSSC-I English official model paper (National Curriculum 2022-23): 100 marks, 3 hours.
+    # Section I: 19 MCQ x1 (textbook + grammar). Section II: any 17 of 20 short x3 = 51 (16 textbook + 4 grammar).
+    # Section III: Q3-Q7, each one of two x6 = 30: essay | paragraph, letter | email, story | critical review,
+    # precis | reflective paragraph, dialogue | error correction.
     secs = [
-        sec("A", "1.", "fmcq", [3], 20, 1, 20, 20, "mcq", "Choose the correct option. Each question carries 1 mark.", "SECTION – A", "objective", "mcq"),
-        sec("Q2", "2.", "fpassage", [1], 1, 20, 1, 1, "passage", "Read the following passage carefully and answer the questions given at the end. (summary and comprehension)", "SECTION – B"),
-        sec("Q3a", "3. (a)", "fstanza", [2], 2, 5, 2, 1, "or", "Paraphrase any ONE of the following stanzas:"),
-        sec("Q3b", "(b)", "fpoemq", [2], 2, 10, 2, 1, "or", "Read the following stanza carefully and answer the questions given at the end:"),
-        sec("Q4a", "4. (a)", "ftrans", [3], 1, 5, 1, 1, "list", "Fill any FOUR of the blanks in the passage using appropriate transitional devices given in the bar."),
-        sec("Q4b", "(b)", "fsent", [3], 10, 2, 10, 5, "list", "Attempt any FIVE of the given sentences as per the direction given in the bracket. (2 marks each)"),
-        sec("Q4c", "(c)", "punct", [3], 1, 5, 1, 1, "list", "Punctuate the following para/line(s)."),
-        sec("Q5", "5.", "letter", [4], 2, 10, 2, 1, "or", "Write a letter/application on ONE of the following:", "SECTION – C"),
-        sec("Q6", "6.", "essay", [4], 2, 15, 2, 1, "or", "Write an essay on ONE of the following topics:"),
+        _tsec("A", "1.", [("lmcq", [1, 2], 12), ("fmcq", [3], 7)], 1, 19, 19, "mcq", "Write the Question No. and the complete correct option on the answer script.", "SECTION – I", "objective", "mcq"),
+        _tsec("Q2", "2.", [("lsq", [1, 2], 16), ("gsq", [3], 4)], 3, 20, 17, "list", "Attempt any SEVENTEEN (17) questions. Answer concisely with relevant explanation. (3 marks each)", "SECTION – II"),
+        _tsec("Q3", "3.", [("essay", [4], 1), ("paragraph", [4], 1)], 6, 2, 1, "or", "", "SECTION – III (Each question has two alternatives. Attempt only one alternative from each question. 6 marks each)"),
+        _tsec("Q4", "4.", [("letter", [4], 1), ("femail", [4], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q5", "5.", [("story", [4], 1), ("review", [1, 2], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q6", "6.", [("precis", [4], 1), ("rpara", [4], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q7", "7.", [("dialogue", [4], 1), ("errcorr", [3], 1)], 6, 2, 1, "or", ""),
     ]
     assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
     return {"subject": "english", "label": "English", "class": 11, "total": 100, "strict_units": True,
             "time": {"objective_min": 20, "subjective_min": 160},
-            "source": "BBISE Quetta HSSC-I English; BTBB English Grade 11 (National Curriculum 2022-23); unseen texts",
+            "source": "BBISE Quetta HSSC-I English model paper; BTBB English Grade 11 (National Curriculum 2022-23)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in EN11_UNITS], "sections": secs,
-            "notes": "Total 100 marks. Section A: 20 MCQs. Section B: unseen passage (20), stanza paraphrase (5), stanza questions (10), transitional devices (5), sentences as directed (10), punctuation (5). Section C: letter/application (10), essay (15). The paper is curriculum-based: passages and stanzas are unseen."}
+            "syllabus_note": "The new BTBB English Grade 11 book is not online, so lesson questions cover only the lessons named in BBISE's HSSC-I model paper whose texts we know: Of Studies, A Handful of Clay, The Last Leaf, The Lottery Ticket, A Poison Tree, Nature and Youth and Age. Other lessons of the book have no questions yet.",
+            "notes": "Total 100 marks, 3 hours. Section I: 19 MCQs (lessons and grammar). Section II: any 17 of 20 short questions, 3 marks each. Section III: five questions with two alternatives each, 6 marks: essay or paragraph, letter or email, story or critical review, précis or reflective paragraph, dialogue or error correction."}
 
 
 ISL11_UNITS = [(1, "القرآن و الحدیث"), (2, "ایمانیات و عبادات"), (3, "سیرتِ طیبہ"), (4, "اخلاق و آداب"),
@@ -454,27 +456,24 @@ ISL11_UNITS = [(1, "القرآن و الحدیث"), (2, "ایمانیات و ع�
 
 
 def isl11():
-    # BBISE Quetta HSSC-I Islamiat (Lazmi): 50 marks, task paper printed in Urdu.
-    # A: 10 MCQ. Q2: any 6 of 9 short x4 = 24. Q3, Q4: two detailed (ERQ) OR-pairs x8 = 16. Total = 50.
-    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
-        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
-             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
-        if head: s["head"] = head
-        return s
-    mcq = [("imcq", [u], n) for u, n in {1: 2, 2: 2, 3: 1, 4: 1, 5: 1, 6: 2, 7: 1}.items()]
-    srq = [("isrq", [u], n) for u, n in {1: 1, 2: 2, 3: 1, 4: 1, 5: 1, 6: 2, 7: 1}.items()]
+    # BBISE Quetta HSSC-I Islamic Education official model paper: 50 marks, 2 hours, printed in Urdu.
+    # Section I: 11 MCQ x1. Section II: any 8 of 12 short x3 = 24. Section III: Q3-Q5, each one of two x5 = 15.
+    mcq = [("imcq", [u], n) for u, n in {1: 3, 2: 2, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1}.items()]
+    srq = [("isrq", [u], n) for u, n in {1: 2, 2: 2, 3: 2, 4: 1, 5: 2, 6: 2, 7: 1}.items()]
     secs = [
-        sec("A", "سوال نمبر ۱:", mcq, 1, 10, 10, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
-        sec("Q2", "سوال نمبر ۲:", srq, 4, 9, 6, "list", "درج ذیل میں سے کسی چھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے چار نمبر)", "حصہ دوم"),
-        sec("Q3", "سوال نمبر ۳:", [("ierq", [2], 1), ("ierq", [3], 1)], 8, 2, 1, "or", "درج ذیل میں سے کسی ایک کا تفصیلی جواب دیں۔", "حصہ سوم"),
-        sec("Q4", "سوال نمبر ۴:", [("ierq", [5], 1), ("ierq", [6], 1)], 8, 2, 1, "or", "درج ذیل میں سے کسی ایک کا تفصیلی جواب دیں۔"),
+        _tsec("A", "سوال نمبر ۱:", mcq, 1, 11, 11, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        _tsec("Q2", "سوال نمبر ۲:", srq, 3, 12, 8, "list", "درج ذیل میں سے کوئی سے آٹھ سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        _tsec("Q3", "سوال نمبر ۳:", [("ierq", [1], 1), ("ierq", [1], 1)], 5, 2, 1, "or", "", "حصہ سوم (ہر سوال کے دو متبادل دیے گئے ہیں، صرف ایک متبادل حل کریں۔ ہر سوال کے پانچ نمبر)"),
+        _tsec("Q4", "سوال نمبر ۴:", [("ierq", [3], 1), ("ierq", [2], 1)], 5, 2, 1, "or", ""),
+        _tsec("Q5", "سوال نمبر ۵:", [("ierq", [5], 1), ("ierq", [7], 1)], 5, 2, 1, "or", ""),
     ]
     assert sum(x["marks_each"] * x["attempt"] for x in secs) == 50
     return {"subject": "islamiat", "label": "Islamiat", "class": 11, "total": 50, "strict_units": True, "print_lang": "ur",
             "time": {"objective_min": 15, "subjective_min": 105},
-            "source": "BBISE Quetta HSSC-I Islamiat (Lazmi); BTBB Islamiat Grade 11 (National Curriculum 2022-23)",
+            "source": "BBISE Quetta HSSC-I Islamic Education model paper; BTBB Islamiat Grade 11 (National Curriculum 2022-23)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in ISL11_UNITS], "sections": secs,
-            "notes": "کل ۵۰ نمبر۔ حصہ اول: ۱۰ معروضی سوالات۔ حصہ دوم: کسی چھ مختصر سوالات (ہر ایک ۴ نمبر)۔ حصہ سوم: دو تفصیلی سوالات (ہر ایک میں انتخاب، ۸ نمبر)۔ پرچہ اردو میں چھپتا ہے۔"}
+            "syllabus_note": "The new BTBB Islamiat Grade 11 book was not checked page by page. Questions follow the topics that BBISE's HSSC-I model paper asks, grouped into seven units; they are not the book's own lesson numbers.",
+            "notes": "کل ۵۰ نمبر، وقت دو گھنٹے۔ حصہ اول: ۱۱ معروضی سوالات۔ حصہ دوم: ۱۲ میں سے کوئی سے ۸ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: تین سوالات، ہر سوال کے دو متبادل، ایک حل کریں (ہر ایک ۵ نمبر)۔ پرچہ اردو میں چھپتا ہے۔"}
 
 
 PH11_UNITS = [(1, "Measurements"), (2, "Vectors and Scalar Quantities"), (3, "Mechanics"), (4, "Rotational Motion"),
@@ -497,33 +496,30 @@ def phys11():
     return p
 
 
-UR11_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
+UR11_UNITS = [(1, "نثر (اسباق اور مصنفین)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]
 
 
 def urdu11():
-    # BBISE Quetta HSSC-I Urdu: 100 marks, task paper printed in Urdu (curriculum-based, unseen texts).
-    def sec(id, label, picks, marks, given, attempt, style, title, head=None, part="subjective", base="short"):
-        s = {"id": id, "label": label, "part": part, "type": "task", "base": base, "style": style, "title": title,
-             "marks_each": marks, "given": given, "attempt": attempt, "pick": [{"kind": k, "units": u, "n": n} for k, u, n in picks]}
-        if head: s["head"] = head
-        return s
+    # BBISE Quetta HSSC-I Urdu official model paper: 100 marks, 3 hours, printed in Urdu.
+    # Section I: 19 MCQ x1. Section II: any 17 of 22 short x3 = 51. Section III: Q3 summary with title, Q4 prose explanation
+    # (one of two), Q5 nazm OR ghazal couplet, Q6 application OR letter, Q7 dialogue OR report; 6 marks each = 30.
     secs = [
-        sec("A", "۱۔", [("umcq", [3], 20)], 1, 20, 20, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
-        sec("Q2a", "۲۔ (الف)", [("upassage", [1], 1)], 20, 1, 1, "passage", "درج ذیل عبارت کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیں۔", "حصہ دوم"),
-        sec("Q2b", "(ب)", [("upoemq", [2], 1)], 10, 1, 1, "passage", "درج ذیل اشعار کو غور سے پڑھیں اور نیچے دیے گئے سوالات کے جوابات لکھیے۔"),
-        sec("Q2c", "(ج)", [("ugram", [3], 5)], 2, 5, 5, "list", "درج ذیل اجزا کے جوابات لکھیں۔"),
-        sec("Q3", "۳۔", [("unasr", [1], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی تشریح کریں۔", "حصہ سوم"),
-        sec("Q4", "۴۔", [("unazm", [2], 2)], 5, 2, 1, "or", "درج ذیل نظمیہ اشعار میں سے کسی ایک کی تشریح کریں۔"),
-        sec("Q5", "۵۔", [("ughazal", [2], 2)], 5, 2, 1, "or", "درج ذیل میں سے کسی ایک غزلیہ جز کی تشریح کیجیے۔"),
-        sec("Q6", "۶۔", [("aapbeeti", [4], 1), ("roodad", [4], 1)], 10, 2, 1, "or", ""),
-        sec("Q7", "۷۔", [("umazmoon", [4], 1), ("email", [4], 1)], 15, 2, 1, "or", ""),
+        _tsec("A", "۱۔", [("ulmcq", [1, 2], 9), ("umcq", [3], 10)], 1, 19, 19, "mcq", "درست جواب کا انتخاب کیجیے۔ ہر جز کا ایک نمبر ہے۔", "حصہ اول", "objective", "mcq"),
+        _tsec("Q2", "۲۔", [("ulsq", [1, 2], 12), ("ugram", [3], 10)], 3, 22, 17, "list", "درج ذیل میں سے کوئی سے سترہ (17) سوالات کے مختصر جوابات تحریر کیجیے۔ (ہر سوال کے تین نمبر)", "حصہ دوم"),
+        _tsec("Q3", "۳۔", [("ukhulasa", [1], 1)], 6, 1, 1, "list", "درج ذیل عبارت کا خلاصہ لکھیے اور مناسب عنوان تجویز کیجیے۔",
+              "حصہ سوم (سوال ۴ تا ۷: ہر سوال کے دو متبادل دیے گئے ہیں، صرف ایک متبادل حل کریں۔ ہر سوال کے چھ نمبر)"),
+        _tsec("Q4", "۴۔", [("unasr", [1], 2)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک عبارت کی سیاق و سباق کے حوالے سے تشریح کیجیے۔"),
+        _tsec("Q5", "۵۔", [("unazm", [2], 1), ("ughazal", [2], 1)], 6, 2, 1, "or", "درج ذیل میں سے کسی ایک شعر کی حوالے کے ساتھ تشریح کیجیے۔"),
+        _tsec("Q6", "۶۔", [("app", [4], 1), ("khat", [4], 1)], 6, 2, 1, "or", ""),
+        _tsec("Q7", "۷۔", [("mukalma", [4], 1), ("roodad", [4], 1)], 6, 2, 1, "or", ""),
     ]
     assert sum(x["marks_each"] * x["attempt"] for x in secs) == 100
     return {"subject": "urdu", "label": "Urdu", "class": 11, "total": 100, "strict_units": True, "print_lang": "ur",
             "time": {"objective_min": 20, "subjective_min": 160},
-            "source": "BBISE Quetta HSSC-I Urdu; BTBB Urdu Grade 11 (National Curriculum 2022-23); unseen texts",
+            "source": "BBISE Quetta HSSC-I Urdu model paper; BTBB Urdu Grade 11 (National Curriculum 2022-23)",
             "chapters": [{"no": n, "name": t, "excluded": False} for n, t in UR11_UNITS], "sections": secs,
-            "notes": "کل ۱۰۰ نمبر۔ حصہ اول: ۲۰ معروضی سوالات۔ حصہ دوم: غیر درسی عبارت (۲۰)، اشعار پر سوالات (۱۰)، قواعد کے ۵ سوالات (۱۰)۔ حصہ سوم: تشریحات، روداد/آپ بیتی اور مضمون/خط۔ پرچہ اردو میں، متون غیر درسی۔"}
+            "syllabus_note": "The new BTBB Urdu Grade 11 book is not online, so lesson questions cover only well-known lessons that BBISE's HSSC-I model paper names (عیدگاہ، نیا قانون، چارپائی، غالب کے خطوط، سیرت النبی ﷺ، آنگن); the rest are grammar, literary terms, explanation of prose and classical verse, and writing.",
+            "notes": "کل ۱۰۰ نمبر، وقت تین گھنٹے۔ حصہ اول: ۱۹ معروضی سوالات۔ حصہ دوم: ۲۲ میں سے کوئی سے ۱۷ مختصر سوالات (ہر ایک ۳ نمبر)۔ حصہ سوم: خلاصہ اور عنوان، عبارت کی تشریح، شعر کی تشریح، درخواست یا خط، مکالمہ یا روداد (ہر ایک ۶ نمبر)۔"}
 
 
 CS10_UNITS = [(1, "Problem Solving"), (2, "Programming in C"), (3, "Input / Output Handling"), (4, "Control Structures"),

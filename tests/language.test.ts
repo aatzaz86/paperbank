@@ -11,7 +11,10 @@ for (const [subject, cls, board = "punjab"] of [["english", 6, "pctb"], ["urdu",
   const removed = pattern.chapters.filter((c) => c.excluded).map((c) => c.no);
   for (const i of cat.items) assert.ok(i.ch !== null && !removed.includes(i.ch), `${i.id} from a removed unit`);
   const tasks = pattern.sections.filter((s) => s.type === "task") as TaskSection[];
-  assert.equal(tasks.reduce((n, t) => n + t.attempt * t.marks_each, 0), pattern.total);
+  // "attempt any N of these questions" (BBISE Urdu 9): the questions left out are not in the total
+  const tc = pattern.task_choice;
+  const left = tc ? tasks.filter((t) => tc.of.includes(t.id)).map((t) => t.attempt * t.marks_each).sort((a, b) => a - b).slice(0, tc.of.length - tc.attempt).reduce((a, b) => a + b, 0) : 0;
+  assert.equal(tasks.reduce((n, t) => n + t.attempt * t.marks_each, 0) - left, pattern.total);
   const live = pattern.chapters.filter((c) => !c.excluded).map((c) => c.no);
   const halves = [live.slice(0, 4), live.slice(4), [live[0]], [live[5]]].filter((u) => u.length && u.every((x) => x !== undefined));
   for (let seed = 1; seed <= 40; seed++) {
@@ -40,7 +43,8 @@ for (const [subject, cls, board = "punjab"] of [["english", 6, "pctb"], ["urdu",
           const us = s.slots.map((sl) => cat.byId.get(sl.pick!)!.ch);
           if (!units) assert.equal(new Set(us).size, us.length, `${where}: two shers from one poem in ${s.id}`);
         }
-        if (subject === "english" && cls >= 9 && cls < 11 && board !== "kpk" && s.id === "Q4") {
+        // the poem to summarise and the stanza come from different poems (BBISE English 9: Q3; others: Q4)
+        if (subject === "english" && cls >= 9 && cls < 11 && board !== "kpk" && s.id === (board === "balochistan" && cls === 9 ? "Q3" : "Q4")) {
           const [a, b] = s.slots.map((sl) => cat.byId.get(sl.pick!)!);
           assert.notEqual(a.title, b.title, `${where}: summary and stanza from the same poem`);
         }

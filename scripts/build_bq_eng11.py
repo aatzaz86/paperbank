@@ -1,55 +1,38 @@
 # -*- coding: utf-8 -*-
 """Build the Balochistan (BTBB) English 11 (Grade XI) bank and topics from scripts/drafts/bq_eng11.py.
-BBISE Quetta HSSC-I English, 100 marks, task paper; curriculum-based with UNSEEN texts. English only.
-Units: 1 Reading, 2 Poetry, 3 Vocabulary and Grammar, 4 Writing."""
-import json, os, random, sys
+BBISE Quetta HSSC-I English model paper, 100 marks: 19 MCQ, any 17 of 20 short x3, then five questions with two
+alternatives x6 (essay | paragraph, letter | email, story | critical review, precis | reflective paragraph,
+dialogue | error correction). Units: 1 Prose lessons, 2 Poems, 3 Grammar, 4 Writing."""
+import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "drafts"))
+sys.path.insert(0, os.path.dirname(__file__))
 import bq_eng11 as e
-
-TOPIC = {"pos": "Parts of speech", "prep": "Prepositions", "article": "Articles", "tense": "Tenses",
-         "voice": "Voice and narration", "agree": "Subject-verb agreement", "conj": "Conjunctions and transitional devices",
-         "vocab": "Vocabulary: synonyms, antonyms, spelling, idioms"}
-SECS = {1: [("fpassage", "Unseen passages: summary and comprehension")],
-        2: [("fstanza", "Paraphrase of stanzas"), ("fpoemq", "Stanza-based questions")],
-        3: [("fmcq-" + k, v) for k, v in TOPIC.items()] + [("ftrans", "Transitional devices (fill in the blanks)"),
-            ("fsent", "Do as directed"), ("punct", "Punctuation of a paragraph")],
-        4: [("letter", "Letters and applications"), ("essay", "Essay writing"), ("dialogue", "Dialogue writing")]}
+from build_bq_eng_lessons import build, NOTE
 
 
-def build():
-    mcq, short = [], []
-    def S(kind, ch, q, ans, **extra):
-        short.append(dict(id=f"BQ11E-S{len(short)+1:03d}", kind=kind, ch=ch, sec=kind, page=0, diff="medium", status="draft", q=q, ans=ans, **extra))
-    for topic, q, opts, why in e.MCQ:
-        assert len(opts) == 4 and len(set(opts)) == 4 and topic in TOPIC, q
-        o = opts[:]; random.Random(f"BQE11-{q}").shuffle(o)
-        mcq.append(dict(id=f"BQ11E-M{len(mcq)+1:03d}", kind="fmcq", ch=3, sec="fmcq-" + topic, page=0, diff="medium", status="draft",
-                        q=q, o=o, a=o.index(opts[0]), why=why))
-    for title, text, qs, ans in e.PASSAGES:
-        assert len(qs) == 5 and 200 <= len(text.split()) <= 420, (title, len(text.split()))
-        S("fpassage", 1, text, ans, qs=qs, title=title)
-    for title, poet, lines, ans in e.STANZAS:
-        S("fstanza", 2, lines, f"\u201c{title}\u201d by {poet}. {ans}", title=title)
-    for title, poet, lines, qs, ans in e.POEMQ:
-        S("fpoemq", 2, lines, f"\u201c{title}\u201d by {poet}. {ans}", qs=qs, title=title)
-    for words, text, ans in e.TRANS:
-        assert text.count("______") == 5, text
-        S("ftrans", 3, f"[ {words} ]\n{text}", ans)
-    for q, ans in e.SENT: S("fsent", 3, q, ans)
-    for q, ans in e.PUNCT: S("punct", 3, q, ans)
-    for kind, rows in (("letter", e.LETTER), ("essay", e.ESSAY), ("dialogue", e.DIALOGUE)):
-        for q in rows:
-            S(kind, 4, q, "Answers will vary; check format, content, organisation and language.")
-    bank = dict(board="balochistan", **{"class": 11}, subject="english",
-                textbook="BBISE Quetta HSSC-I English; BTBB English Grade 11 (National Curriculum 2022-23); curriculum-based, unseen texts",
-                mcq=mcq, short=short, long=[])
-    json.dump(bank, open("src/data/banks/balochistan-11-english.json", "w"), indent=1, ensure_ascii=False)
-    topics = {str(ch): [dict(sec=s, label=f"{ch}.{i+1}", name=n, page=0, removed=False) for i, (s, n) in enumerate(secs)] for ch, secs in SECS.items()}
-    json.dump(dict(book="English Grade 11, Balochistan Board (curriculum-based, unseen texts)", chapters=topics),
-              open("src/data/topics-balochistan-11-english.json", "w"), indent=1)
-    from collections import Counter
-    print(len(mcq), "MCQs;", Counter(q["kind"] for q in short))
+def extra(S, ls):
+    for q in e.ESSAY + e.ESSAY11: S("essay", 4, "essay", q, NOTE)
+    for q in e.PARAGRAPH: S("paragraph", 4, "paragraph", q, NOTE)
+    for q in e.LETTER + e.LETTER11: S("letter", 4, "letter", q, NOTE)
+    for q in e.FEMAIL: S("femail", 4, "femail", q, NOTE)
+    for q in e.STORY: S("story", 4, "story", q, NOTE)
+    for q in e.REVIEW:
+        hit = [t for t in ls if t != "General" and t.lower() in q.lower()]
+        assert hit, q
+        u, sec = ls[hit[0]]
+        S("review", u, sec, q, NOTE)
+    for title, text, ans in e.PRECIS:
+        S("precis", 4, "precis", "Write a précis of the following passage and suggest a suitable title:\n" + text, ans, title=title)
+    for q in e.RPARA: S("rpara", 4, "rpara", q, NOTE)
+    for q in e.DIALOGUE + e.DIALOGUE11: S("dialogue", 4, "dialogue", q, NOTE)
+    for text, ans in e.ERRCORR:
+        S("errcorr", 3, "errcorr", "Correct the errors in the following paragraph and rewrite it:\n" + text, ans)
 
 
 if __name__ == "__main__":
-    build()
+    os.chdir(os.path.join(os.path.dirname(__file__), ".."))
+    build(e, 11, "BQ11E", extra,
+          [("essay", "Argumentative essays"), ("paragraph", "Informative paragraphs"), ("letter", "Letters"), ("femail", "Formal emails"),
+           ("story", "Story writing"), ("precis", "Précis writing"), ("rpara", "Reflective paragraphs"), ("dialogue", "Dialogue writing")],
+          [("errcorr", "Error correction")],
+          "BBISE Quetta HSSC-I English model paper; BTBB English Grade 11 (National Curriculum 2022-23), book not online")

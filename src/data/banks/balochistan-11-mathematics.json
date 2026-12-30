@@ -26,7 +26,7 @@
    "ch": 1,
    "sec": "1.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The modulus of the complex number 3 + 4i is:",
    "o": [
     "25",
@@ -35,7 +35,7 @@
     "7"
    ],
    "a": 1,
-   "why": "|3+4i| = √(3²+4²) = √25 = 5.",
+   "why": "|3 + 4i| = √(3² + 4²) = √25 = 5.",
    "status": "draft"
   },
   {
@@ -43,16 +43,220 @@
    "ch": 1,
    "sec": "1.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The conjugate of (2 - 5i) is:",
+   "diff": "easy",
+   "q": "The conjugate of 2 - 5i is:",
    "o": [
     "-2 - 5i",
+    "2 + 5i",
     "5 - 2i",
-    "-2 + 5i",
-    "2 + 5i"
+    "-2 + 5i"
+   ],
+   "a": 1,
+   "why": "The conjugate keeps the real part and changes the sign of the imaginary part.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M04",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of i¹⁰¹ is:",
+   "o": [
+    "1",
+    "-1",
+    "i",
+    "-i"
+   ],
+   "a": 2,
+   "why": "101 = 4(25) + 1, so i¹⁰¹ = (i⁴)²⁵·i = i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of i⁻¹ is:",
+   "o": [
+    "i",
+    "-1",
+    "1",
+    "-i"
    ],
    "a": 3,
-   "why": "The conjugate changes the sign of the imaginary part.",
+   "why": "i⁻¹ = 1/i = i/i² = i/(-1) = -i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The multiplicative inverse of 1 + i is:",
+   "o": [
+    "-1 - i",
+    "(1 - i)/2",
+    "1 - i",
+    "(1 + i)/2"
+   ],
+   "a": 1,
+   "why": "1/(1 + i) = (1 - i)/((1 + i)(1 - i)) = (1 - i)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M07",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The additive inverse of -3 + 2i is:",
+   "o": [
+    "2 - 3i",
+    "3 - 2i",
+    "-3 - 2i",
+    "3 + 2i"
+   ],
+   "a": 1,
+   "why": "z + (-z) = 0, so the additive inverse of -3 + 2i is 3 - 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M08",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If z = a + bi, then z·z̄ is equal to:",
+   "o": [
+    "a² - b²",
+    "a² + b²",
+    "a² + b² + 2abi",
+    "2abi"
+   ],
+   "a": 1,
+   "why": "(a + bi)(a - bi) = a² - b²i² = a² + b².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M09",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The sum of the three cube roots of unity is:",
+   "o": [
+    "0",
+    "3",
+    "1",
+    "-1"
+   ],
+   "a": 0,
+   "why": "1 + ω + ω² = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M10",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The product of the three cube roots of unity is:",
+   "o": [
+    "-1",
+    "ω",
+    "0",
+    "1"
+   ],
+   "a": 3,
+   "why": "1·ω·ω² = ω³ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M11",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If ω is a complex cube root of unity, then ω¹⁰⁰ equals:",
+   "o": [
+    "ω",
+    "1",
+    "ω²",
+    "-1"
+   ],
+   "a": 0,
+   "why": "100 = 3(33) + 1, so ω¹⁰⁰ = (ω³)³³·ω = ω.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M12",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "If ω is a complex cube root of unity, then (1 + ω²)⁴ equals:",
+   "o": [
+    "1",
+    "ω",
+    "ω²",
+    "-ω"
+   ],
+   "a": 1,
+   "why": "1 + ω² = -ω, so (1 + ω²)⁴ = (-ω)⁴ = ω⁴ = ω³·ω = ω.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M13",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The real part of (2 + i)² is:",
+   "o": [
+    "1",
+    "5",
+    "4",
+    "3"
+   ],
+   "a": 3,
+   "why": "(2 + i)² = 4 + 4i + i² = 3 + 4i; real part 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M14",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For any two complex numbers z₁ and z₂, |z₁z₂| is equal to:",
+   "o": [
+    "|z₁| + |z₂|",
+    "|z₁|·|z₂|",
+    "|z₁| - |z₂|",
+    "|z₁|/|z₂|"
+   ],
+   "a": 1,
+   "why": "The modulus of a product is the product of the moduli.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-M15",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "The argument of √3 + i is:",
+   "o": [
+    "2π/3",
+    "π/6",
+    "π/3",
+    "π/4"
+   ],
+   "a": 1,
+   "why": "tan θ = 1/√3 with the point in the first quadrant, so θ = π/6.",
    "status": "draft"
   },
   {
@@ -77,7 +281,7 @@
    "ch": 2,
    "sec": "2.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The determinant of [[2, 3], [1, 4]] is:",
    "o": [
     "2",
@@ -94,7 +298,7 @@
    "ch": 2,
    "sec": "2.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The order of a matrix with 3 rows and 2 columns is:",
    "o": [
     "5",
@@ -104,6 +308,193 @@
    ],
    "a": 1,
    "why": "Order = rows × columns = 3 × 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A is a 3 × 3 matrix and |A| = 4, then |2A| is:",
+   "o": [
+    "64",
+    "16",
+    "8",
+    "32"
+   ],
+   "a": 3,
+   "why": "|kA| = kⁿ|A| for an n × n matrix, so |2A| = 2³ × 4 = 32.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A square matrix A is invertible if and only if:",
+   "o": [
+    "|A| = 0",
+    "|A| ≠ 0",
+    "A is symmetric",
+    "A = Aᵗ"
+   ],
+   "a": 1,
+   "why": "A⁻¹ = adj A / |A| exists only when |A| ≠ 0 (A is non-singular).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The matrix [[2, k], [3, 6]] is singular when k equals:",
+   "o": [
+    "3",
+    "4",
+    "-4",
+    "2"
+   ],
+   "a": 1,
+   "why": "12 - 3k = 0 gives k = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "If two rows of a determinant are identical, its value is:",
+   "o": [
+    "0",
+    "1",
+    "-1",
+    "doubled"
+   ],
+   "a": 0,
+   "why": "A determinant with two equal rows vanishes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M08",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "For conformable matrices A and B, (AB)ᵗ is equal to:",
+   "o": [
+    "BA",
+    "AB",
+    "AᵗBᵗ",
+    "BᵗAᵗ"
+   ],
+   "a": 3,
+   "why": "The transpose of a product reverses the order.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "For invertible matrices A and B of the same order, (AB)⁻¹ is:",
+   "o": [
+    "(BA)ᵗ",
+    "B⁻¹A⁻¹",
+    "AB",
+    "A⁻¹B⁻¹"
+   ],
+   "a": 1,
+   "why": "(AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = I.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M10",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A square matrix A with Aᵗ = -A is called:",
+   "o": [
+    "Scalar",
+    "Skew-symmetric",
+    "Symmetric",
+    "Singular"
+   ],
+   "a": 1,
+   "why": "Aᵗ = -A defines a skew-symmetric matrix.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M11",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The inverse of [[2, 1], [5, 3]] is:",
+   "o": [
+    "[[-3, 1], [5, -2]]",
+    "[[3, 1], [5, 2]]",
+    "[[2, -1], [-5, 3]]",
+    "[[3, -1], [-5, 2]]"
+   ],
+   "a": 3,
+   "why": "|A| = 6 - 5 = 1, so A⁻¹ = adj A = [[3, -1], [-5, 2]].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M12",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If A is of order 2 × 3 and B is of order 3 × 4, the order of AB is:",
+   "o": [
+    "3 × 3",
+    "4 × 2",
+    "2 × 4",
+    "2 × 3"
+   ],
+   "a": 2,
+   "why": "(2 × 3)(3 × 4) gives 2 × 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M13",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Interchanging two rows of a determinant:",
+   "o": [
+    "leaves it unchanged",
+    "doubles it",
+    "makes it zero",
+    "changes its sign"
+   ],
+   "a": 3,
+   "why": "Swapping any two rows (or columns) multiplies the determinant by -1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-M14",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The determinant of [[1, 2, 3], [0, 4, 5], [0, 0, 6]] is:",
+   "o": [
+    "6",
+    "0",
+    "12",
+    "24"
+   ],
+   "a": 3,
+   "why": "For a triangular matrix the determinant is the product of the diagonal entries: 1 × 4 × 6 = 24.",
    "status": "draft"
   },
   {
@@ -120,7 +511,7 @@
     "Common ratio"
    ],
    "a": 0,
-   "why": "AP has a constant common difference.",
+   "why": "An AP has a constant common difference.",
    "status": "draft"
   },
   {
@@ -128,7 +519,7 @@
    "ch": 3,
    "sec": "3.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The 5th term of the AP 2, 5, 8, ... is:",
    "o": [
     "11",
@@ -137,7 +528,7 @@
     "17"
    ],
    "a": 2,
-   "why": "aₙ = a + (n-1)d = 2 + 4(3) = 14.",
+   "why": "aₙ = a + (n - 1)d = 2 + 4(3) = 14.",
    "status": "draft"
   },
   {
@@ -145,7 +536,7 @@
    "ch": 3,
    "sec": "3.3",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "In a geometric progression, the ratio of consecutive terms is the:",
    "o": [
     "Common difference",
@@ -154,7 +545,194 @@
     "Sum"
    ],
    "a": 2,
-   "why": "GP has a constant common ratio.",
+   "why": "A GP has a constant common ratio.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The common difference of the AP 7, 3, -1, ... is:",
+   "o": [
+    "-4",
+    "4",
+    "3",
+    "-3"
+   ],
+   "a": 0,
+   "why": "d = 3 - 7 = -4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum to infinity of the GP 1 + 1/2 + 1/4 + ... is:",
+   "o": [
+    "3/2",
+    "2",
+    "1",
+    "∞"
+   ],
+   "a": 1,
+   "why": "S∞ = a/(1 - r) = 1/(1 - 1/2) = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The arithmetic mean between 6 and 14 is:",
+   "o": [
+    "20",
+    "84",
+    "8",
+    "10"
+   ],
+   "a": 3,
+   "why": "A = (6 + 14)/2 = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The positive geometric mean between 4 and 9 is:",
+   "o": [
+    "6",
+    "13",
+    "36",
+    "6.5"
+   ],
+   "a": 0,
+   "why": "G = √(4 × 9) = √36 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The harmonic mean between 2 and 3 is:",
+   "o": [
+    "6/5",
+    "√6",
+    "12/5",
+    "5/2"
+   ],
+   "a": 2,
+   "why": "H = 2ab/(a + b) = 12/5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum to infinity of a GP with common ratio r exists only when:",
+   "o": [
+    "r = 1",
+    "|r| < 1",
+    "|r| > 1",
+    "r > 0"
+   ],
+   "a": 1,
+   "why": "rⁿ → 0 only when |r| < 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The nth term of the AP 5, 9, 13, ... is:",
+   "o": [
+    "n + 4",
+    "5n + 4",
+    "4n + 1",
+    "4n + 5"
+   ],
+   "a": 2,
+   "why": "aₙ = 5 + (n - 1)4 = 4n + 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M11",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If a, b, c are in AP, then b equals:",
+   "o": [
+    "√(ac)",
+    "2ac/(a + c)",
+    "a + c",
+    "(a + c)/2"
+   ],
+   "a": 3,
+   "why": "In an AP the middle term is the arithmetic mean of its neighbours.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "For two unequal positive numbers with arithmetic, geometric and harmonic means A, G, H:",
+   "o": [
+    "A > G > H",
+    "A = G = H",
+    "G > A > H",
+    "H > G > A"
+   ],
+   "a": 0,
+   "why": "For unequal positive numbers A > G > H, with G² = AH.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M13",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the first n odd natural numbers is:",
+   "o": [
+    "n(n + 1)",
+    "n²",
+    "2n - 1",
+    "n(n + 1)/2"
+   ],
+   "a": 1,
+   "why": "1 + 3 + ... + (2n - 1) = n/2 [1 + (2n - 1)] = n².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-M14",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following sequences is a GP?",
+   "o": [
+    "3, 6, 9, 12",
+    "2, 4, 8, 14",
+    "3, -6, 12, -24",
+    "1, 4, 9, 16"
+   ],
+   "a": 2,
+   "why": "Each term is (-2) times the previous one.",
    "status": "draft"
   },
   {
@@ -163,14 +741,14 @@
    "sec": "4.1",
    "page": 0,
    "diff": "easy",
-   "q": "A series in which each term is formed by a definite rule but is neither purely AP nor GP is called a:",
+   "q": "A series whose terms follow a definite rule but which is neither a pure AP nor a pure GP is called a:",
    "o": [
-    "Miscellaneous series",
-    "Constant series",
     "Arithmetic series",
+    "Constant series",
+    "Miscellaneous series",
     "Geometric series"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Such series are studied as miscellaneous series.",
    "status": "draft"
   },
@@ -179,16 +757,16 @@
    "ch": 4,
    "sec": "4.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The sum of the squares of the first n natural numbers is:",
    "o": [
     "n²",
-    "n(n+1)(2n+1)/6",
-    "n(n+1)/2",
-    "[n(n+1)/2]²"
+    "n(n + 1)(2n + 1)/6",
+    "n(n + 1)/2",
+    "[n(n + 1)/2]²"
    ],
    "a": 1,
-   "why": "Standard formula for Σn².",
+   "why": "Standard formula for Σk².",
    "status": "draft"
   },
   {
@@ -196,16 +774,186 @@
    "ch": 4,
    "sec": "4.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The sum of the cubes of the first n natural numbers is:",
    "o": [
-    "[n(n+1)/2]²",
-    "n(n+1)(2n+1)/6",
-    "n(n+1)/2",
+    "[n(n + 1)/2]²",
+    "n(n + 1)(2n + 1)/6",
+    "n(n + 1)/2",
     "n³"
    ],
    "a": 0,
-   "why": "Σn³ = (Σn)².",
+   "why": "Σk³ = (Σk)².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Σk (k = 1 to n) is equal to:",
+   "o": [
+    "n(n + 1)/2",
+    "n²",
+    "n(n - 1)/2",
+    "n(n + 1)"
+   ],
+   "a": 0,
+   "why": "1 + 2 + ... + n = n(n + 1)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of Σk for k = 1 to 10 is:",
+   "o": [
+    "110",
+    "100",
+    "55",
+    "45"
+   ],
+   "a": 2,
+   "why": "10(11)/2 = 55.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Σ1 (k = 1 to n) equals:",
+   "o": [
+    "n(n + 1)/2",
+    "n",
+    "n + 1",
+    "1"
+   ],
+   "a": 1,
+   "why": "Adding 1 to itself n times gives n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of 1² + 2² + ... + 6² is:",
+   "o": [
+    "441",
+    "36",
+    "81",
+    "91"
+   ],
+   "a": 3,
+   "why": "6(7)(13)/6 = 91.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M08",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of 1³ + 2³ + 3³ + 4³ + 5³ is:",
+   "o": [
+    "55",
+    "100",
+    "225",
+    "125"
+   ],
+   "a": 2,
+   "why": "[5(6)/2]² = 15² = 225.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M09",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The nth term of the series 1·2 + 2·3 + 3·4 + ... is:",
+   "o": [
+    "n(n - 1)",
+    "n² + 2",
+    "(n + 1)(n + 2)",
+    "n(n + 1)"
+   ],
+   "a": 3,
+   "why": "The kth term is k(k + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M10",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The nth term of the arithmetico-geometric series 1 + 2x + 3x² + ... is:",
+   "o": [
+    "xⁿ⁻¹",
+    "nxⁿ⁻¹",
+    "(n + 1)xⁿ",
+    "nxⁿ"
+   ],
+   "a": 1,
+   "why": "The coefficient is n and the power is n - 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "For |x| < 1, the sum to infinity of 1 + 2x + 3x² + 4x³ + ... is:",
+   "o": [
+    "1/(1 - x)²",
+    "1/(1 + x)²",
+    "1/(1 - x)",
+    "x/(1 - x)²"
+   ],
+   "a": 0,
+   "why": "S - xS = 1 + x + x² + ... = 1/(1 - x), so S = 1/(1 - x)².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M12",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Σ(2k - 1) for k = 1 to n is equal to:",
+   "o": [
+    "n(n + 1)",
+    "n²",
+    "2n² - 1",
+    "n(2n - 1)"
+   ],
+   "a": 1,
+   "why": "2·n(n + 1)/2 - n = n².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-M13",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "The sum of n terms of 1/(1·2) + 1/(2·3) + 1/(3·4) + ... is:",
+   "o": [
+    "n/(n + 1)",
+    "(n + 1)/n",
+    "1",
+    "1/(n + 1)"
+   ],
+   "a": 0,
+   "why": "1/(k(k + 1)) = 1/k - 1/(k + 1); the sum telescopes to 1 - 1/(n + 1).",
    "status": "draft"
   },
   {
@@ -222,7 +970,7 @@
     "60"
    ],
    "a": 1,
-   "why": "5! = 5×4×3×2×1 = 120.",
+   "why": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
    "status": "draft"
   },
   {
@@ -230,7 +978,7 @@
    "ch": 5,
    "sec": "5.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The number of ways to arrange 3 different books on a shelf is:",
    "o": [
     "27",
@@ -247,7 +995,7 @@
    "ch": 5,
    "sec": "5.3",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The probability of getting a head in a single toss of a fair coin is:",
    "o": [
     "0",
@@ -256,7 +1004,194 @@
     "1"
    ],
    "a": 1,
-   "why": "One favourable out of two outcomes.",
+   "why": "One favourable outcome out of two equally likely outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of ⁿP₀ is:",
+   "o": [
+    "1",
+    "n",
+    "n!",
+    "0"
+   ],
+   "a": 0,
+   "why": "ⁿP₀ = n!/(n - 0)! = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of 0! is:",
+   "o": [
+    "0",
+    "∞",
+    "undefined",
+    "1"
+   ],
+   "a": 3,
+   "why": "0! is defined as 1 so that n! = n·(n - 1)! holds for n = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If ⁿC₈ = ⁿC₁₂, then n equals:",
+   "o": [
+    "4",
+    "96",
+    "20",
+    "12"
+   ],
+   "a": 2,
+   "why": "ⁿCᵣ = ⁿCₛ with r ≠ s gives n = r + s = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A fair die is thrown once. The probability of getting a prime number is:",
+   "o": [
+    "1/6",
+    "1/2",
+    "1/3",
+    "2/3"
+   ],
+   "a": 1,
+   "why": "Primes on a die: 2, 3, 5, so P = 3/6 = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of ⁵P₂ is:",
+   "o": [
+    "60",
+    "20",
+    "10",
+    "25"
+   ],
+   "a": 1,
+   "why": "⁵P₂ = 5 × 4 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M09",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of ways 5 people can sit around a round table is:",
+   "o": [
+    "24",
+    "5",
+    "120",
+    "60"
+   ],
+   "a": 0,
+   "why": "Circular arrangements of n objects: (n - 1)! = 4! = 24.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M10",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "If E is an event and Ē its complement, then P(E) + P(Ē) equals:",
+   "o": [
+    "1",
+    "0",
+    "1/2",
+    "2"
+   ],
+   "a": 0,
+   "why": "E and Ē are mutually exclusive and exhaustive.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of diagonals of a hexagon is:",
+   "o": [
+    "15",
+    "9",
+    "6",
+    "12"
+   ],
+   "a": 1,
+   "why": "⁶C₂ - 6 = 15 - 6 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M12",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two fair dice are thrown. The probability that the sum is 7 is:",
+   "o": [
+    "1/12",
+    "1/6",
+    "7/36",
+    "1/9"
+   ],
+   "a": 1,
+   "why": "Six pairs give 7 out of 36 outcomes: 6/36 = 1/6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M13",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The probability of an impossible event is:",
+   "o": [
+    "0",
+    "-1",
+    "1",
+    "1/2"
+   ],
+   "a": 0,
+   "why": "An impossible event has no favourable outcomes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-M14",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of different arrangements of the letters of the word LEVEL is:",
+   "o": [
+    "30",
+    "120",
+    "60",
+    "20"
+   ],
+   "a": 0,
+   "why": "5 letters with L twice and E twice: 5!/(2!·2!) = 30.",
    "status": "draft"
   },
   {
@@ -273,7 +1208,7 @@
     "Fractions"
    ],
    "a": 0,
-   "why": "Induction proves statements for all natural (positive integer) n.",
+   "why": "Induction proves statements for every natural number n.",
    "status": "draft"
   },
   {
@@ -281,7 +1216,7 @@
    "ch": 6,
    "sec": "6.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "In the binomial expansion of (a + b)ⁿ, the number of terms is:",
    "o": [
     "n + 1",
@@ -290,7 +1225,7 @@
     "2n"
    ],
    "a": 0,
-   "why": "The expansion of (a+b)ⁿ has (n+1) terms.",
+   "why": "The expansion of (a + b)ⁿ has n + 1 terms.",
    "status": "draft"
   },
   {
@@ -298,16 +1233,203 @@
    "ch": 6,
    "sec": "6.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The coefficient of the terms in the expansion of (a + b)³ are:",
+   "diff": "easy",
+   "q": "The coefficients in the expansion of (a + b)³ are:",
    "o": [
     "1, 4, 6, 4, 1",
+    "1, 3, 3, 1",
     "1, 1, 1",
-    "1, 2, 1",
-    "1, 3, 3, 1"
+    "1, 2, 1"
+   ],
+   "a": 1,
+   "why": "These are the binomial coefficients ³Cᵣ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The general term Tᵣ₊₁ of the expansion of (a + b)ⁿ is:",
+   "o": [
+    "ⁿCᵣ aⁿ⁻ʳ bʳ",
+    "ⁿPᵣ aⁿ⁻ʳ bʳ",
+    "ⁿCᵣ₊₁ aⁿ⁻ʳ bʳ",
+    "ⁿCᵣ aʳ bʳ"
+   ],
+   "a": 0,
+   "why": "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The sum of the binomial coefficients in the expansion of (1 + x)ⁿ is:",
+   "o": [
+    "n²",
+    "n + 1",
+    "2ⁿ",
+    "2ⁿ⁻¹"
+   ],
+   "a": 2,
+   "why": "Put x = 1: ⁿC₀ + ⁿC₁ + ... + ⁿCₙ = 2ⁿ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The middle term of the expansion of (a + b)¹⁰ is:",
+   "o": [
+    "T₁₀",
+    "T₆",
+    "T₁₁",
+    "T₅"
+   ],
+   "a": 1,
+   "why": "11 terms, so the middle term is the (10/2 + 1)th = 6th term.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "The sum of the odd-numbered binomial coefficients ⁿC₀ + ⁿC₂ + ⁿC₄ + ... is:",
+   "o": [
+    "2ⁿ",
+    "2ⁿ⁺¹",
+    "n",
+    "2ⁿ⁻¹"
    ],
    "a": 3,
-   "why": "These are the binomial coefficients C(3,r).",
+   "why": "The even- and odd-indexed sums are equal and add to 2ⁿ, so each is 2ⁿ⁻¹.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The expansion (1 + x)⁻¹ = 1 - x + x² - x³ + ... is valid when:",
+   "o": [
+    "|x| > 1",
+    "|x| < 1",
+    "x > 0",
+    "for all x"
+   ],
+   "a": 1,
+   "why": "A binomial series with a negative index converges only for |x| < 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The coefficient of x² in the expansion of (1 + x)⁵ is:",
+   "o": [
+    "20",
+    "5",
+    "25",
+    "10"
+   ],
+   "a": 3,
+   "why": "⁵C₂ = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M10",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The first step in a proof by mathematical induction is to:",
+   "o": [
+    "verify the statement for n = 1",
+    "prove it for n = k + 1",
+    "verify it for n = 0 and n = 2",
+    "assume it for n = k"
+   ],
+   "a": 0,
+   "why": "The base case P(1) must be checked first.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M11",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The 4th term of the expansion of (1 + x)⁶ is:",
+   "o": [
+    "6x³",
+    "20x³",
+    "15x³",
+    "20x⁴"
+   ],
+   "a": 1,
+   "why": "T₄ = ⁶C₃ x³ = 20x³.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M12",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "For every positive integer n, n³ - n is divisible by:",
+   "o": [
+    "9",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 3,
+   "why": "n³ - n = (n - 1)n(n + 1), a product of three consecutive integers, so divisible by 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M13",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The first two terms of the expansion of (1 + x)^½ are:",
+   "o": [
+    "1 + x",
+    "1 + 2x",
+    "1 - x/2",
+    "1 + x/2"
+   ],
+   "a": 3,
+   "why": "(1 + x)ⁿ ≈ 1 + nx with n = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-M14",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "When n is odd, the expansion of (a + b)ⁿ has:",
+   "o": [
+    "one middle term",
+    "two middle terms",
+    "no middle term",
+    "three middle terms"
+   ],
+   "a": 1,
+   "why": "n + 1 terms is even, so there are two middle terms.",
    "status": "draft"
   },
   {
@@ -316,14 +1438,14 @@
    "sec": "7.1",
    "page": 0,
    "diff": "easy",
-   "q": "When a polynomial p(x) is divided by (x - a), the remainder is:",
+   "q": "When a polynomial p(x) is divided by x - a, the remainder is:",
    "o": [
-    "p(a)",
-    "p(0)",
     "p(-a)",
-    "a"
+    "a",
+    "p(a)",
+    "p(0)"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Remainder theorem: remainder = p(a).",
    "status": "draft"
   },
@@ -332,16 +1454,16 @@
    "ch": 7,
    "sec": "7.2",
    "page": 0,
-   "diff": "medium",
-   "q": "(x - 2) is a factor of a polynomial p(x) if:",
+   "diff": "easy",
+   "q": "x - 2 is a factor of a polynomial p(x) if:",
    "o": [
-    "p(2) = 0",
-    "p(-2) = 0",
     "p(2) = 2",
-    "p(0) = 2"
+    "p(0) = 2",
+    "p(-2) = 0",
+    "p(2) = 0"
    ],
-   "a": 0,
-   "why": "Factor theorem: (x-a) is a factor if p(a) = 0.",
+   "a": 3,
+   "why": "Factor theorem: x - a is a factor iff p(a) = 0.",
    "status": "draft"
   },
   {
@@ -349,16 +1471,186 @@
    "ch": 7,
    "sec": "7.1",
    "page": 0,
-   "diff": "medium",
-   "q": "The remainder when x² + 3x + 2 is divided by (x - 1) is:",
+   "diff": "easy",
+   "q": "The remainder when x² + 3x + 2 is divided by x - 1 is:",
    "o": [
+    "6",
     "2",
     "5",
-    "6",
     "0"
    ],
-   "a": 2,
+   "a": 0,
    "why": "p(1) = 1 + 3 + 2 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "When p(x) is divided by ax - b (a ≠ 0), the remainder is:",
+   "o": [
+    "p(b/a)",
+    "p(a/b)",
+    "p(b)",
+    "p(-b/a)"
+   ],
+   "a": 0,
+   "why": "ax - b = 0 gives x = b/a.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M05",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The remainder when x³ - 2x² + 4 is divided by x + 2 is:",
+   "o": [
+    "-4",
+    "20",
+    "4",
+    "-12"
+   ],
+   "a": 3,
+   "why": "p(-2) = -8 - 8 + 4 = -12.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If x + 1 is a factor of x³ + kx² - x + 2, then k equals:",
+   "o": [
+    "1",
+    "2",
+    "0",
+    "-2"
+   ],
+   "a": 3,
+   "why": "p(-1) = -1 + k + 1 + 2 = k + 2 = 0 gives k = -2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "When a polynomial of degree 5 is divided by a polynomial of degree 2, the degree of the quotient is:",
+   "o": [
+    "7",
+    "2",
+    "3",
+    "10"
+   ],
+   "a": 2,
+   "why": "Degree of quotient = 5 - 2 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Synthetic division is a short method of dividing a polynomial by a divisor of the form:",
+   "o": [
+    "x³ - a",
+    "x - a",
+    "x² - a",
+    "ax² + bx + c"
+   ],
+   "a": 1,
+   "why": "Synthetic division works with a linear divisor x - a.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M09",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "When a polynomial is divided by a quadratic polynomial, the remainder is:",
+   "o": [
+    "always a constant",
+    "always zero",
+    "of degree at most 1",
+    "of degree 2"
+   ],
+   "a": 2,
+   "why": "The remainder has degree less than the divisor.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M10",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a factor of x³ - 6x² + 11x - 6?",
+   "o": [
+    "x - 3",
+    "x + 3",
+    "x + 2",
+    "x + 1"
+   ],
+   "a": 0,
+   "why": "p(3) = 27 - 54 + 33 - 6 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M11",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The remainder when x¹⁰⁰ + 1 is divided by x + 1 is:",
+   "o": [
+    "1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "a": 1,
+   "why": "p(-1) = (-1)¹⁰⁰ + 1 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M12",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The zeros of p(x) = x² - 5x + 6 are:",
+   "o": [
+    "-1 and -6",
+    "-2 and -3",
+    "1 and 6",
+    "2 and 3"
+   ],
+   "a": 3,
+   "why": "x² - 5x + 6 = (x - 2)(x - 3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-M13",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In polynomial division, dividend equals:",
+   "o": [
+    "divisor × remainder + quotient",
+    "divisor × quotient + remainder",
+    "quotient × remainder",
+    "divisor + quotient + remainder"
+   ],
+   "a": 1,
+   "why": "This is the division algorithm.",
    "status": "draft"
   },
   {
@@ -375,7 +1667,7 @@
     "Direction only"
    ],
    "a": 0,
-   "why": "A vector is defined by magnitude and direction.",
+   "why": "A vector is fixed by its magnitude and direction.",
    "status": "draft"
   },
   {
@@ -383,7 +1675,7 @@
    "ch": 8,
    "sec": "8.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The magnitude of the vector 3i + 4j is:",
    "o": [
     "25",
@@ -392,7 +1684,7 @@
     "7"
    ],
    "a": 1,
-   "why": "|3i+4j| = √(9+16) = √25 = 5.",
+   "why": "|3i + 4j| = √(9 + 16) = 5.",
    "status": "draft"
   },
   {
@@ -400,7 +1692,7 @@
    "ch": 8,
    "sec": "8.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The dot product i · i equals:",
    "o": [
     "-1",
@@ -409,13 +1701,200 @@
     "0"
    ],
    "a": 1,
-   "why": "i·i = |i||i|cos0 = 1.",
+   "why": "i · i = |i||i| cos 0° = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Two non-zero vectors a and b are perpendicular if and only if:",
+   "o": [
+    "a · b = 0",
+    "|a| = |b|",
+    "a · b = 1",
+    "a × b = 0"
+   ],
+   "a": 0,
+   "why": "a · b = |a||b| cos 90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The magnitude of the vector 2i - j + 2k is:",
+   "o": [
+    "5",
+    "3",
+    "9",
+    "√3"
+   ],
+   "a": 1,
+   "why": "√(4 + 1 + 4) = √9 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The cross product i × j equals:",
+   "o": [
+    "k",
+    "0",
+    "1",
+    "-k"
+   ],
+   "a": 0,
+   "why": "i, j, k form a right-handed system: i × j = k.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For what value of m are the vectors 2i + mj + k and i - 2j + 3k perpendicular?",
+   "o": [
+    "1/2",
+    "5/2",
+    "2",
+    "-5/2"
+   ],
+   "a": 1,
+   "why": "2 - 2m + 3 = 0 gives m = 5/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M08",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A unit vector in the direction of 3i - 4k is:",
+   "o": [
+    "(3i - 4k)/25",
+    "(3i - 4k)/5",
+    "(3i - 4k)/7",
+    "3i - 4k"
+   ],
+   "a": 1,
+   "why": "|3i - 4k| = 5, so divide by 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "For any two vectors, a × b is equal to:",
+   "o": [
+    "0",
+    "a · b",
+    "b × a",
+    "-(b × a)"
+   ],
+   "a": 3,
+   "why": "The cross product is anti-commutative.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M10",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The scalar triple product [i j k] equals:",
+   "o": [
+    "1",
+    "-1",
+    "3",
+    "0"
+   ],
+   "a": 0,
+   "why": "i · (j × k) = i · i = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M11",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The volume of a parallelepiped with coterminous edges a, b, c is:",
+   "o": [
+    "|a · b|",
+    "|a · (b × c)|",
+    "|a| + |b| + |c|",
+    "|a × b|"
+   ],
+   "a": 1,
+   "why": "The scalar triple product gives the volume.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M12",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two non-zero vectors a and b are parallel if and only if:",
+   "o": [
+    "a · b = 1",
+    "a × b = 0",
+    "a + b = 0",
+    "a · b = 0"
+   ],
+   "a": 1,
+   "why": "sin 0° = 0, so a × b = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M13",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If l, m, n are the direction cosines of a vector, then:",
+   "o": [
+    "lmn = 1",
+    "l² + m² + n² = 1",
+    "l + m + n = 1",
+    "l² + m² + n² = 0"
+   ],
+   "a": 1,
+   "why": "cos²α + cos²β + cos²γ = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-M14",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The area of a parallelogram with adjacent sides a and b is:",
+   "o": [
+    "|a × b|",
+    "|a||b|",
+    "|a · b|",
+    "(1/2)|a × b|"
+   ],
+   "a": 0,
+   "why": "Area = |a||b| sin θ = |a × b|.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C9-M01",
    "ch": 9,
-   "sec": "9.1",
+   "sec": "9.2",
    "page": 0,
    "diff": "easy",
    "q": "The value of sin 30° is:",
@@ -432,35 +1911,205 @@
   {
    "id": "BQ11M-C9-M02",
    "ch": 9,
-   "sec": "9.2",
+   "sec": "9.1",
    "page": 0,
-   "diff": "medium",
-   "q": "cos 60° is equal to:",
+   "diff": "easy",
+   "q": "One radian is approximately equal to:",
    "o": [
-    "1/2",
-    "√3/2",
-    "1/√2",
-    "1"
+    "57.3°",
+    "60°",
+    "45°",
+    "90°"
    ],
    "a": 0,
-   "why": "cos 60° = 1/2.",
+   "why": "1 rad = 180°/π ≈ 57.3°.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C9-M03",
    "ch": 9,
-   "sec": "9.1",
+   "sec": "9.3",
    "page": 0,
-   "diff": "medium",
-   "q": "One radian is equal to approximately:",
+   "diff": "easy",
+   "q": "cos(α + β) is equal to:",
    "o": [
-    "45°",
-    "60°",
-    "90°",
-    "57.3°"
+    "cos α cos β + sin α sin β",
+    "sin α cos β - cos α sin β",
+    "sin α cos β + cos α sin β",
+    "cos α cos β - sin α sin β"
    ],
    "a": 3,
-   "why": "1 radian ≈ 57.3 degrees.",
+   "why": "This is the fundamental law for the cosine of a sum.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "sin(180° - θ) is equal to:",
+   "o": [
+    "-cos θ",
+    "sin θ",
+    "cos θ",
+    "-sin θ"
+   ],
+   "a": 1,
+   "why": "180° - θ lies in the second quadrant, where sine is positive.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos(90° + θ) is equal to:",
+   "o": [
+    "-sin θ",
+    "-cos θ",
+    "cos θ",
+    "sin θ"
+   ],
+   "a": 0,
+   "why": "90° + θ is in the second quadrant, where cosine is negative, and cos changes to sin.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "sin 2θ is equal to:",
+   "o": [
+    "1 - 2 sin²θ",
+    "2 sin θ cos θ",
+    "2 sin θ",
+    "sin²θ - cos²θ"
+   ],
+   "a": 1,
+   "why": "sin 2θ = sin(θ + θ) = 2 sin θ cos θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M07",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "cos 2θ can be written as:",
+   "o": [
+    "1 + 2 sin²θ",
+    "1 - 2 sin²θ",
+    "2 sin θ cos θ",
+    "2 sin²θ - 1"
+   ],
+   "a": 1,
+   "why": "cos 2θ = cos²θ - sin²θ = 1 - 2 sin²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M08",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "tan(α + β) is equal to:",
+   "o": [
+    "(tan α - tan β)/(1 + tan α tan β)",
+    "(tan α + tan β)/(1 - tan α tan β)",
+    "tan α + tan β",
+    "(tan α + tan β)/(1 + tan α tan β)"
+   ],
+   "a": 1,
+   "why": "Divide sin(α + β) by cos(α + β).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M09",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The exact value of sin 75° is:",
+   "o": [
+    "(√6 - √2)/4",
+    "√3/2",
+    "(√3 + 1)/2",
+    "(√6 + √2)/4"
+   ],
+   "a": 3,
+   "why": "sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M10",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "The exact value of tan 15° is:",
+   "o": [
+    "2 + √3",
+    "2 - √3",
+    "√3 - 1",
+    "1/√3"
+   ],
+   "a": 1,
+   "why": "tan(45° - 30°) = (1 - 1/√3)/(1 + 1/√3) = (√3 - 1)/(√3 + 1) = 2 - √3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M11",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "1 + tan²θ is equal to:",
+   "o": [
+    "cot²θ",
+    "1",
+    "cosec²θ",
+    "sec²θ"
+   ],
+   "a": 3,
+   "why": "Divide sin²θ + cos²θ = 1 by cos²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M12",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "sin(-θ) is equal to:",
+   "o": [
+    "sin θ",
+    "cos θ",
+    "-cos θ",
+    "-sin θ"
+   ],
+   "a": 3,
+   "why": "Sine is an odd function.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-M13",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "sin α + sin β is equal to:",
+   "o": [
+    "2 sin((α + β)/2) cos((α - β)/2)",
+    "2 sin α cos β",
+    "2 cos((α + β)/2) sin((α - β)/2)",
+    "sin(α + β)"
+   ],
+   "a": 0,
+   "why": "Sum-to-product formula.",
    "status": "draft"
   },
   {
@@ -477,24 +2126,24 @@
     "π/2"
    ],
    "a": 1,
-   "why": "sin x repeats every 2π.",
+   "why": "sin(x + 2π) = sin x, and 2π is the least such positive number.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C10-M02",
    "ch": 10,
-   "sec": "10.1",
+   "sec": "10.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The maximum value of the function cos x is:",
+   "diff": "easy",
+   "q": "The maximum value of cos x is:",
    "o": [
-    "-1",
     "0",
     "2",
+    "-1",
     "1"
    ],
    "a": 3,
-   "why": "cos x has a maximum value of 1.",
+   "why": "cos x never exceeds 1.",
    "status": "draft"
   },
   {
@@ -502,33 +2151,220 @@
    "ch": 10,
    "sec": "10.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The range of the function y = sin x is:",
+   "diff": "easy",
+   "q": "The range of y = sin x is:",
    "o": [
-    "[-1, 1]",
+    "all real numbers",
     "[0, ∞)",
-    "all reals",
+    "[-1, 1]",
     "[0, 1]"
    ],
+   "a": 2,
+   "why": "-1 ≤ sin x ≤ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The period of tan x is:",
+   "o": [
+    "2π",
+    "π",
+    "4π",
+    "π/2"
+   ],
+   "a": 1,
+   "why": "tan(x + π) = tan x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The period of sin 3x is:",
+   "o": [
+    "6π",
+    "π/3",
+    "2π/3",
+    "3π"
+   ],
+   "a": 2,
+   "why": "Period of sin kx is 2π/k.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The period of cos(x/2) is:",
+   "o": [
+    "π/2",
+    "2π",
+    "π",
+    "4π"
+   ],
+   "a": 3,
+   "why": "2π ÷ (1/2) = 4π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M07",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The domain of tan x is:",
+   "o": [
+    "all real numbers",
+    "all reals except multiples of π",
+    "all reals except odd multiples of π/2",
+    "[-1, 1]"
+   ],
+   "a": 2,
+   "why": "tan x = sin x/cos x is undefined where cos x = 0, i.e. at x = (2n + 1)π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M08",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The range of sec x is:",
+   "o": [
+    "all real numbers",
+    "[-1, 1]",
+    "(-1, 1)",
+    "(-∞, -1] ∪ [1, ∞)"
+   ],
+   "a": 3,
+   "why": "|sec x| = 1/|cos x| ≥ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M09",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is an even function?",
+   "o": [
+    "cos x",
+    "tan x",
+    "sin x",
+    "cosec x"
+   ],
    "a": 0,
-   "why": "sin x lies between -1 and 1.",
+   "why": "cos(-x) = cos x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M10",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "The maximum value of 3 sin x + 4 cos x is:",
+   "o": [
+    "5",
+    "12",
+    "7",
+    "1"
+   ],
+   "a": 0,
+   "why": "a sin x + b cos x has maximum √(a² + b²) = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M11",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The range of y = 2 + 3 cos x is:",
+   "o": [
+    "[-1, 5]",
+    "[2, 5]",
+    "[-3, 3]",
+    "[-1, 1]"
+   ],
+   "a": 0,
+   "why": "-3 ≤ 3 cos x ≤ 3, so -1 ≤ y ≤ 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M12",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The period of tan 4x is:",
+   "o": [
+    "2π",
+    "π/2",
+    "4π",
+    "π/4"
+   ],
+   "a": 3,
+   "why": "Period of tan kx is π/k.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M13",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The domain of cot x is:",
+   "o": [
+    "all reals except odd multiples of π/2",
+    "[0, π]",
+    "all reals except multiples of π",
+    "all real numbers"
+   ],
+   "a": 2,
+   "why": "cot x = cos x/sin x is undefined where sin x = 0, i.e. x = nπ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-M14",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "The period of sin²x is:",
+   "o": [
+    "π/2",
+    "2π",
+    "4π",
+    "π"
+   ],
+   "a": 3,
+   "why": "sin²x = (1 - cos 2x)/2 and cos 2x has period π.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C11-M01",
    "ch": 11,
-   "sec": "11.1",
+   "sec": "11.2",
    "page": 0,
    "diff": "easy",
    "q": "The value of sin⁻¹(1) is:",
    "o": [
-    "180°",
-    "0°",
-    "90°",
-    "45°"
+    "π",
+    "0",
+    "π/2",
+    "π/4"
    ],
    "a": 2,
-   "why": "sin 90° = 1, so sin⁻¹(1) = 90° (π/2).",
+   "why": "sin(π/2) = 1 and π/2 lies in [-π/2, π/2].",
    "status": "draft"
   },
   {
@@ -536,16 +2372,16 @@
    "ch": 11,
    "sec": "11.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The principal value of cos⁻¹(0) is:",
    "o": [
-    "0°",
-    "180°",
-    "45°",
-    "90°"
+    "0",
+    "π",
+    "π/4",
+    "π/2"
    ],
    "a": 3,
-   "why": "cos 90° = 0, so cos⁻¹(0) = 90° (π/2).",
+   "why": "cos(π/2) = 0 and π/2 lies in [0, π].",
    "status": "draft"
   },
   {
@@ -553,16 +2389,203 @@
    "ch": 11,
    "sec": "11.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "The domain of sin⁻¹x is:",
    "o": [
     "[0, 1]",
     "[-1, 1]",
     "[0, π]",
-    "all reals"
+    "all real numbers"
    ],
    "a": 1,
-   "why": "Inverse sine is defined for -1 ≤ x ≤ 1.",
+   "why": "sin⁻¹x is defined only for -1 ≤ x ≤ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M04",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The principal value of sin⁻¹(-1/2) is:",
+   "o": [
+    "5π/6",
+    "7π/6",
+    "-π/6",
+    "-π/3"
+   ],
+   "a": 2,
+   "why": "sin(-π/6) = -1/2 and -π/6 lies in [-π/2, π/2].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M05",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The range (principal values) of cos⁻¹x is:",
+   "o": [
+    "[0, 2π]",
+    "[0, π]",
+    "[-π/2, π/2]",
+    "(-π/2, π/2)"
+   ],
+   "a": 1,
+   "why": "Cosine is one-one on [0, π].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The range of tan⁻¹x is:",
+   "o": [
+    "[0, π]",
+    "[-π/2, π/2]",
+    "(-π/2, π/2)",
+    "(0, π)"
+   ],
+   "a": 2,
+   "why": "tan x takes every real value exactly once on (-π/2, π/2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M07",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "tan⁻¹x + cot⁻¹x is equal to:",
+   "o": [
+    "π",
+    "π/2",
+    "π/4",
+    "0"
+   ],
+   "a": 1,
+   "why": "Complementary angles: cot⁻¹x = π/2 - tan⁻¹x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M08",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "For -1 ≤ x ≤ 1, sin⁻¹x + cos⁻¹x equals:",
+   "o": [
+    "0",
+    "π/2",
+    "2π",
+    "π"
+   ],
+   "a": 1,
+   "why": "cos⁻¹x = π/2 - sin⁻¹x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M09",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The principal value of cos⁻¹(-1/2) is:",
+   "o": [
+    "4π/3",
+    "2π/3",
+    "-π/3",
+    "π/3"
+   ],
+   "a": 1,
+   "why": "cos(2π/3) = -1/2 and 2π/3 lies in [0, π].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M10",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of sin(sin⁻¹(1/3)) is:",
+   "o": [
+    "1/3",
+    "3",
+    "√8/3",
+    "π/3"
+   ],
+   "a": 0,
+   "why": "sin(sin⁻¹x) = x for -1 ≤ x ≤ 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M11",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "The value of sin⁻¹(sin 2π/3) is:",
+   "o": [
+    "2π/3",
+    "-π/3",
+    "π/6",
+    "π/3"
+   ],
+   "a": 3,
+   "why": "sin(2π/3) = √3/2 and the principal value of sin⁻¹(√3/2) is π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M12",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The principal value of tan⁻¹(-√3) is:",
+   "o": [
+    "2π/3",
+    "π/3",
+    "-π/3",
+    "-π/6"
+   ],
+   "a": 2,
+   "why": "tan(-π/3) = -√3 and -π/3 lies in (-π/2, π/2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M13",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The domain of tan⁻¹x is:",
+   "o": [
+    "(-π/2, π/2)",
+    "all real numbers",
+    "[0, ∞)",
+    "[-1, 1]"
+   ],
+   "a": 1,
+   "why": "tan takes all real values, so tan⁻¹ is defined for every real x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-M14",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of cos(tan⁻¹(3/4)) is:",
+   "o": [
+    "4/5",
+    "3/5",
+    "5/4",
+    "3/4"
+   ],
+   "a": 0,
+   "why": "If tan θ = 3/4 (θ acute), the hypotenuse is 5, so cos θ = 4/5.",
    "status": "draft"
   },
   {
@@ -575,11 +2598,11 @@
    "o": [
     "x = 2nπ",
     "x = nπ/2",
-    "x = (2n+1)π/2",
+    "x = (2n + 1)π/2",
     "x = nπ"
    ],
    "a": 3,
-   "why": "sin x = 0 at integer multiples of π.",
+   "why": "sin x = 0 at every integer multiple of π.",
    "status": "draft"
   },
   {
@@ -587,15 +2610,15 @@
    "ch": 12,
    "sec": "12.2",
    "page": 0,
-   "diff": "medium",
-   "q": "A solution of the equation cos x = 1 in [0, 2π) is:",
+   "diff": "easy",
+   "q": "A solution of cos x = 1 in [0, 2π) is:",
    "o": [
-    "3π/2",
-    "π",
     "π/2",
-    "0"
+    "0",
+    "π",
+    "3π/2"
    ],
-   "a": 3,
+   "a": 1,
    "why": "cos 0 = 1.",
    "status": "draft"
   },
@@ -605,15 +2628,168 @@
    "sec": "12.1",
    "page": 0,
    "diff": "medium",
-   "q": "The equation 2 sin x = 1 gives sin x = :",
+   "q": "The general solution of sin x = 1/2 is:",
    "o": [
-    "1/2",
-    "0",
-    "1",
-    "2"
+    "x = ±π/6 + 2nπ",
+    "x = π/6 + 2nπ or x = 5π/6 + 2nπ",
+    "x = π/3 + 2nπ or x = 2π/3 + 2nπ",
+    "x = π/6 + nπ"
+   ],
+   "a": 1,
+   "why": "In [0, 2π) the solutions are π/6 and 5π/6; add multiples of the period 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The general solution of cos x = 0 is:",
+   "o": [
+    "x = nπ",
+    "x = nπ/4",
+    "x = 2nπ",
+    "x = (2n + 1)π/2"
+   ],
+   "a": 3,
+   "why": "cos x = 0 at odd multiples of π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The general solution of tan x = 1 is:",
+   "o": [
+    "x = 3π/4 + 2nπ",
+    "x = π/4 + nπ",
+    "x = π/4 + 2nπ",
+    "x = nπ"
+   ],
+   "a": 1,
+   "why": "tan x has period π, and tan π/4 = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M06",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The solution of tan x = -1 in [0, π] is:",
+   "o": [
+    "3π/4",
+    "-π/4",
+    "5π/4",
+    "π/4"
    ],
    "a": 0,
-   "why": "Dividing both sides by 2 gives sin x = 1/2.",
+   "why": "tan is negative in the second quadrant: π - π/4 = 3π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M07",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The general solution of cos x = -1 is:",
+   "o": [
+    "x = 2nπ",
+    "x = (2n + 1)π/2",
+    "x = (2n + 1)π",
+    "x = nπ"
+   ],
+   "a": 2,
+   "why": "cos x = -1 at x = π, 3π, -π, ...",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of solutions of sin x = 1/2 in [0, 2π] is:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "why": "x = π/6 and 5π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M09",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The equation sin x = 2 has:",
+   "o": [
+    "one solution",
+    "no solution",
+    "infinitely many solutions",
+    "two solutions"
+   ],
+   "a": 1,
+   "why": "|sin x| ≤ 1 for every real x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M10",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The period used in writing the general solution of tan x = k is:",
+   "o": [
+    "4π",
+    "π/2",
+    "π",
+    "2π"
+   ],
+   "a": 2,
+   "why": "tan x repeats every π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The general solution of cos 2x = 1 is:",
+   "o": [
+    "x = (2n + 1)π",
+    "x = nπ",
+    "x = nπ/2",
+    "x = 2nπ"
+   ],
+   "a": 1,
+   "why": "2x = 2nπ gives x = nπ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-M12",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The general solution of sin x = -1 is:",
+   "o": [
+    "x = 3π/2 + nπ",
+    "x = π/2 + 2nπ",
+    "x = nπ",
+    "x = 3π/2 + 2nπ"
+   ],
+   "a": 3,
+   "why": "sin x = -1 only at x = 3π/2 in [0, 2π).",
    "status": "draft"
   }
  ],
@@ -621,11 +2797,11 @@
   {
    "id": "BQ11M-C1-S01",
    "ch": 1,
-   "sec": "1.1",
+   "sec": "1.2",
    "page": 0,
-   "diff": "easy",
-   "q": "Define a complex number and give one example.",
-   "ans": "A complex number has the form a + bi, where a and b are real numbers and i = √(-1); a is the real part and b the imaginary part, e.g. 3 + 4i.",
+   "diff": "medium",
+   "q": "Write (2 + 3i)/(1 - i) in the standard form a + bi.",
+   "ans": "Multiply top and bottom by the conjugate 1 + i: (2 + 3i)(1 + i)/((1 - i)(1 + i)) = (2 + 2i + 3i + 3i²)/(1 + 1) = (-1 + 5i)/2 = -1/2 + (5/2)i.",
    "status": "draft"
   },
   {
@@ -634,8 +2810,8 @@
    "sec": "1.2",
    "page": 0,
    "diff": "medium",
-   "q": "Find the modulus of z = 5 - 12i.",
-   "ans": "|z| = √(5² + (-12)²) = √(25 + 144) = √169 = 13.",
+   "q": "Find the additive and the multiplicative inverse of 4 - 3i.",
+   "ans": "Additive inverse = -(4 - 3i) = -4 + 3i. Multiplicative inverse = 1/(4 - 3i) = (4 + 3i)/(16 + 9) = 4/25 + (3/25)i.",
    "status": "draft"
   },
   {
@@ -643,9 +2819,109 @@
    "ch": 1,
    "sec": "1.2",
    "page": 0,
+   "diff": "easy",
+   "q": "Find the modulus of z = 5 - 12i.",
+   "ans": "|z| = √(5² + (-12)²) = √(25 + 144) = √169 = 13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the sum and the product of 2 + 3i and 1 - i.",
+   "ans": "Sum = (2 + 1) + (3 - 1)i = 3 + 2i. Product = 2 - 2i + 3i - 3i² = 2 + i + 3 = 5 + i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S05",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Simplify i²⁷ + i³⁸.",
+   "ans": "27 = 4(6) + 3, so i²⁷ = i³ = -i. 38 = 4(9) + 2, so i³⁸ = i² = -1. Hence i²⁷ + i³⁸ = -1 - i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S06",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
    "diff": "medium",
-   "q": "Find the sum and product of (2 + 3i) and (1 - i).",
-   "ans": "Sum = (2+1) + (3-1)i = 3 + 2i. Product = 2 - 2i + 3i - 3i² = 2 + i + 3 = 5 + i.",
+   "q": "Find real numbers x and y if (x + 2y) + (2x - y)i = 5 + 5i.",
+   "ans": "Equate real and imaginary parts: x + 2y = 5 and 2x - y = 5. From the second, y = 2x - 5; then x + 4x - 10 = 5, so x = 3 and y = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If ω = (-1 + √3 i)/2, show that 1 + ω + ω² = 0.",
+   "ans": "ω² = (1 - 2√3 i + 3i²)/4 = (-2 - 2√3 i)/4 = (-1 - √3 i)/2. So ω + ω² = (-1 + √3 i - 1 - √3 i)/2 = -1, and 1 + ω + ω² = 1 - 1 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Evaluate (1 + ω - ω²)(1 - ω + ω²), where ω is a complex cube root of unity.",
+   "ans": "Since 1 + ω = -ω², the first bracket is -ω² - ω² = -2ω². Since 1 + ω² = -ω, the second is -ω - ω = -2ω. Product = 4ω³ = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S09",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve the equation z² + 2z + 5 = 0.",
+   "ans": "z = [-2 ± √(4 - 20)]/2 = [-2 ± √(-16)]/2 = (-2 ± 4i)/2 = -1 ± 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S10",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find |(3 + 4i)(1 - i)| in two ways.",
+   "ans": "Directly: (3 + 4i)(1 - i) = 3 - 3i + 4i + 4 = 7 + i, |7 + i| = √50 = 5√2. Using |z₁z₂| = |z₁||z₂|: 5 × √2 = 5√2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S11",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Write -1 + i in polar form.",
+   "ans": "r = √(1 + 1) = √2. The point (-1, 1) is in the second quadrant with reference angle π/4, so θ = π - π/4 = 3π/4. Hence -1 + i = √2(cos 3π/4 + i sin 3π/4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S12",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the conjugate of (3 - 2i)².",
+   "ans": "(3 - 2i)² = 9 - 12i + 4i² = 5 - 12i, so its conjugate is 5 + 12i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-S13",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "For z = a + bi, prove that z·z̄ = |z|².",
+   "ans": "z̄ = a - bi, so z·z̄ = (a + bi)(a - bi) = a² - b²i² = a² + b². Also |z| = √(a² + b²), so |z|² = a² + b². Hence z·z̄ = |z|².",
    "status": "draft"
   },
   {
@@ -654,8 +2930,8 @@
    "sec": "2.1",
    "page": 0,
    "diff": "easy",
-   "q": "Define a square matrix and a diagonal matrix.",
-   "ans": "A square matrix has an equal number of rows and columns; a diagonal matrix is a square matrix in which all non-diagonal elements are zero.",
+   "q": "Define a square matrix and a diagonal matrix with an example of each.",
+   "ans": "A square matrix has as many rows as columns, e.g. [[1, 2], [3, 4]]. A diagonal matrix is a square matrix whose non-diagonal entries are all zero, e.g. [[2, 0], [0, 5]].",
    "status": "draft"
   },
   {
@@ -663,7 +2939,7 @@
    "ch": 2,
    "sec": "2.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Evaluate the determinant of [[3, 1], [2, 5]].",
    "ans": "det = (3)(5) - (1)(2) = 15 - 2 = 13.",
    "status": "draft"
@@ -671,11 +2947,101 @@
   {
    "id": "BQ11M-C2-S03",
    "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If A = [[1, 2], [3, 4]], find A⁻¹.",
+   "ans": "|A| = 4 - 6 = -2 ≠ 0. adj A = [[4, -2], [-3, 1]]. A⁻¹ = adj A/|A| = [[-2, 1], [3/2, -1/2]].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "If A = [[2, -1], [3, 0]] and B = [[1, 4], [-2, 5]], find 2A - 3B.",
+   "ans": "2A = [[4, -2], [6, 0]] and 3B = [[3, 12], [-6, 15]]. 2A - 3B = [[1, -14], [12, -15]].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find AB if A = [[1, 2], [3, -1]] and B = [[2, 0], [1, 4]].",
+   "ans": "Row 1: [1(2) + 2(1), 1(0) + 2(4)] = [4, 8]. Row 2: [3(2) + (-1)(1), 3(0) + (-1)(4)] = [5, -4]. AB = [[4, 8], [5, -4]].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S06",
+   "ch": 2,
    "sec": "2.2",
    "page": 0,
    "diff": "medium",
-   "q": "If A = [[1, 2], [3, 4]], find the determinant of A.",
-   "ans": "det A = (1)(4) - (2)(3) = 4 - 6 = -2.",
+   "q": "Evaluate the determinant of [[1, 2, 3], [2, 0, 1], [3, 1, 2]].",
+   "ans": "Expanding by R₁: 1(0·2 - 1·1) - 2(2·2 - 1·3) + 3(2·1 - 0·3) = 1(-1) - 2(1) + 3(2) = -1 - 2 + 6 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find x if the determinant of [[x, 3], [2, x - 1]] is zero.",
+   "ans": "x(x - 1) - 6 = 0, i.e. x² - x - 6 = 0, i.e. (x - 3)(x + 2) = 0. So x = 3 or x = -2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S08",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that A = [[0, 2, -3], [-2, 0, 4], [3, -4, 0]] is skew-symmetric.",
+   "ans": "Aᵗ = [[0, -2, 3], [2, 0, -4], [-3, 4, 0]] = -[[0, 2, -3], [-2, 0, 4], [3, -4, 0]] = -A. Hence A is skew-symmetric.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S09",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Without expanding, show that the determinant of [[1, a, b + c], [1, b, c + a], [1, c, a + b]] is zero.",
+   "ans": "Apply C₃ → C₂ + C₃: the third column becomes (a + b + c, a + b + c, a + b + c) = (a + b + c) × (1, 1, 1). Taking out (a + b + c), C₃ equals C₁, so the determinant is (a + b + c) × 0 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S10",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find k so that the matrix [[1, 2, 1], [3, k, 2], [2, 1, 1]] is singular.",
+   "ans": "det = 1(k·1 - 2·1) - 2(3·1 - 2·2) + 1(3·1 - k·2) = (k - 2) + 2 + (3 - 2k) = 3 - k. Singular means det = 0, so k = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S11",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the matrix X if X + [[2, -1], [0, 3]] = [[5, 2], [-1, 4]].",
+   "ans": "X = [[5, 2], [-1, 4]] - [[2, -1], [0, 3]] = [[3, 3], [-1, 1]].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-S12",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the cofactor A₂₃ of the matrix [[1, 2, 3], [4, 5, 6], [7, 8, 10]].",
+   "ans": "Minor M₂₃ (delete row 2, column 3) = det[[1, 2], [7, 8]] = 8 - 14 = -6. A₂₃ = (-1)²⁺³M₂₃ = -(-6) = 6.",
    "status": "draft"
   },
   {
@@ -685,7 +3051,7 @@
    "page": 0,
    "diff": "easy",
    "q": "Find the 10th term of the AP 3, 7, 11, ...",
-   "ans": "a = 3, d = 4. a₁₀ = a + 9d = 3 + 9(4) = 3 + 36 = 39.",
+   "ans": "a = 3, d = 4. a₁₀ = a + 9d = 3 + 36 = 39.",
    "status": "draft"
   },
   {
@@ -693,9 +3059,9 @@
    "ch": 3,
    "sec": "3.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Find the sum of the first 20 natural numbers.",
-   "ans": "Sₙ = n(n+1)/2 = 20(21)/2 = 210.",
+   "ans": "This is an AP with a = 1, l = 20, n = 20: S = n(a + l)/2 = 20(21)/2 = 210.",
    "status": "draft"
   },
   {
@@ -703,9 +3069,109 @@
    "ch": 3,
    "sec": "3.3",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Find the 6th term of the GP 2, 6, 18, ...",
-   "ans": "a = 2, r = 3. a₆ = a·r⁵ = 2·3⁵ = 2·243 = 486.",
+   "ans": "a = 2, r = 3. a₆ = ar⁵ = 2 × 243 = 486.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which term of the AP 5, 8, 11, ... is 101?",
+   "ans": "a = 5, d = 3. 5 + (n - 1)3 = 101 gives n - 1 = 32, so n = 33. 101 is the 33rd term.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Insert two geometric means between 2 and 54.",
+   "ans": "The GP is 2, G₁, G₂, 54, so 54 = 2r³, r³ = 27, r = 3. G₁ = 6, G₂ = 18.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Insert three arithmetic means between 3 and 19.",
+   "ans": "The AP is 3, A₁, A₂, A₃, 19, so 19 = 3 + 4d, d = 4. The means are 7, 11, 15.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the sum to infinity of 9 + 3 + 1 + ...",
+   "ans": "a = 9, r = 1/3, |r| < 1. S∞ = a/(1 - r) = 9/(2/3) = 27/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Express the recurring decimal 0.454545... as a fraction using a geometric series.",
+   "ans": "0.4545... = 45/100 + 45/100² + ... = (45/100)/(1 - 1/100) = 45/99 = 5/11.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the harmonic mean between 4 and 12.",
+   "ans": "H = 2ab/(a + b) = 2(4)(12)/16 = 96/16 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The 3rd term of an AP is 11 and its 8th term is 26. Find the first term and the common difference.",
+   "ans": "a + 2d = 11 and a + 7d = 26. Subtracting: 5d = 15, d = 3; then a = 11 - 6 = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S11",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of the first 12 terms of the GP 1, 2, 4, 8, ...",
+   "ans": "a = 1, r = 2. S₁₂ = a(r¹² - 1)/(r - 1) = 4096 - 1 = 4095.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S12",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum 2 + 5 + 8 + ... + 62.",
+   "ans": "a = 2, d = 3, l = 62: 2 + 3(n - 1) = 62 gives n = 21. S = n(a + l)/2 = 21(64)/2 = 672.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-S13",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find A, G and H for the numbers 4 and 16 and verify that G² = AH.",
+   "ans": "A = (4 + 16)/2 = 10; G = √64 = 8; H = 2(4)(16)/20 = 32/5. AH = 10 × 32/5 = 64 = G².",
    "status": "draft"
   },
   {
@@ -714,8 +3180,8 @@
    "sec": "4.2",
    "page": 0,
    "diff": "easy",
-   "q": "Write the formula for the sum of the squares of the first n natural numbers.",
-   "ans": "Σn² = n(n+1)(2n+1)/6.",
+   "q": "Find Σ(2k + 3) for k = 1 to n.",
+   "ans": "Σ(2k + 3) = 2Σk + 3Σ1 = 2·n(n + 1)/2 + 3n = n² + n + 3n = n² + 4n.",
    "status": "draft"
   },
   {
@@ -723,9 +3189,9 @@
    "ch": 4,
    "sec": "4.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Find the sum of the squares of the first 5 natural numbers.",
-   "ans": "Σn² = n(n+1)(2n+1)/6 = 5(6)(11)/6 = 330/6 = 55.",
+   "ans": "Σk² = n(n + 1)(2n + 1)/6 = 5(6)(11)/6 = 55.",
    "status": "draft"
   },
   {
@@ -733,9 +3199,99 @@
    "ch": 4,
    "sec": "4.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Find the sum of the cubes of the first 4 natural numbers.",
-   "ans": "Σn³ = [n(n+1)/2]² = [4(5)/2]² = (10)² = 100.",
+   "ans": "Σk³ = [n(n + 1)/2]² = [4(5)/2]² = 10² = 100.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum to n terms of 1·2 + 2·3 + 3·4 + ...",
+   "ans": "Tₖ = k(k + 1) = k² + k. Sₙ = Σk² + Σk = n(n + 1)(2n + 1)/6 + n(n + 1)/2 = n(n + 1)(2n + 1 + 3)/6 = n(n + 1)(n + 2)/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate Σk(k + 1) for k = 1 to 10.",
+   "ans": "Using Σk(k + 1) = n(n + 1)(n + 2)/3 with n = 10: 10(11)(12)/3 = 440.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the sum of 1² + 3² + 5² + ... to n terms.",
+   "ans": "Tₖ = (2k - 1)² = 4k² - 4k + 1. Sₙ = 4·n(n + 1)(2n + 1)/6 - 4·n(n + 1)/2 + n = n[2(n + 1)(2n + 1) - 6(n + 1) + 3]/3 = n(4n² - 1)/3 = n(2n - 1)(2n + 1)/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum 2² + 4² + 6² + ... + 20².",
+   "ans": "Sum = 2²(1² + 2² + ... + 10²) = 4 × 10(11)(21)/6 = 4 × 385 = 1540.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S08",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the sum of n terms of the series whose kth term is 1/(k(k + 1)).",
+   "ans": "1/(k(k + 1)) = 1/k - 1/(k + 1). Sₙ = (1 - 1/2) + (1/2 - 1/3) + ... + (1/n - 1/(n + 1)) = 1 - 1/(n + 1) = n/(n + 1).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S09",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the sum 11³ + 12³ + ... + 20³.",
+   "ans": "Σ(1 to 20)k³ - Σ(1 to 10)k³ = (20·21/2)² - (10·11/2)² = 210² - 55² = 44100 - 3025 = 41075.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S10",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the sum to infinity of 1 + 2/3 + 3/9 + 4/27 + ...",
+   "ans": "This is 1 + 2x + 3x² + ... with x = 1/3. Its sum is 1/(1 - x)² = 1/(2/3)² = 9/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the nth term and the sum to n terms of 3 + 6 + 11 + 18 + ...",
+   "ans": "Differences are 3, 5, 7, ..., so Tₙ = n² + 2 (check: 3, 6, 11, 18). Sₙ = Σk² + 2n = n(n + 1)(2n + 1)/6 + 2n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-S12",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate Σ(3k² - 2k) for k = 1 to 8.",
+   "ans": "Σk² (1 to 8) = 8(9)(17)/6 = 204 and Σk = 36. So the sum = 3(204) - 2(36) = 612 - 72 = 540.",
    "status": "draft"
   },
   {
@@ -745,7 +3301,7 @@
    "page": 0,
    "diff": "easy",
    "q": "Evaluate 6! ÷ 4!.",
-   "ans": "6!/4! = (6×5×4!)/4! = 6×5 = 30.",
+   "ans": "6!/4! = (6 × 5 × 4!)/4! = 6 × 5 = 30.",
    "status": "draft"
   },
   {
@@ -754,8 +3310,8 @@
    "sec": "5.2",
    "page": 0,
    "diff": "medium",
-   "q": "In how many ways can the letters of the word 'CAT' be arranged?",
-   "ans": "3 distinct letters, so 3! = 6 ways.",
+   "q": "How many arrangements can be made of the letters of the word ASSASSIN?",
+   "ans": "8 letters: A twice, S four times, I and N once. Number = 8!/(2!·4!) = 40320/48 = 840.",
    "status": "draft"
   },
   {
@@ -763,9 +3319,109 @@
    "ch": 5,
    "sec": "5.2",
    "page": 0,
+   "diff": "easy",
+   "q": "Evaluate ⁵C₂.",
+   "ans": "⁵C₂ = 5!/(2!·3!) = (5 × 4)/(2 × 1) = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
    "diff": "medium",
-   "q": "Evaluate C(5,2) (the number of combinations of 5 things taken 2 at a time).",
-   "ans": "C(5,2) = 5!/(2!·3!) = (5×4)/(2×1) = 10.",
+   "q": "If ⁿC₅ = ⁿC₇, find n and hence ⁿC₁₀.",
+   "ans": "ⁿCᵣ = ⁿCₛ with r ≠ s gives n = 5 + 7 = 12. ¹²C₁₀ = ¹²C₂ = (12 × 11)/2 = 66.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find n if ⁿP₂ = 56.",
+   "ans": "ⁿP₂ = n(n - 1) = 56 = 8 × 7, so n = 8 (n = -7 is rejected).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A bag contains 5 red and 3 white balls. Two balls are drawn at random. Find the probability that both are red.",
+   "ans": "Total ways = ⁸C₂ = 28; favourable = ⁵C₂ = 10. P = 10/28 = 5/14.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5 if no digit is repeated?",
+   "ans": "⁵P₃ = 5 × 4 × 3 = 60.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In how many ways can a committee of 3 men and 2 women be chosen from 6 men and 4 women?",
+   "ans": "⁶C₃ × ⁴C₂ = 20 × 6 = 120.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A card is drawn from a well-shuffled pack of 52 cards. Find the probability that it is a king or a heart.",
+   "ans": "P(K) = 4/52, P(H) = 13/52, P(K and H) = 1/52. P(K or H) = (4 + 13 - 1)/52 = 16/52 = 4/13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S10",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two fair dice are thrown. Find the probability that the sum of the numbers is 8.",
+   "ans": "Favourable pairs: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), i.e. 5 out of 36. P = 5/36.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "In how many ways can 4 boys and 3 girls sit in a row so that the 3 girls are always together?",
+   "ans": "Treat the girls as one block: 5 units arrange in 5! = 120 ways; the girls arrange among themselves in 3! = 6 ways. Total = 120 × 6 = 720.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S12",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Prove that ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ.",
+   "ans": "ⁿCᵣ + ⁿCᵣ₋₁ = n!/(r!(n - r)!) + n!/((r - 1)!(n - r + 1)!) = [n!/(r!(n - r + 1)!)]·[(n - r + 1) + r] = (n + 1)!/(r!(n + 1 - r)!) = ⁿ⁺¹Cᵣ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-S13",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A and B are independent events with P(A) = 1/3 and P(B) = 1/4. Find P(A ∩ B) and P(A ∪ B).",
+   "ans": "P(A ∩ B) = P(A)P(B) = 1/12. P(A ∪ B) = 1/3 + 1/4 - 1/12 = (4 + 3 - 1)/12 = 1/2.",
    "status": "draft"
   },
   {
@@ -774,8 +3430,8 @@
    "sec": "6.2",
    "page": 0,
    "diff": "easy",
-   "q": "Write the expansion of (a + b)².",
-   "ans": "(a + b)² = a² + 2ab + b².",
+   "q": "Expand (x - 2)⁴ by the binomial theorem.",
+   "ans": "(x - 2)⁴ = x⁴ + 4x³(-2) + 6x²(-2)² + 4x(-2)³ + (-2)⁴ = x⁴ - 8x³ + 24x² - 32x + 16.",
    "status": "draft"
   },
   {
@@ -784,8 +3440,8 @@
    "sec": "6.2",
    "page": 0,
    "diff": "medium",
-   "q": "Write the expansion of (a + b)³.",
-   "ans": "(a + b)³ = a³ + 3a²b + 3ab² + b³.",
+   "q": "Find the 5th term in the expansion of (2x + 3)⁷.",
+   "ans": "T₅ = T₄₊₁ = ⁷C₄(2x)³(3)⁴ = 35 × 8x³ × 81 = 22680x³.",
    "status": "draft"
   },
   {
@@ -793,9 +3449,99 @@
    "ch": 6,
    "sec": "6.2",
    "page": 0,
+   "diff": "hard",
+   "q": "Find the 6th term in the expansion of (x/2 - 2/x)⁹.",
+   "ans": "T₆ = ⁹C₅(x/2)⁴(-2/x)⁵ = 126 × (x⁴/16) × (-32/x⁵) = -252/x.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
    "diff": "medium",
-   "q": "How many terms are there in the expansion of (x + y)⁷?",
-   "ans": "Number of terms = n + 1 = 7 + 1 = 8.",
+   "q": "Prove by mathematical induction that 1 + 3 + 5 + ... + (2n - 1) = n².",
+   "ans": "n = 1: LHS = 1 = 1². Assume 1 + 3 + ... + (2k - 1) = k². Then 1 + 3 + ... + (2k - 1) + (2k + 1) = k² + 2k + 1 = (k + 1)², which is the statement for n = k + 1. Hence true for all positive integers n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove by mathematical induction that 1 + 2 + 2² + ... + 2ⁿ⁻¹ = 2ⁿ - 1.",
+   "ans": "n = 1: LHS = 1 = 2¹ - 1. Assume 1 + 2 + ... + 2ᵏ⁻¹ = 2ᵏ - 1. Adding 2ᵏ: sum = 2ᵏ - 1 + 2ᵏ = 2·2ᵏ - 1 = 2ᵏ⁺¹ - 1, the statement for n = k + 1. Hence true for all n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the middle term in the expansion of (x + 1/x)⁸.",
+   "ans": "n = 8, so there are 9 terms and the middle term is T₅. T₅ = ⁸C₄ x⁴(1/x)⁴ = 70.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the coefficient of x⁵ in the expansion of (1 + 2x)⁸.",
+   "ans": "Tᵣ₊₁ = ⁸Cᵣ(2x)ʳ; for x⁵, r = 5: ⁸C₅ × 2⁵ = 56 × 32 = 1792.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use the binomial theorem to find (1.02)⁵ correct to three decimal places.",
+   "ans": "(1 + 0.02)⁵ = 1 + 5(0.02) + 10(0.02)² + 10(0.02)³ + ... = 1 + 0.1 + 0.004 + 0.00008 + ... ≈ 1.10408, i.e. 1.104 to three decimal places.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S09",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Expand (1 + x)⁻² up to four terms, stating when the expansion is valid.",
+   "ans": "(1 + x)⁻² = 1 + (-2)x + (-2)(-3)x²/2! + (-2)(-3)(-4)x³/3! + ... = 1 - 2x + 3x² - 4x³ + ..., valid for |x| < 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S10",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Expand (1 - 2x)^½ up to three terms.",
+   "ans": "(1 + u)^½ = 1 + u/2 + (1/2)(-1/2)u²/2 + ... = 1 + u/2 - u²/8 + ... With u = -2x: 1 - x - 4x²/8 = 1 - x - x²/2 + ..., valid for |x| < 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S11",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Prove by mathematical induction that 1² + 2² + ... + n² = n(n + 1)(2n + 1)/6.",
+   "ans": "n = 1: LHS = 1, RHS = 1·2·3/6 = 1. Assume true for n = k. Then sum to k + 1 terms = k(k + 1)(2k + 1)/6 + (k + 1)² = (k + 1)[k(2k + 1) + 6(k + 1)]/6 = (k + 1)(2k² + 7k + 6)/6 = (k + 1)(k + 2)(2k + 3)/6, the formula for n = k + 1. Hence true for all n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-S12",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "How many terms are there in the expansion of (2x - 3y)¹², and which is the middle term?",
+   "ans": "n = 12, so there are 13 terms; the middle term is T₇ = ¹²C₆(2x)⁶(-3y)⁶.",
    "status": "draft"
   },
   {
@@ -805,7 +3551,7 @@
    "page": 0,
    "diff": "easy",
    "q": "State the remainder theorem.",
-   "ans": "When a polynomial p(x) is divided by (x - a), the remainder equals p(a).",
+   "ans": "If a polynomial p(x) is divided by x - a, the remainder is p(a).",
    "status": "draft"
   },
   {
@@ -813,9 +3559,9 @@
    "ch": 7,
    "sec": "7.2",
    "page": 0,
-   "diff": "medium",
-   "q": "Use the factor theorem to check whether (x - 1) is a factor of x³ - 1.",
-   "ans": "p(1) = 1³ - 1 = 0. Since p(1) = 0, (x - 1) is a factor of x³ - 1.",
+   "diff": "easy",
+   "q": "Use the factor theorem to check whether x - 1 is a factor of x³ - 1.",
+   "ans": "p(1) = 1³ - 1 = 0. Since p(1) = 0, x - 1 is a factor of x³ - 1.",
    "status": "draft"
   },
   {
@@ -823,9 +3569,99 @@
    "ch": 7,
    "sec": "7.1",
    "page": 0,
-   "diff": "medium",
-   "q": "Find the remainder when p(x) = x³ + 2x - 3 is divided by (x - 2).",
+   "diff": "easy",
+   "q": "Find the remainder when p(x) = x³ + 2x - 3 is divided by x - 2.",
    "ans": "Remainder = p(2) = 8 + 4 - 3 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use synthetic division to divide 2x³ - 3x² + 4x - 5 by x - 2.",
+   "ans": "Coefficients 2, -3, 4, -5 with 2: bring down 2; 2·2 = 4, -3 + 4 = 1; 1·2 = 2, 4 + 2 = 6; 6·2 = 12, -5 + 12 = 7. Quotient 2x² + x + 6, remainder 7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use synthetic division to find the quotient and remainder when x⁴ - 3x² + 2x - 1 is divided by x + 1.",
+   "ans": "Coefficients 1, 0, -3, 2, -1 with -1: 1; 0 - 1 = -1; -3 + 1 = -2; 2 + 2 = 4; -1 - 4 = -5. Quotient x³ - x² - 2x + 4, remainder -5.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find k if x - 3 is a factor of x³ - kx² + 2x + 3.",
+   "ans": "p(3) = 27 - 9k + 6 + 3 = 36 - 9k = 0, so k = 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S07",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the remainder when 4x³ - 5x + 1 is divided by 2x - 1.",
+   "ans": "2x - 1 = 0 gives x = 1/2. Remainder = 4(1/8) - 5/2 + 1 = 1/2 - 5/2 + 1 = -1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S08",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that x + 2 is a factor of x³ + 3x² - 4 and factorise it completely.",
+   "ans": "p(-2) = -8 + 12 - 4 = 0, so x + 2 is a factor. Dividing: x³ + 3x² - 4 = (x + 2)(x² + x - 2) = (x + 2)(x + 2)(x - 1) = (x + 2)²(x - 1).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S09",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the remainder when x³ + 4x² - 3x + 2 is divided by x + 3.",
+   "ans": "p(-3) = -27 + 36 + 9 + 2 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S10",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The polynomial x³ + ax + 3 leaves remainder 6 when divided by x - 1. Find a.",
+   "ans": "p(1) = 1 + a + 3 = 6, so a = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S11",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Use synthetic division to find the value of p(x) = 3x⁴ - 2x³ + x - 7 at x = 2.",
+   "ans": "Coefficients 3, -2, 0, 1, -7 with 2: 3; -2 + 6 = 4; 0 + 8 = 8; 1 + 16 = 17; -7 + 34 = 27. So p(2) = 27.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-S12",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the quotient and remainder when x³ - 8 is divided by x - 2.",
+   "ans": "Synthetic division with 2 on 1, 0, 0, -8: 1; 2; 4; -8 + 8 = 0. Quotient x² + 2x + 4, remainder 0.",
    "status": "draft"
   },
   {
@@ -835,7 +3671,7 @@
    "page": 0,
    "diff": "easy",
    "q": "Find the magnitude of the vector 2i + 3j + 6k.",
-   "ans": "|v| = √(2² + 3² + 6²) = √(4 + 9 + 36) = √49 = 7.",
+   "ans": "|v| = √(4 + 9 + 36) = √49 = 7.",
    "status": "draft"
   },
   {
@@ -843,9 +3679,9 @@
    "ch": 8,
    "sec": "8.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Find the dot product of a = 2i + 3j and b = 4i - j.",
-   "ans": "a·b = (2)(4) + (3)(-1) = 8 - 3 = 5.",
+   "ans": "a · b = (2)(4) + (3)(-1) = 8 - 3 = 5.",
    "status": "draft"
   },
   {
@@ -853,9 +3689,99 @@
    "ch": 8,
    "sec": "8.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Differentiate between a scalar and a vector quantity.",
-   "ans": "A scalar has only magnitude (e.g. mass, time); a vector has both magnitude and direction (e.g. force, velocity).",
+   "ans": "A scalar has magnitude only (e.g. mass, time); a vector has magnitude and direction (e.g. force, velocity).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S04",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find a unit vector in the direction of a = 2i - 3j + 6k.",
+   "ans": "|a| = √(4 + 9 + 36) = 7. Unit vector = a/|a| = (2i - 3j + 6k)/7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the angle between a = i + j and b = j + k.",
+   "ans": "a · b = 0 + 1 + 0 = 1; |a| = |b| = √2. cos θ = 1/(√2·√2) = 1/2, so θ = 60°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S06",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the angle between a = i - 2j + 2k and b = 2i + 2j - k.",
+   "ans": "a · b = 2 - 4 - 2 = -4; |a| = 3, |b| = 3. cos θ = -4/9, so θ = cos⁻¹(-4/9) ≈ 116.4°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S07",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find a × b if a = i + 2j - k and b = 2i - j + 3k.",
+   "ans": "a × b = |i j k; 1 2 -1; 2 -1 3| = i(6 - 1) - j(3 + 2) + k(-1 - 4) = 5i - 5j - 5k.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the area of the parallelogram whose adjacent sides are a = i + j and b = i - j + k.",
+   "ans": "a × b = |i j k; 1 1 0; 1 -1 1| = i(1 - 0) - j(1 - 0) + k(-1 - 1) = i - j - 2k. Area = |a × b| = √(1 + 1 + 4) = √6 square units.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S09",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the direction cosines of the vector 2i + 3j - 6k.",
+   "ans": "|v| = √(4 + 9 + 36) = 7. Direction cosines: 2/7, 3/7, -6/7.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S10",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find a vector of magnitude 10 in the direction of 3i + 4j.",
+   "ans": "Unit vector = (3i + 4j)/5. Required vector = 10(3i + 4j)/5 = 6i + 8j.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S11",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the projection of a = 2i + 3j + k on b = i + 2j + 2k.",
+   "ans": "a · b = 2 + 6 + 2 = 10, |b| = √9 = 3. Projection of a on b = a · b/|b| = 10/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-S12",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that the points A(1, 2, 3), B(2, 3, 4) and C(4, 5, 6) are collinear.",
+   "ans": "AB = (2 - 1, 3 - 2, 4 - 3) = i + j + k; AC = (3, 3, 3) = 3i + 3j + 3k = 3 AB. AB and AC are parallel with the common point A, so A, B, C are collinear.",
    "status": "draft"
   },
   {
@@ -864,8 +3790,8 @@
    "sec": "9.1",
    "page": 0,
    "diff": "easy",
-   "q": "Convert 180° into radians.",
-   "ans": "180° = π radians (since π radians = 180°).",
+   "q": "Convert 225° into radians.",
+   "ans": "225° = 225 × π/180 rad = 5π/4 rad.",
    "status": "draft"
   },
   {
@@ -873,7 +3799,7 @@
    "ch": 9,
    "sec": "9.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Write the values of sin 60°, cos 30° and tan 45°.",
    "ans": "sin 60° = √3/2, cos 30° = √3/2, tan 45° = 1.",
    "status": "draft"
@@ -883,9 +3809,99 @@
    "ch": 9,
    "sec": "9.2",
    "page": 0,
+   "diff": "easy",
+   "q": "Prove that (1 - sin²θ)(1 + tan²θ) = 1.",
+   "ans": "1 - sin²θ = cos²θ and 1 + tan²θ = sec²θ. So LHS = cos²θ·sec²θ = cos²θ·(1/cos²θ) = 1.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S04",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
    "diff": "medium",
-   "q": "State the fundamental Pythagorean identity of trigonometry.",
-   "ans": "sin²θ + cos²θ = 1 for any angle θ.",
+   "q": "Prove that sec²θ + cosec²θ = sec²θ·cosec²θ.",
+   "ans": "LHS = 1/cos²θ + 1/sin²θ = (sin²θ + cos²θ)/(sin²θ cos²θ) = 1/(sin²θ cos²θ) = sec²θ·cosec²θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the exact value of cos 75° using a compound-angle formula.",
+   "ans": "cos 75° = cos(45° + 30°) = cos 45° cos 30° - sin 45° sin 30° = (√2/2)(√3/2) - (√2/2)(1/2) = (√6 - √2)/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If sin α = 3/5 and cos β = 5/13, where α and β are acute, find sin(α + β).",
+   "ans": "cos α = 4/5 and sin β = 12/13. sin(α + β) = sin α cos β + cos α sin β = (3/5)(5/13) + (4/5)(12/13) = 15/65 + 48/65 = 63/65.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S07",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove that sin(45° + θ) - sin(45° - θ) = √2 sin θ.",
+   "ans": "LHS = (sin 45° cos θ + cos 45° sin θ) - (sin 45° cos θ - cos 45° sin θ) = 2 cos 45° sin θ = 2(1/√2) sin θ = √2 sin θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S08",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If tan θ = 3/4 and θ is acute, find sin 2θ and cos 2θ.",
+   "ans": "sin θ = 3/5, cos θ = 4/5. sin 2θ = 2(3/5)(4/5) = 24/25. cos 2θ = cos²θ - sin²θ = 16/25 - 9/25 = 7/25.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S09",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Express 2 sin 3θ cos θ as a sum of two sines.",
+   "ans": "2 sin A cos B = sin(A + B) + sin(A - B), so 2 sin 3θ cos θ = sin 4θ + sin 2θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S10",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove that sin 2θ/(1 + cos 2θ) = tan θ.",
+   "ans": "sin 2θ = 2 sin θ cos θ and 1 + cos 2θ = 2 cos²θ. So LHS = 2 sin θ cos θ/(2 cos²θ) = sin θ/cos θ = tan θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S11",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Use a half-angle formula to find the exact value of sin 22.5°.",
+   "ans": "sin²(θ/2) = (1 - cos θ)/2 with θ = 45°: sin² 22.5° = (1 - √2/2)/2 = (2 - √2)/4. Since 22.5° is acute, sin 22.5° = √(2 - √2)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-S12",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "If sin θ = 4/5 and θ lies in the second quadrant, find cos θ and tan θ.",
+   "ans": "cos²θ = 1 - 16/25 = 9/25, and cosine is negative in the second quadrant, so cos θ = -3/5. tan θ = (4/5)/(-3/5) = -4/3.",
    "status": "draft"
   },
   {
@@ -895,37 +3911,127 @@
    "page": 0,
    "diff": "easy",
    "q": "What is the period of the functions sin x and cos x?",
-   "ans": "Both sin x and cos x have a period of 2π (they repeat every 2π radians).",
+   "ans": "Both sin x and cos x have period 2π: they repeat every 2π radians.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C10-S02",
    "ch": 10,
-   "sec": "10.1",
+   "sec": "10.2",
    "page": 0,
    "diff": "medium",
-   "q": "State the maximum and minimum values of cos x.",
-   "ans": "The maximum value of cos x is 1 and the minimum value is -1.",
+   "q": "Find the maximum and minimum values of 5 - 2 sin x.",
+   "ans": "-1 ≤ sin x ≤ 1, so -2 ≤ -2 sin x ≤ 2 and 3 ≤ 5 - 2 sin x ≤ 7. Maximum 7 (when sin x = -1), minimum 3 (when sin x = 1).",
    "status": "draft"
   },
   {
    "id": "BQ11M-C10-S03",
    "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the fundamental period of 3 cos(2x/5).",
+   "ans": "Period of cos kx is 2π/k. Here k = 2/5, so the period is 2π ÷ (2/5) = 5π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the period of sin(4x + 1).",
+   "ans": "The constant 1 only shifts the graph. Period = 2π/4 = π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S05",
+   "ch": 10,
    "sec": "10.2",
    "page": 0,
    "diff": "medium",
-   "q": "What is the period of tan x?",
-   "ans": "The period of tan x is π (it repeats every π radians).",
+   "q": "State the domain and range of y = cosec x.",
+   "ans": "Domain: all real numbers except x = nπ (where sin x = 0). Range: (-∞, -1] ∪ [1, ∞).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S06",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Show that sin x is an odd function and cos x is an even function.",
+   "ans": "sin(-x) = -sin x, so sine is odd; cos(-x) = cos x, so cosine is even.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S07",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the period of tan(x/3).",
+   "ans": "Period of tan kx is π/k = π ÷ (1/3) = 3π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S08",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the range and period of y = 4 sin 2x.",
+   "ans": "-1 ≤ sin 2x ≤ 1 gives range [-4, 4]. Period = 2π/2 = π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S09",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "State the domain and range of y = tan x.",
+   "ans": "Domain: all real numbers except x = (2n + 1)π/2. Range: all real numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S10",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Find the period of f(x) = 2 sin 3x + 3 cos 2x.",
+   "ans": "sin 3x has period 2π/3 and cos 2x has period π. The least common multiple of 2π/3 and π is 2π (2π = 3 × 2π/3 = 2 × π). So the period of f is 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S11",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the points where the graph of y = cos x crosses the x-axis for 0 ≤ x ≤ 2π.",
+   "ans": "cos x = 0 at x = π/2 and x = 3π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-S12",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Complete a table of values of y = sin x at x = 0, π/2, π, 3π/2, 2π.",
+   "ans": "y = 0, 1, 0, -1, 0 respectively; the curve rises to 1, returns to 0, falls to -1 and returns to 0 over one period.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C11-S01",
    "ch": 11,
-   "sec": "11.1",
+   "sec": "11.2",
    "page": 0,
    "diff": "easy",
    "q": "Find the value of tan⁻¹(1).",
-   "ans": "tan 45° = 1, so tan⁻¹(1) = 45° (π/4).",
+   "ans": "tan(π/4) = 1 and π/4 lies in (-π/2, π/2), so tan⁻¹(1) = π/4 (45°).",
    "status": "draft"
   },
   {
@@ -933,7 +4039,7 @@
    "ch": 11,
    "sec": "11.1",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "State the domain and range of y = sin⁻¹x (principal values).",
    "ans": "Domain: -1 ≤ x ≤ 1; range: -π/2 ≤ y ≤ π/2.",
    "status": "draft"
@@ -943,19 +4049,109 @@
    "ch": 11,
    "sec": "11.2",
    "page": 0,
-   "diff": "medium",
+   "diff": "easy",
    "q": "Find the value of cos⁻¹(1/2).",
-   "ans": "cos 60° = 1/2, so cos⁻¹(1/2) = 60° (π/3).",
+   "ans": "cos(π/3) = 1/2 and π/3 lies in [0, π], so cos⁻¹(1/2) = π/3 (60°).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove that tan⁻¹(1/2) + tan⁻¹(1/3) = π/4.",
+   "ans": "tan⁻¹A + tan⁻¹B = tan⁻¹[(A + B)/(1 - AB)] for AB < 1. (1/2 + 1/3)/(1 - 1/6) = (5/6)/(5/6) = 1. So the sum = tan⁻¹(1) = π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S05",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove that tan⁻¹(1/4) + tan⁻¹(3/5) = π/4.",
+   "ans": "(1/4 + 3/5)/(1 - 3/20) = (17/20)/(17/20) = 1. So the sum = tan⁻¹(1) = π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S06",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Prove that 2 tan⁻¹(1/3) = tan⁻¹(3/4).",
+   "ans": "2 tan⁻¹x = tan⁻¹[2x/(1 - x²)] for |x| < 1. With x = 1/3: (2/3)/(1 - 1/9) = (2/3)/(8/9) = 3/4. Hence 2 tan⁻¹(1/3) = tan⁻¹(3/4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S07",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the value of sin(cos⁻¹(5/13)).",
+   "ans": "Let θ = cos⁻¹(5/13), so cos θ = 5/13 with θ in [0, π]; then sin θ ≥ 0 and sin θ = √(1 - 25/169) = 12/13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S08",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Evaluate cos(sin⁻¹(1/2) + cos⁻¹(1/2)).",
+   "ans": "sin⁻¹(1/2) = π/6 and cos⁻¹(1/2) = π/3. cos(π/6 + π/3) = cos(π/2) = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S09",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Show that sin⁻¹(3/5) + sin⁻¹(4/5) = π/2.",
+   "ans": "Let θ = sin⁻¹(3/5); then cos θ = 4/5, so θ = cos⁻¹(4/5). Hence sin⁻¹(4/5) + cos⁻¹(4/5) = π/2, i.e. sin⁻¹(4/5) + sin⁻¹(3/5) = π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S10",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Evaluate cos⁻¹(cos 4π/3).",
+   "ans": "4π/3 is not in [0, π], so the answer is not 4π/3. cos(4π/3) = -1/2, and the principal value of cos⁻¹(-1/2) is 2π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S11",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Prove that tan⁻¹2 - tan⁻¹1 = tan⁻¹(1/3).",
+   "ans": "tan⁻¹A - tan⁻¹B = tan⁻¹[(A - B)/(1 + AB)]. (2 - 1)/(1 + 2) = 1/3. Hence the result.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-S12",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "Show that sin(2 tan⁻¹x) = 2x/(1 + x²).",
+   "ans": "Let θ = tan⁻¹x, so tan θ = x. sin 2θ = 2 tan θ/(1 + tan²θ) = 2x/(1 + x²).",
    "status": "draft"
   },
   {
    "id": "BQ11M-C12-S01",
    "ch": 12,
-   "sec": "12.1",
+   "sec": "12.2",
    "page": 0,
    "diff": "easy",
-   "q": "Solve sin x = 1/2 for x in [0°, 360°].",
-   "ans": "sin x = 1/2 at x = 30° and x = 150°.",
+   "q": "Solve sin x = 1/2 for 0° ≤ x ≤ 360°.",
+   "ans": "sin is positive in the first and second quadrants: x = 30° and x = 180° - 30° = 150°.",
    "status": "draft"
   },
   {
@@ -963,19 +4159,109 @@
    "ch": 12,
    "sec": "12.2",
    "page": 0,
-   "diff": "medium",
-   "q": "Solve cos x = 0 for x in [0°, 360°].",
+   "diff": "easy",
+   "q": "Solve cos x = 0 for 0° ≤ x ≤ 360°.",
    "ans": "cos x = 0 at x = 90° and x = 270°.",
    "status": "draft"
   },
   {
    "id": "BQ11M-C12-S03",
    "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Solve 2 cos x - 1 = 0 for 0° ≤ x ≤ 360°.",
+   "ans": "cos x = 1/2; cosine is positive in the first and fourth quadrants: x = 60° and x = 360° - 60° = 300°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S04",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve tan x = √3 for x in [0, 2π].",
+   "ans": "Reference angle π/3; tan is positive in the first and third quadrants: x = π/3 and x = π + π/3 = 4π/3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S05",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve tan²x = 1/3 for x in [0, π].",
+   "ans": "tan x = ±1/√3. tan x = 1/√3 gives x = π/6; tan x = -1/√3 gives x = π - π/6 = 5π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S06",
+   "ch": 12,
    "sec": "12.1",
    "page": 0,
    "diff": "medium",
-   "q": "Solve 2 cos x - 1 = 0 for x in [0°, 360°].",
-   "ans": "cos x = 1/2, so x = 60° and x = 300°.",
+   "q": "Find the general solution of 2 sin x + √3 = 0.",
+   "ans": "sin x = -√3/2, reference angle π/3, sine negative in the third and fourth quadrants: x = 4π/3 and 5π/3 in [0, 2π). General solution: x = 4π/3 + 2nπ or x = 5π/3 + 2nπ, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S07",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the general solution of sec x = 2.",
+   "ans": "cos x = 1/2, so x = π/3 or 5π/3 in [0, 2π). General solution: x = 2nπ ± π/3, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S08",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Solve sin 2x = cos x for x in [0, 2π].",
+   "ans": "2 sin x cos x - cos x = 0, so cos x(2 sin x - 1) = 0. cos x = 0 gives x = π/2, 3π/2; sin x = 1/2 gives x = π/6, 5π/6. Solutions: π/6, π/2, 5π/6, 3π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S09",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the general solution of cot x = -1.",
+   "ans": "tan x = -1; in [0, π) this gives x = 3π/4. Period π, so x = 3π/4 + nπ, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S10",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve 4 cos²x - 3 = 0 for x in [0, 2π].",
+   "ans": "cos x = ±√3/2, reference angle π/6. cos x = √3/2: x = π/6, 11π/6. cos x = -√3/2: x = 5π/6, 7π/6. Solutions: π/6, 5π/6, 7π/6, 11π/6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Find the general solution of √3 tan x - 1 = 0.",
+   "ans": "tan x = 1/√3, so x = π/6 in [0, π). General solution: x = π/6 + nπ, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-S12",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Solve cos 2x = 1/2 for x in [0, π].",
+   "ans": "For x in [0, π], 2x is in [0, 2π]. cos 2x = 1/2 gives 2x = π/3 or 5π/3, so x = π/6 or 5π/6.",
    "status": "draft"
   }
  ],
@@ -983,14 +4269,196 @@
   {
    "id": "BQ11M-C1-L01",
    "ch": 1,
-   "sec": "1.2",
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the three cube roots of unity, show them on the Argand plane and prove that they are the vertices of an equilateral triangle.",
+   "ans": "Let z³ = 1. Then z³ - 1 = 0, i.e. (z - 1)(z² + z + 1) = 0. So z = 1 or z = [-1 ± √(1 - 4)]/2 = (-1 ± √3 i)/2. The roots are 1, ω = -1/2 + (√3/2)i and ω² = -1/2 - (√3/2)i. On the Argand plane they are the points A(1, 0), B(-1/2, √3/2) and C(-1/2, -√3/2), all on the unit circle |z| = 1, 120° apart. AB = √((3/2)² + (√3/2)²) = √(9/4 + 3/4) = √3; BC = √(0 + (√3)²) = √3; CA = √((3/2)² + (√3/2)²) = √3. All three sides are √3, so the triangle ABC is equilateral.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the cube roots of -8 and represent them on the Argand plane.",
+   "ans": "z³ = -8 gives z³ + 8 = 0, i.e. (z + 2)(z² - 2z + 4) = 0. So z = -2 or z = [2 ± √(4 - 16)]/2 = 1 ± √3 i. (Equivalently -2, -2ω, -2ω².) The points are (-2, 0), (1, √3) and (1, -√3). Each has modulus 2, so they lie on the circle |z| = 2, 120° apart, forming an equilateral triangle of side 2√3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve z⁴ - 16 = 0 and show the roots on the Argand plane.",
+   "ans": "z⁴ - 16 = (z² - 4)(z² + 4) = (z - 2)(z + 2)(z - 2i)(z + 2i) = 0. Roots: 2, -2, 2i, -2i. They are the points (2, 0), (-2, 0), (0, 2), (0, -2): all on the circle |z| = 2, 90° apart, at the vertices of a square.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L04",
+   "ch": 1,
+   "sec": "1.3",
    "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 10,
+   "marks": 6,
    "kind": "descriptive",
-   "q": "If z = 3 + 2i, find z + z̄, z·z̄ and |z|.",
-   "ans": "z̄ = 3 - 2i. z + z̄ = 6. z·z̄ = 3² + 2² = 9 + 4 = 13. |z| = √13.",
+   "q": "Solve the equation z² - (3 + i)z + (2 + 2i) = 0.",
+   "ans": "Discriminant D = (3 + i)² - 4(2 + 2i) = 9 + 6i - 1 - 8 - 8i = -2i. Since (1 - i)² = 1 - 2i - 1 = -2i, √D = ±(1 - i). So z = [(3 + i) ± (1 - i)]/2, giving z = 4/2 = 2 or z = (2 + 2i)/2 = 1 + i. Check: sum 3 + i and product 2(1 + i) = 2 + 2i, as required.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the square roots of 5 + 12i and hence solve z² = 5 + 12i.",
+   "ans": "Let (x + iy)² = 5 + 12i. Then x² - y² = 5 and 2xy = 12. Also |x + iy|² = |5 + 12i|, so x² + y² = 13. Adding: 2x² = 18, x = ±3; subtracting: 2y² = 8, y = ±2. Since xy = 6 > 0, x and y have the same sign. Square roots: ±(3 + 2i). So z = 3 + 2i or z = -3 - 2i.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the cube roots of 27, show that their sum is zero, find their product and plot them on the Argand plane.",
+   "ans": "z³ = 27 gives (z - 3)(z² + 3z + 9) = 0, so z = 3 or z = (-3 ± 3√3 i)/2, i.e. 3, 3ω, 3ω². Sum = 3(1 + ω + ω²) = 0. Product = 27ω³ = 27. Points: (3, 0), (-3/2, 3√3/2), (-3/2, -3√3/2), all on the circle |z| = 3, 120° apart.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using cube roots of unity, prove that (-1 + √3 i)⁵ + (-1 - √3 i)⁵ = -32.",
+   "ans": "-1 + √3 i = 2ω and -1 - √3 i = 2ω². So the expression = 32ω⁵ + 32ω¹⁰ = 32(ω³·ω² + ω⁹·ω) = 32(ω² + ω) = 32(-1) = -32.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C1-L08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve x⁴ + x² + 1 = 0 using cube roots of unity.",
+   "ans": "x⁴ + x² + 1 = (x² + 1)² - x² = (x² + x + 1)(x² - x + 1) = 0. x² + x + 1 = 0 gives x = ω, ω² = (-1 ± √3 i)/2. x² - x + 1 = 0 gives x = -ω, -ω² = (1 ± √3 i)/2. The four roots are (-1 ± √3 i)/2 and (1 ± √3 i)/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve by Cramer's rule: x + y + z = 6, 2x - y + z = 3, x + 2y - z = 2.",
+   "ans": "|A| = det[[1, 1, 1], [2, -1, 1], [1, 2, -1]] = 1(1 - 2) - 1(-2 - 1) + 1(4 + 1) = -1 + 3 + 5 = 7 ≠ 0. |Aₓ| = det[[6, 1, 1], [3, -1, 1], [2, 2, -1]] = 6(1 - 2) - 1(-3 - 2) + 1(6 + 2) = -6 + 5 + 8 = 7. |A_y| = det[[1, 6, 1], [2, 3, 1], [1, 2, -1]] = 1(-3 - 2) - 6(-2 - 1) + 1(4 - 3) = -5 + 18 + 1 = 14. |A_z| = det[[1, 1, 6], [2, -1, 3], [1, 2, 2]] = 1(-2 - 6) - 1(4 - 3) + 6(4 + 1) = -8 - 1 + 30 = 21. x = 7/7 = 1, y = 14/7 = 2, z = 21/7 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L02",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Use Cramer's rule to solve: 2x + y - z = 3, x - y + 2z = 5, 3x + 2y + z = 10.",
+   "ans": "|A| = det[[2, 1, -1], [1, -1, 2], [3, 2, 1]] = 2(-1 - 4) - 1(1 - 6) - 1(2 + 3) = -10 + 5 - 5 = -10. |Aₓ| = det[[3, 1, -1], [5, -1, 2], [10, 2, 1]] = 3(-1 - 4) - 1(5 - 20) - 1(10 + 10) = -15 + 15 - 20 = -20. |A_y| = det[[2, 3, -1], [1, 5, 2], [3, 10, 1]] = 2(5 - 20) - 3(1 - 6) - 1(10 - 15) = -30 + 15 + 5 = -10. |A_z| = det[[2, 1, 3], [1, -1, 5], [3, 2, 10]] = 2(-10 - 10) - 1(10 - 15) + 3(2 + 3) = -40 + 5 + 15 = -20. x = -20/-10 = 2, y = -10/-10 = 1, z = -20/-10 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L03",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve by Cramer's rule: x + y + z = 4, x - 2y + z = 7, 2x + y - 3z = -1.",
+   "ans": "|A| = det[[1, 1, 1], [1, -2, 1], [2, 1, -3]] = 1(6 - 1) - 1(-3 - 2) + 1(1 + 4) = 5 + 5 + 5 = 15. |Aₓ| = det[[4, 1, 1], [7, -2, 1], [-1, 1, -3]] = 4(6 - 1) - 1(-21 + 1) + 1(7 - 2) = 20 + 20 + 5 = 45. |A_y| = det[[1, 4, 1], [1, 7, 1], [2, -1, -3]] = 1(-21 + 1) - 4(-3 - 2) + 1(-1 - 14) = -20 + 20 - 15 = -15. |A_z| = det[[1, 1, 4], [1, -2, 7], [2, 1, -1]] = 1(2 - 7) - 1(-1 - 14) + 4(1 + 4) = -5 + 15 + 20 = 30. x = 45/15 = 3, y = -15/15 = -1, z = 30/15 = 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve by Cramer's rule: 2x + 3y - z = 1, x - y + 2z = 3, 3x + y + z = 2.",
+   "ans": "|A| = det[[2, 3, -1], [1, -1, 2], [3, 1, 1]] = 2(-1 - 2) - 3(1 - 6) - 1(1 + 3) = -6 + 15 - 4 = 5. |Aₓ| = det[[1, 3, -1], [3, -1, 2], [2, 1, 1]] = 1(-1 - 2) - 3(3 - 4) - 1(3 + 2) = -3 + 3 - 5 = -5. |A_y| = det[[2, 1, -1], [1, 3, 2], [3, 2, 1]] = 2(3 - 4) - 1(1 - 6) - 1(2 - 9) = -2 + 5 + 7 = 10. |A_z| = det[[2, 3, 1], [1, -1, 3], [3, 1, 2]] = 2(-2 - 3) - 3(2 - 9) + 1(1 + 3) = -10 + 21 + 4 = 15. x = -5/5 = -1, y = 10/5 = 2, z = 15/5 = 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the inverse of A = [[1, 2, 3], [0, 1, 4], [5, 6, 0]] by the adjoint method and verify that AA⁻¹ = I.",
+   "ans": "|A| = 1(0 - 24) - 2(0 - 20) + 3(0 - 5) = -24 + 40 - 15 = 1. Cofactors: A₁₁ = -24, A₁₂ = 20, A₁₃ = -5; A₂₁ = -(0 - 18) = 18, A₂₂ = 0 - 15 = -15, A₂₃ = -(6 - 10) = 4; A₃₁ = 8 - 3 = 5, A₃₂ = -(4 - 0) = -4, A₃₃ = 1. adj A (transpose of the cofactor matrix) = [[-24, 18, 5], [20, -15, -4], [-5, 4, 1]]. A⁻¹ = adj A/|A| = [[-24, 18, 5], [20, -15, -4], [-5, 4, 1]]. Check row 1 of A times A⁻¹: (-24 + 40 - 15, 18 - 30 + 12, 5 - 8 + 3) = (1, 0, 0); similarly rows 2 and 3 give (0, 1, 0) and (0, 0, 1), so AA⁻¹ = I.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that the determinant of [[1, a, a²], [1, b, b²], [1, c, c²]] equals (a - b)(b - c)(c - a).",
+   "ans": "Apply R₂ → R₂ - R₁ and R₃ → R₃ - R₁: det[[1, a, a²], [0, b - a, b² - a²], [0, c - a, c² - a²]]. Take (b - a) from R₂ and (c - a) from R₃: (b - a)(c - a) det[[1, a, a²], [0, 1, b + a], [0, 1, c + a]]. Expanding by C₁: (b - a)(c - a)[(c + a) - (b + a)] = (b - a)(c - a)(c - b). Since (b - a)(c - b) = (a - b)(b - c), the value is (a - b)(b - c)(c - a).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C2-L07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If A = [[2, 1], [1, 3]], show that A² - 5A + 5I = O and hence find A⁻¹.",
+   "ans": "A² = [[4 + 1, 2 + 3], [2 + 3, 1 + 9]] = [[5, 5], [5, 10]]. 5A = [[10, 5], [5, 15]]. A² - 5A + 5I = [[5 - 10 + 5, 5 - 5 + 0], [5 - 5 + 0, 10 - 15 + 5]] = O. Multiplying A² - 5A + 5I = O by A⁻¹: A - 5I + 5A⁻¹ = O, so A⁻¹ = (5I - A)/5 = (1/5)[[3, -1], [-1, 2]]. (Check: |A| = 5 and adj A = [[3, -1], [-1, 2]].)",
    "status": "draft"
   },
   {
@@ -998,12 +4466,194 @@
    "ch": 3,
    "sec": "3.2",
    "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum of the first 15 terms of the AP 4, 9, 14, ... How many terms of this AP must be taken to make the sum 265?",
+   "ans": "a = 4, d = 5. S₁₅ = 15/2 [2(4) + 14(5)] = 15/2 × 78 = 585. For the second part, Sₙ = n/2 [8 + 5(n - 1)] = n(5n + 3)/2 = 265, so 5n² + 3n - 530 = 0. n = [-3 ± √(9 + 10600)]/10 = (-3 ± 103)/10. Taking the positive root, n = 10. So 10 terms are needed.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 10,
+   "marks": 6,
    "kind": "descriptive",
-   "q": "Find the sum of the first 15 terms of the AP 4, 9, 14, ...",
-   "ans": "a = 4, d = 5, n = 15. Sₙ = n/2 [2a + (n-1)d] = 15/2 [8 + 14(5)] = 15/2 [8 + 70] = 15/2 (78) = 15 × 39 = 585.",
+   "q": "If a², b², c² are in AP, prove that 1/(b + c), 1/(c + a), 1/(a + b) are also in AP.",
+   "ans": "The reciprocals are in AP if 1/(c + a) - 1/(b + c) = 1/(a + b) - 1/(c + a). LHS = (b + c - c - a)/((c + a)(b + c)) = (b - a)/((c + a)(b + c)). RHS = (c + a - a - b)/((a + b)(c + a)) = (c - b)/((a + b)(c + a)). These are equal iff (b - a)/(b + c) = (c - b)/(a + b), i.e. (b - a)(b + a) = (c - b)(c + b), i.e. b² - a² = c² - b². This holds because a², b², c² are in AP. Hence the result.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If S₁, S₂, S₃ are the sums of n, 2n and 3n terms of the same AP, prove that S₃ = 3(S₂ - S₁).",
+   "ans": "With first term a and common difference d: S₁ = n/2 [2a + (n - 1)d], S₂ = 2n/2 [2a + (2n - 1)d] = n[2a + (2n - 1)d], S₃ = 3n/2 [2a + (3n - 1)d]. S₂ - S₁ = n/2 [4a + (4n - 2)d - 2a - (n - 1)d] = n/2 [2a + (3n - 1)d]. So 3(S₂ - S₁) = 3n/2 [2a + (3n - 1)d] = S₃.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The sum of n terms of a series is Sₙ = 3n² + 2n. Show that the series is an AP and find its 10th term.",
+   "ans": "Tₙ = Sₙ - Sₙ₋₁ = 3n² + 2n - [3(n - 1)² + 2(n - 1)] = 3(2n - 1) + 2 = 6n - 1 (for n ≥ 2), and T₁ = S₁ = 5 = 6(1) - 1, so Tₙ = 6n - 1 for all n. Tₙ - Tₙ₋₁ = 6, a constant, so the series is an AP with a = 5, d = 6. T₁₀ = 60 - 1 = 59.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L05",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The sum of an infinite GP is 9 and the sum of the squares of its terms is 81/5. Find the series.",
+   "ans": "a/(1 - r) = 9 and a²/(1 - r²) = 81/5. Dividing the second by the square of the first: (1 - r)²/(1 - r²) = (81/5)/81, i.e. (1 - r)/(1 + r) = 1/5. So 5 - 5r = 1 + r, r = 2/3, and a = 9(1 - 2/3) = 3. The series is 3 + 2 + 4/3 + 8/9 + ...",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L06",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find three numbers in AP whose sum is 24 and whose product is 440.",
+   "ans": "Take the numbers a - d, a, a + d. Sum 3a = 24 gives a = 8. Product a(a² - d²) = 8(64 - d²) = 440, so 64 - d² = 55, d² = 9, d = ±3. The numbers are 5, 8, 11 (or 11, 8, 5).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If the pth, qth and rth terms of an AP are a, b, c respectively, prove that a(q - r) + b(r - p) + c(p - q) = 0.",
+   "ans": "Let the first term be A and the common difference D. Then a = A + (p - 1)D, b = A + (q - 1)D, c = A + (r - 1)D. The expression = A[(q - r) + (r - p) + (p - q)] + D[(p - 1)(q - r) + (q - 1)(r - p) + (r - 1)(p - q)]. The first bracket is 0. The second = [p(q - r) + q(r - p) + r(p - q)] - [(q - r) + (r - p) + (p - q)] = (pq - pr + qr - pq + rp - rq) - 0 = 0. Hence the expression is 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C3-L08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find n so that (aⁿ⁺¹ + bⁿ⁺¹)/(aⁿ + bⁿ) is the arithmetic mean between a and b (a ≠ b).",
+   "ans": "Set (aⁿ⁺¹ + bⁿ⁺¹)/(aⁿ + bⁿ) = (a + b)/2. Then 2aⁿ⁺¹ + 2bⁿ⁺¹ = aⁿ⁺¹ + aⁿb + abⁿ + bⁿ⁺¹, so aⁿ⁺¹ - aⁿb = abⁿ - bⁿ⁺¹, i.e. aⁿ(a - b) = bⁿ(a - b). Since a ≠ b, aⁿ = bⁿ, i.e. (a/b)ⁿ = 1 = (a/b)⁰. Hence n = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L01",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum to n terms of 1² + (1² + 2²) + (1² + 2² + 3²) + ...",
+   "ans": "The kth term is Tₖ = 1² + 2² + ... + k² = k(k + 1)(2k + 1)/6 = (2k³ + 3k² + k)/6. Sₙ = (1/6)[2Σk³ + 3Σk² + Σk] = (1/6)[2·n²(n + 1)²/4 + 3·n(n + 1)(2n + 1)/6 + n(n + 1)/2] = (n(n + 1)/6)·[n(n + 1) + (2n + 1) + 1]/2 = n(n + 1)(n² + 3n + 2)/12 = n(n + 1)²(n + 2)/12. Check: n = 2 gives 1 + 5 = 6 and 2·9·4/12 = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum to n terms of 1 + (1 + 2) + (1 + 2 + 3) + ...",
+   "ans": "The kth term is Tₖ = k(k + 1)/2 = (k² + k)/2. Sₙ = (1/2)[n(n + 1)(2n + 1)/6 + n(n + 1)/2] = (n(n + 1)/12)(2n + 1 + 3) = n(n + 1)(n + 2)/6. Check: n = 3 gives 1 + 3 + 6 = 10 and 3·4·5/6 = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum to n terms of 1·3 + 3·5 + 5·7 + ...",
+   "ans": "Tₖ = (2k - 1)(2k + 1) = 4k² - 1. Sₙ = 4·n(n + 1)(2n + 1)/6 - n = n[2(n + 1)(2n + 1) - 3]/3 = n(4n² + 6n - 1)/3. Check: n = 2 gives 3 + 15 = 18 and 2(16 + 12 - 1)/3 = 18.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum to n terms of 1·2·3 + 2·3·4 + 3·4·5 + ...",
+   "ans": "Tₖ = k(k + 1)(k + 2) = k³ + 3k² + 2k. Sₙ = [n(n + 1)/2]² + 3·n(n + 1)(2n + 1)/6 + 2·n(n + 1)/2 = (n(n + 1)/4)[n(n + 1) + 2(2n + 1) + 4] = n(n + 1)(n² + 5n + 6)/4 = n(n + 1)(n + 2)(n + 3)/4. Check: n = 2 gives 6 + 24 = 30 and 2·3·4·5/4 = 30.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum to infinity of the series 1 + 3/2 + 5/4 + 7/8 + ...",
+   "ans": "This is 1 + 3x + 5x² + 7x³ + ... with x = 1/2. Let S = 1 + 3x + 5x² + ...; then xS = x + 3x² + 5x³ + ... Subtracting: (1 - x)S = 1 + 2x + 2x² + ... = 1 + 2x/(1 - x) = (1 + x)/(1 - x). So S = (1 + x)/(1 - x)². With x = 1/2: S = (3/2)/(1/4) = 6.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the sum to n terms of 1/(1·3) + 1/(3·5) + 1/(5·7) + ... and deduce its sum to infinity.",
+   "ans": "Tₖ = 1/((2k - 1)(2k + 1)) = (1/2)[1/(2k - 1) - 1/(2k + 1)]. Sₙ = (1/2)[(1 - 1/3) + (1/3 - 1/5) + ... + (1/(2n - 1) - 1/(2n + 1))] = (1/2)[1 - 1/(2n + 1)] = n/(2n + 1). As n → ∞, n/(2n + 1) → 1/2, so S∞ = 1/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C4-L07",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the nth term and the sum to n terms of 3 + 7 + 13 + 21 + 31 + ...",
+   "ans": "Differences are 4, 6, 8, 10, ..., so Tₙ = n² + n + 1 (check: 3, 7, 13, 21, 31). Sₙ = n(n + 1)(2n + 1)/6 + n(n + 1)/2 + n = n[(n + 1)(2n + 1) + 3(n + 1) + 6]/6 = n(2n² + 6n + 10)/6 = n(n² + 3n + 5)/3. Check: n = 3 gives 3 + 7 + 13 = 23 and 3(9 + 9 + 5)/3 = 23.",
    "status": "draft"
   },
   {
@@ -1013,23 +4663,335 @@
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 10,
+   "marks": 6,
    "kind": "descriptive",
-   "q": "A fair die is rolled once. Find the probability of getting (a) an even number and (b) a number greater than 4.",
-   "ans": "(a) Even numbers are 2, 4, 6 → 3 outcomes, P = 3/6 = 1/2. (b) Numbers greater than 4 are 5, 6 → 2 outcomes, P = 2/6 = 1/3.",
+   "q": "A fair die is rolled once. Find the probability of getting (a) an even number, (b) a number greater than 4, (c) an even number or a number greater than 4.",
+   "ans": "S = {1, 2, 3, 4, 5, 6}. (a) A = {2, 4, 6}, P(A) = 3/6 = 1/2. (b) B = {5, 6}, P(B) = 2/6 = 1/3. (c) A ∩ B = {6}, P(A ∩ B) = 1/6. P(A ∪ B) = 1/2 + 1/3 - 1/6 = 4/6 = 2/3 (directly, A ∪ B = {2, 4, 5, 6}).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-L02",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A bag contains 4 red, 5 blue and 3 green balls. Three balls are drawn at random. Find the probability that (a) all three are of different colours, (b) all three are of the same colour.",
+   "ans": "Total ways = ¹²C₃ = 220. (a) One of each colour: 4 × 5 × 3 = 60 ways, P = 60/220 = 3/11. (b) Same colour: ⁴C₃ + ⁵C₃ + ³C₃ = 4 + 10 + 1 = 15 ways, P = 15/220 = 3/44.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-L03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the number of arrangements of the letters of the word PAKISTAN. How many of them (a) begin with P, (b) have all the vowels together?",
+   "ans": "PAKISTAN has 8 letters with A repeated twice. Total = 8!/2! = 20160. (a) Fix P first; arrange the other 7 letters (A twice): 7!/2! = 2520. (b) Vowels A, I, A form one block; with P, K, S, T, N that is 6 units: 6! = 720 ways; inside the block 3!/2! = 3 ways. Total = 720 × 3 = 2160.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C5-L04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A committee of 5 is to be formed from 7 men and 5 women. In how many ways can this be done if the committee must contain at least 2 women?",
+   "ans": "Count by cases: 2 women: ⁵C₂ × ⁷C₃ = 10 × 35 = 350; 3 women: ⁵C₃ × ⁷C₂ = 10 × 21 = 210; 4 women: ⁵C₄ × ⁷C₁ = 5 × 7 = 35; 5 women: ⁵C₅ = 1. Total = 350 + 210 + 35 + 1 = 596. (Check: ¹²C₅ - ⁷C₅ - ⁵C₁·⁷C₄ = 792 - 21 - 175 = 596.)",
    "status": "draft"
   },
   {
    "id": "BQ11M-C6-L01",
    "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove by mathematical induction that 5ⁿ - 1 is divisible by 4 for every positive integer n.",
+   "ans": "Step 1: n = 1 gives 5 - 1 = 4, divisible by 4. Step 2: assume 5ᵏ - 1 is divisible by 4, say 5ᵏ - 1 = 4m (m an integer). Then 5ᵏ⁺¹ - 1 = 5·5ᵏ - 1 = 5(4m + 1) - 1 = 20m + 4 = 4(5m + 1), which is divisible by 4. So the statement holds for n = k + 1, and by induction for all positive integers n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Use mathematical induction to prove that n³ + 2n is divisible by 3 for all positive integers n.",
+   "ans": "n = 1: 1 + 2 = 3, divisible by 3. Assume k³ + 2k = 3m. Then (k + 1)³ + 2(k + 1) = k³ + 3k² + 3k + 1 + 2k + 2 = (k³ + 2k) + 3(k² + k + 1) = 3m + 3(k² + k + 1) = 3(m + k² + k + 1), divisible by 3. Hence true for all n by induction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove by induction that 11ⁿ - 4ⁿ is divisible by 7 for every positive integer n.",
+   "ans": "n = 1: 11 - 4 = 7. Assume 11ᵏ - 4ᵏ = 7m. Then 11ᵏ⁺¹ - 4ᵏ⁺¹ = 11·11ᵏ - 4·4ᵏ = 11(11ᵏ - 4ᵏ) + 11·4ᵏ - 4·4ᵏ = 11(7m) + 7·4ᵏ = 7(11m + 4ᵏ), divisible by 7. Hence true for all n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove by mathematical induction that 3²ⁿ⁺² - 8n - 9 is divisible by 64 for every positive integer n.",
+   "ans": "n = 1: 3⁴ - 8 - 9 = 81 - 17 = 64. Assume 3²ᵏ⁺² - 8k - 9 = 64m, i.e. 3²ᵏ⁺² = 64m + 8k + 9. For n = k + 1: 3²ᵏ⁺⁴ - 8(k + 1) - 9 = 9·3²ᵏ⁺² - 8k - 17 = 9(64m + 8k + 9) - 8k - 17 = 576m + 64k + 64 = 64(9m + k + 1), divisible by 64. Hence true for all n.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the term independent of x in the expansion of (x² - 1/x)⁹.",
+   "ans": "Tᵣ₊₁ = ⁹Cᵣ(x²)⁹⁻ʳ(-1/x)ʳ = (-1)ʳ ⁹Cᵣ x¹⁸⁻³ʳ. For the term independent of x, 18 - 3r = 0, so r = 6. T₇ = (-1)⁶ ⁹C₆ = 84.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L06",
+   "ch": 6,
    "sec": "6.2",
    "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 10,
+   "marks": 6,
    "kind": "descriptive",
-   "q": "Expand (x + 2)⁴ using the binomial theorem.",
-   "ans": "(x + 2)⁴ = x⁴ + 4x³(2) + 6x²(2²) + 4x(2³) + 2⁴ = x⁴ + 8x³ + 24x² + 32x + 16.",
+   "q": "Find the term independent of x in the expansion of (2x + 1/(3x²))⁹.",
+   "ans": "Tᵣ₊₁ = ⁹Cᵣ(2x)⁹⁻ʳ(1/(3x²))ʳ = ⁹Cᵣ 2⁹⁻ʳ 3⁻ʳ x⁹⁻³ʳ. Set 9 - 3r = 0: r = 3. T₄ = ⁹C₃ × 2⁶/3³ = 84 × 64/27 = 5376/27 = 1792/9.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the term independent of x in the expansion of (√x - 2/x²)¹⁰.",
+   "ans": "Tᵣ₊₁ = ¹⁰Cᵣ(x^½)¹⁰⁻ʳ(-2x⁻²)ʳ = (-2)ʳ ¹⁰Cᵣ x^((10 - r)/2 - 2r). Set (10 - r)/2 - 2r = 0: 10 - r = 4r, r = 2. T₃ = (-2)² × ¹⁰C₂ = 4 × 45 = 180.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C6-L08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the term independent of x in the expansion of (3x/2 - 1/(3x))⁶.",
+   "ans": "Tᵣ₊₁ = ⁶Cᵣ(3x/2)⁶⁻ʳ(-1/(3x))ʳ, whose power of x is 6 - 2r. Set 6 - 2r = 0: r = 3. T₄ = ⁶C₃(3/2)³(-1/3)³ = 20 × (27/8) × (-1/27) = -20/8 = -5/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L01",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If x² - 3x + 2 is a factor of x⁴ + ax³ + bx² - 6x + 4, find a and b and hence factorise the polynomial.",
+   "ans": "x² - 3x + 2 = (x - 1)(x - 2), so p(1) = 0 and p(2) = 0. p(1) = 1 + a + b - 6 + 4 = 0 gives a + b = 1. p(2) = 16 + 8a + 4b - 12 + 4 = 0 gives 8a + 4b = -8, i.e. 2a + b = -2. Subtracting: a = -3, then b = 4. The polynomial is x⁴ - 3x³ + 4x² - 6x + 4 = (x² - 3x + 2)(x² + 2) = (x - 1)(x - 2)(x² + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L02",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If x² + x - 2 is a factor of x³ + ax² + bx + 6, find a and b and the third factor.",
+   "ans": "x² + x - 2 = (x - 1)(x + 2). p(1) = 1 + a + b + 6 = 0 gives a + b = -7. p(-2) = -8 + 4a - 2b + 6 = 0 gives 4a - 2b = 2, i.e. 2a - b = 1. Adding: 3a = -6, a = -2, b = -5. The polynomial x³ - 2x² - 5x + 6 = (x - 1)(x + 2)(x - 3), so the third factor is x - 3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If x² - 4 is a factor of 2x⁴ + ax³ + bx² + 4x - 8, find a and b and the other quadratic factor.",
+   "ans": "x² - 4 = (x - 2)(x + 2). p(2) = 32 + 8a + 4b + 8 - 8 = 0 gives 2a + b = -8. p(-2) = 32 - 8a + 4b - 8 - 8 = 0 gives -2a + b = -4. Adding: 2b = -12, b = -6; then a = -1. The polynomial is 2x⁴ - x³ - 6x² + 4x - 8 = (x² - 4)(2x² - x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "The polynomial x³ + ax² + bx - 12 leaves remainder -12 when divided by x - 1, and x + 2 is a factor of it. Find a and b and factorise it completely.",
+   "ans": "p(1) = 1 + a + b - 12 = -12 gives a + b = -1. p(-2) = -8 + 4a - 2b - 12 = 0 gives 4a - 2b = 20, i.e. 2a - b = 10. Adding: 3a = 9, a = 3, b = -4. p(x) = x³ + 3x² - 4x - 12 = x²(x + 3) - 4(x + 3) = (x + 3)(x - 2)(x + 2).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find a and b if x² + 2x - 3 is a factor of x⁴ + 2x³ + ax² + bx + 3. Also factorise the polynomial completely.",
+   "ans": "x² + 2x - 3 = (x - 1)(x + 3). p(1) = 1 + 2 + a + b + 3 = 0 gives a + b = -6. p(-3) = 81 - 54 + 9a - 3b + 3 = 0 gives 9a - 3b = -30, i.e. 3a - b = -10. Adding: 4a = -16, a = -4, b = -2. p(x) = x⁴ + 2x³ - 4x² - 2x + 3 = (x² + 2x - 3)(x² - 1) = (x - 1)²(x + 1)(x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "2x - 1 is a factor of 2x³ + ax² + bx - 3, and the polynomial leaves remainder -15 when divided by x + 2. Find a and b and the other factor.",
+   "ans": "p(1/2) = 2/8 + a/4 + b/2 - 3 = 0; multiplying by 4: 1 + a + 2b - 12 = 0, so a + 2b = 11. p(-2) = -16 + 4a - 2b - 3 = -15 gives 4a - 2b = 4, i.e. 2a - b = 2. From the second, b = 2a - 2; then a + 4a - 4 = 11, a = 3, b = 4. p(x) = 2x³ + 3x² + 4x - 3 = (2x - 1)(x² + 2x + 3).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C7-L07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the quotient and the remainder when x⁴ - 2x³ + 3x - 5 is divided by x² + x - 2. Verify the remainder using the remainder theorem.",
+   "ans": "Long division: x⁴ ÷ x² = x²; subtract x²(x² + x - 2) = x⁴ + x³ - 2x² to get -3x³ + 2x² + 3x - 5. Next -3x; subtract -3x³ - 3x² + 6x to get 5x² - 3x - 5. Next +5; subtract 5x² + 5x - 10 to get -8x + 5. Quotient x² - 3x + 5, remainder -8x + 5. Check: x² + x - 2 = (x - 1)(x + 2). p(1) = 1 - 2 + 3 - 5 = -3 and -8(1) + 5 = -3; p(-2) = 16 + 16 - 6 - 5 = 21 and -8(-2) + 5 = 21.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L01",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the volume of the parallelepiped whose coterminous edges are a = i + 2j + 3k, b = 2i - j + k and c = 3i + j - 2k.",
+   "ans": "a · (b × c) = det[[1, 2, 3], [2, -1, 1], [3, 1, -2]] = 1[(-1)(-2) - (1)(1)] - 2[(2)(-2) - (1)(3)] + 3[(2)(1) - (-1)(3)] = 1(2 - 1) - 2(-4 - 3) + 3(2 + 3) = 1 + 14 + 15 = 30. Volume = |30| = 30 cubic units.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the volume of the parallelepiped determined by the vectors 2i - 3j + 4k, i + 2j - k and 3i - j + 2k.",
+   "ans": "det[[2, -3, 4], [1, 2, -1], [3, -1, 2]] = 2(4 - 1) + 3(2 + 3) + 4(-1 - 6) = 6 + 15 - 28 = -7. Volume = |-7| = 7 cubic units (the negative sign only shows the vectors form a left-handed set).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find λ so that the vectors a = i - 2j + 3k, b = 2i + j - k and c = λi - j + 5k are coplanar.",
+   "ans": "Coplanar means a · (b × c) = 0. det[[1, -2, 3], [2, 1, -1], [λ, -1, 5]] = 1(5 - 1) + 2(10 + λ) + 3(-2 - λ) = 4 + 20 + 2λ - 6 - 3λ = 18 - λ. Setting 18 - λ = 0 gives λ = 18. (Check: c = 18i - j + 5k = 4a + 7b.)",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A parallelepiped has the edges AB, AC and AD, where A(1, 1, 1), B(2, 3, 1), C(1, 2, 4) and D(3, 1, 2). Find its volume and the volume of the tetrahedron ABCD.",
+   "ans": "AB = i + 2j, AC = j + 3k, AD = 2i + k. [AB AC AD] = det[[1, 2, 0], [0, 1, 3], [2, 0, 1]] = 1(1 - 0) - 2(0 - 6) + 0 = 1 + 12 = 13. Volume of parallelepiped = 13 cubic units; volume of tetrahedron = (1/6)(13) = 13/6 cubic units.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "For a = 2i + j - k, b = i - j + 2k and c = 3i + 2j + k, find [a b c], verify that [a b c] = [b c a] and find the volume of the parallelepiped formed by them.",
+   "ans": "[a b c] = det[[2, 1, -1], [1, -1, 2], [3, 2, 1]] = 2(-1 - 4) - 1(1 - 6) - 1(2 + 3) = -10 + 5 - 5 = -10. [b c a] = det[[1, -1, 2], [3, 2, 1], [2, 1, -1]] = 1(-2 - 1) + 1(-3 - 2) + 2(3 - 4) = -3 - 5 - 2 = -10. So [a b c] = [b c a]. Volume = |-10| = 10 cubic units.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the area of the triangle with vertices A(1, -1, 2), B(2, 1, -1) and C(3, -1, 2), and a unit vector perpendicular to its plane.",
+   "ans": "AB = i + 2j - 3k, AC = 2i. AB × AC = |i j k; 1 2 -3; 2 0 0| = i(0 - 0) - j(0 + 6) + k(0 - 4) = -6j - 4k. |AB × AC| = √(36 + 16) = √52 = 2√13. Area = (1/2)(2√13) = √13 square units. Unit normal = (-6j - 4k)/(2√13) = -(3j + 2k)/√13.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C8-L07",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Show that the points A(4, 5, 1), B(0, -1, -1), C(3, 9, 4) and D(-4, 4, 4) are coplanar.",
+   "ans": "AB = -4i - 6j - 2k, AC = -i + 4j + 3k, AD = -8i - j + 3k. [AB AC AD] = det[[-4, -6, -2], [-1, 4, 3], [-8, -1, 3]] = -4(12 + 3) + 6(-3 + 24) - 2(1 + 32) = -60 + 126 - 66 = 0. The three vectors are coplanar, so A, B, C, D lie in one plane.",
    "status": "draft"
   },
   {
@@ -1039,10 +5001,192 @@
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 10,
+   "marks": 6,
    "kind": "descriptive",
-   "q": "If sin θ = 3/5 and θ is acute, find cos θ and tan θ.",
-   "ans": "cos θ = √(1 - sin²θ) = √(1 - 9/25) = √(16/25) = 4/5. tan θ = sin θ / cos θ = (3/5)/(4/5) = 3/4.",
+   "q": "Prove that (sin θ + cos θ)(tan θ + cot θ) = sec θ + cosec θ.",
+   "ans": "tan θ + cot θ = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ). So LHS = (sin θ + cos θ)/(sin θ cos θ) = sin θ/(sin θ cos θ) + cos θ/(sin θ cos θ) = 1/cos θ + 1/sin θ = sec θ + cosec θ = RHS.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L02",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that sin 3θ/sin θ - cos 3θ/cos θ = 2.",
+   "ans": "LHS = (sin 3θ cos θ - cos 3θ sin θ)/(sin θ cos θ) = sin(3θ - θ)/(sin θ cos θ) = sin 2θ/(sin θ cos θ) = 2 sin θ cos θ/(sin θ cos θ) = 2 = RHS.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that sin 3θ = 3 sin θ - 4 sin³θ.",
+   "ans": "sin 3θ = sin(2θ + θ) = sin 2θ cos θ + cos 2θ sin θ = 2 sin θ cos²θ + (1 - 2 sin²θ) sin θ = 2 sin θ(1 - sin²θ) + sin θ - 2 sin³θ = 2 sin θ - 2 sin³θ + sin θ - 2 sin³θ = 3 sin θ - 4 sin³θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that (1 + sin 2θ - cos 2θ)/(1 + sin 2θ + cos 2θ) = tan θ.",
+   "ans": "1 - cos 2θ = 2 sin²θ and 1 + cos 2θ = 2 cos²θ. Numerator = 2 sin²θ + 2 sin θ cos θ = 2 sin θ(sin θ + cos θ). Denominator = 2 cos²θ + 2 sin θ cos θ = 2 cos θ(cos θ + sin θ). Ratio = sin θ/cos θ = tan θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L05",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that cos 20° cos 40° cos 80° = 1/8.",
+   "ans": "Multiply and divide by sin 20°. sin 20° cos 20° cos 40° cos 80° = (1/2) sin 40° cos 40° cos 80° = (1/4) sin 80° cos 80° = (1/8) sin 160° = (1/8) sin 20° (since sin(180° - 20°) = sin 20°). Dividing by sin 20° ≠ 0: cos 20° cos 40° cos 80° = 1/8.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L06",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that (sin θ + sin 3θ + sin 5θ)/(cos θ + cos 3θ + cos 5θ) = tan 3θ.",
+   "ans": "sin 5θ + sin θ = 2 sin 3θ cos 2θ and cos 5θ + cos θ = 2 cos 3θ cos 2θ. Numerator = 2 sin 3θ cos 2θ + sin 3θ = sin 3θ(2 cos 2θ + 1). Denominator = 2 cos 3θ cos 2θ + cos 3θ = cos 3θ(2 cos 2θ + 1). Ratio = sin 3θ/cos 3θ = tan 3θ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C9-L07",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "If α + β + γ = 180°, prove that tan α + tan β + tan γ = tan α tan β tan γ.",
+   "ans": "α + β = 180° - γ, so tan(α + β) = tan(180° - γ) = -tan γ. Hence (tan α + tan β)/(1 - tan α tan β) = -tan γ, so tan α + tan β = -tan γ + tan α tan β tan γ, i.e. tan α + tan β + tan γ = tan α tan β tan γ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-L01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw the graph of y = sin 2x for 0 ≤ x ≤ π and state its period and range.",
+   "ans": "Table (x in radians): x = 0, π/8, π/4, 3π/8, π/2, 5π/8, 3π/4, 7π/8, π; y = 0, 0.71, 1, 0.71, 0, -0.71, -1, -0.71, 0. Plot these points and join them with a smooth wave: it rises from 0 to a maximum 1 at x = π/4, crosses the x-axis at x = π/2, reaches a minimum -1 at x = 3π/4 and returns to 0 at x = π. One complete wave fits in [0, π], so the period is π; the range is [-1, 1].",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-L02",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw the graph of y = cos x for 0° ≤ x ≤ 360° and state its main features.",
+   "ans": "Table: x = 0°, 60°, 90°, 120°, 180°, 240°, 270°, 300°, 360°; y = 1, 0.5, 0, -0.5, -1, -0.5, 0, 0.5, 1. Plot and join smoothly. Features: maximum 1 at 0° and 360°, minimum -1 at 180°, zeros at 90° and 270°; period 360° (2π); domain all real numbers; range [-1, 1]; the graph is symmetric about the y-axis because cos x is even.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-L03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the periods of (a) sin 5x, (b) cos(x/3), (c) tan 2x, (d) 3 sin πx, (e) cosec 4x, (f) cot(x/2).",
+   "ans": "Period of sin kx, cos kx, cosec kx, sec kx is 2π/k; of tan kx and cot kx it is π/k. (a) 2π/5. (b) 2π ÷ (1/3) = 6π. (c) π/2. (d) 2π/π = 2 (the factor 3 changes only the amplitude). (e) 2π/4 = π/2. (f) π ÷ (1/2) = 2π.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C10-L04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw the graph of y = tan x for -π/2 < x < π/2 and describe its behaviour.",
+   "ans": "Table: x = -π/3, -π/4, -π/6, 0, π/6, π/4, π/3; y = -1.73, -1, -0.58, 0, 0.58, 1, 1.73. Plot and join smoothly. The curve passes through the origin, increases throughout, and approaches the vertical asymptotes x = -π/2 (y → -∞) and x = π/2 (y → +∞). The pattern repeats every π, so the period is π; the range is all real numbers; the graph is symmetric about the origin because tan x is odd.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-L01",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that tan⁻¹(1/2) + tan⁻¹(1/5) + tan⁻¹(1/8) = π/4.",
+   "ans": "First, tan⁻¹(1/2) + tan⁻¹(1/5) = tan⁻¹[(1/2 + 1/5)/(1 - 1/10)] = tan⁻¹[(7/10)/(9/10)] = tan⁻¹(7/9). Then tan⁻¹(7/9) + tan⁻¹(1/8) = tan⁻¹[(7/9 + 1/8)/(1 - 7/72)] = tan⁻¹[(65/72)/(65/72)] = tan⁻¹(1) = π/4. (Each product AB is less than 1, so the formula applies.)",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-L02",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that sin⁻¹(4/5) + sin⁻¹(5/13) + sin⁻¹(16/65) = π/2.",
+   "ans": "Let A = sin⁻¹(4/5), B = sin⁻¹(5/13); then cos A = 3/5, cos B = 12/13. cos(A + B) = cos A cos B - sin A sin B = 36/65 - 20/65 = 16/65 > 0, so A + B is acute and A + B = cos⁻¹(16/65). Since sin⁻¹x + cos⁻¹x = π/2, cos⁻¹(16/65) = π/2 - sin⁻¹(16/65). Hence A + B + sin⁻¹(16/65) = π/2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-L03",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that 2 tan⁻¹(1/3) + tan⁻¹(1/7) = π/4.",
+   "ans": "2 tan⁻¹(1/3) = tan⁻¹[(2/3)/(1 - 1/9)] = tan⁻¹(3/4). Then tan⁻¹(3/4) + tan⁻¹(1/7) = tan⁻¹[(3/4 + 1/7)/(1 - 3/28)] = tan⁻¹[(25/28)/(25/28)] = tan⁻¹(1) = π/4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C11-L04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Prove that cos⁻¹(4/5) + cos⁻¹(12/13) = cos⁻¹(33/65).",
+   "ans": "Let A = cos⁻¹(4/5), B = cos⁻¹(12/13), both acute, so sin A = 3/5 and sin B = 5/13. cos(A + B) = cos A cos B - sin A sin B = (4/5)(12/13) - (3/5)(5/13) = 48/65 - 15/65 = 33/65. Since 0 < A + B < π, A + B = cos⁻¹(33/65).",
    "status": "draft"
   },
   {
@@ -1052,10 +5196,101 @@
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 10,
+   "marks": 6,
    "kind": "descriptive",
-   "q": "Solve the equation 2 sin²x = 1 for x in [0°, 360°].",
-   "ans": "2 sin²x = 1 → sin²x = 1/2 → sin x = ±1/√2. So x = 45°, 135°, 225°, 315°.",
+   "q": "Solve 2 sin²x = 1. Give the general solution and the solutions in [0, 2π).",
+   "ans": "sin²x = 1/2, so sin x = ±1/√2. sin x = 1/√2 gives x = π/4, 3π/4; sin x = -1/√2 gives x = 5π/4, 7π/4 in [0, 2π). These are spaced π/2 apart starting from π/4, so the general solution is x = π/4 + nπ/2, n ∈ ℤ (equivalently x = nπ ± π/4).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L02",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the general solution of 2 cos²x + 3 cos x + 1 = 0.",
+   "ans": "Factorise: (2 cos x + 1)(cos x + 1) = 0. cos x = -1/2 gives x = 2π/3, 4π/3 in [0, 2π), so x = 2nπ ± 2π/3. cos x = -1 gives x = π, so x = (2n + 1)π. General solution: x = 2nπ ± 2π/3 or x = (2n + 1)π, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve sin²x - cos x = 1/4.",
+   "ans": "Replace sin²x by 1 - cos²x: 1 - cos²x - cos x = 1/4, so 4 cos²x + 4 cos x - 3 = 0, i.e. (2 cos x - 1)(2 cos x + 3) = 0. cos x = -3/2 is impossible. cos x = 1/2 gives x = π/3, 5π/3 in [0, 2π). General solution: x = 2nπ ± π/3, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve sin 2x + sin x = 0.",
+   "ans": "2 sin x cos x + sin x = 0, so sin x(2 cos x + 1) = 0. sin x = 0 gives x = nπ. cos x = -1/2 gives x = 2π/3, 4π/3 in [0, 2π), i.e. x = 2nπ ± 2π/3. General solution: x = nπ or x = 2nπ ± 2π/3, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve tan²θ - (1 + √3) tan θ + √3 = 0.",
+   "ans": "Factorise: (tan θ - 1)(tan θ - √3) = 0. tan θ = 1 gives θ = π/4 + nπ; tan θ = √3 gives θ = π/3 + nπ. General solution: θ = nπ + π/4 or θ = nπ + π/3, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L06",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Find the general solution of sin 3x - sin x = 0.",
+   "ans": "sin 3x - sin x = 2 cos 2x sin x = 0. sin x = 0 gives x = nπ. cos 2x = 0 gives 2x = (2n + 1)π/2, i.e. x = (2n + 1)π/4. General solution: x = nπ or x = (2n + 1)π/4, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L07",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve √3 cos x + sin x = √2.",
+   "ans": "Divide by √((√3)² + 1²) = 2: (√3/2) cos x + (1/2) sin x = 1/√2, i.e. cos x cos π/6 + sin x sin π/6 = cos π/4, i.e. cos(x - π/6) = cos π/4. So x - π/6 = 2nπ ± π/4, giving x = 2nπ + 5π/12 or x = 2nπ - π/12, n ∈ ℤ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11M-C12-L08",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Solve 2 sin x tan x + 1 = tan x + 2 sin x.",
+   "ans": "Rearrange: 2 sin x tan x - tan x - 2 sin x + 1 = 0, i.e. tan x(2 sin x - 1) - (2 sin x - 1) = 0, i.e. (2 sin x - 1)(tan x - 1) = 0. sin x = 1/2 gives x = 2nπ + π/6 or x = 2nπ + 5π/6. tan x = 1 gives x = nπ + π/4. (cos x ≠ 0 at all these values, so tan x is defined.)",
    "status": "draft"
   }
  ]

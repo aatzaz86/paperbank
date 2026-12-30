@@ -31,6 +31,15 @@ export interface LangOptions {
   units?: number[]; // test on these units only (undefined = the whole book)
 }
 
+/** Marks of the questions a candidate may leave out when the paper says "attempt any N of these" across questions. */
+export function choiceExtra(pattern: BoardPattern, sections: PaperSection[]): number {
+  const c = pattern.task_choice;
+  if (!c) return 0;
+  const inGroup = sections.filter((s) => c.of.includes(s.id) && s.slots.length);
+  const drop = Math.max(0, inGroup.length - c.attempt);
+  return inGroup.map((s) => s.attempt * s.marksEach).sort((a, b) => a - b).slice(0, drop).reduce((a, b) => a + b, 0);
+}
+
 export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: number, opts: LangOptions = {}): Paper {
   const rand = rng(seed);
   const used = new Set<string>();
@@ -108,7 +117,7 @@ export function generateLangPaper(pattern: BoardPattern, cat: Catalog, seed: num
     });
     if (t.base === "mcq") mcqNo += slots.length;
   }
-  const totalMarks = sections.reduce((n, s) => n + s.attempt * s.marksEach, 0);
+  const totalMarks = sections.reduce((n, s) => n + s.attempt * s.marksEach, 0) - choiceExtra(pattern, sections);
   return {
     seed, mode: only ? "chapter" : "board", subject: pattern.subject, cls: pattern.class,
     chapters: only ?? live.filter((u) => u > 0),
@@ -198,6 +207,14 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   umcq: { t: "درست جواب کا انتخاب کیجیے۔" }, upassage: { t: "درج ذیل عبارت کو غور سے پڑھیں اور سوالات کے جوابات لکھیں۔" },
   upoemq: { t: "درج ذیل اشعار کو غور سے پڑھیں اور سوالات کے جوابات لکھیے۔" }, ughazq: { t: "درج ذیل غزلیہ اشعار پڑھ کر سوالات کے جوابات لکھیے۔" },
   urapat: { t: "رپورٹ لکھیے۔", choice: true }, ugram: { t: "درج ذیل اجزا کے جوابات لکھیں۔" },
+  // BBISE Quetta 9 and 11 (Dec 2026 model papers)
+  lmcq: { t: "Choose the correct option." }, lsq: { t: "Answer the following questions briefly." }, gsq: { t: "Answer the following questions." },
+  tourdu: { t: "Translate the sentences into Urdu.", choice: true }, toenglish: { t: "Translate the sentences into English.", choice: true },
+  review: { t: "Write a critical review.", choice: true }, precis: { t: "Write a précis and suggest a title.", choice: true },
+  rpara: { t: "Write a reflective paragraph.", choice: true }, femail: { t: "Write a formal email.", choice: true },
+  errcorr: { t: "Correct the errors in the paragraph and rewrite it.", choice: true },
+  ukhulasa: { t: "عبارت کا خلاصہ لکھیے اور عنوان تجویز کیجیے۔", choice: true }, uistilah: { t: "درج ذیل ادبی اصطلاح کی وضاحت کیجیے۔", choice: true },
+  khaka: { t: "خاکہ لکھیے۔", choice: true }, ulmcq: { t: "درست جواب کا انتخاب کیجیے۔" }, ulsq: { t: "درج ذیل سوالات کے مختصر جوابات لکھیے۔" },
   unasr: { t: "کسی ایک عبارت کی تشریح کریں۔", choice: true }, unazm: { t: "کسی ایک نظمیہ جز کی تشریح کریں۔", choice: true },
   ughazal: { t: "کسی ایک غزلیہ جز کی تشریح کیجیے۔", choice: true },
   umazmoon: { t: "مضمون تحریر کریں۔", choice: true }, email: { t: "ای میل لکھیے۔", choice: true },

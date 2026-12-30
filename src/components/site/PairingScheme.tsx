@@ -129,7 +129,7 @@ export function PairingScheme({ pattern }: { pattern: BoardPattern }) {
             <tbody>
               {tasks.map((t) => (
                 <tr key={t.id}>
-                  <td>{"title" in t ? t.title : t.task}</td>
+                  <td>{"title" in t ? t.title || t.label : t.task}</td>
                   <td className="num">any {t.attempt} of {t.given}</td>
                   <td className="num">{"marks_each" in t ? t.marks_each : t.marks}</td>
                 </tr>
