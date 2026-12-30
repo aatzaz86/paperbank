@@ -27,7 +27,7 @@ const FAQS = [
   { q: "Can I make my own paper and a chapter test?", a: "Yes. Choose whole-book, selected chapters or specific topics, and the generator builds a board-pattern paper, a model paper, or a chapter-wise or half-book test with the correct marks." },
   { q: "Where do the questions come from?", a: "Questions are written in our own words from the official textbooks, and old board questions are typed from the printed past papers. Nothing is copied from other websites." },
   { q: "Can I download the paper as PDF or Word?", a: "Yes. Every paper can be saved as a PDF or an editable Word file, with your school name and paper details, ready to print or edit." },
-  { q: "Does it follow the 2027 pairing scheme?", a: "Yes. Generated papers follow the exact 2027 pattern and pairing scheme, so each question comes from the chapters the board assigns it to." },
+  { q: "Does it follow the 2027 pairing scheme?", a: "For Punjab, yes: papers follow PECTAA's official 2027 pairing scheme, so each question comes from the chapters the board assigns it to. Federal, Sindh, KPK and Balochistan boards don't publish a pairing scheme under that name, so papers follow the board's model paper, its Table of Specification or its past papers, and each board's Paper Pattern page says which." },
 ];
 
 export default function GeneratorPage() {

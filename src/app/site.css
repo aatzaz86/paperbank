@@ -562,6 +562,21 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .pbsite .pair-single { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .pbsite .pair-dl { margin: 16px 0 2px; }
 .pbsite .faq .ans .ptable td[rowspan] { font-weight: 700; vertical-align: top; }
+/* Where a board pattern comes from (official / model paper / past papers / estimate) */
+.pbsite .pair-basis { border: 1px solid var(--line); border-left: 4px solid var(--green-text); background: var(--soft); border-radius: 10px; padding: 12px 16px; margin: 0 0 22px; font-size: 15px; color: var(--ink); }
+.pbsite .pair-basis p { margin: 0 0 6px; }
+.pbsite .pair-basis p:last-child { margin-bottom: 0; }
+.pbsite .pair-basis-badge { font-weight: 700; font-size: 13px; letter-spacing: .02em; text-transform: uppercase; color: var(--green-text); }
+.pbsite .pair-basis-model, .pbsite .pair-basis-past { border-left-color: var(--accent-text); }
+.pbsite .pair-basis-model .pair-basis-badge, .pbsite .pair-basis-past .pair-basis-badge { color: var(--accent-text); }
+.pbsite .pair-basis-estimate, .pbsite .pair-basis-differs { border-left-color: light-dark(#B3261E, #F2B8B5); }
+.pbsite .pair-basis-estimate .pair-basis-badge, .pbsite .pair-basis-differs .pair-basis-badge { color: light-dark(#B3261E, #F2B8B5); }
+.pbsite .pair-basis.compact { font-size: 14px; padding: 10px 14px; margin-bottom: 14px; }
+.pbsite .pair-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; vertical-align: 2px; border: 1px solid var(--line); color: var(--muted); }
+.pbsite .pair-tag-official { color: var(--green-text); }
+.pbsite .pair-tag-model, .pbsite .pair-tag-past { color: var(--accent-text); }
+.pbsite .pair-tag-estimate, .pbsite .pair-tag-differs { color: light-dark(#B3261E, #F2B8B5); }
+.pbsite .page-hero .pair-board-note { font-size: 16px; max-width: 70ch; }
 
 /* Contact page cards */
 .pbsite .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 20px 0 28px; }
@@ -653,6 +668,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .pbsite .page-hero { padding: 0 0 8px !important; }
   .pbsite .page-hero h1 { color: #000 !important; font-size: 22px; }
   .pbsite .page-hero .lede { color: #333 !important; font-size: 12.5px; margin-bottom: 8px; }
+  .pbsite .pair-basis { background: #fff !important; color: #000 !important; border-color: #999 !important; font-size: 11.5px; padding: 6px 10px; }
   .pbsite .class-block { padding: 10px 0 0; border-top: 1px solid #ccc; }
   .pbsite .class-head h2 { font-size: 16px; }
   .pbsite .faq details { box-shadow: none !important; background: #fff !important; border: 1px solid #ccc; margin-bottom: 8px; break-inside: avoid; }

@@ -8,6 +8,8 @@ import { StickyCta } from "@/components/site/StickyCta";
 import { SiteScripts } from "@/components/site/SiteScripts";
 import { PairingScheme } from "@/components/site/PairingScheme";
 import { PrintButton } from "@/components/site/PrintButton";
+import { PatternBasisNote } from "@/components/site/PatternBasisNote";
+import { patternBasis } from "@/lib/patternBasis";
 import { JsonLd } from "@/components/JsonLd";
 import { allSeoSubjects, boardIdFromSlug, classFromSlug, classTitle, titleLabel } from "@/lib/seo";
 import { boardInfo, getPattern } from "@/lib/bank";
@@ -32,7 +34,8 @@ function resolve(board: string, cls: string, subject: string) {
   const pattern = getPattern(subject, n, id);
   if (!pattern) return null;
   const label = titleLabel(pattern.label ?? subject);
-  return { id, n, subject, pattern, label };
+  const basis = patternBasis(id, n, subject);
+  return { id, n, subject, pattern, label, basis };
 }
 
 export async function generateMetadata({
@@ -44,9 +47,14 @@ export async function generateMetadata({
   const r = resolve(board, cls, subject);
   if (!r) return {};
   const b = boardInfo(r.id);
-  return pageMetadata({
-    title: `${b.name} ${classTitle(r.n)} ${r.label} Pairing Scheme 2027 (Paper Pattern)`,
-    description: `${b.name} ${classTitle(r.n)} ${r.label} pairing scheme / paper pattern 2027: total marks, time and which chapters each question comes from. Download PDF free on PaperBank.`,
+  const official = r.basis.kind === "official";
+  const meta = pageMetadata({
+    title: official
+      ? `${b.name} ${classTitle(r.n)} ${r.label} Pairing Scheme 2027 (Paper Pattern)`
+      : `${b.name} ${classTitle(r.n)} ${r.label} Paper Pattern 2027 (Pairing Scheme Guide)`,
+    description: official
+      ? `${b.name} ${classTitle(r.n)} ${r.label} pairing scheme / paper pattern 2027 from the board's official scheme: total marks, time and which chapters each question comes from. Download PDF free on PaperBank.`
+      : `${b.name} ${classTitle(r.n)} ${r.label} paper pattern 2027: total marks, time and sections, and where the board's own paper comes from. The board publishes no official pairing scheme for it; we say what is the board's and what is ours.`,
     path: `/${board}/${cls}/${subject}/pairing-scheme`,
     noBrand: true,
     keywords: [
@@ -55,6 +63,8 @@ export async function generateMetadata({
       `${r.label} paper scheme ${classTitle(r.n)}`,
     ],
   });
+  // A page that does not match the board's own model paper yet stays out of search until it is rebuilt.
+  return r.basis.differs ? { ...meta, robots: { index: false, follow: true } } : meta;
 }
 
 export default async function SubjectPairingPage({
@@ -65,7 +75,8 @@ export default async function SubjectPairingPage({
   const { board, cls, subject } = await params;
   const r = resolve(board, cls, subject);
   if (!r) notFound();
-  const { id, n, pattern, label } = r;
+  const { id, n, pattern, label, basis } = r;
+  const official = basis.kind === "official";
   const b = boardInfo(id);
   const genHref = `/generator?board=${id}&cls=${n}&subject=${subject}&view=board&src=board`;
 
@@ -96,10 +107,11 @@ export default async function SubjectPairingPage({
               ))}
             </ol>
           </nav>
-          <h1>{b.name} {classTitle(n)} {label}: Pairing Scheme 2027</h1>
+          <h1>{b.name} {classTitle(n)} {label}: {official ? "Pairing Scheme 2027" : "Paper Pattern 2027"}</h1>
           <p className="lede">
-            The official paper pattern for {label}: total marks, time, and exactly which chapters each question comes from.
-            Based on the {b.syllabus}.
+            {official
+              ? `The official pairing scheme for ${label}: total marks, time, and exactly which chapters each question comes from. Based on the ${b.syllabus}.`
+              : `The 2027 paper pattern for ${label}: total marks, time and sections. The board publishes no official chapter-wise pairing scheme for it, so the box below says what comes from the board and what is PaperBank's.`}
           </p>
           <div className="cta-row">
             <Link href={genHref} className="btn btn-lg">Make a {label} paper</Link>
@@ -109,6 +121,7 @@ export default async function SubjectPairingPage({
       </section>
 
       <main className="doc doc-wide">
+        <PatternBasisNote basis={basis} />
         <div className="pair-block pair-single">
           <PairingScheme pattern={pattern} />
         </div>
@@ -121,7 +134,7 @@ export default async function SubjectPairingPage({
 
         <p className="pair-note">
           See the full{" "}
-          <Link className="inline" href={`/${board}/pairing-scheme`}>{b.name} pairing scheme (all subjects)</Link>.
+          <Link className="inline" href={`/${board}/pairing-scheme`}>{b.name} {official ? "pairing scheme" : "paper patterns"} (all subjects)</Link>.
         </p>
       </main>
 

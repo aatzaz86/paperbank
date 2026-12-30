@@ -21,8 +21,8 @@ export default function AboutPage() {
       <h2>What we do</h2>
       <p>
         Preparing a good exam paper takes hours. PaperBank does it in under a minute. Choose a board, class and subject,
-        and the generator builds a complete paper that follows the exact marks distribution and pairing scheme of the real
-        board examination. Every paper can be printed, downloaded as a PDF or Word file, or solved online.
+        and the generator builds a complete paper on the board&apos;s pattern: the official 2027 pairing scheme for Punjab,
+        and the board&apos;s model paper, Table of Specification or past papers elsewhere. Every paper can be printed, downloaded as a PDF or Word file, or solved online.
       </p>
 
       <h2>Which boards we cover</h2>

@@ -7,6 +7,7 @@ import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, 
 import { buildCustomPaper, chooseCustom, customSlotChoices, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
+import { patternBasis } from "@/lib/patternBasis";
 import type { BoardPattern, ChapterInfo, Paper, QItem, Slot } from "@/lib/types";
 import type { Catalog } from "@/lib/catalog";
 import { buildLangCustom, chooseLang, generateLangPaper, isTaskPattern, kindLabel, langOldPaper, langSlotChoices, longKinds, langRemix, swapLang } from "@/lib/lang";
@@ -491,9 +492,9 @@ export function App() {
           }
           notes={
             <>
-              {book.board !== "punjab" ? <p className="draft">MCQs from each unit as in the {bi.name} model paper&apos;s Table of Specifications; each question of Sections B and C gives a choice from two different units. Questions are drafts awaiting teacher review.</p> : <p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>}
+              {book.board === "federal" ? <p className="draft">MCQs from each unit as in the {bi.name} model paper&apos;s Table of Specifications; each question of Sections B and C gives a choice from two different units. Questions are drafts awaiting teacher review.</p> : book.board !== "punjab" ? <p className="draft">{patternBasis(book.board, book.cls, book.subject).text}{patternBasis(book.board, book.cls, book.subject).differs ? ` The board's own model paper differs: ${patternBasis(book.board, book.cls, book.subject).differs}` : ""} Questions are drafts awaiting teacher review.</p> : <p className="draft">Questions taken from the chapters the 2027 pairing scheme specifies. Textbook-based questions are drafts awaiting teacher review; past board questions are tagged on screen (tags don’t print).</p>}
               {!isTaskPattern(pattern) && <details className="pairing">
-                <summary>2027 pairing scheme: which chapters each question comes from</summary>
+                <summary>{patternBasis(book.board, book.cls, book.subject).kind === "official" ? "2027 pairing scheme: which chapters each question comes from" : "Which chapters each question comes from (PaperBank's split, not a board pairing scheme)"}</summary>
                 <ul>
                   {pattern.sections.filter((sec) => !(pattern.long_as_one && sec.type === "long")).map((sec) => {
                     const from = "from_chapters" in sec && sec.from_chapters

@@ -155,8 +155,8 @@ export default async function SubjectPage({
                   {bname} {classTitle(n)} {label} Paper Pattern 2027
                 </h2>
                 <p>
-                  The {label} paper is of {ov.totalMarks} marks, to be solved in {fmtTime(ov.timeMin)}. It follows the
-                  official {b.syllabus}:
+                  The {label} paper is of {ov.totalMarks} marks, to be solved in {fmtTime(ov.timeMin)}. It{" "}
+                  {b.id === "punjab" ? "follows the official" : "is built on the"} {b.syllabus}:
                 </p>
                 <table className="ptable">
                   <thead>
