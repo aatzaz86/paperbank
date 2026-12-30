@@ -1,32 +1,46 @@
 {
- "book": "Computer Science XI (Sindh revised curriculum)",
+ "book": "Sindh Textbook Board Computer Science XI (book still examined in the BIEK Karachi Model Paper 2026)",
  "chapters": {
   "1": [
    {
     "sec": "1.1",
     "label": "1.1",
-    "name": "Data representation in a digital computer",
+    "name": "Data, information and information technology",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.2",
     "label": "1.2",
-    "name": "Logic gates and K-map",
+    "name": "Uses of information technology",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Abuses of information technology",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.4",
     "label": "1.4",
-    "name": "Networks and cloud computing",
+    "name": "Hardcopy and softcopy",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.5",
     "label": "1.5",
-    "name": "Cybersecurity fundamentals",
+    "name": "Hardware, software and language translators",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "label": "1.6",
+    "name": "Common computer abbreviations",
     "page": 0,
     "removed": false
    }
@@ -35,51 +49,58 @@
    {
     "sec": "2.1",
     "label": "2.1",
-    "name": "Computational thinking and artefacts",
+    "name": "Keyboard and pointing devices",
     "page": 0,
     "removed": false
    },
    {
     "sec": "2.2",
     "label": "2.2",
-    "name": "Algorithms",
+    "name": "Scanners, OCR, OMR, MICR and bar code readers",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Printers and plotters",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "Monitors and display standards",
     "page": 0,
     "removed": false
    }
   ],
   "3": [
    {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "ALU and control unit",
+    "page": 0,
+    "removed": false
+   },
+   {
     "sec": "3.2",
     "label": "3.2",
-    "name": "Variables and input/output",
+    "name": "Registers",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.3",
     "label": "3.3",
-    "name": "Operators",
+    "name": "Buses",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.4",
     "label": "3.4",
-    "name": "Selection statements",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "3.5",
-    "label": "3.5",
-    "name": "Repetition (loops)",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "3.6",
-    "label": "3.6",
-    "name": "Libraries and debugging",
+    "name": "Machine (fetch-execute) cycle",
     "page": 0,
     "removed": false
    }
@@ -88,21 +109,35 @@
    {
     "sec": "4.1",
     "label": "4.1",
-    "name": "Statistical modelling",
+    "name": "Primary memory: RAM, ROM and cache",
     "page": 0,
     "removed": false
    },
    {
     "sec": "4.2",
     "label": "4.2",
-    "name": "Experimental design in data science",
+    "name": "Secondary storage",
     "page": 0,
     "removed": false
    },
    {
     "sec": "4.3",
     "label": "4.3",
-    "name": "Statistics and data visuals",
+    "name": "Magnetic storage devices",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Optical and flash storage",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "label": "4.5",
+    "name": "Memory units, memory modules (SIMM/DIMM) and BIOS",
     "page": 0,
     "removed": false
    }
@@ -111,21 +146,28 @@
    {
     "sec": "5.1",
     "label": "5.1",
-    "name": "Internet of Things (IoT)",
+    "name": "System and application software",
     "page": 0,
     "removed": false
    },
    {
     "sec": "5.2",
     "label": "5.2",
-    "name": "Blockchain and blockchain networks",
+    "name": "Language translators",
     "page": 0,
     "removed": false
    },
    {
     "sec": "5.3",
     "label": "5.3",
-    "name": "AI systems and stakeholders",
+    "name": "Operating system, its types and functions",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "label": "5.4",
+    "name": "User interfaces (CLI and GUI)",
     "page": 0,
     "removed": false
    }
@@ -134,21 +176,35 @@
    {
     "sec": "6.1",
     "label": "6.1",
-    "name": "Information sources, privacy and security",
+    "name": "Components of data communication",
     "page": 0,
     "removed": false
    },
    {
     "sec": "6.2",
     "label": "6.2",
-    "name": "Ethical use of information",
+    "name": "Signals, modulation and modem",
     "page": 0,
     "removed": false
    },
    {
     "sec": "6.3",
     "label": "6.3",
-    "name": "Impacts of connectivity",
+    "name": "Transmission modes",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Synchronous and asynchronous transmission",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Communication channels and media",
     "page": 0,
     "removed": false
    }
@@ -157,21 +213,79 @@
    {
     "sec": "7.1",
     "label": "7.1",
-    "name": "Introduction to digital literacy",
+    "name": "Networks by scale (LAN, MAN, WAN)",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.2",
     "label": "7.2",
-    "name": "Advanced search techniques",
+    "name": "Network topologies",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.3",
     "label": "7.3",
-    "name": "Designing data-collection approaches",
+    "name": "Network devices",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Broadcast and point-to-point networks",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.5",
+    "label": "7.5",
+    "name": "OSI reference model",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Internet, WWW and e-mail",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
+    "name": "HTML",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Internet protocols",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "label": "8.4",
+    "name": "Computer viruses and their types",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.5",
+    "label": "8.5",
+    "name": "Spread and symptoms of viruses",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.6",
+    "label": "8.6",
+    "name": "Antivirus software and protection",
     "page": 0,
     "removed": false
    }

@@ -1,879 +1,2619 @@
 {
  "board": "sindh",
- "class": 11,
+ "class": 12,
  "subject": "computer",
- "textbook": "Sindh revised curriculum Grade XII Computer Science (National Curriculum 2022-23); units verified against the ZUEB/AKU-EB HSSC-I Computer Science syllabus 2025",
+ "textbook": "Sindh Textbook Board Computer Science XII, programming in C with MS-Access (as in the BIEK Karachi Model Paper 2026)",
  "mcq": [
   {
-   "id": "SCS12-C8-M01",
-   "ch": 8,
-   "sec": "8.1",
+   "id": "SC12-C1-M01",
+   "ch": 1,
+   "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "In object-oriented programming, a blueprint from which objects are created is called a:",
+   "q": "A collection of logically related data stored in an organised way is called a:",
    "o": [
-    "function",
-    "variable",
-    "class",
-    "object"
-   ],
-   "a": 2,
-   "why": "A class is the template; objects are its instances.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C8-M02",
-   "ch": 8,
-   "sec": "8.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "Wrapping data and the methods that act on it into a single unit is called:",
-   "o": [
-    "inheritance",
-    "compilation",
-    "encapsulation",
-    "polymorphism"
-   ],
-   "a": 2,
-   "why": "Encapsulation binds data and methods together.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C8-M03",
-   "ch": 8,
-   "sec": "8.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "The feature by which a class acquires the properties of another class is called:",
-   "o": [
-    "inheritance",
-    "iteration",
-    "encapsulation",
-    "abstraction"
-   ],
-   "a": 0,
-   "why": "Inheritance lets a child class reuse a parent class.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C8-M04",
-   "ch": 8,
-   "sec": "8.4",
-   "page": 0,
-   "diff": "medium",
-   "q": "The ability of the same method name to behave differently for different objects is called:",
-   "o": [
-    "inheritance",
-    "recursion",
-    "polymorphism",
-    "encapsulation"
-   ],
-   "a": 2,
-   "why": "Polymorphism = 'many forms' of the same method.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C9-M01",
-   "ch": 9,
-   "sec": "9.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "A collection of elements of the same type stored at contiguous memory locations is called a/an:",
-   "o": [
-    "function",
-    "loop",
-    "array",
-    "class"
-   ],
-   "a": 2,
-   "why": "An array stores same-type elements in contiguous memory.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C9-M02",
-   "ch": 9,
-   "sec": "9.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "A data structure that works on the Last-In-First-Out (LIFO) principle is a:",
-   "o": [
-    "queue",
-    "array",
-    "stack",
-    "tree"
-   ],
-   "a": 2,
-   "why": "A stack is LIFO; a queue is FIFO.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C9-M03",
-   "ch": 9,
-   "sec": "9.2",
-   "page": 0,
-   "diff": "medium",
-   "q": "A data structure that works on the First-In-First-Out (FIFO) principle is a:",
-   "o": [
-    "stack",
-    "array",
-    "queue",
-    "graph"
-   ],
-   "a": 2,
-   "why": "A queue serves elements in the order they arrive (FIFO).",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C9-M04",
-   "ch": 9,
-   "sec": "9.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "Binary search can be applied only to a list that is:",
-   "o": [
-    "circular",
-    "sorted",
-    "unsorted",
-    "empty"
-   ],
-   "a": 1,
-   "why": "Binary search needs a sorted list.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-M01",
-   "ch": 10,
-   "sec": "10.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "An organised collection of related data is called a:",
-   "o": [
-    "network",
+    "compiler",
     "database",
-    "program",
-    "compiler"
+    "protocol",
+    "spreadsheet"
    ],
    "a": 1,
    "why": "A database is an organised collection of related data.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C10-M02",
-   "ch": 10,
-   "sec": "10.2",
+   "id": "SC12-C1-M02",
+   "ch": 1,
+   "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "A column that uniquely identifies each record in a table is called the:",
+   "q": "In a database table, a single row that holds all the data about one item is called a:",
    "o": [
-    "field",
     "query",
-    "primary key",
-    "foreign key"
+    "key",
+    "record",
+    "field"
    ],
    "a": 2,
-   "why": "A primary key uniquely identifies each row.",
+   "why": "A row is a record (tuple); a column is a field (attribute).",
    "status": "draft"
   },
   {
-   "id": "SCS12-C10-M03",
-   "ch": 10,
-   "sec": "10.3",
-   "page": 0,
-   "diff": "easy",
-   "q": "The SQL command used to retrieve data from a table is:",
-   "o": [
-    "UPDATE",
-    "DROP",
-    "SELECT",
-    "DELETE"
-   ],
-   "a": 2,
-   "why": "SELECT retrieves data; others modify it.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-M04",
-   "ch": 10,
-   "sec": "10.3",
+   "id": "SC12-C1-M03",
+   "ch": 1,
+   "sec": "1.1",
    "page": 0,
    "diff": "medium",
-   "q": "The SQL command used to add a new record to a table is:",
+   "q": "The same data stored in more than one file is called:",
    "o": [
-    "ALTER",
-    "SELECT",
-    "CREATE",
-    "INSERT"
-   ],
-   "a": 3,
-   "why": "INSERT adds a new record (row).",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-M01",
-   "ch": 11,
-   "sec": "11.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "The language used to give the structure and content of a web page is:",
-   "o": [
-    "SQL",
-    "C++",
-    "Python",
-    "HTML"
-   ],
-   "a": 3,
-   "why": "HTML structures the content of a web page.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-M02",
-   "ch": 11,
-   "sec": "11.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "The language used to style the appearance of a web page (colours, layout) is:",
-   "o": [
-    "HTML",
-    "FTP",
-    "SQL",
-    "CSS"
-   ],
-   "a": 3,
-   "why": "CSS controls the presentation/styling.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-M03",
-   "ch": 11,
-   "sec": "11.1",
-   "page": 0,
-   "diff": "medium",
-   "q": "In HTML, the tag used to create a hyperlink is:",
-   "o": [
-    "<h1>",
-    "<a>",
-    "<p>",
-    "<img>"
-   ],
-   "a": 1,
-   "why": "<a href=...> creates a hyperlink.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-M04",
-   "ch": 11,
-   "sec": "11.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "Code that runs on the user's browser (such as JavaScript) is called:",
-   "o": [
-    "server-side",
-    "client-side",
-    "database",
-    "offline"
-   ],
-   "a": 1,
-   "why": "Client-side code runs in the browser; server-side on the server.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-M01",
-   "ch": 12,
-   "sec": "12.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "A network that covers a small area such as a single building is a:",
-   "o": [
-    "PAN",
-    "MAN",
-    "LAN",
-    "WAN"
-   ],
-   "a": 2,
-   "why": "LAN = Local Area Network (small area).",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-M02",
-   "ch": 12,
-   "sec": "12.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "The set of rules that govern communication over a network is called a:",
-   "o": [
-    "protocol",
-    "packet",
-    "bandwidth",
-    "topology"
+    "data redundancy",
+    "data security",
+    "data independence",
+    "data integrity"
    ],
    "a": 0,
-   "why": "A protocol is a set of communication rules.",
+   "why": "Redundancy (duplication) is a main problem of file-based systems.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C12-M03",
-   "ch": 12,
-   "sec": "12.2",
+   "id": "SC12-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The person responsible for the overall control and management of a database is the:",
+   "o": [
+    "end user",
+    "network technician",
+    "data entry operator",
+    "database administrator"
+   ],
+   "a": 3,
+   "why": "The DBA designs, secures, backs up and maintains the database.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
    "page": 0,
    "diff": "medium",
-   "q": "How many layers are there in the OSI model?",
+   "q": "Which of the following is an advantage of a DBMS over a file system?",
    "o": [
+    "no data sharing",
+    "no security controls",
+    "more duplicate data",
+    "reduced data redundancy"
+   ],
+   "a": 3,
+   "why": "A DBMS stores data centrally, so duplication is reduced.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A data model in which data is stored in two-dimensional tables is the:",
+   "o": [
+    "network model",
+    "hierarchical model",
+    "relational model",
+    "tree model"
+   ],
+   "a": 2,
+   "why": "The relational model stores data in relations (tables).",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the hierarchical data model, records are arranged in a:",
+   "o": [
+    "single flat table",
+    "random list",
+    "circular ring only",
+    "tree (parent–child) structure"
+   ],
+   "a": 3,
+   "why": "Each child has only one parent in a hierarchical model.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M08",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "A field that uniquely identifies each record in a table is the:",
+   "o": [
+    "primary key",
+    "memo field",
+    "foreign key",
+    "composite field"
+   ],
+   "a": 0,
+   "why": "A primary key has a unique, non-empty value for every record.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M09",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A field in one table that refers to the primary key of another table is a:",
+   "o": [
+    "candidate key",
+    "super table",
+    "foreign key",
+    "index card"
+   ],
+   "a": 2,
+   "why": "A foreign key links two tables.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M10",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "All fields that could serve as the primary key of a table are called:",
+   "o": [
+    "lookup fields",
+    "candidate keys",
+    "foreign keys",
+    "secondary fields"
+   ],
+   "a": 1,
+   "why": "One candidate key is chosen as primary; the rest are alternate keys.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M11",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The relationship between 'Class teacher' and 'Students' of a class, where one teacher has many students, is:",
+   "o": [
+    "none",
+    "one-to-one",
+    "many-to-many",
+    "one-to-many"
+   ],
+   "a": 3,
+   "why": "One record on one side matches many on the other side.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-M12",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Students and courses, where a student takes many courses and a course has many students, form a:",
+   "o": [
+    "many-to-many relationship",
+    "primary key",
+    "one-to-many relationship",
+    "one-to-one relationship"
+   ],
+   "a": 0,
+   "why": "Many-to-many is usually stored with a third (junction) table.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "MS Access is a:",
+   "o": [
+    "database management system",
+    "operating system",
+    "word processor",
+    "spreadsheet program"
+   ],
+   "a": 0,
+   "why": "Access is Microsoft's relational DBMS.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In MS Access, the object that actually stores the data is the:",
+   "o": [
+    "macro",
+    "report",
+    "form",
+    "table"
+   ],
+   "a": 3,
+   "why": "All data is kept in tables; other objects use it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M03",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The Access object used to display data in a formatted way for printing is the:",
+   "o": [
+    "module",
+    "report",
+    "table",
+    "query"
+   ],
+   "a": 1,
+   "why": "Reports present data for printing, with totals and grouping.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "An Access object that automates a series of actions without writing program code is a:",
+   "o": [
+    "table",
+    "report",
+    "module",
+    "macro"
+   ],
+   "a": 3,
+   "why": "Macros are lists of actions; modules hold VBA code.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The Access data type that automatically gives a unique, increasing number to each new record is:",
+   "o": [
+    "Number",
+    "AutoNumber",
+    "Memo",
+    "Currency"
+   ],
+   "a": 1,
+   "why": "AutoNumber is often used as a primary key.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The maximum number of characters a Text (Short Text) field can hold in MS Access is:",
+   "o": [
+    "50",
+    "255",
+    "1024",
+    "65,535"
+   ],
+   "a": 1,
+   "why": "Text fields hold up to 255 characters (default size 50 in older versions).",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A field that stores only one of two values such as True/False is of data type:",
+   "o": [
+    "Text",
+    "Yes/No",
+    "Hyperlink",
+    "OLE Object"
+   ],
+   "a": 1,
+   "why": "Yes/No holds Boolean values.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M08",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A photograph of a student can be stored in an Access table using the data type:",
+   "o": [
+    "Memo",
+    "Date/Time",
+    "Currency",
+    "OLE Object"
+   ],
+   "a": 3,
+   "why": "OLE Object (or Attachment) stores pictures, sounds and documents.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The view in which the fields and data types of a table are defined is:",
+   "o": [
+    "Design View",
+    "Form View",
+    "Print Preview",
+    "Datasheet View"
+   ],
+   "a": 0,
+   "why": "Design View shows field names, types and properties.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M10",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an Access query, the criterion to show students with marks of at least 80 is written as:",
+   "o": [
+    ">=80",
+    "<80",
+    "=<80",
+    "<>80"
+   ],
+   "a": 0,
+   "why": "'At least 80' means greater than or equal to 80.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M11",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A query that shows a dialog box asking the user to type a value before it runs is a:",
+   "o": [
+    "select query only without criteria",
+    "parameter query",
+    "make-table report",
+    "macro group"
+   ],
+   "a": 1,
+   "why": "A parameter query asks for its criterion at run time, e.g. [Enter class].",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-M12",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The Access object used mainly for entering and viewing data one record at a time on screen is the:",
+   "o": [
+    "form",
+    "module",
+    "report",
+    "macro"
+   ],
+   "a": 0,
+   "why": "Forms give a user-friendly screen for data entry.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The C language was developed by:",
+   "o": [
+    "Blaise Pascal",
+    "Bjarne Stroustrup",
+    "Dennis Ritchie",
+    "Charles Babbage"
+   ],
+   "a": 2,
+   "why": "Dennis Ritchie created C at Bell Laboratories in the early 1970s.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "C was developed at Bell Laboratories mainly to write the operating system:",
+   "o": [
+    "Windows",
+    "MS-DOS",
+    "UNIX",
+    "Linux"
+   ],
+   "a": 2,
+   "why": "Most of UNIX was rewritten in C in 1973.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "C is directly derived from the language:",
+   "o": [
+    "Pascal",
+    "COBOL",
+    "B",
+    "FORTRAN"
+   ],
+   "a": 2,
+   "why": "BCPL led to B (Ken Thompson), which led to C.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M04",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A person who writes computer programs is called a:",
+   "o": [
+    "programmer",
+    "data entry clerk",
+    "end user",
+    "operator"
+   ],
+   "a": 0,
+   "why": "A programmer designs, writes and tests programs.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A program that translates a complete C source program into machine code is a:",
+   "o": [
+    "linker",
+    "compiler",
+    "editor",
+    "loader"
+   ],
+   "a": 1,
+   "why": "The compiler converts source code into object code.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The program that combines object code with library code to make an executable file is the:",
+   "o": [
+    "compiler",
+    "linker",
+    "loader",
+    "preprocessor"
+   ],
+   "a": 1,
+   "why": "The linker resolves calls such as printf() to library code.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The program that places an executable program into main memory for running is the:",
+   "o": [
+    "linker",
+    "loader",
+    "debugger",
+    "editor"
+   ],
+   "a": 1,
+   "why": "The loader copies the program into RAM and starts it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Execution of every C program begins from the function:",
+   "o": [
+    "begin()",
+    "printf()",
+    "start()",
+    "main()"
+   ],
+   "a": 3,
+   "why": "main() is the entry point of a C program.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Every C statement is terminated by a:",
+   "o": [
+    "full stop .",
+    "semicolon ;",
+    "comma ,",
+    "colon :"
+   ],
+   "a": 1,
+   "why": "The semicolon is the statement terminator.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M10",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Preprocessor directives in C begin with the symbol:",
+   "o": [
+    "#",
+    "$",
+    "&",
+    "@"
+   ],
+   "a": 0,
+   "why": "Directives such as #include and #define start with #.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M11",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The directive #define PI 3.14159 is used to:",
+   "o": [
+    "define a symbolic constant (macro)",
+    "include a header file",
+    "declare a float variable",
+    "print the value of PI"
+   ],
+   "a": 0,
+   "why": "The preprocessor replaces every PI with 3.14159 before compiling.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M12",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A multi-line comment in C is written between:",
+   "o": [
+    "/* and */",
+    "{ and }",
+    "<!-- and -->",
+    "( and )"
+   ],
+   "a": 0,
+   "why": "Text between /* and */ is ignored by the compiler; // starts a one-line comment in C99.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M13",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Missing a semicolon at the end of a statement causes a:",
+   "o": [
+    "syntax error",
+    "linker error only",
+    "run-time error",
+    "logical error"
+   ],
+   "a": 0,
+   "why": "Breaking the grammar rules of C is a syntax error found by the compiler.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-M14",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "A program that compiles and runs but gives the wrong answer because the formula is wrong has a:",
+   "o": [
+    "syntax error",
+    "missing header error",
+    "linker error",
+    "logical error"
+   ],
+   "a": 3,
+   "why": "Logical errors are not detected by the compiler.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a valid identifier in C?",
+   "o": [
+    "float",
+    "total marks",
+    "total_marks",
+    "2ndValue"
+   ],
+   "a": 2,
+   "why": "An identifier starts with a letter or underscore, has no spaces and is not a keyword.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The number of keywords (reserved words) in ANSI C is:",
+   "o": [
+    "32",
+    "24",
+    "64",
+    "48"
+   ],
+   "a": 0,
+   "why": "ANSI C (C89) defines 32 keywords.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a reserved word in C?",
+   "o": [
+    "scanf",
+    "printf",
+    "main",
+    "while"
+   ],
+   "a": 3,
+   "why": "while is a keyword; main, printf and scanf are function names.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The data type used to store a single character in C is:",
+   "o": [
+    "double",
+    "float",
+    "int",
+    "char"
+   ],
+   "a": 3,
+   "why": "char occupies one byte and holds one character.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A variable that must hold the value 3.75 should be declared as:",
+   "o": [
+    "float",
+    "char",
+    "unsigned int",
+    "int"
+   ],
+   "a": 0,
+   "why": "Values with a fractional part need float or double.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The % operator in C gives the:",
+   "o": [
+    "remainder of integer division",
+    "percentage",
+    "square root",
+    "quotient"
+   ],
+   "a": 0,
+   "why": "% is the modulus (remainder) operator, used with integers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of the C expression 17 % 5 is:",
+   "o": [
+    "2",
     "3",
+    "3.4",
+    "12"
+   ],
+   "a": 0,
+   "why": "17 = 5 × 3 + 2, so the remainder is 2.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M08",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If a and b are int variables with a = 7 and b = 2, the value of a / b is:",
+   "o": [
+    "3.5",
+    "4",
+    "3",
+    "1"
+   ],
+   "a": 2,
+   "why": "Integer division drops the fractional part.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M09",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The operator used to test whether two values are equal is:",
+   "o": [
+    "=",
+    "=>",
+    "!=",
+    "=="
+   ],
+   "a": 3,
+   "why": "== compares; = assigns.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M10",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of the expression (10 > 5) && (3 > 7) is:",
+   "o": [
+    "0",
+    "1",
+    "7",
+    "10"
+   ],
+   "a": 0,
+   "why": "&& is true only when both conditions are true; 3 > 7 is false.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M11",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "After int x = 5, y; y = x++; the values of y and x are:",
+   "o": [
+    "y = 5, x = 5",
+    "y = 6, x = 5",
+    "y = 6, x = 6",
+    "y = 5, x = 6"
+   ],
+   "a": 3,
+   "why": "Post-increment uses the old value first, then increases x.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-M12",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "After int a = 5, b; b = ++a; the value of b is:",
+   "o": [
     "7",
     "5",
+    "6",
     "4"
    ],
-   "a": 1,
-   "why": "The OSI reference model has seven layers.",
+   "a": 2,
+   "why": "Pre-increment increases a first, then uses the new value.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C12-M04",
-   "ch": 12,
-   "sec": "12.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "A unique numerical address assigned to each device on a network is its:",
-   "o": [
-    "protocol",
-    "IP address",
-    "URL",
-    "hostname"
-   ],
-   "a": 1,
-   "why": "An IP address identifies a device on a network.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-M01",
-   "ch": 13,
-   "sec": "13.1",
+   "id": "SC12-C4-M13",
+   "ch": 4,
+   "sec": "4.4",
    "page": 0,
    "diff": "easy",
-   "q": "The branch of computer science that makes machines perform tasks needing human intelligence is:",
+   "q": "The statement x += 5; is equivalent to:",
    "o": [
-    "web development",
-    "artificial intelligence",
-    "networking",
-    "data entry"
-   ],
-   "a": 1,
-   "why": "AI makes machines do tasks that need human-like intelligence.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-M02",
-   "ch": 13,
-   "sec": "13.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "A field of AI in which computers learn from data without being explicitly programmed is:",
-   "o": [
-    "compiling",
-    "machine learning",
-    "spreadsheet",
-    "word processing"
-   ],
-   "a": 1,
-   "why": "Machine learning lets computers learn patterns from data.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-M03",
-   "ch": 13,
-   "sec": "13.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "A computing system inspired by the human brain, made of connected nodes, is a:",
-   "o": [
-    "spreadsheet",
-    "web server",
-    "database",
-    "neural network"
+    "x = 5;",
+    "x == x + 5;",
+    "x = x * 5;",
+    "x = x + 5;"
    ],
    "a": 3,
-   "why": "A neural network mimics neurons of the brain.",
+   "why": "+= is a compound assignment operator.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C13-M04",
-   "ch": 13,
-   "sec": "13.4",
+   "id": "SC12-C4-M14",
+   "ch": 4,
+   "sec": "4.5",
    "page": 0,
    "diff": "medium",
-   "q": "A virtual assistant such as Siri or Google Assistant is an application of:",
+   "q": "Among the operators *, +, && and =, the one with the highest precedence is:",
    "o": [
-    "networking only",
-    "word processing",
-    "printing",
-    "artificial intelligence"
+    "+",
+    "=",
+    "&&",
+    "*"
    ],
    "a": 3,
-   "why": "Virtual assistants use AI (speech recognition, NLP).",
+   "why": "Multiplicative operators bind tighter than additive, logical and assignment operators.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C14-M01",
-   "ch": 14,
-   "sec": "14.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "The step-by-step process of developing software is called the:",
-   "o": [
-    "software development life cycle",
-    "algorithm",
-    "compiler",
-    "operating system"
-   ],
-   "a": 0,
-   "why": "The SDLC is the staged process of building software.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-M02",
-   "ch": 14,
-   "sec": "14.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "The first stage of the software development life cycle is usually:",
-   "o": [
-    "testing",
-    "requirements analysis",
-    "maintenance",
-    "coding"
-   ],
-   "a": 1,
-   "why": "It begins with gathering and analysing requirements.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-M03",
-   "ch": 14,
-   "sec": "14.3",
+   "id": "SC12-C4-M15",
+   "ch": 4,
+   "sec": "4.5",
    "page": 0,
    "diff": "medium",
-   "q": "Checking a program to find and fix errors before release is called:",
+   "q": "The value of the C expression 5 + 3 * 2 - 8 / 4 is:",
    "o": [
-    "testing",
-    "marketing",
-    "designing",
-    "planning"
-   ],
-   "a": 0,
-   "why": "Testing finds and removes errors (bugs).",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-M04",
-   "ch": 14,
-   "sec": "14.4",
-   "page": 0,
-   "diff": "medium",
-   "q": "Dividing a project into tasks, assigning them and tracking progress is called:",
-   "o": [
-    "compiling",
-    "encryption",
-    "project management",
-    "debugging"
+    "2",
+    "14",
+    "9",
+    "11"
    ],
    "a": 2,
-   "why": "Project management plans, organises and tracks the work.",
+   "why": "3 * 2 = 6 and 8 / 4 = 2 first, then 5 + 6 − 2 = 9.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The functions printf() and scanf() are declared in the header file:",
+   "o": [
+    "conio.h",
+    "string.h",
+    "math.h",
+    "stdio.h"
+   ],
+   "a": 3,
+   "why": "stdio.h is the standard input/output header.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The format specifier used to print an integer value is:",
+   "o": [
+    "%c",
+    "%d",
+    "%f",
+    "%s"
+   ],
+   "a": 1,
+   "why": "%d is for decimal integers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The format specifier used to print a string is:",
+   "o": [
+    "%c",
+    "%d",
+    "%s",
+    "%f"
+   ],
+   "a": 2,
+   "why": "%s prints a sequence of characters.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The output of printf(\"%.2f\", 3.14159); is:",
+   "o": [
+    "3.14159",
+    "3.1",
+    "3.14",
+    "3"
+   ],
+   "a": 2,
+   "why": "The .2 precision prints two digits after the decimal point.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "To read a double value with scanf(), the format specifier used is:",
+   "o": [
+    "%ld",
+    "%d",
+    "%f",
+    "%lf"
+   ],
+   "a": 3,
+   "why": "scanf needs %lf for double and %f for float.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The escape sequence that moves the cursor to the beginning of the next line is:",
+   "o": [
+    "\\a",
+    "\\t",
+    "\\b",
+    "\\n"
+   ],
+   "a": 3,
+   "why": "\\n is the newline character.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The escape sequence \\t is used to:",
+   "o": [
+    "insert a horizontal tab",
+    "move back one character",
+    "print a backslash",
+    "produce a beep"
+   ],
+   "a": 0,
+   "why": "\\t moves the cursor to the next tab stop.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The escape sequence that produces a beep (alert) sound is:",
+   "o": [
+    "\\f",
+    "\\r",
+    "\\a",
+    "\\b"
+   ],
+   "a": 2,
+   "why": "\\a is the alert (bell) character.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M09",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In scanf(\"%d\", &n); the symbol & is the:",
+   "o": [
+    "escape sequence",
+    "format specifier",
+    "logical AND operator",
+    "address operator"
+   ],
+   "a": 3,
+   "why": "&n gives the memory address where scanf stores the input.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M10",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The function that reads a single character from the keyboard and waits for the Enter key is:",
+   "o": [
+    "putchar()",
+    "getchar()",
+    "getch()",
+    "puts()"
+   ],
+   "a": 1,
+   "why": "getchar() is buffered; getch() returns at once without Enter.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M11",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The function that reads a character without displaying it on the screen (in Turbo C) is:",
+   "o": [
+    "getche()",
+    "getch()",
+    "scanf()",
+    "getchar()"
+   ],
+   "a": 1,
+   "why": "getch() (conio.h) does not echo the key; getche() echoes it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-M12",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The function puts() is used to:",
+   "o": [
+    "display one number",
+    "display a string followed by a new line",
+    "read one character",
+    "read a string"
+   ],
+   "a": 1,
+   "why": "puts() prints the string and adds a newline.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "In C, a condition is treated as false when its value is:",
+   "o": [
+    "any non-zero number",
+    "1",
+    "any negative number",
+    "0"
+   ],
+   "a": 3,
+   "why": "Zero is false; every non-zero value is true.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The output of: int x = 5; if (x > 3) printf(\"A\"); else printf(\"B\"); is:",
+   "o": [
+    "B",
+    "A",
+    "nothing",
+    "AB"
+   ],
+   "a": 1,
+   "why": "5 > 3 is true, so the if part runs.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M03",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "hard",
+   "q": "The output of: int x = 0; if (x = 5) printf(\"Yes\"); else printf(\"No\"); is:",
+   "o": [
+    "a compile error",
+    "YesNo",
+    "No",
+    "Yes"
+   ],
+   "a": 3,
+   "why": "x = 5 is an assignment whose value 5 is non-zero, i.e. true.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "When one of many conditions has to be selected in turn, the structure most suitable is the:",
+   "o": [
+    "simple if",
+    "else-if ladder",
+    "do-while loop",
+    "for loop"
+   ],
+   "a": 1,
+   "why": "if … else if … else tests conditions one after another.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "An if statement written inside another if statement is called:",
+   "o": [
+    "compound if",
+    "loop",
+    "switch",
+    "nested if"
+   ],
+   "a": 3,
+   "why": "Nesting places one decision inside another.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a switch statement, the default label is executed when:",
+   "o": [
+    "break is missing",
+    "every case matches",
+    "the first case matches",
+    "no case value matches"
+   ],
+   "a": 3,
+   "why": "default handles all unmatched values.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M07",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If break is omitted after a matching case in a switch statement:",
+   "o": [
+    "the statements of the following cases also execute",
+    "a syntax error occurs",
+    "only default executes",
+    "the program stops"
+   ],
+   "a": 0,
+   "why": "Control 'falls through' to the next case until a break.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M08",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The expression in a switch statement must be of type:",
+   "o": [
+    "float",
+    "int or char",
+    "string",
+    "double"
+   ],
+   "a": 1,
+   "why": "switch works only with integral values; case labels are constants.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M09",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The conditional (ternary) operator in C is:",
+   "o": [
+    "? :",
+    "&&",
+    "%",
+    "::"
+   ],
+   "a": 0,
+   "why": "condition ? value1 : value2.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-M10",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of y after: int y = (7 > 3) ? 10 : 20; is:",
+   "o": [
+    "7",
+    "20",
+    "1",
+    "10"
+   ],
+   "a": 3,
+   "why": "The condition is true, so the first value is chosen.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The loop for (i = 1; i <= 5; i++) executes its body:",
+   "o": [
+    "5 times",
+    "6 times",
+    "4 times",
+    "infinitely"
+   ],
+   "a": 0,
+   "why": "i takes the values 1, 2, 3, 4, 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M02",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The output of: for (i = 0; i < 10; i += 2) printf(\"%d \", i); is:",
+   "o": [
+    "1 3 5 7 9",
+    "0 2 4 6 8 10",
+    "2 4 6 8 10",
+    "0 2 4 6 8"
+   ],
+   "a": 3,
+   "why": "The loop stops when i becomes 10.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M03",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "After: int s = 0, i; for (i = 1; i <= 4; i++) s += i; the value of s is:",
+   "o": [
+    "10",
+    "4",
+    "24",
+    "9"
+   ],
+   "a": 0,
+   "why": "s = 1 + 2 + 3 + 4 = 10.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The statement for ( ; ; ) creates a/an:",
+   "o": [
+    "loop that never runs",
+    "syntax error",
+    "infinite loop",
+    "loop that runs once"
+   ],
+   "a": 2,
+   "why": "A missing condition is taken as always true.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The loop that executes its body at least once even if the condition is false is the:",
+   "o": [
+    "nested for loop",
+    "for loop",
+    "do-while loop",
+    "while loop"
+   ],
+   "a": 2,
+   "why": "do-while tests the condition after the body (exit-controlled).",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How many times does the body of: int i = 10; while (i < 5) i++; execute?",
+   "o": [
+    "10",
+    "1",
+    "0",
+    "5"
+   ],
+   "a": 2,
+   "why": "The condition is false at the start, so a while loop does not run.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M07",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which loop must end with a semicolon after its condition?",
+   "o": [
+    "for",
+    "nested for",
+    "do-while",
+    "while"
+   ],
+   "a": 2,
+   "why": "Syntax: do { … } while (condition);",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If an outer loop runs 3 times and the inner loop runs 4 times for each outer pass, the inner body executes:",
+   "o": [
+    "7 times",
+    "12 times",
+    "4 times",
+    "3 times"
+   ],
+   "a": 1,
+   "why": "3 × 4 = 12.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M09",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The statement that immediately terminates a loop is:",
+   "o": [
+    "continue",
+    "break",
+    "goto start",
+    "default"
+   ],
+   "a": 1,
+   "why": "break transfers control to the statement after the loop.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M10",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The continue statement in a loop:",
+   "o": [
+    "ends the program",
+    "skips the remaining statements of the current pass and starts the next pass",
+    "ends the loop",
+    "repeats the same pass forever"
+   ],
+   "a": 1,
+   "why": "continue jumps to the next iteration.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-M11",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "The output of: for (i = 1; i <= 5; i++) { if (i == 3) continue; printf(\"%d\", i); } is:",
+   "o": [
+    "345",
+    "12345",
+    "12",
+    "1245"
+   ],
+   "a": 3,
+   "why": "Only 3 is skipped; break would have given 12.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A function that is already defined in the C library, such as sqrt(), is called a:",
+   "o": [
+    "user-defined function",
+    "recursive function",
+    "built-in (library) function",
+    "main function"
+   ],
+   "a": 2,
+   "why": "Library functions come ready-made with the compiler.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The functions sqrt() and pow() are declared in the header file:",
+   "o": [
+    "string.h",
+    "ctype.h",
+    "math.h",
+    "stdio.h"
+   ],
+   "a": 2,
+   "why": "Mathematical functions are in math.h.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A function prototype tells the compiler the function's:",
+   "o": [
+    "output on the screen",
+    "complete body",
+    "name, return type and parameter types",
+    "memory address only"
+   ],
+   "a": 2,
+   "why": "e.g. int max(int, int); — it ends with a semicolon.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which of the following is a correct function prototype?",
+   "o": [
+    "int sum(int a, int b);",
+    "int sum(int a, int b)",
+    "sum int(a, b);",
+    "int sum(a int, b int);"
+   ],
+   "a": 0,
+   "why": "A prototype is the function header followed by a semicolon.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The keyword used to send a value back from a function to the calling function is:",
+   "o": [
+    "break",
+    "continue",
+    "return",
+    "exit"
+   ],
+   "a": 2,
+   "why": "return ends the function and passes back its value.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The return type of a function that does not return any value is:",
+   "o": [
+    "char",
+    "int",
+    "void",
+    "float"
+   ],
+   "a": 2,
+   "why": "void means 'no value'.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M07",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The values written in the brackets of a function call are called:",
+   "o": [
+    "prototypes",
+    "local variables",
+    "actual arguments",
+    "formal parameters"
+   ],
+   "a": 2,
+   "why": "Formal parameters are in the definition; actual arguments are in the call.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If int sq(int x) { return x * x; } then the value of sq(4) + 1 is:",
+   "o": [
+    "25",
+    "17",
+    "9",
+    "16"
+   ],
+   "a": 1,
+   "why": "sq(4) returns 16, and 16 + 1 = 17.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "Using the return statement, a C function can return at most:",
+   "o": [
+    "ten values",
+    "any number of values",
+    "two values",
+    "one value"
+   ],
+   "a": 3,
+   "why": "return passes back a single value (several values need pointers, arrays or structures).",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M10",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "A variable declared inside a function is called a:",
+   "o": [
+    "local variable",
+    "formal function",
+    "global variable",
+    "external constant"
+   ],
+   "a": 0,
+   "why": "A local variable is known only inside its own function or block.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M11",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A variable declared outside all functions, usable by every function of the program, is a:",
+   "o": [
+    "parameter",
+    "local variable",
+    "global variable",
+    "register"
+   ],
+   "a": 2,
+   "why": "Global variables exist for the whole run of the program.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-M12",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Dividing a large program into functions is mainly an example of:",
+   "o": [
+    "machine-language programming",
+    "data communication",
+    "data redundancy",
+    "modular (structured) programming"
+   ],
+   "a": 3,
+   "why": "Each module (function) does one task.",
    "status": "draft"
   }
  ],
  "short": [
   {
-   "id": "SCS12-C8-S01",
+   "id": "SC12-C1-S01",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between data and information. Give an example.",
+   "ans": "Data is a collection of raw, unprocessed facts and figures, e.g. the names of students and their marks in each subject. Information is data that has been processed and organised so that it is meaningful and useful for decisions, e.g. a result card showing each student's total, percentage and position. Data is the input of processing; information is its output.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S02",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are the drawbacks of the traditional file system that a DBMS overcomes?",
+   "ans": "(i) Data redundancy — the same data is repeated in many files, wasting space. (ii) Data inconsistency — copies of the same data may not match after an update. (iii) Difficult data access and sharing — a new program must be written for each new report, and files of one department are not easily shared. (iv) Poor security and integrity controls. A DBMS stores data centrally and controls access, removing these problems.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write any three advantages of a DBMS.",
+   "ans": "(i) Reduced redundancy and better consistency, because data is stored once in a central place. (ii) Data sharing — many users and programs can use the same data at the same time. (iii) Security — passwords and access rights allow only authorised users to see or change data. Other advantages: data integrity through validation rules, easy querying, and backup and recovery.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name and briefly describe the components of a DBMS environment.",
+   "ans": "(i) Hardware — computers, storage devices and network on which the database runs. (ii) Software — the DBMS itself (e.g. MS Access, Oracle) with the operating system and application programs. (iii) Data — the actual data and the metadata (data about data) stored in the database. (iv) Users — the DBA, database designers, programmers and end users. (v) Procedures — the rules and instructions for using and running the database.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three responsibilities of a database administrator (DBA).",
+   "ans": "(i) Designing the structure (schema) of the database and deciding how data is stored. (ii) Granting and controlling access rights so that only authorised users can read or change data (security). (iii) Taking regular backups and restoring the database after a failure. The DBA also monitors performance, installs DBMS upgrades and enforces data standards and integrity rules.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a data model? Name its three main types.",
+   "ans": "A data model is a way of describing how data is organised and stored in a database and how the relationships among data are represented. Main types: (i) hierarchical model — data in a tree of parent and child records; (ii) network model — records linked as a graph, so a child can have many parents; (iii) relational model — data stored in tables (relations) linked through common fields.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S07",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between a primary key and a foreign key with an example.",
+   "ans": "A primary key is a field (or set of fields) that uniquely identifies each record of a table; it cannot be repeated or left empty, e.g. RollNo in the Students table. A foreign key is a field in one table that refers to the primary key of another table and is used to link the two tables; it can repeat, e.g. RollNo in the Marks table, which refers to Students.RollNo.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-S08",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a relationship in a database? Explain its types with examples.",
+   "ans": "A relationship is an association between records of two tables through common fields. (i) One-to-one: one record in table A matches only one record in table B, e.g. a student and that student's library card. (ii) One-to-many: one record in A matches many in B, e.g. one department has many employees. (iii) Many-to-many: many records in A match many in B, e.g. students and subjects; it is made with a third (junction) table.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S01",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Name the main objects of an MS Access database and state the use of any three.",
+   "ans": "Objects: tables, queries, forms, reports, macros and modules (older versions also had data access pages). Tables store the data in rows and columns. Queries select, sort, calculate or update data that meets given conditions. Forms provide screens for entering and viewing data. Reports print data in a formatted, grouped form; macros automate actions and modules hold VBA program code.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a table in MS Access? Explain the terms field, record and field name.",
+   "ans": "A table is the basic object of an Access database in which data about one subject (e.g. students) is stored in rows and columns. A field is a column that holds one kind of data for every record, e.g. Name or Marks. A record is a row that holds all the fields about one item, e.g. all details of one student. A field name is the label given to a field (up to 64 characters), e.g. RollNo.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any six data types of MS Access with the kind of data each stores.",
+   "ans": "(i) Text (Short Text): letters, digits and symbols up to 255 characters, e.g. names. (ii) Memo (Long Text): long text such as remarks. (iii) Number: numeric values used in calculations, e.g. marks. (iv) Date/Time: dates and times. (v) Currency: money values, accurate to 4 decimal places. (vi) AutoNumber: a unique number given automatically to each record. Others: Yes/No, OLE Object, Hyperlink and Lookup Wizard.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are field properties? Explain Field Size, Default Value and Validation Rule.",
+   "ans": "Field properties are settings in Design View that control how a field stores and displays data. Field Size sets the maximum length of a Text field (up to 255) or the type of number (Byte, Integer, Long Integer, Single, Double). Default Value is the value entered automatically in new records, e.g. 'Karachi' for City. Validation Rule is a condition the data must satisfy, e.g. Between 0 And 100 for Marks; the Validation Text is shown if the rule is broken.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the steps to create a table in Design View and set its primary key.",
+   "ans": "(1) Open the database; on the Create tab click Table Design (older versions: Tables → Create table in Design view). (2) Type each field name in the Field Name column and choose its Data Type; add a description if needed. (3) Set field properties such as Field Size. (4) Select the field that identifies each record (e.g. RollNo) and click Primary Key; a key symbol appears. (5) Save the table with a name, e.g. Students, and switch to Datasheet View to enter records.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S06",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a query? Name any three types of queries in MS Access.",
+   "ans": "A query is a database object that asks a question about the data in one or more tables and shows only the records and fields that meet given criteria; it can also sort data and do calculations. Types: (i) select query — retrieves and displays data; (ii) parameter query — asks the user for a value when it runs; (iii) action queries — update, delete, append or make-table queries that change data. Crosstab queries summarise data in rows and columns.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-S07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between a form and a report in MS Access.",
+   "ans": "A form is used mainly on the screen to enter, view, edit and delete data, usually one record at a time, in a user-friendly layout with text boxes and buttons. A report is used to present data from tables or queries in a formatted way, mainly for printing; it can group and sort records and show totals and summaries, but data cannot be entered or edited through a report.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a short note on the history of C.",
+   "ans": "C was developed by Dennis Ritchie at AT&T Bell Laboratories, USA, in 1972. It grew out of the language B (Ken Thompson), which itself came from BCPL (Martin Richards). C was used to rewrite the UNIX operating system. In 1978 Kernighan and Ritchie published 'The C Programming Language', and in 1989 ANSI standardised the language (ANSI C). C is a middle-level, structured, portable language.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S02",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any four features (characteristics) of the C language.",
+   "ans": "(i) Structured language — programs are divided into functions and use if, switch and loops. (ii) Middle-level — it has high-level statements and also low-level features such as pointers and bit operators, so it is used for system programming. (iii) Portable — a C program can be compiled and run on different computers with little or no change. (iv) Fast and efficient, with a small set of 32 keywords and a rich library of built-in functions.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a compiler and an interpreter.",
+   "ans": "A compiler translates the whole source program into machine code (object code) in one go and lists all the errors together; the executable file can then run many times without the compiler, so execution is fast. C uses a compiler. An interpreter translates and executes one statement at a time, stopping at the first error; no object file is produced, so the program must be translated each time it runs and execution is slower (e.g. BASIC).",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain the steps of preparing and running a C program (editing, compiling, linking, loading).",
+   "ans": "(1) Editing: the program is typed in an editor and saved as a source file, e.g. prog.c. (2) Preprocessing and compiling: the preprocessor handles #include and #define, then the compiler checks syntax and converts the source into an object file (prog.obj / prog.o). (3) Linking: the linker joins the object file with library functions (such as printf) to make an executable file (prog.exe). (4) Loading: the loader puts the executable into memory and the CPU executes it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an IDE? Write any two of its facilities.",
+   "ans": "An IDE (Integrated Development Environment) is software that provides all the tools needed to develop a program in one window, e.g. Turbo C++, Code::Blocks or Dev-C++. Facilities: (i) an editor to type and save programs, with features such as colour highlighting; (ii) a compiler and linker run with one command or key (e.g. Ctrl+F9 in Turbo C); it also has a debugger to find errors and on-line help.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain the basic structure of a C program with an example.",
+   "ans": "A C program has: (i) preprocessor directives such as #include <stdio.h>; (ii) global declarations (optional); (iii) the main() function, where execution starts; (iv) the body of main() between braces { }, containing declarations and statements, each ending with a semicolon; (v) other user-defined functions (optional).\n#include <stdio.h>\nint main(void)\n{\n    printf(\"Welcome to C\\n\");\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are #include and #define? Give an example of each.",
+   "ans": "Both are preprocessor directives, processed before compilation. #include inserts the contents of a header file into the program so that its library functions can be used, e.g. #include <stdio.h> for printf() and scanf(), or #include <math.h> for sqrt(). #define creates a symbolic constant or macro; the preprocessor replaces the name with its value everywhere, e.g. #define PI 3.14159 — note that no semicolon or equal sign is used.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are comments in C? Why are they used? Write the two ways of writing them.",
+   "ans": "Comments are explanatory notes written in a program for human readers; the compiler ignores them. They explain what the program or a statement does, making the program easier to understand, debug and modify later. Ways: (i) multi-line comment between /* and */, e.g. /* program to find area */; (ii) single-line comment starting with // (allowed in C99 and C++), e.g. // read the radius.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-S09",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Name and explain the three types of errors in C programs.",
+   "ans": "(i) Syntax errors: violation of the grammar rules of C, e.g. a missing semicolon or misspelled keyword (prinf); the compiler detects them and the program does not compile. (ii) Run-time errors: occur while the program is running, e.g. division by zero or opening a missing file; the program stops abnormally. (iii) Logical errors: the program runs but gives wrong results because of a wrong formula or logic, e.g. writing a + b / 2 for an average; they are found only by testing.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S01",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an identifier? Write the rules for naming identifiers in C.",
+   "ans": "An identifier is a name given by the programmer to a variable, constant, function or array. Rules: (i) it may contain letters, digits and the underscore (_) only; (ii) the first character must be a letter or an underscore, not a digit; (iii) no spaces or special symbols such as $, # or - are allowed; (iv) a keyword cannot be used as an identifier; (v) C is case-sensitive, so Total and total are different. Valid: marks, _sum, roll_no; invalid: 2nd, roll no, int.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S02",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are reserved words (keywords)? Give any six examples.",
+   "ans": "Reserved words are words whose meaning is already fixed in the C language; they are used only for their intended purpose and cannot be used as identifiers (names of variables or functions). They are written in lowercase. ANSI C has 32 keywords. Examples: int, float, char, if, else, for, while, do, switch, break, continue, return, void.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a constant? Explain the types of constants in C with examples.",
+   "ans": "A constant is a value that does not change during the execution of a program. Types: (i) integer constants — whole numbers, e.g. 25, -340; (ii) floating-point (real) constants — numbers with a decimal point or exponent, e.g. 3.14, 2.5e3; (iii) character constants — a single character in single quotes, e.g. 'A', '5'; (iv) string constants — characters in double quotes, e.g. \"Karachi\". Symbolic constants are named with #define or const, e.g. #define PI 3.14159.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain the modulus operator (%) with examples. Write a C statement to check whether n is even.",
+   "ans": "The modulus operator % gives the remainder after dividing one integer by another; both operands must be integers. Examples: 17 % 5 = 2, 20 % 4 = 0, 7 % 10 = 7. It is used to test divisibility, even/odd numbers and to separate digits (n % 10 gives the last digit).\nif (n % 2 == 0)\n    printf(\"Even\");\nelse\n    printf(\"Odd\");",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between pre-increment and post-increment operators with an example.",
+   "ans": "Both ++x (pre-increment) and x++ (post-increment) add 1 to x. In pre-increment, x is increased first and then its new value is used in the expression. In post-increment, the current value of x is used first and then x is increased. Example: with x = 5, y = ++x; gives y = 6, x = 6; but with x = 5, y = x++; gives y = 5, x = 6. Similarly --x and x-- decrease by 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S06",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Evaluate the following C expressions, where a = 10, b = 4 and c = 3 are int variables: (i) a + b * c (ii) a / b + a % b (iii) a - b / c * 2 (iv) (a > b) && (b < c) || !c",
+   "ans": "(i) b * c = 12 first, then 10 + 12 = 22.\n(ii) a / b = 10 / 4 = 2 (integer division), a % b = 2, so 2 + 2 = 4.\n(iii) b / c = 4 / 3 = 1, then 1 * 2 = 2, then 10 - 2 = 8.\n(iv) (10 > 4) is 1, (4 < 3) is 0, so 1 && 0 = 0; !c = !3 = 0; 0 || 0 = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S07",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the following formulas as C statements: (i) area = πr² (ii) s = ut + ½at² (iii) x = (−b + √(b² − 4ac)) / 2a (iv) F = (9/5)C + 32",
+   "ans": "(i) area = 3.14159 * r * r;\n(ii) s = u * t + 0.5 * a * t * t;\n(iii) x = (-b + sqrt(b * b - 4 * a * c)) / (2 * a);   /* needs #include <math.h> */\n(iv) f = 9.0 / 5.0 * c + 32;   /* 9 / 5 would give 1 in integer division */",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S08",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write the following as C expressions: (i) simple interest = PRT/100 (ii) volume of a sphere = (4/3)πr³ (iii) y = mx + c (iv) average of three numbers a, b and c.",
+   "ans": "(i) si = p * r * t / 100;\n(ii) v = 4.0 / 3.0 * 3.14159 * r * r * r;\n(iii) y = m * x + c;\n(iv) avg = (a + b + c) / 3.0;\nIn C every multiplication must be written with *, brackets are used to group terms, and 4.0 / 3.0 is used instead of 4 / 3 so that the fraction is not lost.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-S09",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by operator precedence and associativity? Write the precedence of arithmetic, relational, logical and assignment operators.",
+   "ans": "Precedence decides which operator is evaluated first when an expression has more than one operator. Associativity decides the order when operators of equal precedence appear together (left to right for most, right to left for unary and assignment operators). Order from highest to lowest: ( ) brackets; unary ! ++ -- ; * / % ; + - ; < <= > >= ; == != ; && ; || ; ?: ; = += -= *= /=. Example: 2 + 3 * 4 = 14, but (2 + 3) * 4 = 20.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is printf()? Write its syntax with an example.",
+   "ans": "printf() is a standard output function (in stdio.h) used to display text and the values of variables on the screen in a required format.\nSyntax: printf(\"format string\", list of variables);\nThe format string contains text, escape sequences and format specifiers (%d, %f, %c, %s), one for each variable.\nExample: int age = 17; printf(\"Age = %d years\\n\", age); displays: Age = 17 years",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are format specifiers? Write the format specifiers for int, long, float, double, char and string.",
+   "ans": "Format specifiers are codes beginning with % used in printf() and scanf() to tell the type and format of the value to be printed or read. int — %d (or %i); long — %ld; float — %f (%e for exponent form); double — %lf; char — %c; string — %s. Others: %u for unsigned, %o for octal, %x for hexadecimal. A width and precision can be added, e.g. %8.2f.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is an escape sequence? Write any five escape sequences with their use.",
+   "ans": "An escape sequence is a backslash (\\) followed by a character, used inside a string to give a special effect or to print a special character; it counts as one character. \\n — new line; \\t — horizontal tab; \\a — alert (beep); \\b — backspace; \\r — carriage return (start of the same line); \\\\ — prints a backslash; \\\" — prints a double quote; \\' — prints a single quote; \\0 — null character.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between scanf() and getchar().",
+   "ans": "scanf() is a formatted input function: it can read values of any type (int, float, char, string) using format specifiers, and several values at once, e.g. scanf(\"%d %f\", &n, &x); it needs the address operator &. getchar() is an unformatted character input function: it takes no arguments and reads only one character from the keyboard, returning it, e.g. ch = getchar(); the character is accepted after Enter is pressed.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the use of the & (address) operator in scanf()? What happens if it is omitted?",
+   "ans": "The & operator gives the memory address of a variable. scanf() needs the address so that it can store the value typed by the user directly in that variable's memory location, e.g. scanf(\"%d\", &marks); stores the input at the address of marks. If & is omitted (scanf(\"%d\", marks);), scanf treats the variable's value as an address and writes to a wrong location, giving wrong results or a run-time crash. & is not used with string (char array) names, since an array name is already an address.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between getch(), getche() and getchar().",
+   "ans": "All three read one character from the keyboard. getchar() (stdio.h, standard C) shows the character on the screen and accepts it only after Enter is pressed. getch() (conio.h, Turbo C) reads the character as soon as the key is pressed, without Enter, and does not display it — often used to hold the output screen or to read passwords. getche() is like getch() but echoes (displays) the character on the screen.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a C program that inputs the radius of a circle and displays its area and circumference.",
+   "ans": "#include <stdio.h>\n#define PI 3.14159\nint main(void)\n{\n    float r, area, circum;\n    printf(\"Enter radius: \");\n    scanf(\"%f\", &r);\n    area = PI * r * r;\n    circum = 2 * PI * r;\n    printf(\"Area = %.2f\\n\", area);\n    printf(\"Circumference = %.2f\\n\", circum);\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-S08",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a C program that inputs two integers and displays their sum, difference, product, quotient and remainder.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int a, b;\n    printf(\"Enter two integers: \");\n    scanf(\"%d %d\", &a, &b);\n    printf(\"Sum = %d\\n\", a + b);\n    printf(\"Difference = %d\\n\", a - b);\n    printf(\"Product = %d\\n\", a * b);\n    printf(\"Quotient = %d\\n\", a / b);   /* b must not be 0 */\n    printf(\"Remainder = %d\\n\", a % b);\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the syntax of the if-else statement. Write a program that checks whether a number is even or odd.",
+   "ans": "Syntax:\nif (condition)\n    statement(s);\nelse\n    statement(s);\nProgram:\n#include <stdio.h>\nint main(void)\n{\n    int n;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    if (n % 2 == 0)\n        printf(\"%d is even\\n\", n);\n    else\n        printf(\"%d is odd\\n\", n);\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a program that inputs a year and tells whether it is a leap year.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int year;\n    printf(\"Enter year: \");\n    scanf(\"%d\", &year);\n    if ((year % 4 == 0 && year % 100 != 0) || year % 400 == 0)\n        printf(\"%d is a leap year\\n\", year);\n    else\n        printf(\"%d is not a leap year\\n\", year);\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a program that inputs a number and tells whether it is positive, negative or zero.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int n;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    if (n > 0)\n        printf(\"Positive\\n\");\n    else if (n < 0)\n        printf(\"Negative\\n\");\n    else\n        printf(\"Zero\\n\");\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "q": "Write a program that inputs a student's percentage and displays the grade: A1 for 80 and above, A for 70–79, B for 60–69, C for 50–59, D for 40–49 and F below 40.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    float per;\n    printf(\"Enter percentage: \");\n    scanf(\"%f\", &per);\n    if (per >= 80)\n        printf(\"Grade A1\\n\");\n    else if (per >= 70)\n        printf(\"Grade A\\n\");\n    else if (per >= 60)\n        printf(\"Grade B\\n\");\n    else if (per >= 50)\n        printf(\"Grade C\\n\");\n    else if (per >= 40)\n        printf(\"Grade D\\n\");\n    else\n        printf(\"Grade F\\n\");\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between the if-else-if ladder and the switch statement.",
+   "ans": "(i) An else-if ladder can test any kind of condition, including ranges and relational or logical expressions (e.g. marks >= 60 && marks < 70); switch tests only equality of one expression with constant case values. (ii) else-if works with int, float, char and compound conditions; switch works only with int or char values. (iii) switch is neater and easier to read when there are many fixed choices (e.g. menu options); break is needed after each case in switch, but not in else-if.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the conditional operator? Rewrite the following using it: if (a > b) max = a; else max = b;",
+   "ans": "The conditional operator ?: is C's only ternary operator (it takes three operands). Syntax: condition ? expression1 : expression2; if the condition is true (non-zero) the value of expression1 is taken, otherwise the value of expression2. It is a short form of a simple if-else.\nmax = (a > b) ? a : b;",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-S07",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a nested if statement? Give an example.",
+   "ans": "A nested if is an if or if-else statement written inside another if or else block. The inner condition is tested only when the outer condition is true (or false, if it is in the else part). It is used when one decision depends on another.\nif (marks >= 33)\n{\n    if (marks >= 80)\n        printf(\"Passed with A1\");\n    else\n        printf(\"Passed\");\n}\nelse\n    printf(\"Failed\");",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a program that inputs a number and prints its multiplication table up to 10 using a for loop.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int n, i;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    for (i = 1; i <= 10; i++)\n        printf(\"%d x %d = %d\\n\", n, i, n * i);\n    return 0;\n}",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between break and continue statements with examples.",
+   "ans": "break terminates the loop (or switch) immediately and control goes to the first statement after the loop. continue skips the remaining statements of the current iteration and control goes to the next iteration (condition test or increment). Example: for (i = 1; i <= 5; i++) { if (i == 3) break; printf(\"%d \", i); } prints 1 2, while the same loop with continue prints 1 2 4 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between while and do-while loops.",
+   "ans": "(i) while is an entry-controlled (pre-test) loop: the condition is tested before the body, so the body may not execute at all. do-while is an exit-controlled (post-test) loop: the body executes first and the condition is tested afterwards, so it runs at least once. (ii) Syntax: while (condition) { body } has no semicolon after the condition; do { body } while (condition); ends with a semicolon. (iii) do-while suits menus and input checking, where the body must run once.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S04",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write a program to find the factorial of a number using a loop.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int n, i;\n    long fact = 1;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    for (i = 1; i <= n; i++)\n        fact = fact * i;\n    printf(\"Factorial of %d = %ld\\n\", n, fact);\n    return 0;\n}\nFor n = 5 the output is Factorial of 5 = 120.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S05",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a program using a while loop to find the sum of the first n natural numbers.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int n, i = 1, sum = 0;\n    printf(\"Enter n: \");\n    scanf(\"%d\", &n);\n    while (i <= n)\n    {\n        sum = sum + i;\n        i++;\n    }\n    printf(\"Sum = %d\\n\", sum);\n    return 0;\n}\nFor n = 10 the output is Sum = 55.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a program using nested loops to print the following pattern:\n*\n**\n***\n****",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int i, j;\n    for (i = 1; i <= 4; i++)\n    {\n        for (j = 1; j <= i; j++)\n            printf(\"*\");\n        printf(\"\\n\");\n    }\n    return 0;\n}\nThe outer loop controls the rows; the inner loop prints i stars in row i.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a program using nested loops to print the following pattern:\n1 2 3 4\n1 2 3\n1 2\n1",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int i, j;\n    for (i = 4; i >= 1; i--)\n    {\n        for (j = 1; j <= i; j++)\n            printf(\"%d \", j);\n        printf(\"\\n\");\n    }\n    return 0;\n}\nThe outer loop counts down the length of each row; the inner loop prints 1 to i.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-S08",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write a program that prints all even numbers from 2 to 50 and their sum.",
+   "ans": "#include <stdio.h>\nint main(void)\n{\n    int i, sum = 0;\n    for (i = 2; i <= 50; i += 2)\n    {\n        printf(\"%d \", i);\n        sum += i;\n    }\n    printf(\"\\nSum = %d\\n\", sum);\n    return 0;\n}\nThe sum printed is 650.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-S01",
    "ch": 8,
    "sec": "8.1",
    "page": 0,
    "diff": "easy",
-   "q": "Differentiate between a class and an object.",
-   "ans": "A class is a blueprint or template that defines the data (attributes) and methods (functions) common to a kind of thing; it does not itself occupy memory for data. An object is a specific instance created from a class, with its own values for the attributes. For example, 'Car' is a class, while a particular red car is an object of that class.",
+   "q": "Differentiate between built-in and user-defined functions with examples.",
+   "ans": "Built-in (library) functions are pre-written functions supplied with the C compiler in header files; the programmer only includes the header and calls them, e.g. printf() and scanf() (stdio.h), sqrt() and pow() (math.h), strlen() (string.h). User-defined functions are written by the programmer to perform a particular task of the program, e.g. a function area() that calculates the area of a circle or max() that finds the larger of two numbers; they need a prototype, definition and call.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C8-S02",
+   "id": "SC12-C8-S02",
    "ch": 8,
    "sec": "8.2",
    "page": 0,
    "diff": "medium",
-   "q": "What is encapsulation? Why is it useful?",
-   "ans": "Encapsulation is the OOP principle of wrapping the data (attributes) and the methods that operate on it into a single unit (a class), and controlling access to the data through methods. It is useful because it hides the internal details (data hiding), protects the data from accidental change, and makes programs easier to maintain and reuse.",
+   "q": "What is a function prototype? Why is it needed? Give an example.",
+   "ans": "A function prototype (declaration) is a statement that tells the compiler the name of a function, its return type and the number and types of its parameters, before the function is used. It ends with a semicolon and is usually written before main(). It lets the compiler check that each call passes the correct number and type of arguments and uses the returned value properly. Example: float area(float r); or int max(int a, int b);",
    "status": "draft"
   },
   {
-   "id": "SCS12-C8-S03",
+   "id": "SC12-C8-S03",
    "ch": 8,
    "sec": "8.3",
    "page": 0,
    "diff": "medium",
-   "q": "What is inheritance? Give an example.",
-   "ans": "Inheritance is the OOP feature by which a new class (the child or derived class) takes on the attributes and methods of an existing class (the parent or base class) and can add or change features of its own. It promotes code reuse. For example, a class 'Vehicle' may have attributes like speed, and classes 'Car' and 'Bus' inherit from it and add their own features.",
+   "q": "Write a function that receives two numbers and returns the greater one. Call it from main().",
+   "ans": "#include <stdio.h>\nint greater(int a, int b);\nint main(void)\n{\n    int x, y;\n    printf(\"Enter two numbers: \");\n    scanf(\"%d %d\", &x, &y);\n    printf(\"Greater = %d\\n\", greater(x, y));\n    return 0;\n}\nint greater(int a, int b)\n{\n    if (a > b)\n        return a;\n    else\n        return b;\n}",
    "status": "draft"
   },
   {
-   "id": "SCS12-C9-S01",
-   "ch": 9,
-   "sec": "9.2",
+   "id": "SC12-C8-S04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between local and global variables.",
+   "ans": "A local variable is declared inside a function (or block); it can be used only within that function, is created when the function is called and destroyed when it returns, and contains garbage unless initialised. A global variable is declared outside all functions, usually at the top of the program; it can be used by every function after its declaration, exists for the whole run of the program and is automatically initialised to zero. If both have the same name, the local one hides the global one inside that function.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-S05",
+   "ch": 8,
+   "sec": "8.5",
    "page": 0,
    "diff": "easy",
-   "q": "Differentiate between a stack and a queue.",
-   "ans": "A stack is a data structure that works on the Last-In-First-Out (LIFO) principle: the element added last is removed first, using push and pop operations at one end (the top). A queue works on the First-In-First-Out (FIFO) principle: the element added first is removed first, with insertion at the rear and removal from the front.",
+   "q": "Write any four advantages of using functions.",
+   "ans": "(i) Reusability: a function is written once and can be called many times, even in other programs. (ii) Less code: repeated statements are not written again and again. (iii) Easier to understand and debug: a large program is divided into small modules, each doing one task, so errors are located and fixed easily. (iv) Teamwork and easier modification: different programmers can write different functions, and a change in one function does not affect the others.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C9-S02",
-   "ch": 9,
-   "sec": "9.3",
+   "id": "SC12-C8-S06",
+   "ch": 8,
+   "sec": "8.3",
    "page": 0,
    "diff": "medium",
-   "q": "Differentiate between linear search and binary search.",
-   "ans": "Linear (sequential) search checks each element of a list one by one from the start until the item is found or the list ends; it works on any list but is slow for large lists. Binary search repeatedly divides a sorted list in half, comparing the middle element with the target, and so finds the item much faster; but it works only on a list that is already sorted.",
+   "q": "Differentiate between formal parameters and actual arguments with an example.",
+   "ans": "Formal parameters are the variables written in the header of the function definition; they receive values when the function is called and are local to the function. Actual arguments are the values or variables written in the function call; their values are copied into the formal parameters (call by value). Example: in int add(int a, int b) { return a + b; }, a and b are formal parameters; in the call s = add(x, 5); x and 5 are actual arguments.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C9-S03",
-   "ch": 9,
-   "sec": "9.4",
+   "id": "SC12-C8-S07",
+   "ch": 8,
+   "sec": "8.3",
    "page": 0,
    "diff": "medium",
-   "q": "Name any two sorting algorithms and state what sorting means.",
-   "ans": "Sorting means arranging the elements of a list in a particular order, usually ascending or descending. Two common sorting algorithms are bubble sort (which repeatedly swaps adjacent out-of-order elements) and selection sort (which repeatedly selects the smallest remaining element and places it in position); others include insertion sort and quick sort.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-S01",
-   "ch": 10,
-   "sec": "10.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "Differentiate between a primary key and a foreign key.",
-   "ans": "A primary key is a field (or set of fields) that uniquely identifies each record in a table; it cannot be empty or repeated. A foreign key is a field in one table that refers to the primary key of another table, creating a link (relationship) between the two tables. The primary key enforces uniqueness; the foreign key maintains referential integrity between tables.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-S02",
-   "ch": 10,
-   "sec": "10.1",
-   "page": 0,
-   "diff": "medium",
-   "q": "What is a DBMS? Write two advantages.",
-   "ans": "A DBMS (Database Management System) is software that lets users create, store, organise, retrieve and manage data in a database (examples: MySQL, Oracle, SQLite). Its advantages include: it reduces data duplication and keeps data consistent; it allows fast searching and retrieval through queries; it provides security and controlled access; and it allows many users to share the same data safely.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-S03",
-   "ch": 10,
-   "sec": "10.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "Write an SQL statement to select all records from a table named Students.",
-   "ans": "```\nSELECT * FROM Students;\n```\nThe asterisk (*) means 'all columns', so this statement retrieves every column of every record in the Students table. To select only some columns, their names are written in place of *, e.g. SELECT name, marks FROM Students;.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-S01",
-   "ch": 11,
-   "sec": "11.2",
-   "page": 0,
-   "diff": "easy",
-   "q": "Differentiate between HTML and CSS.",
-   "ans": "HTML (HyperText Markup Language) is used to create the structure and content of a web page — its headings, paragraphs, images, links and tables. CSS (Cascading Style Sheets) is used to control the presentation or style of the page — the colours, fonts, spacing and layout. In short, HTML provides the content and CSS makes it look attractive.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-S02",
-   "ch": 11,
-   "sec": "11.1",
-   "page": 0,
-   "diff": "medium",
-   "q": "Write the basic structure (tags) of an HTML document.",
-   "ans": "```\n<!DOCTYPE html>\n<html>\n <head>\n  <title>Page Title</title>\n </head>\n <body>\n  <h1>Heading</h1>\n  <p>A paragraph.</p>\n </body>\n</html>\n```\nThe <html> element contains the whole page; <head> holds information such as the title, and <body> holds the visible content.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-S03",
-   "ch": 11,
-   "sec": "11.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "Differentiate between client-side and server-side processing.",
-   "ans": "Client-side processing happens in the user's own browser, using languages like HTML, CSS and JavaScript; it makes pages interactive quickly without contacting the server. Server-side processing happens on the web server, using languages like PHP or Python; it handles tasks such as accessing databases, checking logins and generating pages, then sends the result to the browser.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-S01",
-   "ch": 12,
-   "sec": "12.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "Differentiate between LAN and WAN.",
-   "ans": "A LAN (Local Area Network) covers a small area such as a room, building or campus, is usually privately owned, and has high speed and low cost. A WAN (Wide Area Network) covers a large geographical area such as a country or the whole world (the Internet is the largest WAN), often uses public/leased communication lines, and is generally slower and costlier than a LAN.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-S02",
-   "ch": 12,
-   "sec": "12.2",
-   "page": 0,
-   "diff": "medium",
-   "q": "What is a protocol? Name any two common network protocols.",
-   "ans": "A protocol is a set of agreed rules that control how data is formatted, transmitted and received over a network, so that different devices can communicate correctly. Two common protocols are TCP/IP (the basic protocol suite of the Internet) and HTTP/HTTPS (used by web browsers); others include FTP (file transfer) and SMTP (email).",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-S03",
-   "ch": 12,
-   "sec": "12.4",
-   "page": 0,
-   "diff": "medium",
-   "q": "Write any three ways to keep a computer network secure.",
-   "ans": "A network can be kept secure by using strong passwords and user authentication; installing a firewall to control incoming and outgoing traffic; using antivirus software and keeping systems updated; encrypting data so it cannot be read if intercepted; and limiting user access rights. Regular backups and educating users also improve security.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-S01",
-   "ch": 13,
-   "sec": "13.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "What is artificial intelligence? Give two examples of its use.",
-   "ans": "Artificial intelligence (AI) is the branch of computer science that develops machines and programs able to perform tasks that normally require human intelligence, such as understanding language, recognising images, making decisions and learning. Examples of its use include virtual assistants (Siri, Google Assistant), self-driving cars, face and voice recognition, medical diagnosis, and recommendation systems on websites.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-S02",
-   "ch": 13,
-   "sec": "13.2",
-   "page": 0,
-   "diff": "medium",
-   "q": "What is machine learning? How does it differ from traditional programming?",
-   "ans": "Machine learning is a field of AI in which a computer learns to perform a task by finding patterns in data, rather than being given step-by-step instructions. In traditional programming the programmer writes exact rules and the computer follows them; in machine learning the computer is given examples (data) and it builds its own model to make predictions or decisions, improving as it gets more data.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-S03",
-   "ch": 13,
-   "sec": "13.4",
-   "page": 0,
-   "diff": "medium",
-   "q": "Write two benefits and one concern about the use of AI.",
-   "ans": "Benefits of AI: it can do work faster and more accurately than humans, work without tiring, handle huge amounts of data, and help in medicine, education, transport and industry. A concern is that AI may replace human jobs, can be misused (deepfakes, surveillance), may be biased if trained on biased data, and raises questions of privacy and responsibility; so it must be used ethically.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-S01",
-   "ch": 14,
-   "sec": "14.1",
-   "page": 0,
-   "diff": "easy",
-   "q": "What is the software development life cycle (SDLC)?",
-   "ans": "The software development life cycle (SDLC) is the organised, step-by-step process followed to develop software, from the first idea to its final use and upkeep. Its typical stages are requirement analysis, design, coding (implementation), testing, deployment and maintenance. Following the SDLC helps produce reliable software on time and within budget.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-S02",
-   "ch": 14,
-   "sec": "14.3",
-   "page": 0,
-   "diff": "medium",
-   "q": "Why is testing important in software development?",
-   "ans": "Testing is important because it finds and removes errors (bugs) before the software is given to users, checks that the software meets its requirements and works correctly in all cases, and ensures it is reliable, safe and of good quality. Finding faults early through testing saves time and money and prevents failures and loss of trust later.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-S03",
-   "ch": 14,
-   "sec": "14.4",
-   "page": 0,
-   "diff": "medium",
-   "q": "Write any two tasks of a project manager.",
-   "ans": "A project manager plans the project by setting goals, schedules and budgets; divides the work into tasks and assigns them to team members; tracks progress and keeps the project on time and within budget; manages risks and resources; and communicates with the team and the client. In short, they organise, lead and monitor the project to a successful finish.",
+   "q": "Write a function that receives an integer and returns its factorial. Use it in main().",
+   "ans": "#include <stdio.h>\nlong factorial(int n);\nint main(void)\n{\n    int num;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &num);\n    printf(\"Factorial = %ld\\n\", factorial(num));\n    return 0;\n}\nlong factorial(int n)\n{\n    long f = 1;\n    int i;\n    for (i = 2; i <= n; i++)\n        f = f * i;\n    return f;\n}",
    "status": "draft"
   }
  ],
  "long": [
   {
-   "id": "SCS12-C8-La01",
+   "id": "SC12-C1-L01",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a DBMS? Explain its advantages over the traditional file system and describe the components of a DBMS.",
+   "ans": "A Database Management System (DBMS) is a set of programs that is used to create, store, retrieve, update and manage data in a database, and to control who can use it. Examples: MS Access, Oracle, MySQL, SQL Server.\nAdvantages over the file system:\n1. Reduced redundancy: data is stored once centrally instead of in many separate files.\n2. Consistency: since there is only one copy, an update is seen everywhere, so data does not conflict.\n3. Data sharing: many users and applications can use the same data at the same time.\n4. Data integrity: validation rules and constraints (e.g. marks between 0 and 100) keep data correct.\n5. Security: passwords and access rights restrict who may view or change data.\n6. Data independence: the way data is stored can change without changing application programs.\n7. Easy access: queries and reports give required information quickly without writing new programs.\n8. Backup and recovery: the DBMS provides tools to recover data after a failure.\nComponents:\n1. Hardware: computers, disks and networks that hold and process the database.\n2. Software: the DBMS, the operating system and application programs.\n3. Data: the stored data and the data dictionary (metadata).\n4. Users: database administrator, designers, application programmers and end users.\n5. Procedures: documented rules for designing, using, backing up and running the database.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-L02",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a data model? Explain the hierarchical, network and relational data models with their advantages and disadvantages.",
+   "ans": "A data model is a collection of concepts used to describe the structure of a database — the data, the relationships among data and the rules on them.\n1. Hierarchical model: data is arranged in a tree structure. The top record is the root; each parent record can have many child records, but each child has only one parent (one-to-many). Example: a school → classes → students. Advantages: simple, fast for one-to-many data, data security through parent–child links. Disadvantages: many-to-many relationships cannot be shown directly; to reach a child we must go through its parent; changes in structure are difficult.\n2. Network model: an improvement in which records are linked as a graph, so a child (member) can have more than one parent (owner). Many-to-many relationships can be represented. Advantages: more flexible, faster access through links. Disadvantages: complex to design and maintain; programs depend on the structure.\n3. Relational model: proposed by E. F. Codd (1970). Data is stored in two-dimensional tables (relations) made of rows (records/tuples) and columns (fields/attributes). Tables are linked through common fields — primary and foreign keys. Example: Students(RollNo, Name, Class) and Marks(RollNo, Subject, Marks). Advantages: simple and easy to understand, flexible, any relationship can be made, powerful query languages such as SQL, data independence. Disadvantages: needs more processing power; very large databases may be slower.\nMost modern DBMSs, including MS Access, are relational.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C1-L03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a key in a database? Explain primary key, candidate key, alternate key, composite key and foreign key with examples. Also explain types of relationships.",
+   "ans": "A key is a field or a combination of fields used to identify records uniquely and to link tables.\nConsider Students(RollNo, CNIC, Name, Class) and Marks(RollNo, SubjectCode, Marks).\n1. Candidate key: any field (or minimal set of fields) that can uniquely identify each record. In Students, both RollNo and CNIC are candidate keys.\n2. Primary key: the candidate key chosen to identify records; it must be unique and cannot be empty (null). RollNo is the primary key of Students.\n3. Alternate key: a candidate key not chosen as primary key, e.g. CNIC.\n4. Composite key: a key made of two or more fields together. In Marks, RollNo alone repeats and SubjectCode alone repeats, but (RollNo, SubjectCode) together is unique.\n5. Foreign key: a field in one table that refers to the primary key of another table. RollNo in Marks is a foreign key referring to Students. It may repeat and keeps the two tables linked (referential integrity).\nRelationships:\n• One-to-one: each record in A relates to one record in B, e.g. Student – LibraryCard.\n• One-to-many: one record in A relates to many in B, e.g. one student has many records in Marks. This is the most common type.\n• Many-to-many: many records in A relate to many in B, e.g. Students and Subjects; it is made using a junction table (here Marks) holding the keys of both tables.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-L01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the data types available in MS Access. Give the use and an example of each.",
+   "ans": "A data type decides what kind of values a field can hold, how much space it uses and which operations can be done on it.\n1. Text (Short Text): letters, digits and symbols up to 255 characters; used for names, addresses and phone numbers that are not used in calculations. Example: Name = 'Ahmed Ali'.\n2. Memo (Long Text): long text of more than 255 characters, up to 65,535 characters when typed; used for remarks or descriptions.\n3. Number: numeric values used in calculations; its Field Size can be Byte, Integer, Long Integer, Single or Double. Example: Marks = 78.\n4. Date/Time: dates and times from the years 100 to 9999, with formats such as Short Date. Example: DateOfBirth = 14/08/2008.\n5. Currency: money values, accurate to 15 digits before and 4 digits after the decimal point, without rounding errors. Example: Fee = Rs 2,500.\n6. AutoNumber: a unique sequential (or random) number given automatically when a record is added; cannot be edited; often used as a primary key. Example: StudentID = 1, 2, 3 …\n7. Yes/No: only one of two values — Yes/No, True/False or On/Off. Example: FeePaid = Yes.\n8. OLE Object: objects such as pictures, sound files, Word or Excel documents linked or embedded in the field. Example: a student's photograph.\n9. Hyperlink: a web or e-mail address or a path to a file, which opens when clicked. Example: www.example.com.\n10. Lookup Wizard: creates a field whose value is chosen from a list or from another table. Example: Class chosen from a list XI, XII.\n(Newer versions also have Attachment and Calculated data types.)",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-L02",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe the objects of an MS Access database: tables, queries, forms, reports, macros and modules.",
+   "ans": "An Access database is stored in one file (.mdb in older versions, .accdb in newer ones) that contains several kinds of objects:\n1. Tables: the basic objects that store all the data in rows (records) and columns (fields). Every other object gets its data from tables. A table has a Design View (to define fields, data types, properties and the primary key) and a Datasheet View (to enter and see data).\n2. Queries: used to ask questions about the data — to select particular fields and records that meet criteria, sort them, combine data from related tables and do calculations. Action queries can update, delete, append data or make new tables.\n3. Forms: screens for entering, viewing and editing data in a friendly layout, usually one record at a time, with text boxes, combo boxes and command buttons. They reduce errors in data entry.\n4. Reports: present data from tables or queries in a printed, formatted layout with headers, footers, grouping, sorting and totals, e.g. a class result sheet.\n5. Macros: lists of actions (such as OpenForm, PrintReport) that run automatically, e.g. when a button is clicked, without writing program code.\n6. Modules: collections of procedures written in Visual Basic for Applications (VBA) for tasks too complex for macros.\n(Access 2000–2003 also had data access pages for showing data on the web.)",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C2-L03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a query? Explain the steps to create a select query in Design View that shows the names and marks of students who obtained more than 60 marks, sorted by marks. Also explain parameter and action queries.",
+   "ans": "A query is an object that retrieves particular data from one or more tables according to given conditions (criteria). Its result looks like a table (a dynaset) and always shows the current data.\nSteps for the select query (table Students with fields RollNo, Name, Marks):\n1. On the Create tab click Query Design (older versions: Queries → Create query in Design view).\n2. In the Show Table box select Students, click Add, then Close. The field list appears in the upper part of the window.\n3. Double-click Name and Marks to place them in the design grid (QBE grid).\n4. In the Criteria row under Marks type >60.\n5. In the Sort row under Marks choose Descending (or Ascending).\n6. Click Run (!) to see the result in Datasheet View.\n7. Save the query, e.g. as qryAbove60.\nOther criteria examples: Between 50 And 80; \"Karachi\" for a text field; Like \"A*\" for names starting with A.\nParameter query: instead of a fixed value, a prompt in square brackets is typed in the Criteria row, e.g. [Enter class:]. When the query runs, a dialog box asks the user for the value, so the same query can be used for different values.\nAction queries change data: Update query (changes values, e.g. add 5 marks), Delete query (removes records meeting criteria), Append query (adds records to another table) and Make-table query (creates a new table from the result). Crosstab queries summarise data in a grid.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-L01",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the structure of a C program in detail. Write a program that displays your name, class and college on separate lines and explain each line of it.",
+   "ans": "A C program is made of the following parts:\n1. Documentation section (comments): describes the program, e.g. /* Program to display details */.\n2. Preprocessor directives: lines beginning with #, processed before compilation. #include adds header files (stdio.h for input/output functions); #define defines symbolic constants.\n3. Global declarations: variables or function prototypes declared outside all functions, usable by every function (optional).\n4. main() function: every C program must have exactly one main(); execution starts at its first statement. 'int main(void)' means main returns an integer to the operating system and takes no arguments.\n5. Body of main(): enclosed in braces { }. It contains variable declarations and executable statements; every statement ends with a semicolon. 'return 0;' ends main and reports successful completion.\n6. User-defined functions: other functions written by the programmer and called from main() (optional).\nProgram:\n/* Display student details */\n#include <stdio.h>\nint main(void)\n{\n    printf(\"Name: Sana Ahmed\\n\");\n    printf(\"Class: XII\\n\");\n    printf(\"College: Govt. Degree College\\n\");\n    return 0;\n}\nExplanation: the first line is a comment. #include <stdio.h> makes printf() available. int main(void) starts the main function and { opens its body. Each printf() prints the text inside double quotes; \\n moves the cursor to the next line, so the three items appear on separate lines. return 0; ends the program successfully and } closes main().",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-L02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a compiler? Explain the role of the editor, preprocessor, compiler, linker and loader in creating and running a C program. Also explain the types of errors.",
+   "ans": "A compiler is system software that translates a whole program written in a high-level language (source code) into machine language (object code) at once and reports the errors it finds.\nSteps in creating and running a C program:\n1. Editor: the programmer types the source program and saves it with the extension .c (e.g. area.c). IDEs such as Turbo C or Code::Blocks contain a built-in editor.\n2. Preprocessor: before compilation it carries out directives — copies header files named in #include and replaces symbolic constants made by #define; comments are removed.\n3. Compiler: checks each statement for syntax errors and lists them; if there are none it converts the program into an object file (.obj or .o) in machine language.\n4. Linker: the object file does not contain the code of library functions such as printf() and sqrt(). The linker joins the object file with these library routines (and other object files) and produces an executable file (.exe).\n5. Loader: when the program is run, the loader copies the executable file from disk into main memory and passes control to its first instruction, so the CPU executes it and the output appears.\nTypes of errors:\n• Syntax errors: breaking the rules of the language (missing semicolon, undeclared variable, misspelt keyword); detected by the compiler.\n• Linker errors: e.g. a called function cannot be found in any library.\n• Run-time errors: occur during execution, e.g. division by zero; the program may stop abnormally.\n• Logical errors: wrong logic or formula, so wrong output; found only by testing with known data. Removing errors is called debugging.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C3-L03",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Write a detailed note on the history and features of the C language. Why is C called a middle-level language?",
+   "ans": "History: In 1967 Martin Richards developed BCPL. Ken Thompson used it to create the language B in 1970 for early UNIX. In 1972 Dennis Ritchie at AT&T Bell Laboratories developed C from B by adding data types and other features. In 1973 most of the UNIX operating system was rewritten in C. In 1978 Brian Kernighan and Dennis Ritchie published 'The C Programming Language' (K&R C). The American National Standards Institute approved a standard in 1989 (ANSI C / C89); later standards are C99 and C11. Languages such as C++, Java and C# are based on C's syntax.\nFeatures:\n1. Structured: a program is divided into functions; it uses sequence, selection and loops, making programs easy to read and debug.\n2. Portable: programs written on one computer can run on another with little change.\n3. Efficient and fast: compiled C code runs quickly and uses little memory.\n4. Small set of keywords (32 in ANSI C) and a rich standard library (stdio.h, math.h, string.h).\n5. Rich set of operators and data types.\n6. Pointers and dynamic memory allocation allow direct memory handling.\n7. Extensible: users can add their own functions to the library.\n8. Case-sensitive: 'sum' and 'Sum' are different names.\nMiddle-level language: C combines features of high-level languages (English-like statements, functions, loops, portability) with features of low-level languages (pointers, bitwise operators, direct access to memory and hardware). Therefore it is used both for application programs and for system software such as operating systems, compilers and device drivers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-L01",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is an operator? Explain the different types of operators in C with examples.",
+   "ans": "An operator is a symbol that tells the computer to perform a particular operation on data (operands). In a + b, + is the operator and a and b are operands.\n1. Arithmetic operators: + (addition), - (subtraction), * (multiplication), / (division), % (remainder, integers only). With int a = 17, b = 5: a + b = 22, a - b = 12, a * b = 85, a / b = 3, a % b = 2.\n2. Relational operators: compare two values and give 1 (true) or 0 (false): < , <= , > , >= , == (equal to), != (not equal to). Example: 17 > 5 gives 1; 17 == 5 gives 0.\n3. Logical operators: combine conditions: && (AND — true if both are true), || (OR — true if at least one is true), ! (NOT — reverses). Example: (marks >= 33) && (attendance >= 75); !(x > 5).\n4. Assignment operators: = stores a value in a variable, e.g. sum = 0; compound forms +=, -=, *=, /=, %=: x += 5 means x = x + 5.\n5. Increment and decrement operators: ++ adds 1 and -- subtracts 1; prefix (++x) changes the value before use, postfix (x++) after use. With x = 5: y = x++ gives y = 5, x = 6; y = ++x gives y = 6, x = 6.\n6. Conditional (ternary) operator ?: : condition ? value1 : value2. Example: max = (a > b) ? a : b;\n7. Other operators: sizeof (gives size in bytes, e.g. sizeof(int)), the address operator & (as in scanf(\"%d\", &n)), the comma operator, and bitwise operators (&, |, ^, ~, <<, >>).\nOperators may also be classified by the number of operands as unary (++, --, !), binary (+, *, &&) and ternary (?:).",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-L02",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a data type? Explain the basic data types of C with their size and range. How are variables declared and initialised?",
+   "ans": "A data type tells the compiler what kind of value a variable will store, how much memory it needs and what operations can be done on it.\nBasic data types (sizes as in Turbo C on a 16-bit compiler; modern 32/64-bit compilers use 4 bytes for int):\n1. char: a single character such as 'A'; 1 byte; range −128 to 127 (unsigned char 0 to 255). Format specifier %c.\n2. int: whole numbers; 2 bytes, range −32,768 to 32,767 (4 bytes: about ±2.1 billion). Format specifier %d. Modifiers: short, long (4 bytes, %ld), unsigned (only positive values).\n3. float: real numbers with a decimal point; 4 bytes; about 3.4 × 10⁻³⁸ to 3.4 × 10³⁸ with about 6–7 digits of precision. Format specifier %f.\n4. double: real numbers with double precision; 8 bytes; about 1.7 × 10⁻³⁰⁸ to 1.7 × 10³⁰⁸ with about 15 digits. Format specifier %lf. (long double gives even more precision.)\n5. void: means 'no value'; used for functions that return nothing.\nVariable: a named memory location whose value can change while the program runs.\nDeclaration: data_type variable_list; e.g. int rollNo, marks; float average; char grade;\nInitialisation: giving a value at the time of declaration, e.g. int count = 0; float pi = 3.14159f; char grade = 'A';\nA variable must be declared before it is used; declaration reserves memory according to its type.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C4-L03",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain operator precedence with a table. Evaluate step by step: (i) 2 * 3 % 4 + 10 / 3 - 1 (ii) 8 + 6 / 2 * 3 > 15 && 4 != 4 (iii) with int x = 4, the expression x++ * 2 + 3, giving the final value of x.",
+   "ans": "Precedence is the order in which operators in an expression are evaluated; associativity settles ties between operators of the same level.\nTable (highest to lowest):\n1. ( ) — brackets — left to right\n2. ! ++ -- unary - sizeof — right to left\n3. * / % — left to right\n4. + - — left to right\n5. < <= > >= — left to right\n6. == != — left to right\n7. && — left to right\n8. || — left to right\n9. ?: — right to left\n10. = += -= *= /= %= — right to left\n(i) 2 * 3 % 4 + 10 / 3 - 1: * and % are equal and go left to right: 2 * 3 = 6, 6 % 4 = 2; 10 / 3 = 3 (integer division). Then 2 + 3 = 5, 5 - 1 = 4. Answer 4.\n(ii) 8 + 6 / 2 * 3 > 15 && 4 != 4: 6 / 2 = 3, 3 * 3 = 9; 8 + 9 = 17; 17 > 15 gives 1; 4 != 4 gives 0; 1 && 0 = 0. Answer 0 (false).\n(iii) x++ * 2 + 3 with x = 4: the post-increment uses the old value 4, so 4 * 2 = 8, 8 + 3 = 11; afterwards x becomes 5. Answer 11, x = 5.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the printf() and scanf() functions in detail with their syntax, format specifiers, field width and examples.",
+   "ans": "Both are formatted input/output functions declared in stdio.h.\nprintf() — formatted output: displays text and values on the screen.\nSyntax: printf(\"control string\", arg1, arg2, ...);\nThe control string contains ordinary text (printed as it is), escape sequences such as \\n and \\t, and format specifiers that are replaced by the values of the arguments in order.\nFormat specifiers: %d or %i (int), %ld (long), %u (unsigned), %f (float/double in printf), %e (exponent form), %c (char), %s (string), %o (octal), %x (hexadecimal), %% (prints %).\nField width and precision: %5d prints an integer in 5 columns, right-justified; %-5d left-justifies it; %8.2f prints a real number in 8 columns with 2 digits after the decimal point; %.3f gives 3 decimal places.\nExample: int roll = 7; float per = 82.456; printf(\"Roll %3d  Percentage %6.2f%%\\n\", roll, per); prints: Roll   7  Percentage  82.46%\nscanf() — formatted input: reads values typed on the keyboard and stores them in variables.\nSyntax: scanf(\"control string\", &var1, &var2, ...);\nThe control string contains only format specifiers (%d, %f, %lf for double, %c, %s); each variable is preceded by the address operator & so that scanf knows where to store the value (except a string/array name). Values are separated by spaces, tabs or Enter.\nExample: int age; float height; scanf(\"%d %f\", &age, &height); if the user types 17 5.6 and presses Enter, age = 17 and height = 5.6.\nDifferences: printf() sends output to the screen, scanf() takes input from the keyboard; printf uses variable names, scanf uses addresses; printf can print plain text, scanf's string should hold only specifiers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-L02",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe the character and string input/output functions getchar(), putchar(), getch(), getche(), gets() and puts(). Write a program that reads a character and displays it with its ASCII code.",
+   "ans": "These are unformatted input/output functions; they work on characters and strings without format specifiers.\n1. getchar(): (stdio.h) reads one character from the keyboard; the character is echoed and accepted after Enter. Example: ch = getchar();\n2. putchar(): (stdio.h) displays one character on the screen. Example: putchar(ch); putchar('\\n');\n3. getch(): (conio.h, Turbo C — not standard C) reads one character immediately, without Enter and without showing it. Often written at the end of a Turbo C program to hold the output screen.\n4. getche(): (conio.h) like getch() but echoes the character on the screen.\n5. gets(): reads a whole line of text, including spaces, into a character array until Enter is pressed, e.g. gets(name);. Unlike scanf(\"%s\"), it does not stop at a space. Because it cannot check the array size, it was removed in C11; fgets(name, sizeof name, stdin) is the safe replacement.\n6. puts(): displays a string and moves to the next line, e.g. puts(name);\nProgram:\n#include <stdio.h>\nint main(void)\n{\n    char ch;\n    printf(\"Enter a character: \");\n    ch = getchar();\n    printf(\"You entered: \");\n    putchar(ch);\n    printf(\"\\nIts ASCII code is %d\\n\", ch);\n    return 0;\n}\nIf the user types A, the output is: You entered: A and Its ASCII code is 65.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C5-L03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are escape sequences? Explain any eight with examples. Write a program that displays a small mark sheet in tabular form using escape sequences.",
+   "ans": "An escape sequence is a combination of a backslash (\\) and a character used inside a string or character constant. The backslash 'escapes' from the normal meaning of the character to give a special action or to print a character that cannot be typed directly. Each escape sequence is treated as a single character.\n1. \\n (new line): moves the cursor to the start of the next line. printf(\"Pakistan\\nZindabad\"); prints the two words on two lines.\n2. \\t (horizontal tab): moves the cursor to the next tab stop, used to make columns.\n3. \\a (alert): produces a beep sound.\n4. \\b (backspace): moves the cursor one position back.\n5. \\r (carriage return): moves the cursor to the beginning of the same line.\n6. \\\\ (backslash): prints a single \\, e.g. printf(\"C:\\\\TC\"); prints C:\\TC.\n7. \\\" (double quote): prints \" inside a string, e.g. printf(\"\\\"Hello\\\"\"); prints \"Hello\".\n8. \\' (single quote): used in a character constant, e.g. char q = '\\'';\n(\\0 is the null character that ends every string; \\f is form feed.)\nProgram:\n#include <stdio.h>\nint main(void)\n{\n    printf(\"Subject\\tMarks\\n\");\n    printf(\"English\\t75\\n\");\n    printf(\"Physics\\t68\\n\");\n    printf(\"Maths\\t81\\n\");\n    printf(\"Total\\t224\\a\\n\");\n    return 0;\n}\n\\t places the marks in a second column, \\n starts each subject on a new line, and \\a beeps after the total is shown.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-L01",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the switch statement with its syntax and flowchart. Write a program that inputs two numbers and an operator (+, -, *, /) and performs the operation using switch.",
+   "ans": "The switch statement is a multi-way selection statement. It compares the value of one expression (int or char) with a list of constant case values and executes the statements of the matching case. It is a neat replacement for a long else-if ladder when choices are fixed values.\nSyntax:\nswitch (expression)\n{\n    case constant1:\n        statements;\n        break;\n    case constant2:\n        statements;\n        break;\n    default:\n        statements;\n}\nWorking: the expression is evaluated; control jumps to the case whose constant equals its value; statements run until break, which sends control out of the switch. If no case matches, the default part runs (default is optional). Without break, control falls through into the next case. Case values must be unique constants.\nFlowchart: Start → evaluate expression → a chain of decision diamonds 'expression = constant1?', 'expression = constant2?' … . The Yes branch of each leads to a process box with that case's statements and then to the common exit; the No branch leads to the next diamond. After the last diamond, the No branch leads to the default statements and then to the exit → next statement after switch.\nProgram:\n#include <stdio.h>\nint main(void)\n{\n    float a, b;\n    char op;\n    printf(\"Enter first number, operator, second number: \");\n    scanf(\"%f %c %f\", &a, &op, &b);\n    switch (op)\n    {\n        case '+':\n            printf(\"Result = %.2f\\n\", a + b);\n            break;\n        case '-':\n            printf(\"Result = %.2f\\n\", a - b);\n            break;\n        case '*':\n            printf(\"Result = %.2f\\n\", a * b);\n            break;\n        case '/':\n            if (b != 0)\n                printf(\"Result = %.2f\\n\", a / b);\n            else\n                printf(\"Division by zero is not allowed\\n\");\n            break;\n        default:\n            printf(\"Invalid operator\\n\");\n    }\n    return 0;\n}\nSample run: input 12 * 3 gives Result = 36.00.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-L02",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the if, if-else and else-if statements with their syntax, flowcharts and examples.",
+   "ans": "Decision-making (selection) statements let a program choose which statements to execute depending on a condition. A condition is true if its value is non-zero and false if it is zero.\n1. if statement: executes a statement (or a block in braces) only when the condition is true; otherwise it is skipped.\nSyntax: if (condition) statement;\nFlowchart: a decision diamond with the condition; the True arrow goes to the statement box and then joins the next statement; the False arrow goes directly to the next statement.\nExample: if (marks >= 33) printf(\"Pass\");\n2. if-else statement: chooses between two alternatives — one block when the condition is true, the other when it is false.\nSyntax: if (condition) statement1; else statement2;\nFlowchart: a diamond with two branches, True → statement1, False → statement2; both join below.\nExample: if (n % 2 == 0) printf(\"Even\"); else printf(\"Odd\");\n3. else-if ladder: tests several conditions one after another; the block of the first true condition runs and the rest are skipped; the final else runs if none is true.\nSyntax:\nif (condition1) statement1;\nelse if (condition2) statement2;\nelse if (condition3) statement3;\nelse statement4;\nFlowchart: a chain of diamonds; each True branch goes to its statement and then to the exit; each False branch goes to the next diamond; the last False branch goes to the final else statement.\nExample:\nif (temp > 35) printf(\"Hot\");\nelse if (temp > 20) printf(\"Pleasant\");\nelse printf(\"Cold\");\nRules: the condition is written in brackets; use braces { } when more than one statement is controlled; no semicolon after if (condition) or else.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C6-L03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are nested if statements and the conditional operator? Write a program to find the largest of three numbers (a) using nested if-else and (b) using the conditional operator.",
+   "ans": "Nested if: when an if or if-else statement is placed inside the if part or the else part of another if statement, it is called nested if. The inner condition is checked only after the outer condition has given a particular result. It is used when a decision depends on an earlier decision. An else always pairs with the nearest unmatched if; braces make the pairing clear.\nConditional operator (?:): a ternary operator used as a short form of if-else that produces a value: condition ? expr1 : expr2. It can be nested, but too much nesting makes code hard to read.\n(a) Using nested if-else:\n#include <stdio.h>\nint main(void)\n{\n    int a, b, c;\n    printf(\"Enter three numbers: \");\n    scanf(\"%d %d %d\", &a, &b, &c);\n    if (a > b)\n    {\n        if (a > c)\n            printf(\"Largest = %d\\n\", a);\n        else\n            printf(\"Largest = %d\\n\", c);\n    }\n    else\n    {\n        if (b > c)\n            printf(\"Largest = %d\\n\", b);\n        else\n            printf(\"Largest = %d\\n\", c);\n    }\n    return 0;\n}\n(b) Using the conditional operator (same input statements), the decision part becomes one line:\n    big = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);\n    printf(\"Largest = %d\\n\", big);\nwhere big is declared as int. For input 12 45 30 both versions print Largest = 45.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-L01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a loop? Explain the for, while and do-while loops with their syntax, flowcharts and examples.",
+   "ans": "A loop (iteration or repetition structure) executes a statement or a block of statements repeatedly as long as a condition remains true. It saves writing the same statements many times.\n1. for loop: used when the number of repetitions is known in advance.\nSyntax: for (initialisation; condition; increment/decrement) { body }\nWorking: initialisation runs once; the condition is tested; if true the body runs, then the increment is done and the condition is tested again; the loop ends when the condition becomes false.\nFlowchart: initialise → diamond (condition?) — True → body → increment → back to diamond; False → exit.\nExample: for (i = 1; i <= 5; i++) printf(\"%d \", i); prints 1 2 3 4 5.\n2. while loop: an entry-controlled loop, used when the number of repetitions is not known in advance.\nSyntax: initialisation; while (condition) { body; update; }\nFlowchart: diamond (condition?) — True → body (including update) → back to diamond; False → exit. If the condition is false at the start, the body never runs.\nExample: i = 1; while (i <= 5) { printf(\"%d \", i); i++; }\n3. do-while loop: an exit-controlled loop; the body runs first and then the condition is tested, so it always runs at least once.\nSyntax: do { body; update; } while (condition);\nFlowchart: body → diamond (condition?) — True → back to body; False → exit.\nExample: i = 1; do { printf(\"%d \", i); i++; } while (i <= 5);\nAll three examples print 1 2 3 4 5. A loop variable that is never changed makes an infinite loop; break and continue can alter the normal flow of any loop.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-L02",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are nested loops? Explain with an example. Write programs to print the following patterns:\n(a)\n1\n1 2\n1 2 3\n1 2 3 4\n(b)\n* * * *\n* * *\n* *\n*",
+   "ans": "A nested loop is a loop placed inside the body of another loop. For each single pass of the outer loop, the inner loop runs completely. If the outer loop runs m times and the inner loop n times, the inner body runs m × n times. Nested loops are used for tables, patterns and two-dimensional data: usually the outer loop controls the rows and the inner loop the columns.\nExample: for (i = 1; i <= 3; i++) for (j = 1; j <= 2; j++) printf(\"%d%d \", i, j); prints 11 12 21 22 31 32 (six passes of the inner body).\n(a) Program:\n#include <stdio.h>\nint main(void)\n{\n    int i, j;\n    for (i = 1; i <= 4; i++)\n    {\n        for (j = 1; j <= i; j++)\n            printf(\"%d \", j);\n        printf(\"\\n\");\n    }\n    return 0;\n}\nRow i prints the numbers 1 to i.\n(b) Program:\n#include <stdio.h>\nint main(void)\n{\n    int i, j;\n    for (i = 4; i >= 1; i--)\n    {\n        for (j = 1; j <= i; j++)\n            printf(\"* \");\n        printf(\"\\n\");\n    }\n    return 0;\n}\nThe outer loop counts down from 4 to 1, so each row has one star less than the previous row; printf(\"\\n\") after the inner loop moves to the next row.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C7-L03",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the break and continue statements with examples. Write a program that inputs a number and checks whether it is prime, using break.",
+   "ans": "break: when executed inside a loop (for, while, do-while) or a switch, it ends that loop or switch at once, and control passes to the statement just after it. It is used to leave a loop early when the required result is found. In nested loops it ends only the innermost loop.\nExample: for (i = 1; i <= 10; i++) { if (i == 5) break; printf(\"%d \", i); } prints 1 2 3 4.\ncontinue: used only in loops; it skips the remaining statements of the current pass. In a for loop control goes to the increment part, in while and do-while to the condition test.\nExample: for (i = 1; i <= 10; i++) { if (i % 2 == 0) continue; printf(\"%d \", i); } prints the odd numbers 1 3 5 7 9.\nProgram (prime check):\n#include <stdio.h>\nint main(void)\n{\n    int n, i, prime = 1;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    if (n < 2)\n        prime = 0;\n    for (i = 2; i <= n / 2; i++)\n    {\n        if (n % i == 0)\n        {\n            prime = 0;\n            break;\n        }\n    }\n    if (prime)\n        printf(\"%d is a prime number\\n\", n);\n    else\n        printf(\"%d is not a prime number\\n\", n);\n    return 0;\n}\nAs soon as a divisor is found, break stops the loop because further checking is unnecessary. For 17 the output is '17 is a prime number'; for 21 it is '21 is not a prime number'.",
+   "status": "draft"
+  },
+  {
+   "id": "SC12-C8-L01",
    "ch": 8,
-   "sec": "8.1",
+   "sec": "8.5",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is object-oriented programming? Explain the terms class, object, attribute and method.",
-   "ans": "Object-oriented programming (OOP) is a style of programming that organises a program around objects — self-contained units that combine data and the operations on that data — rather than around separate functions and data. Its central ideas are: A class is a blueprint or template that describes what data and behaviour a kind of object will have; for example, a class 'Student'. An object is a particular instance created from a class, with its own data values; for example, a specific student. An attribute (or property/field) is a data item stored in an object, such as the student's name or roll number. A method is a function defined in a class that describes the behaviour of its objects, such as a method to display the student's details. In OOP we first define classes with their attributes and methods, then create objects from them and call their methods. OOP makes large programs easier to design, understand, reuse and maintain, and it supports the four pillars: encapsulation, inheritance, polymorphism and abstraction.",
+   "q": "What is a function? Explain the characteristics and advantages of functions in C.",
+   "ans": "A function is a named, self-contained block of statements that performs a specific task. It can receive data (arguments), process it and return a result. Every C program has at least one function, main(); other functions are built-in (library) or user-defined.\nCharacteristics of functions:\n1. Each function has a unique name, by which it is called, e.g. area(), max().\n2. A function performs one well-defined task.\n3. A function is independent: it has its own local variables, and its statements are executed only when it is called.\n4. A function may take zero or more inputs (parameters) and may return one value with the return statement; the type of that value is the return type (void if nothing is returned).\n5. A function can be called any number of times from main() or from other functions; after it finishes, control returns to the statement after the call.\n6. A user-defined function has three parts: prototype (declaration), definition (header and body) and call.\n7. Arguments are normally passed by value: the function works on copies, so the caller's variables are not changed.\n8. A function can call itself (recursion).\nAdvantages:\n1. Modularity: a large program is divided into small, manageable modules.\n2. Reusability: once written and tested, a function can be used again in the same or other programs.\n3. Less code and less memory: repeated code is written only once.\n4. Easy debugging and testing: each function can be tested separately and errors are easy to locate.\n5. Easy maintenance: a change is made in one place only.\n6. Better readability: meaningful function names make the program easy to understand.\n7. Teamwork: different programmers can develop different functions at the same time.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C8-Lb01",
+   "id": "SC12-C8-L02",
    "ch": 8,
-   "sec": "8.3",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Explain the four pillars of object-oriented programming (encapsulation, inheritance, polymorphism and abstraction).",
-   "ans": "Object-oriented programming rests on four main principles. (1) Encapsulation is the wrapping of data and the methods that act on it into a single class, and hiding the internal data from outside access (data hiding), so it can be changed only through the class's own methods; this protects the data and makes code easier to maintain. (2) Inheritance is the ability of a derived (child) class to acquire the attributes and methods of a base (parent) class and to add its own, which allows code reuse and a natural hierarchy (e.g. 'Car' inherits from 'Vehicle'). (3) Polymorphism, meaning 'many forms', is the ability of the same method name or operator to behave differently depending on the object or data it is used with, for example a 'draw' method behaving differently for a circle and a square (achieved through overriding or overloading). (4) Abstraction is showing only the essential features of an object and hiding the complex implementation details, so the user works with a simple interface. Together these principles make object-oriented programs modular, reusable, secure and easy to extend.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C9-La01",
-   "ch": 9,
-   "sec": "9.2",
+   "sec": "8.2",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What are stacks and queues? Describe their operations and give one use of each.",
-   "ans": "Stacks and queues are linear data structures that store elements in a particular order. A stack follows the Last-In-First-Out (LIFO) rule: elements are added and removed only from one end called the top. Its main operations are push (add an element to the top), pop (remove the top element) and peek/top (look at the top element). Stacks are used for the 'undo' feature in software, for evaluating expressions, and to keep track of function calls (the call stack). A queue follows the First-In-First-Out (FIFO) rule: elements are added at the rear (enqueue) and removed from the front (dequeue). Queues are used wherever things must be served in the order they arrive, such as print jobs waiting for a printer, tasks in a CPU scheduler, or customers in a service line. Both are built using arrays or linked lists, and choosing the right structure makes programs more efficient.",
+   "q": "Explain the function prototype, function definition, function call, arguments and return statement with the help of a program that calculates the area of a circle using a function.",
+   "ans": "Program:\n#include <stdio.h>\nfloat area(float r);                /* function prototype */\nint main(void)\n{\n    float radius, a;\n    printf(\"Enter radius: \");\n    scanf(\"%f\", &radius);\n    a = area(radius);               /* function call */\n    printf(\"Area = %.2f\\n\", a);\n    return 0;\n}\nfloat area(float r)                 /* function definition */\n{\n    float result;\n    result = 3.14159 * r * r;\n    return result;                  /* return statement */\n}\n1. Function prototype: float area(float r); declares the function before use — its return type (float), name (area) and parameter type (float). It ends with a semicolon. It lets the compiler check every call.\n2. Function definition: the actual code of the function. Its header float area(float r) repeats the return type, name and formal parameters (without a semicolon), followed by the body in braces containing local variables (result) and statements.\n3. Function call: a = area(radius); transfers control to the function. The value of radius is copied into r. After the function finishes, control returns to main() and the returned value is stored in a.\n4. Arguments/parameters: radius is the actual argument (in the call); r is the formal parameter (in the definition). The number, order and types of actual arguments must match the formal parameters. Here they are passed by value.\n5. return statement: return result; ends the function and sends one value back to the caller. Its type should match the return type. A void function needs no value (it may use return; alone).\nSample run: input 7 gives Area = 153.94.",
    "status": "draft"
   },
   {
-   "id": "SCS12-C9-Lb01",
-   "ch": 9,
-   "sec": "9.4",
+   "id": "SC12-C8-L03",
+   "ch": 8,
+   "sec": "8.4",
    "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Explain the bubble sort algorithm with an example, and write its steps.",
-   "ans": "Bubble sort is a simple sorting algorithm that arranges a list in order by repeatedly comparing each pair of adjacent elements and swapping them if they are in the wrong order; after each full pass the largest remaining element 'bubbles' to its correct place at the end. Its steps are: (1) start from the first element and compare it with the next; (2) if they are in the wrong order, swap them; (3) move to the next pair and repeat to the end of the list (one pass); (4) repeat the passes, each time ignoring the already-sorted elements at the end, until no swaps are needed. For example, to sort 5, 1, 4, 2 in ascending order: first pass gives 1, 4, 2, 5 (5 moves to the end); second pass gives 1, 2, 4, 5; a final pass makes no swaps, so the list 1, 2, 4, 5 is sorted. Bubble sort is easy to understand but slow for large lists, as it may make many comparisons and swaps.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-La01",
-   "ch": 10,
-   "sec": "10.3",
-   "page": 0,
-   "diff": "medium",
+   "diff": "hard",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Describe the basic SQL commands (SELECT, INSERT, UPDATE, DELETE) with an example of each.",
-   "ans": "SQL (Structured Query Language) is the standard language for working with data in a relational database. Its basic data-manipulation commands are: (1) SELECT, used to retrieve data from one or more tables, e.g. SELECT name, marks FROM Students WHERE marks > 50; which returns the names and marks of students scoring above 50. (2) INSERT, used to add a new record, e.g. INSERT INTO Students (name, marks) VALUES ('Ali', 80);. (3) UPDATE, used to change existing records, e.g. UPDATE Students SET marks = 85 WHERE name = 'Ali';. (4) DELETE, used to remove records, e.g. DELETE FROM Students WHERE marks < 33;. A WHERE clause is used with SELECT, UPDATE and DELETE to pick the particular rows to act on; without it, UPDATE and DELETE affect all rows. These four commands let users read and change the data in a database.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C10-Lb01",
-   "ch": 10,
-   "sec": "10.1",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Explain the relational database model: tables, records, fields, keys and relationships.",
-   "ans": "In the relational database model, data is stored in the form of tables (also called relations). Each table represents one kind of entity, for example Students or Courses. A table is made of rows and columns: each row is a record (or tuple) that holds all the data about one item (one student), and each column is a field (or attribute) that holds one kind of information (such as name, roll number or marks). To keep data organised and linked, keys are used: a primary key is a field whose value is unique for each record and identifies it (such as roll number); a foreign key is a field in one table that refers to the primary key of another table. By matching a foreign key in one table to the primary key of another, relationships are formed between tables — for example, a Marks table can link to a Students table through the student's roll number. This model reduces duplication, keeps data consistent (referential integrity) and allows powerful queries that combine data from several related tables. It is the basis of most modern database systems.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-La01",
-   "ch": 11,
-   "sec": "11.1",
-   "page": 0,
-   "diff": "medium",
-   "part": "a",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "What is HTML? Describe its basic structure and any four common tags.",
-   "ans": "HTML (HyperText Markup Language) is the standard language used to create web pages; it uses 'tags' to mark up the content and tell the browser how to structure it. An HTML document has a basic structure: it begins with <!DOCTYPE html>, then an <html> element that contains two parts — a <head> section (which holds information about the page such as its <title>) and a <body> section (which holds the visible content shown in the browser). Tags usually come in pairs, an opening tag and a closing tag (e.g. <p> ... </p>). Four common tags are: <h1> to <h6> for headings of different sizes; <p> for a paragraph of text; <a href='...'> for a hyperlink to another page; and <img src='...'> to insert an image. Other useful tags include <ul>/<li> for lists and <table> for tables. By combining these tags, a developer builds the structure and content of a web page, which can then be styled with CSS and made interactive with JavaScript.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C11-Lb01",
-   "ch": 11,
-   "sec": "11.3",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Explain how a website works: the roles of the browser, web server, HTML/CSS and databases.",
-   "ans": "A website works through the cooperation of several parts. The web browser (such as Chrome) is the client program on the user's device; when the user types an address or clicks a link, the browser sends a request over the Internet to a web server. The web server is a powerful computer that stores the website's files and programs; it receives the request, does any needed processing, and sends back the web page. The page's content and structure are written in HTML, and its appearance (colours, fonts, layout) is controlled by CSS; the browser reads these and displays the page, and JavaScript running in the browser makes it interactive (client-side). For dynamic sites — such as online shops or result systems — the server runs server-side programs that fetch or store information in a database (using SQL), then build the page from that data before sending it. Thus the browser requests and displays, the server processes and responds, HTML/CSS present the content, and the database stores the information, all working together to deliver a website.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-La01",
-   "ch": 12,
-   "sec": "12.1",
-   "page": 0,
-   "diff": "medium",
-   "part": "a",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "What is a computer network? Describe its types (LAN, MAN, WAN) and benefits.",
-   "ans": "A computer network is a group of two or more computers and other devices connected together so that they can share data, resources and communication. Networks are classified by the area they cover: a LAN (Local Area Network) connects devices in a small area such as a home, office or school, with high speed and private ownership; a MAN (Metropolitan Area Network) covers a city or large campus, linking several LANs; and a WAN (Wide Area Network) covers a very large area such as a country or the whole world, the Internet being the largest WAN, usually using public communication links. A PAN (Personal Area Network) covers a very small range, such as Bluetooth devices. The benefits of networks are many: they allow the sharing of files and data, of hardware such as printers, and of an Internet connection; they make fast communication possible through email, messaging and video calls; they allow central storage, backup and security of data; and they let many users work together. Networks are therefore the backbone of modern computing and communication.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C12-Lb01",
-   "ch": 12,
-   "sec": "12.2",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Describe the OSI model and explain the purpose of its layers in brief.",
-   "ans": "The OSI (Open Systems Interconnection) model is a reference framework that describes how data is communicated over a network in seven layers, each with a specific job, so that products from different makers can work together. From the top down the layers are: (1) the Application layer, which provides services to the user's programs (e.g. web browsing, email); (2) the Presentation layer, which translates, encrypts and compresses data into a common form; (3) the Session layer, which starts, manages and ends communication sessions; (4) the Transport layer, which breaks data into segments and ensures reliable, in-order delivery (e.g. TCP); (5) the Network layer, which handles logical addressing (IP addresses) and routing of packets between networks; (6) the Data Link layer, which organises bits into frames and handles error detection and physical addressing (MAC); and (7) the Physical layer, which transmits the raw bits as electrical, light or radio signals over the medium. As data is sent, it passes down the layers of the sender (each adding its own information) and up the layers of the receiver. The OSI model makes network communication organised, standard and easier to understand and troubleshoot.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-La01",
-   "ch": 13,
-   "sec": "13.2",
-   "page": 0,
-   "diff": "medium",
-   "part": "a",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "What is machine learning? Describe its main types and give applications.",
-   "ans": "Machine learning (ML) is a branch of artificial intelligence in which computers learn from data and improve their performance at a task without being explicitly programmed with fixed rules. The system is trained on examples, builds a model, and then uses that model to make predictions or decisions on new data. There are three main types: (1) Supervised learning, where the computer is trained on labelled data (inputs with known correct outputs), as in predicting house prices or recognising spam email; (2) Unsupervised learning, where the computer finds patterns or groups in unlabelled data on its own, as in grouping customers by behaviour (clustering); and (3) Reinforcement learning, where the computer learns by trial and error through rewards and penalties, as in game-playing programs and robotics. Applications of machine learning are wide: image and speech recognition, language translation, medical diagnosis, recommendation systems on shopping and video sites, fraud detection, and self-driving cars. Machine learning is powerful because it improves with more data, but it needs good, unbiased data to work fairly.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C13-Lb01",
-   "ch": 13,
-   "sec": "13.1",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Discuss the applications and the ethical concerns of artificial intelligence.",
-   "ans": "Artificial intelligence is now used in almost every field. In medicine it helps diagnose diseases and analyse scans; in transport it powers self-driving cars and traffic control; in daily life it runs virtual assistants, face and voice recognition, and recommendation systems on shopping and video sites; in business and finance it detects fraud and analyses data; in education it provides personalised learning; and in industry it controls robots and automates tasks. These applications bring speed, accuracy, round-the-clock working and the ability to handle huge amounts of data. However, AI also raises serious ethical concerns. It may take over human jobs, causing unemployment. If it is trained on biased data, its decisions can be unfair or discriminatory. It can threaten privacy through mass surveillance and the collection of personal data, and it can be misused to create deepfakes and spread misinformation. There are also questions of responsibility when an AI system makes a harmful decision, and of safety as AI becomes more powerful. Therefore AI should be developed and used responsibly, with fairness, transparency, human oversight and proper laws, so that its benefits are gained while its harms are controlled.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-La01",
-   "ch": 14,
-   "sec": "14.1",
-   "page": 0,
-   "diff": "medium",
-   "part": "a",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "Describe the main stages of the software development life cycle (SDLC).",
-   "ans": "The software development life cycle (SDLC) is the structured process used to build quality software step by step. Its main stages are: (1) Requirement analysis — the developers meet the client and users to find out exactly what the software must do, and record these requirements. (2) Design — the overall plan of the software is made, including its structure, the user interface, the data and the algorithms. (3) Implementation (coding) — the programmers write the actual program code in a suitable language according to the design. (4) Testing — the software is checked with different data and situations to find and remove errors and to make sure it meets the requirements. (5) Deployment — the finished, tested software is installed and given to the users. (6) Maintenance — after release, the software is kept working by fixing any new faults, making improvements and updating it as needs change. Following these stages in order (or in repeating cycles, as in modern agile methods) helps deliver reliable software on time and makes it easier to manage and maintain.",
-   "status": "draft"
-  },
-  {
-   "id": "SCS12-C14-Lb01",
-   "ch": 14,
-   "sec": "14.4",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "What is project management in software development? Describe its main activities and importance.",
-   "ans": "Project management in software development is the planning, organising and controlling of all the work needed to complete a software project successfully, on time and within budget. Its main activities are: planning — setting clear goals, deciding the schedule (often with charts), estimating the cost and resources needed; organising — dividing the work into tasks and assigning them to team members according to their skills; leading — guiding and motivating the team and keeping good communication with the team and the client; monitoring and control — tracking progress against the plan, checking quality, and taking action if the project falls behind; and risk management — foreseeing problems and preparing for them. Its importance is great: good project management ensures that the software is completed on time and within budget, that resources and people are used efficiently, that quality is maintained, that risks are reduced, and that the client's needs are met. Without proper project management, software projects often become late, over budget, or fail, so it is a key part of professional software development.",
+   "q": "What are local and global variables? Explain their scope and lifetime with a program. Also explain what happens when a local variable has the same name as a global variable.",
+   "ans": "Scope is the part of the program in which a variable can be used; lifetime is the time for which it exists in memory.\nLocal variables: declared inside a function or a block. Scope: only that function/block; other functions cannot use them. Lifetime: created each time the function is called and destroyed when it returns, so their values are not kept between calls (unless declared static). They are not initialised automatically. Parameters are also local.\nGlobal variables: declared outside all functions, usually before main(). Scope: every function written after the declaration. Lifetime: the whole execution of the program. They are initialised to 0 automatically. They are useful for data shared by many functions but should be used carefully because any function can change them.\nProgram:\n#include <stdio.h>\nint count = 0;                      /* global variable */\nint total = 100;                    /* global variable */\nvoid show(void)\n{\n    int total = 5;                  /* local variable hides the global total */\n    count++;\n    printf(\"In show: count = %d, total = %d\\n\", count, total);\n}\nint main(void)\n{\n    int x = 10;                     /* local to main */\n    show();\n    show();\n    printf(\"In main: count = %d, total = %d, x = %d\\n\", count, total, x);\n    return 0;\n}\nOutput:\nIn show: count = 1, total = 5\nIn show: count = 2, total = 5\nIn main: count = 2, total = 100, x = 10\nExplanation: count is global, so both functions use the same variable and its value increases with each call. x is local to main() and cannot be used in show(). Inside show() the local total (5) has the same name as the global total; within show() the local variable hides (takes priority over) the global one, while main() still sees the global total = 100.",
    "status": "draft"
   }
  ]

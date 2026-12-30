@@ -40,6 +40,8 @@ export interface CustomOptions {
   shortGroups?: { given: number; attempt: number; marks?: number; kind?: string; title?: string; titleUr?: string }[];
   /** Board long-question blocks of different marks (Balochistan Class 10 physics: any 3 of 5 at 5 marks, any 3 of 4 numericals at 4). */
   longGroups?: { given: number; attempt: number; marks: number; kind?: string; chapters?: number[] }[];
+  /** Marks of one MCQ when not 1 (Sindh Biology XI-XII: half a mark each, as in the BIEK Botany and Zoology papers). */
+  mcqMarks?: number;
   /** Marks of one short question (Punjab 2; Sindh 3). */
   shortMarks?: number;
   /** Only short questions of this kind fill plain short groups (Balochistan Class 10: "short", not "term" or "blank"). */
@@ -86,8 +88,8 @@ export function buildCustomPaper(cat: Catalog, picks: Picks, opts: CustomOptions
   if (picks.mcq.length) {
     sections.push({
       id: `Q${qn++}`, part: "objective", type: "mcq", title: "Choose the correct option.", instruction: "",
-      given: picks.mcq.length, attempt: picks.mcq.length, marksEach: 1,
-      slots: picks.mcq.map((id, i) => ({ key: `M-${i}`, type: "mcq", ch: chOf(cat.byId.get(id)), marks: 1, pick: id })),
+      given: picks.mcq.length, attempt: picks.mcq.length, marksEach: opts.mcqMarks ?? 1,
+      slots: picks.mcq.map((id, i) => ({ key: `M-${i}`, type: "mcq", ch: chOf(cat.byId.get(id)), marks: opts.mcqMarks ?? 1, pick: id })),
     });
   }
   const size = Math.max(1, opts.shortGroupSize);
@@ -472,7 +474,8 @@ export function optionsFor(pattern: BoardPattern, base: CustomOptions): CustomOp
   const r = shortRuleOf(pattern);
   const sm = mainShort(pattern)?.marks_each;
   const kind = mainShort(pattern)?.kind;
-  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt, ...(sm && sm !== 2 ? { shortMarks: sm } : {}), ...(kind ? { shortKind: kind } : {}) };
+  const mm = (pattern.sections.find((x) => x.type === "mcq") as McqOrShortSection | undefined)?.marks_each;
+  return { ...base, shortGroupSize: r.group, shortAttemptPerGroup: r.attempt, ...(sm && sm !== 2 ? { shortMarks: sm } : {}), ...(kind ? { shortKind: kind } : {}), ...(mm && mm !== 1 ? { mcqMarks: mm } : {}) };
 }
 
 /** Ready-made test sizes for a subject. The full-book test matches the board paper's counts. */

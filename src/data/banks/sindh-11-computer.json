@@ -2,7 +2,7 @@
  "board": "sindh",
  "class": 11,
  "subject": "computer",
- "textbook": "Sindh revised curriculum Grade XI Computer Science (National Curriculum 2022-23); units verified against the ZUEB/AKU-EB HSSC-I Computer Science syllabus 2025",
+ "textbook": "Sindh Textbook Board Computer Science XI (book still examined in the BIEK Karachi Model Paper 2026)",
  "mcq": [
   {
    "id": "SC11-C1-M01",
@@ -10,15 +10,15 @@
    "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "In a digital computer, data is ultimately represented using:",
+   "q": "Raw facts and figures that have not yet been processed are called:",
    "o": [
-    "letters A-Z",
-    "binary digits (0 and 1)",
-    "decimal digits (0-9)",
-    "hexadecimal only"
+    "knowledge",
+    "software",
+    "data",
+    "information"
    ],
-   "a": 1,
-   "why": "Computers store and process everything as bits — 0s and 1s.",
+   "a": 2,
+   "why": "Unprocessed facts are data; processed data is information.",
    "status": "draft"
   },
   {
@@ -27,66 +27,236 @@
    "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "One kibibyte (KiB) is exactly equal to:",
+   "q": "Data that has been processed into a meaningful form is called:",
    "o": [
-    "1024 bits",
-    "1024 bytes",
-    "8 bytes",
-    "1000 bytes"
+    "information",
+    "hardware",
+    "raw data",
+    "a program"
    ],
-   "a": 1,
-   "why": "Binary prefixes use powers of 2: 1 KiB = 2¹⁰ = 1024 bytes.",
+   "a": 0,
+   "why": "Information is the meaningful result of processing data.",
    "status": "draft"
   },
   {
    "id": "SC11-C1-M03",
    "ch": 1,
-   "sec": "1.2",
+   "sec": "1.1",
    "page": 0,
-   "diff": "medium",
-   "q": "The logic gate whose output is 1 only when all its inputs are 1 is the:",
+   "diff": "easy",
+   "q": "Information Technology combines computer technology with:",
    "o": [
-    "NOT gate",
-    "OR gate",
-    "NOR gate",
-    "AND gate"
+    "communication technology",
+    "agricultural technology",
+    "mechanical engineering",
+    "printing technology only"
    ],
-   "a": 3,
-   "why": "AND gives 1 only for all-1 inputs; OR gives 1 if any input is 1.",
+   "a": 0,
+   "why": "IT is the use of computers together with telecommunication to handle information.",
    "status": "draft"
   },
   {
    "id": "SC11-C1-M04",
    "ch": 1,
-   "sec": "1.4",
+   "sec": "1.2",
    "page": 0,
-   "diff": "medium",
-   "q": "A network arrangement in which every device connects to a central hub or switch is called:",
+   "diff": "easy",
+   "q": "A device used at a superstore checkout to read the code printed on products is the:",
    "o": [
-    "mesh topology",
-    "star topology",
-    "bus topology",
-    "ring topology"
+    "plotter",
+    "joystick",
+    "bar code reader",
+    "light pen"
    ],
-   "a": 1,
-   "why": "In a star, all nodes connect to one central device.",
+   "a": 2,
+   "why": "A bar code reader scans the product code at the point of sale.",
    "status": "draft"
   },
   {
    "id": "SC11-C1-M05",
    "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Withdrawing cash from a bank at any time through a machine is possible because of:",
+   "o": [
+    "MICR",
+    "ATM",
+    "OMR",
+    "CAD"
+   ],
+   "a": 1,
+   "why": "An Automated Teller Machine gives round-the-clock banking.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M06",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Teaching or learning through a computer and its software is known as:",
+   "o": [
+    "computer-aided design (CAD)",
+    "computer-aided instruction (CAI)",
+    "point of sale (POS)",
+    "electronic funds transfer (EFT)"
+   ],
+   "a": 1,
+   "why": "CAI uses computers to deliver lessons.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Illegal copying and distribution of copyrighted software is called:",
+   "o": [
+    "software piracy",
+    "software testing",
+    "debugging",
+    "data processing"
+   ],
+   "a": 0,
+   "why": "Piracy is the unauthorised copying of software.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M08",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A person who gains unauthorised access to another computer system is usually called a:",
+   "o": [
+    "data entry operator",
+    "programmer",
+    "hacker",
+    "system analyst"
+   ],
+   "a": 2,
+   "why": "Breaking into computer systems without permission is hacking.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M09",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Output printed on paper is called:",
+   "o": [
+    "softcopy",
+    "freeware",
+    "firmware",
+    "hardcopy"
+   ],
+   "a": 3,
+   "why": "Printed, permanent output is hardcopy.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M10",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Output displayed on a monitor screen is called:",
+   "o": [
+    "printout",
+    "hardcopy",
+    "softcopy",
+    "carbon copy"
+   ],
+   "a": 2,
+   "why": "Screen output is temporary softcopy.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M11",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The physical parts of a computer that can be seen and touched are called:",
+   "o": [
+    "data",
+    "software",
+    "programs",
+    "hardware"
+   ],
+   "a": 3,
+   "why": "Hardware is the physical equipment of a computer.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M12",
+   "ch": 1,
    "sec": "1.5",
    "page": 0,
    "diff": "medium",
-   "q": "Scrambling data so that only an authorised person can read it is called:",
+   "q": "A program written in a high-level language is converted into machine language by a:",
    "o": [
-    "debugging",
-    "encryption",
-    "formatting",
-    "compression"
+    "language translator",
+    "word processor",
+    "web browser",
+    "device driver"
+   ],
+   "a": 0,
+   "why": "Compilers and interpreters translate high-level code into machine code.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M13",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "OCR stands for:",
+   "o": [
+    "Optical Computer Reading",
+    "Output Character Recognition",
+    "Optical Character Recognition",
+    "Optical Code Reader"
+   ],
+   "a": 2,
+   "why": "OCR = Optical Character Recognition.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M14",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "GUI stands for:",
+   "o": [
+    "General User Instruction",
+    "Graphical User Interface",
+    "Global User Interface",
+    "Graphic Unit Interface"
    ],
    "a": 1,
-   "why": "Encryption converts plaintext into unreadable ciphertext needing a key.",
+   "why": "GUI = Graphical User Interface.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-M15",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "SVGA stands for:",
+   "o": [
+    "Super Visual Graphic Access",
+    "System Video Graphics Area",
+    "Standard Visual Graphics Adapter",
+    "Super Video Graphics Array"
+   ],
+   "a": 3,
+   "why": "SVGA = Super Video Graphics Array, an improved form of VGA.",
    "status": "draft"
   },
   {
@@ -95,15 +265,15 @@
    "sec": "2.1",
    "page": 0,
    "diff": "easy",
-   "q": "Breaking a complex problem into smaller, easier parts is called:",
+   "q": "The most commonly used input device for entering text is the:",
    "o": [
-    "compilation",
-    "decomposition",
-    "iteration",
-    "abstraction"
+    "monitor",
+    "printer",
+    "keyboard",
+    "plotter"
    ],
-   "a": 1,
-   "why": "Decomposition splits a big problem into manageable sub-problems.",
+   "a": 2,
+   "why": "The keyboard is the standard text-input device.",
    "status": "draft"
   },
   {
@@ -111,33 +281,33 @@
    "ch": 2,
    "sec": "2.1",
    "page": 0,
-   "diff": "medium",
-   "q": "Ignoring unnecessary details and focusing only on the important information is called:",
+   "diff": "easy",
+   "q": "Keys F1 to F12 on a keyboard are called:",
    "o": [
-    "abstraction",
-    "decomposition",
-    "debugging",
-    "encryption"
+    "function keys",
+    "cursor keys",
+    "alphabet keys",
+    "numeric keys"
    ],
    "a": 0,
-   "why": "Abstraction hides detail and keeps only what matters.",
+   "why": "F1–F12 are programmable function keys.",
    "status": "draft"
   },
   {
    "id": "SC11-C2-M03",
    "ch": 2,
-   "sec": "2.2",
+   "sec": "2.1",
    "page": 0,
    "diff": "easy",
-   "q": "A finite, step-by-step set of instructions to solve a problem is called a/an:",
+   "q": "A pointing device that is moved on a flat surface to control a pointer on the screen is the:",
    "o": [
-    "flowchart",
-    "program",
-    "compiler",
-    "algorithm"
+    "mouse",
+    "scanner",
+    "speaker",
+    "plotter"
    ],
-   "a": 3,
-   "why": "An algorithm is a clear, finite sequence of steps.",
+   "a": 0,
+   "why": "A mouse moves the on-screen pointer.",
    "status": "draft"
   },
   {
@@ -146,117 +316,355 @@
    "sec": "2.2",
    "page": 0,
    "diff": "medium",
-   "q": "In a flowchart, the diamond-shaped symbol represents a:",
+   "q": "Software that converts a scanned image of printed text into editable text uses:",
    "o": [
-    "input/output",
-    "decision",
-    "process",
-    "start/stop"
+    "MICR",
+    "GUI",
+    "CAD",
+    "OCR"
+   ],
+   "a": 3,
+   "why": "Optical Character Recognition turns images of characters into text.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The device used by banks to read the special magnetic-ink numbers printed on cheques is:",
+   "o": [
+    "plotter",
+    "bar code reader",
+    "OMR reader",
+    "MICR reader"
+   ],
+   "a": 3,
+   "why": "Magnetic Ink Character Recognition reads cheque numbers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A scanner that is moved by hand over a page is called a:",
+   "o": [
+    "flatbed scanner",
+    "hand-held scanner",
+    "drum scanner",
+    "sheet-fed plotter"
    ],
    "a": 1,
-   "why": "The diamond is a decision with Yes/No branches.",
+   "why": "Hand-held scanners are dragged across the document.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M07",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "MCQ answer sheets filled with pencil marks are checked automatically by:",
+   "o": [
+    "MICR",
+    "light pen",
+    "plotter",
+    "OMR"
+   ],
+   "a": 3,
+   "why": "Optical Mark Recognition senses marks at fixed positions.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is an impact printer?",
+   "o": [
+    "Dot-matrix printer",
+    "Inkjet printer",
+    "Laser printer",
+    "Thermal printer"
+   ],
+   "a": 0,
+   "why": "A dot-matrix printer strikes pins against an inked ribbon.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which printer works like a photocopier, using a drum and toner?",
+   "o": [
+    "Line printer",
+    "Dot-matrix printer",
+    "Laser printer",
+    "Daisy-wheel printer"
+   ],
+   "a": 2,
+   "why": "A laser printer charges a drum, attracts toner and fuses it onto paper.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M10",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Large engineering drawings, maps and building plans are best produced on a:",
+   "o": [
+    "dot-matrix printer",
+    "plotter",
+    "monitor",
+    "scanner"
+   ],
+   "a": 1,
+   "why": "Plotters draw large, accurate line drawings with pens.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M11",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "CRT in CRT monitor stands for:",
+   "o": [
+    "Cathode Ray Tube",
+    "Central Ray Terminal",
+    "Colour Resolution Technology",
+    "Computer Refresh Tube"
+   ],
+   "a": 0,
+   "why": "A CRT monitor uses an electron beam in a cathode ray tube.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M12",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The smallest dot of light on a monitor screen that forms an image is called a:",
+   "o": [
+    "track",
+    "pixel",
+    "byte",
+    "sector"
+   ],
+   "a": 1,
+   "why": "A pixel (picture element) is the smallest unit of a screen image.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-M13",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A standard SVGA display has a resolution of at least:",
+   "o": [
+    "320 × 200 pixels",
+    "800 × 600 pixels",
+    "640 × 480 pixels",
+    "80 × 25 pixels"
+   ],
+   "a": 1,
+   "why": "VGA is 640 × 480; Super VGA starts at 800 × 600.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-M01",
    "ch": 3,
-   "sec": "3.2",
+   "sec": "3.1",
    "page": 0,
    "diff": "easy",
-   "q": "In Python, which function is used to display output on the screen?",
+   "q": "The part of the CPU that performs arithmetic and logical operations is the:",
    "o": [
-    "print()",
-    "input()",
-    "show()",
-    "display()"
+    "ALU",
+    "register file only",
+    "control unit",
+    "address bus"
    ],
    "a": 0,
-   "why": "print() sends output to the screen; input() reads from the user.",
+   "why": "The Arithmetic Logic Unit carries out calculations and comparisons.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-M02",
    "ch": 3,
-   "sec": "3.2",
+   "sec": "3.1",
    "page": 0,
    "diff": "easy",
-   "q": "In Python, the input() function always returns a value of type:",
+   "q": "The part of the CPU that directs and coordinates all other units of the computer is the:",
    "o": [
-    "boolean",
-    "float",
-    "integer",
-    "string"
+    "control unit",
+    "data bus",
+    "ALU",
+    "hard disk"
    ],
-   "a": 3,
-   "why": "input() returns a string; convert with int() or float() if a number is needed.",
+   "a": 0,
+   "why": "The CU decodes instructions and issues control signals.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-M03",
    "ch": 3,
-   "sec": "3.3",
+   "sec": "3.1",
    "page": 0,
    "diff": "medium",
-   "q": "In Python, the operator ** is used for:",
+   "q": "Comparing two numbers to see which is larger is an example of a/an:",
    "o": [
-    "modulus",
-    "integer division",
-    "exponentiation (power)",
-    "multiplication"
+    "logical operation",
+    "storage operation",
+    "output operation",
+    "input operation"
    ],
-   "a": 2,
-   "why": "** raises to a power, e.g. 2**3 = 8.",
+   "a": 0,
+   "why": "Comparisons are logical operations done in the ALU.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-M04",
    "ch": 3,
-   "sec": "3.4",
+   "sec": "3.2",
    "page": 0,
-   "diff": "medium",
-   "q": "The Python statement used to make a decision between alternatives is:",
+   "diff": "easy",
+   "q": "The register that holds the address of the next instruction to be executed is the:",
    "o": [
-    "while",
-    "if-else",
-    "for",
-    "print"
+    "program counter",
+    "instruction register",
+    "memory buffer register",
+    "accumulator"
    ],
-   "a": 1,
-   "why": "if-else is the selection (conditional) statement.",
+   "a": 0,
+   "why": "The PC points to the next instruction.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-M05",
    "ch": 3,
-   "sec": "3.5",
+   "sec": "3.2",
    "page": 0,
    "diff": "medium",
-   "q": "A loop that repeats a block a known, fixed number of times in Python is usually written with:",
+   "q": "The register that holds the instruction currently being decoded and executed is the:",
    "o": [
-    "if",
-    "def",
-    "import",
-    "for"
+    "memory address register",
+    "stack pointer",
+    "instruction register",
+    "program counter"
+   ],
+   "a": 2,
+   "why": "The IR keeps the current instruction for the control unit.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The register that commonly stores the results of ALU operations is the:",
+   "o": [
+    "instruction register",
+    "memory address register",
+    "accumulator",
+    "program counter"
+   ],
+   "a": 2,
+   "why": "The accumulator holds intermediate and final ALU results.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The bus that carries data in both directions between the CPU and memory is the:",
+   "o": [
+    "address bus",
+    "control bus",
+    "power bus",
+    "data bus"
    ],
    "a": 3,
-   "why": "for loops over a known range; while repeats until a condition changes.",
+   "why": "The data bus is bidirectional.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M08",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The address bus is:",
+   "o": [
+    "a type of register",
+    "used only for printing",
+    "bidirectional",
+    "unidirectional"
+   ],
+   "a": 3,
+   "why": "Addresses travel only from the CPU to memory and devices.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M09",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "A CPU with a 16-bit address bus can address at most:",
+   "o": [
+    "16 locations",
+    "256 locations",
+    "1,048,576 locations",
+    "65,536 locations"
+   ],
+   "a": 3,
+   "why": "2¹⁶ = 65,536 distinct addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-M10",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The correct order of the machine cycle is:",
+   "o": [
+    "fetch, execute, decode",
+    "fetch, decode, execute",
+    "execute, fetch, decode",
+    "decode, execute, fetch"
+   ],
+   "a": 1,
+   "why": "An instruction is fetched, then decoded, then executed.",
    "status": "draft"
   },
   {
    "id": "SC11-C4-M01",
    "ch": 4,
-   "sec": "4.3",
+   "sec": "4.1",
    "page": 0,
    "diff": "easy",
-   "q": "A chart that shows parts of a whole as slices of a circle is a:",
+   "q": "Which memory is volatile?",
    "o": [
-    "histogram",
-    "line graph",
-    "pie chart",
-    "bar chart"
+    "ROM",
+    "Hard disk",
+    "CD-ROM",
+    "RAM"
    ],
-   "a": 2,
-   "why": "A pie chart shows proportions of a whole.",
+   "a": 3,
+   "why": "RAM loses its contents when power is switched off.",
    "status": "draft"
   },
   {
@@ -264,16 +672,16 @@
    "ch": 4,
    "sec": "4.1",
    "page": 0,
-   "diff": "medium",
-   "q": "The most frequently occurring value in a data set is called the:",
+   "diff": "easy",
+   "q": "The contents of ROM:",
    "o": [
-    "mode",
-    "median",
-    "mean",
-    "range"
+    "remain when power is switched off",
+    "are lost when power is switched off",
+    "change every second",
+    "can be written by every program"
    ],
    "a": 0,
-   "why": "Mode = most frequent value; mean = average; median = middle value.",
+   "why": "ROM is non-volatile read-only memory.",
    "status": "draft"
   },
   {
@@ -282,32 +690,236 @@
    "sec": "4.1",
    "page": 0,
    "diff": "medium",
-   "q": "The arithmetic mean of the values 4, 8 and 12 is:",
+   "q": "The type of ROM that can be erased with ultraviolet light and reprogrammed is:",
    "o": [
-    "24",
-    "6",
-    "8",
-    "12"
+    "EPROM",
+    "DRAM",
+    "PROM",
+    "SRAM"
    ],
-   "a": 2,
-   "why": "Mean = (4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8.",
+   "a": 0,
+   "why": "Erasable PROM is wiped by UV light.",
    "status": "draft"
   },
   {
    "id": "SC11-C4-M04",
    "ch": 4,
-   "sec": "4.2",
+   "sec": "4.1",
    "page": 0,
    "diff": "medium",
-   "q": "In an experiment, the variable that is deliberately changed is called the:",
+   "q": "Very fast memory placed between the CPU and main memory is called:",
    "o": [
-    "dependent variable",
-    "independent variable",
-    "controlled variable",
-    "random variable"
+    "virtual memory",
+    "optical memory",
+    "secondary memory",
+    "cache memory"
+   ],
+   "a": 3,
+   "why": "Cache holds frequently used data close to the CPU.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is a secondary storage device?",
+   "o": [
+    "Register",
+    "Hard disk",
+    "RAM",
+    "Cache"
    ],
    "a": 1,
-   "why": "The independent variable is changed; the dependent variable is measured.",
+   "why": "Hard disks store data permanently outside main memory.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Concentric circles on the surface of a magnetic disk are called:",
+   "o": [
+    "cylinders",
+    "pixels",
+    "tracks",
+    "sectors"
+   ],
+   "a": 2,
+   "why": "Data is recorded along concentric tracks.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Magnetic tape allows data to be accessed only:",
+   "o": [
+    "in parallel",
+    "directly by address",
+    "randomly",
+    "sequentially"
+   ],
+   "a": 3,
+   "why": "Tape must be wound to reach a record, so access is sequential.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Data on a CD is read by using a:",
+   "o": [
+    "print head",
+    "laser beam",
+    "electron gun",
+    "magnetic head"
+   ],
+   "a": 1,
+   "why": "Optical discs are read with a laser.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M09",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The approximate capacity of a standard single-layer DVD is:",
+   "o": [
+    "4.7 GB",
+    "700 MB",
+    "1.44 MB",
+    "25 GB"
+   ],
+   "a": 0,
+   "why": "A single-layer DVD holds about 4.7 GB.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M10",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "A USB flash drive stores data using:",
+   "o": [
+    "magnetic tape",
+    "a phosphor screen",
+    "a laser and pits",
+    "flash memory chips"
+   ],
+   "a": 3,
+   "why": "Flash drives use non-volatile flash memory with no moving parts.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M11",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "BIOS is stored in:",
+   "o": [
+    "RAM",
+    "the hard disk only",
+    "ROM (flash memory) on the motherboard",
+    "a CD-ROM"
+   ],
+   "a": 2,
+   "why": "BIOS must survive power-off, so it is kept in non-volatile ROM.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M12",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The smallest unit of data in a computer is a:",
+   "o": [
+    "bit",
+    "nibble",
+    "byte",
+    "word"
+   ],
+   "a": 0,
+   "why": "A bit is a single binary digit, 0 or 1.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M13",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "One byte is equal to:",
+   "o": [
+    "1024 bits",
+    "4 bits",
+    "16 bits",
+    "8 bits"
+   ],
+   "a": 3,
+   "why": "A byte is a group of 8 bits.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M14",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "One gigabyte (GB) is equal to:",
+   "o": [
+    "1024 KB",
+    "1000 bytes",
+    "1024 MB",
+    "1024 TB"
+   ],
+   "a": 2,
+   "why": "In binary units, 1 GB = 2¹⁰ MB = 1024 MB.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M15",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "SIMM stands for:",
+   "o": [
+    "Single Input Memory Map",
+    "Static Internal Memory Module",
+    "Single In-line Memory Module",
+    "Serial Integrated Memory Machine"
+   ],
+   "a": 2,
+   "why": "A SIMM is a small circuit board carrying RAM chips.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-M16",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "The main difference between a DIMM and a SIMM is that a DIMM has:",
+   "o": [
+    "a magnetic coating",
+    "no electrical contacts at all",
+    "separate electrical contacts on both sides of the module",
+    "only ROM chips"
+   ],
+   "a": 2,
+   "why": "On a SIMM the contacts on both sides are joined; a DIMM has independent contacts on each side, giving a wider data path.",
    "status": "draft"
   },
   {
@@ -316,66 +928,168 @@
    "sec": "5.1",
    "page": 0,
    "diff": "easy",
-   "q": "A network of everyday physical objects that collect and exchange data over the Internet is called:",
+   "q": "Software that controls and manages the hardware of a computer is called:",
    "o": [
-    "Intranet",
-    "World Wide Web",
-    "Blockchain",
-    "Internet of Things (IoT)"
+    "system software",
+    "application software",
+    "freeware",
+    "shareware"
    ],
-   "a": 3,
-   "why": "IoT connects sensors/devices that send and receive data.",
+   "a": 0,
+   "why": "System software such as the OS runs the hardware.",
    "status": "draft"
   },
   {
    "id": "SC11-C5-M02",
    "ch": 5,
-   "sec": "5.2",
+   "sec": "5.1",
    "page": 0,
-   "diff": "medium",
-   "q": "In a blockchain, data is stored in linked units called:",
+   "diff": "easy",
+   "q": "MS Word is an example of:",
    "o": [
-    "cells",
-    "blocks",
-    "files",
-    "packets"
+    "a language translator",
+    "an operating system",
+    "a utility program",
+    "application software"
    ],
-   "a": 1,
-   "why": "A blockchain is a chain of blocks, each linked to the previous one.",
+   "a": 3,
+   "why": "A word processor is application software.",
    "status": "draft"
   },
   {
    "id": "SC11-C5-M03",
    "ch": 5,
-   "sec": "5.2",
+   "sec": "5.1",
    "page": 0,
    "diff": "medium",
-   "q": "A key feature that makes blockchain records very hard to change is that they are:",
+   "q": "Software written specially for the needs of one particular organisation is called:",
    "o": [
-    "distributed and tamper-resistant",
-    "stored on one server",
-    "written in binary",
-    "unencrypted"
+    "firmware",
+    "system software",
+    "packaged software",
+    "custom-built software"
    ],
-   "a": 0,
-   "why": "Copies on many nodes and cryptographic links make tampering very hard.",
+   "a": 3,
+   "why": "Custom software is tailor-made; packaged software is sold to the public.",
    "status": "draft"
   },
   {
    "id": "SC11-C5-M04",
    "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "A program that translates a whole high-level program into machine code at once is a:",
+   "o": [
+    "loader",
+    "assembler",
+    "compiler",
+    "interpreter"
+   ],
+   "a": 2,
+   "why": "A compiler translates the entire source program before execution.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A program that translates and executes a high-level program one statement at a time is a/an:",
+   "o": [
+    "compiler",
+    "linker",
+    "assembler",
+    "interpreter"
+   ],
+   "a": 3,
+   "why": "An interpreter works line by line.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Assembly language is converted into machine language by a/an:",
+   "o": [
+    "compiler",
+    "editor",
+    "assembler",
+    "interpreter"
+   ],
+   "a": 2,
+   "why": "An assembler translates mnemonics into machine code.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is an operating system?",
+   "o": [
+    "Windows",
+    "MS Excel",
+    "Norton Antivirus",
+    "Adobe Photoshop"
+   ],
+   "a": 0,
+   "why": "Windows manages the computer's resources.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M08",
+   "ch": 5,
    "sec": "5.3",
    "page": 0,
    "diff": "medium",
-   "q": "The people and groups who are affected by or involved in an AI system are called its:",
+   "q": "An operating system that allows one user to run several programs at the same time is called:",
    "o": [
-    "compilers",
-    "operators",
-    "stakeholders",
-    "sensors"
+    "single-tasking",
+    "multitasking",
+    "real-time only",
+    "batch processing only"
+   ],
+   "a": 1,
+   "why": "Multitasking OSs switch the CPU among many programs.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M09",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "An interface in which the user works with icons, menus and windows using a mouse is a:",
+   "o": [
+    "GUI",
+    "CLI",
+    "BIOS",
+    "POST"
+   ],
+   "a": 0,
+   "why": "Graphical User Interface uses pictures instead of typed commands.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-M10",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "MS-DOS is an example of a:",
+   "o": [
+    "graphical user interface",
+    "touch interface",
+    "command-line interface",
+    "voice interface"
    ],
    "a": 2,
-   "why": "Stakeholders include developers, users and those affected by the system.",
+   "why": "DOS commands are typed at a prompt.",
    "status": "draft"
   },
   {
@@ -384,66 +1098,185 @@
    "sec": "6.1",
    "page": 0,
    "diff": "easy",
-   "q": "Keeping personal data safe from unauthorised access is known as information:",
+   "q": "In data communication, the device that sends the message is called the:",
    "o": [
-    "visualisation",
-    "privacy and security",
-    "compression",
-    "processing"
+    "receiver",
+    "sender",
+    "protocol",
+    "medium"
    ],
    "a": 1,
-   "why": "Information privacy and security protect personal data.",
+   "why": "The sender (source) originates the message.",
    "status": "draft"
   },
   {
    "id": "SC11-C6-M02",
    "ch": 6,
-   "sec": "6.2",
+   "sec": "6.1",
    "page": 0,
    "diff": "medium",
-   "q": "Using someone else's work or ideas as your own without giving credit is called:",
+   "q": "A set of rules that governs data communication is called a:",
    "o": [
-    "debugging",
-    "encryption",
-    "plagiarism",
-    "backup"
+    "modem",
+    "protocol",
+    "topology",
+    "medium"
    ],
-   "a": 2,
-   "why": "Plagiarism is presenting others' work as one's own.",
+   "a": 1,
+   "why": "Protocols are agreed rules for communication.",
    "status": "draft"
   },
   {
    "id": "SC11-C6-M03",
    "ch": 6,
-   "sec": "6.1",
+   "sec": "6.2",
    "page": 0,
-   "diff": "medium",
-   "q": "An original work of the mind that is protected by law (software, music, books) is covered by:",
+   "diff": "easy",
+   "q": "A signal that varies continuously, like a sound wave, is a/an:",
    "o": [
-    "data visualisation",
-    "cloud storage",
-    "intellectual property rights",
-    "network topology"
+    "analog signal",
+    "discrete signal",
+    "binary signal",
+    "digital signal"
    ],
-   "a": 2,
-   "why": "Intellectual property rights protect original creative work.",
+   "a": 0,
+   "why": "Analog signals are continuous waves.",
    "status": "draft"
   },
   {
    "id": "SC11-C6-M04",
    "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "The device that converts digital signals into analog signals and back is a:",
+   "o": [
+    "modem",
+    "repeater",
+    "switch",
+    "hub"
+   ],
+   "a": 0,
+   "why": "MOdulator-DEModulator.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Converting digital data into an analog signal for sending over a telephone line is called:",
+   "o": [
+    "modulation",
+    "compilation",
+    "demodulation",
+    "multiplexing"
+   ],
+   "a": 0,
+   "why": "Modulation imposes data on a carrier wave.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M06",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Radio and television broadcasting is an example of:",
+   "o": [
+    "half-duplex mode",
+    "full-duplex mode",
+    "parallel mode",
+    "simplex mode"
+   ],
+   "a": 3,
+   "why": "Data flows only from the station to the listeners.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M07",
+   "ch": 6,
    "sec": "6.3",
    "page": 0,
    "diff": "medium",
-   "q": "The gap between people who have access to computers and the Internet and those who do not is called the:",
+   "q": "A walkie-talkie works in:",
    "o": [
-    "firewall",
-    "bandwidth",
-    "digital divide",
-    "protocol"
+    "synchronous parallel mode",
+    "simplex mode",
+    "full-duplex mode",
+    "half-duplex mode"
+   ],
+   "a": 3,
+   "why": "Both sides can talk, but only one at a time.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M08",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "A telephone conversation in which both people can talk at the same time uses:",
+   "o": [
+    "half-duplex mode",
+    "full-duplex mode",
+    "broadcast mode only",
+    "simplex mode"
+   ],
+   "a": 1,
+   "why": "Full duplex allows simultaneous two-way flow.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M09",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "In asynchronous transmission, each character is sent with:",
+   "o": [
+    "no extra bits",
+    "a clock signal only",
+    "a block header only",
+    "a start bit and a stop bit"
+   ],
+   "a": 3,
+   "why": "Start and stop bits frame each character.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M10",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The transmission medium that carries data as pulses of light is:",
+   "o": [
+    "microwave",
+    "twisted-pair cable",
+    "fibre-optic cable",
+    "coaxial cable"
    ],
    "a": 2,
-   "why": "The digital divide is unequal access to digital technology.",
+   "why": "Optical fibres carry light by total internal reflection.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-M11",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which one of the following is an unguided (wireless) medium?",
+   "o": [
+    "Satellite microwave",
+    "Coaxial cable",
+    "Fibre-optic cable",
+    "Twisted-pair cable"
+   ],
+   "a": 0,
+   "why": "Satellite links send signals through the air/space.",
    "status": "draft"
   },
   {
@@ -452,66 +1285,559 @@
    "sec": "7.1",
    "page": 0,
    "diff": "easy",
-   "q": "The ability to find, evaluate and use digital information responsibly is called:",
+   "q": "A network that connects computers within a building or a campus is a:",
    "o": [
-    "programming",
-    "debugging",
-    "digital literacy",
-    "encryption"
+    "WAN",
+    "LAN",
+    "MAN",
+    "satellite network"
    ],
-   "a": 2,
-   "why": "Digital literacy is using digital tools and information effectively and responsibly.",
+   "a": 1,
+   "why": "A Local Area Network covers a small area.",
    "status": "draft"
   },
   {
    "id": "SC11-C7-M02",
    "ch": 7,
-   "sec": "7.2",
+   "sec": "7.1",
    "page": 0,
-   "diff": "medium",
-   "q": "In a search engine, putting a phrase inside double quotation marks will:",
+   "diff": "easy",
+   "q": "A network that covers a whole city, such as a cable TV network, is a:",
    "o": [
-    "search for that exact phrase",
-    "search any single word",
-    "exclude the phrase",
-    "clear the results"
+    "LAN",
+    "WAN only inside one room",
+    "MAN",
+    "PAN"
    ],
-   "a": 0,
-   "why": "Quotes force an exact-phrase match.",
+   "a": 2,
+   "why": "A Metropolitan Area Network spans a city.",
    "status": "draft"
   },
   {
    "id": "SC11-C7-M03",
    "ch": 7,
-   "sec": "7.2",
+   "sec": "7.1",
    "page": 0,
-   "diff": "medium",
-   "q": "Which search technique removes results containing a particular word?",
+   "diff": "easy",
+   "q": "The Internet is the largest example of a:",
    "o": [
-    "the minus sign (-)",
-    "the asterisk (*)",
-    "the plus sign (+)",
-    "the hash (#)"
+    "MAN",
+    "PAN",
+    "WAN",
+    "LAN"
    ],
-   "a": 0,
-   "why": "A minus before a word excludes results containing it.",
+   "a": 2,
+   "why": "The Internet connects networks worldwide.",
    "status": "draft"
   },
   {
    "id": "SC11-C7-M04",
    "ch": 7,
-   "sec": "7.3",
+   "sec": "7.2",
    "page": 0,
    "diff": "easy",
-   "q": "A planned set of questions used to collect data from people is called a:",
+   "q": "In a star topology, all computers are connected to a central:",
    "o": [
-    "flowchart",
-    "database",
-    "spreadsheet",
-    "questionnaire (survey)"
+    "backbone cable with terminators",
+    "modem only",
+    "printer",
+    "hub or switch"
    ],
    "a": 3,
-   "why": "A questionnaire/survey gathers responses from people.",
+   "why": "Star networks centre on a hub/switch.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In which topology does the failure of the main cable bring down the whole network?",
+   "o": [
+    "Star",
+    "Tree with backup links",
+    "Bus",
+    "Mesh"
+   ],
+   "a": 2,
+   "why": "All bus nodes share one backbone cable.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The topology in which every computer is directly connected to every other computer is:",
+   "o": [
+    "mesh",
+    "bus",
+    "star",
+    "ring"
+   ],
+   "a": 0,
+   "why": "A full mesh links every pair of nodes.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The device used to connect two different networks and choose the best path for data is a:",
+   "o": [
+    "router",
+    "hub",
+    "network interface card",
+    "repeater"
+   ],
+   "a": 0,
+   "why": "Routers forward packets between networks using addresses.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M08",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A hub sends the data it receives to:",
+   "o": [
+    "all connected computers",
+    "only the destination computer",
+    "only the server",
+    "nobody"
+   ],
+   "a": 0,
+   "why": "A hub broadcasts to every port; a switch sends to the right port.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M09",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A network in which a single communication channel is shared by all machines is a:",
+   "o": [
+    "ring of servers",
+    "point-to-point network",
+    "broadcast network",
+    "circuit network"
+   ],
+   "a": 2,
+   "why": "In a broadcast network every machine receives every packet.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M10",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "The number of layers in the OSI reference model is:",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 3,
+   "why": "OSI has seven layers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M11",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "The lowest layer of the OSI model, which deals with cables and signals, is the:",
+   "o": [
+    "application layer",
+    "network layer",
+    "data link layer",
+    "physical layer"
+   ],
+   "a": 3,
+   "why": "Layer 1 transmits raw bits.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-M12",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Routing of packets from source to destination is the job of the OSI:",
+   "o": [
+    "network layer",
+    "session layer",
+    "presentation layer",
+    "physical layer"
+   ],
+   "a": 0,
+   "why": "Layer 3 handles logical addressing and routing.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The Internet is best described as a:",
+   "o": [
+    "local network inside one office",
+    "single large computer in the USA",
+    "worldwide network of interconnected computer networks",
+    "type of word processor"
+   ],
+   "a": 2,
+   "why": "The Internet is a network of networks spread across the world.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "A program used to open and view web pages is called a:",
+   "o": [
+    "compiler",
+    "device driver",
+    "web browser",
+    "spreadsheet"
+   ],
+   "a": 2,
+   "why": "Browsers such as Chrome and Firefox display web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "HTML stands for:",
+   "o": [
+    "HyperText Markup Language",
+    "High Transfer Machine Language",
+    "Home Tool Markup Language",
+    "HyperText Mailing Link"
+   ],
+   "a": 0,
+   "why": "HTML is the markup language used to build web pages.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In HTML, tags are written inside:",
+   "o": [
+    "square brackets [ ]",
+    "angle brackets < >",
+    "double quotes \" \"",
+    "curly braces { }"
+   ],
+   "a": 1,
+   "why": "Every HTML tag is enclosed in < and >, e.g. <body>.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M05",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The HTML tag used to create a hyperlink is:",
+   "o": [
+    "<br>",
+    "<img>",
+    "<a>",
+    "<p>"
+   ],
+   "a": 2,
+   "why": "The anchor tag <a href=\"...\"> makes a link.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The protocol used to send e-mail from a client to a mail server is:",
+   "o": [
+    "FTP",
+    "Telnet",
+    "SMTP",
+    "HTTP"
+   ],
+   "a": 2,
+   "why": "SMTP (Simple Mail Transfer Protocol) sends and relays e-mail.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M07",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The protocol that downloads e-mail from the mail server to the user's computer is:",
+   "o": [
+    "POP3",
+    "FTP",
+    "SMTP",
+    "HTML"
+   ],
+   "a": 0,
+   "why": "POP3 (Post Office Protocol 3) retrieves mail from the server.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Files are uploaded to and downloaded from a server on the Internet using:",
+   "o": [
+    "POP3",
+    "SMTP",
+    "HTML",
+    "FTP"
+   ],
+   "a": 3,
+   "why": "FTP = File Transfer Protocol.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M09",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The basic set of protocols on which the Internet works is:",
+   "o": [
+    "SMTP/POP",
+    "OSI/ISO",
+    "TCP/IP",
+    "HTML/XML"
+   ],
+   "a": 2,
+   "why": "TCP breaks data into packets and IP addresses and routes them.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M10",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the e-mail address ali@school.edu.pk, the part after the @ sign is the:",
+   "o": [
+    "password",
+    "user name",
+    "domain name",
+    "protocol"
+   ],
+   "a": 2,
+   "why": "user@domain: the domain identifies the mail server's organisation.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M11",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "A computer virus is a:",
+   "o": [
+    "kind of bacteria in the computer",
+    "program that damages data and spreads itself",
+    "hardware fault",
+    "type of input device"
+   ],
+   "a": 1,
+   "why": "A virus is malicious self-copying software.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M12",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "'Brain', one of the first viruses for PCs, was written in:",
+   "o": [
+    "Pakistan",
+    "the USA",
+    "Japan",
+    "Germany"
+   ],
+   "a": 0,
+   "why": "Brain (1986) was created in Lahore.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M13",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A virus that infects the boot record of a disk is called a:",
+   "o": [
+    "file virus",
+    "logic bomb",
+    "boot sector virus",
+    "macro virus"
+   ],
+   "a": 2,
+   "why": "Boot sector viruses load when the computer starts.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M14",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A virus that is written in the macro language of programs such as MS Word is a:",
+   "o": [
+    "macro virus",
+    "worm",
+    "boot sector virus",
+    "Trojan horse"
+   ],
+   "a": 0,
+   "why": "Macro viruses infect documents and templates.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M15",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A harmful program that looks useful but secretly does damage is a:",
+   "o": [
+    "device driver",
+    "spreadsheet",
+    "compiler",
+    "Trojan horse"
+   ],
+   "a": 3,
+   "why": "Trojans disguise themselves as useful software.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M16",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A program that copies itself across a network without attaching to other files is a:",
+   "o": [
+    "worm",
+    "utility",
+    "macro virus",
+    "boot sector virus"
+   ],
+   "a": 0,
+   "why": "Worms spread on their own through networks.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M17",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Computer viruses commonly spread through:",
+   "o": [
+    "keyboard cleaning",
+    "infected USB drives and e-mail attachments",
+    "the monitor's power cable",
+    "printing documents"
+   ],
+   "a": 1,
+   "why": "Infected removable media and attachments carry viruses.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M18",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Which one of the following is a symptom of a virus infection?",
+   "o": [
+    "The monitor is clean",
+    "The keyboard has 104 keys",
+    "Files disappear and the computer becomes very slow",
+    "The printer has paper"
+   ],
+   "a": 2,
+   "why": "Lost files and slowness are typical signs.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M19",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which one of the following is an antivirus program?",
+   "o": [
+    "Linux",
+    "Oracle",
+    "Kaspersky",
+    "MS PowerPoint"
+   ],
+   "a": 2,
+   "why": "Kaspersky is a well-known antivirus.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M20",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Antivirus software must be updated regularly so that it can:",
+   "o": [
+    "speed up the monitor",
+    "increase RAM",
+    "detect newly created viruses",
+    "print faster"
+   ],
+   "a": 2,
+   "why": "Updates add signatures of new viruses.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-M21",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Software or hardware that blocks unauthorised access to a network is called a:",
+   "o": [
+    "router table",
+    "compiler",
+    "bar code reader",
+    "firewall"
+   ],
+   "a": 3,
+   "why": "A firewall filters incoming and outgoing traffic.",
    "status": "draft"
   }
  ],
@@ -522,28 +1848,118 @@
    "sec": "1.1",
    "page": 0,
    "diff": "easy",
-   "q": "Convert the binary number 1011 into decimal.",
-   "ans": "1011 = 1×8 + 0×4 + 1×2 + 1×1 = 8 + 0 + 2 + 1 = 11 in decimal.",
+   "q": "Define Information Technology. Name its two main components.",
+   "ans": "Information Technology (IT) is the use of computers and telecommunication equipment to collect, process, store, retrieve and transmit information. Its two main components are computer technology (hardware and software that process and store information) and communication technology (networks and devices that send information from one place to another).",
    "status": "draft"
   },
   {
    "id": "SC11-C1-S02",
    "ch": 1,
-   "sec": "1.2",
+   "sec": "1.1",
    "page": 0,
-   "diff": "medium",
-   "q": "What is a truth table? Write the truth table of the OR gate.",
-   "ans": "A truth table lists every possible combination of inputs and the resulting output of a logic gate. For a two-input OR gate: 0,0→0; 0,1→1; 1,0→1; 1,1→1. The output is 1 if at least one input is 1.",
+   "diff": "easy",
+   "q": "Differentiate between data and information with an example.",
+   "ans": "Data are raw, unorganised facts and figures, e.g. the marks of students in different subjects. Information is data that has been processed into a meaningful and useful form, e.g. a result sheet showing each student's total, percentage and grade. Data is the input of processing; information is its output.",
    "status": "draft"
   },
   {
    "id": "SC11-C1-S03",
    "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "How is a bar code reader used in a superstore?",
+   "ans": "Each product carries a bar code (a pattern of dark bars and spaces that stands for a number). At the checkout the bar code reader shines light on it and reads the reflected pattern. The computer looks up the code in its database, shows the item's name and price, adds it to the customer's bill and reduces the stock record. This makes billing fast and accurate and keeps inventory up to date.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write three uses of information technology in banking.",
+   "ans": "(i) ATMs let customers withdraw cash and check balances at any time. (ii) Online and mobile banking allow funds transfer and bill payment from home. (iii) Computers keep customer accounts, calculate interest and process cheques quickly (e.g. MICR reading of cheques). Electronic funds transfer (EFT) also moves money between banks instantly.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Give three uses of information technology in education.",
+   "ans": "(i) Computer-aided instruction (CAI) and educational software help students learn at their own pace. (ii) Distance and online learning let students attend lectures and submit work over the Internet. (iii) Schools use computers for admissions, attendance, timetables and preparing results. Students also use the Internet for research.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S06",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe any three abuses of information technology.",
+   "ans": "(i) Software piracy: illegal copying and selling of copyrighted software. (ii) Hacking: unauthorised entry into computer systems to steal or damage data. (iii) Spreading computer viruses that destroy data. Other abuses include online fraud, identity theft and invasion of privacy by misusing personal data.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S07",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by invasion of privacy in the context of IT?",
+   "ans": "Organisations store large amounts of personal data such as names, addresses, phone numbers, bank and medical records. Invasion of privacy means collecting, using, selling or disclosing such personal information without the person's permission, e.g. leaking customer records or tracking someone's online activities. It can lead to fraud, harassment and loss of trust.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S08",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between hardcopy and softcopy.",
+   "ans": "Hardcopy is output printed on paper or film by a printer or plotter; it is permanent, can be read without a computer and can be carried easily. Softcopy is output shown on a monitor or heard through speakers; it is temporary, needs a computer to view, but can be edited and sent electronically without paper.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S09",
+   "ch": 1,
    "sec": "1.4",
    "page": 0,
    "diff": "medium",
-   "q": "Differentiate between a LAN and a WAN.",
-   "ans": "A LAN (Local Area Network) covers a small area such as a room, building or campus, is privately owned and has high speed. A WAN (Wide Area Network) covers a large geographical area such as a country or the whole world (e.g. the Internet), often uses public/leased lines and is generally slower than a LAN.",
+   "q": "Name two hardcopy output devices and two softcopy output devices.",
+   "ans": "Hardcopy output devices: printer (e.g. laser or dot-matrix printer) and plotter. Softcopy output devices: monitor (CRT or LCD) and speakers / multimedia projector. Hardcopy devices produce permanent output on paper; softcopy devices give temporary output.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S10",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between hardware and software.",
+   "ans": "Hardware is the physical, touchable equipment of a computer, such as the keyboard, monitor, CPU, memory and printer. Software is a set of programs (instructions) that tells the hardware what to do, such as Windows, MS Word and antivirus programs; it cannot be touched. Hardware cannot work without software, and software needs hardware to run on.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S11",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the full forms of: OCR, GUI, SVGA, CRT, BIOS.",
+   "ans": "OCR — Optical Character Recognition.\nGUI — Graphical User Interface.\nSVGA — Super Video Graphics Array.\nCRT — Cathode Ray Tube.\nBIOS — Basic Input Output System.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C1-S12",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the full forms of: MICR, OMR, ALU, ROM, LAN, WWW.",
+   "ans": "MICR — Magnetic Ink Character Recognition.\nOMR — Optical Mark Recognition (Reader).\nALU — Arithmetic Logic Unit.\nROM — Read Only Memory.\nLAN — Local Area Network.\nWWW — World Wide Web.",
    "status": "draft"
   },
   {
@@ -551,19 +1967,19 @@
    "ch": 2,
    "sec": "2.1",
    "page": 0,
-   "diff": "medium",
-   "q": "Name and define the four pillars of computational thinking.",
-   "ans": "(1) Decomposition — breaking a problem into smaller parts. (2) Pattern recognition — finding similarities or trends among problems. (3) Abstraction — focusing on important details and ignoring the rest. (4) Algorithm design — writing step-by-step instructions to solve the problem. Together they help solve problems in a way a computer can carry out.",
+   "diff": "easy",
+   "q": "Describe the main groups of keys on a computer keyboard.",
+   "ans": "(i) Alphanumeric (typing) keys: letters, digits and symbols, with Space, Enter, Shift and Backspace. (ii) Function keys F1–F12 that perform special tasks set by programs. (iii) Cursor-control keys: arrow keys, Home, End, Page Up, Page Down. (iv) Numeric keypad for fast entry of numbers. (v) Special/modifier keys such as Ctrl, Alt, Esc, Delete and Insert.",
    "status": "draft"
   },
   {
    "id": "SC11-C2-S02",
    "ch": 2,
-   "sec": "2.2",
+   "sec": "2.1",
    "page": 0,
    "diff": "easy",
-   "q": "Write any three characteristics of a good algorithm.",
-   "ans": "A good algorithm has clearly defined inputs and outputs; each step is precise and unambiguous; it is finite (ends after a limited number of steps); it is effective (every step can actually be carried out); and it is general enough to solve all cases of the problem.",
+   "q": "What is a mouse? Describe its common operations.",
+   "ans": "A mouse is a pointing input device that is moved on a flat surface to move a pointer on the screen. Common operations: (i) click — press and release the left button to select an item; (ii) double-click — press twice quickly to open a file or program; (iii) right-click — opens a shortcut menu; (iv) drag and drop — hold the button while moving to move an item. Types include mechanical (ball), optical and wireless mice.",
    "status": "draft"
   },
   {
@@ -572,38 +1988,178 @@
    "sec": "2.2",
    "page": 0,
    "diff": "medium",
-   "q": "Write an algorithm to find the sum and average of three numbers.",
-   "ans": "Step 1: Start. Step 2: Input the three numbers A, B and C. Step 3: Sum = A + B + C. Step 4: Average = Sum / 3. Step 5: Print Sum and Average. Step 6: Stop.",
+   "q": "What is a scanner? Name its types.",
+   "ans": "A scanner is an input device that converts pictures, photographs or printed documents on paper into digital images that a computer can store, display and edit. Types: (i) flatbed scanner, where the page is placed on a glass plate; (ii) hand-held scanner, which is moved by hand over the page; (iii) sheet-fed scanner, which pulls pages through rollers; (iv) drum scanner, used for very high quality images.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S04",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is OCR? Write two of its uses.",
+   "ans": "OCR (Optical Character Recognition) is a technology in which a scanner reads printed or typed characters and software recognises their shapes and converts them into editable text that can be used in a word processor. Uses: (i) converting printed books and documents into editable digital text; (ii) reading utility bills, passports and forms automatically, saving data-entry time.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between OCR and OMR.",
+   "ans": "OCR (Optical Character Recognition) reads the shapes of printed or typed characters and converts them into editable text. OMR (Optical Mark Recognition) only detects the presence or absence of pencil or pen marks in fixed positions on a form; it is used for marking MCQ answer sheets, surveys and ballot papers. OCR understands characters; OMR only senses marks.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is MICR? Where is it used and why?",
+   "ans": "MICR (Magnetic Ink Character Recognition) is an input method in which characters printed with special ink containing iron oxide are magnetised and read by an MICR reader. It is used mainly by banks to read the cheque number, bank/branch code and account number printed at the bottom of cheques. It is fast and accurate, and the characters can be read even if stamped or written over, which helps prevent forgery.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between impact and non-impact printers with examples.",
+   "ans": "Impact printers print by physically striking a print head or hammer against an inked ribbon and the paper. They are noisy, slower, can print carbon copies; e.g. dot-matrix, daisy-wheel and line printers. Non-impact printers form characters without striking the paper, using ink spray, laser and toner, or heat. They are quiet, faster and give better quality; e.g. inkjet, laser and thermal printers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a plotter? Name its two types.",
+   "ans": "A plotter is a hardcopy output device that draws high-quality line drawings, graphs, maps and engineering or architectural designs on large sheets of paper, usually with pens. Types: (i) flatbed plotter, in which the paper lies flat and the pens move over it; (ii) drum plotter, in which the paper is wrapped on a rotating drum while the pens move across it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "How does an inkjet printer work?",
+   "ans": "An inkjet printer is a non-impact printer. Its print head has many tiny nozzles that spray very small droplets of ink onto the paper as the head moves across the page, forming characters and images out of dots. Colour inkjet printers use cyan, magenta, yellow and black ink cartridges. They are quiet and cheap to buy and give good colour output, but ink is costly.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S10",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between CRT and flat-panel (LCD) monitors.",
+   "ans": "A CRT monitor uses a cathode ray tube in which an electron gun fires beams onto a phosphor-coated screen; it is large, heavy, uses more power and emits more heat. An LCD (flat-panel) monitor uses liquid crystals between glass plates lit from behind; it is thin, light, uses less power and gives less screen flicker, so it has replaced CRT monitors.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-S11",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by the resolution of a monitor? What are VGA and SVGA?",
+   "ans": "Resolution is the number of pixels a monitor displays horizontally and vertically, e.g. 1024 × 768; higher resolution gives a sharper image. VGA (Video Graphics Array) is a display standard of 640 × 480 pixels with 16 colours (256 at lower resolution). SVGA (Super VGA) is an improved standard starting at 800 × 600 pixels with many more colours.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-S01",
    "ch": 3,
-   "sec": "3.2",
+   "sec": "3.1",
    "page": 0,
    "diff": "easy",
-   "q": "Differentiate between a constant and a variable.",
-   "ans": "A variable is a named storage location whose value can change while the program runs (e.g. age = 15, later age = 16). A constant is a value that does not change during the program (e.g. PI = 3.14). Variables hold changing data; constants hold fixed data.",
+   "q": "What is the CPU? Name its main parts.",
+   "ans": "The CPU (Central Processing Unit) is the 'brain' of the computer that interprets and executes program instructions and controls all other parts. Its main parts are: (i) the Arithmetic Logic Unit (ALU), which performs calculations and comparisons; (ii) the Control Unit (CU), which fetches and decodes instructions and directs the other units; (iii) registers, small high-speed storage locations inside the CPU.",
    "status": "draft"
   },
   {
    "id": "SC11-C3-S02",
    "ch": 3,
-   "sec": "3.4",
+   "sec": "3.1",
    "page": 0,
    "diff": "medium",
-   "q": "Write a Python program that reads a number and prints whether it is positive, negative or zero.",
-   "ans": "```\nn = int(input(\"Enter a number: \"))\nif n > 0:\n    print(\"Positive\")\nelif n < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")\n```\nThe if-elif-else statement selects one of the three messages based on the value of n.",
+   "q": "Describe the functions of the Arithmetic Logic Unit.",
+   "ans": "The ALU performs (i) arithmetic operations: addition, subtraction, multiplication and division; (ii) logical operations: comparisons such as equal to, greater than and less than, and logical AND, OR, NOT. It takes operands from registers, performs the operation as directed by the control unit, and places the result in a register such as the accumulator; it also sets flags (e.g. zero, carry).",
    "status": "draft"
   },
   {
    "id": "SC11-C3-S03",
    "ch": 3,
-   "sec": "3.5",
+   "sec": "3.1",
    "page": 0,
    "diff": "medium",
-   "q": "What is a loop? Differentiate between a for loop and a while loop.",
-   "ans": "A loop is a control structure that repeats a block of statements. A for loop repeats a known, fixed number of times, usually over a range or sequence. A while loop repeats as long as a given condition remains true and is used when the number of repetitions is not known in advance.",
+   "q": "Write the functions of the Control Unit.",
+   "ans": "(i) It fetches instructions from main memory one by one. (ii) It decodes (interprets) each instruction to find what operation is required. (iii) It sends control signals to the ALU, memory and input/output devices so that the instruction is executed. (iv) It controls the timing and flow of data between the CPU, memory and other devices. It does not itself process data.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are registers? Name any four registers.",
+   "ans": "Registers are small, very fast storage locations inside the CPU that temporarily hold data, instructions and addresses during processing. Examples: (i) Program Counter (PC): address of the next instruction; (ii) Instruction Register (IR): the current instruction; (iii) Memory Address Register (MAR): address of the memory location being accessed; (iv) Memory Buffer/Data Register (MBR/MDR): data read from or written to memory; also the Accumulator (AC).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between MAR and MBR.",
+   "ans": "The Memory Address Register (MAR) holds the address of the memory location that is to be read from or written to; it is connected to the address bus. The Memory Buffer Register (MBR, also called MDR) holds the actual data or instruction that has just been read from memory or is about to be written to memory; it is connected to the data bus.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a bus? Name its types.",
+   "ans": "A bus is a set of parallel electrical lines (wires) that carries signals between the CPU, memory and input/output devices. Types: (i) data bus, which carries data and instructions in both directions; (ii) address bus, which carries memory or device addresses from the CPU (one direction); (iii) control bus, which carries control and timing signals such as memory read, memory write and interrupt.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is the address bus unidirectional while the data bus is bidirectional?",
+   "ans": "Only the CPU decides which memory location or device it wants to use, so addresses always travel from the CPU to memory and devices; hence the address bus is unidirectional. Data, however, must move both ways: from memory or input devices to the CPU when reading, and from the CPU to memory or output devices when writing; hence the data bus is bidirectional.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by the fetch-execute cycle?",
+   "ans": "The fetch-execute (machine or instruction) cycle is the basic sequence of steps the CPU repeats for every instruction: (i) fetch: the instruction at the address in the program counter is brought from memory into the instruction register and the PC is incremented; (ii) decode: the control unit interprets the instruction; (iii) execute: the operation is performed (e.g. by the ALU) and the result stored. The cycle then repeats for the next instruction.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-S09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "If a CPU executes one instruction every 2 nanoseconds, how many instructions can it execute in one second?",
+   "ans": "Time per instruction = 2 ns = 2 × 10⁻⁹ s. Instructions per second = 1 ÷ (2 × 10⁻⁹) = 5 × 10⁸ = 500,000,000 instructions per second (500 MIPS).",
    "status": "draft"
   },
   {
@@ -611,29 +2167,139 @@
    "ch": 4,
    "sec": "4.1",
    "page": 0,
-   "diff": "medium",
-   "q": "Define mean, median and mode.",
-   "ans": "Mean is the arithmetic average, found by adding all values and dividing by their number. Median is the middle value when the data is arranged in order (the average of the two middle values if the count is even). Mode is the value that appears most often in the data set.",
+   "diff": "easy",
+   "q": "Differentiate between RAM and ROM.",
+   "ans": "RAM (Random Access Memory) is read-write memory that holds the programs and data currently in use; it is volatile, so its contents are lost when power is switched off. ROM (Read Only Memory) holds permanent instructions written by the manufacturer, such as the BIOS start-up program; it can only be read by normal programs and is non-volatile.",
    "status": "draft"
   },
   {
    "id": "SC11-C4-S02",
    "ch": 4,
-   "sec": "4.3",
+   "sec": "4.1",
    "page": 0,
    "diff": "medium",
-   "q": "Why is data visualisation useful? Give two examples of charts and their use.",
-   "ans": "Data visualisation presents data as pictures (charts/graphs) so that patterns, trends and comparisons can be understood quickly and clearly. Examples: a bar chart compares quantities across categories (e.g. marks of students); a line graph shows change over time (e.g. temperature during a day). A pie chart shows how a whole is divided into parts.",
+   "q": "Name the types of ROM and state one feature of each.",
+   "ans": "(i) Mask ROM: contents written at the factory and cannot be changed. (ii) PROM (Programmable ROM): blank when made and can be programmed only once by the user with a special device. (iii) EPROM (Erasable PROM): can be erased by ultraviolet light and reprogrammed. (iv) EEPROM (Electrically Erasable PROM): can be erased and rewritten electrically; flash memory is a type of EEPROM.",
    "status": "draft"
   },
   {
    "id": "SC11-C4-S03",
    "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is cache memory? Why is it used?",
+   "ans": "Cache memory is a small, very fast memory (usually SRAM) placed between the CPU and main memory (RAM), often built into the processor. It keeps copies of the instructions and data that the CPU uses most often. Because the CPU is much faster than RAM, it would otherwise wait for data; with cache, most data is found in the fast cache, so overall processing speed increases.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between primary and secondary storage.",
+   "ans": "Primary storage (main memory: RAM and ROM) is directly accessed by the CPU; it is fast, costly and of limited capacity, and RAM is volatile. Secondary storage (hard disk, CD/DVD, flash drive, tape) is not directly accessed by the CPU; it is slower and cheaper per byte, has large capacity and stores data permanently (non-volatile).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S05",
+   "ch": 4,
    "sec": "4.2",
    "page": 0,
    "diff": "medium",
-   "q": "What is a controlled variable in an experiment? Why is it important?",
-   "ans": "A controlled variable is a factor that is kept the same throughout an experiment so that it does not affect the result. It is important because keeping all other factors constant ensures that any change in the dependent variable is caused only by the independent variable, making the experiment fair and its results reliable.",
+   "q": "Why is secondary storage needed? Give two examples.",
+   "ans": "Secondary storage is needed because main memory (RAM) is volatile and loses its contents when the computer is switched off, and its capacity is limited and costly. Secondary storage keeps programs and data permanently, in large amounts, at low cost, and allows data to be backed up and carried to other computers. Examples: hard disk and USB flash drive (also CD/DVD and magnetic tape).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S06",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between sequential access and direct access storage.",
+   "ans": "In sequential access, data is read in the order in which it was stored; to reach a record all the records before it must be passed, as on magnetic tape, so access is slow. In direct (random) access, any record can be reached directly using its address without reading the others, as on a hard disk, CD or flash drive, so access is fast.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are tracks and sectors on a magnetic disk?",
+   "ans": "The surface of a magnetic disk is divided into concentric circles called tracks, on which data is recorded. Each track is further divided into pie-shaped (arc) parts called sectors; a sector is the smallest unit of storage that is read or written, commonly 512 bytes. Formatting a disk creates its tracks and sectors. The same track on all surfaces of a hard disk forms a cylinder.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "How is data stored and read on an optical disc?",
+   "ans": "On an optical disc (CD, DVD, Blu-ray) data is recorded along a spiral track as tiny pits (depressions) and lands (flat areas) using a laser. When reading, a low-power laser beam is shone on the track; lands reflect the light strongly and pits scatter it, and a sensor converts these changes in reflection into 0s and 1s.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S09",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between CD-ROM, CD-R and CD-RW.",
+   "ans": "CD-ROM (Compact Disc Read Only Memory): data is written at the factory and can only be read. CD-R (CD-Recordable): the user can write data once using a CD writer, then it can be read many times. CD-RW (CD-ReWritable): data can be written, erased and rewritten many times. A CD holds about 700 MB.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S10",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write any three advantages of a USB flash drive.",
+   "ans": "(i) It is small, light and easy to carry. (ii) It has no moving parts, so it is durable and accesses data quickly. (iii) It is plug-and-play: it connects to any USB port without a separate power supply. It also offers large capacity (many gigabytes) at low cost and can be rewritten many times.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S11",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is BIOS? Write its functions.",
+   "ans": "BIOS (Basic Input Output System) is a set of programs stored in ROM/flash memory on the motherboard. Functions: (i) it performs the Power-On Self-Test (POST) to check hardware such as RAM, keyboard and disk drives when the computer is switched on; (ii) it runs the bootstrap loader, which finds the operating system on a disk and loads it into RAM; (iii) it provides basic routines for communication between the OS and hardware devices.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S12",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write the units of memory from bit to terabyte and the relation between them.",
+   "ans": "Bit: a single binary digit (0 or 1).\n4 bits = 1 nibble; 8 bits = 1 byte.\n1 kilobyte (KB) = 1024 bytes.\n1 megabyte (MB) = 1024 KB.\n1 gigabyte (GB) = 1024 MB.\n1 terabyte (TB) = 1024 GB.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S13",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What are SIMM and DIMM? Differentiate between them.",
+   "ans": "SIMM (Single In-line Memory Module) and DIMM (Dual In-line Memory Module) are small circuit boards carrying RAM chips that plug into memory slots on the motherboard. On a SIMM the contacts on the two sides of the board are connected together, so it has one set of signals and a 32-bit data path; it was used in older computers. A DIMM has separate contacts on each side, giving a 64-bit data path, so it transfers more data at a time; modern computers use DIMMs (e.g. DDR modules).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-S14",
+   "ch": 4,
+   "sec": "4.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "Convert 4 GB into kilobytes and into bytes.",
+   "ans": "4 GB = 4 × 1024 MB = 4096 MB.\n4096 MB = 4096 × 1024 KB = 4,194,304 KB.\n4,194,304 KB = 4,194,304 × 1024 bytes = 4,294,967,296 bytes (= 2³² bytes).",
    "status": "draft"
   },
   {
@@ -641,59 +2307,169 @@
    "ch": 5,
    "sec": "5.1",
    "page": 0,
-   "diff": "medium",
-   "q": "What is the Internet of Things (IoT)? Give two everyday examples.",
-   "ans": "The Internet of Things is a network of physical devices fitted with sensors and software that connect to the Internet to collect and exchange data, often working automatically. Examples: a smart watch that sends health data to a phone; a smart home system where lights, fans or a thermostat are controlled remotely; smart electricity meters.",
+   "diff": "easy",
+   "q": "Differentiate between system software and application software.",
+   "ans": "System software controls and manages the computer hardware and provides a platform for other programs, e.g. operating systems (Windows, Linux), language translators and utility programs. Application software is designed to perform specific tasks for the user, e.g. MS Word for word processing, MS Excel for spreadsheets, and payroll or inventory programs. Application software runs on top of system software.",
    "status": "draft"
   },
   {
    "id": "SC11-C5-S02",
    "ch": 5,
-   "sec": "5.2",
+   "sec": "5.1",
    "page": 0,
    "diff": "medium",
-   "q": "Write any three features of blockchain technology.",
-   "ans": "Blockchain is decentralised — copies of the ledger are kept on many computers rather than one central server; it is transparent — all participants can see the recorded transactions; and it is tamper-resistant/secure — each block is cryptographically linked to the previous one, so changing one record would break the chain. It is also append-only, meaning records can be added but not easily altered.",
+   "q": "What are utility programs? Give two examples.",
+   "ans": "Utility programs are system software that perform maintenance and housekeeping tasks to keep the computer working efficiently. Examples: (i) antivirus programs that detect and remove viruses; (ii) disk defragmenter that rearranges file fragments for faster access. Others include disk cleanup, backup software and file compression programs (e.g. WinZip).",
    "status": "draft"
   },
   {
    "id": "SC11-C5-S03",
    "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a compiler and an interpreter.",
+   "ans": "A compiler translates the whole source program into machine code (object program) in one go; errors are listed after compilation, and the object program can then run many times without the compiler, so execution is fast (e.g. C compiler). An interpreter translates and executes the program one statement at a time; it stops at the first error, needs to translate every time the program runs, so execution is slower (e.g. BASIC, Python).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a language translator? Name its types.",
+   "ans": "A language translator is system software that converts a program written in assembly or a high-level language (source code) into machine language (object code) that the computer can understand. Types: (i) assembler (assembly language to machine code); (ii) compiler (whole high-level program at once); (iii) interpreter (high-level program line by line).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Define operating system. Give two examples.",
+   "ans": "An operating system (OS) is the most important system software. It manages all hardware and software resources of the computer, acts as an interface between the user and the hardware, and provides an environment in which application programs run. Examples: Microsoft Windows and Linux (also UNIX, macOS, MS-DOS, Android).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S06",
+   "ch": 5,
    "sec": "5.3",
    "page": 0,
    "diff": "medium",
-   "q": "Name any three stakeholders in an AI system and their concern.",
-   "ans": "Developers/engineers — who build the system and are concerned with its accuracy and fairness; users — who use the system and are concerned with its usefulness, safety and privacy; and society/regulators — who are concerned with the ethical, legal and social impact of the system. Businesses that deploy AI are also stakeholders, concerned with cost and benefit.",
+   "q": "Write any three functions of an operating system.",
+   "ans": "(i) Processor (process) management: decides which program uses the CPU and for how long. (ii) Memory management: allocates and frees main memory for programs. (iii) File management: creates, saves, copies, deletes and organises files and folders on disks. It also manages input/output devices, provides security through passwords, and provides a user interface.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S07",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between multitasking and multiprocessing operating systems.",
+   "ans": "A multitasking operating system allows a single CPU to run several programs (tasks) at the same time by switching rapidly among them, so they appear to run together, e.g. Windows. A multiprocessing operating system uses two or more CPUs (processors) in one computer, so different programs or parts of a program actually run at the same time on different processors, giving more speed and reliability.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-S08",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a GUI? Write two of its advantages.",
+   "ans": "A GUI (Graphical User Interface) is a user interface in which the user interacts with the computer through graphical elements such as windows, icons, menus and buttons, using a pointing device like a mouse (WIMP). Advantages: (i) it is easy to learn and use because commands need not be memorised; (ii) several programs can be seen and used at the same time in different windows. Example: Microsoft Windows.",
    "status": "draft"
   },
   {
    "id": "SC11-C6-S01",
    "ch": 6,
-   "sec": "6.2",
+   "sec": "6.1",
    "page": 0,
-   "diff": "medium",
-   "q": "What is meant by the ethical use of information?",
-   "ans": "The ethical use of information means using information honestly and responsibly: giving proper credit to sources (avoiding plagiarism), respecting copyright and intellectual property, protecting other people's privacy, not spreading false or harmful information, and using data only for lawful and fair purposes.",
+   "diff": "easy",
+   "q": "What is data communication? Name its basic components.",
+   "ans": "Data communication is the exchange of data between two devices through some transmission medium such as a cable or radio waves. Its basic components are: (i) message (the data to be sent); (ii) sender; (iii) receiver; (iv) transmission medium (the path); (v) protocol (rules that govern the communication).",
    "status": "draft"
   },
   {
    "id": "SC11-C6-S02",
    "ch": 6,
-   "sec": "6.1",
+   "sec": "6.2",
    "page": 0,
-   "diff": "medium",
-   "q": "Write any three ways to protect your information privacy online.",
-   "ans": "Use strong, unique passwords and change them regularly; do not share personal details (address, phone, passwords) with unknown websites or people; adjust privacy settings on social media; avoid clicking suspicious links or downloading unknown files; and use secure (https) websites and two-factor authentication.",
+   "diff": "easy",
+   "q": "Differentiate between analog and digital signals.",
+   "ans": "An analog signal is a continuous wave whose value changes smoothly over time and can take any value in a range, e.g. human voice on a telephone line. A digital signal is discrete; it has only a limited number of levels, usually two (0 and 1), and changes in steps, e.g. data inside a computer. Digital signals are less affected by noise; analog signals are distorted more easily.",
    "status": "draft"
   },
   {
    "id": "SC11-C6-S03",
    "ch": 6,
-   "sec": "6.3",
+   "sec": "6.2",
    "page": 0,
    "diff": "medium",
-   "q": "Write one positive and one negative impact of connectivity (the Internet) on society.",
-   "ans": "Positive: connectivity gives quick access to information, online education, communication across the world and new business and job opportunities. Negative: it can cause loss of privacy, spread of misinformation, cyberbullying and addiction, and it widens the gap between those with and without access (the digital divide).",
+   "q": "What is a modem? Why is it needed?",
+   "ans": "A modem (modulator-demodulator) is a device that converts digital signals from a computer into analog signals for transmission over telephone lines (modulation), and converts the received analog signals back into digital form (demodulation). It is needed because computers produce digital data while ordinary telephone lines were designed to carry analog (voice) signals.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between modulation and demodulation.",
+   "ans": "Modulation is the process of converting digital data into an analog signal by changing a property (amplitude, frequency or phase) of a carrier wave, so that it can travel over an analog medium; it is done at the sending end. Demodulation is the reverse process of extracting the original digital data from the received modulated analog signal; it is done at the receiving end.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S05",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "Describe simplex, half-duplex and full-duplex modes with an example of each.",
+   "ans": "Simplex: data flows in one direction only, e.g. radio/TV broadcast, keyboard to computer. Half-duplex: data flows in both directions but only one direction at a time, e.g. walkie-talkie. Full-duplex: data flows in both directions at the same time, e.g. telephone conversation.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between synchronous and asynchronous transmission.",
+   "ans": "In asynchronous transmission data is sent one character (byte) at a time; each character has a start bit and one or more stop bits, and gaps between characters can be irregular. It is simple and cheap but slower, e.g. keyboard to computer. In synchronous transmission data is sent as continuous blocks (frames) of characters with no start/stop bits per character; sender and receiver are kept in step by a common clock/synchronising characters. It is faster and efficient, used between computers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S07",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a communication medium? Classify it with examples.",
+   "ans": "A communication medium (channel) is the physical path through which data travels from sender to receiver. It is classified as: (i) guided (wired) media, in which signals travel along a solid path, e.g. twisted-pair cable, coaxial cable and fibre-optic cable; (ii) unguided (wireless) media, in which signals travel through air or space, e.g. radio waves, microwaves, satellite and infrared.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S08",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three advantages of fibre-optic cable.",
+   "ans": "(i) Very high bandwidth, so it carries huge amounts of data at very high speed. (ii) Signals (light) are not affected by electromagnetic interference or noise. (iii) Very low signal loss, so data travels long distances without repeaters; it is also thin, light and difficult to tap, which gives better security.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-S09",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "hard",
+   "q": "How does communication through a satellite take place?",
+   "ans": "A communication satellite is placed in geostationary orbit about 36,000 km above the equator, so it appears fixed relative to the Earth. A ground (earth) station sends microwave signals up to the satellite (uplink). The satellite's transponder receives, amplifies and changes the frequency of the signal and sends it back to another earth station (downlink). In this way signals cover very large distances, e.g. TV broadcasts and international calls.",
    "status": "draft"
   },
   {
@@ -702,212 +2478,669 @@
    "sec": "7.1",
    "page": 0,
    "diff": "easy",
-   "q": "What is digital literacy? Why is it important for students?",
-   "ans": "Digital literacy is the ability to use digital devices, software and the Internet to find, evaluate, create and share information effectively, safely and responsibly. It is important for students because it helps them learn and do research online, judge whether information is reliable, communicate and present their work, stay safe from online dangers, and prepare for study and jobs in a digital world.",
+   "q": "Define computer network. Write any two advantages of networking.",
+   "ans": "A computer network is a group of two or more computers and other devices connected through communication media so that they can share data and resources. Advantages: (i) resource sharing — printers, scanners, files and Internet connection can be shared; (ii) communication — users can exchange messages and files through e-mail and chat. Data can also be stored centrally and backed up easily.",
    "status": "draft"
   },
   {
    "id": "SC11-C7-S02",
    "ch": 7,
-   "sec": "7.2",
+   "sec": "7.1",
    "page": 0,
    "diff": "medium",
-   "q": "Write any three advanced search techniques that give better results.",
-   "ans": "Use double quotation marks for an exact phrase (\"solar system\"); use a minus sign to exclude a word (jaguar -car); use site: to search within one website (site:gov.pk); use specific keywords instead of long sentences; and use filters such as date, file type or region to narrow the results.",
+   "q": "Differentiate between LAN and WAN.",
+   "ans": "A LAN (Local Area Network) connects computers in a small area such as a room, building or campus; it is privately owned, has high data rates and few errors, and is cheap to set up. A WAN (Wide Area Network) connects computers across cities, countries or continents using telephone lines, microwave or satellite links; it has lower speed, more errors and high cost, and is often owned by many organisations. The Internet is a WAN.",
    "status": "draft"
   },
   {
    "id": "SC11-C7-S03",
    "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a MAN? Write its limitations.",
+   "ans": "A MAN (Metropolitan Area Network) is a network that covers a city or a large town, connecting several LANs, e.g. a cable TV network or the network of a bank's branches within a city. Limitations: (i) it is more costly and complex to set up and maintain than a LAN; (ii) it is slower and more prone to errors than a LAN; (iii) security is harder to manage because data travels over a larger area.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S04",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is network topology? Name any four topologies.",
+   "ans": "Network topology is the physical or logical arrangement (layout) of computers, cables and other devices in a network, i.e. how the nodes are connected to one another. Common topologies are bus, star, ring and mesh; tree (hierarchical) and hybrid topologies are combinations of these.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write two advantages and two disadvantages of star topology.",
+   "ans": "Advantages: (i) if one computer or its cable fails, the rest of the network keeps working; (ii) it is easy to add or remove computers and to find faults. Disadvantages: (i) if the central hub/switch fails, the whole network stops; (ii) it needs more cable than a bus topology because each computer has its own cable to the centre.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S06",
+   "ch": 7,
    "sec": "7.3",
    "page": 0,
    "diff": "medium",
-   "q": "What should be kept in mind when designing a questionnaire to collect data?",
-   "ans": "Questions should be clear, simple and unambiguous; they should relate directly to the aim of the survey; avoid leading or biased questions; use a mix of closed (yes/no, multiple-choice) and a few open questions; keep it short; and respect privacy by not asking for unnecessary personal information. The sample of people chosen should fairly represent the group being studied.",
+   "q": "Differentiate between a hub and a switch.",
+   "ans": "Both connect computers in a star LAN. A hub is a simple device that receives data on one port and sends (broadcasts) it to all other ports, so all computers share the bandwidth and collisions are more frequent. A switch is an intelligent device that reads the destination (MAC) address of each frame and sends it only to the port of the destination computer, so it is faster, reduces traffic and is more secure.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a bridge and a router.",
+   "ans": "A bridge connects two LAN segments of the same type and filters traffic using physical (MAC) addresses; it works at the data link layer and keeps local traffic within each segment. A router connects two or more different networks (e.g. a LAN to the Internet), uses logical (IP) addresses to forward packets and selects the best path for them; it works at the network layer. A gateway connects networks that use different protocols.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S08",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "q": "Differentiate between broadcast and point-to-point networks.",
+   "ans": "In a broadcast network all machines share a single communication channel; a packet sent by any machine is received by all, and an address field tells which machine it is for — the others ignore it. Small, local networks (e.g. a bus LAN, wireless LAN) are usually broadcast. In a point-to-point network there are many separate connections between pairs of machines; a packet may pass through intermediate machines, and routing is needed to find a path. Large networks (WANs) are usually point-to-point.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-S09",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the OSI model? Name its seven layers.",
+   "ans": "The OSI (Open Systems Interconnection) reference model, developed by the International Organization for Standardization (ISO), is a framework that divides network communication into seven layers, each with specific functions, so that equipment from different vendors can communicate. Layers from bottom to top: 1. Physical, 2. Data Link, 3. Network, 4. Transport, 5. Session, 6. Presentation, 7. Application.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is the Internet? Write any three of its uses.",
+   "ans": "The Internet is a worldwide network of millions of computer networks connected together, which communicate using the TCP/IP protocols. Uses: (i) communication through e-mail, chat and video calls; (ii) searching information on the World Wide Web for study and research; (iii) online shopping, banking and bill payment. It is also used for downloading software, e-learning and entertainment.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S02",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between the Internet and the World Wide Web.",
+   "ans": "The Internet is the global network itself — the hardware, cables, routers and computers connected using TCP/IP. The World Wide Web (WWW) is one service that runs on the Internet: a huge collection of linked web pages (hypertext documents) stored on web servers and viewed with a browser using HTTP. E-mail, FTP and chat are other Internet services, so the WWW is only a part of the Internet.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a URL? Explain its parts with an example.",
+   "ans": "A URL (Uniform Resource Locator) is the complete address of a resource (web page or file) on the Internet. Example: https://www.example.com/admissions/form.html\n(i) https — the protocol used to fetch the page; (ii) www.example.com — the domain name of the web server; (iii) /admissions/form.html — the path and file name of the page on that server.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is HTML? Write the basic structure of an HTML document.",
+   "ans": "HTML (HyperText Markup Language) is the language used to create web pages. It uses tags in angle brackets to mark headings, paragraphs, links and images, which the browser displays.\n<html>\n<head>\n<title>My Page</title>\n</head>\n<body>\n<h1>Welcome</h1>\n<p>This is my first web page.</p>\n</body>\n</html>\nThe <head> holds the title; the <body> holds the visible content.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between SMTP and POP3.",
+   "ans": "SMTP (Simple Mail Transfer Protocol) is used to send e-mail: it carries the message from the sender's mail program to the mail server and from one mail server to another. POP3 (Post Office Protocol version 3) is used to receive e-mail: it downloads messages from the mail server to the user's computer, usually removing them from the server. SMTP 'pushes' mail; POP3 'pulls' it.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is a protocol? Write the full forms and uses of TCP/IP, HTTP and FTP.",
+   "ans": "A protocol is a set of rules that computers follow to communicate over a network.\nTCP/IP — Transmission Control Protocol / Internet Protocol: the basic protocols of the Internet; TCP divides data into packets and checks delivery, IP addresses and routes the packets.\nHTTP — HyperText Transfer Protocol: transfers web pages from web servers to browsers.\nFTP — File Transfer Protocol: uploads and downloads files between computers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S07",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is e-mail? Write any three advantages of e-mail.",
+   "ans": "E-mail (electronic mail) is a method of sending and receiving messages and files electronically over the Internet, using an e-mail address such as name@domain.com. Advantages: (i) it is very fast — a message reaches anywhere in the world within seconds; (ii) it is cheap, costing almost nothing per message; (iii) files such as documents and pictures can be attached, and the same message can be sent to many people at once.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S08",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is a computer virus? Write the names of any three viruses.",
+   "ans": "A computer virus is a small malicious program that attaches itself to files or the boot area of a disk, copies itself to other files and computers, and damages or deletes data, slows down the computer or disturbs its working, usually without the user's knowledge. Examples: Brain, Michelangelo, Melissa (also ILOVEYOU and CIH/Chernobyl).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S09",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between a virus and a worm.",
+   "ans": "A virus attaches itself to a host file or boot sector and spreads only when the infected file is run or the infected disk is used, so it needs human action. A worm is a standalone program that does not need a host file; it copies itself automatically from computer to computer over networks (e.g. through e-mail or security holes), using up bandwidth and memory.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S10",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Describe boot sector and file viruses.",
+   "ans": "A boot sector virus infects the boot sector (boot record) of a hard disk or removable disk; it is loaded into memory every time the computer starts from that disk and then infects other disks, e.g. Brain, Michelangelo. A file (program) virus attaches itself to executable files such as .exe and .com; when the infected program is run, the virus becomes active and infects other programs.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S11",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Write any three ways through which viruses spread.",
+   "ans": "(i) Using infected USB flash drives, CDs or other removable disks. (ii) Opening infected e-mail attachments or clicking harmful links. (iii) Downloading infected files, pirated software or games from the Internet. Viruses also spread across computer networks through shared files.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S12",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three symptoms of a virus-infected computer.",
+   "ans": "(i) The computer becomes very slow, hangs or restarts by itself. (ii) Files or folders disappear, become corrupted or change in size. (iii) Strange messages, pictures or sounds appear on the screen. Other signs: programs fail to open, disk space decreases without reason, and the computer fails to boot.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S13",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "easy",
+   "q": "What is antivirus software? Give the names of three antivirus programs.",
+   "ans": "Antivirus software is a utility program that scans memory, disks and files to detect, quarantine and remove computer viruses and other malware, and protects the computer from new infections in real time. Examples: Norton Antivirus, McAfee, Kaspersky (also Avast, AVG, Microsoft Defender).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S14",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Write any three precautions to protect a computer from viruses.",
+   "ans": "(i) Install a good antivirus program and keep it updated; scan USB drives before opening them. (ii) Do not open e-mail attachments or links from unknown senders, and do not download pirated software. (iii) Keep regular backups of important data. Also use a firewall, keep the operating system updated and use strong passwords.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-S15",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why should antivirus software be updated regularly?",
+   "ans": "Antivirus programs recognise viruses mainly by matching their 'signatures' (patterns of code) stored in a virus definition database. New viruses are created every day, and an old database does not contain their signatures, so the antivirus cannot detect them. Regular updates add the signatures of new viruses and improve the scanning engine, keeping protection up to date.",
    "status": "draft"
   }
  ],
  "long": [
   {
-   "id": "SC11-C1-La01",
+   "id": "SC11-C1-L01",
    "ch": 1,
    "sec": "1.2",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Describe the three basic logic gates (AND, OR, NOT) with their symbols and truth tables.",
-   "ans": "A logic gate is an electronic circuit that performs a basic logical operation on one or more binary inputs to produce one binary output. (1) AND gate: output is 1 only when both inputs are 1 (0,0→0; 0,1→0; 1,0→0; 1,1→1); it behaves like multiplication. (2) OR gate: output is 1 when at least one input is 1 (0,0→0; 0,1→1; 1,0→1; 1,1→1); it behaves like addition. (3) NOT gate (inverter): has a single input and gives the opposite output (0→1; 1→0). These gates are the building blocks of all digital circuits, and from them other gates such as NAND, NOR and XOR are made.",
+   "q": "What is Information Technology? Describe its uses in any four fields of life.",
+   "ans": "Information Technology is the use of computer and communication technologies to collect, process, store and distribute information quickly and accurately.\n1. Education: computer-aided instruction, e-books and educational software; online and distance learning; schools keep student records, prepare timetables and results by computer; students search the Internet for research.\n2. Banking and business: ATMs, online banking and electronic funds transfer; computerised accounts, payroll and inventory; e-commerce lets firms sell products online; bar code readers at superstores speed up billing.\n3. Medicine: patient records are kept on computers; diagnostic equipment such as CT scan and MRI is computer-controlled; doctors use the Internet for consultation (telemedicine) and medical research.\n4. Communication: e-mail, video conferencing, mobile phones and social networks let people exchange messages instantly anywhere in the world.\nOther fields: engineering and design (CAD), entertainment, weather forecasting, offices and government (e-governance), and the defence sector.",
    "status": "draft"
   },
   {
-   "id": "SC11-C1-Lb01",
+   "id": "SC11-C1-L02",
    "ch": 1,
-   "sec": "1.5",
-   "page": 0,
-   "diff": "medium",
-   "part": "b",
-   "marks": 8,
-   "kind": "descriptive",
-   "q": "What is cybersecurity? Describe any three common cybersecurity threats and how to guard against them.",
-   "ans": "Cybersecurity is the practice of protecting computers, networks, programs and data from unauthorised access, attack or damage. Common threats: (1) Malware — harmful software such as viruses, worms and ransomware that damage or lock data; guard against it with antivirus software and by not opening unknown files. (2) Phishing — fake emails or websites that trick users into giving passwords or bank details; guard by checking the sender and never sharing credentials. (3) Hacking / unauthorised access — intruders breaking into systems; guard with strong passwords, two-factor authentication, firewalls and regular updates. Encrypting data and taking backups further reduce the harm from attacks.",
-   "status": "draft"
-  },
-  {
-   "id": "SC11-C2-La01",
-   "ch": 2,
-   "sec": "2.1",
+   "sec": "1.3",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is computational thinking? Explain its four main components with an everyday example.",
-   "ans": "Computational thinking is a problem-solving approach that expresses a problem and its solution in steps a computer (or a person) can follow. Its four components, with the example of planning a class party: (1) Decomposition — split the task into parts: invitations, food, venue, music. (2) Pattern recognition — notice that past parties followed similar steps, so reuse what worked. (3) Abstraction — focus on the key details (number of guests, budget) and ignore unimportant ones (colour of plates). (4) Algorithm design — write the ordered steps to organise the party. These skills let us tackle large problems in a structured, reusable way.",
+   "q": "Discuss the abuses of information technology. How can they be prevented?",
+   "ans": "Abuses of IT:\n1. Software piracy: making and selling illegal copies of copyrighted software, which harms software developers.\n2. Hacking: breaking into computer systems without permission to steal, change or destroy data.\n3. Computer viruses: writing and spreading programs that damage data and software.\n4. Computer fraud and cyber crime: stealing money through fake online transactions, credit card fraud and identity theft.\n5. Invasion of privacy: misuse of personal data stored in databases.\n6. Spreading false or harmful material on the Internet, and misuse of social media.\nPrevention:\n• Use strong passwords and user authentication; keep passwords secret.\n• Install and update antivirus software and firewalls.\n• Buy licensed software and respect copyright laws.\n• Encrypt sensitive data and take regular backups.\n• Governments should enforce cyber-crime laws (in Pakistan, the Prevention of Electronic Crimes Act 2016).\n• Educate users about ethical use of computers.",
    "status": "draft"
   },
   {
-   "id": "SC11-C2-Lb01",
+   "id": "SC11-C1-L03",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Define data, information and information technology. Explain hardcopy and softcopy with examples of the devices that produce them.",
+   "ans": "Data: raw facts and figures, such as numbers, names or marks, that have not been processed.\nInformation: processed, organised and meaningful data that helps in decision making, e.g. a mark sheet with totals and grades.\nInformation Technology: the use of computers and telecommunication to collect, process, store and transmit information.\nHardcopy: output that is printed on paper (or film). It is permanent and can be read without a computer, but it cannot be edited and uses paper. Devices: printers (dot-matrix, inkjet, laser) and plotters.\nSoftcopy: output shown on a screen or produced as sound. It is temporary and needs a computer or display to view, but it can be edited, stored and sent electronically. Devices: monitors (CRT, LCD/LED), multimedia projectors and speakers.\nComparison: hardcopy is permanent and portable, softcopy is temporary but flexible and paper-free.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C2-L01",
    "ch": 2,
    "sec": "2.2",
    "page": 0,
    "diff": "medium",
-   "part": "b",
-   "marks": 8,
+   "part": "a",
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is a flowchart? Describe its main symbols and draw a flowchart to check whether a number is even or odd.",
-   "ans": "A flowchart is a diagram that shows the steps of an algorithm using standard symbols joined by arrows. Main symbols: oval — start/stop (terminal); parallelogram — input/output; rectangle — processing; diamond — decision; arrows — flow of control. Flowchart to check even/odd: Start → Input N → compute remainder R = N mod 2 → Decision: is R = 0? → if Yes, print 'Even'; if No, print 'Odd' → Stop. A flowchart makes the logic easy to understand and helps in finding errors before coding.",
+   "q": "What are input devices? Explain keyboard, scanner, OCR and bar code reader.",
+   "ans": "Input devices are hardware used to enter data and instructions into the computer, e.g. keyboard, mouse, scanner, microphone.\n1. Keyboard: the main text-input device. It has alphanumeric keys, function keys (F1–F12), cursor-control keys, a numeric keypad and special keys (Ctrl, Alt, Esc, Enter). Pressing a key sends a code for that character to the computer.\n2. Scanner: converts printed text, pictures and photographs into digital images. Light is reflected from the page and sensed by light-sensitive cells. Types: flatbed, hand-held, sheet-fed and drum scanners.\n3. OCR (Optical Character Recognition): a scanner with OCR software reads printed or typed characters and converts them into editable text, so documents need not be retyped. Used for digitising books, reading bills and passports.\n4. Bar code reader: reads bar codes (patterns of thick and thin bars representing a number) printed on products. It shines light on the code and senses the reflected pattern; the computer finds the product's name and price in its database. Used in superstores, libraries and warehouses for fast, accurate billing and stock control.",
    "status": "draft"
   },
   {
-   "id": "SC11-C3-La01",
-   "ch": 3,
-   "sec": "3.5",
+   "id": "SC11-C2-L02",
+   "ch": 2,
+   "sec": "2.3",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Write a Python program to print the sum of the first N natural numbers using a loop, and explain how it works.",
-   "ans": "```\nN = int(input(\"Enter N: \"))\ntotal = 0\nfor i in range(1, N + 1):\n    total = total + i\nprint(\"Sum =\", total)\n```\nExplanation: the program reads N from the user and sets total to 0. The for loop runs the variable i from 1 up to N (range(1, N+1) gives 1, 2, ... N). On each pass it adds the current value of i to total. After the loop ends, total holds 1 + 2 + ... + N, which is printed. For example, if N = 5, the loop adds 1+2+3+4+5 and prints Sum = 15.",
+   "q": "What is a printer? Differentiate between impact and non-impact printers and explain any two printers of each type.",
+   "ans": "A printer is an output device that produces hardcopy (text and graphics) on paper.\nImpact printers strike the paper through an inked ribbon; they are noisy, slower, can make carbon copies. Non-impact printers form images without striking; they are quiet, faster and give higher quality.\nImpact printers:\n1. Dot-matrix printer: its print head has 9 or 24 pins that strike the ribbon to form characters out of dots. Cheap to run; used for multi-part forms and bills.\n2. Daisy-wheel printer: has a wheel with fully formed characters on its 'petals'; a hammer strikes the required character. Letter-quality text but slow, no graphics.\n(Line printers print a whole line at a time and are used with large computers.)\nNon-impact printers:\n1. Inkjet printer: sprays tiny droplets of ink from nozzles onto paper; good colour quality, low purchase cost.\n2. Laser printer: a laser beam draws the page image on a charged drum, toner powder sticks to the charged areas and is fused onto paper by heat. Fast, very high quality, quiet.\n(Thermal printers use heat on special paper, e.g. in cash registers.)",
    "status": "draft"
   },
   {
-   "id": "SC11-C3-Lb01",
-   "ch": 3,
-   "sec": "3.6",
+   "id": "SC11-C2-L03",
+   "ch": 2,
+   "sec": "2.4",
    "page": 0,
    "diff": "medium",
-   "part": "b",
-   "marks": 8,
+   "part": "a",
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is debugging? Describe the three main types of programming errors with an example of each.",
-   "ans": "Debugging is the process of finding and removing errors (bugs) from a program so that it works correctly. The three main types of errors are: (1) Syntax errors — breaking the grammar rules of the language, e.g. forgetting a colon after an if statement; the program will not run until they are fixed. (2) Runtime errors — errors that occur while the program is running, e.g. dividing by zero or converting letters with int(); the program stops with an error message. (3) Logical errors — the program runs without crashing but gives the wrong result because the logic is wrong, e.g. using + instead of * when calculating an area; these are the hardest to find and are detected by testing with known data. Good practice such as testing, using print statements and reading error messages helps in debugging.",
+   "q": "Explain monitors and plotters as output devices. Describe CRT monitors and the VGA/SVGA display standards.",
+   "ans": "Monitor: the main softcopy output device that displays text, graphics and video on a screen. The image is made of pixels; resolution is the number of pixels across and down.\nCRT monitor: contains a cathode ray tube. An electron gun at the back fires beams of electrons that are deflected to scan the screen line by line. The inside of the screen is coated with phosphor that glows where the beam strikes. Colour CRTs use three guns (red, green, blue). CRTs are bulky, heavy and use more power; flat-panel LCD/LED monitors have largely replaced them.\nDisplay standards: VGA (Video Graphics Array) gives 640 × 480 pixels with 16 colours; SVGA (Super VGA) gives 800 × 600 pixels and more (e.g. 1024 × 768) with thousands to millions of colours. XGA and higher standards give even greater resolution.\nPlotter: a hardcopy output device that draws precise line drawings on large paper with pens. Flatbed plotters keep paper flat while the pen moves; drum plotters roll the paper on a drum. Plotters are used by engineers and architects for building plans, maps, charts and CAD designs that are too large for ordinary printers.",
    "status": "draft"
   },
   {
-   "id": "SC11-C4-La01",
+   "id": "SC11-C3-L01",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is the Central Processing Unit? Explain the functions of its ALU, control unit and registers.",
+   "ans": "The CPU is the main processing part of the computer. It carries out the instructions of programs and controls all other devices. In a microcomputer it is a single chip called the microprocessor. It has three main parts:\n1. Arithmetic Logic Unit (ALU): performs arithmetic operations (+, −, ×, ÷) and logical operations (comparisons such as =, <, > and logic AND, OR, NOT). It receives data from registers, processes it under the direction of the control unit and stores results in the accumulator or other registers.\n2. Control Unit (CU): manages the whole computer. It fetches instructions from memory, decodes them, and generates control and timing signals that tell the ALU, memory and I/O devices what to do and when. It controls the flow of data on the buses.\n3. Registers: very fast, small storage locations inside the CPU used during processing. Important registers: Program Counter (address of next instruction), Instruction Register (current instruction), Memory Address Register, Memory Buffer Register, Accumulator (results) and general-purpose registers.\nThe CPU is connected with main memory and I/O devices by the system bus (data, address and control buses). Its speed is measured in hertz (e.g. GHz).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-L02",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are registers? Describe the different types of registers used in a CPU.",
+   "ans": "Registers are high-speed storage cells built inside the CPU. They hold data, instructions and addresses that the CPU is working on at the moment. They are much faster than main memory but very few in number; their size (e.g. 32-bit or 64-bit) is related to the word size of the processor.\nTypes:\n1. Program Counter (PC): holds the address of the next instruction to be fetched; incremented after each fetch or changed by jump instructions.\n2. Instruction Register (IR): holds the instruction currently being decoded and executed.\n3. Memory Address Register (MAR): holds the address of the memory location to be read or written; connected to the address bus.\n4. Memory Buffer (Data) Register (MBR/MDR): holds the data or instruction read from or to be written into memory; connected to the data bus.\n5. Accumulator (AC): holds one operand and the result of ALU operations.\n6. General-purpose registers: used by programs to store temporary data and intermediate results.\n7. Special registers such as the status/flag register (zero, carry, sign flags) and the stack pointer.\nRegisters may also be grouped as user-visible registers (usable by programmers) and control and status registers (used by the CU).",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-L03",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a system bus? Explain the data bus, address bus and control bus with a diagram description.",
+   "ans": "A bus is a group of parallel wires that carries signals between components. The system bus connects the CPU with main memory and I/O devices. Diagram: the CPU, memory and I/O modules are drawn as boxes, all connected to three horizontal lines labelled data bus, address bus and control bus; arrows on the data bus point both ways, on the address bus only away from the CPU.\n1. Data bus: carries data and instructions between the CPU, memory and I/O devices. It is bidirectional. Its width (8, 16, 32, 64 lines) is the number of bits moved at one time; a wider data bus gives faster transfer.\n2. Address bus: carries the address of the memory location or I/O device the CPU wants to access. It is unidirectional (from the CPU). Its width fixes the maximum memory that can be addressed: n lines address 2ⁿ locations, e.g. 16 lines → 65,536 locations, 32 lines → about 4 GB.\n3. Control bus: carries control and timing signals from the control unit, e.g. memory read, memory write, I/O read/write, clock, interrupt request and reset, and status signals back to the CPU.\nWorking example: to read memory, the CPU places the address on the address bus, sends a 'memory read' signal on the control bus, and memory returns the data on the data bus.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C3-L04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the fetch-execute cycle with the help of a diagram.",
+   "ans": "The fetch-execute cycle (instruction cycle) is the process by which the CPU carries out each instruction of a program stored in memory. It is repeated continuously from the time the computer is switched on.\nDiagram: a circle (loop) with arrows: Start → Fetch instruction → Decode instruction → Fetch operands (if needed) → Execute → Store result → back to Fetch (next instruction); a branch leaves the loop at Halt.\nSteps:\n1. Fetch: the address in the Program Counter (PC) is copied to the MAR. A memory-read signal is sent on the control bus; the instruction at that address comes over the data bus into the MBR and is copied into the Instruction Register (IR). The PC is incremented to point to the next instruction.\n2. Decode: the control unit examines the operation code in the IR to find which operation is required and which operands are needed.\n3. Fetch operands: if the instruction needs data from memory, its address is put in the MAR and the data is read into the MBR / registers.\n4. Execute: the control unit sends signals to the ALU or other units; the operation (e.g. add, compare, move, jump) is performed. A jump instruction loads a new address into the PC.\n5. Store: the result is placed in the accumulator/register or written back to memory.\nThe cycle then starts again with the next instruction until a halt instruction is reached. The time for one cycle is called the machine cycle time.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C4-L01",
    "ch": 4,
    "sec": "4.1",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is statistics in data science? Explain measures of central tendency (mean, median, mode) with an example.",
-   "ans": "Statistics is the branch of knowledge concerned with collecting, organising, analysing and interpreting data. Measures of central tendency describe a single typical value of a data set. Take the data 3, 5, 5, 7, 10. (1) Mean = (3+5+5+7+10) ÷ 5 = 30 ÷ 5 = 6. (2) Median = the middle value when sorted = 5. (3) Mode = the most frequent value = 5. These measures summarise a large data set in one representative figure and help in making decisions, though they should be read together with the spread (range) of the data.",
+   "q": "What is primary memory? Explain RAM and ROM and their types.",
+   "ans": "Primary (main) memory is the memory that the CPU accesses directly. It holds the programs and data being processed. It is fast but limited in capacity.\nRAM (Random Access Memory): read-write memory; any location can be reached directly. It is volatile, losing its data when power is off. Types:\n• Dynamic RAM (DRAM): stores each bit as a charge in a capacitor that must be refreshed thousands of times per second; cheaper and denser, used as main memory.\n• Static RAM (SRAM): stores bits in flip-flops that need no refreshing; faster and costlier, used as cache memory.\nROM (Read Only Memory): non-volatile memory whose contents are written permanently and can only be read in normal use. It holds the BIOS and start-up (boot) instructions. Types:\n• Mask ROM: programmed during manufacture.\n• PROM: programmed once by the user with a PROM programmer.\n• EPROM: erased by ultraviolet light and reprogrammed.\n• EEPROM: erased and reprogrammed electrically; flash memory is a fast form of EEPROM.\nCache memory is a small, very fast memory between the CPU and RAM that keeps frequently used instructions and data.",
    "status": "draft"
   },
   {
-   "id": "SC11-C4-Lb01",
+   "id": "SC11-C4-L02",
    "ch": 4,
    "sec": "4.2",
    "page": 0,
    "diff": "medium",
-   "part": "b",
-   "marks": 8,
+   "part": "a",
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Describe the main steps of designing a data-science experiment (experimental design).",
-   "ans": "Experimental design is the planning of an investigation so that its results are valid and reliable. The main steps are: (1) State the question or hypothesis clearly. (2) Identify the variables — the independent variable to be changed, the dependent variable to be measured, and the controlled variables to be kept constant. (3) Plan the method — decide how data will be collected, the sample size and the tools, keeping it a fair test. (4) Collect the data accurately and record it. (5) Organise and analyse the data using tables, charts and statistics. (6) Interpret the results and draw a conclusion, stating whether the hypothesis is supported and noting any sources of error. Good experimental design reduces bias and makes the findings trustworthy.",
+   "q": "What is secondary storage? Differentiate it from primary storage and describe any three secondary storage devices.",
+   "ans": "Secondary storage is non-volatile storage used to keep programs and data permanently. The CPU cannot access it directly; data is first loaded into RAM.\nDifferences: primary storage is fast, costly, small in capacity and (RAM) volatile; secondary storage is slower, cheaper per byte, large in capacity and permanent.\n1. Hard disk: one or more rigid metal platters coated with magnetic material rotate at high speed (e.g. 5400–7200 rpm); read/write heads on an arm move across the surfaces. Data is stored on tracks, sectors and cylinders. Large capacity (hundreds of GB to several TB) and fast direct access.\n2. Optical discs (CD, DVD, Blu-ray): data stored as pits and lands read by a laser; CD ≈ 700 MB, DVD ≈ 4.7 GB (single layer), Blu-ray ≈ 25 GB. Cheap and portable; used for software and video distribution.\n3. USB flash drive / memory card: uses flash memory chips with no moving parts; small, durable, fast and rewritable.\n(Magnetic tape is used for backup and allows only sequential access; solid-state drives (SSD) use flash memory in place of hard disks.)",
    "status": "draft"
   },
   {
-   "id": "SC11-C5-La01",
-   "ch": 5,
-   "sec": "5.1",
+   "id": "SC11-C4-L03",
+   "ch": 4,
+   "sec": "4.3",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is the Internet of Things (IoT)? Describe the core technologies that make it work and give its benefits.",
-   "ans": "The Internet of Things (IoT) is a network of physical objects — appliances, vehicles, sensors — embedded with electronics and software that connect to the Internet to collect and exchange data with little human effort. Core technologies that power it: sensors and actuators that sense the environment and act on it; connectivity (Wi-Fi, Bluetooth, mobile networks) to send data; data processing, often using cloud computing, to analyse the data; and a user interface such as a phone app to monitor and control the devices. Benefits: automation and convenience (smart homes), better monitoring (health and industrial sensors), efficient use of resources (smart meters and farming), and quick decision-making from real-time data. Concerns include security and privacy of the data collected.",
+   "q": "Explain magnetic storage devices. Describe the hard disk and magnetic tape, and compare their methods of access.",
+   "ans": "Magnetic storage devices record data by magnetising tiny areas of a magnetic coating in one of two directions, representing 0 and 1. A read/write head writes and senses these magnetic patterns.\nHard disk: consists of several rigid platters mounted on a spindle inside a sealed case. Each surface has a read/write head on an access arm. Surfaces are divided into tracks (concentric circles) and sectors; matching tracks on all surfaces form a cylinder. The platters spin at high speed and the heads float just above the surface. Access time = seek time (moving the head to the track) + rotational delay (waiting for the sector) + transfer time. It has large capacity and fast direct access.\nMagnetic tape: a long plastic ribbon coated with magnetic oxide, wound on reels or in cartridges. Data is recorded in frames along the length of the tape and grouped into blocks separated by inter-block gaps. It is cheap and holds very large amounts of data, so it is used for backups and archives.\nComparison of access: hard disk gives direct (random) access, so any record can be reached quickly by its address. Tape gives only sequential access: to read a record the tape must be wound past all earlier records, so it is slow for finding individual records.\n(Floppy disks were older low-capacity (1.44 MB) magnetic disks.)",
    "status": "draft"
   },
   {
-   "id": "SC11-C5-Lb01",
+   "id": "SC11-C4-L04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe optical storage devices: CD-ROM, CD-R, CD-RW and DVD. Give their advantages and disadvantages.",
+   "ans": "Optical storage devices use laser light to write and read data. Data is recorded along a single spiral track as pits and lands; the reflection of a laser beam from them is converted into binary 0s and 1s.\n• CD-ROM: data is pressed at the factory; read only; about 700 MB. Used to distribute software, encyclopedias and music.\n• CD-R: recordable once by the user with a CD writer (a dye layer is changed by the laser), then readable many times (write once, read many).\n• CD-RW: rewritable; a special phase-change layer lets data be erased and written again many times.\n• DVD (Digital Versatile Disc): same size as a CD but with smaller pits and tighter tracks; about 4.7 GB single layer and 8.5 GB dual layer; used for movies and large software. DVD-R/DVD+R and DVD-RW versions also exist. Blu-ray discs (≈25 GB per layer) use a blue-violet laser.\nAdvantages: cheap, portable, large capacity, not affected by magnetic fields, long life, direct access.\nDisadvantages: slower than hard disks; can be scratched; read-only and write-once discs cannot be changed; need an optical drive.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-L01",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is software? Explain system software and application software with examples.",
+   "ans": "Software is a set of programs (instructions) that tells the computer hardware what to do. Without software, hardware cannot work. Software is mainly of two types:\n1. System software: programs that control and manage the computer's hardware and provide a base for application software. Kinds:\n• Operating systems: manage the whole computer, e.g. Windows, Linux, UNIX, MS-DOS.\n• Language translators: convert source programs into machine code — assemblers, compilers and interpreters.\n• Utility programs: perform maintenance tasks — antivirus, disk defragmenter, backup, file compression.\n• Device drivers: let the OS communicate with devices such as printers.\n2. Application software: programs that perform particular tasks for users. Kinds:\n• Packaged (general-purpose) software: made for many users, e.g. MS Word (word processing), MS Excel (spreadsheet), MS Access (database), PowerPoint (presentations), web browsers.\n• Custom-built (tailor-made) software: written for a specific organisation's needs, e.g. a bank's accounts system, a school result system, payroll and inventory programs.\nRelation: application software runs on top of system software; the user works with applications, which use the OS to access hardware.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-L02",
    "ch": 5,
    "sec": "5.2",
    "page": 0,
    "diff": "medium",
-   "part": "b",
-   "marks": 8,
+   "part": "a",
+   "marks": 10,
    "kind": "descriptive",
-   "q": "What is blockchain? Explain how a blockchain network works and mention one of its applications.",
-   "ans": "A blockchain is a shared, digital ledger of records (transactions) that is stored as a chain of blocks. Each block contains some data, a timestamp and a cryptographic 'hash' of the previous block, which links the blocks together in order. The ledger is distributed — a copy is kept on many computers (nodes) in the network rather than on one central server. When a new transaction occurs, the network nodes verify it (consensus); once accepted, it is added as a new block and the change appears in every copy. Because each block depends on the hash of the one before it, altering any past record would change all the following hashes and be rejected by the other nodes, which makes the chain tamper-resistant. A well-known application is cryptocurrency such as Bitcoin; blockchain is also used for secure record-keeping, supply-chain tracking and digital contracts.",
+   "q": "What are language translators? Explain the assembler, compiler and interpreter, and differentiate between a compiler and an interpreter.",
+   "ans": "A computer understands only machine language (0s and 1s). Programs written in assembly or high-level languages (source programs) must be converted to machine code (object programs). The system software that does this is called a language translator.\n1. Assembler: translates assembly language (mnemonics such as ADD, MOV) into machine code.\n2. Compiler: translates the entire high-level program (e.g. C, C++, Pascal) into machine code at once. It reports all syntax errors after scanning the program; after successful compilation an object/executable file is produced, which can be run again and again without the compiler.\n3. Interpreter: translates one statement of a high-level program, executes it, then moves to the next (e.g. BASIC, Python). It stops when it finds an error. No separate object file is made.\nCompiler vs interpreter:\n• Translation: whole program at once / one statement at a time.\n• Object code: produced and saved / not produced.\n• Speed of execution: fast / slower, because translation is repeated every run.\n• Errors: listed together after compiling / shown one at a time, so debugging is easier with an interpreter.\n• Memory: the compiler is not needed at run time / the interpreter must be in memory whenever the program runs.",
    "status": "draft"
   },
   {
-   "id": "SC11-C6-La01",
+   "id": "SC11-C5-L03",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is an operating system? Explain its functions in detail.",
+   "ans": "An operating system (OS) is system software that manages the computer's hardware and software resources and acts as an interface between the user and the computer. It is loaded into memory when the computer starts (booting). Examples: Windows, Linux, UNIX, macOS, MS-DOS.\nFunctions:\n1. Process (processor) management: schedules programs, decides which process gets the CPU and for how long, and handles multitasking.\n2. Memory management: keeps track of which parts of main memory are in use, allocates memory to programs and frees it when they finish; may use virtual memory.\n3. File management: organises data into files and folders; creates, opens, saves, copies, renames and deletes files; keeps track of where files are stored on disk.\n4. Device (I/O) management: controls input/output devices such as keyboard, printer and disk drives through device drivers; handles spooling of print jobs.\n5. User interface: provides a command-line interface (e.g. DOS) or a graphical user interface (e.g. Windows) through which users give commands.\n6. Security: protects data and resources with user accounts and passwords and controls access rights.\n7. Error handling and resource monitoring: detects hardware and software errors and reports them; keeps a record of system use.\n8. Booting: with the help of BIOS, loads itself into memory and prepares the computer for use.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C5-L04",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Describe user interfaces of operating systems. Differentiate between command-line interface and GUI, and explain the role of BIOS in starting a computer.",
+   "ans": "A user interface is the part of the operating system through which the user communicates with the computer.\n1. Command-line interface (CLI): the user types commands at a prompt (e.g. C:\\>) using the keyboard, e.g. MS-DOS, UNIX shell. It needs less memory and is fast for experts, but commands must be memorised and typed exactly.\n2. Graphical User Interface (GUI): the user works with windows, icons, menus and pointers (WIMP) using a mouse, e.g. Windows, macOS. It is easy to learn and user-friendly and supports multitasking in windows, but needs more memory and processing power.\n(Menu-driven interfaces show lists of options; touch interfaces are used on smartphones.)\nRole of BIOS: BIOS (Basic Input Output System) is firmware stored in ROM/flash on the motherboard. When the computer is switched on:\n• The CPU starts executing the BIOS program.\n• BIOS performs the Power-On Self-Test (POST) to check RAM, keyboard, video and drives; errors are reported by beeps or messages.\n• It reads its settings (boot order, date and time) from CMOS memory.\n• The bootstrap loader finds the boot device and loads the operating system into RAM, after which the OS takes control.\n• BIOS also provides low-level routines for basic input/output with hardware.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-L01",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is data communication? Explain its components with a diagram.",
+   "ans": "Data communication is the electronic transfer of data (text, numbers, images, sound, video) from one device to another through a transmission medium.\nDiagram: [Sender] —(Message)→ [Transmission medium] → [Receiver], with the word 'Protocol' written over both the sender and the receiver to show that both follow the same rules.\nComponents:\n1. Message: the information to be communicated — text, numbers, pictures, audio or video.\n2. Sender (source/transmitter): the device that sends the message, e.g. a computer, telephone or video camera.\n3. Receiver (destination): the device that receives the message, e.g. a computer, printer or television.\n4. Transmission medium: the physical path through which the message travels, e.g. twisted-pair cable, coaxial cable, fibre-optic cable, radio waves, microwaves or satellite.\n5. Protocol: a set of rules agreed by sender and receiver about how data is formatted, sent, checked and received (e.g. TCP/IP). Without a protocol the devices may be connected but cannot understand each other.\nEncoders/decoders such as modems may be used to convert signals to suit the medium.\nCharacteristics of effective communication: delivery to the correct receiver, accuracy, and timeliness.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-L02",
    "ch": 6,
    "sec": "6.2",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Discuss the ethical and social issues of computing: plagiarism, intellectual property and privacy.",
-   "ans": "Computing raises important ethical and social issues. (1) Plagiarism is using another person's work or ideas as your own without acknowledgement; it is dishonest and, with digital copy-paste, very easy, so sources must always be credited. (2) Intellectual property rights (IPR) protect original creations such as software, music, books and inventions through copyright, patents and trademarks; copying or distributing such work without permission (piracy) is illegal and harms the creators. (3) Privacy concerns the protection of personal data collected by websites, apps and IoT devices; organisations should collect only needed data, keep it secure and use it fairly, and users should guard their own data. Acting ethically means respecting these rights, being honest, and using technology in ways that do not harm others.",
+   "q": "Differentiate between analog and digital signals. What are modulation and demodulation? Explain the working of a modem.",
+   "ans": "Analog signal: a continuous wave that can have any value within a range, described by amplitude, frequency and phase; e.g. human voice, ordinary telephone signals. It is easily affected by noise.\nDigital signal: a discrete signal with a limited number of values, usually two voltage levels for 1 and 0; e.g. data inside computers. It is more reliable and less affected by noise.\nModulation: changing a property of a high-frequency carrier wave according to the digital data so it can travel through an analog channel. Types: amplitude modulation (AM/ASK — amplitude changes for 0 and 1), frequency modulation (FM/FSK — frequency changes), phase modulation (PM/PSK — phase changes).\nDemodulation: recovering the original digital data from the received modulated analog signal.\nModem (MOdulator–DEModulator): a device placed between a computer and the telephone line.\nWorking: at the sending end, the modem receives digital data from the computer and modulates it into analog signals that travel over the telephone line. At the receiving end another modem demodulates the analog signal back into digital data for the computer. Modems can be internal (a card inside the computer), external (connected through a port) or built-in (e.g. DSL routers). Speed is measured in bits per second (bps).",
    "status": "draft"
   },
   {
-   "id": "SC11-C6-Lb01",
+   "id": "SC11-C6-L03",
    "ch": 6,
    "sec": "6.3",
    "page": 0,
    "diff": "medium",
-   "part": "b",
-   "marks": 8,
+   "part": "a",
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Describe the positive and negative impacts of connectivity in computing on society, economy and the environment.",
-   "ans": "Connectivity — linking people and devices through networks and the Internet — has wide impacts. Social: it improves communication, access to information and online education, but can cause cyberbullying, misinformation, reduced face-to-face contact and the digital divide between those with and without access. Economic: it creates e-commerce, online banking, remote work and new jobs and makes businesses efficient, but can also cause job losses through automation and enable cybercrime and fraud. Environmental: digital documents and online meetings can reduce paper use and travel, but the manufacture, running and disposal of billions of devices and data centres consume large amounts of energy and create electronic waste (e-waste). Overall, connectivity brings great benefits but must be used responsibly to limit its harms.",
+   "q": "What is a transmission mode? Explain simplex, half-duplex and full-duplex modes with diagrams and examples.",
+   "ans": "Transmission mode is the direction in which data flows between two connected devices.\n1. Simplex mode: communication is in one direction only. One device can only send and the other can only receive. Diagram: A ——→ B (single arrow). Examples: radio and TV broadcasting, keyboard to computer, computer to monitor. Advantage: the full channel capacity is used in one direction; disadvantage: no reply is possible.\n2. Half-duplex mode: both devices can send and receive, but not at the same time; when one sends, the other receives. Diagram: A ←→ B with a note 'one direction at a time' (or two arrows used alternately). Example: walkie-talkie, police wireless. It allows two-way communication on one channel, but there is a delay as the direction changes.\n3. Full-duplex mode: both devices can send and receive at the same time. Diagram: A ⇄ B (two arrows in opposite directions at once). Example: telephone and mobile phone conversation, modern computer networks. It is the fastest and most efficient, but needs two channels or a divided channel capacity.\nComparison: simplex — one way; half duplex — two way, alternate; full duplex — two way, simultaneous.",
    "status": "draft"
   },
   {
-   "id": "SC11-C7-La01",
+   "id": "SC11-C6-L04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain synchronous and asynchronous transmission with diagrams. Give their advantages and disadvantages.",
+   "ans": "Asynchronous transmission: data is sent one character (byte) at a time. Each character is framed by a start bit (0) before it and one or more stop bits (1) after it; the receiver uses the start bit to know a character is coming. The time between characters is not fixed.\nDiagram: | stop | 8 data bits | start | gap | stop | 8 data bits | start | → (each byte boxed with its own start and stop bits, gaps between bytes).\nAdvantages: simple, cheap, no clock synchronisation needed; suitable for low-speed devices such as keyboards and mice. Disadvantages: slower; extra start/stop bits (about 20% overhead for 8-bit characters) waste bandwidth.\nSynchronous transmission: data is sent in continuous blocks (frames) of many characters without start/stop bits for each character. Sender and receiver clocks are kept synchronised by a clock signal or special SYN characters at the beginning of each block.\nDiagram: | SYN | SYN | header | data bytes ………… | check | SYN | → (one long frame, no gaps).\nAdvantages: fast and efficient, little overhead; used for large data transfer between computers and in networks. Disadvantages: more complex and costly equipment; if synchronisation is lost, the whole block may be lost and must be resent.\n(Isochronous transmission, used for real-time audio/video, sends data at regular fixed intervals.)",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C6-L05",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What are communication channels (media)? Describe guided and unguided media with examples.",
+   "ans": "A communication channel (medium) is the path along which data travels from sender to receiver.\nA. Guided (bounded/wired) media — signals travel along a physical cable:\n1. Twisted-pair cable: pairs of insulated copper wires twisted together to reduce interference; unshielded (UTP) and shielded (STP); cheap, used in telephone lines and LANs; limited distance and speed.\n2. Coaxial cable: a central copper conductor surrounded by insulation, a braided metal shield and an outer cover; higher bandwidth and less noise than twisted pair; used for cable TV and older LANs.\n3. Fibre-optic cable: thin strands of glass or plastic that carry data as light pulses by total internal reflection; very high speed and bandwidth, immune to electrical interference, secure, long distance; costly and difficult to install and join.\nB. Unguided (unbounded/wireless) media — signals travel through air or space:\n1. Radio waves: travel in all directions; used in radio, Wi-Fi, mobile phones.\n2. Microwaves (terrestrial): high-frequency waves sent in straight lines between dish antennas on towers in line of sight, about every 30–50 km.\n3. Satellite communication: microwave signals are sent from an earth station to a satellite in geostationary orbit (about 36,000 km high), which amplifies them and sends them back to another earth station; covers very large areas.\n4. Infrared: short-range, line-of-sight, e.g. TV remote controls.\nChoice of medium depends on cost, speed (bandwidth), distance, security and installation.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-L01",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a computer network? Classify networks by geographical scale and explain LAN, MAN and WAN with their limitations.",
+   "ans": "A computer network is a collection of interconnected computers and devices that share data, resources (printers, files, Internet) and communicate with one another.\nClassification by scale:\n1. LAN (Local Area Network): covers a small area — a room, building or campus (up to a few kilometres). Uses cables (twisted pair, fibre) or Wi-Fi; high speed (e.g. 100 Mbps–1 Gbps or more), low error rate, privately owned and cheap. Example: a school computer lab. Limitations: limited distance; number of computers is limited; a server failure may affect all users; needs administration and security.\n2. MAN (Metropolitan Area Network): covers a city, connecting several LANs, e.g. cable TV networks, branches of a bank in Karachi, a university's campuses in one city. Uses fibre-optic cable or microwave links. Limitations: costly to install and maintain; more complex; slower and less secure than a LAN; may need a service provider's lines.\n3. WAN (Wide Area Network): covers a large geographical area — countries and continents, using telephone lines, fibre, microwave and satellites. Examples: the Internet, airline reservation systems, multinational company networks. Limitations: very costly; lower speed and higher error rate than LANs; complex to manage; data travels through public networks so security is a major concern; often depends on telecom companies.\n(A PAN — Personal Area Network — connects devices around one person, e.g. Bluetooth.)",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-L02",
    "ch": 7,
    "sec": "7.2",
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Explain advanced search techniques with examples and why evaluating sources matters.",
-   "ans": "Advanced search techniques help find relevant, reliable information quickly. Examples: quotation marks for an exact phrase, e.g. \"law of motion\"; a minus sign to exclude a word, e.g. python -snake; the OR operator to find either term; site: to limit results to one website, e.g. site:edu; and filters for date, language or file type. After finding results, it is important to evaluate the sources: check who the author or organisation is, whether the information is up to date, whether it is supported by evidence, and whether other reliable sites agree. Evaluating sources matters because the Internet contains much inaccurate, biased or false information, and using unreliable sources leads to wrong conclusions.",
+   "q": "What is network topology? Explain bus, star, ring and mesh topologies with diagrams, advantages and disadvantages.",
+   "ans": "Network topology is the layout or pattern in which computers (nodes) are connected in a network.\n1. Bus topology: all computers are connected to a single main cable (backbone) with terminators at both ends. Diagram: a straight line with computers hanging from it. Advantages: easy to install, needs the least cable, cheap. Disadvantages: a break in the backbone stops the whole network; performance falls as more computers are added; faults are hard to find.\n2. Star topology: every computer is connected by its own cable to a central hub or switch. Diagram: computers around a central box. Advantages: failure of one computer does not affect others; easy to add/remove computers and locate faults. Disadvantages: if the hub fails the network stops; more cable is needed.\n3. Ring topology: each computer is connected to exactly two neighbours forming a closed loop; data travels around the ring in one direction (often using a token). Diagram: computers on a circle. Advantages: equal access for all; no collisions; good performance under heavy load. Disadvantages: failure of one computer or link can break the ring; adding computers disturbs the network.\n4. Mesh topology: every computer is directly connected to every other computer (full mesh needs n(n−1)/2 links). Diagram: nodes with lines joining every pair. Advantages: very reliable — if one link fails data takes another path; no traffic problems; secure. Disadvantages: very costly and needs a lot of cabling; difficult to install and manage.\n(Tree topology connects star networks in a hierarchy; hybrid combines two or more topologies.)",
    "status": "draft"
   },
   {
-   "id": "SC11-C7-Lb01",
+   "id": "SC11-C7-L03",
    "ch": 7,
    "sec": "7.3",
    "page": 0,
    "diff": "medium",
-   "part": "b",
-   "marks": 8,
+   "part": "a",
+   "marks": 10,
    "kind": "descriptive",
-   "q": "Describe the steps of designing a data-collection approach for a simple survey.",
-   "ans": "Designing a data-collection approach means planning how to gather the information needed to answer a question. The steps are: (1) Define the aim — decide clearly what you want to find out. (2) Choose the data needed and the method — for example a questionnaire, interview, observation or online form. (3) Decide the sample — who will be asked and how many, so that they fairly represent the group. (4) Design clear, unbiased questions suited to the aim, mixing closed and open types. (5) Collect the data honestly and record it carefully, respecting the privacy of respondents. (6) Organise the data in a table or spreadsheet and check it for errors, then analyse it with charts and statistics. A well-designed approach produces data that is accurate, relevant and reliable.",
+   "q": "Describe the network devices hub, switch, repeater, bridge, router and gateway. Which device is used to connect two networks?",
+   "ans": "1. Network Interface Card (NIC): fitted in each computer to connect it to the network; has a unique MAC address.\n2. Hub: a central connecting device in a star LAN. It receives data on one port and broadcasts it to all other ports. Simple and cheap, but wastes bandwidth and causes collisions.\n3. Switch: like a hub but intelligent; it learns the MAC address of each connected computer and sends each frame only to the destination port. Faster, more secure and efficient.\n4. Repeater: regenerates and amplifies weak signals so that they can travel longer distances on a cable; works at the physical layer.\n5. Bridge: connects two LAN segments (of the same type), filters traffic by MAC address and passes only the frames meant for the other segment; reduces traffic; works at the data link layer.\n6. Router: connects two or more different networks (e.g. LANs into a WAN or a LAN to the Internet). It reads the logical (IP) address of each packet and uses a routing table to send it by the best path; works at the network layer.\n7. Gateway: connects networks that use different protocols or architectures and converts data from one protocol to the other; can work at all layers.\nTo connect two networks: a bridge is used to connect two similar LANs, a router to connect two (different) networks and choose routes between them, and a gateway when the networks use different protocols. Modems connect computers/networks over telephone lines.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C7-L04",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "Explain the OSI reference model and the functions of each of its seven layers. Also differentiate between broadcast and point-to-point networks.",
+   "ans": "The OSI (Open Systems Interconnection) reference model was developed by ISO to standardise network communication. It divides communication into seven layers; each layer provides services to the layer above and uses the services of the layer below.\n7. Application layer: provides network services directly to users and applications — e-mail, file transfer, web browsing (e.g. HTTP, FTP, SMTP).\n6. Presentation layer: translates data into a common format; handles encryption/decryption and compression.\n5. Session layer: establishes, manages and ends sessions (dialogues) between applications; adds checkpoints for recovery.\n4. Transport layer: provides reliable end-to-end delivery; divides messages into segments, numbers them, controls flow and errors, and reassembles them (e.g. TCP).\n3. Network layer: handles logical (IP) addressing and routing of packets from source to destination across networks; routers work here.\n2. Data link layer: groups bits into frames, adds physical (MAC) addresses, detects and corrects transmission errors on a single link; switches and bridges work here.\n1. Physical layer: transmits raw bits over the medium; defines cables, connectors, voltages and signals; hubs and repeaters work here.\nBroadcast vs point-to-point networks:\n• Broadcast: one shared channel; every packet is received by all machines, and the address field decides which machine processes it. Used in small/local networks (bus LAN, Wi-Fi). Can also send to all (broadcasting) or a group (multicasting).\n• Point-to-point: many links each connecting a pair of machines; packets may travel through intermediate nodes, so routing algorithms are needed. Used in large networks/WANs. Transmission with exactly one sender and one receiver is called unicasting.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-L01",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 0,
+   "diff": "easy",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is e-mail? Explain how an e-mail is sent and received, and describe the parts of an e-mail address and of an e-mail message.",
+   "ans": "E-mail (electronic mail) is the exchange of digital messages, with or without attached files, between users over the Internet.\nSending and receiving: the sender writes a message in a mail program or webmail and clicks Send. Using SMTP, the message goes to the sender's mail server, which finds the recipient's mail server from the domain name and passes the message to it (again by SMTP). The message waits in the recipient's mailbox on that server. When the recipient opens the mail program, it downloads the message using POP3 (or reads it on the server with IMAP).\nParts of an e-mail address (e.g. sana.khan@example.com): user name (sana.khan) identifies the mailbox; @ separates the two parts; domain name (example.com) identifies the mail server/organisation, where .com is the top-level domain.\nParts of a message: To (recipient's address), Cc and Bcc (copies to others; Bcc addresses are hidden), Subject (a short title), Body (the actual message), Attachments (files sent with the message), and the From address and date added automatically.\nAdvantages: fast, cheap, can reach many people at once, keeps a record. Disadvantages: spam, viruses in attachments, needs Internet access.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-L02",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is HTML? Explain the structure of an HTML document and any six commonly used HTML tags with examples.",
+   "ans": "HTML (HyperText Markup Language) is the standard language for creating web pages. An HTML file is a plain text file (saved with .html or .htm) containing text marked up with tags. Tags are written in angle brackets; most come in pairs — an opening tag <p> and a closing tag </p>. The browser reads the tags and displays the page.\nStructure:\n<html>\n<head>\n<title>School Page</title>\n</head>\n<body>\n<h1>Our School</h1>\n<p>Welcome to our website.</p>\n</body>\n</html>\n<html> encloses the whole document; <head> contains information about the page such as the <title> shown on the browser tab; <body> contains everything displayed in the window.\nCommon tags:\n1. <h1> to <h6>: headings, <h1> largest, e.g. <h1>Results</h1>.\n2. <p>: a paragraph, e.g. <p>Classes start at 8 am.</p>.\n3. <br>: a line break (no closing tag).\n4. <b> and <i>: bold and italic text, e.g. <b>Note</b>.\n5. <a href=\"...\">: a hyperlink, e.g. <a href=\"page2.html\">Next page</a>.\n6. <img src=\"...\">: displays a picture, e.g. <img src=\"logo.png\">.\nOthers: <ul>/<ol> with <li> for lists, <table>, <tr> and <td> for tables.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-L03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is the Internet? Explain the common Internet protocols TCP/IP, HTTP, FTP, SMTP and POP3.",
+   "ans": "The Internet is a global network of interconnected computer networks that exchange data using a common set of rules (protocols). It provides services such as the World Wide Web, e-mail, file transfer and chat. A protocol is a set of rules about how data is formatted, sent, received and checked.\n1. TCP/IP (Transmission Control Protocol / Internet Protocol): the basic protocol suite of the Internet. TCP breaks a message into small packets, numbers them, checks that all arrive without error and reassembles them in order at the destination, asking for lost packets again. IP gives every computer a unique IP address (e.g. 192.168.1.10) and routes each packet across networks to the correct address.\n2. HTTP (HyperText Transfer Protocol): used by web browsers and web servers to request and send web pages. When a URL is typed, the browser sends an HTTP request and the server replies with the page. HTTPS is its secure, encrypted form.\n3. FTP (File Transfer Protocol): used to upload and download files between a client and a server, e.g. putting a website's files on a web server.\n4. SMTP (Simple Mail Transfer Protocol): used to send e-mail from the sender's mail client to the mail server and between mail servers.\n5. POP3 (Post Office Protocol version 3): used by a mail client to download messages from the mail server to the user's computer. (IMAP is another protocol that keeps mail on the server and synchronises it across devices.)",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-L04",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is a computer virus? Explain the different types of viruses and other malicious programs.",
+   "ans": "A computer virus is a program written to harm computers. It attaches itself to files or disk areas, replicates (copies itself) to other files and computers, and may delete or corrupt data, slow down the system or display unwanted messages. The first PC virus 'Brain' was made in Pakistan in 1986.\nTypes of viruses:\n1. Boot sector virus: infects the boot sector of disks and activates whenever the computer starts from the infected disk, e.g. Brain, Michelangelo.\n2. File (program) virus: attaches to executable files (.exe, .com); runs when the program is run and infects other programs, e.g. CIH (Chernobyl).\n3. Macro virus: written in the macro language of applications such as MS Word and Excel; spreads through documents, e.g. Melissa.\n4. Multipartite virus: infects both boot sectors and files.\n5. Polymorphic virus: changes its code each time it infects, so it is hard for antivirus to detect.\n6. Stealth virus: hides the changes it makes to files to avoid detection.\nOther malicious programs (malware):\n• Worm: a standalone program that spreads automatically through networks, e.g. ILOVEYOU spread by e-mail.\n• Trojan horse: looks like a useful program but secretly harms the computer or opens it to hackers; it does not replicate.\n• Logic/time bomb: hidden code that activates on a certain date or event.\n• Spyware: secretly collects user information.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-L05",
+   "ch": 8,
+   "sec": "8.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "How do viruses spread? Describe the symptoms of a virus attack and the damage viruses can cause.",
+   "ans": "Ways viruses spread:\n1. Infected removable media: USB flash drives, memory cards, CDs and external disks used on infected computers.\n2. E-mail attachments and links from unknown or fake senders.\n3. Downloading files, free or pirated software, games and music from untrusted websites.\n4. Computer networks: shared folders and files on a LAN or the Internet.\n5. Pirated (illegally copied) software and infected programs.\nSymptoms of a virus attack:\n• The computer runs slowly, hangs or restarts on its own.\n• Files and folders disappear, get corrupted or their size changes.\n• Unusual messages, images or sounds appear.\n• Programs do not open or behave strangely; the computer may fail to boot.\n• Free disk space or memory decreases without reason; unknown files appear.\nDamage caused:\n• Deletion or corruption of data and programs; formatting of disks.\n• Loss of time and money in recovery; reduced productivity.\n• Theft of passwords and personal or financial information.\n• Network slowdown and spreading to other computers.",
+   "status": "draft"
+  },
+  {
+   "id": "SC11-C8-L06",
+   "ch": 8,
+   "sec": "8.6",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 10,
+   "kind": "descriptive",
+   "q": "What is antivirus software? How does it work? Describe the measures to protect a computer system from viruses.",
+   "ans": "Antivirus software is a utility program that detects, prevents and removes viruses and other malware. Examples: Norton Antivirus, McAfee, Kaspersky, Avast, AVG, ESET NOD32, Microsoft Defender.\nHow it works:\n• Signature scanning: compares files with a database of known virus signatures (code patterns).\n• Heuristic/behaviour analysis: looks for suspicious behaviour to detect new or changed viruses.\n• Real-time protection: checks files as they are opened, downloaded or copied.\n• When a virus is found it can clean (repair) the file, quarantine it or delete it.\n• The virus definitions must be updated regularly to catch new viruses.\nProtective measures:\n1. Install reliable antivirus software and keep it updated; scan the system regularly.\n2. Scan USB drives and downloaded files before opening them.\n3. Do not open e-mail attachments or links from unknown senders.\n4. Use licensed software; avoid pirated software and untrusted websites.\n5. Keep the operating system and programs updated with security patches.\n6. Use a firewall to block unauthorised network access.\n7. Take regular backups of important data on separate media.\n8. Use strong passwords and limit user access rights.",
    "status": "draft"
   }
  ]

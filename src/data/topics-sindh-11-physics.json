@@ -1,39 +1,32 @@
 {
- "book": "Fundamentals of Physics XI, Sindh Textbook Board",
+ "book": "Sindh Textbook Board Physics XI (new book, 2025-26); topics as asked in the BIEK Karachi Model Paper 2026",
  "chapters": {
   "1": [
    {
     "sec": "1.1",
     "label": "1.1",
-    "name": "Physical quantities",
+    "name": "Physical quantities and SI units",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.2",
     "label": "1.2",
-    "name": "International system of units",
+    "name": "Dimensions and dimensional analysis",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.3",
     "label": "1.3",
-    "name": "Errors and uncertainties",
+    "name": "Significant figures",
     "page": 0,
     "removed": false
    },
    {
     "sec": "1.4",
     "label": "1.4",
-    "name": "Significant figures",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "1.5",
-    "label": "1.5",
-    "name": "Dimensions of physical quantities",
+    "name": "Errors and uncertainties",
     "page": 0,
     "removed": false
    }
@@ -42,35 +35,28 @@
    {
     "sec": "2.1",
     "label": "2.1",
-    "name": "Scalars and vectors",
+    "name": "Scalars, vectors and rectangular components",
     "page": 0,
     "removed": false
    },
    {
     "sec": "2.2",
     "label": "2.2",
-    "name": "Rectangular components of a vector",
+    "name": "Addition of vectors and resultant",
     "page": 0,
     "removed": false
    },
    {
     "sec": "2.3",
     "label": "2.3",
-    "name": "Addition of vectors",
+    "name": "Scalar and vector products",
     "page": 0,
     "removed": false
    },
    {
     "sec": "2.4",
     "label": "2.4",
-    "name": "Scalar (dot) product",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "2.5",
-    "label": "2.5",
-    "name": "Vector (cross) product",
+    "name": "Equilibrium of forces",
     "page": 0,
     "removed": false
    }
@@ -79,21 +65,21 @@
    {
     "sec": "3.1",
     "label": "3.1",
-    "name": "Displacement, velocity and acceleration",
+    "name": "Kinematics and equations of motion",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.2",
     "label": "3.2",
-    "name": "Equations of motion",
+    "name": "Projectile motion",
     "page": 0,
     "removed": false
    },
    {
     "sec": "3.3",
     "label": "3.3",
-    "name": "Newton's laws of motion",
+    "name": "Newton's laws and friction",
     "page": 0,
     "removed": false
    },
@@ -107,14 +93,7 @@
    {
     "sec": "3.5",
     "label": "3.5",
-    "name": "Law of conservation of momentum",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "3.6",
-    "label": "3.6",
-    "name": "Elastic and inelastic collisions",
+    "name": "Collisions and the ballistic pendulum",
     "page": 0,
     "removed": false
    }
@@ -123,21 +102,28 @@
    {
     "sec": "4.1",
     "label": "4.1",
-    "name": "Projectile motion",
+    "name": "Circular motion and centripetal force",
     "page": 0,
     "removed": false
    },
    {
     "sec": "4.2",
     "label": "4.2",
-    "name": "Uniform circular motion",
+    "name": "Banking of roads",
     "page": 0,
     "removed": false
    },
    {
     "sec": "4.3",
     "label": "4.3",
-    "name": "Centripetal force",
+    "name": "Newton's law of gravitation and gravitational field",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Artificial satellites",
     "page": 0,
     "removed": false
    }
@@ -146,28 +132,28 @@
    {
     "sec": "5.1",
     "label": "5.1",
-    "name": "Torque",
+    "name": "Work",
     "page": 0,
     "removed": false
    },
    {
     "sec": "5.2",
     "label": "5.2",
-    "name": "Couple",
+    "name": "Energy and the work–energy principle",
     "page": 0,
     "removed": false
    },
    {
     "sec": "5.3",
     "label": "5.3",
-    "name": "Equilibrium",
+    "name": "Conservation of energy",
     "page": 0,
     "removed": false
    },
    {
     "sec": "5.4",
     "label": "5.4",
-    "name": "Angular momentum",
+    "name": "Power",
     "page": 0,
     "removed": false
    }
@@ -176,28 +162,28 @@
    {
     "sec": "6.1",
     "label": "6.1",
-    "name": "Law of gravitation",
+    "name": "Pressure in fluids",
     "page": 0,
     "removed": false
    },
    {
     "sec": "6.2",
     "label": "6.2",
-    "name": "Variation of g",
+    "name": "Archimedes' principle, buoyancy and apparent weight",
     "page": 0,
     "removed": false
    },
    {
     "sec": "6.3",
     "label": "6.3",
-    "name": "Artificial satellites",
+    "name": "Fluid flow and equation of continuity",
     "page": 0,
     "removed": false
    },
    {
     "sec": "6.4",
     "label": "6.4",
-    "name": "Orbital velocity and weightlessness",
+    "name": "Bernoulli's theorem and its applications",
     "page": 0,
     "removed": false
    }
@@ -206,35 +192,28 @@
    {
     "sec": "7.1",
     "label": "7.1",
-    "name": "Work and its units",
+    "name": "Simple harmonic motion",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.2",
     "label": "7.2",
-    "name": "Power",
+    "name": "SHM and uniform circular motion",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.3",
     "label": "7.3",
-    "name": "Kinetic and potential energy",
+    "name": "Mass–spring system and simple pendulum",
     "page": 0,
     "removed": false
    },
    {
     "sec": "7.4",
     "label": "7.4",
-    "name": "Work-energy principle",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "7.5",
-    "label": "7.5",
-    "name": "Conservation of energy",
+    "name": "Energy in SHM",
     "page": 0,
     "removed": false
    }
@@ -243,35 +222,35 @@
    {
     "sec": "8.1",
     "label": "8.1",
-    "name": "Types of waves",
+    "name": "Properties of waves",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.2",
     "label": "8.2",
-    "name": "Properties of waves",
+    "name": "Speed of sound",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.3",
     "label": "8.3",
-    "name": "Sound and its characteristics",
+    "name": "Superposition and beats",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.4",
     "label": "8.4",
-    "name": "Speed of sound",
+    "name": "Stationary waves and harmonics",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.5",
     "label": "8.5",
-    "name": "Superposition, beats and resonance",
+    "name": "Doppler effect",
     "page": 0,
     "removed": false
    }
@@ -280,28 +259,35 @@
    {
     "sec": "9.1",
     "label": "9.1",
-    "name": "Wave nature of light",
+    "name": "Interference and its conditions",
     "page": 0,
     "removed": false
    },
    {
     "sec": "9.2",
     "label": "9.2",
-    "name": "Interference of light",
+    "name": "Young's double-slit experiment",
     "page": 0,
     "removed": false
    },
    {
     "sec": "9.3",
     "label": "9.3",
-    "name": "Diffraction of light",
+    "name": "Thin films and Newton's rings",
     "page": 0,
     "removed": false
    },
    {
     "sec": "9.4",
     "label": "9.4",
-    "name": "Polarization of light",
+    "name": "Diffraction",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "9.5",
+    "label": "9.5",
+    "name": "Polarization",
     "page": 0,
     "removed": false
    }
@@ -310,28 +296,88 @@
    {
     "sec": "10.1",
     "label": "10.1",
-    "name": "Reflection and spherical mirrors",
+    "name": "Coulomb's law and dielectrics",
     "page": 0,
     "removed": false
    },
    {
     "sec": "10.2",
     "label": "10.2",
-    "name": "Refraction of light",
+    "name": "Electric field",
     "page": 0,
     "removed": false
    },
    {
     "sec": "10.3",
     "label": "10.3",
-    "name": "Thin lenses and lens formula",
+    "name": "Electric flux and Gauss's law",
     "page": 0,
     "removed": false
    },
    {
     "sec": "10.4",
     "label": "10.4",
-    "name": "Optical instruments",
+    "name": "Electric dipole",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.5",
+    "label": "10.5",
+    "name": "Capacitance and capacitors",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "11": [
+   {
+    "sec": "11.1",
+    "label": "11.1",
+    "name": "Electric current",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.2",
+    "label": "11.2",
+    "name": "Resistance, resistivity and conductance",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.3",
+    "label": "11.3",
+    "name": "Superconductors",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.4",
+    "label": "11.4",
+    "name": "EMF and internal resistance",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.5",
+    "label": "11.5",
+    "name": "Kirchhoff's rules and Wheatstone bridge",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "12": [
+   {
+    "sec": "12.1",
+    "label": "12.1",
+    "name": "Electromagnetic waves and the spectrum",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "label": "12.2",
+    "name": "Communication and modulation",
     "page": 0,
     "removed": false
    }
