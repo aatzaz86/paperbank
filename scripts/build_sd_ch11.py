@@ -59,7 +59,7 @@ def build():
             long_.append(dict(id=f"SC11-C{u}-La{i:02d}", ch=u, sec=sec, page=0, diff=diff, part="a", marks=LONG_MARKS, kind="descriptive", q=q, ans=ans, status="draft")); tr(q, qu)
         for i, (sec, diff, q, qu, ans) in enumerate(dom.get("LONGB", []), 1):
             assert sec in SECS and sec.split(".")[0] == str(u), q
-            long_.append(dict(id=f"SC11-C{u}-Lb{i:02d}", ch=u, sec=sec, page=0, diff=diff, part="b", marks=LONG_MARKS, kind="descriptive", q=q, ans=ans, status="draft")); tr(q, qu)
+            long_.append(dict(id=f"SC11-C{u}-Lb{i:02d}", ch=u, sec=sec, page=0, diff=diff, part="a", marks=LONG_MARKS, kind="descriptive", q=q, ans=ans, status="draft")); tr(q, qu)
 
     assert len({x["q"] for x in mcq + short + long_}) == len(mcq + short + long_), "duplicate question text"
     key = "sindh-11-chemistry"

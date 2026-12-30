@@ -1,258 +1,477 @@
 {
- "book": "Fundamentals of Physics XI, Sindh Textbook Board",
+ "book": "Sindh Textbook Board Physics XII; topics as asked in the BIEK Karachi Model Paper 2026",
  "chapters": {
-  "11": [
+  "1": [
    {
-    "sec": "11.1",
-    "label": "11.1",
-    "name": "Kinetic molecular theory and gas laws",
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Gas laws and the ideal gas equation",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "11.2",
-    "label": "11.2",
-    "name": "Internal energy and the first law",
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "Kinetic theory of gases: pressure and temperature",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "11.4",
-    "label": "11.4",
-    "name": "Second law and engines",
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Internal energy and the first law of thermodynamics",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "label": "1.4",
+    "name": "Molar specific heats of a gas",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.5",
+    "label": "1.5",
+    "name": "Heat engines and the Carnot engine",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.6",
+    "label": "1.6",
+    "name": "Second law of thermodynamics and entropy",
     "page": 0,
     "removed": false
    }
   ],
-  "12": [
+  "2": [
    {
-    "sec": "12.1",
-    "label": "12.1",
-    "name": "Coulomb's law and electric field",
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Magnetic field and magnetic flux",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "12.2",
-    "label": "12.2",
-    "name": "Electric field intensity and flux",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "12.3",
-    "label": "12.3",
-    "name": "Electric potential",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "12.4",
-    "label": "12.4",
-    "name": "Capacitors",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "13": [
-   {
-    "sec": "13.1",
-    "label": "13.1",
-    "name": "Current and resistance",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "13.2",
-    "label": "13.2",
-    "name": "Ohm's law and resistivity",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "13.3",
-    "label": "13.3",
-    "name": "EMF and circuits",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "13.4",
-    "label": "13.4",
-    "name": "Kirchhoff's laws and power",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "14": [
-   {
-    "sec": "14.1",
-    "label": "14.1",
-    "name": "Magnetic field of a current",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "14.2",
-    "label": "14.2",
+    "sec": "2.2",
+    "label": "2.2",
     "name": "Force on a current-carrying conductor",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "14.3",
-    "label": "14.3",
-    "name": "Torque on a current loop",
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Ampere's law and the field of a solenoid",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "14.4",
-    "label": "14.4",
-    "name": "Applications of electromagnetism",
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "Force on a moving charge in a magnetic field",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Torque on a current-carrying coil and the galvanometer",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.6",
+    "label": "2.6",
+    "name": "e/m of an electron and the mass spectrograph",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.7",
+    "label": "2.7",
+    "name": "Cathode ray oscilloscope",
     "page": 0,
     "removed": false
    }
   ],
-  "15": [
+  "3": [
    {
-    "sec": "15.1",
-    "label": "15.1",
-    "name": "Electromagnetic induction",
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "Faraday's law and induced emf",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "15.2",
-    "label": "15.2",
-    "name": "Faraday's and Lenz's laws",
+    "sec": "3.2",
+    "label": "3.2",
+    "name": "Lenz's law",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "15.3",
-    "label": "15.3",
-    "name": "Transformers and inductance",
+    "sec": "3.3",
+    "label": "3.3",
+    "name": "Motional emf",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "15.4",
-    "label": "15.4",
-    "name": "Alternating current",
+    "sec": "3.4",
+    "label": "3.4",
+    "name": "Self-induction and mutual induction",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "label": "3.5",
+    "name": "Energy stored in an inductor",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.6",
+    "label": "3.6",
+    "name": "AC generator",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.7",
+    "label": "3.7",
+    "name": "DC motor and back emf",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.8",
+    "label": "3.8",
+    "name": "Transformer",
     "page": 0,
     "removed": false
    }
   ],
-  "16": [
+  "4": [
    {
-    "sec": "16.2",
-    "label": "16.2",
-    "name": "Semiconductors",
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "Instantaneous, peak and rms values of AC",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "16.3",
-    "label": "16.3",
-    "name": "The p-n junction diode",
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Phase and phasor representation",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "16.4",
-    "label": "16.4",
-    "name": "Transistors and logic gates",
+    "sec": "4.3",
+    "label": "4.3",
+    "name": "AC through a resistor, an inductor and a capacitor",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Impedance; RC and RL series circuits",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "label": "4.5",
+    "name": "Power in AC circuits and power factor",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.6",
+    "label": "4.6",
+    "name": "Series and parallel resonance circuits",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.7",
+    "label": "4.7",
+    "name": "Three-phase supply and the choke",
     "page": 0,
     "removed": false
    }
   ],
-  "17": [
+  "5": [
    {
-    "sec": "17.1",
-    "label": "17.1",
-    "name": "Special theory of relativity",
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Classification of solids",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "17.2",
-    "label": "17.2",
-    "name": "Black-body radiation and quantum theory",
+    "sec": "5.2",
+    "label": "5.2",
+    "name": "Stress, strain and Young's modulus",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "17.3",
-    "label": "17.3",
+    "sec": "5.3",
+    "label": "5.3",
+    "name": "Elastic limit, plastic deformation and strain energy",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "label": "5.4",
+    "name": "Energy bands: conductors, insulators and semiconductors",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.5",
+    "label": "5.5",
+    "name": "Superconductors",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.6",
+    "label": "5.6",
+    "name": "Magnetic properties, domains and hysteresis",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "p-n junction and biasing",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Rectification",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "LED, photodiode and photovoltaic cell",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Transistor",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Transistor as an amplifier and a switch",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.6",
+    "label": "6.6",
+    "name": "Operational amplifier",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.7",
+    "label": "6.7",
+    "name": "Logic gates",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "Frames of reference",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "label": "7.2",
+    "name": "Postulates of special relativity",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Time dilation",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Length contraction",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.5",
+    "label": "7.5",
+    "name": "Mass variation and mass–energy relation",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "8": [
+   {
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Black-body radiation and Planck's hypothesis",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
     "name": "Photoelectric effect",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "17.4",
-    "label": "17.4",
-    "name": "Wave-particle duality",
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Compton effect",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "label": "8.4",
+    "name": "Pair production and annihilation",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.5",
+    "label": "8.5",
+    "name": "de Broglie waves and wave nature of particles",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.6",
+    "label": "8.6",
+    "name": "Uncertainty principle",
     "page": 0,
     "removed": false
    }
   ],
-  "18": [
+  "9": [
    {
-    "sec": "18.1",
-    "label": "18.1",
-    "name": "Atomic structure and Bohr's model",
+    "sec": "9.1",
+    "label": "9.1",
+    "name": "Hydrogen spectrum and spectral series",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "18.2",
-    "label": "18.2",
-    "name": "Atomic spectra",
+    "sec": "9.2",
+    "label": "9.2",
+    "name": "Bohr's model: radii and energies",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "18.3",
-    "label": "18.3",
+    "sec": "9.3",
+    "label": "9.3",
+    "name": "Excitation and ionization potentials",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "9.4",
+    "label": "9.4",
     "name": "X-rays",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "18.4",
-    "label": "18.4",
+    "sec": "9.5",
+    "label": "9.5",
     "name": "Lasers",
     "page": 0,
     "removed": false
    }
   ],
-  "19": [
+  "10": [
    {
-    "sec": "19.1",
-    "label": "19.1",
-    "name": "Structure of the nucleus",
+    "sec": "10.1",
+    "label": "10.1",
+    "name": "Composition of the nucleus and isotopes",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "19.2",
-    "label": "19.2",
-    "name": "Radioactivity",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "19.3",
-    "label": "19.3",
+    "sec": "10.2",
+    "label": "10.2",
     "name": "Mass defect and binding energy",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "19.4",
-    "label": "19.4",
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Radioactivity and radioactive decay",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.4",
+    "label": "10.4",
+    "name": "Half-life and the decay law",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.5",
+    "label": "10.5",
     "name": "Nuclear reactions, fission and fusion",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.6",
+    "label": "10.6",
+    "name": "Nuclear reactors",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.7",
+    "label": "10.7",
+    "name": "Radiation detectors and biological effects of radiation",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.8",
+    "label": "10.8",
+    "name": "Elementary particles",
     "page": 0,
     "removed": false
    }

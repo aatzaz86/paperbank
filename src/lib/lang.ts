@@ -212,6 +212,8 @@ const KIND_TITLE: Record<string, { t: string; choice?: boolean }> = {
   tourdu: { t: "Translate the sentences into Urdu.", choice: true }, toenglish: { t: "Translate the sentences into English.", choice: true },
   review: { t: "Write a critical review.", choice: true }, precis: { t: "Write a précis and suggest a title.", choice: true },
   rpara: { t: "Write a reflective paragraph.", choice: true }, femail: { t: "Write a formal email.", choice: true },
+  // Sindh XII (BIEK 2026)
+  pstatement: { t: "Write a personal statement.", choice: true },
   errcorr: { t: "Correct the errors in the paragraph and rewrite it.", choice: true },
   ukhulasa: { t: "عبارت کا خلاصہ لکھیے اور عنوان تجویز کیجیے۔", choice: true }, uistilah: { t: "درج ذیل ادبی اصطلاح کی وضاحت کیجیے۔", choice: true },
   khaka: { t: "خاکہ لکھیے۔", choice: true }, ulmcq: { t: "درست جواب کا انتخاب کیجیے۔" }, ulsq: { t: "درج ذیل سوالات کے مختصر جوابات لکھیے۔" },

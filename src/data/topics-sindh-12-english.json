@@ -1,5 +1,5 @@
 {
- "book": "English (Compulsory) XII (Sindh revised curriculum)",
+ "book": "English XII (new Sindh book)",
  "chapters": {
   "0": [
    {
@@ -17,30 +17,30 @@
     "removed": false
    },
    {
-    "sec": "pair",
+    "sec": "fsent",
     "label": "0.3",
-    "name": "Pairs of words",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "phrasal",
-    "label": "0.4",
-    "name": "Phrasal verbs",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "word",
-    "label": "0.5",
-    "name": "Word meanings",
+    "name": "Do as directed",
     "page": 0,
     "removed": false
    },
    {
     "sec": "narration",
-    "label": "0.6",
+    "label": "0.4",
     "name": "Change of narration",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "voice",
+    "label": "0.5",
+    "name": "Change of voice",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "punct",
+    "label": "0.6",
+    "name": "Punctuation",
     "page": 0,
     "removed": false
    },
@@ -52,9 +52,37 @@
     "removed": false
    },
    {
-    "sec": "essay",
+    "sec": "precis",
     "label": "0.8",
+    "name": "Précis writing",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "pstatement",
+    "label": "0.9",
+    "name": "Personal statements",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "femail",
+    "label": "0.10",
+    "name": "Formal emails",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "essay",
+    "label": "0.11",
     "name": "Essays",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "para",
+    "label": "0.12",
+    "name": "Translation into Urdu",
     "page": 0,
     "removed": false
    }
@@ -100,9 +128,9 @@
     "removed": false
    },
    {
-    "sec": "play",
+    "sec": "qa",
     "label": "3.2",
-    "name": "Questions from the drama / novel",
+    "name": "Short questions",
     "page": 0,
     "removed": false
    }
@@ -125,8 +153,15 @@
   ],
   "5": [
    {
-    "sec": "qa",
+    "sec": "cmcq",
     "label": "5.1",
+    "name": "Textbook MCQs",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "qa",
+    "label": "5.2",
     "name": "Short questions",
     "page": 0,
     "removed": false
@@ -160,116 +195,6 @@
     "sec": "qa",
     "label": "7.2",
     "name": "Short questions",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "rtc",
-    "label": "7.3",
-    "name": "Reference to the context",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "8": [
-   {
-    "sec": "qa",
-    "label": "8.1",
-    "name": "Short questions",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "9": [
-   {
-    "sec": "cmcq",
-    "label": "9.1",
-    "name": "Textbook MCQs",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "10": [
-   {
-    "sec": "cmcq",
-    "label": "10.1",
-    "name": "Textbook MCQs",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "qa",
-    "label": "10.2",
-    "name": "Short questions",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "rtc",
-    "label": "10.3",
-    "name": "Reference to the context",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "11": [
-   {
-    "sec": "cmcq",
-    "label": "11.1",
-    "name": "Textbook MCQs",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "qa",
-    "label": "11.2",
-    "name": "Short questions",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "rtc",
-    "label": "11.3",
-    "name": "Reference to the context",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "12": [
-   {
-    "sec": "cmcq",
-    "label": "12.1",
-    "name": "Textbook MCQs",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "qa",
-    "label": "12.2",
-    "name": "Short questions",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "rtc",
-    "label": "12.3",
-    "name": "Reference to the context",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "13": [
-   {
-    "sec": "cmcq",
-    "label": "13.1",
-    "name": "Textbook MCQs",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "play",
-    "label": "13.2",
-    "name": "Questions from the drama / novel",
     "page": 0,
     "removed": false
    }

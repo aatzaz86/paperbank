@@ -92,13 +92,6 @@ const SINDH_ESTIMATE: Rule = {
     "confirm this layout. It is PaperBank's best estimate, partly based on the syllabus of the Ziauddin University " +
     "board (ZUEB), which is a different board. Check it with your school before relying on it.",
 };
-const SINDH_HSSC_DIFFERS = (what: string): Rule => ({
-  kind: "estimate",
-  text:
-    "Sindh boards do not publish a pairing scheme. The Karachi intermediate board (BIEK) has published a Model Paper " +
-    "2026 for the new books, and it does not match this page.",
-  differs: what,
-});
 const SINDH_HSSC_MODEL: Rule = {
   kind: "model",
   text:
@@ -183,35 +176,19 @@ const RULES: Record<string, Record<string, Rule>> = {
     "9-biology": SINDH_PAST,
     "9-computer": SINDH_PAST,
     "10-computer": SINDH_PAST,
-    "11-physics": SINDH_HSSC_DIFFERS(
-      "BIEK's Physics Paper I gives 10 short questions (attempt 9) and 5 long questions of 8 marks (attempt 4), on a new book with different chapters.",
-    ),
-    "11-chemistry": SINDH_HSSC_DIFFERS(
-      "BIEK's Chemistry Paper I gives 10 short questions (attempt 9) and 5 long questions of 8 marks (attempt 4).",
-    ),
-    "11-mathematics": SINDH_HSSC_DIFFERS(
-      "BIEK's Mathematics Paper I has 10 short questions and 5 long questions of 8 marks, all compulsory, each with an internal choice.",
-    ),
-    "11-biology": SINDH_HSSC_DIFFERS("BIEK sets Biology as two separate papers, Botany and Zoology."),
-    "11-computer": SINDH_HSSC_DIFFERS("BIEK's Computer Science Paper I is 75 marks (15 MCQs and a 60-mark written paper), not 85."),
+    "11-physics": SINDH_HSSC_MODEL,
+    "11-chemistry": SINDH_HSSC_MODEL,
+    "11-mathematics": SINDH_HSSC_MODEL,
+    "11-biology": SINDH_HSSC_MODEL,
+    "11-computer": SINDH_HSSC_MODEL,
     "11-english": SINDH_HSSC_MODEL,
-    "11-islamiat": SINDH_HSSC_DIFFERS(
-      "BIEK's Islamic Education paper splits Section B into Quran translation, hadith and short questions.",
-    ),
-    "12-physics": SINDH_HSSC_DIFFERS(
-      "BIEK's Physics Paper II gives 13 short questions (attempt 9), and its new book moves electrostatics and current electricity to Class 11.",
-    ),
-    "12-chemistry": SINDH_HSSC_DIFFERS(
-      "BIEK's Chemistry Paper II splits short questions into inorganic and organic, and gives 6 long questions of 8 marks (attempt 4).",
-    ),
-    "12-mathematics": SINDH_HSSC_DIFFERS(
-      "BIEK's Mathematics Paper II gives 14 short questions (attempt 10) and 7 long questions of 8 marks (attempt 5), not 3 long questions of 20 marks.",
-    ),
-    "12-biology": SINDH_HSSC_DIFFERS("BIEK sets Biology as two separate papers, Botany and Zoology."),
-    "12-computer": SINDH_HSSC_DIFFERS("BIEK's Computer Science Paper II is 75 marks (15 MCQs and a 60-mark written paper), not 85."),
-    "12-english": SINDH_HSSC_DIFFERS(
-      "BIEK's English Paper II Section B has any 6 of 10 questions plus any 4 of 5, not any 10 of 15.",
-    ),
+    "11-islamiat": SINDH_HSSC_MODEL,
+    "12-physics": SINDH_HSSC_MODEL,
+    "12-chemistry": SINDH_HSSC_MODEL,
+    "12-mathematics": SINDH_HSSC_MODEL,
+    "12-biology": SINDH_HSSC_MODEL,
+    "12-computer": SINDH_HSSC_MODEL,
+    "12-english": SINDH_HSSC_MODEL,
     "12-pakstudies": SINDH_HSSC_MODEL,
   },
   balochistan: {
@@ -286,8 +263,8 @@ export const BOARD_SCHEME_SUMMARY: Record<string, string> = {
   sindh:
     "Sindh boards do not publish a pairing scheme, and the Karachi matric board's model papers for this session are " +
     "not out yet. Class 9 and 10 layouts follow the Karachi board's 2026 annual papers where we could check them; the " +
-    "rest are PaperBank's estimates. For Class 11 and 12 the Karachi intermediate board's Model Paper 2026 follows new " +
-    "books, and most pages below do not match it yet, so they are marked.",
+    "rest are PaperBank's estimates. Class 11 and 12 follow the Karachi intermediate board's (BIEK) Model Paper 2026; " +
+    "where the new books are not online yet, the chapters are the topics that model paper asks.",
   kpk:
     "KP boards don't call it a pairing scheme, but they publish a Table of Specification with each model paper that " +
     "fixes how many questions come from each chapter. Most schemes below follow those tables; the few we could not " +

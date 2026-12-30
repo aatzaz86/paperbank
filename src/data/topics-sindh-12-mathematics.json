@@ -1,177 +1,376 @@
 {
- "book": "Mathematics XI, Sindh Textbook Board",
+ "book": "Sindh Textbook Board Mathematics XII; chapters as asked in the BIEK Karachi Model Paper 2026",
  "chapters": {
-  "13": [
+  "1": [
    {
-    "sec": "13.1",
-    "label": "13.1",
-    "name": "Functions and their types",
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Maple worksheet, syntax, assignment and numerical evaluation",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "13.3",
-    "label": "13.3",
-    "name": "Limit of a function",
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "Algebraic commands: expand, factor, simplify and solve",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "13.4",
-    "label": "13.4",
-    "name": "Continuity",
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Calculus commands: limit, diff and int",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "label": "1.4",
+    "name": "Plotting and matrices in Maple",
     "page": 0,
     "removed": false
    }
   ],
-  "14": [
+  "2": [
    {
-    "sec": "14.2",
-    "label": "14.2",
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Functions, domain and range",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.2",
+    "label": "2.2",
+    "name": "Composition and inverse of functions",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Limit of a function and theorems on limits",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "Important limits",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Continuity of a function",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "Derivative from first principles",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "label": "3.2",
     "name": "Rules of differentiation",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "14.3",
-    "label": "14.3",
-    "name": "Derivatives of trigonometric, exponential and log functions",
+    "sec": "3.3",
+    "label": "3.3",
+    "name": "Chain rule, implicit and parametric differentiation",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "14.4",
-    "label": "14.4",
-    "name": "Applications of derivatives (maxima and minima)",
+    "sec": "3.4",
+    "label": "3.4",
+    "name": "Derivatives of trigonometric and inverse trigonometric functions",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "label": "3.5",
+    "name": "Derivatives of exponential and logarithmic functions",
     "page": 0,
     "removed": false
    }
   ],
-  "15": [
+  "4": [
    {
-    "sec": "15.1",
-    "label": "15.1",
-    "name": "Integration as anti-derivative",
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "Higher order derivatives",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "15.2",
-    "label": "15.2",
-    "name": "Methods of integration",
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Maclaurin and Taylor series",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "15.3",
-    "label": "15.3",
-    "name": "Definite integrals",
+    "sec": "4.3",
+    "label": "4.3",
+    "name": "Increasing and decreasing functions",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "15.4",
-    "label": "15.4",
-    "name": "Area under a curve",
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Maxima and minima",
     "page": 0,
     "removed": false
    }
   ],
-  "16": [
+  "5": [
    {
-    "sec": "16.1",
-    "label": "16.1",
-    "name": "The straight line",
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "Vector functions, limits and continuity",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "16.2",
-    "label": "16.2",
-    "name": "Slope and equations of a line",
+    "sec": "5.2",
+    "label": "5.2",
+    "name": "Derivatives of vector functions",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "16.3",
-    "label": "16.3",
-    "name": "Distance and angle between lines",
+    "sec": "5.3",
+    "label": "5.3",
+    "name": "Velocity and acceleration",
     "page": 0,
     "removed": false
    }
   ],
-  "17": [
+  "6": [
    {
-    "sec": "17.1",
-    "label": "17.1",
-    "name": "Linear inequalities",
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "Antiderivatives and standard integrals",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "17.2",
-    "label": "17.2",
-    "name": "Feasible region",
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "Integration by substitution",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "17.3",
-    "label": "17.3",
-    "name": "Linear programming problems",
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "Integration by parts",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "17.4",
-    "label": "17.4",
-    "name": "Optimal solution",
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Integration by partial fractions",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.5",
+    "label": "6.5",
+    "name": "Definite integrals and area under a curve",
     "page": 0,
     "removed": false
    }
   ],
-  "18": [
+  "7": [
    {
-    "sec": "18.1",
-    "label": "18.1",
-    "name": "The circle",
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "Division of a line segment",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "18.2",
-    "label": "18.2",
-    "name": "The parabola",
+    "sec": "7.2",
+    "label": "7.2",
+    "name": "Slope and equations of a straight line",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "18.3",
-    "label": "18.3",
-    "name": "The ellipse",
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Angle between lines; parallel and perpendicular lines",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "Distance of a point from a line and concurrency of lines",
     "page": 0,
     "removed": false
    }
   ],
-  "19": [
+  "8": [
    {
-    "sec": "19.1",
-    "label": "19.1",
+    "sec": "8.1",
+    "label": "8.1",
+    "name": "Equation of a circle",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.2",
+    "label": "8.2",
+    "name": "General equation of a circle; centre and radius",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.3",
+    "label": "8.3",
+    "name": "Tangent and normal to a circle",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "8.4",
+    "label": "8.4",
+    "name": "Circle through given conditions",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "9": [
+   {
+    "sec": "9.1",
+    "label": "9.1",
+    "name": "Parabola",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "9.2",
+    "label": "9.2",
+    "name": "Ellipse",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "9.3",
+    "label": "9.3",
+    "name": "Hyperbola",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "9.4",
+    "label": "9.4",
+    "name": "Tangent and normal to conics",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "10": [
+   {
+    "sec": "10.1",
+    "label": "10.1",
     "name": "Order and degree of a differential equation",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "19.2",
-    "label": "19.2",
-    "name": "Formation of differential equations",
+    "sec": "10.2",
+    "label": "10.2",
+    "name": "Equations with separable variables",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "19.3",
-    "label": "19.3",
-    "name": "Solution by separation of variables",
+    "sec": "10.3",
+    "label": "10.3",
+    "name": "Homogeneous differential equations",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "10.4",
+    "label": "10.4",
+    "name": "Applications of differential equations",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "11": [
+   {
+    "sec": "11.1",
+    "label": "11.1",
+    "name": "Functions of two variables",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.2",
+    "label": "11.2",
+    "name": "Partial derivatives",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.3",
+    "label": "11.3",
+    "name": "Homogeneous functions and Euler's theorem",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "11.4",
+    "label": "11.4",
+    "name": "Higher order partial derivatives",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "12": [
+   {
+    "sec": "12.1",
+    "label": "12.1",
+    "name": "Bisection method",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "12.2",
+    "label": "12.2",
+    "name": "Newton–Raphson method",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "12.3",
+    "label": "12.3",
+    "name": "Trapezoidal rule",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "12.4",
+    "label": "12.4",
+    "name": "Simpson's rule",
     "page": 0,
     "removed": false
    }

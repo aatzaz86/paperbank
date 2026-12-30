@@ -1,198 +1,284 @@
 {
- "book": "Computer Science XI (Sindh revised curriculum)",
+ "book": "Sindh Textbook Board Computer Science XII, programming in C with MS-Access (as in the BIEK Karachi Model Paper 2026)",
  "chapters": {
+  "1": [
+   {
+    "sec": "1.1",
+    "label": "1.1",
+    "name": "Data, information, file system and DBMS",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.2",
+    "label": "1.2",
+    "name": "Advantages and components of DBMS; DBA",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.3",
+    "label": "1.3",
+    "name": "Data models",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.4",
+    "label": "1.4",
+    "name": "Keys",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.5",
+    "label": "1.5",
+    "name": "Relationships",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "2": [
+   {
+    "sec": "2.1",
+    "label": "2.1",
+    "name": "Access objects",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.2",
+    "label": "2.2",
+    "name": "Field data types and field properties",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.3",
+    "label": "2.3",
+    "name": "Creating tables",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.4",
+    "label": "2.4",
+    "name": "Queries",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.5",
+    "label": "2.5",
+    "name": "Forms and reports",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "3": [
+   {
+    "sec": "3.1",
+    "label": "3.1",
+    "name": "History of C and programming basics",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.2",
+    "label": "3.2",
+    "name": "Compiler, linker, loader and IDE",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.3",
+    "label": "3.3",
+    "name": "Structure of a C program and main()",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.4",
+    "label": "3.4",
+    "name": "Preprocessor directives and comments",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "3.5",
+    "label": "3.5",
+    "name": "Errors",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "4": [
+   {
+    "sec": "4.1",
+    "label": "4.1",
+    "name": "Identifiers, reserved words and constants",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.2",
+    "label": "4.2",
+    "name": "Data types and variables",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.3",
+    "label": "4.3",
+    "name": "Arithmetic, relational and logical operators",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.4",
+    "label": "4.4",
+    "name": "Assignment, increment/decrement and conditional operators",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "4.5",
+    "label": "4.5",
+    "name": "Precedence, C expressions and evaluation",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "5": [
+   {
+    "sec": "5.1",
+    "label": "5.1",
+    "name": "printf and format specifiers",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.2",
+    "label": "5.2",
+    "name": "Escape sequences",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.3",
+    "label": "5.3",
+    "name": "scanf and the address operator",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "5.4",
+    "label": "5.4",
+    "name": "Character and string input/output",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "6": [
+   {
+    "sec": "6.1",
+    "label": "6.1",
+    "name": "if and if-else",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.2",
+    "label": "6.2",
+    "name": "else-if ladder and nested if",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.3",
+    "label": "6.3",
+    "name": "switch statement",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "6.4",
+    "label": "6.4",
+    "name": "Conditional operator",
+    "page": 0,
+    "removed": false
+   }
+  ],
+  "7": [
+   {
+    "sec": "7.1",
+    "label": "7.1",
+    "name": "for loop",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.2",
+    "label": "7.2",
+    "name": "while and do-while loops",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.3",
+    "label": "7.3",
+    "name": "Nested loops and patterns",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.4",
+    "label": "7.4",
+    "name": "break and continue",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "7.5",
+    "label": "7.5",
+    "name": "Loop programs: tables, factorial and sums",
+    "page": 0,
+    "removed": false
+   }
+  ],
   "8": [
    {
     "sec": "8.1",
     "label": "8.1",
-    "name": "Classes and objects",
+    "name": "Built-in and user-defined functions",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.2",
     "label": "8.2",
-    "name": "Encapsulation and abstraction",
+    "name": "Prototype, definition and call",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.3",
     "label": "8.3",
-    "name": "Inheritance",
+    "name": "Arguments and return values",
     "page": 0,
     "removed": false
    },
    {
     "sec": "8.4",
     "label": "8.4",
-    "name": "Polymorphism",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "9": [
-   {
-    "sec": "9.1",
-    "label": "9.1",
-    "name": "Arrays and lists",
+    "name": "Local and global variables",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "9.2",
-    "label": "9.2",
-    "name": "Stacks and queues",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "9.3",
-    "label": "9.3",
-    "name": "Searching algorithms",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "9.4",
-    "label": "9.4",
-    "name": "Sorting algorithms",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "10": [
-   {
-    "sec": "10.1",
-    "label": "10.1",
-    "name": "Databases and DBMS",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "10.2",
-    "label": "10.2",
-    "name": "The relational model, keys",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "10.3",
-    "label": "10.3",
-    "name": "SQL queries",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "11": [
-   {
-    "sec": "11.1",
-    "label": "11.1",
-    "name": "HTML and web pages",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "11.2",
-    "label": "11.2",
-    "name": "CSS and styling",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "11.3",
-    "label": "11.3",
-    "name": "Client and server side",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "12": [
-   {
-    "sec": "12.1",
-    "label": "12.1",
-    "name": "Networks and topologies",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "12.2",
-    "label": "12.2",
-    "name": "The OSI and TCP/IP models",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "12.3",
-    "label": "12.3",
-    "name": "IP addressing and protocols",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "12.4",
-    "label": "12.4",
-    "name": "Network security",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "13": [
-   {
-    "sec": "13.1",
-    "label": "13.1",
-    "name": "Introduction to artificial intelligence",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "13.2",
-    "label": "13.2",
-    "name": "Machine learning",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "13.3",
-    "label": "13.3",
-    "name": "Neural networks",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "13.4",
-    "label": "13.4",
-    "name": "Applications and ethics of AI",
-    "page": 0,
-    "removed": false
-   }
-  ],
-  "14": [
-   {
-    "sec": "14.1",
-    "label": "14.1",
-    "name": "The software development life cycle",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "14.2",
-    "label": "14.2",
-    "name": "Requirements and design",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "14.3",
-    "label": "14.3",
-    "name": "Testing and maintenance",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "14.4",
-    "label": "14.4",
-    "name": "Project management",
+    "sec": "8.5",
+    "label": "8.5",
+    "name": "Characteristics and advantages of functions",
     "page": 0,
     "removed": false
    }
