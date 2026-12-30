@@ -3,7 +3,7 @@
 
 import type { BoardPattern, McqOrShortSection } from "./types";
 import { boardInfo, getPattern } from "./bank";
-import { classTitle, classContext } from "./seo";
+import { classTitle, classContextFlat } from "./seo";
 
 export interface PaperOverview {
   totalMarks: number;
@@ -117,8 +117,8 @@ export function subjectIntro(boardId: string, cls: number, label: string, ov: Pa
   const b = boardInfo(boardId);
   return (
     `Prepare for your ${b.name} ${classTitle(cls)} ${label} examination with PaperBank. ` +
-    `Generate unlimited board-pattern papers, model papers and chapter-wise tests for ${label} ` +
-    `(${classContext(cls)}), all set to the ${b.syllabus}. ` +
+    `Generate unlimited board-pattern papers, model papers and chapter-wise tests for ${classTitle(cls)} ${label} ` +
+    `(${classContextFlat(cls)}), all set to the ${b.syllabus}. ` +
     (boardId === "punjab"
       ? `Each paper carries the full ${ov.totalMarks} marks and uses the same marks distribution and ` +
         `pairing scheme as the real ${b.name} exam, ready to download, print or solve online.`
@@ -146,17 +146,18 @@ export function subjectFaqs(
         (boardId === "punjab"
           ? `, and follows the official ${b.syllabus}. PaperBank generates papers that match this exact pattern.`
           : `, built on the ${b.syllabus}. PaperBank generates papers on this pattern; its Paper Pattern page says which parts come from the board.`)
-      : `PaperBank generates ${label} papers that follow the official ${b.syllabus} for ${b.name} ${classTitle(cls)}.`,
+      : `PaperBank generates ${label} papers that follow the ${boardId === "punjab" ? "official " : ""}${b.syllabus} for ${b.name} ${classTitle(cls)}.`,
   });
 
   faqs.push({
     q: `How can I generate a ${b.name} ${classTitle(cls)} ${label} model paper for free?`,
     a: `Open the PaperBank generator, choose ${b.name}, ${classTitle(cls)} and ${label}, then click generate. ` +
-      `Your first paper is free, and you can download it as a PDF or print it directly.`,
+      `You can make one paper free every day, download it as a PDF or Word file, or print it directly.`,
   });
 
   faqs.push({
     q: `Are these ${label} papers based on the latest 2027 syllabus?`,
+    // TODO(Mian): your call, left as it is: "Topics that have been removed are clearly marked".
     a: `Yes. Every ${label} paper follows the ${b.syllabus}. Topics that have been removed are ` +
       `clearly marked, so your papers only cover what is examinable.`,
   });

@@ -15,6 +15,7 @@ export function ComingSoonBoardPage({ board }: { board: CSB }) {
   const faqs = [
     {
       q: `When will ${board.name} be available on PaperBank?`,
+      // TODO(Mian): your call, left as it is: "official paper pattern".
       a: `${board.name} is coming soon. We are building the question banks and the official paper pattern for ${board.full}. In the meantime you can generate papers for ${live.map((b) => b.name).join(", ")}.`,
     },
     {
@@ -80,7 +81,7 @@ export function ComingSoonBoardPage({ board }: { board: CSB }) {
           {live.map((b) => (
             <Link key={b.id} href={b.path} className="subj-card">
               <span className="t">{b.name}</span>
-              <span className="m">{b.subjectCount}+ subject papers</span>
+              <span className="m">{b.subjectCount} subject papers</span>
               <span className="m">Open →</span>
             </Link>
           ))}

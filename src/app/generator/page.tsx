@@ -56,16 +56,16 @@ export default function GeneratorPage() {
             <div>
               <h1>Paper Generator: Create Board-Pattern Papers, Free (2027)</h1>
               <p className="lede">
-                Build an exam paper, a model paper, or a chapter-wise test for Punjab, Federal, Sindh, KPK and Balochistan boards in
+                Build an exam paper, a model paper, or a chapter-wise test for Punjab, Federal, Sindh, KPK and Balochistan boards and PCTB Class 6-8 in
                 seconds. Pick a class and subject below, choose whole-book or specific chapters, and download as PDF or
                 Word. Every paper follows the exact 2027 pattern.
               </p>
             </div>
             <dl className="facts">
-              <div><dt>Boards</dt><dd><span className="nw">Punjab ·</span> <span className="nw">Federal ·</span> <span className="nw">Sindh ·</span> <span className="nw">KPK ·</span> <span className="nw">Balochistan</span></dd></div>
+              <div><dt>Boards</dt><dd><span className="nw">Punjab ·</span> <span className="nw">Federal ·</span> <span className="nw">Sindh ·</span> <span className="nw">KPK ·</span> <span className="nw">Balochistan ·</span> <span className="nw">PCTB</span></dd></div>
               <div><dt>Classes</dt><dd>6 – 12</dd></div>
               <div><dt>Download</dt><dd>PDF &amp; Word</dd></div>
-              <div><dt>Syllabus</dt><dd>2027</dd></div>
+              <div><dt>Exam year</dt><dd>2027</dd></div>
             </dl>
           </div>
         </div>

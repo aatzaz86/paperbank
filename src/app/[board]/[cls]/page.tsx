@@ -7,7 +7,7 @@ import { ExamDates } from "@/components/site/ExamDates";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCta } from "@/components/site/StickyCta";
 import { JsonLd } from "@/components/JsonLd";
-import { seoBoards, seoClasses, boardIdFromSlug, classFromSlug, classTitle, classContext } from "@/lib/seo";
+import { seoBoards, seoClasses, boardIdFromSlug, classFromSlug, classTitle, classContextFlat } from "@/lib/seo";
 import { boardInfo, boardLabel } from "@/lib/bank";
 import { pageMetadata, breadcrumbLd, faqLd } from "@/lib/pageMeta";
 
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const bname = boardLabel(id);
   return pageMetadata({
     title: `${bname} ${classTitle(n)} Past Papers 2027`,
-    description: `${bname} ${classTitle(n)} board-pattern papers, model papers & online tests for all subjects (${classContext(n)}), on the 2027 syllabus. Free.`,
+    description: `${bname} ${classTitle(n)} board-pattern papers, model papers & online tests for all subjects (${classContextFlat(n)}), on the 2027 syllabus. Free.`,
     path: `/${board}/${cls}`,
     noBrand: true,
     keywords: [`${bname} ${classTitle(n)} past papers`, `${classTitle(n)} model papers`, `${classTitle(n)} guess papers 2027`],
@@ -47,7 +47,7 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
   const faqs = [
     {
       q: `What subjects are available for ${bname} ${classTitle(n)}?`,
-      a: `PaperBank offers ${klass.subjects.map((s) => s.label).join(", ")} for ${bname} ${classTitle(n)} (${classContext(n)}).`,
+      a: `PaperBank offers ${klass.subjects.map((s) => s.label).join(", ")} for ${bname} ${classTitle(n)} (${classContextFlat(n)}).`,
     },
     {
       q: `How do I make a ${bname} ${classTitle(n)} model paper?`,
@@ -73,7 +73,8 @@ export default async function ClassPage({ params }: { params: Promise<{ board: s
         title={<>{bname} {classTitle(n)} Past Papers &amp; Model Papers (2027)</>}
         lede={<>
           Generate board-pattern papers, model papers and chapter-wise tests for {bname} {classTitle(n)} (
-          {classContext(n)}). Every paper is built on the {b.syllabus} and{" "}
+          {classContextFlat(n)}). Every paper is built on the {b.syllabus}, and{" "}
+          {/* TODO(Mian): your call, left as it is: "follows the exact marks distribution of the real examination" */}
           {b.id === "punjab" ? "follows the exact marks distribution of the real examination." : "follows the board's paper pattern."}
         </>}
       />
