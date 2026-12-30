@@ -14,7 +14,8 @@ def roman_parts(t):
 
 SUBJECTS = {
     "physics": dict(prefix="P9", textbook="PCTB 2026-27, English medium",
-                    drafts=["scripts/drafts/physics9_ch1_3.py", "scripts/drafts/physics9_ch4_9.py", "scripts/drafts/physics9_exercise.py"],
+                    drafts=["scripts/drafts/physics9_ch1_3.py", "scripts/drafts/physics9_ch4_9.py", "scripts/drafts/physics9_exercise.py",
+                            "scripts/drafts/physics9_exercise_b.py", "scripts/drafts/physics9_exercise_c.py"],
                     long_marks={"a": 4, "b": 5}, long_kind={"a": "descriptive", "b": "numerical"},
                     oldpapers="scripts/drafts/oldpapers_p9.py",
                     # 2022 was a smart-syllabus year in physics: any 4 of 8 short questions for 10 marks
@@ -111,8 +112,44 @@ SUBJECTS = {
 
 def load(path):
     ns = {}
-    exec(open(path).read(), ns)
+    exec(open(path, encoding="utf-8").read(), ns)
     return ns
+
+
+def board_papers(cfg):
+    """(type, key) -> set of board paper ids, from the old-papers draft."""
+    seen = collections.defaultdict(set)
+    if cfg.get("oldpapers"):
+        for p in load(cfg["oldpapers"])["PAPERS"]:
+            for it in p["items"]:
+                seen[(it["type"], it["key"])].add(p["id"])
+    return seen
+
+
+def exercise_fields(q, kind, seen):
+    """Extra fields of a book-exercise question: exn (the book's label, "CRQ 1.5"), rem (removed by ALP 2026-27)
+    and bp (ids of board papers that asked the same question, newest first). Board keys are "type|key", or a bare key
+    that belongs to one question type in the old papers (the item's own type wins when the key has several)."""
+    if not q.get("ex"):
+        return {}
+    out = {"ex": True}
+    if q.get("exn"): out["exn"] = q["exn"]
+    if q.get("rem"): out["rem"] = True
+    pids = set()
+    for k in q.get("board", ()):
+        if "|" in k:
+            t, k2 = k.split("|", 1)
+            hit = seen.get((t, k2))
+        else:
+            types = [t for (t, kk) in seen if kk == k]
+            t = kind if kind in types else (types[0] if len(types) == 1 else None)
+            hit = seen.get((t, k)) if t else None
+        if not hit:
+            raise SystemExit(f"board key not found or ambiguous: {k!r} on {q.get('exn')} ({q['q'][:50]})")
+        pids |= hit
+    if pids:
+        out["bp"] = sorted(pids, key=lambda i: (i[:4], i), reverse=True)
+    return out
 
 def export(name, cfg):
     subject, cls = cfg.get("subject", name), cfg.get("cls", 9)
@@ -127,6 +164,12 @@ def export(name, cfg):
         count[(ch, kind)] += 1
         return f"{cfg['prefix']}-C{ch}-{kind}{count[(ch, kind)]:02d}"
 
+    seen = board_papers(cfg)
+    urdu = {}  # English -> Urdu typed with the question (q_ur / o_ur), merged into src/data/urdu at the end
+    def add_ur(q):
+        if q.get("q_ur"): urdu[q["q"]] = q["q_ur"]
+        for en, ur in zip(q.get("o") or [], q.get("o_ur") or []):
+            if ur: urdu[en] = ur
     rng = random.Random(20261128)
     for d in drafts:
         for q in d["MCQ"]:
@@ -137,10 +180,12 @@ def export(name, cfg):
             opts = [q["o"][i] for i in order]
             bank["mcq"].append({"id": nid(q["ch"], "M"), "ch": q["ch"], "sec": q["sec"], "page": q["page"], "diff": q["diff"],
                                 "q": q["q"], "o": opts, "a": order.index(q["a"]), "why": why_override.get(q["q"], q["why"]), "status": "draft",
-                                **({"ex": True} if q.get("ex") else {})})
+                                **exercise_fields(q, "mcq", seen)})
+            add_ur(q)
         for q in d["SHORT"]:
             bank["short"].append({"id": nid(q["ch"], "S"), "ch": q["ch"], "sec": q["sec"], "page": q["page"], "diff": q["diff"],
-                                  "q": q["q"], "ans": q["ans"], "status": "draft", **({"ex": True} if q.get("ex") else {})})
+                                  "q": q["q"], "ans": q["ans"], "status": "draft", **exercise_fields(q, "short", seen)})
+            add_ur(q)
         for part, key in (("a", "LONG_A"), ("b", "LONG_B")):
             for q in d[key]:
                 kind = q.get("kind", cfg["long_kind"][part])
@@ -148,17 +193,23 @@ def export(name, cfg):
                     q = dict(q, q=roman_parts(q["q"]), ans=roman_parts(q["ans"]))
                 bank["long"].append({"id": nid(q["ch"], "L" + part.upper()), "ch": q["ch"], "sec": q["sec"], "page": q["page"],
                                      "diff": q["diff"], "part": part, "marks": cfg["long_marks"][part], "kind": kind, "q": q["q"],
-                                     "ans": q["ans"], "status": "draft", **({"ex": True} if q.get("ex") else {})})
+                                     "ans": q["ans"], "status": "draft", **exercise_fields(q, "long", seen)})
+                add_ur(q)
     json.dump(bank, open(f"src/data/banks/punjab-{cls}-{subject}.json", "w"), ensure_ascii=False, indent=1)
     print(name, "bank:", {k: len(v) for k, v in bank.items() if isinstance(v, list)}, "answers:", dict(collections.Counter(q["a"] for q in bank["mcq"])))
+    if urdu:
+        upath = f"src/data/urdu/punjab-{cls}-{subject}.json"
+        have = json.load(open(upath, encoding="utf-8"))
+        new = {k: v for k, v in urdu.items() if k not in have}  # an Urdu line already in the file is kept as it is
+        if new:
+            have.update(new)
+            json.dump(have, open(upath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)  # new lines go at the end
+        clash = sum(1 for k, v in urdu.items() if k in have and have[k] != v and k not in new)
+        print(name, "urdu: added", len(new), "already there", len(urdu) - len(new), "(of which worded differently:", clash, ")")
 
     if not cfg.get("oldpapers"):
         return  # new book with no board papers yet
     op = load(cfg["oldpapers"])["PAPERS"]
-    seen = collections.defaultdict(set)
-    for p in op:
-        for it in p["items"]:
-            seen[(it["type"], it["key"])].add(p["id"])
     papers = []
     for p in sorted(op, key=lambda p: (-p["year"], p["group"])):
         items = []

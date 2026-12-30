@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { BOARDS, boardInfo, boardLabel as boardNameFor, paperLabel as paperNameFor, getPattern, listSubjects, type SubjectEntry } from "@/lib/bank";
-import { bankWithBoard, getCatalog, isExerciseSubject, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
+import { bankWithBoard, getCatalog, hasExercise, isExerciseSubject, liveTopicKeys, NOT_2027, paperLabel, yearsLabel } from "@/lib/catalog";
 import { buildCustomPaper, chooseCustom, customSlotChoices, DEFAULT_CUSTOM, exercisePicks, longSameChapter, oldPaperToPaper, optionsFor, pickTest, remixOldPaper, swapCustom, testSetupFor, TEST_OPTIONS, TEST_SIZES, topicsOfChapters, type CustomOptions, type Picks, type TestScope, type TestSize, type TypeChapters } from "@/lib/custom";
 import { generateBoardPaper, newSeed, swapSlot } from "@/lib/generator";
 import { NumberBox } from "./NumberBox";
@@ -317,10 +317,10 @@ export function App() {
               <span className="cname">Make your own paper</span>
               <span className="cmeta">{isTaskPattern(pattern) ? "The full paper in the board's own pattern — then on each question tap “Choose” to pick the exact letter, story, poem summary, essay or question you want. No need to know the chapters." : "Choose topics or the whole book, then pick MCQs, short and long questions. See the most repeated ones."}</span>
             </button>
-            {isExerciseSubject(book.key) && (
+            {hasExercise(catalog) && (
               <button type="button" className="card" onClick={() => { const all = liveTopicKeys(catalog); setExerciseMode(true); setTopics(all); setPicks(exercisePicks(catalog, all)); go("questions"); }}>
                 <span className="cname">Exercise</span>
-                <span className="cmeta">Every exercise question from the book, ready-selected. Filter by chapter or trim on the next screen, then print.</span>
+                <span className="cmeta">{isExerciseSubject(book.key) ? "Every exercise question from the book, ready-selected." : "Every end-of-chapter exercise question in the 2027 syllabus, ready-selected, with a note on the ones that came in board papers."} Filter by chapter or trim on the next screen, then print.</span>
               </button>
             )}
             <button type="button" className="card" onClick={() => { setSeed(newSeed()); go("board"); }}>

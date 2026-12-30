@@ -461,7 +461,7 @@ export function listSubjects(): SubjectEntry[] {
   return Object.entries(PATTERNS).flatMap(([board, patterns]) =>
     patterns.map((p) => {
       const key = `${board}-${p.class}-${p.subject}`;
-      const bank = BANKS[key];
+      const bank = getBank(key);
       return {
         key,
         board,
@@ -475,13 +475,28 @@ export function listSubjects(): SubjectEntry[] {
   );
 }
 
+/** The bank without questions removed from the 2027 syllabus (rem): what papers, tests and counts use. */
+const liveBank = (b: QuestionBank): QuestionBank =>
+  b.mcq.some((q) => q.rem) || b.short.some((q) => q.rem) || b.long.some((q) => q.rem)
+    ? { ...b, mcq: b.mcq.filter((q) => !q.rem), short: b.short.filter((q) => !q.rem), long: b.long.filter((q) => !q.rem) }
+    : b;
+const LIVE = new Map<string, QuestionBank>();
+
 export function getBank(key: string): QuestionBank | null {
+  const b = BANKS[key];
+  if (!b) return null;
+  if (!LIVE.has(key)) LIVE.set(key, liveBank(b));
+  return LIVE.get(key)!;
+}
+
+/** The whole bank, including questions removed from the 2027 syllabus (only the question picker shows those). */
+export function getFullBank(key: string): QuestionBank | null {
   return BANKS[key] ?? null;
 }
 
 /** Every question in every bank (MCQs, short questions and long-question parts), for the home-page figures. */
 export function totalQuestions(): number {
-  return Object.values(BANKS).reduce((n, b) => n + b.mcq.length + b.short.length + b.long.length, 0);
+  return Object.keys(BANKS).reduce((n, k) => { const b = getBank(k)!; return n + b.mcq.length + b.short.length + b.long.length; }, 0);
 }
 
 export function getPattern(subject: string, cls: number, board = "punjab"): BoardPattern | null {

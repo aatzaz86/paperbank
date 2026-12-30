@@ -1,8 +1,8 @@
 // Checks for the topic → question → paper flow and the old papers. Run with: npm test
 import { makeUrdu, urLongNote } from "../src/lib/paperLang";
 import assert from "node:assert/strict";
-import { bankWithBoard, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
-import { addLongPart, bookHalves, longSameChapter, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
+import { bankWithBoard, boardPaperName, dropDuplicateMcqs, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
+import { addLongPart, bookHalves, exercisePicks, longSameChapter, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
 import { generateBoardPaper, rng } from "../src/lib/generator";
 import { getPattern } from "../src/lib/bank";
 import { toUrdu } from "../src/lib/urdu";
@@ -18,7 +18,8 @@ const hasBoard = cat.oldPapers.length > 0;
 // every bank question and every current-syllabus board question sits in a live (not removed) topic
 const live = new Set(Object.entries(cat.topics).flatMap(([c, ts]) => ts.filter((t) => !t.removed).map((t) => topicKey(Number(c), t.sec))));
 for (const i of cat.items) {
-  if (i.source === "bank" || i.st === "cur") assert.ok(live.has(topicKey(i.ch!, i.sec!)), `${i.id} topic ${i.ch}|${i.sec} is live`);
+  // (a book exercise item removed from the 2027 syllabus, st "rem", may sit in a removed topic)
+  if ((i.source === "bank" && i.st !== "rem") || i.st === "cur") assert.ok(live.has(topicKey(i.ch!, i.sec!)), `${i.id} topic ${i.ch}|${i.sec} is live`);
   if (i.source === "board" && i.st === "rem") assert.ok(!live.has(topicKey(i.ch!, i.sec!)), `${i.id} marked removed but topic is live`);
 }
 
@@ -212,6 +213,43 @@ if (cls < 11) for (const i of cat.items)
     assert.equal(u.split("⟨").length, u.split("⟩").length, `${subject}: unbalanced ⟨⟩ in "${u}"`);
   }
 console.log(`  ${subject} ${cls}: ${cat.items.length} questions, ${cat.oldPapers.length} old papers`);
+}
+
+// Punjab 9 Physics: the book's end-of-chapter exercise sits in the bank (ex), with its label, ALP removals and board-paper mentions
+{
+  const cat = getCatalog("punjab-9-physics")!;
+  const ex = cat.items.filter((i) => i.ex);
+  assert.ok(ex.length > 300, "physics 9 exercise loaded");
+  assert.ok(ex.every((i) => /^(MCQ|Short|CRQ|Comprehensive|Numerical) \d+\.\d+$/.test(i.exn ?? "")), "every exercise item has its book label");
+  const rem = ex.filter((i) => i.st === "rem");
+  assert.ok(rem.length > 0 && rem.length < ex.length, "some exercise items are out of the 2027 syllabus");
+  // removed items: never in the bank that papers and tests use, never in an auto pool of live topics, but listed in the picker
+  const liveBankIds = new Set([...cat.bank.mcq, ...cat.bank.short, ...cat.bank.long].map((q) => q.id));
+  assert.ok(rem.every((i) => !liveBankIds.has(i.id)), "removed exercise items stay out of catalog.bank");
+  const lv = liveTopicKeys(cat);
+  for (const t of ["mcq", "short", "long"] as const) {
+    assert.ok(!poolFor(cat, lv, t).some((i) => i.st === "rem" && i.source === "bank"), `no removed exercise ${t} in auto pools`);
+    assert.ok(poolFor(cat, lv, t, true).some((i) => i.st === "rem" && i.source === "bank"), `picker lists removed exercise ${t}`);
+  }
+  // board-paper mentions point at real papers of this subject
+  const pids = new Set(cat.oldPapers.map((p) => p.id));
+  const tagged = ex.filter((i) => i.bp?.length);
+  assert.ok(tagged.length > 100, "exercise items matched with board papers");
+  for (const i of tagged) for (const p of i.bp!) assert.ok(pids.has(p), `${i.id}: unknown board paper ${p}`);
+  // the "Exercise" card picks exercise items only, all in the 2027 syllabus
+  const picks = exercisePicks(cat, lv);
+  const picked = [...picks.mcq, ...picks.short, ...picks.long.flatMap((p) => [p.a, p.b].filter(Boolean) as string[])];
+  assert.ok(picked.length > 150, "exercise paper has questions");
+  for (const id of picked) {
+    const it = cat.byId.get(id)!;
+    assert.ok(it.ex && it.st !== "rem", `${id} in the exercise picks is a 2027-syllabus exercise item`);
+  }
+  // when a board MCQ and the book's exercise MCQ ask the same thing, the exercise one is kept
+  const allMcq = poolFor(cat, lv, "mcq", true);
+  const mcqs = dropDuplicateMcqs(allMcq);
+  assert.ok(mcqs.filter((i) => i.ex).length >= allMcq.filter((i) => i.ex).length - 3, "exercise MCQs survive the duplicate check");
+  assert.equal(boardPaperName(cat, "2025-G1"), "2025 Gujranwala, Group I");
+  assert.equal(boardPaperName(cat, "2026-DGK-G2"), "2026 DG Khan, Group II");
 }
 
 // Urdu school name
