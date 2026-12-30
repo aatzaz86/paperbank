@@ -345,6 +345,17 @@ export function slotOrder(section: PaperSection, set: number, seed: number): Slo
   return shuffle(section.slots, rng(seed + set * 7919 + section.id.charCodeAt(1) * 31));
 }
 
+/** Column B of a "match the columns" block (Pakistan Studies 12): the picked items' answers in a shuffled order, so the
+ * printed list does not give the pairs away; null when the section is not a match block. */
+export function matchColumn(section: PaperSection, set: number, seed: number, get: (id: string) => { kind?: string; ans?: string } | undefined): string[] | null {
+  const qs = section.slots.map((sl) => (sl.pick ? get(sl.pick) : undefined));
+  if (!qs.length || qs.some((q) => !q || q.kind !== "match")) return null;
+  const inOrder = slotOrder(section, set, seed).map((sl) => get(sl.pick!)!.ans ?? "");
+  const out = shuffle(inOrder, rng(seed + set * 7907 + 101));
+  // never print Column B in the same order as Column A
+  return out.length > 1 && out.every((a, i) => a === inOrder[i]) ? [...out.slice(1), out[0]] : out;
+}
+
 /** Order in which long questions are printed for a set (they swap places with each other). */
 export function longOrder(sections: PaperSection[], set: number, seed: number): PaperSection[] {
   if (set === 0) return sections;

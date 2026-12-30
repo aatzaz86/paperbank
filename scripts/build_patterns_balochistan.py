@@ -293,10 +293,11 @@ def eng10():
 def blocks_paper(subject, label, cls, units, total, mcq, shorts, longs, source, time=(20, 160)):
     """mcq: {ch: n}. shorts: [dict(from={ch: n}, attempt, marks, kind=None, title=None, title_ur=None)].
     longs: [dict(groups=[[chs], ...], attempt, marks, kind=None)] -> one choice group per block."""
+    # a paper with no MCQs (Pakistan Studies 12: blanks, match the columns, true/false) starts at Q1 with its first short block
     secs = [{"id": "Q1", "part": "objective", "type": "mcq", "marks_each": 1, "given": sum(mcq.values()), "attempt": sum(mcq.values()),
-             "from_chapters": {str(k): v for k, v in mcq.items() if v}}]
+             "from_chapters": {str(k): v for k, v in mcq.items() if v}}] if sum(mcq.values()) else []
     marks = sum(mcq.values())
-    for i, b in enumerate(shorts, 2):
+    for i, b in enumerate(shorts, len(secs) + 1):
         given = sum(b["from"].values())
         sec = {"id": f"Q{i}", "part": "subjective", "type": "short", "marks_each": b["marks"], "given": given, "attempt": b["attempt"],
                "from_chapters": {str(k): v for k, v in b["from"].items() if v}}
@@ -741,8 +742,77 @@ def chem11():
     return p
 
 
+# ═══════════════════════ CLASS 12: Maths, Computer, Pakistan Studies (Dec 2026) ═══════════════════════
+# BBISE publishes no Grade XII model papers, and HSSC-II 2027 is still the old (2006-curriculum) course, so these follow the
+# BBISE HSSC-II annual papers. The BTBB books are not online: units are the topic groups those papers ask about (syllabus_note).
+
+M12_UNITS = [(1, "Functions and Limits"), (2, "Differentiation"), (3, "Partial Differentiation"), (4, "Integration"),
+             (5, "Differential Equations"), (6, "Straight Lines"), (7, "The Circle"), (8, "Conic Sections")]
+
+
+def math12():
+    # BBISE HSSC-II Mathematics ("Mathematics - B") annual papers 2021 and 2023: 100 marks, 3 hours, English, calculator allowed.
+    # Part I Q1 (a) 5 fill in the blanks x2, (b) 10 MCQs x1. Part II Q2 any 10 of 15 short x4 = 40.
+    # Part III Q3-Q9 any 5 of 7 whole questions x8 = 40 (limit, derivative, integral, lines, circle, conic, differential equation).
+    p = blocks_paper("mathematics", "Mathematics", 12, M12_UNITS, 100,
+                     {1: 2, 2: 2, 4: 1, 5: 1, 6: 1, 7: 1, 8: 2},
+                     [dict(**{"from": {1: 1, 2: 1, 4: 1, 6: 1, 8: 1}}, attempt=5, marks=2, kind="blank", title="Fill in the blanks."),
+                      dict(**{"from": {1: 3, 2: 3, 3: 2, 4: 3, 6: 2, 7: 1, 8: 1}}, attempt=10, marks=4, kind="short",
+                           title="Attempt any TEN parts. All parts carry equal marks.")],
+                     [dict(groups=[[1], [2, 3], [4], [6], [6, 7], [7, 8], [5]], attempt=5, marks=8)],
+                     "BBISE Quetta HSSC-II Mathematics annual papers 2021 and 2023 (100 marks); topics from those papers (BTBB book not found online)")
+    p["syllabus_note"] = "The Balochistan Textbook Board book for Mathematics 12 was not available online, so these eight units are the topic groups that the BBISE 2021 and 2023 HSSC-II annual papers ask about, not the book's own chapter numbers."
+    p["notes"] = "Total 100 marks, 3 hours. Fill in the blanks 5 x 2 and 10 MCQs; any 10 of 15 short questions, 4 marks each; any 5 of 7 whole questions, 8 marks each. English only; scientific calculator allowed."
+    return p
+
+
+CS12_UNITS = [(1, "Operating Systems"), (2, "Systems Development Life Cycle"), (3, "Fundamentals of C++"), (4, "Control Structures"),
+              (5, "Arrays and Strings"), (6, "Functions"), (7, "Pointers"), (8, "Classes and Objects"), (9, "Inheritance and Polymorphism")]
+
+
+def cs12():
+    # BBISE HSSC-II Computer Science ("Computer Science - B") annual paper 2023: 75 theory marks, 3 hours, English.
+    # Part I Q1 (a) 5 MCQs x1, (b) 5 true/false x1. Part II Q2 any 7 of 10 short x5 = 35. Part III Q3-Q7 any 3 of 5 x10 = 30.
+    p = blocks_paper("computer", "Computer Science", 12, CS12_UNITS, 75,
+                     {1: 1, 2: 1, 3: 2, 5: 1},
+                     [dict(**{"from": {1: 1, 2: 1, 3: 1, 5: 1, 7: 1}}, attempt=5, marks=1, kind="tf", title="Write T for true and F for false."),
+                      dict(**{"from": {1: 1, 2: 1, 3: 3, 4: 2, 7: 1, 8: 1, 9: 1}}, attempt=7, marks=5, kind="short",
+                           title="Write short answers to any SEVEN of the following.")],
+                     [dict(groups=[[4], [1], [8, 9], [5, 6, 7], [2]], attempt=3, marks=10)],
+                     "BBISE Quetta HSSC-II Computer Science annual paper 2023 (75 theory marks); topics from that paper (BTBB book not found online)")
+    p["syllabus_note"] = "The Balochistan Textbook Board book for Computer Science 12 was not available online, so these units are the topics that the BBISE 2023 HSSC-II annual paper asks about (operating systems, SDLC and C++), with the usual C++ chapter on functions added. The paper here is the 75-mark theory part; practical marks are not included."
+    p["notes"] = "Total 75 theory marks, 3 hours. 5 MCQs and 5 true/false; any 7 of 10 short questions, 5 marks each; any 3 of 5 long questions, 10 marks each. English only."
+    return p
+
+
+PS12_UNITS = [(1, "Ideological Basis of Pakistan"), (2, "Muslim Struggle for Pakistan"), (3, "Establishment of Pakistan and Early Problems"),
+              (4, "Constitutional Development of Pakistan"), (5, "Land and Environment of Pakistan"), (6, "Economy of Pakistan"),
+              (7, "Society and Culture of Pakistan"), (8, "Pakistan in World Affairs")]
+
+
+def ps12():
+    # BBISE HSSC-II Pakistan Studies annual paper 2023: 50 marks, 2 hours, printed in Urdu and English. No MCQs.
+    # Q1 (a) 5 fill in the blanks x1, (b) match the columns 5 x1, (c) 6 true/false x1. Q2 any 6 of 9 short x3 = 18.
+    # Part III Q3-Q6 any 2 of 4 x8 = 16.
+    p = blocks_paper("pakstudies", "Pakistan Studies", 12, PS12_UNITS, 50, {},
+                     [dict(**{"from": {1: 1, 2: 1, 3: 1, 4: 1, 7: 1}}, attempt=5, marks=1, kind="blank",
+                           title="Fill in the blanks.", title_ur="خالی جگہ پُر کریں۔"),
+                      dict(**{"from": {2: 3, 3: 1, 4: 1}}, attempt=5, marks=1, kind="match",
+                           title="Match Column A with the right part of Column B.", title_ur="کالم (الف) کو کالم (ب) سے ملائیں۔"),
+                      dict(**{"from": {1: 1, 2: 1, 3: 2, 7: 1, 8: 1}}, attempt=6, marks=1, kind="tf",
+                           title="Indicate whether each statement is true or false.", title_ur="درست اور غلط کی نشاندہی کریں۔"),
+                      dict(**{"from": {1: 1, 2: 2, 3: 1, 4: 2, 6: 1, 7: 1, 8: 1}}, attempt=6, marks=3, kind="short",
+                           title="Answer any SIX of the following questions in 2 to 3 lines.", title_ur="درج ذیل میں سے کسی چھ سوالات کے جوابات دو سے تین سطروں میں لکھیں۔")],
+                     [dict(groups=[[1, 2], [3, 5], [4], [6, 7, 8]], attempt=2, marks=8)],
+                     "BBISE Quetta HSSC-II Pakistan Studies annual paper 2023 (50 marks); topics from that paper (BTBB book not found online)",
+                     time=(0, 120))
+    p["syllabus_note"] = "The Balochistan Textbook Board book for Pakistan Studies 12 was not available online, so these eight units are the topic groups that the BBISE 2023 HSSC-II annual paper asks about, not the book's own chapter numbers."
+    p["notes"] = "Total 50 marks, 2 hours. Fill in the blanks (5), match the columns (5) and true/false (6); any 6 of 9 short questions, 3 marks each; any 2 of 4 long questions, 8 marks each. Printed in Urdu and English."
+    return p
+
+
 def build():
-    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), cs10(), urdu10(), cs11(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12()]
+    patterns = [ph9(), math9(), chem9(), bio9(), cs9(), isl9(), urdu9(), ps9(), eng9(), chem10(), ps10(), isl10(), eng10(), phys10(), bio10(), math10(), cs10(), urdu10(), cs11(), bio11(), math11(), eng11(), isl11(), phys11(), urdu11(), chem11(), bio12(), chem12(), phys12(), eng12(), urdu12(), math12(), cs12(), ps12()]
     out = os.path.join(os.path.dirname(__file__), "..", "src", "data", "patterns-balochistan.json")
     json.dump({"board": "balochistan", "exam": "annual 2027", "generated": "scripts/build_patterns_balochistan.py", "patterns": patterns},
               open(out, "w"), indent=1, ensure_ascii=False)

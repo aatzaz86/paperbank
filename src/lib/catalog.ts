@@ -193,6 +193,10 @@ import topicsBqEng12 from "@/data/topics-balochistan-12-english.json";
 import topicsBqUrdu12 from "@/data/topics-balochistan-12-urdu.json";
 import topicsBqChem11 from "@/data/topics-balochistan-11-chemistry.json";
 import topicsBqCs11 from "@/data/topics-balochistan-11-computer.json";
+import topicsBqMath12 from "@/data/topics-balochistan-12-mathematics.json";
+import topicsBqCs12 from "@/data/topics-balochistan-12-computer.json";
+import topicsBqPs12 from "@/data/topics-balochistan-12-pakstudies.json";
+import urBqPs12 from "@/data/urdu/balochistan-12-pakstudies.json";
 import topicsSdCh9 from "@/data/topics-sindh-9-chemistry.json";
 import topicsSdBio9 from "@/data/topics-sindh-9-biology.json";
 import topicsSdM9 from "@/data/topics-sindh-9-mathematics.json";
@@ -986,6 +990,21 @@ const SOURCES: Record<string, Sources> = {
     topics: (topicsBqCs11 as { chapters: Record<string, Topic[]> }).chapters,
     oldPapers: [],
     urdu: {},
+  },
+  "balochistan-12-mathematics": {
+    topics: (topicsBqMath12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "balochistan-12-computer": {
+    topics: (topicsBqCs12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: {},
+  },
+  "balochistan-12-pakstudies": {
+    topics: (topicsBqPs12 as { chapters: Record<string, Topic[]> }).chapters,
+    oldPapers: [],
+    urdu: urBqPs12 as Record<string, string>,
   },
   "balochistan-11-chemistry": {
     topics: (topicsBqChem11 as { chapters: Record<string, Topic[]> }).chapters,
