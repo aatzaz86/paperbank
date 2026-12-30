@@ -118,7 +118,7 @@ export default async function ChapterPage({
       <main className="doc">
         <div className="cta-box">
           <h3>Make a {ch.name} chapter paper or test</h3>
-          <p>A fresh chapter test, on the exact board pattern, every time. First paper free.</p>
+          <p>A fresh chapter test, on the exact board pattern, every time. 1 free paper every day.</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
             <Link href={genHref} className="btn-primary btn-lg">Create Chapter Paper →</Link>
             <Link href={testHref} className="btn-secondary btn-lg" style={{ color: "#fff", borderColor: "rgba(255,255,255,.35)" }}>

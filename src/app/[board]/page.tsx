@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ board: st
   const b = boardInfo(id);
   return pageMetadata({
     title: `${b.name} Past Papers & Model Papers 2027`,
-    description: `${b.name} board-pattern papers, model papers and online tests for every class and subject, on the 2027 syllabus. Free to start on PaperBank.`,
+    description: `Board-pattern papers, model papers and online tests for ${b.name}, for every class and subject, on the 2027 syllabus. Free to start on PaperBank.`,
     path: `/${board}`,
     noBrand: true,
     keywords: [`${b.name} past papers`, `${b.name} model papers`, `${b.name} guess papers 2027`, `${b.name} online test`],
@@ -48,15 +48,21 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
   const faqs = [
     {
       q: `What is the ${b.name}?`,
-      a: `${b.full}. Its papers are used in: ${b.covers}. The syllabus follows the ${b.syllabus}.`,
+      a: BOARD_ABOUT[id] ?? `${b.full}. ${b.covers}.`,
     },
-    {
-      q: `How do I generate a ${b.name} model paper for 2027?`,
-      a: `Choose your class and subject on PaperBank, then click generate. You get a full board-pattern paper that matches the official marks scheme, ready to download as PDF or Word.`,
-    },
+    id === "pctb"
+      ? {
+          q: "How do I make a PCTB Class 6, 7 or 8 paper?",
+          a: "Choose your class and subject on PaperBank, then click Generate. You get a full term paper built on the PCTB book, ready to download as PDF or Word.",
+        }
+      : {
+          // TODO(Mian): "official marks scheme" is a claim for you to decide on.
+          q: `How do I generate a ${b.name} model paper for 2027?`,
+          a: `Choose your class and subject on PaperBank, then click generate. You get a full board-pattern paper that matches the official marks scheme, ready to download as PDF or Word.`,
+        },
     {
       q: `Which classes does ${b.name} cover on PaperBank?`,
-      a: `PaperBank currently covers ${classes.map((c) => c.title).join(", ")} for ${b.name}, across all major subjects.`,
+      a: `PaperBank currently covers ${joinAnd(classes.map((c) => String(c.cls) + "th"))} Class for ${b.name}, ${id === "kpk" || id === "balochistan" ? "in the subjects listed on this page." : "across all major subjects."}`,
     },
   ];
 
@@ -86,11 +92,21 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
           </nav>
           <div className="ph-grid">
             <div>
+              {/* TODO(Mian): your call, left as it is: "Past Papers" in the PCTB title. */}
               <h1>{b.name} Past Papers, Model Papers &amp; Online Tests (2027)</h1>
+              {id === "pctb" ? (
+                <p className="lede">
+                  Generate term papers, model papers and chapter-wise tests for Class 6, 7 and 8 on the Punjab Curriculum &amp;
+                  Textbook Board (PCTB) books. Class 6 and 7 have no board exam, so their papers use one consistent term-paper
+                  structure. Class 8 students sit the PECTAA board exam.
+                </p>
+              ) : (
               <p className="lede">
-                Generate board-pattern papers, model papers and chapter-wise tests for {b.full}. Every paper is built on the{" "}
-                {b.syllabus} and {id === "punjab" ? "follows the exact marks distribution of the real examination." : "follows the board's paper pattern; the Paper Pattern page says which parts come from the board."}
+                {/* TODO(Mian): "follows the exact marks distribution of the real examination" is a claim for you to decide on. */}
+                Generate board-pattern papers, model papers and chapter-wise tests for the {b.full}. Every paper is built on the{" "}
+                {b.syllabus}{id === "punjab" ? ", and follows the exact marks distribution of the real examination." : b.syllabus.includes("paper pattern") ? ". The Paper Pattern page says which parts come from the board." : ", and follows the board's paper pattern; the Paper Pattern page says which parts come from the board."}
               </p>
+              )}
               <div className="cta-row">
                 <Link href="/generator" className="btn btn-lg">Create a Paper, Free</Link>
                 {id !== "pctb" && (
@@ -100,8 +116,8 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
             </div>
             <dl className="facts">
               <div><dt>Classes</dt><dd>{classes.map((c) => c.cls).join(", ")}</dd></div>
-              <div><dt>Subject papers</dt><dd>{subjectPaperCount}+</dd></div>
-              <div><dt>Syllabus</dt><dd>2027</dd></div>
+              <div><dt>Subject papers</dt><dd>{subjectPaperCount}</dd></div>
+              <div><dt>Exam year</dt><dd>2027</dd></div>
               <div><dt>Download</dt><dd>PDF &amp; Word</dd></div>
             </dl>
           </div>
@@ -121,8 +137,8 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
             </div>
             {intro.boards.length > 0 && (
               <div className="intro-boards">
-                <span className="intro-boards-label">Boards covered</span>
-                <ul className="chips" aria-label="Boards covered">
+                <span className="intro-boards-label">{intro.boardsLabel ?? "Boards covered"}</span>
+                <ul className="chips" aria-label={intro.boardsLabel ?? "Boards covered"}>
                   {intro.boards.map((name) => (
                     <li key={name} className="chip">{name}</li>
                   ))}
@@ -179,7 +195,7 @@ export default async function BoardPage({ params }: { params: Promise<{ board: s
           <ul className="mini-boards">
             {otherLive.map((x) => (
               <li key={x.id}>
-                <Link href={x.path}>{x.name}<span>{x.subjectCount}+ subject papers</span></Link>
+                <Link href={x.path}>{x.name}<span>{x.subjectCount} subject papers</span></Link>
               </li>
             ))}
             {COMING_SOON_BOARDS.map((x) => (
@@ -232,7 +248,7 @@ function boardIntro(
   id: string,
   classList: string,
   subjList: string,
-): { h2: string; paras: string[]; boards: string[] } {
+): { h2: string; paras: string[]; boards: string[]; boardsLabel?: string } {
   const medium = boardMediumText(id);
   const common = (what: string) =>
     `Generate model papers, guess papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. ${what} ${id === "punjab" ? "Every paper follows the exact marks distribution and pairing scheme of the real examination" : "Every paper follows the board's paper pattern"} and downloads as a print-ready PDF or Word file, ${medium}.`;
@@ -242,13 +258,15 @@ function boardIntro(
       h2: "Which Punjab boards does this cover?",
       boards: ["Lahore", "Gujranwala", "Faisalabad", "Multan", "Rawalpindi", "Sargodha", "Sahiwal", "Dera Ghazi Khan", "Bahawalpur"],
       paras: [
-        "PaperBank covers every Punjab board (BISE) in one place: the Lahore Board, Gujranwala Board, Faisalabad Board, Multan Board, Rawalpindi Board, Sargodha Board, Sahiwal Board, Dera Ghazi Khan Board and Bahawalpur Board. Because all Punjab boards use the same Punjab Curriculum & Textbook Board (PCTB) textbooks and the 2027 ALP (Smart Syllabus), a single board-pattern paper works for every district.",
+        "PaperBank covers every Punjab board (BISE) in one place: the Lahore Board, Gujranwala Board, Faisalabad Board, Multan Board, Rawalpindi Board, Sargodha Board, Sahiwal Board, Dera Ghazi Khan Board and Bahawalpur Board. Because all Punjab boards use the same Punjab Curriculum & Textbook Board (PCTB) textbooks and the ALP 2026-27 (Smart Syllabus), a single board-pattern paper works for every district.",
+        // TODO(Mian): your call, left as it is: "Past papers from 2022 to 2026 are included for the main subjects"; also "exact marks distribution" in common().
         common("Past papers from 2022 to 2026 are included for the main subjects, and you can remix any old paper into a fresh 2027-pattern paper."),
       ],
     };
   if (id === "federal")
     return {
       h2: "Who is the Federal Board (FBISE) for?",
+      boardsLabel: "Used by",
       boards: ["Islamabad (ICT)", "Cantonment & garrison schools", "Model colleges", "Overseas Pakistani schools"],
       paras: [
         "PaperBank covers the Federal Board of Intermediate and Secondary Education (FBISE), Islamabad: the examination board for federal government schools, cantonment and garrison schools across Pakistan, model colleges, and many overseas Pakistani schools.",
@@ -258,6 +276,7 @@ function boardIntro(
   if (id === "sindh")
     return {
       h2: "Which Sindh boards does this cover?",
+      // TODO(Mian): your call, left as it is: Karachi "BSEK" (BSEK holds Matric, BIEK holds Inter).
       boards: ["Karachi (BSEK)", "Hyderabad", "Sukkur", "Larkana", "Mirpurkhas", "Shaheed Benazirabad"],
       paras: [
         "PaperBank covers the Sindh boards: the Karachi Board (BSEK), Hyderabad Board, Sukkur Board, Larkana Board, Mirpurkhas Board and Shaheed Benazirabad (Nawabshah) Board. All Sindh boards set Class IX–X papers on one Sindh Uniform Examination Syllabus, so a single board-pattern paper fits every Sindh district, in English or Urdu medium.",
@@ -267,11 +286,40 @@ function boardIntro(
   if (id === "pctb")
     return {
       h2: "About PCTB middle-school papers",
+      boardsLabel: "Classes covered",
       boards: ["Class 6", "Class 7", "Class 8"],
       paras: [
-        "PaperBank covers Punjab Curriculum & Textbook Board (PCTB) middle-school textbooks for Class 6, 7 and 8. There is no board examination or official pairing scheme at this level, so these are standard school term papers built directly on the PCTB books.",
+        "PaperBank covers Punjab Curriculum & Textbook Board (PCTB) middle-school textbooks for Class 6, 7 and 8. Class 6 and 7 have no board exam, so these are school term papers built directly on the PCTB books. Class 8 also has a PECTAA board exam.",
         `Generate term papers, chapter-wise tests and online tests for Class ${classList} in ${subjList} and more. Each paper uses a consistent term-paper structure and downloads as a print-ready PDF or Word file, ${medium}.`,
       ],
     };
-  return { h2: `About ${classList}`, boards: [], paras: [common("")] };
+  if (id === "kpk")
+    return {
+      h2: "Which KPK boards does this cover?",
+      boards: ["Peshawar", "Mardan", "Abbottabad", "Swat", "Kohat", "Bannu", "D.I. Khan", "Malakand"],
+      paras: [common("")],
+    };
+  if (id === "balochistan") return { h2: "About Balochistan Board papers", boards: [], paras: [common("")] };
+  return { h2: `About ${boardInfo(id).name} papers`, boards: [], paras: [common("")] };
 }
+
+/** "9th, 10th, 11th and 12th" */
+function joinAnd(items: string[]): string {
+  return items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+}
+
+/** Answer to the board FAQ "What is the {board}?", written for each board. */
+const BOARD_ABOUT: Record<string, string> = {
+  punjab:
+    '"Punjab Board" means the nine Boards of Intermediate and Secondary Education (BISE) in Punjab: Lahore, Gujranwala, Faisalabad, Multan, Rawalpindi, Sargodha, Sahiwal, Dera Ghazi Khan and Bahawalpur. They hold the Matric (9th and 10th) and Intermediate (11th and 12th) exams on the same textbooks and the ALP 2026-27 (Smart Syllabus), so one board-pattern paper works for all of them.',
+  federal:
+    "The Federal Board of Intermediate and Secondary Education (FBISE), Islamabad, holds the Matric and Intermediate exams for schools in Islamabad and Gilgit-Baltistan, cantonment and garrison schools across Pakistan, and FBISE schools abroad. Its papers follow the FBISE Assessment Framework (summative SLOs).",
+  sindh:
+    "Sindh has six Boards of Intermediate and Secondary Education: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad. They set papers on the Sindh Textbook Board books and the Sindh Uniform Examination Syllabus, and PaperBank papers follow the Karachi Board 2026 paper pattern.",
+  kpk:
+    "The Khyber Pakhtunkhwa boards (BISE Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I. Khan and Malakand) hold the Matric and Intermediate exams in KP. They set papers on the Khyber Pakhtunkhwa Textbook Board (KPTBB) books, and PaperBank papers follow the KP boards' SSC and HSSC paper pattern.",
+  balochistan:
+    "The Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta, holds the Matric and Intermediate exams in Balochistan. It sets papers on the Balochistan Textbook Board (BTBB) books, and PaperBank papers follow the BBISE Quetta paper pattern.",
+  pctb:
+    "The Punjab Curriculum & Textbook Board (PCTB) publishes the textbooks used in Punjab's schools; it is now part of PECTAA. PaperBank uses its Class 6, 7 and 8 books. Class 6 and 7 have no board exam, so schools set their own term papers. Class 8 has a board exam held by PECTAA.",
+};

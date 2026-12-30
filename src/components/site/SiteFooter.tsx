@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE, seoBoards, COMING_SOON_BOARDS } from "@/lib/seo";
 import { BrandMark } from "./BrandMark";
+import { FooterYear } from "./FooterYear";
 
 export function SiteFooter() {
   const boards = seoBoards();
@@ -58,7 +59,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="wrap foot-base">
-        <p>© {new Date().getFullYear()} PaperBank. Board-pattern papers for Punjab, Federal, Sindh, KPK &amp; Balochistan boards.</p>
+        <p>© <FooterYear built={new Date().getFullYear()} /> PaperBank. Board-pattern papers for Punjab, Federal, Sindh, KPK &amp; Balochistan boards.</p>
         <p>Made for Pakistani classrooms.</p>
       </div>
     </footer>

@@ -422,12 +422,12 @@ export interface BoardInfo {
 }
 
 export const BOARDS: BoardInfo[] = [
-  { id: "punjab", name: "Punjab Board", full: "Punjab Board (PECTAA)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board Model Paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
+  { id: "punjab", name: "Punjab Board", full: "Punjab boards (all nine BISEs)", covers: "All Punjab boards: Lahore, Rawalpindi, Gujranwala, Multan, Faisalabad and others", paperName: "Board Model Paper 2027", syllabus: "ALP 2026-27 (smart syllabus)" },
   { id: "federal", name: "Federal Board", full: "Federal Board (FBISE), Islamabad", covers: "Islamabad, Gilgit-Baltistan, cantonment and garrison schools, and FBISE schools abroad", paperName: "FBISE model paper", syllabus: "FBISE Assessment Framework (summative SLOs)" },
-  { id: "sindh", name: "Sindh boards", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board Model Paper 2027", syllabus: "Sindh Textbook Board books; Karachi Board 2026 paper pattern" },
-  { id: "kpk", name: "KPK boards", full: "Khyber Pakhtunkhwa boards (BISE)", covers: "All KP boards: Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan and Malakand", paperName: "Board Model Paper 2027", syllabus: "Khyber Pakhtunkhwa Textbook Board (KPTBB) books; KP boards SSC and HSSC assessment" },
-  { id: "balochistan", name: "Balochistan Board", full: "Balochistan Board (BBISE), Quetta", covers: "Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta and other BISE boards of Balochistan", paperName: "Board Model Paper 2027", syllabus: "Balochistan Textbook Board (BTBB) books; BBISE Quetta paper pattern" },
-  { id: "pctb", name: "Punjab Textbook Board (PCTB)", full: "Punjab Curriculum & Textbook Board (PCTB) — classes 6, 7, 8", covers: "Punjab government and private schools using PCTB textbooks for the middle classes (6-8). There is no board examination at this level — schools set their own term papers.", paperName: "PCTB term paper", syllabus: "PCTB middle-school textbooks (Single National Curriculum)" },
+  { id: "sindh", name: "Sindh Board", full: "Sindh boards (Uniform Examination Syllabus)", covers: "All Sindh boards: Karachi, Hyderabad, Sukkur, Larkana, Mirpurkhas and Shaheed Benazirabad", paperName: "Board Model Paper 2027", syllabus: "Sindh Textbook Board books and the Karachi Board 2026 paper pattern" },
+  { id: "kpk", name: "KPK Board", full: "Khyber Pakhtunkhwa boards (BISE)", covers: "All KP boards: Peshawar, Mardan, Abbottabad, Swat, Kohat, Bannu, D.I.Khan and Malakand", paperName: "Board Model Paper 2027", syllabus: "Khyber Pakhtunkhwa Textbook Board (KPTBB) books and the KP boards' SSC and HSSC paper pattern" },
+  { id: "balochistan", name: "Balochistan Board", full: "Balochistan Board (BBISE), Quetta", covers: "Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta and other BISE boards of Balochistan", paperName: "Board Model Paper 2027", syllabus: "Balochistan Textbook Board (BTBB) books and the BBISE Quetta paper pattern" },
+  { id: "pctb", name: "Punjab Textbook Board (PCTB)", full: "Punjab Curriculum & Textbook Board (PCTB) — classes 6, 7, 8", covers: "Class 6-8 papers on PCTB books. Class 8 also has the PECTAA board pattern", paperName: "PCTB term paper", syllabus: "PCTB middle-school textbooks (Single National Curriculum)" },
 ];
 
 export function boardInfo(id: string): BoardInfo {

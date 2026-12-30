@@ -43,15 +43,15 @@ const STEPS = [
 ];
 
 const PRICING = [
-  { name: "Free", price: "Rs 0", period: "", features: ["1 paper per day", "All boards & subjects", "PDF download", "Chapter-wise tests"], cta: "Start Free", href: "/generator", highlight: false },
+  { name: "Free", price: "Rs 0", period: "", features: ["1 paper per day", "All boards & subjects", "PDF & Word download", "Chapter-wise tests"], cta: "Start Free", href: "/generator", highlight: false },
   { name: "Teacher", price: "Rs 299", period: "/month", features: ["Unlimited papers", "No watermark", "PDF & Word download", "Paper history", "Priority support"], cta: "Go Pro", href: "/generator", highlight: true },
   { name: "School", price: "Rs 1,499", period: "/month", features: ["Everything in Teacher", "5 teacher accounts", "School branding on papers", "Bulk generation"], cta: "Contact Us", href: "/contact", highlight: false },
 ];
 
 const HOME_FAQS = [
-  { q: "What is PaperBank?", a: "PaperBank is a free online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal, Sindh, KPK and Balochistan boards from Class 9 to 12, along with PCTB middle-school textbooks, all on the current 2027 course." },
+  { q: "What is PaperBank?", a: "PaperBank is an online tool that generates board-pattern exam papers, model papers and tests for Pakistani students and teachers. It covers Punjab, Federal, Sindh, KPK and Balochistan boards from Class 9 to 12, along with PCTB middle-school textbooks, all on the current 2027 course. You can start free." },
   { q: "Are the papers based on the latest 2027 syllabus?", a: "Yes. Every paper follows the official syllabus for its board: the ALP / Smart Syllabus for Punjab, the FBISE Assessment Framework for Federal, the Sindh Uniform Examination Syllabus, and the KP and Balochistan textbook board books with each board's paper pattern. Topics that have been removed are clearly marked." },
-  { q: "Is PaperBank free?", a: "You can generate your first paper free every day. For unlimited papers, no watermark and Word downloads, upgrade to the Teacher or School plan." },
+  { q: "Is PaperBank free?", a: "Yes, you can generate one paper free every day, as a PDF or Word file. For unlimited papers and no watermark, upgrade to the Teacher or School plan." },
   { q: "Which boards and classes are supported?", a: "PaperBank currently supports Punjab Board, Federal Board (FBISE), Sindh boards, KPK boards, Balochistan Board and PCTB textbooks, for Class 6 to 12 across all major subjects. More boards are being added." },
   { q: "Can I download papers as PDF or Word?", a: "Yes. Every generated paper can be downloaded as a print-ready PDF or an editable Word file, with correct English and Urdu fonts." },
 ];
@@ -113,7 +113,7 @@ export default function HomePage() {
             <Link href="#how" className="btn btn-lg btn-ghost">How it works</Link>
           </div>
           <ul className="ticks in-4">
-            <li>First paper free</li>
+            <li>1 free paper every day</li>
             <li>Print-ready PDF &amp; Word</li>
             <li>English, Urdu &amp; Both</li>
           </ul>
@@ -223,7 +223,7 @@ export default function HomePage() {
                   <span className="bookico" aria-hidden="true"><span className="pages" /><span className="cover"><svg className="cap" viewBox="0 0 36 32" fill="none" aria-hidden="true"><path d="M18 5 L34 12 L18 19 L2 12 Z" fill="#0B1410" /><path d="M8 15.2 V21 C8 23.2 12.5 25 18 25 C23.5 25 28 23.2 28 21 V15.2 L18 19.6 Z" fill="#0B1410" opacity="0.5" /><path d="M34 12 V20" stroke="#0B1410" strokeWidth="1.6" strokeLinecap="round" /><circle cx="34" cy="21.6" r="1.9" fill="#0B1410" /></svg></span></span>
                   <h3>{b.name}</h3>
                   <span className="cls">Class {b.classes.join(", ")}</span>
-                  <p className="count">{b.subjectCount}+ subject papers</p>
+                  <p className="count">{b.subjectCount} subject papers</p>
                   <span className="go">Explore {b.name}</span>
                 </Link>
               </li>
@@ -248,6 +248,7 @@ export default function HomePage() {
         <div className="wrap">
           <div className="head-c">
             <p className="kicker">Why PaperBank</p>
+            {/* TODO(Mian): your call, left as it is: "Built by teachers, for teachers" */}
             <h2>Built by teachers, for teachers</h2>
           </div>
           <div className="bento">
@@ -297,7 +298,7 @@ export default function HomePage() {
           {/* The real figure is in the HTML (what Google and no-JS visitors read); the script only animates it. */}
           <div className="rv"><b data-count={questionCount} data-suffix="+">{questionCount.toLocaleString("en-US")}+</b><span>Questions in the bank</span></div>
           <div className="rv"><b data-count={classCount}>{classCount}</b><span>Classes (6–12)</span></div>
-          <div className="rv"><b data-count={subjectPaperCount} data-suffix="+">{subjectPaperCount}+</b><span>Subject papers</span></div>
+          <div className="rv"><b data-count={subjectPaperCount}>{subjectPaperCount}</b><span>Subject papers</span></div>
           <div className="rv"><b><em>1</em></b><span>Free paper a day</span></div>
         </div>
       </section>
@@ -337,6 +338,7 @@ export default function HomePage() {
                 <div key={`l${i}`} className="ph-q" style={{ "--i": i } as React.CSSProperties}><b>{i + 1}.</b><i style={{ maxWidth: `${70 + (i * 7) % 25}%` }} /></div>
               ))}
             </div>
+            {/* TODO(Mian): your call, left as it is: "Every section carries the official marks and attempt rules" */}
             <figcaption>Every section carries the official marks and attempt rules.</figcaption>
           </figure>
         </div>
