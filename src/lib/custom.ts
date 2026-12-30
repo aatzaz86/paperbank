@@ -1,9 +1,9 @@
 // Papers built from questions the teacher picked, and papers rebuilt from old board papers.
 import type { Catalog } from "./catalog";
-import { liveTopicKeys, poolFor, similar, dropDuplicateMcqs } from "./catalog";
+import { isExerciseSubject, liveTopicKeys, poolFor, similar, dropDuplicateMcqs } from "./catalog";
 import { rng, shuffle } from "./generator";
 import { getPattern } from "./bank";
-import type { BoardPattern, LongSection, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, Slot } from "./types";
+import type { BoardPattern, LongSection, McqOrShortSection, OldPaper, Paper, PaperSection, QItem, QuestionType, Slot } from "./types";
 
 /** One long question as the teacher built it: a part (a) and a part (b), either may be empty. */
 export interface LongPick {
@@ -63,13 +63,17 @@ const chOf = (i?: QItem) => i?.ch ?? 0;
 
 
 /**
- * All of the chosen chapters' questions, pre-selected — used by the "Exercise" option, where
- * every question in the bank is the book's end-of-chapter exercise. The teacher can then trim it.
+ * All of the chosen chapters' exercise questions, pre-selected — used by the "Exercise" option. In an
+ * exercise-only subject (Pakistan Studies) that is the whole bank; elsewhere it is the questions marked ex
+ * (the book's end-of-chapter exercise), leaving out board questions and any exercise item removed from the
+ * 2027 syllabus. The teacher can then trim it.
  */
 export function exercisePicks(cat: Catalog, topicKeys: Set<string>): Picks {
-  const mcq = dropDuplicateMcqs(poolFor(cat, topicKeys, "mcq")).map((i) => i.id);
-  const short = poolFor(cat, topicKeys, "short").map((i) => i.id);
-  const longPool = poolFor(cat, topicKeys, "long");
+  const only = isExerciseSubject(cat.key) ? () => true : (i: QItem) => !!i.ex && i.st !== "rem";
+  const pool = (t: QuestionType) => poolFor(cat, topicKeys, t).filter(only);
+  const mcq = dropDuplicateMcqs(pool("mcq")).map((i) => i.id);
+  const short = pool("short").map((i) => i.id);
+  const longPool = pool("long");
   const as = longPool.filter((i) => i.part === "a");
   const bs = longPool.filter((i) => i.part === "b");
   const usedB = new Set<string>();

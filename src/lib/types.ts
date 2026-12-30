@@ -11,6 +11,11 @@ interface BaseQuestion {
   diff: Difficulty;
   q: string;
   status: ReviewStatus;
+  // book exercise questions (subjects whose bank mixes exercise and other textbook questions, e.g. Punjab 9 Physics)
+  ex?: boolean; // an actual end-of-chapter exercise question from the textbook
+  exn?: string; // the book's own label, e.g. "CRQ 1.5"
+  rem?: boolean; // removed from the 2027 syllabus (ALP); kept out of generated papers, shown as "Not in 2027"
+  bp?: string[]; // ids of board papers that asked the same question, newest first
 }
 
 /** Language papers (English): which task a question belongs to, e.g. "verb", "spelling", "para", "letter". */
@@ -239,6 +244,8 @@ export interface QItem {
   diff?: string;
   page?: number;
   ex?: boolean; // true = this is an actual end-of-chapter exercise question from the textbook
+  exn?: string; // exercise label in the book, e.g. "Short 2.3"
+  bp?: string[]; // exercise question: board papers that asked the same question, newest first
   // board-paper fields
   st?: SyllabusStatus;
   key?: string; // concept label used to count repeats

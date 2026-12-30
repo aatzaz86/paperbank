@@ -4,7 +4,7 @@
 // Subjects whose long questions are whole questions (Pakistan Studies: one 10-mark question) have no parts.
 import { useEffect, useMemo, useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { NOT_2027, paperLabel, poolFor, dropDuplicateMcqs } from "@/lib/catalog";
+import { NOT_2027, boardPaperName, paperLabel, poolFor, dropDuplicateMcqs } from "@/lib/catalog";
 import { addLongPart, longIds, removeLongPart, type LongPick, type Picks } from "@/lib/custom";
 import { rng, shuffle } from "@/lib/generator";
 import type { QItem, QuestionType } from "@/lib/types";
@@ -73,9 +73,10 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
 
   const allPools = useMemo(
     () => {
-      const sh = poolFor(catalog, topicKeys, "short");
-      const mcq = dropDuplicateMcqs(poolFor(catalog, topicKeys, "mcq"));
-      if (!virt) return { mcq, short: sh, long: poolFor(catalog, topicKeys, "long") };
+      // withRemoved: exercise items left out of the 2027 syllabus are still listed, marked "Not in 2027"
+      const sh = poolFor(catalog, topicKeys, "short", true);
+      const mcq = dropDuplicateMcqs(poolFor(catalog, topicKeys, "mcq", true));
+      if (!virt) return { mcq, short: sh, long: poolFor(catalog, topicKeys, "long", true) };
       return { mcq, short: sh.filter((i) => !isVLong(i)), long: sh.filter((i) => isVLong(i)) };
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -172,6 +173,13 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
     setToast(single ? `Now tick a question below for long question ${k + 1}.` : `Now tick a part (${p}) below for long question ${k + 1}.`);
   };
 
+  // an exercise question that a board paper also asked: "Came in board paper 2026 Lahore, Group I" (first three, then a count)
+  const pastPapers = (ids: string[]) => {
+    const names = ids.slice(0, 3).map((p) => boardPaperName(catalog, p));
+    const more = ids.length - names.length;
+    return `Came in board paper${ids.length > 1 ? "s" : ""} ${names.join(", ")}${more > 0 ? ` and ${more} more` : ""}`;
+  };
+
   const meta = (i: QItem) => (
     <span className="qmeta">
       {kindLabel && <span className="kind">{kindLabel(i.kind)}</span>}
@@ -181,7 +189,8 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map((p) => paperLabel(p)).join(", ")})</span>}
       {i.source === "board" && (i.asked ?? 0) < 2 && <span className="board">Board paper {paperLabel(i.papers![0])}</span>}
       {i.source === "bank" && !i.ex && <span className="bankt">Textbook p. {i.page}</span>}
-      {i.ex && <span className="hot">Exercise · textbook p. {i.page}</span>}
+      {i.ex && <span className="hot">Exercise{i.exn ? ` ${i.exn}` : ""} · textbook p. {i.page}</span>}
+      {i.ex && !!i.bp?.length && <span className="board">{pastPapers(i.bp)}</span>}
     </span>
   );
 

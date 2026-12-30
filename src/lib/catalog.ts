@@ -284,7 +284,7 @@ import urBqPs10 from "@/data/urdu/balochistan-10-pakstudies.json";
 import urBqPhys10 from "@/data/urdu/balochistan-10-physics.json";
 import urBqBio10 from "@/data/urdu/balochistan-10-biology.json";
 import urBqMath10 from "@/data/urdu/balochistan-10-mathematics.json";
-import { getBank } from "./bank";
+import { getBank, getFullBank } from "./bank";
 import type { OldPaper, QItem, QuestionBank, QuestionType, Topic } from "./types";
 
 interface Sources {
@@ -1294,12 +1294,15 @@ export function paperLabel(pid: string, board?: string): string {
 
 export function getCatalog(key: string): Catalog | null {
   const bank = getBank(key);
+  const full = getFullBank(key);
   const src = SOURCES[key];
-  if (!bank || !src) return null;
+  if (!bank || !full || !src) return null;
   const items: QItem[] = [];
-  for (const q of bank.mcq) items.push({ ...q, type: "mcq", source: "bank" });
-  for (const q of bank.short) items.push({ ...q, type: "short", source: "bank", marks: 2 });
-  for (const q of bank.long) items.push({ ...q, type: "long", source: "bank" });
+  // questions removed from the 2027 syllabus stay in the picker, marked "Not in 2027" (st "rem"); catalog.bank leaves them out
+  const st = (q: { rem?: boolean }) => (q.rem ? { st: "rem" as const } : {});
+  for (const q of full.mcq) items.push({ ...q, type: "mcq", source: "bank", ...st(q) });
+  for (const q of full.short) items.push({ ...q, type: "short", source: "bank", marks: 2, ...st(q) });
+  for (const q of full.long) items.push({ ...q, type: "long", source: "bank", ...st(q) });
   // board long parts take the current marks for their part (old papers sometimes gave (a) 4 + (b) 5);
   // the old paper itself still prints its own marks (see oldPaperToPaper)
   const partMarks: Record<string, number> = {};
@@ -1337,6 +1340,8 @@ export function getCatalog(key: string): Catalog | null {
 // all of these questions). Pakistan Studies papers are set only from the book exercise.
 const EXERCISE_SUBJECTS = new Set(["punjab-10-pakstudies", "punjab-12-pakstudies", "sindh-10-pakstudies"]);
 export const isExerciseSubject = (key: string) => EXERCISE_SUBJECTS.has(key);
+/** The subject's bank includes the book's end-of-chapter exercise (whole bank, or marked ex alongside other textbook questions). */
+export const hasExercise = (cat: Catalog) => isExerciseSubject(cat.key) || cat.items.some((i) => i.ex);
 
 export const topicKey = (ch: number, sec: string) => `${ch}|${sec}`;
 
@@ -1355,10 +1360,14 @@ export function liveTopicKeys(cat: Catalog): Set<string> {
  * Board questions are merged by concept: one entry per concept (the most recent wording),
  * carrying how many papers asked it. Board questions on topics removed from the syllabus appear
  * only when the teacher picked that topic; questions from the old book only are never offered.
+ * A textbook question removed from the 2027 syllabus (an exercise item the ALP leaves out) is offered
+ * only with withRemoved (the question picker, where it is marked "Not in 2027") or when its own topic
+ * is a removed topic that the teacher picked.
  */
-export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType): QItem[] {
+export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType, withRemoved = false): QItem[] {
   const inTopics = (i: QItem) => i.ch !== null && i.sec !== null && topicKeys.has(topicKey(i.ch, i.sec));
-  const bank = cat.items.filter((i) => i.source === "bank" && i.type === type && inTopics(i));
+  const removedTopic = (i: QItem) => !!cat.topics[i.ch ?? 0]?.find((t) => t.sec === i.sec)?.removed;
+  const bank = cat.items.filter((i) => i.source === "bank" && i.type === type && inTopics(i) && (i.st !== "rem" || withRemoved || removedTopic(i)));
   const seen = new Set<string>();
   const board: QItem[] = [];
   // old papers are stored newest first, so the first one seen for a concept is the latest wording
@@ -1382,10 +1391,16 @@ export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType
 export function dropDuplicateMcqs(items: QItem[]): QItem[] {
   const kept: QItem[] = [];
   for (const i of items) {
-    if (i.type === "mcq" && kept.some((k) => k.ch === i.ch && similar(k.q, i.q))) continue;
-    kept.push(i);
+    const at = i.type === "mcq" ? kept.findIndex((k) => k.ch === i.ch && similar(k.q, i.q)) : -1;
+    if (at < 0) kept.push(i);
+    else if (i.ex && !kept[at].ex) kept[at] = i; // the book's own exercise MCQ wins (it carries its board-paper mention)
   }
   return kept;
+}
+
+/** "2026 Lahore, Group I" for a board paper id of this subject (2022–2025 ids carry no board, so it comes from the paper). */
+export function boardPaperName(cat: Catalog, pid: string): string {
+  return paperLabel(pid, cat.oldPapers.find((p) => p.id === pid)?.board);
 }
 
 /** Concepts asked in more than one board paper, most repeated first. */
@@ -1403,7 +1418,7 @@ export function mostRepeated(cat: Catalog, type: QuestionType, includeOutOfSylla
 }
 
 export function countBy(cat: Catalog, type: QuestionType) {
-  return cat.items.filter((i) => i.type === type && (i.source === "bank" || i.st === "cur")).length;
+  return cat.items.filter((i) => i.type === type && (i.source === "bank" ? i.st !== "rem" : i.st === "cur")).length;
 }
 
 /**
