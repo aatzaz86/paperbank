@@ -388,13 +388,18 @@ BIO11_UNITS = [(1, "Cell Structure and Function"), (2, "Stem Cell and Cell Cycle
 
 
 def bio11():
-    # BBISE Quetta HSSC-I Biology (theory): 85 marks. A: 17 MCQs. B: any 22 of 28 short x2 = 44.
-    # C: any 3 of 5 long (whole 8-mark questions) = 24. (English medium.)
-    mcq = {1: 2, 2: 1, 3: 2, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1}
-    short = {c: 2 for c in range(1, 15)}
-    return chapter_paper("biology", "Biology", 11, BIO11_UNITS, 85, mcq, short, 28, 22, 2,
-                         [[1], [3], [5], [12], [13]], 3, 8,
-                         "BBISE Quetta HSSC-I model paper; BTBB Biology Grade 11 (National Curriculum 2022-23)")
+    # BBISE Quetta HSSC-I Biology model paper (National Curriculum 2022-23, from the 2026 session): 80 written + 10 practical,
+    # 3 hours, English. Section I: 17 MCQs. Section II: any 13 of 18 short x3 = 39. Section III: Q3-Q6, each one of two x6 = 24.
+    # Section IV (practical-based 8 + favourite practical 2) is not generated. Was 85 (17 + 22 of 28 x2 + 3 of 5 x8) until Dec 2026.
+    p = blocks_paper("biology", "Biology", 11, BIO11_UNITS, 80,
+                     {1: 2, 2: 2, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1, 10: 2, 11: 2, 12: 1},
+                     [dict(**{"from": {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 2, 10: 2, 11: 2, 12: 2, 13: 1, 14: 1}},
+                           attempt=13, marks=3, kind=None, title="Write short answers to any THIRTEEN of the following questions.")],
+                     [dict(groups=[[1], [2]], attempt=1, marks=6), dict(groups=[[3], [4]], attempt=1, marks=6),
+                      dict(groups=[[5], [10]], attempt=1, marks=6), dict(groups=[[11], [9]], attempt=1, marks=6)],
+                     "BBISE Quetta HSSC-I Biology model paper (80 + 10 practical); BTBB Biology Grade 11 (National Curriculum 2022-23)")
+    p["notes"] = "Total 80 written marks (the board adds 10 practical marks). Section I: 17 MCQs. Section II: any 13 of 18 short questions, 3 marks each. Section III: four questions, attempt one of the two choices in each, 6 marks each. English only."
+    return p
 
 
 M11_UNITS = [(1, "Complex Numbers"), (2, "Matrices and Determinants"), (3, "Sequences and Series"), (4, "Miscellaneous Series"),
@@ -477,13 +482,18 @@ PH11_UNITS = [(1, "Measurements"), (2, "Vectors and Scalar Quantities"), (3, "Me
 
 
 def phys11():
-    # BBISE Quetta HSSC-I Physics (theory): 85 marks. A: 17 MCQs. B: any 18 of 22 short x2 = 36.
-    # C: any 4 of 6 long (whole 8-mark questions) = 32. (English medium.)
-    mcq = {1: 2, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 2, 8: 1, 9: 2, 10: 1, 11: 2}
-    short = {c: 2 for c in range(1, 12)}
-    return chapter_paper("physics", "Physics", 11, PH11_UNITS, 85, mcq, short, 22, 18, 2,
-                         [[1], [3], [4], [6], [7], [9]], 4, 8,
-                         "BBISE Quetta HSSC-I model paper; BTBB Physics Grade 11 (National Curriculum 2022-23)")
+    # BBISE Quetta HSSC-I Physics model paper (National Curriculum 2022-23, from the 2026 session): 80 written + 10 practical,
+    # 3 hours, English. Section I: 17 MCQs. Section II: any 13 of 16 short x3 = 39. Section III: Q3-Q6, each one of two x6 = 24.
+    # Section IV (practical-based 8 + favourite experiment 2) is not generated. Was 85 (17 + 18 of 22 x2 + 4 of 6 x8) until Dec 2026.
+    p = blocks_paper("physics", "Physics", 11, PH11_UNITS, 80,
+                     {1: 2, 2: 1, 3: 2, 4: 2, 5: 1, 6: 1, 7: 2, 8: 2, 9: 2, 10: 1, 11: 1},
+                     [dict(**{"from": {1: 2, 2: 1, 3: 2, 4: 1, 5: 2, 6: 1, 7: 2, 8: 1, 9: 1, 10: 2, 11: 1}},
+                           attempt=13, marks=3, kind=None, title="Write short answers to any THIRTEEN of the following questions.")],
+                     [dict(groups=[[1, 3], [4]], attempt=1, marks=6), dict(groups=[[2], [9, 10]], attempt=1, marks=6),
+                      dict(groups=[[6], [7, 8]], attempt=1, marks=6), dict(groups=[[5], [11]], attempt=1, marks=6)],
+                     "BBISE Quetta HSSC-I Physics model paper (80 + 10 practical); BTBB Physics Grade 11 (National Curriculum 2022-23)")
+    p["notes"] = "Total 80 written marks (the board adds 10 practical marks). Section I: 17 MCQs. Section II: any 13 of 16 short questions, 3 marks each. Section III: four questions, attempt one of the two choices in each, 6 marks each. English only."
+    return p
 
 
 UR11_UNITS = [(1, "نثر (غیر درسی عبارات)"), (2, "نظم و غزل"), (3, "قواعد و ادبی اصطلاحات"), (4, "تحریر")]

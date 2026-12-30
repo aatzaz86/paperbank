@@ -56,6 +56,91 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C1-M04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a dimensionless quantity?",
+   "o": [
+    "Velocity",
+    "Force",
+    "Refractive index",
+    "Pressure"
+   ],
+   "a": 2,
+   "why": "Refractive index is a ratio of two speeds, so it has no dimensions.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-M05",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The pascal, the SI unit of pressure, expressed in base units is:",
+   "o": [
+    "kg·m·s⁻²",
+    "kg·m⁻²·s⁻¹",
+    "kg·m⁻¹·s⁻²",
+    "kg·m²·s⁻²"
+   ],
+   "a": 2,
+   "why": "Pa = N/m² = (kg·m·s⁻²)/m² = kg·m⁻¹·s⁻².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-M06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A measurement taken with an instrument of smaller least count is more:",
+   "o": [
+    "Systematic",
+    "Precise",
+    "Random",
+    "Accurate"
+   ],
+   "a": 1,
+   "why": "Precision depends on the least count (resolution) of the instrument.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-M07",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "An error caused by the zero error of a screw gauge is a:",
+   "o": [
+    "Significant figure",
+    "Least count",
+    "Systematic error",
+    "Random error"
+   ],
+   "a": 2,
+   "why": "A zero error shifts every reading by the same amount in the same direction, so it is systematic.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-M08",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI base unit of luminous intensity is the:",
+   "o": [
+    "Watt",
+    "Candela",
+    "Lux",
+    "Lumen"
+   ],
+   "a": 1,
+   "why": "The candela is one of the seven SI base units.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C2-M01",
    "ch": 2,
    "sec": "2.1",
@@ -104,6 +189,91 @@
    ],
    "a": 3,
    "why": "A·B = AB cos90° = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the dot product of two non-zero vectors is zero, the magnitude of their cross product is:",
+   "o": [
+    "A + B",
+    "Half of AB",
+    "Zero",
+    "Maximum (AB)"
+   ],
+   "a": 3,
+   "why": "A·B = 0 means θ = 90°, so |A × B| = AB sin90° = AB, its greatest value.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M05",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "The cross product of two parallel vectors is:",
+   "o": [
+    "A unit vector",
+    "Maximum",
+    "A null vector",
+    "Equal to AB"
+   ],
+   "a": 2,
+   "why": "For θ = 0°, sin0° = 0, so A × B = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M06",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The x-component of a 10 N force making an angle of 60° with the x-axis is:",
+   "o": [
+    "8.66 N",
+    "0 N",
+    "10 N",
+    "5 N"
+   ],
+   "a": 3,
+   "why": "Fₓ = F cos60° = 10 × 0.5 = 5 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M07",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Which of the following is a scalar quantity?",
+   "o": [
+    "Work",
+    "Displacement",
+    "Momentum",
+    "Torque"
+   ],
+   "a": 0,
+   "why": "Work is the dot product of force and displacement, so it is a scalar.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-M08",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The value of î × ĵ is:",
+   "o": [
+    "−k̂",
+    "1",
+    "0",
+    "k̂"
+   ],
+   "a": 3,
+   "why": "Unit vectors follow the cyclic order î → ĵ → k̂, so î × ĵ = k̂.",
    "status": "draft"
   },
   {
@@ -158,6 +328,108 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C3-M04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The slope of a displacement-time graph gives the:",
+   "o": [
+    "Velocity",
+    "Force",
+    "Displacement",
+    "Acceleration"
+   ],
+   "a": 0,
+   "why": "Slope = Δd/Δt = velocity.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A rocket moves forward because:",
+   "o": [
+    "The mass of the rocket increases",
+    "Gravity becomes zero during launch",
+    "Exhaust gases are pushed backward, so the rocket gains equal forward momentum",
+    "Air outside pushes the rocket forward"
+   ],
+   "a": 2,
+   "why": "Rocket propulsion follows the conservation of momentum (Newton's third law); it works even in vacuum.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M06",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "For a given launch speed, the horizontal range of a projectile is maximum when the angle of projection is:",
+   "o": [
+    "60°",
+    "90°",
+    "30°",
+    "45°"
+   ],
+   "a": 3,
+   "why": "R = v² sin2θ/g is greatest when sin2θ = 1, i.e. θ = 45°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M07",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an elastic collision, which of the following is conserved?",
+   "o": [
+    "Both momentum and kinetic energy",
+    "Neither momentum nor kinetic energy",
+    "Kinetic energy only",
+    "Momentum only"
+   ],
+   "a": 0,
+   "why": "Elastic collisions conserve both momentum and kinetic energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M08",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "easy",
+   "q": "Impulse is equal to the change in:",
+   "o": [
+    "Power",
+    "Speed",
+    "Kinetic energy",
+    "Momentum"
+   ],
+   "a": 3,
+   "why": "Impulse FΔt = Δp.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-M09",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "At the highest point of its path, the vertical component of a projectile's velocity is:",
+   "o": [
+    "Equal to the horizontal component",
+    "Maximum",
+    "Equal to g",
+    "Zero"
+   ],
+   "a": 3,
+   "why": "The body stops rising at the top, so vᵧ = 0; only the horizontal component remains.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C4-M01",
    "ch": 4,
    "sec": "4.1",
@@ -206,6 +478,91 @@
    ],
    "a": 1,
    "why": "A full circle is 2π radians.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A road is banked so that a car can take a curve of radius r at speed v without relying on friction. The banking angle θ is given by:",
+   "o": [
+    "tanθ = rg/v²",
+    "cosθ = v/(rg)",
+    "sinθ = v²/(rg)",
+    "tanθ = v²/(rg)"
+   ],
+   "a": 3,
+   "why": "Rcosθ = mg and Rsinθ = mv²/r give tanθ = v²/(rg).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M05",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "An astronaut in a satellite orbiting the Earth feels weightless because:",
+   "o": [
+    "The astronaut and the satellite fall freely with the same acceleration",
+    "Gravity is zero at that height",
+    "The satellite is outside the Earth's gravitational field",
+    "The astronaut's mass becomes zero"
+   ],
+   "a": 0,
+   "why": "Both are in free fall, so the floor exerts no reaction force; gravity still acts and provides the centripetal force.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M06",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "When a spinning skater pulls the arms in, the angular speed increases because:",
+   "o": [
+    "Linear momentum is conserved",
+    "The mass of the skater decreases",
+    "Angular momentum is conserved while the moment of inertia decreases",
+    "The torque on the skater increases"
+   ],
+   "a": 2,
+   "why": "Iω = constant, so smaller I gives larger ω.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M07",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "The value of the universal gravitational constant G is about:",
+   "o": [
+    "3 × 10⁸ N·m²/kg²",
+    "9.8 N·m²/kg²",
+    "6.67 × 10¹¹ N·m²/kg²",
+    "6.67 × 10⁻¹¹ N·m²/kg²"
+   ],
+   "a": 3,
+   "why": "G = 6.67 × 10⁻¹¹ N·m²/kg².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-M08",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The orbital speed of a satellite revolving close to the Earth's surface is about:",
+   "o": [
+    "11.2 km/s",
+    "7.9 km/s",
+    "3.0 km/s",
+    "1.0 km/s"
+   ],
+   "a": 1,
+   "why": "v = √(gR) = √(9.8 × 6.4 × 10⁶) ≈ 7.9 × 10³ m/s.",
    "status": "draft"
   },
   {
@@ -260,6 +617,91 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C5-M04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A wire obeys Hooke's law. If the load on it is doubled (within the elastic limit), the strain becomes:",
+   "o": [
+    "Four times",
+    "Double",
+    "Unchanged",
+    "Half"
+   ],
+   "a": 1,
+   "why": "Stress ∝ strain, and doubling the load doubles the stress, so the strain doubles.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The maximum stress a material can withstand before it starts to break is its:",
+   "o": [
+    "Elastic limit",
+    "Yield point",
+    "Ultimate tensile strength",
+    "Young's modulus"
+   ],
+   "a": 2,
+   "why": "Ultimate tensile strength is the highest point of the stress-strain curve.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of Young's modulus is the:",
+   "o": [
+    "Newton",
+    "Joule",
+    "Pascal (N/m²)",
+    "Metre"
+   ],
+   "a": 2,
+   "why": "Y = stress/strain; strain has no unit, so Y has the unit of stress, N/m² = Pa.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M07",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A material that undergoes large plastic deformation before breaking is called:",
+   "o": [
+    "Amorphous",
+    "Ductile",
+    "Rigid",
+    "Brittle"
+   ],
+   "a": 1,
+   "why": "Ductile materials such as copper can be drawn into wires.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-M08",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The modulus of elasticity that relates to a change of shape without a change of volume is the:",
+   "o": [
+    "Young's modulus",
+    "Tensile strength",
+    "Shear modulus",
+    "Bulk modulus"
+   ],
+   "a": 2,
+   "why": "Shear modulus = shear stress / shear strain.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C6-M01",
    "ch": 6,
    "sec": "6.1",
@@ -308,6 +750,91 @@
    ],
    "a": 0,
    "why": "Viscosity is fluid friction.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "easy",
+   "q": "When the opening of a water hose is partly squeezed, the water comes out faster because:",
+   "o": [
+    "The viscosity of water decreases",
+    "The water gets compressed",
+    "The pressure in the tap increases",
+    "The product of area and speed of flow stays constant (equation of continuity)"
+   ],
+   "a": 3,
+   "why": "A₁v₁ = A₂v₂, so a smaller area gives a larger speed.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M05",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to Stokes' law, the drag force on a small sphere moving slowly through a fluid is:",
+   "o": [
+    "F = ηrv²",
+    "F = 4πηrv",
+    "F = 6πηrv",
+    "F = 6πηr²v"
+   ],
+   "a": 2,
+   "why": "Stokes' law: F = 6πηrv.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M06",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The equation of continuity is a consequence of the conservation of:",
+   "o": [
+    "Mass",
+    "Charge",
+    "Energy",
+    "Momentum"
+   ],
+   "a": 0,
+   "why": "Mass entering a tube per second equals mass leaving per second.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M07",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A flow in which every particle passing a point follows the same path as the particles before it is called:",
+   "o": [
+    "Upthrust",
+    "Streamline (laminar) flow",
+    "Turbulent flow",
+    "Viscous drag"
+   ],
+   "a": 1,
+   "why": "In streamline flow the paths of particles do not cross.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-M08",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Water flows at 2 m/s through a pipe of cross-sectional area 4 cm² into a section of area 1 cm². Its speed in the narrow section is:",
+   "o": [
+    "2 m/s",
+    "0.5 m/s",
+    "8 m/s",
+    "4 m/s"
+   ],
+   "a": 2,
+   "why": "A₁v₁ = A₂v₂ gives v₂ = 4 × 2/1 = 8 m/s.",
    "status": "draft"
   },
   {
@@ -362,6 +889,91 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C7-M04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A Carnot engine works between 527 °C and 127 °C. Its efficiency is:",
+   "o": [
+    "76%",
+    "50%",
+    "24%",
+    "100%"
+   ],
+   "a": 1,
+   "why": "T_H = 800 K, T_C = 400 K, so η = 1 − 400/800 = 0.5 = 50%.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an isothermal process of an ideal gas, the change in internal energy is:",
+   "o": [
+    "Equal to the heat supplied",
+    "Maximum",
+    "Always negative",
+    "Zero"
+   ],
+   "a": 3,
+   "why": "Temperature is constant, so ΔU = 0 and all heat supplied becomes work (Q = W).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In an adiabatic process:",
+   "o": [
+    "The temperature stays constant",
+    "The volume stays constant",
+    "The pressure stays constant",
+    "No heat enters or leaves the system"
+   ],
+   "a": 3,
+   "why": "Adiabatic means Q = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M07",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "easy",
+   "q": "In a natural (irreversible) process, the total entropy of an isolated system:",
+   "o": [
+    "Decreases",
+    "Stays zero",
+    "Increases",
+    "Becomes negative"
+   ],
+   "a": 2,
+   "why": "Second law: entropy of an isolated system never decreases.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-M08",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The efficiency of a Carnot engine can be increased by:",
+   "o": [
+    "Lowering the temperature of the sink",
+    "Making the engine larger",
+    "Lowering the temperature of the source",
+    "Changing the working substance"
+   ],
+   "a": 0,
+   "why": "η = 1 − T_C/T_H rises when T_C falls or T_H rises.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C8-M01",
    "ch": 8,
    "sec": "8.1",
@@ -410,6 +1022,91 @@
    ],
    "a": 1,
    "why": "v = fλ = 50 × 4 = 200 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The apparent change in the frequency of a wave caused by relative motion between the source and the observer is called the:",
+   "o": [
+    "Doppler effect",
+    "Interference",
+    "Resonance",
+    "Polarisation"
+   ],
+   "a": 0,
+   "why": "This is the Doppler effect, e.g. the changing pitch of a passing siren.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "The polarisation of light shows that light waves are:",
+   "o": [
+    "Longitudinal",
+    "Transverse",
+    "Stationary",
+    "Mechanical"
+   ],
+   "a": 1,
+   "why": "Only transverse waves can be polarised.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "When two waves of the same frequency meet in phase, the result is:",
+   "o": [
+    "Destructive interference",
+    "Polarisation",
+    "Constructive interference",
+    "Refraction"
+   ],
+   "a": 2,
+   "why": "Crest meets crest, so the amplitudes add.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The distance between two consecutive nodes in a stationary wave is:",
+   "o": [
+    "2λ",
+    "λ/2",
+    "λ",
+    "λ/4"
+   ],
+   "a": 1,
+   "why": "Adjacent nodes are half a wavelength apart.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-M08",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "q": "A source of sound of frequency 500 Hz moves towards a stationary observer at 34 m/s. If the speed of sound is 340 m/s, the frequency heard is about:",
+   "o": [
+    "500 Hz",
+    "556 Hz",
+    "550 Hz",
+    "450 Hz"
+   ],
+   "a": 1,
+   "why": "f′ = fv/(v − u_s) = 500 × 340/306 ≈ 556 Hz.",
    "status": "draft"
   },
   {
@@ -464,6 +1161,91 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C9-M04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "If the distance between two point charges is halved, the electric force between them becomes:",
+   "o": [
+    "Twice",
+    "Half",
+    "One-fourth",
+    "Four times"
+   ],
+   "a": 3,
+   "why": "F ∝ 1/r², so halving r multiplies F by 4.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "Electric field intensity at a point is defined as the:",
+   "o": [
+    "Force per unit positive test charge placed at that point",
+    "Work done per unit charge",
+    "Charge per unit force",
+    "Product of force and charge"
+   ],
+   "a": 0,
+   "why": "E = F/q₀.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M06",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The SI unit of electric field intensity is:",
+   "o": [
+    "J·C",
+    "N/C",
+    "N·C",
+    "C/N"
+   ],
+   "a": 1,
+   "why": "E = F/q, so its unit is newton per coulomb (also V/m).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M07",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Resistors of 6 Ω and 3 Ω connected in parallel have an equivalent resistance of:",
+   "o": [
+    "4.5 Ω",
+    "2 Ω",
+    "9 Ω",
+    "18 Ω"
+   ],
+   "a": 1,
+   "why": "R = (6 × 3)/(6 + 3) = 18/9 = 2 Ω.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-M08",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "One volt is equal to one:",
+   "o": [
+    "Joule-second",
+    "Coulomb per joule",
+    "Newton-coulomb",
+    "Joule per coulomb"
+   ],
+   "a": 3,
+   "why": "V = W/q, so 1 V = 1 J/C.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C10-M01",
    "ch": 10,
    "sec": "10.1",
@@ -512,6 +1294,91 @@
    ],
    "a": 3,
    "why": "A generator converts mechanical to electrical energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The core of a transformer is made of laminated soft iron in order to:",
+   "o": [
+    "Reduce eddy-current and hysteresis losses",
+    "Store electric charge",
+    "Increase eddy currents",
+    "Increase the resistance of the coils"
+   ],
+   "a": 0,
+   "why": "Thin insulated laminations cut eddy currents, and soft iron has a narrow hysteresis loop.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M05",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "The force on a current-carrying wire in a uniform magnetic field is maximum when the wire is:",
+   "o": [
+    "Parallel to the field",
+    "At 45° to the field",
+    "At 30° to the field",
+    "Perpendicular to the field"
+   ],
+   "a": 3,
+   "why": "F = ILB sinθ is greatest when θ = 90°.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "The SI unit of magnetic flux density is the:",
+   "o": [
+    "Henry",
+    "Tesla",
+    "Weber",
+    "Volt"
+   ],
+   "a": 1,
+   "why": "1 T = 1 N/(A·m) = 1 Wb/m².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M07",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A step-up transformer has 100 turns in the primary and 500 turns in the secondary. If the primary voltage is 220 V, the secondary voltage is:",
+   "o": [
+    "220 V",
+    "500 V",
+    "1100 V",
+    "44 V"
+   ],
+   "a": 2,
+   "why": "Vs = Vp × Ns/Np = 220 × 500/100 = 1100 V.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-M08",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Lenz's law is a consequence of the law of conservation of:",
+   "o": [
+    "Energy",
+    "Mass",
+    "Momentum",
+    "Charge"
+   ],
+   "a": 0,
+   "why": "The induced current opposes its cause, so work must be done to produce electrical energy.",
    "status": "draft"
   },
   {
@@ -564,6 +1431,91 @@
    "a": 0,
    "why": "Photon energy E = hf (h = Planck's constant).",
    "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A frame of reference moving with constant velocity relative to an inertial frame is:",
+   "o": [
+    "Also an inertial frame",
+    "A rotating frame",
+    "A non-inertial frame",
+    "An accelerated frame"
+   ],
+   "a": 0,
+   "why": "Newton's first law holds in any frame moving at constant velocity relative to an inertial frame.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "According to special relativity, the speed of light in vacuum is:",
+   "o": [
+    "Greater for an observer moving towards the source",
+    "Zero in a moving frame",
+    "The same for all inertial observers",
+    "Dependent on the speed of the source"
+   ],
+   "a": 2,
+   "why": "This is the second postulate of special relativity.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M06",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "The minimum frequency of light needed to eject electrons from a metal surface is called the:",
+   "o": [
+    "Work function",
+    "Stopping potential",
+    "Threshold frequency",
+    "Cut-off wavelength"
+   ],
+   "a": 2,
+   "why": "Below the threshold frequency no electrons are emitted, however intense the light.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M07",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "In the photoelectric effect, increasing the intensity of light (above the threshold frequency) increases the:",
+   "o": [
+    "Maximum kinetic energy of the electrons",
+    "Threshold frequency",
+    "Work function",
+    "Number of electrons emitted per second"
+   ],
+   "a": 3,
+   "why": "More photons per second eject more electrons; each photon's energy hf is unchanged.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-M08",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "To a stationary observer, a clock moving at very high speed appears to run:",
+   "o": [
+    "At the same rate",
+    "Backward",
+    "Fast",
+    "Slow"
+   ],
+   "a": 3,
+   "why": "Time dilation: Δt = Δt₀/√(1 − v²/c²).",
+   "status": "draft"
   }
  ],
  "short": [
@@ -598,6 +1550,36 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C1-S04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Check the homogeneity of the equation E = mc² using dimensions.",
+   "ans": "Energy has the dimensions of work = force × distance: [E] = (MLT⁻²)(L) = ML²T⁻². Right side: [mc²] = M(LT⁻¹)² = ML²T⁻². Both sides have the same dimensions ML²T⁻², so the equation is dimensionally homogeneous (correct).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-S05",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "easy",
+   "q": "Differentiate between precision and accuracy of a measurement.",
+   "ans": "Precision is how closely repeated readings agree with one another; it depends on the least count of the instrument (smaller least count, more precise). Accuracy is how close a reading is to the true or accepted value; it depends on how small the error is. A reading can be precise but not accurate if the instrument has a zero error.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-S06",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "The length of a rod is measured as 25.0 cm with a metre rule of least count 0.1 cm. Find the absolute and percentage uncertainty.",
+   "ans": "Absolute uncertainty = least count = ±0.1 cm. Percentage uncertainty = (absolute uncertainty / measured value) × 100 = (0.1/25.0) × 100 = 0.4%. So L = 25.0 ± 0.1 cm, i.e. ±0.4%.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C2-S01",
    "ch": 2,
    "sec": "2.1",
@@ -625,6 +1607,36 @@
    "diff": "medium",
    "q": "Find the resultant of two perpendicular forces of 6 N and 8 N.",
    "ans": "R = √(6² + 8²) = √(36 + 64) = √100 = 10 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-S04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is the scalar product of two perpendicular vectors? Explain with an example.",
+   "ans": "A·B = AB cosθ. For perpendicular vectors θ = 90° and cos90° = 0, so A·B = 0 however large the vectors are. Example: the centripetal force on a body in circular motion is perpendicular to its displacement, so it does no work (W = F·d = 0). Similarly î·ĵ = 0.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-S05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A force of 20 N acts at 30° to the horizontal. Find its horizontal and vertical components.",
+   "ans": "Fₓ = F cosθ = 20 × cos30° = 20 × 0.866 = 17.3 N. Fᵧ = F sinθ = 20 × sin30° = 20 × 0.5 = 10 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-S06",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the dot product of A = 2î + 3ĵ and B = 4î − ĵ.",
+   "ans": "A·B = AₓBₓ + AᵧBᵧ = (2)(4) + (3)(−1) = 8 − 3 = 5. The result is a scalar.",
    "status": "draft"
   },
   {
@@ -658,6 +1670,46 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C3-S04",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why are the horizontal and vertical motions of a projectile treated independently?",
+   "ans": "Gravity acts only vertically, so (neglecting air resistance) there is no horizontal force: the horizontal velocity v cosθ stays constant. The vertical motion has a constant acceleration g downward. Because the two directions are perpendicular, one does not affect the other. For example, a ball dropped and a ball thrown horizontally from the same height reach the ground at the same time.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-S05",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "A 0.15 kg ball moving at 20 m/s is hit by a bat and returns along the same line at 30 m/s. Find the impulse on the ball.",
+   "ans": "Take the initial direction as positive: vᵢ = +20 m/s, v_f = −30 m/s. Impulse J = Δp = m(v_f − vᵢ) = 0.15 × (−30 − 20) = 0.15 × (−50) = −7.5 N·s. Its magnitude is 7.5 N·s, directed opposite to the ball's original motion.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-S06",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between elastic and inelastic collisions with one example of each.",
+   "ans": "In an elastic collision both momentum and kinetic energy are conserved, e.g. collisions between gas molecules or nearly between steel balls. In an inelastic collision momentum is conserved but some kinetic energy changes into heat, sound or deformation, e.g. a ball of clay hitting the floor. If the bodies stick together it is perfectly inelastic.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-S07",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A ball is thrown horizontally at 10 m/s from the top of a building 19.6 m high. Find the time it takes to reach the ground and its horizontal distance.",
+   "ans": "Vertical motion (initial vᵧ = 0): h = ½gt², so t = √(2h/g) = √(2 × 19.6/9.8) = √4 = 2 s. Horizontal distance x = vₓt = 10 × 2 = 20 m.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C4-S01",
    "ch": 4,
    "sec": "4.1",
@@ -688,6 +1740,46 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C4-S04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the law of conservation of angular momentum and give one example.",
+   "ans": "If no external torque acts on a system, its total angular momentum remains constant: I₁ω₁ = I₂ω₂. Example: a diver tucks in the arms and legs during a dive; the moment of inertia decreases, so the angular velocity increases and the diver spins faster. Stretching out again slows the spin before entering the water.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-S05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car of mass 1000 kg moves at 10 m/s round a curve of radius 50 m. Find the centripetal force needed.",
+   "ans": "F = mv²/r = 1000 × (10)²/50 = 1000 × 100/50 = 2000 N, directed towards the centre of the curve (provided by friction between tyres and road).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-S06",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is meant by apparent weight? Why does a person in a freely falling lift feel weightless?",
+   "ans": "Apparent weight is the reaction force a supporting surface (floor or scale) exerts on a body. In a lift accelerating downward with acceleration a, R = m(g − a). In free fall a = g, so R = m(g − g) = 0: the scale reads zero and the person feels weightless, although the true weight mg still acts.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-S07",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the banking angle of a road for a speed of 14 m/s on a curve of radius 40 m.",
+   "ans": "tanθ = v²/(rg) = (14)²/(40 × 9.8) = 196/392 = 0.5. So θ = tan⁻¹(0.5) = 26.6°.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C5-S01",
    "ch": 5,
    "sec": "5.1",
@@ -708,6 +1800,46 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C5-S03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between elastic and plastic deformation.",
+   "ans": "In elastic deformation the body regains its original shape and size when the deforming force is removed; it occurs below the elastic limit, e.g. a stretched spring. In plastic deformation the body does not return to its original shape after the force is removed and is permanently deformed; it occurs beyond the elastic limit (yield point), e.g. bending a copper wire or moulding clay.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-S04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A steel wire 2 m long with a cross-sectional area of 1 × 10⁻⁶ m² stretches by 1 mm under a load of 100 N. Find the Young's modulus of steel.",
+   "ans": "Y = (F/A)/(ΔL/L) = FL/(AΔL) = (100 × 2)/(1 × 10⁻⁶ × 1 × 10⁻³) = 200/(1 × 10⁻⁹) = 2 × 10¹¹ Pa (N/m²).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-S05",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are the elastic limit and the yield point of a material?",
+   "ans": "Elastic limit is the greatest stress up to which a material returns completely to its original shape after the force is removed. Yield point is the stress just beyond the elastic limit at which the material starts to flow plastically, i.e. the strain increases rapidly with little or no increase in stress and the deformation becomes permanent.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-S06",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A load of 500 N hangs from a wire of length 3 m and cross-sectional area 2.5 × 10⁻⁶ m², extending it by 0.6 mm. Find the stress and the strain.",
+   "ans": "Stress = F/A = 500/(2.5 × 10⁻⁶) = 2 × 10⁸ Pa. Strain = ΔL/L = (0.6 × 10⁻³)/3 = 2 × 10⁻⁴ (no unit, as it is a ratio of two lengths).",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C6-S01",
    "ch": 6,
    "sec": "6.2",
@@ -725,6 +1857,46 @@
    "diff": "medium",
    "q": "What is terminal velocity?",
    "ans": "Terminal velocity is the constant maximum velocity reached by a body falling through a fluid when the net force on it becomes zero (weight is balanced by upthrust and drag).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-S03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why does water flow faster through the narrow part of a pipe? Explain using the equation of continuity.",
+   "ans": "For steady flow of an incompressible liquid, the volume passing any section per second is the same: A₁v₁ = A₂v₂ = constant. So speed is inversely proportional to cross-sectional area (v ∝ 1/A). Where the pipe is narrow (small A), the speed must be greater so that the same volume passes each second. This is why a river flows faster in its narrow parts.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-S04",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Water flows at 3 m/s through a pipe of radius 2 cm. Find its speed where the radius narrows to 1 cm.",
+   "ans": "A₁v₁ = A₂v₂ and A = πr², so v₂ = v₁(r₁/r₂)² = 3 × (2/1)² = 3 × 4 = 12 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-S05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Explain how the wing of an aeroplane gets lift, using Bernoulli's principle.",
+   "ans": "The wing (aerofoil) is curved more on top and tilted slightly. Air flows faster over the upper surface than under the lower surface. By Bernoulli's principle, faster flow means lower pressure, so the pressure above the wing is less than below it. This pressure difference multiplied by the wing area gives an upward force called lift.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-S06",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between streamline flow and turbulent flow.",
+   "ans": "In streamline (laminar) flow, fluid moves smoothly in layers; every particle passing a point follows the same path and the velocity at a point stays constant; it occurs at low speeds. In turbulent flow the motion is irregular, with eddies and whirlpools; the velocity at a point changes randomly; it occurs at high speeds or past sharp obstacles.",
    "status": "draft"
   },
   {
@@ -758,6 +1930,46 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C7-S04",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the second law of thermodynamics in terms of entropy and explain what entropy means.",
+   "ans": "Entropy is a measure of the disorder of a system; a change in entropy is ΔS = Q/T, where Q is heat absorbed reversibly at absolute temperature T (unit J/K). Second law in terms of entropy: in every natural process the total entropy of an isolated system increases (it stays constant only for an ideal reversible process). So heat flows naturally from hot to cold, and energy becomes less available for work.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-S05",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A gas expands at a constant pressure of 2 × 10⁵ Pa from a volume of 0.01 m³ to 0.03 m³. Find the work done by the gas.",
+   "ans": "W = PΔV = P(V₂ − V₁) = 2 × 10⁵ × (0.03 − 0.01) = 2 × 10⁵ × 0.02 = 4000 J (4 kJ), done by the gas on its surroundings.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-S06",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Apply the first law of thermodynamics to an isothermal process and to an adiabatic process.",
+   "ans": "First law: Q = ΔU + W. Isothermal: temperature is constant, so for an ideal gas ΔU = 0 and Q = W — all the heat supplied is used to do work. Adiabatic: no heat is exchanged, Q = 0, so W = −ΔU — work done by the gas reduces its internal energy (expansion cools the gas), and work done on it raises its temperature (e.g. a bicycle pump gets hot).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-S07",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "medium",
+   "q": "A heat engine absorbs 1200 J from a hot reservoir and rejects 900 J to a cold reservoir in each cycle. Find the work done per cycle and its efficiency.",
+   "ans": "W = Q_H − Q_C = 1200 − 900 = 300 J. Efficiency η = W/Q_H = 300/1200 = 0.25 = 25%.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C8-S01",
    "ch": 8,
    "sec": "8.1",
@@ -785,6 +1997,46 @@
    "diff": "medium",
    "q": "Define resonance.",
    "ans": "Resonance occurs when a body is made to vibrate by a periodic force whose frequency equals the body's natural frequency, producing vibrations of large amplitude.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "Differentiate between constructive and destructive interference.",
+   "ans": "Constructive interference occurs when two coherent waves meet in phase (crest on crest); the path difference is a whole number of wavelengths, Δ = mλ, and the resultant amplitude is the sum of the amplitudes (loud sound or bright fringe). Destructive interference occurs when they meet out of phase (crest on trough); the path difference is Δ = (m + ½)λ, and the resultant amplitude is the difference (silence or dark fringe).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "What is polarisation? Why can sound waves not be polarised?",
+   "ans": "Polarisation is the process of restricting the vibrations of a transverse wave to a single plane, e.g. passing ordinary light through a Polaroid sheet. Sound waves are longitudinal: their particles vibrate along the direction of travel, so there is no perpendicular direction of vibration to restrict. Hence sound cannot be polarised, while light, being transverse, can.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S06",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A car horn of frequency 400 Hz approaches a stationary listener at 20 m/s. Find the frequency heard if the speed of sound is 340 m/s.",
+   "ans": "For a source moving towards a stationary observer: f′ = f × v/(v − u_s) = 400 × 340/(340 − 20) = 400 × 340/320 = 425 Hz.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-S07",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "A stretched string 0.5 m long vibrates in its fundamental mode. If the wave speed on the string is 200 m/s, find the fundamental frequency.",
+   "ans": "In the fundamental mode the string length is half a wavelength: λ = 2L = 2 × 0.5 = 1 m. f₁ = v/λ = 200/1 = 200 Hz.",
    "status": "draft"
   },
   {
@@ -818,6 +2070,46 @@
    "status": "draft"
   },
   {
+   "id": "BQ11PH-C9-S04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Two point charges of 2 μC and 3 μC are 0.3 m apart in air. Find the force between them (k = 9 × 10⁹ N·m²/C²).",
+   "ans": "F = kq₁q₂/r² = (9 × 10⁹ × 2 × 10⁻⁶ × 3 × 10⁻⁶)/(0.3)² = 0.054/0.09 = 0.6 N. Both charges are positive, so the force is repulsive.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-S05",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the electric field intensity at a distance of 0.2 m from a point charge of 4 μC in air.",
+   "ans": "E = kq/r² = (9 × 10⁹ × 4 × 10⁻⁶)/(0.2)² = 3.6 × 10⁴/0.04 = 9 × 10⁵ N/C, directed away from the positive charge.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-S06",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Define electric power. Find the power of a heater that draws 5 A from a 220 V supply.",
+   "ans": "Electric power is the rate at which electrical energy is converted into other forms: P = W/t = VI = I²R = V²/R; unit watt. For the heater, P = VI = 220 × 5 = 1100 W (1.1 kW).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-S07",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "easy",
+   "q": "What are electric field lines? State any two of their properties.",
+   "ans": "Electric field lines are imaginary lines drawn so that the tangent at any point gives the direction of the electric field there. Properties: (1) they start on positive charges and end on negative charges; (2) they never cross each other; (3) they are closer together where the field is stronger; (4) they are perpendicular to the surface of a conductor.",
+   "status": "draft"
+  },
+  {
    "id": "BQ11PH-C10-S01",
    "ch": 10,
    "sec": "10.2",
@@ -835,6 +2127,46 @@
    "diff": "medium",
    "q": "Differentiate between an electric motor and a generator.",
    "ans": "A motor converts electrical energy into mechanical energy (it uses a current to produce motion); a generator converts mechanical energy into electrical energy (it uses motion to produce a current).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-S03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Why is soft iron used as the core of an electromagnet?",
+   "ans": "Soft iron has high permeability, so it concentrates the magnetic field and makes the electromagnet much stronger. It also has low retentivity (it is easily magnetised and demagnetised), so the magnetism almost disappears when the current is switched off. Its narrow hysteresis loop means little energy is wasted. Steel would stay magnetised, which is unsuitable for relays, cranes and electric bells.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-S04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A wire 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.2 T. Find the force on it.",
+   "ans": "F = ILB sinθ = 4 × 0.5 × 0.2 × sin90° = 0.4 N. Its direction is perpendicular to both the wire and the field (Fleming's left-hand rule).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-S05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "State Lenz's law and explain how it is consistent with the conservation of energy.",
+   "ans": "Lenz's law: the direction of the induced current is always such that it opposes the change (of magnetic flux) that produces it. If a magnet is pushed into a coil, the coil's near end becomes a like pole and repels it, so work must be done to push the magnet. This mechanical work is converted into electrical energy. If the induced current helped the motion, energy would be created from nothing, which violates conservation of energy.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-S06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "A proton moves at 2 × 10⁶ m/s perpendicular to a magnetic field of 0.5 T. Find the magnetic force on it (e = 1.6 × 10⁻¹⁹ C).",
+   "ans": "F = qvB sinθ = 1.6 × 10⁻¹⁹ × 2 × 10⁶ × 0.5 × sin90° = 1.6 × 10⁻¹³ N, perpendicular to both v and B, so the proton moves in a circle.",
    "status": "draft"
   },
   {
@@ -856,6 +2188,46 @@
    "q": "State Einstein's photon energy equation and name the terms.",
    "ans": "E = hf, where E is the energy of a photon, h is Planck's constant and f is the frequency of the radiation.",
    "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-S03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "A rod of proper length 2 m moves at 0.6c along its length. Find its length as measured by a stationary observer.",
+   "ans": "L = L₀√(1 − v²/c²) = 2 × √(1 − 0.6²) = 2 × √0.64 = 2 × 0.8 = 1.6 m. The rod appears shorter only along its direction of motion.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-S04",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "q": "State the two postulates of the special theory of relativity.",
+   "ans": "(1) The laws of physics are the same in all inertial frames of reference; no experiment can show whether a frame is at rest or moving with uniform velocity. (2) The speed of light in vacuum, c = 3 × 10⁸ m/s, is the same for all inertial observers, regardless of the motion of the source or the observer.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-S05",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "q": "Find the energy of a photon of wavelength 500 nm (h = 6.63 × 10⁻³⁴ J·s, c = 3 × 10⁸ m/s).",
+   "ans": "E = hf = hc/λ = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(500 × 10⁻⁹) = 3.98 × 10⁻¹⁹ J. In electron-volts: 3.98 × 10⁻¹⁹/1.6 × 10⁻¹⁹ ≈ 2.49 eV.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-S06",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "medium",
+   "q": "Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 2.0 eV. Find the maximum kinetic energy of the emitted electrons (h = 6.63 × 10⁻³⁴ J·s).",
+   "ans": "Photon energy hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.63 × 10⁻¹⁹ J = 4.14 eV. By Einstein's equation K.E.max = hf − φ = 4.14 − 2.0 = 2.14 eV ≈ 3.43 × 10⁻¹⁹ J.",
+   "status": "draft"
   }
  ],
  "long": [
@@ -866,10 +2238,114 @@
    "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "Check the homogeneity of the equation v = u + at using dimensions (v, u = velocity, a = acceleration, t = time).",
    "ans": "[v] = LT⁻¹. [u] = LT⁻¹. [at] = (LT⁻²)(T) = LT⁻¹. Since every term has the dimension LT⁻¹, the equation is dimensionally homogeneous (correct).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-L02",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What are systematic and random errors? Explain the causes of each and how each can be reduced, with examples.",
+   "ans": "Systematic errors shift all readings in the same direction by the same amount. Causes: a faulty or badly calibrated instrument (e.g. zero error of a vernier calliper or screw gauge), a wrong method, or a consistent personal habit (e.g. always reading a scale from one side, parallax). They cannot be reduced by repeating readings; they are reduced by checking and correcting the zero error, calibrating instruments against a standard, and improving the method (e.g. viewing the scale at eye level).\nRandom errors make readings scatter unpredictably on both sides of the true value. Causes: small changes in conditions (temperature, air currents, voltage), the limit of the observer's judgement, e.g. reaction time when starting or stopping a stopwatch. They are reduced by taking many readings and using their mean, and by using a more sensitive instrument.\nExample: timing 20 oscillations of a pendulum and repeating three times reduces random error; correcting a +0.02 mm zero error of a screw gauge removes a systematic error. Accuracy improves when systematic errors are removed; precision improves when random scatter is small.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-L03",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Using dimensional analysis, derive a formula for the time period of a simple pendulum, assuming it depends on the mass of the bob, the length of the string and g.",
+   "ans": "Suppose T = k mᵃ lᵇ gᶜ, where k is a dimensionless constant. Writing dimensions: [T] = T, [m] = M, [l] = L, [g] = LT⁻².\nSo M⁰L⁰T¹ = Mᵃ Lᵇ (LT⁻²)ᶜ = Mᵃ Lᵇ⁺ᶜ T⁻²ᶜ.\nComparing powers: M: a = 0; T: −2c = 1, so c = −½; L: b + c = 0, so b = ½.\nTherefore T = k m⁰ l^½ g^−½ = k√(l/g). The period does not depend on the mass of the bob. Dimensional analysis cannot give the value of k; experiment shows k = 2π, so T = 2π√(l/g).\nLimitations: the method fails if the quantity depends on more than three base quantities in an unknown way, it cannot find dimensionless constants, and it cannot handle sums of terms or trigonometric/exponential functions.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C1-L04",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State the rules for counting significant figures and for rounding off. Apply them to (a) 2.0300 and (b) the product 3.4 × 2.15.",
+   "ans": "Rules for counting: (1) all non-zero digits are significant; (2) zeros between non-zero digits are significant; (3) leading zeros (before the first non-zero digit) are not significant; (4) trailing zeros after a decimal point are significant; (5) trailing zeros in a whole number without a decimal point are ambiguous, so scientific notation is used.\nRounding off: if the digit dropped is less than 5, the last kept digit stays the same; if it is more than 5, the last kept digit is increased by one; if it is exactly 5, the last kept digit is made even (or increased by one, by convention).\nIn multiplication or division the answer keeps as many significant figures as the factor with the fewest; in addition or subtraction it keeps as many decimal places as the term with the fewest.\n(a) 2.0300 has 5 significant figures (the zero between 2 and 3 and both trailing zeros after the decimal count).\n(b) 3.4 × 2.15 = 7.31; 3.4 has only 2 significant figures, so the answer is rounded to 7.3.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-L01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define the dot (scalar) product and the cross (vector) product of two vectors. State their properties and give physical examples of each.",
+   "ans": "Dot product: A·B = AB cosθ, where θ is the angle between A and B. The result is a scalar. Properties: (1) commutative, A·B = B·A; (2) distributive, A·(B + C) = A·B + A·C; (3) for parallel vectors A·B = AB (maximum), for perpendicular vectors A·B = 0, for antiparallel vectors A·B = −AB; (4) A·A = A²; (5) î·î = ĵ·ĵ = k̂·k̂ = 1 and î·ĵ = ĵ·k̂ = k̂·î = 0; (6) in components A·B = AₓBₓ + AᵧBᵧ + A_zB_z. Examples: work W = F·d, power P = F·v, electric flux Φ = E·A.\nCross product: A × B = AB sinθ n̂, where n̂ is a unit vector perpendicular to the plane of A and B, its direction given by the right-hand rule (curl the fingers from A to B; the thumb gives n̂). The result is a vector. Properties: (1) not commutative, A × B = −(B × A); (2) distributive, A × (B + C) = A × B + A × C; (3) for parallel or antiparallel vectors A × B = 0, for perpendicular vectors |A × B| = AB (maximum); (4) A × A = 0; (5) î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ and î × î = 0; (6) |A × B| equals the area of the parallelogram formed by A and B. Examples: torque τ = r × F, magnetic force F = q(v × B), angular momentum L = r × p.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-L02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the addition of vectors by the rectangular component method and show how the magnitude and direction of the resultant are found.",
+   "ans": "Let vectors A, B, C … act in a plane. Resolve each into x- and y-components: Aₓ = A cosθ₁, Aᵧ = A sinθ₁, Bₓ = B cosθ₂, Bᵧ = B sinθ₂, and so on, where each angle is measured from the positive x-axis.\nThe x-component of the resultant R is the sum of all x-components: Rₓ = Aₓ + Bₓ + Cₓ + …; the y-component is Rᵧ = Aᵧ + Bᵧ + Cᵧ + …\nSince Rₓ and Rᵧ are perpendicular, the magnitude is R = √(Rₓ² + Rᵧ²) (Pythagoras).\nThe direction is found from φ = tan⁻¹(|Rᵧ|/|Rₓ|), then the quadrant is fixed by the signs: Rₓ +, Rᵧ +: θ = φ (1st quadrant); Rₓ −, Rᵧ +: θ = 180° − φ (2nd); Rₓ −, Rᵧ −: θ = 180° + φ (3rd); Rₓ +, Rᵧ −: θ = 360° − φ (4th).\nThis method is more accurate than the graphical head-to-tail method and works for any number of vectors.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-L03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Two forces of 30 N and 40 N act on a body at right angles to each other. Find the magnitude and direction of their resultant.",
+   "ans": "Take the 30 N force along the x-axis and the 40 N force along the y-axis. Then Rₓ = 30 N and Rᵧ = 40 N.\nMagnitude: R = √(Rₓ² + Rᵧ²) = √(30² + 40²) = √(900 + 1600) = √2500 = 50 N.\nDirection: θ = tan⁻¹(Rᵧ/Rₓ) = tan⁻¹(40/30) = tan⁻¹(1.333) = 53.1° from the 30 N force.\nCheck by head-to-tail rule: drawing 30 N then 40 N tail to head gives a right triangle whose hypotenuse (the resultant) is 50 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-L04",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "For A = 3î + 4ĵ and B = 4î − 3ĵ, find A·B, A × B and the angle between the vectors.",
+   "ans": "Dot product: A·B = AₓBₓ + AᵧBᵧ = (3)(4) + (4)(−3) = 12 − 12 = 0.\nCross product (z-component only, since both lie in the xy-plane): A × B = (AₓBᵧ − AᵧBₓ) k̂ = [(3)(−3) − (4)(4)] k̂ = (−9 − 16) k̂ = −25 k̂.\nMagnitudes: |A| = √(3² + 4²) = 5, |B| = √(4² + (−3)²) = 5.\nAngle: cosθ = A·B/(AB) = 0/25 = 0, so θ = 90°. The vectors are perpendicular.\nCheck: |A × B| = AB sin90° = 5 × 5 × 1 = 25, which agrees with the cross product. The negative sign shows A × B points along −z (into the page).",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C2-L05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the resolution of a vector into rectangular components. A velocity of 50 m/s is directed at 37° above the horizontal; find its components.",
+   "ans": "Resolution is splitting a vector into two mutually perpendicular vectors whose sum is the original vector. If A makes angle θ with the x-axis, drop perpendiculars from its head onto the axes: Aₓ = A cosθ along x and Aᵧ = A sinθ along y, so A = Aₓî + Aᵧĵ. Conversely A = √(Aₓ² + Aᵧ²) and θ = tan⁻¹(Aᵧ/Aₓ). Resolution is useful because perpendicular components act independently, e.g. in projectile motion or on an inclined plane.\nNumerical: vₓ = v cos37° = 50 × 0.799 ≈ 40 m/s (horizontal); vᵧ = v sin37° = 50 × 0.602 ≈ 30 m/s (vertical). Check: √(40² + 30²) = 50 m/s.",
    "status": "draft"
   },
   {
@@ -879,10 +2355,75 @@
    "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "A force of 20 N moves a body 5 m in the direction of the force. Find the work done and the power if it takes 4 s.",
    "ans": "Work W = F·d = 20 × 5 = 100 J. Power P = W/t = 100/4 = 25 W.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-L02",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive expressions for the time of flight, maximum height and horizontal range of a projectile launched with velocity v₀ at an angle θ to the horizontal.",
+   "ans": "Neglect air resistance and take upward as positive. Initial components: v₀ₓ = v₀cosθ (constant, since no horizontal force acts) and v₀ᵧ = v₀sinθ (changes with acceleration −g).\nTime to reach the top: at maximum height vᵧ = 0. From vᵧ = v₀ᵧ − gt: 0 = v₀sinθ − gt, so t = v₀sinθ/g.\nTime of flight T: the projectile returns to the launch level when vertical displacement y = 0. From y = v₀ᵧt − ½gt²: 0 = v₀sinθ·T − ½gT², so T(v₀sinθ − ½gT) = 0. Rejecting T = 0 (the launch), T = 2v₀sinθ/g, which is twice the time to rise: up and down journeys take equal time.\nMaximum height H: using vᵧ² = v₀ᵧ² − 2gy with vᵧ = 0 at y = H: 0 = v₀²sin²θ − 2gH, so H = v₀²sin²θ/(2g).\nRange R: horizontal distance covered in time T: R = v₀ₓT = v₀cosθ × 2v₀sinθ/g = v₀²(2sinθcosθ)/g = v₀² sin2θ/g. R is maximum (v₀²/g) at θ = 45°, and angles θ and (90° − θ) give the same range.\nExample: v₀ = 19.6 m/s at 30°: T = 2(19.6)(0.5)/9.8 = 2 s, H = (19.6 × 0.5)²/(2 × 9.8) = 4.9 m.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-L03",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A ball is kicked at 20 m/s at an angle of 30° to the horizontal. Find its time of flight, maximum height and horizontal range.",
+   "ans": "Components: v₀ₓ = 20 cos30° = 17.32 m/s; v₀ᵧ = 20 sin30° = 10 m/s.\nTime of flight: T = 2v₀sinθ/g = 2 × 20 × 0.5/9.8 = 20/9.8 = 2.04 s.\nMaximum height: H = v₀²sin²θ/(2g) = (20 × 0.5)²/(2 × 9.8) = 100/19.6 = 5.10 m.\nRange: R = v₀² sin2θ/g = (20)² × sin60°/9.8 = 400 × 0.866/9.8 = 35.3 m.\n(Check: R = v₀ₓ × T = 17.32 × 2.04 ≈ 35.3 m.)",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-L04",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define impulse and show that it equals the change in momentum. Explain why a fielder moves the hands backward while catching a fast ball.",
+   "ans": "Impulse is the product of a force and the time for which it acts: J = FΔt. Its SI unit is N·s (= kg·m/s).\nFrom Newton's second law, F = ma = m(v_f − vᵢ)/Δt. Multiplying by Δt: FΔt = mv_f − mvᵢ = Δp. So impulse equals the change in momentum (impulse–momentum theorem). For a varying force, impulse is the area under the force–time graph.\nCatching: the ball's change in momentum (from mv to zero) is fixed. By moving the hands backward the fielder increases the stopping time Δt, so the average force F = Δp/Δt on the hands becomes smaller and the catch hurts less. Same idea: airbags, crumple zones in cars, sand pits for long jump, padding in helmets.\nExample: a 0.5 kg ball at 10 m/s stopped in 0.1 s needs F = (0.5 × 10)/0.1 = 50 N; stopped in 0.01 s it needs 500 N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-L05",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain rocket propulsion using the law of conservation of momentum and obtain an expression for the thrust on a rocket.",
+   "ans": "Before firing, the rocket and its fuel are at rest, so total momentum is zero. When fuel burns, hot gases are forced out of the nozzle backward at high speed. Since no external force acts (in space), total momentum must stay zero, so the rocket gains forward momentum equal in size to the backward momentum of the gases.\nThrust: suppose in time Δt a mass Δm of gas is ejected with speed v relative to the rocket. Its momentum change is Δm·v backward. The rate of change of momentum of the gases is (Δm/Δt)v, and by Newton's third law an equal force acts forward on the rocket: Thrust F = (Δm/Δt) v.\nAcceleration of the rocket of mass M: a = F/M = (Δm/Δt)v/M. As fuel is used M decreases, so the acceleration increases even if thrust is constant. A rocket does not need air to push against; it works best in vacuum. Multistage rockets drop empty stages to reduce mass.\nExample: if 50 kg of gas is ejected per second at 4000 m/s, thrust = 50 × 4000 = 2 × 10⁵ N.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C3-L06",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Discuss an elastic collision of two bodies in one dimension and derive the expressions for their final velocities.",
+   "ans": "Let masses m₁ and m₂ move along a line with velocities u₁ and u₂ and, after an elastic collision, v₁ and v₂.\nMomentum conservation: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂, so m₁(u₁ − v₁) = m₂(v₂ − u₂) …(i)\nKE conservation: ½m₁u₁² + ½m₂u₂² = ½m₁v₁² + ½m₂v₂², so m₁(u₁² − v₁²) = m₂(v₂² − u₂²) …(ii)\nDividing (ii) by (i): u₁ + v₁ = u₂ + v₂, i.e. u₁ − u₂ = v₂ − v₁ (relative speed of approach = relative speed of separation) …(iii)\nFrom (iii), v₂ = u₁ − u₂ + v₁. Substituting in (i) and solving:\nv₁ = [(m₁ − m₂)/(m₁ + m₂)]u₁ + [2m₂/(m₁ + m₂)]u₂ and v₂ = [2m₁/(m₁ + m₂)]u₁ + [(m₂ − m₁)/(m₁ + m₂)]u₂.\nSpecial cases (target at rest, u₂ = 0): (a) equal masses: v₁ = 0, v₂ = u₁ — they exchange velocities; (b) very heavy target (m₂ ≫ m₁): v₁ ≈ −u₁, v₂ ≈ 0 — the light body bounces back; (c) very light target (m₂ ≪ m₁): v₁ ≈ u₁, v₂ ≈ 2u₁.",
    "status": "draft"
   },
   {
@@ -892,10 +2433,140 @@
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "Define moment of inertia and centripetal force, and give the formula for centripetal force.",
    "ans": "Moment of inertia is the rotational analogue of mass — the resistance of a body to change in its rotational motion, depending on mass and its distribution about the axis. Centripetal force is the force directed towards the centre that keeps a body moving in a circle; F = mv²/r = mrω².",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-L02",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain why astronauts in an orbiting spacecraft feel weightless. Distinguish between real weight and apparent weight in this case.",
+   "ans": "Real weight is the gravitational force on a body, W = mg (or GMm/r² at distance r from the Earth's centre). Apparent weight is the reaction force exerted on the body by its support, which is what we feel and what a scale reads.\nIn a lift moving with downward acceleration a: mg − R = ma, so R = m(g − a). If the lift falls freely, a = g and R = 0: apparent weight is zero.\nA spacecraft in orbit is a body in continuous free fall. It moves sideways fast enough that, as it falls towards the Earth, the surface curves away below it. Gravity supplies exactly the centripetal force: GMm/r² = mv²/r. The astronaut inside has the same acceleration g′ = GM/r² towards the Earth as the craft, so the floor does not need to push on the astronaut: R = 0. Hence the astronaut feels weightless.\nGravity is not absent: at a height of about 400 km, g′ = 9.8 × (6.4/6.8)² ≈ 8.7 m/s², which is nearly 90% of its surface value. It is this gravity that keeps the craft in orbit.\nEffects: objects float, liquids form spheres, astronauts sleep strapped in and exercise to prevent loss of muscle and bone. Artificial gravity can be produced by spinning the craft so that the wall provides a centripetal force, g_art = ω²r.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-L03",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is meant by banking of roads? Derive an expression for the angle of banking.",
+   "ans": "When a car turns on a level road, the centripetal force comes only from friction between tyres and road; at high speed or on a wet road friction may not be enough and the car skids outward. To avoid this, the outer edge of a curved road is raised above the inner edge. This is called banking.\nDerivation: let a car of mass m move with speed v on a curve of radius r banked at angle θ, ignoring friction. Forces: weight mg vertically down and normal reaction R perpendicular to the road surface.\nResolve R: vertical component Rcosθ balances the weight: Rcosθ = mg …(i)\nHorizontal component Rsinθ points towards the centre and provides the centripetal force: Rsinθ = mv²/r …(ii)\nDividing (ii) by (i): tanθ = v²/(rg).\nThe angle does not depend on the mass of the vehicle; it is designed for a particular speed. Example: v = 20 m/s, r = 100 m: tanθ = 400/(100 × 9.8) = 0.408, so θ = 22.2°. Railway tracks are banked in the same way by raising the outer rail.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-L04",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive an expression for the orbital speed of a satellite revolving close to the Earth and calculate its value and time period.",
+   "ans": "Let a satellite of mass m revolve in a circular orbit of radius r around the Earth of mass M. The gravitational force provides the centripetal force:\nGMm/r² = mv²/r, so v² = GM/r and v = √(GM/r).\nThe speed does not depend on the satellite's mass. For an orbit close to the surface r ≈ R (the Earth's radius). At the surface mg = GMm/R², so GM = gR². Then v = √(gR²/R) = √(gR).\nNumerically, with g = 9.8 m/s² and R = 6.4 × 10⁶ m: v = √(9.8 × 6.4 × 10⁶) = √(6.27 × 10⁷) ≈ 7.92 × 10³ m/s ≈ 7.9 km/s.\nTime period: T = 2πR/v = 2π × 6.4 × 10⁶/7.92 × 10³ ≈ 5.08 × 10³ s ≈ 85 minutes.\nFor an orbit at height h, v = √(GM/(R + h)), so higher satellites move more slowly and take longer to complete an orbit.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-L05",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State the law of conservation of angular momentum. Show that L = Iω for a rigid body and explain the law with examples.",
+   "ans": "Angular momentum of a particle about an axis is L = r × p, with magnitude L = mvr sinθ. For a particle moving in a circle, v = rω, so L = mr²ω.\nA rigid body is made of many particles m₁, m₂, … at distances r₁, r₂, … from the axis, all with the same ω: L = m₁r₁²ω + m₂r₂²ω + … = (Σmr²)ω = Iω, where I = Σmr² is the moment of inertia.\nTorque is the rate of change of angular momentum, τ = ΔL/Δt. If the net external torque is zero, ΔL = 0, so L stays constant: I₁ω₁ = I₂ω₂. This is the law of conservation of angular momentum.\nExamples: (1) A skater spinning with arms out pulls them in; I decreases so ω increases. (2) A diver curls into a ball to make several somersaults, then straightens to slow down before entering the water. (3) A planet moves faster when nearer the Sun (Kepler's second law). (4) A spinning top or gyroscope keeps its axis direction.\nNumerical: a skater with I = 4.0 kg·m² spins at 2 rev/s and pulls the arms in to I = 1.6 kg·m²: ω₂ = I₁ω₁/I₂ = 4.0 × 2/1.6 = 5 rev/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C4-L06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A wheel rotating at 120 rev/min speeds up uniformly to 360 rev/min in 4 s. Find its angular acceleration and the number of revolutions made in this time.",
+   "ans": "Convert to rad/s: ωᵢ = 120 × 2π/60 = 4π = 12.57 rad/s; ω_f = 360 × 2π/60 = 12π = 37.70 rad/s.\nAngular acceleration: α = (ω_f − ωᵢ)/t = (37.70 − 12.57)/4 = 8π/4 = 2π ≈ 6.28 rad/s².\nAngular displacement: θ = ½(ωᵢ + ω_f)t = ½(4π + 12π) × 4 = 32π rad ≈ 100.5 rad.\nNumber of revolutions = θ/2π = 32π/2π = 16 revolutions.\n(The equations of angular motion, ω_f = ωᵢ + αt and θ = ωᵢt + ½αt², have the same form as the linear equations of motion.)",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-L01",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe an experiment to determine the Young's modulus of a material in the form of a wire.",
+   "ans": "Apparatus (Searle's method): two identical long wires of the same material hang side by side from a rigid support. The reference wire carries a fixed load to keep it straight; the test wire carries a hanger for slotted masses. A spirit level is hinged between frames attached to the lower ends, with a micrometer screw on the test-wire side. Using a reference wire cancels the effects of temperature change and of sagging of the support.\nProcedure: (1) Put a small initial load on the test wire to remove kinks. (2) Measure the original length L of the test wire with a metre rule. (3) Measure the diameter d with a screw gauge at several places and in perpendicular directions; take the mean and find A = πd²/4. (4) Adjust the micrometer until the spirit-level bubble is central and note the reading. (5) Add loads in equal steps (e.g. 0.5 kg), wait a minute each time, re-level the bubble and record the micrometer reading; the difference from the first reading is the extension ΔL. (6) Remove the loads step by step and record readings again; average the loading and unloading readings.\nCalculation: plot load F (= mg) against extension ΔL. The graph is a straight line through the origin within the elastic limit (Hooke's law). Slope = F/ΔL. Then Y = (F/A)/(ΔL/L) = (slope) × L/A = (slope) × 4L/(πd²).\nPrecautions: do not exceed the elastic limit; use a long thin wire so the extension is measurable; measure the diameter carefully because it is squared; allow time for the wire to settle; avoid parallax in readings.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-L02",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Draw and explain the stress-strain curve for a ductile material such as copper, describing the proportional limit, elastic limit, yield point, ultimate tensile strength and breaking point.",
+   "ans": "When a ductile wire is stretched gradually and stress is plotted against strain:\n(1) O to A — proportional limit: the graph is a straight line; stress ∝ strain (Hooke's law holds). The slope is Young's modulus.\n(2) A to B — elastic limit B: the curve bends slightly but the wire still returns to its original length when unloaded. Up to B the deformation is elastic.\n(3) Yield point C: just beyond the elastic limit the wire begins to deform plastically; strain increases rapidly with little increase in stress. If unloaded now, it does not return to its original length — a permanent set remains.\n(4) C to D — plastic region and ultimate tensile strength D: the wire stretches a lot and becomes thinner; D is the maximum stress it can bear (UTS).\n(5) D to E — breaking point E: a 'neck' forms, the wire thins locally and finally breaks at E (breaking stress).\nDuctile materials (copper, mild steel) have a large plastic region between C and E; brittle materials (glass, cast iron) break soon after the elastic limit with almost no plastic region. The area under the curve represents the energy per unit volume absorbed by the material.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-L03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define Young's modulus, bulk modulus and shear modulus. Give the formula and an example for each.",
+   "ans": "All three are ratios of stress to strain within the elastic limit; their SI unit is Pa (N/m²).\nYoung's modulus (Y): ratio of tensile (or compressive) stress to tensile strain, for a change of length: Y = (F/A)/(ΔL/L) = FL/(AΔL). Example: stretching a steel wire or a cable of a lift; steel has Y ≈ 2 × 10¹¹ Pa.\nBulk modulus (K): ratio of volume stress (change in pressure) to volume strain, for a change of volume: K = −ΔP/(ΔV/V). The minus sign shows that volume decreases as pressure increases. Example: water compressed deep in the ocean. 1/K is called compressibility; gases have small K (easily compressed), solids and liquids large K.\nShear (rigidity) modulus (G): ratio of shear stress to shear strain, for a change of shape at constant volume: G = (F/A)/θ, where F is the tangential force on area A and θ is the angle of shear (radians). Example: pushing the top cover of a thick book sideways, or twisting a rod. Liquids and gases have no shear modulus because they cannot resist a change of shape.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-L04",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Classify solids into crystalline, amorphous and polymeric with examples. Also explain the difference between ductile and brittle materials.",
+   "ans": "Crystalline solids: their atoms or ions are arranged in a regular, repeating three-dimensional pattern (lattice). They have sharp melting points and definite geometric shapes. Examples: sodium chloride, quartz, copper, diamond.\nAmorphous solids: their particles have no long-range order; the arrangement is irregular like a frozen liquid. They soften gradually over a range of temperature instead of melting sharply. Examples: glass, rubber, plastics in some forms, pitch.\nPolymeric solids: made of very long chain molecules (polymers) formed by joining many small units (monomers). They are usually light, flexible and poor conductors. Examples: polythene, nylon, natural rubber, proteins.\nDuctile materials can be drawn into thin wires and show a large plastic region before breaking (e.g. copper, aluminium, mild steel). Brittle materials break suddenly just after the elastic limit, with little or no plastic deformation (e.g. glass, cast iron, ceramics). Ductility is needed for wires and cables; brittleness must be considered in designing glass and concrete structures.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C5-L05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A copper wire 1.5 m long and 1.0 mm in diameter is stretched by a force of 50 N. If Young's modulus of copper is 1.2 × 10¹¹ Pa, find the extension of the wire and the elastic energy stored in it.",
+   "ans": "Area: A = πd²/4 = π(1.0 × 10⁻³)²/4 = 7.85 × 10⁻⁷ m².\nFrom Y = FL/(AΔL): ΔL = FL/(AY) = (50 × 1.5)/(7.85 × 10⁻⁷ × 1.2 × 10¹¹) = 75/(9.42 × 10⁴) = 7.96 × 10⁻⁴ m ≈ 0.80 mm.\nStrain = ΔL/L = 7.96 × 10⁻⁴/1.5 = 5.3 × 10⁻⁴; stress = F/A = 50/7.85 × 10⁻⁷ = 6.37 × 10⁷ Pa.\nElastic potential energy stored (area under the force-extension line) = ½FΔL = ½ × 50 × 7.96 × 10⁻⁴ = 1.99 × 10⁻² J ≈ 0.020 J.",
    "status": "draft"
   },
   {
@@ -905,10 +2576,62 @@
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "State Archimedes' principle and explain the condition for a body to float.",
    "ans": "Archimedes' principle states that a body wholly or partly immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid it displaces. A body floats when the buoyant force (upthrust) equals its weight, which happens when the body's average density is less than or equal to that of the fluid.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-L02",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive Bernoulli's equation for the steady flow of an ideal fluid and state its significance.",
+   "ans": "Assumptions: the fluid is incompressible and non-viscous, and the flow is steady and streamline.\nConsider fluid flowing through a tube of varying cross-section and height. At end 1: area A₁, speed v₁, pressure P₁, height h₁; at end 2: A₂, v₂, P₂, h₂. In a small time Δt, fluid at end 1 moves v₁Δt and at end 2 moves v₂Δt. By continuity the volume is the same: ΔV = A₁v₁Δt = A₂v₂Δt, with mass Δm = ρΔV.\nWork done on the fluid by pressure: at end 1, W₁ = F₁d₁ = P₁A₁v₁Δt = P₁ΔV; at end 2 the fluid does work against pressure, W₂ = P₂ΔV. Net work W = (P₁ − P₂)ΔV.\nChange in kinetic energy: ΔK = ½Δm(v₂² − v₁²) = ½ρΔV(v₂² − v₁²).\nChange in potential energy: ΔU = Δm g(h₂ − h₁) = ρΔV g(h₂ − h₁).\nBy the work–energy principle, W = ΔK + ΔU:\n(P₁ − P₂)ΔV = ½ρΔV(v₂² − v₁²) + ρΔVg(h₂ − h₁).\nCancelling ΔV and rearranging: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂, i.e. P + ½ρv² + ρgh = constant.\nSignificance: the sum of pressure energy, kinetic energy and potential energy per unit volume is constant along a streamline — it is the law of conservation of energy for fluids. For a horizontal pipe (h constant), P + ½ρv² = constant: where the speed is high the pressure is low. Applications: lift on aircraft wings, Venturi meter, carburettor, spray guns, Torricelli's theorem.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-L03",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive the equation of continuity and use it to explain why a river flows faster where it is narrow.",
+   "ans": "Consider steady, streamline flow of an incompressible fluid of density ρ through a pipe whose cross-sectional area is A₁ at one end and A₂ at the other, with speeds v₁ and v₂.\nIn time Δt the fluid at end 1 moves a distance v₁Δt, so the mass entering is Δm₁ = ρA₁v₁Δt. Similarly the mass leaving at end 2 is Δm₂ = ρA₂v₂Δt.\nNo fluid is created or lost between the ends and none accumulates (steady flow), so by conservation of mass Δm₁ = Δm₂:\nρA₁v₁Δt = ρA₂v₂Δt ⇒ A₁v₁ = A₂v₂ = constant.\nThe product Av is the volume flow rate (m³/s), which is the same at every section. Thus v ∝ 1/A: speed is greatest where the area is least.\nRiver: the same volume of water must pass each cross-section every second. In a narrow or shallow part the cross-sectional area is smaller, so the water must flow faster; in wide, deep parts it flows slowly. The same reasoning explains the faster jet from a squeezed hose and the narrowing of a stream of water falling from a tap (it speeds up, so its area decreases).\nExample: water in a 4 cm² pipe at 1.5 m/s enters a 2 cm² section: v₂ = 4 × 1.5/2 = 3 m/s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-L04",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State Stokes' law and derive an expression for the terminal velocity of a small sphere falling through a viscous fluid.",
+   "ans": "Stokes' law: the viscous drag force on a small sphere of radius r moving slowly with speed v through a fluid of viscosity η is F = 6πηrv.\nWhen a sphere of density ρ is released in a fluid of density σ, three forces act: weight W = (4/3)πr³ρg downward; upthrust U = (4/3)πr³σg upward; drag F = 6πηrv upward. At first v is small, so the sphere accelerates. As v increases, the drag increases until the net force becomes zero. The sphere then falls with a constant maximum speed called terminal velocity v_t.\nAt terminal velocity: W = U + F ⇒ (4/3)πr³ρg = (4/3)πr³σg + 6πηrv_t ⇒ 6πηrv_t = (4/3)πr³(ρ − σ)g ⇒ v_t = 2r²(ρ − σ)g/(9η).\nIf the upthrust is negligible (e.g. a droplet falling in air), v_t = 2r²ρg/(9η). Thus v_t ∝ r²: small droplets fall very slowly.\nExample: a water droplet of radius 1 × 10⁻⁵ m in air (η = 1.8 × 10⁻⁵ Pa·s): v_t = 2(10⁻⁵)²(1000)(9.8)/(9 × 1.8 × 10⁻⁵) ≈ 0.012 m/s, which is why fog and clouds seem to float. Applications: Millikan's oil-drop experiment, parachutes, sedimentation.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C6-L05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain Torricelli's theorem and the Venturi meter as applications of Bernoulli's equation.",
+   "ans": "Torricelli's theorem: a liquid flows out of a small hole at depth h below the free surface of a wide tank. Apply Bernoulli's equation between the surface (point 1) and the hole (point 2). Both are open to the atmosphere, so P₁ = P₂ = P₀. The surface is wide, so v₁ ≈ 0. Taking the hole as reference level: P₀ + 0 + ρgh = P₀ + ½ρv² + 0 ⇒ v = √(2gh). The speed of efflux equals the speed a body gains in falling freely through height h. Example: h = 5 m gives v = √(2 × 9.8 × 5) ≈ 9.9 m/s.\nVenturi meter: a device to measure the flow speed of a liquid in a pipe. It has a wide section (area A₁) joined to a narrow throat (area A₂), with a manometer or vertical tubes measuring the pressures P₁ and P₂. In the throat the speed is higher, so the pressure is lower. For a horizontal pipe, Bernoulli's equation gives P₁ − P₂ = ½ρ(v₂² − v₁²), and continuity gives v₂ = A₁v₁/A₂. Combining, v₁ = A₂√[2(P₁ − P₂)/(ρ(A₁² − A₂²))]. Measuring the pressure difference (e.g. ρgΔh from the manometer) gives the speed and hence the flow rate. The same low-pressure effect is used in carburettors, filter pumps and paint sprayers.",
    "status": "draft"
   },
   {
@@ -918,10 +2641,75 @@
    "page": 0,
    "diff": "medium",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "State the second law of thermodynamics and define the efficiency of a heat engine.",
    "ans": "The second law states that heat cannot flow spontaneously from a colder body to a hotter body, and no heat engine can convert all the heat it absorbs completely into work. The efficiency of a heat engine is the ratio of useful work output to heat input: η = W/Qᵢₙ = (Qᵢₙ − Qₒᵤₜ)/Qᵢₙ.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-L02",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the four steps of the Carnot cycle with the help of a P-V diagram and derive the expression for its efficiency.",
+   "ans": "The Carnot engine is an ideal reversible engine using an ideal gas in a cylinder with a frictionless piston, working between a hot source at T_H and a cold sink at T_C.\nStep 1 — Isothermal expansion (A→B): the cylinder is placed on the source; the gas expands slowly at constant T_H, absorbing heat Q_H and doing work.\nStep 2 — Adiabatic expansion (B→C): the cylinder is insulated; the gas expands further, does work and cools from T_H to T_C.\nStep 3 — Isothermal compression (C→D): the cylinder is placed on the sink; the gas is compressed slowly at constant T_C and rejects heat Q_C.\nStep 4 — Adiabatic compression (D→A): insulated again, the gas is compressed until its temperature rises back to T_H and it returns to state A.\nOn the P-V diagram the two isotherms and two adiabatics form a closed loop; the enclosed area is the net work done per cycle, W = Q_H − Q_C (since ΔU = 0 over a cycle).\nEfficiency: η = W/Q_H = 1 − Q_C/Q_H. For an ideal gas, isothermal heat Q = nRT ln(V_f/V_i), so Q_H = nRT_H ln(V_B/V_A) and Q_C = nRT_C ln(V_C/V_D). For the adiabatic steps TV^(γ−1) = constant gives V_B/V_A = V_C/V_D. Hence Q_C/Q_H = T_C/T_H and η = 1 − T_C/T_H.\nConclusions: efficiency depends only on the two temperatures; it could be 100% only if T_C = 0 K, which is impossible; no real engine working between the same temperatures can be more efficient than a Carnot engine. Example: between 500 K and 300 K, η = 1 − 300/500 = 40%.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-L03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Show that the work done by a gas expanding at constant pressure is W = PΔV. Apply the first law of thermodynamics to isobaric, isochoric, isothermal and adiabatic processes.",
+   "ans": "Consider a gas in a cylinder fitted with a frictionless piston of area A. The gas exerts force F = PA on the piston. If the gas expands at constant pressure and pushes the piston out by Δx, work done by the gas W = FΔx = PAΔx. Since AΔx = ΔV (the increase in volume), W = PΔV. On a P-V graph this is the area under the line.\nFirst law: Q = ΔU + W.\n(1) Isobaric (constant pressure): Q = ΔU + PΔV; part of the heat raises internal energy (temperature) and part does work. This is why Cp > Cv.\n(2) Isochoric (constant volume): ΔV = 0 so W = 0, and Q = ΔU; all heat goes into internal energy.\n(3) Isothermal (constant temperature): for an ideal gas ΔU = 0, so Q = W; all heat becomes work. The P-V curve is PV = constant.\n(4) Adiabatic (no heat exchange): Q = 0, so W = −ΔU. Expansion cools the gas (e.g. air escaping from a tyre feels cold); compression heats it (diesel engine, bicycle pump).\nExample: a gas at 1.0 × 10⁵ Pa expands by 0.002 m³ while absorbing 500 J of heat: W = PΔV = 200 J, so ΔU = Q − W = 500 − 200 = 300 J.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-L04",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is internal energy? Using kinetic theory, show that the internal energy of an ideal gas depends only on its temperature.",
+   "ans": "Internal energy is the total energy of the molecules of a system: the sum of their random kinetic energies (translation, rotation, vibration) and the potential energies due to intermolecular forces.\nIn an ideal gas there are no intermolecular forces, so the potential energy is zero and internal energy is purely the kinetic energy of the molecules.\nKinetic theory gives the pressure of a gas as P = ⅓(N/V)m⟨v²⟩, so PV = ⅓Nm⟨v²⟩ = ⅔N(½m⟨v²⟩). The ideal gas equation is PV = NkT (k = Boltzmann constant). Comparing: ½m⟨v²⟩ = (3/2)kT. The average translational kinetic energy of a molecule is directly proportional to the absolute temperature.\nFor a monatomic ideal gas, U = N × (3/2)kT = (3/2)nRT. U depends only on T, not on pressure or volume. Hence in any process where the temperature does not change (isothermal), ΔU = 0, and a change of temperature always changes U.\nExample: average translational KE of a gas molecule at 300 K = 1.5 × 1.38 × 10⁻²³ × 300 = 6.21 × 10⁻²¹ J.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-L05",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A Carnot engine operates between 400 K and 300 K and absorbs 2000 J of heat per cycle from the source. Find its efficiency, the work done per cycle and the heat rejected. How can its efficiency be increased?",
+   "ans": "Efficiency: η = 1 − T_C/T_H = 1 − 300/400 = 0.25 = 25%.\nWork done per cycle: W = ηQ_H = 0.25 × 2000 = 500 J.\nHeat rejected to the sink: Q_C = Q_H − W = 2000 − 500 = 1500 J. (Check: Q_C/Q_H = 1500/2000 = 0.75 = T_C/T_H.)\nTo increase efficiency: raise the source temperature T_H or lower the sink temperature T_C, because η depends only on the ratio T_C/T_H. For example, raising T_H to 600 K gives η = 1 − 300/600 = 50%. Efficiency can never reach 100% because the sink cannot be at 0 K (second law). Real engines are less efficient than this ideal value because of friction, heat losses and irreversible processes.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C7-L06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain entropy and the second law of thermodynamics. Show, with a calculation, that the total entropy increases when heat flows from a hot body to a cold body.",
+   "ans": "Entropy (S) measures the disorder of a system and how much of its energy is unavailable for doing work. When heat Q is added reversibly at absolute temperature T, the change in entropy is ΔS = Q/T (unit J/K). Heat gained gives positive ΔS; heat lost gives negative ΔS.\nSecond law (entropy statement): the total entropy of an isolated system never decreases; it increases in every natural (irreversible) process and stays constant only in an ideal reversible process. Equivalent statements: heat does not flow by itself from a cold body to a hot body (Clausius); no engine can convert all heat into work (Kelvin–Planck).\nCalculation: let 600 J of heat flow from a body at 400 K to a body at 300 K. Hot body: ΔS₁ = −600/400 = −1.5 J/K. Cold body: ΔS₂ = +600/300 = +2.0 J/K. Total ΔS = −1.5 + 2.0 = +0.5 J/K > 0. So this flow is allowed and happens naturally. If 600 J flowed from cold to hot, the total change would be −0.5 J/K, which the second law forbids.\nConsequences: natural processes (mixing, friction, diffusion) are irreversible; useful energy is gradually degraded into low-temperature heat; entropy gives the 'arrow of time'.",
    "status": "draft"
   },
   {
@@ -931,10 +2719,49 @@
    "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "A wave travels at 320 m/s with a frequency of 256 Hz. Find its wavelength and its time period.",
    "ans": "Wavelength λ = v/f = 320/256 = 1.25 m. Time period T = 1/f = 1/256 ≈ 0.0039 s.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-L02",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "What is the Doppler effect? Derive the expressions for the apparent frequency when a source of sound moves towards and away from a stationary observer, and give its applications.",
+   "ans": "Doppler effect: the apparent change in the frequency (pitch) of a wave due to relative motion between the source and the observer.\nLet a source emit sound of frequency f (period T = 1/f) and wavelength λ = v/f, where v is the speed of sound in still air.\nSource moving towards the observer with speed u_s: during one period the source moves forward a distance u_sT, so successive compressions are closer together. Apparent wavelength λ′ = λ − u_sT = (v − u_s)/f. The waves still travel at v, so the observer hears f′ = v/λ′ = f·v/(v − u_s), which is higher than f.\nSource moving away: the compressions are spread out; λ′ = λ + u_sT = (v + u_s)/f, so f′ = f·v/(v + u_s), lower than f.\n(For an observer moving towards a stationary source with speed u_o, the observer meets more waves per second: f′ = f(v + u_o)/v.)\nExample: a 600 Hz siren moving at 40 m/s (v = 340 m/s) is heard at 600 × 340/300 = 680 Hz while approaching and 600 × 340/380 ≈ 537 Hz while receding.\nApplications: radar speed guns measure the speed of vehicles; Doppler ultrasound measures the speed of blood flow; SONAR detects the speed of submarines; the red shift of light from galaxies shows that they are moving away (expanding universe); tracking satellites and weather radar.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-L03",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the interference of waves. State the conditions for constructive and destructive interference and describe Young's double-slit experiment.",
+   "ans": "Interference is the effect produced when two or more waves overlap, the resultant displacement at each point being the sum of the individual displacements (principle of superposition). A steady pattern needs coherent sources: same frequency and a constant phase difference, with nearly equal amplitudes.\nConditions: constructive (bright/loud) when path difference Δ = mλ (m = 0, 1, 2, …), waves arrive in phase; destructive (dark/quiet) when Δ = (m + ½)λ, waves arrive in opposite phase.\nYoung's double-slit experiment: monochromatic light from a single slit falls on two narrow slits S₁ and S₂ a distance d apart, which act as coherent sources. On a screen at distance L, alternate bright and dark fringes appear. For a point at distance y from the centre, the path difference is Δ ≈ d sinθ ≈ dy/L.\nBright fringes: dy/L = mλ ⇒ y_m = mλL/d. Dark fringes: y = (m + ½)λL/d. Fringe spacing Δy = λL/d, so fringes are equally spaced and wider for longer wavelength, larger L or smaller d.\nThe experiment proved that light is a wave and allows its wavelength to be measured: λ = dΔy/L. Example: λ = 600 nm, d = 0.5 mm, L = 1 m gives Δy = (6 × 10⁻⁷ × 1)/(5 × 10⁻⁴) = 1.2 × 10⁻³ m = 1.2 mm.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C8-L04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the formation of stationary waves on a string fixed at both ends and show that the frequencies of the harmonics are fₙ = nv/(2L).",
+   "ans": "When two identical progressive waves (same frequency, amplitude and speed) travel in opposite directions along the same string, they superpose to form a stationary (standing) wave. On a string the second wave is the reflection of the first from a fixed end. Points that are always at rest are nodes; points of maximum vibration are antinodes. Adjacent nodes are λ/2 apart, and a node and the next antinode are λ/4 apart. Energy is not carried along the string.\nA string of length L fixed at both ends must have a node at each end, so its length must hold a whole number of half-wavelengths: L = nλₙ/2 ⇒ λₙ = 2L/n (n = 1, 2, 3, …).\nUsing v = fλ: fₙ = v/λₙ = nv/(2L).\nn = 1 gives the fundamental frequency f₁ = v/(2L) (one loop); n = 2, 3 … give the second, third harmonics, f₂ = 2f₁, f₃ = 3f₁. The speed on the string is v = √(T/μ), where T is the tension and μ the mass per unit length, so f₁ = (1/2L)√(T/μ). A tighter or lighter or shorter string gives a higher pitch.\nExample: L = 0.8 m, v = 320 m/s: f₁ = 320/1.6 = 200 Hz, f₂ = 400 Hz, f₃ = 600 Hz. When an external frequency matches one of these, the string resonates.",
    "status": "draft"
   },
   {
@@ -944,10 +2771,179 @@
    "page": 0,
    "diff": "hard",
    "part": "a",
-   "marks": 8,
+   "marks": 6,
    "kind": "descriptive",
    "q": "Three resistors of 2 Ω, 3 Ω and 5 Ω are connected in series across a 20 V battery. Find the total resistance and the current.",
    "ans": "In series, total resistance R = 2 + 3 + 5 = 10 Ω. Current I = V/R = 20/10 = 2 A.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-L02",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State Coulomb's law and write it in vector form. Explain the effect of a medium, and compare the electrostatic force with the gravitational force.",
+   "ans": "Coulomb's law: the electrostatic force between two point charges is directly proportional to the product of their magnitudes and inversely proportional to the square of the distance between them, and it acts along the line joining them: F = kq₁q₂/r², where k = 1/(4πε₀) = 9 × 10⁹ N·m²/C² and ε₀ = 8.85 × 10⁻¹² C²/(N·m²) is the permittivity of free space.\nVector form: the force on q₂ due to q₁ is F₂₁ = (kq₁q₂/r²) r̂₁₂, where r̂₁₂ is the unit vector from q₁ to q₂. The force on q₁ is F₁₂ = −F₂₁ (Newton's third law). If q₁q₂ is positive (like charges) the force is repulsive; if negative (unlike charges) it is attractive.\nEffect of medium: in a medium of relative permittivity (dielectric constant) εᵣ, F_med = (1/4πε₀εᵣ) q₁q₂/r² = F_vac/εᵣ. Since εᵣ > 1, the force is reduced (e.g. by about 80 times in water).\nInverse-square nature: if r is halved, F becomes 4 times; if r is doubled, F becomes ¼.\nComparison with gravity: both are inverse-square, central forces acting at a distance. Gravity is always attractive, acts between masses, does not depend on the medium and is extremely weak; the electric force can attract or repel, acts between charges, depends on the medium and is far stronger. Example: for the electron and proton in a hydrogen atom (r = 5.3 × 10⁻¹¹ m), F_e = 9 × 10⁹ × (1.6 × 10⁻¹⁹)²/(5.3 × 10⁻¹¹)² ≈ 8.2 × 10⁻⁸ N, about 10³⁹ times the gravitational force between them.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-L03",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive the formulas for the equivalent resistance of resistors connected (a) in series and (b) in parallel. Apply them to 2 Ω, 3 Ω and 6 Ω resistors connected to a 12 V battery.",
+   "ans": "(a) Series: resistors R₁, R₂, R₃ are joined end to end, so the same current I flows through each. The total p.d. is the sum of the individual p.d.s: V = V₁ + V₂ + V₃ = IR₁ + IR₂ + IR₃. If R is the equivalent resistance, V = IR. So IR = I(R₁ + R₂ + R₃) ⇒ R = R₁ + R₂ + R₃. The equivalent resistance is greater than the largest individual resistance.\n(b) Parallel: the resistors are connected between the same two points, so the p.d. V across each is the same. The main current divides: I = I₁ + I₂ + I₃ = V/R₁ + V/R₂ + V/R₃. With I = V/R: V/R = V(1/R₁ + 1/R₂ + 1/R₃) ⇒ 1/R = 1/R₁ + 1/R₂ + 1/R₃. The equivalent resistance is less than the smallest individual resistance.\nApplication: series: R = 2 + 3 + 6 = 11 Ω; current I = 12/11 ≈ 1.09 A.\nParallel: 1/R = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 1, so R = 1 Ω; total current I = 12/1 = 12 A (6 A, 4 A and 2 A in the three branches).\nHousehold appliances are connected in parallel so that each gets the full supply voltage and can be switched independently.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C9-L04",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Define electric potential and potential difference. Show that the electric field between two parallel plates is E = V/d, and find the field and the force on an electron between plates 2 cm apart with a p.d. of 100 V.",
+   "ans": "Electric potential at a point is the work done in bringing a unit positive charge from infinity to that point: V = W/q. Potential difference between two points is the work done in moving a unit positive charge from one point to the other: ΔV = W/q. Unit: volt, 1 V = 1 J/C. Potential is a scalar.\nUniform field: between two parallel plates with p.d. V and separation d, the field E is uniform. Moving a charge q from the negative to the positive plate against the field needs a force F = qE over distance d, so work W = qEd. But W = qV. Hence qEd = qV ⇒ E = V/d. More generally E = −ΔV/Δr: the field points in the direction of decreasing potential, and 1 V/m = 1 N/C.\nNumerical: E = V/d = 100/0.02 = 5000 V/m (N/C).\nForce on an electron: F = eE = 1.6 × 10⁻¹⁹ × 5000 = 8 × 10⁻¹⁶ N, towards the positive plate.\nIts acceleration: a = F/m = 8 × 10⁻¹⁶/9.11 × 10⁻³¹ ≈ 8.8 × 10¹⁴ m/s². Energy gained in crossing the gap = eV = 1.6 × 10⁻¹⁹ × 100 = 1.6 × 10⁻¹⁷ J = 100 eV.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-L01",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Derive the expression F = ILB sinθ for the force on a current-carrying conductor placed in a uniform magnetic field.",
+   "ans": "A moving charge q with velocity v in a magnetic field B experiences a force F = q(v × B), of magnitude qvB sinθ.\nConsider a straight conductor of length L and cross-sectional area A carrying current I, placed in a uniform field B at angle θ to the field. Let n be the number of free electrons (charge carriers) per unit volume, each of charge q, moving with drift velocity v_d along the wire.\nForce on one carrier: F₁ = qv_dB sinθ.\nNumber of carriers in the length L: N = n × volume = nAL.\nTotal force on the conductor: F = N F₁ = nAL q v_d B sinθ.\nThe current in the conductor is I = nAqv_d (charge passing a section per second).\nSubstituting: F = (nAqv_d) L B sinθ = ILB sinθ. In vector form F = I(L × B), where L points along the current.\nResults: F is maximum (ILB) when the wire is perpendicular to the field (θ = 90°) and zero when it is parallel (θ = 0°). Its direction is perpendicular to both L and B, given by Fleming's left-hand rule (or the right-hand rule for L × B).\nDefinition of tesla: if a wire 1 m long carrying 1 A at right angles to a field experiences a force of 1 N, the field is 1 T, so 1 T = 1 N/(A·m).\nThis force is the basis of the electric motor, moving-coil galvanometer and loudspeaker.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-L02",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the construction and working of a transformer. Derive the relation Vs/Vp = Ns/Np and discuss the energy losses in a transformer.",
+   "ans": "A transformer changes an alternating voltage from one value to another. Construction: two coils — the primary (Np turns) and the secondary (Ns turns) — are wound on a laminated soft-iron core, which links the magnetic flux of one coil with the other.\nWorking: an alternating voltage Vp across the primary drives an alternating current, which produces a changing magnetic flux in the core. This changing flux links the secondary and, by Faraday's law, induces an alternating emf in it. A transformer cannot work on steady d.c., because the flux would not change.\nDerivation: if the flux through each turn changes at rate ΔΦ/Δt (the same for both coils in an ideal transformer), the emf in the primary is Vp = −Np ΔΦ/Δt and in the secondary Vs = −Ns ΔΦ/Δt. Dividing: Vs/Vp = Ns/Np.\nIf Ns > Np it is a step-up transformer; if Ns < Np, step-down. For an ideal (100% efficient) transformer, input power = output power: VpIp = VsIs, so Is/Ip = Np/Ns — stepping up voltage steps down current.\nLosses: (1) copper (I²R) loss in the windings — reduced by using thick copper wire; (2) eddy-current loss in the core — reduced by laminating the core with insulated sheets; (3) hysteresis loss from repeated magnetisation — reduced by using soft iron; (4) flux leakage — reduced by winding the coils on top of each other.\nExample: to reduce 220 V to 11 V with 2000 primary turns, Ns = 2000 × 11/220 = 100 turns. High-voltage transmission uses step-up transformers to reduce current and hence I²R losses in the lines.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-L03",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State Faraday's law and Lenz's law. Derive the expression ε = BLv for the motional emf induced in a rod moving through a magnetic field.",
+   "ans": "Faraday's law: the emf induced in a circuit equals the rate of change of magnetic flux linking it: ε = −NΔΦ/Δt. Lenz's law: the induced current flows in a direction that opposes the change producing it (shown by the minus sign).\nDerivation: a straight conducting rod of length L slides with constant speed v along two parallel metal rails, perpendicular to a uniform magnetic field B, completing a circuit. In time Δt the rod moves vΔt, so the area of the circuit changes by ΔA = LvΔt. Change in flux ΔΦ = BΔA = BLvΔt. Magnitude of induced emf: ε = ΔΦ/Δt = BLv.\n(Alternatively, each free charge in the rod feels a force qvB along the rod; the work done per unit charge in moving along L is vBL = ε.)\nBy Lenz's law, the induced current I = ε/R in the rod experiences a force ILB opposing its motion, so an external force must keep pulling it. The mechanical power supplied, Fv = ILBv = Iε = I²R, equals the electrical power dissipated — energy is conserved.\nExample: L = 0.5 m, v = 4 m/s, B = 0.3 T: ε = 0.3 × 0.5 × 4 = 0.6 V. With R = 2 Ω, I = 0.3 A; the pulling force needed is F = ILB = 0.3 × 0.5 × 0.3 = 0.045 N and power = 0.045 × 4 = 0.18 W = I²R = 0.09 × 2.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-L04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the magnetic field produced by a current in a long straight wire and in a solenoid. State the rule for its direction and write the expression for the field inside a solenoid.",
+   "ans": "Straight wire: the magnetic field lines are concentric circles around the wire in planes perpendicular to it. The field is stronger near the wire and weakens with distance (B ∝ I/r). Direction — right-hand grip rule: grasp the wire with the right hand with the thumb pointing along the current; the curled fingers show the direction of the field lines. It can be shown with iron filings or a compass on a card around the wire.\nSolenoid: a long coil of many closely wound turns. The fields of the turns add up so that inside the solenoid the field is strong, uniform and parallel to its axis, while outside it resembles that of a bar magnet. Direction — grip the solenoid with the right hand with the fingers curling along the current; the thumb points to the north pole.\nField inside a long solenoid: B = μ₀nI, where n = N/L is the number of turns per unit length, I the current and μ₀ = 4π × 10⁻⁷ T·m/A. Inserting a soft-iron core increases the field greatly (electromagnet).\nExample: n = 1000 turns/m, I = 2 A: B = 4π × 10⁻⁷ × 1000 × 2 ≈ 2.51 × 10⁻³ T.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C10-L05",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the working of an AC generator and show that the emf induced in its coil is ε = NABω sin ωt.",
+   "ans": "Construction: a rectangular coil of N turns and area A is rotated with constant angular velocity ω in a uniform magnetic field B between the poles of a magnet. Its ends are connected to slip rings, which touch carbon brushes connected to the external circuit.\nWorking: as the coil rotates, the magnetic flux through it changes continuously, so an emf is induced (Faraday's law), whose direction reverses every half turn — an alternating emf.\nDerivation: let the normal to the coil make angle θ = ωt with B at time t. Flux linkage Φ = NBA cos ωt. Induced emf ε = −dΦ/dt = NBAω sin ωt.\n(Using motional emf: each of the two sides of length L moves in a circle of radius b/2 with speed v = ωb/2; only the velocity component perpendicular to B, v sin ωt, induces emf. Each side gives BLv sin ωt per turn and both add: ε = 2NBL(ωb/2) sin ωt = NB(Lb)ω sin ωt = NABω sin ωt.)\nThe peak emf ε₀ = NABω occurs when the plane of the coil is parallel to B (flux zero but changing fastest); ε = 0 when the plane is perpendicular to B. So ε = ε₀ sin ωt, with frequency f = ω/2π.\nExample: N = 100, A = 0.02 m², B = 0.5 T, f = 50 Hz (ω = 314 rad/s): ε₀ = 100 × 0.02 × 0.5 × 314 ≈ 314 V.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-L01",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "State the postulates of special relativity and explain time dilation and length contraction, giving their formulas and examples.",
+   "ans": "Postulates: (1) the laws of physics are the same in all inertial frames; (2) the speed of light in vacuum c is the same for all inertial observers, independent of the motion of the source or observer.\nTime dilation: consider a light clock in a spaceship moving at speed v — a light pulse bounces between two mirrors a distance d apart, perpendicular to the motion. For an observer in the ship, one tick takes Δt₀ = 2d/c (proper time). For an observer on the ground, the mirrors move sideways, so the light follows a longer diagonal path; in half a tick it travels cΔt/2 while the ship moves vΔt/2. By Pythagoras: (cΔt/2)² = d² + (vΔt/2)². Solving, Δt²(c² − v²) = 4d², so Δt = 2d/√(c² − v²) = Δt₀/√(1 − v²/c²). Since √(1 − v²/c²) < 1, Δt > Δt₀: a moving clock runs slow.\nLength contraction: the length of an object measured in a frame in which it moves is shorter than its proper length L₀ (measured at rest): L = L₀√(1 − v²/c²). The contraction occurs only along the direction of motion.\nExamples: at v = 0.6c the factor √(1 − v²/c²) = 0.8, so a 1 s tick of the moving clock lasts 1.25 s for the ground observer and a 1 m rod looks 0.8 m long. Muons produced high in the atmosphere live only about 2.2 μs at rest, yet reach the ground because their clocks run slow in our frame (equivalently, in their frame the atmosphere is contracted). The effects are negligible at everyday speeds (v ≪ c) but become large near c; GPS satellites must correct for time dilation.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-L02",
+   "ch": 11,
+   "sec": "11.2",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Describe the photoelectric effect and explain it using Einstein's photoelectric equation. Why can the wave theory of light not explain it?",
+   "ans": "Photoelectric effect: the emission of electrons from a metal surface when light of sufficiently high frequency falls on it. It can be studied with a photocell: light falls on the cathode, emitted electrons are collected by the anode, and a current flows; a reverse voltage that just stops the current is the stopping potential V₀.\nObservations: (1) no electrons are emitted below a certain threshold frequency f₀, however intense the light; (2) above f₀, emission is instantaneous; (3) the maximum kinetic energy of the electrons increases with frequency but does not depend on intensity; (4) the number of electrons (photocurrent) is proportional to the intensity.\nEinstein's explanation: light consists of photons, each of energy E = hf. A photon gives all its energy to one electron. Part of it, the work function φ = hf₀, is used to free the electron from the metal; the rest becomes kinetic energy: hf = φ + ½mv²max, and ½mv²max = eV₀.\nThis explains all observations: if hf < φ no electron escapes (threshold); one photon acts on one electron at once (no delay); K.E.max = hf − φ rises linearly with f; greater intensity means more photons and so more electrons, but each with the same maximum energy.\nFailure of wave theory: it predicts that any frequency should eject electrons if the light is intense enough, that dim light should need time to build up energy, and that electron energy should increase with intensity — all contrary to observation.\nExample: for a metal with φ = 2.3 eV, f₀ = φ/h = (2.3 × 1.6 × 10⁻¹⁹)/(6.63 × 10⁻³⁴) ≈ 5.55 × 10¹⁴ Hz.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-L03",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "hard",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "A spaceship moves at 0.8c relative to the Earth. A clock on the ship records 6 years for a journey. How long does the journey last according to the Earth, and how long does a ship of proper length 100 m appear from the Earth?",
+   "ans": "Lorentz factor: γ = 1/√(1 − v²/c²) = 1/√(1 − 0.64) = 1/√0.36 = 1/0.6 = 1.667.\nTime dilation: the ship's clock measures the proper time Δt₀ = 6 years. Earth time Δt = γΔt₀ = 6/0.6 = 10 years.\nLength contraction: L = L₀√(1 − v²/c²) = 100 × 0.6 = 60 m.\nDistance travelled in the Earth frame = v × Δt = 0.8c × 10 years = 8 light-years. In the ship's frame this distance is contracted to 8 × 0.6 = 4.8 light-years, covered in 4.8/0.8 = 6 years, which agrees with the ship's clock.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-L04",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain the failure of classical physics to account for black-body radiation and describe Planck's quantum hypothesis.",
+   "ans": "A black body absorbs all radiation falling on it and, when heated, emits radiation of all wavelengths. Its spectrum (intensity against wavelength) rises to a peak and then falls; the peak shifts to shorter wavelengths as temperature increases (Wien's law: λ_max T = 2.9 × 10⁻³ m·K), and the total energy emitted rises steeply with temperature.\nFailure of classical physics: classical theory (Rayleigh–Jeans), which treats energy as emitted continuously, agrees at long wavelengths but predicts that intensity keeps increasing without limit at short wavelengths. This 'ultraviolet catastrophe' is contrary to experiment, where intensity falls to zero at short wavelengths.\nPlanck's hypothesis (1900): the oscillating atoms of the black body can emit or absorb energy only in discrete packets called quanta. The energy of one quantum is E = hf, where h = 6.63 × 10⁻³⁴ J·s is Planck's constant, so an oscillator can have energy only nhf (n = 1, 2, 3 …). High-frequency quanta need much energy and are rarely emitted, so the intensity drops at short wavelengths. Planck's formula matched the experimental curve at all wavelengths and began quantum theory.\nExample: the Sun's surface (about 5800 K) has λ_max = 2.9 × 10⁻³/5800 = 5.0 × 10⁻⁷ m = 500 nm, in the visible region.",
+   "status": "draft"
+  },
+  {
+   "id": "BQ11PH-C11-L05",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 0,
+   "diff": "medium",
+   "part": "a",
+   "marks": 6,
+   "kind": "descriptive",
+   "q": "Explain Einstein's mass-energy relation E = mc². Calculate the energy released when 1 g of matter is completely converted into energy.",
+   "ans": "Special relativity shows that mass and energy are equivalent: a mass m corresponds to an energy E = mc², where c = 3 × 10⁸ m/s. Because c² is very large, a tiny mass is equivalent to an enormous energy. Any change in the energy of a system ΔE is accompanied by a change in its mass Δm = ΔE/c².\nCalculation: m = 1 g = 1 × 10⁻³ kg. E = mc² = 1 × 10⁻³ × (3 × 10⁸)² = 1 × 10⁻³ × 9 × 10¹⁶ = 9 × 10¹³ J. This equals 9 × 10¹³/3.6 × 10⁶ = 2.5 × 10⁷ kWh of electrical energy.\nEvidence and applications: in nuclear fission (nuclear reactors, atom bomb) and fusion (energy of the Sun and stars), the products have slightly less mass than the reactants and the 'missing' mass appears as energy; the binding energy of nuclei equals mass defect × c²; in pair production a photon of energy at least 1.02 MeV creates an electron–positron pair, and in annihilation the pair turns back into gamma-ray photons.",
    "status": "draft"
   }
  ]
