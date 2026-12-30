@@ -59,6 +59,12 @@ const BAL_MODEL: Rule = {
     "BBISE Quetta does not publish a pairing scheme. Marks, sections and choices here are from BBISE's official model " +
     "paper for the new syllabus; the board gives no chapter-wise split, so the chapters for each question are PaperBank's.",
 };
+const BAL_LANG = (book: string): Rule => ({
+  kind: "model",
+  text:
+    "BBISE Quetta does not publish a pairing scheme. Marks, sections and choices here are from BBISE's official model " +
+    `paper for the new syllabus. ${book}`,
+});
 const BAL_PAST: Rule = {
   kind: "past",
   text:
@@ -71,13 +77,6 @@ const BAL_ESTIMATE: Rule = {
     "BBISE Quetta has published no pairing scheme or model paper for this paper, and we have not yet checked it against " +
     "a past BBISE paper. The layout is PaperBank's best estimate, so check it with your school before relying on it.",
 };
-const BAL_DIFFERS = (what: string): Rule => ({
-  kind: "estimate",
-  text:
-    "BBISE Quetta does not publish a pairing scheme. Its official model paper for the new syllabus has a different " +
-    "layout from this page.",
-  differs: what,
-});
 
 const SINDH_PAST: Rule = {
   kind: "past",
@@ -222,9 +221,9 @@ const RULES: Record<string, Record<string, Rule>> = {
     "9-mathematics": BAL_MODEL,
     "9-computer": BAL_ESTIMATE,
     "9-pakstudies": BAL_ESTIMATE,
-    "9-english": BAL_DIFFERS("BBISE's English 9 model paper has 15 MCQs, any 12 of 15 short questions of 3 marks and 4 long questions of 6 marks, each with a choice."),
-    "9-urdu": BAL_DIFFERS("BBISE's Urdu 9 model paper has 15 MCQs, 12 short questions of 3 marks and any 4 of 5 long questions of 6 marks."),
-    "9-islamiat": BAL_DIFFERS("BBISE's Islamiat 9 model paper has 19 MCQs, any 17 of 21 short questions of 3 marks and 5 long questions of 6 marks, each with a choice."),
+    "9-english": BAL_LANG("The new BTBB English 9 book is not online, so questions on its lessons are limited to the few lessons we could check; the rest are grammar, writing and translation, as the model paper asks."),
+    "9-urdu": BAL_LANG("The new BTBB Urdu 9 lessons could not be checked, so lesson questions are few; the rest are grammar, literary terms, explanation and writing, as the model paper asks."),
+    "9-islamiat": BAL_LANG("The board gives no chapter-wise split, so the topic for each question is PaperBank's, taken from what the model paper asks."),
     "10-physics": BAL_PAST,
     "10-chemistry": BAL_PAST,
     "10-biology": BAL_PAST,
@@ -235,10 +234,10 @@ const RULES: Record<string, Record<string, Rule>> = {
     "11-chemistry": BAL_MODEL,
     "11-biology": BAL_MODEL,
     "11-computer": BAL_MODEL,
-    "11-mathematics": BAL_DIFFERS("BBISE's Mathematics HSSC-I model paper has 19 MCQs, any 17 of 21 short questions of 3 marks and 5 long questions of 6 marks, each with a choice."),
-    "11-english": BAL_DIFFERS("BBISE's English HSSC-I model paper has 19 MCQs, any 17 of 20 short questions of 3 marks and 5 long questions of 6 marks, each with a choice."),
-    "11-urdu": BAL_DIFFERS("BBISE's Urdu HSSC-I model paper has 19 MCQs, any 17 of 22 short questions of 3 marks and 5 long questions of 6 marks, each with a choice."),
-    "11-islamiat": BAL_DIFFERS("BBISE's Islamic Education HSSC-I model paper has 11 MCQs, any 8 of 12 short questions of 3 marks and 3 long questions of 5 marks, each with a choice."),
+    "11-mathematics": BAL_MODEL,
+    "11-english": BAL_LANG("The new BTBB English Grade 11 book is not online, so questions on its lessons cover only the lessons named in the model paper that we could check; the rest are grammar and writing, as the model paper asks."),
+    "11-urdu": BAL_LANG("The new BTBB Urdu Grade 11 book is not online, so lesson questions cover only well-known lessons the model paper names; the rest are grammar, literary terms, explanation and writing."),
+    "11-islamiat": BAL_LANG("The board gives no chapter-wise split, so the topic for each question is PaperBank's, taken from what the model paper asks."),
     "12-mathematics": BAL_PAST,
     "12-computer": BAL_PAST,
     "12-pakstudies": BAL_PAST,
@@ -296,6 +295,5 @@ export const BOARD_SCHEME_SUMMARY: Record<string, string> = {
   balochistan:
     "BBISE Quetta does not publish a pairing scheme. It has published model papers for Class 9 and Class 11 (new " +
     "syllabus) only, which fix the marks and sections but not the chapters. Class 10 and 12 layouts follow BBISE's " +
-    "past papers where we could check them. Each subject below says which of these it is, and pages that don't match " +
-    "the board's model paper yet are marked.",
+    "past papers where we could check them. Each subject below says which of these it is.",
 };

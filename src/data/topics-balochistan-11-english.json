@@ -1,27 +1,55 @@
 {
- "book": "English Grade 11, Balochistan Board (curriculum-based, unseen texts)",
+ "book": "English Grade 11, Balochistan Textbook Board (new book not online; built from BBISE's model paper)",
  "chapters": {
   "1": [
    {
-    "sec": "fpassage",
+    "sec": "1.L1",
     "label": "1.1",
-    "name": "Unseen passages: summary and comprehension",
+    "name": "Of Studies",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.L2",
+    "label": "1.2",
+    "name": "A Handful of Clay",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.L3",
+    "label": "1.3",
+    "name": "The Last Leaf",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "1.L4",
+    "label": "1.4",
+    "name": "The Lottery Ticket",
     "page": 0,
     "removed": false
    }
   ],
   "2": [
    {
-    "sec": "fstanza",
+    "sec": "2.L5",
     "label": "2.1",
-    "name": "Paraphrase of stanzas",
+    "name": "A Poison Tree",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "fpoemq",
+    "sec": "2.L6",
     "label": "2.2",
-    "name": "Stanza-based questions",
+    "name": "Nature",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "2.L7",
+    "label": "2.3",
+    "name": "Youth and Age",
     "page": 0,
     "removed": false
    }
@@ -84,45 +112,73 @@
     "removed": false
    },
    {
-    "sec": "ftrans",
+    "sec": "gsq",
     "label": "3.9",
-    "name": "Transitional devices (fill in the blanks)",
+    "name": "Grammar and literary terms: short questions",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "fsent",
+    "sec": "errcorr",
     "label": "3.10",
-    "name": "Do as directed",
-    "page": 0,
-    "removed": false
-   },
-   {
-    "sec": "punct",
-    "label": "3.11",
-    "name": "Punctuation of a paragraph",
+    "name": "Error correction",
     "page": 0,
     "removed": false
    }
   ],
   "4": [
    {
-    "sec": "letter",
+    "sec": "essay",
     "label": "4.1",
-    "name": "Letters and applications",
+    "name": "Argumentative essays",
     "page": 0,
     "removed": false
    },
    {
-    "sec": "essay",
+    "sec": "paragraph",
     "label": "4.2",
-    "name": "Essay writing",
+    "name": "Informative paragraphs",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "letter",
+    "label": "4.3",
+    "name": "Letters",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "femail",
+    "label": "4.4",
+    "name": "Formal emails",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "story",
+    "label": "4.5",
+    "name": "Story writing",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "precis",
+    "label": "4.6",
+    "name": "Précis writing",
+    "page": 0,
+    "removed": false
+   },
+   {
+    "sec": "rpara",
+    "label": "4.7",
+    "name": "Reflective paragraphs",
     "page": 0,
     "removed": false
    },
    {
     "sec": "dialogue",
-    "label": "4.3",
+    "label": "4.8",
     "name": "Dialogue writing",
     "page": 0,
     "removed": false
