@@ -4460,6 +4460,192 @@
    "status": "draft",
    "ex": true,
    "exn": "MCQ 9.8"
+  },
+  {
+   "id": "CS9-C2-M01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 44,
+   "diff": "easy",
+   "q": "Which of the following Boolean expressions represents the OR operation?",
+   "o": [
+    "A · B",
+    "A",
+    "A ⊕ B",
+    "A + B"
+   ],
+   "a": 3,
+   "why": "In Boolean algebra the plus sign (+) stands for OR, so A + B is the OR operation.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.1",
+   "rem": true,
+   "bp": [
+    "2026-G1"
+   ]
+  },
+  {
+   "id": "CS9-C2-M02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 44,
+   "diff": "medium",
+   "q": "What is the dual of the Boolean expression A . 0 = 0?",
+   "o": [
+    "A . 0 = 0",
+    "A + 1 = 1",
+    "A + 0 = A",
+    "A . 1 = A"
+   ],
+   "a": 1,
+   "why": "For the dual, AND becomes OR and 0 becomes 1, so A . 0 = 0 becomes A + 1 = 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.2",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-M03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 44,
+   "diff": "easy",
+   "q": "Which logic gate outputs true only if both inputs are true?",
+   "o": [
+    "OR gate",
+    "XOR gate",
+    "AND gate",
+    "NOT gate"
+   ],
+   "a": 2,
+   "why": "An AND gate gives 1 only when both inputs are 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.3",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-M04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 44,
+   "diff": "easy",
+   "q": "What is the decimal equivalent of the binary number 1101?",
+   "o": [
+    "11",
+    "14",
+    "12",
+    "13"
+   ],
+   "a": 3,
+   "why": "1101₂ = 8 + 4 + 0 + 1 = 13.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.4",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-M05",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 44,
+   "diff": "easy",
+   "q": "What is the first step in the systematic process of troubleshooting?",
+   "o": [
+    "Identify Problem",
+    "Establish a Theory of Probable Cause",
+    "Implement the Solution",
+    "Document Findings, Actions, and Outcomes"
+   ],
+   "a": 0,
+   "why": "The seven steps start with identifying the problem.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.5",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-M06",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "Why is effective troubleshooting important for maintaining systems?",
+   "o": [
+    "It prevents the need for professional help",
+    "It ensures systems operate smoothly and efficiently",
+    "It allows for more frequent system updates",
+    "It helps save money on repairs"
+   ],
+   "a": 1,
+   "why": "Troubleshooting finds and fixes problems quickly so that systems keep working smoothly and efficiently.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.6",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-M07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "Which step involves coming up with a theory about what might be causing a problem?",
+   "o": [
+    "Establish a Theory of Probable Cause",
+    "Verify Full System Functionality",
+    "Implement the Solution",
+    "Test the Theory to Determine the Cause"
+   ],
+   "a": 0,
+   "why": "Step 2, Establish a Theory of Probable Cause, is where you think about what could have gone wrong.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.7",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-M08",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "After implementing a solution, what is the next step in the troubleshooting process?",
+   "o": [
+    "Verify Full System Functionality",
+    "Establish a Plan of Action to Resolve the Problem",
+    "Test the Theory to Determine the Cause",
+    "Document Findings, Actions, and Outcomes"
+   ],
+   "a": 0,
+   "why": "Step 6 comes after step 5: check that the problem is fully solved and the whole system works again.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.8",
+   "rem": true,
+   "bp": [
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "CS9-C2-M09",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "Why is troubleshooting important in computing systems?",
+   "o": [
+    "It eliminates the need for software updates",
+    "It helps keep systems running smoothly and securely",
+    "It prevents the need for data backups",
+    "It ensures hardware components are always up to date"
+   ],
+   "a": 1,
+   "why": "Troubleshooting prevents downtime, protects data and security, and keeps computers running smoothly.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.9",
+   "rem": true
   }
  ],
  "short": [
@@ -6997,6 +7183,139 @@
    "status": "draft",
    "ex": true,
    "exn": "Short 9.7"
+  },
+  {
+   "id": "CS9-C2-S01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 45,
+   "diff": "easy",
+   "q": "Define a Boolean function.",
+   "ans": "A Boolean function is a mathematical expression made of binary variables (0 or 1) and logical operations (AND, OR, NOT) whose result is also 0 or 1, e.g. F(A, B) = A · B + A'.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.1",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S02",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 45,
+   "diff": "easy",
+   "q": "What is the significance of the truth table in digital logic?",
+   "ans": "A truth table lists every possible combination of input values and the output for each one. It shows exactly how a gate or Boolean expression behaves, helps check whether two expressions are equal and is used to design and test digital circuits.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.2",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S03",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 45,
+   "diff": "easy",
+   "q": "Describe the function of a NOT gate with its truth table.",
+   "ans": "A NOT gate (inverter) has one input and gives the opposite value as output: X = A'. Truth table: A = 0 gives X = 1; A = 1 gives X = 0.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.3",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S04",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 45,
+   "diff": "easy",
+   "q": "Write the purpose of ADC and DAC.",
+   "ans": "ADC (Analog to Digital Converter) changes a continuous analog signal, such as sound from a microphone, into digital data (0s and 1s) that a computer can process. DAC (Digital to Analog Converter) changes digital data back into an analog signal, e.g. to play sound through speakers.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.4",
+   "rem": true,
+   "bp": [
+    "2026-G1"
+   ]
+  },
+  {
+   "id": "CS9-C2-S05",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 45,
+   "diff": "easy",
+   "q": "Make the truth table of two variables A, B for the AND operation.",
+   "ans": "A B | A · B: 0 0 | 0; 0 1 | 0; 1 0 | 0; 1 1 | 1. The output is 1 only when both A and B are 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.5",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S06",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "What is the first step in the systematic process of troubleshooting?",
+   "ans": "The first step is to identify the problem: recognise that something is not working as it should, e.g. the laptop does not turn on when the power button is pressed.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.6",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S07",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "After identifying a problem, what is the next step in troubleshooting?",
+   "ans": "The next step is to establish a theory of probable cause: think about what could have gone wrong, e.g. a dead battery, a faulty power cord or an internal hardware fault.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.7",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S08",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 45,
+   "diff": "easy",
+   "q": "Describe the importance of testing a theory during the troubleshooting process.",
+   "ans": "Testing checks whether the suspected cause is really the reason for the problem (e.g. plug in the power cord to see if the battery is the fault). It avoids wrong fixes, saves time and money, and leads to the right plan of action.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.8",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S09",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 46,
+   "diff": "easy",
+   "q": "Explain what the \"Implement the Solution\" step entails in troubleshooting.",
+   "ans": "In this step the plan of action is put into practice: you do whatever is needed to fix the problem, e.g. buy a new battery and install it in the laptop.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.9",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-S10",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 46,
+   "diff": "easy",
+   "q": "Why is it necessary to verify full system functionality after implementing a solution?",
+   "ans": "To make sure the problem is fully solved and the whole system works properly again, and that the fix did not create new problems; e.g. after replacing the battery, check that the laptop turns on and works without the power cord.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.10",
+   "rem": true
   }
  ],
  "long": [
@@ -8506,6 +8825,108 @@
    "status": "draft",
    "ex": true,
    "exn": "Long 9.4"
+  },
+  {
+   "id": "CS9-C2-LA01",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 46,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the usage of Boolean operations in computers.",
+   "ans": "Computers work with two states, 0 and 1, so Boolean operations are the base of all processing. AND gives 1 only when all inputs are 1; OR gives 1 when any input is 1; NOT reverses the input. Uses: logic gates built from transistors make the circuits of the CPU (the ALU adds and compares numbers with these gates); memory and control circuits; decisions in programs (if marks > 33 AND attendance OK); search engines and databases (keywords joined with AND, OR, NOT); and simplifying circuits with Boolean algebra so they need fewer gates, cost less and run faster.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.1",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-LA02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 46,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance of troubleshooting in maintaining the smooth operation of systems, especially computing systems.",
+   "ans": "Troubleshooting finds and fixes problems quickly so that everything works as it should. Preventing downtime: a system that is down stops work and loses money, and quick fixes cut downtime. Ensuring data integrity: it finds the source of data corruption (bugs, hardware failures) and stops it happening again. Improving security: it finds weaknesses and breaches so the system can be protected. Enhancing performance: it finds causes of slowness such as too little memory or software conflicts. Extending equipment life: fixing small faults early prevents bigger damage. Saving costs: early fixes avoid expensive repairs and replacements.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.3",
+   "rem": true,
+   "bp": [
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "CS9-C2-LA03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 46,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance of documenting findings, actions, and outcomes during the troubleshooting process.",
+   "ans": "Documentation is the last step of troubleshooting: write down what the problem was, what was thought to cause it, what was done to fix it and the result. Importance: a record for future reference, so the same problem can be solved faster next time; helps other technicians and team members; shows patterns of repeated faults so preventive steps can be taken; keeps track of changes made to the system; useful for reports, warranty claims and training.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.5",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-LB01",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 46,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Simplify the following Boolean function using Boolean algebra rules: F(A, B) = A . B + A . B'",
+   "ans": "F = A · B + A · B'\n= A · (B + B')   (distributive law)\n= A · 1   (complement law: B + B' = 1)\n= A   (identity law)\nSo F(A, B) = A. Check with a truth table: F is 1 exactly when A is 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.2",
+   "rem": true
+  },
+  {
+   "id": "CS9-C2-LB02",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 46,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the systematic process of troubleshooting. Describe each step in detail.",
+   "ans": "1. Identify Problem: recognise what is not working (the laptop will not start). 2. Establish a Theory of Probable Cause: think of what may cause it (dead battery, faulty cord, hardware fault). 3. Test the Theory to Determine the Cause: check if the suspected cause is right (plug in the cord). 4. Establish a Plan of Action to Resolve the Problem: decide the steps to fix it (replace the battery). 5. Implement the Solution: carry out the plan (install a new battery). 6. Verify Full System Functionality: check that the problem is fully solved and the system works normally. 7. Document Findings, Actions, and Outcomes: record the problem, its cause, the fix and the result for future reference.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.4",
+   "rem": true,
+   "bp": [
+    "2026-G1"
+   ]
+  },
+  {
+   "id": "CS9-C2-LB03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 46,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the different data backup methods.",
+   "ans": "A backup is a copy of data kept safe so it can be restored after loss. Full backup: copies all the data every time; easy to restore but slow and needs most space. Incremental backup: copies only what changed since the last backup of any type; fast and small, but restoring needs the full backup plus every incremental one. Differential backup: copies everything changed since the last full backup; restoring needs only the full and the latest differential. Storage: external hard drives and USB drives, network storage, and cloud backup (online services) that keeps a copy away from the computer. Backups should be made regularly and kept in more than one place.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.6",
+   "rem": true
   }
  ]
 }

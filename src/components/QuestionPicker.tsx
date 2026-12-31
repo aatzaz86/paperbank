@@ -4,7 +4,7 @@
 // Subjects whose long questions are whole questions (Pakistan Studies: one 10-mark question) have no parts.
 import { useEffect, useMemo, useState } from "react";
 import type { Catalog } from "@/lib/catalog";
-import { NOT_2027, boardPaperName, paperLabel, poolFor, dropDuplicateMcqs } from "@/lib/catalog";
+import { NOT_2027, NOT_ALP_2027, allTopicKeys, boardPaperName, paperLabel, poolFor, dropDuplicateMcqs, wholeChapterRemoved } from "@/lib/catalog";
 import { addLongPart, longIds, removeLongPart, type LongPick, type Picks } from "@/lib/custom";
 import { rng, shuffle } from "@/lib/generator";
 import type { QItem, QuestionType } from "@/lib/types";
@@ -26,6 +26,8 @@ interface Props {
   longKinds?: Set<string>;
   /** Filter the list opens on: the Exercise card opens on "Exercise only" (nothing ticked). */
   startFilter?: "all" | "exercise";
+  /** Opened from the Exercise card: also list the exercise questions of removed topics and units, marked "Not in ALP 2027". */
+  allExercise?: boolean;
 }
 
 const TABS: { type: QuestionType; label: string; unit: string }[] = [
@@ -49,7 +51,7 @@ function autoOrder(pool: QItem[], seed: number): QItem[] {
 
 const short = (t: string, n = 90) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
 
-export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel, longKinds, startFilter }: Props) {
+export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel, longKinds, startFilter, allExercise }: Props) {
   // virtual Long tab: long kinds of a task subject are stored with the short picks
   const virt = !!longKinds && longKinds.size > 0;
   const isVLong = (i?: QItem) => virt && !!i && i.type === "short" && longKinds!.has(i.kind ?? "");
@@ -76,13 +78,20 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   const allPools = useMemo(
     () => {
       // withRemoved: exercise items left out of the 2027 syllabus are still listed, marked "Not in 2027"
-      const sh = poolFor(catalog, topicKeys, "short", true);
-      const mcq = dropDuplicateMcqs(poolFor(catalog, topicKeys, "mcq", true));
-      if (!virt) return { mcq, short: sh, long: poolFor(catalog, topicKeys, "long", true) };
+      // from the Exercise card, the exercise questions of removed topics (a whole removed unit too) are listed as well
+      const full = (t: QuestionType) => {
+        const l = poolFor(catalog, topicKeys, t, true);
+        if (!allExercise) return l;
+        const have = new Set(l.map((i) => i.id));
+        return [...l, ...poolFor(catalog, allTopicKeys(catalog), t, true).filter((i) => i.ex && !have.has(i.id))];
+      };
+      const sh = full("short");
+      const mcq = dropDuplicateMcqs(full("mcq"));
+      if (!virt) return { mcq, short: sh, long: full("long") };
       return { mcq, short: sh.filter((i) => !isVLong(i)), long: sh.filter((i) => isVLong(i)) };
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [catalog, topicKeys, longKinds],
+    [catalog, topicKeys, longKinds, allExercise],
   );
   const chaptersOf = (t: QuestionType) => [...new Set(allPools[t].map((i) => i.ch ?? 0))].sort((a, b) => a - b);
   const inCh = (t: QuestionType) => (i: QItem) => !chF[t].length || chF[t].includes(i.ch ?? 0);
@@ -190,7 +199,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
       {kindLabel && <span className="kind">{kindLabel(i.kind)}</span>}
       <span>Ch {i.ch} · {(() => { const t = catalog.topics[i.ch ?? 0]?.find((x) => x.sec === i.sec); return `${t?.label ?? i.sec} ${t?.name ?? ""}`; })()}</span>
       {i.type === "long" && <span>{i.marks} marks</span>}
-      {i.st === "rem" && <span className="not27">{NOT_2027}</span>}
+      {i.st === "rem" && <span className="not27">{i.ex && wholeChapterRemoved(catalog, i.ch) ? NOT_ALP_2027 : NOT_2027}</span>}
       {(i.asked ?? 0) >= 2 && <span className="hot">Asked {i.asked}× in board papers ({i.papers!.map((p) => paperLabel(p)).join(", ")})</span>}
       {i.source === "board" && (i.asked ?? 0) < 2 && <span className="bpaper">Board paper {paperLabel(i.papers![0])}</span>}
       {i.source === "bank" && !i.ex && <span className="bankt">Textbook p. {i.page}</span>}
