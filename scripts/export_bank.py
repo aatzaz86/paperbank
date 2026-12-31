@@ -21,7 +21,8 @@ SUBJECTS = {
                     # 2022 was a smart-syllabus year in physics: any 4 of 8 short questions for 10 marks
                     short_rule={2022: (4, 2.5)}),
     "chemistry": dict(prefix="C9", textbook="PCTB new curriculum, 2025-26 English medium",
-                      drafts=["scripts/drafts/chemistry9_ch1_4.py", "scripts/drafts/chemistry9_ch5_11.py"],
+                      drafts=["scripts/drafts/chemistry9_ch1_4.py", "scripts/drafts/chemistry9_ch5_11.py", "scripts/drafts/chemistry9_exercise.py",
+                              "scripts/drafts/chemistry9_exercise_b.py", "scripts/drafts/chemistry9_exercise_c.py"],
                       long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                       oldpapers="scripts/drafts/oldpapers_c9.py", short_rule={}),
     "biology": dict(prefix="B9", textbook="PCTB new curriculum, 2025-26 English medium",
