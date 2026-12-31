@@ -252,6 +252,37 @@ console.log(`  ${subject} ${cls}: ${cat.items.length} questions, ${cat.oldPapers
   assert.equal(boardPaperName(cat, "2026-DGK-G2"), "2026 DG Khan, Group II");
 }
 
+// Punjab 9 Biology: the book's end-of-chapter exercise, same fields as physics (label, ALP removals, board-paper mentions)
+{
+  const cat = getCatalog("punjab-9-biology")!;
+  const ex = cat.items.filter((i) => i.ex);
+  assert.ok(ex.length > 280, "biology 9 exercise loaded");
+  assert.ok(ex.every((i) => /^(MCQ|Short|Long|Inquisitive) \d+\.\d+$/.test(i.exn ?? "")), "every biology exercise item has its book label");
+  const rem = ex.filter((i) => i.st === "rem");
+  assert.ok(rem.length > 0 && rem.length < ex.length, "some biology exercise items are out of the 2027 syllabus");
+  assert.ok(ex.filter((i) => i.exn?.startsWith("Inquisitive")).every((i) => i.st === "rem"), "all inquisitive questions are removed for 2027");
+  const liveBankIds = new Set([...cat.bank.mcq, ...cat.bank.short, ...cat.bank.long].map((q) => q.id));
+  assert.ok(rem.every((i) => !liveBankIds.has(i.id)), "removed biology exercise items stay out of catalog.bank");
+  const lv = liveTopicKeys(cat);
+  for (const t of ["mcq", "short", "long"] as const) {
+    assert.ok(!poolFor(cat, lv, t).some((i) => i.st === "rem" && i.ex), `no removed biology exercise ${t} in auto pools`);
+    assert.ok(poolFor(cat, lv, t, true).some((i) => i.st === "rem" && i.ex), `picker lists removed biology exercise ${t}`);
+  }
+  const pids = new Set(cat.oldPapers.map((p) => p.id));
+  const tagged = ex.filter((i) => i.bp?.length);
+  assert.ok(tagged.length > 80, "biology exercise items matched with board papers");
+  for (const i of tagged) for (const p of i.bp!) assert.ok(pids.has(p), `${i.id}: unknown board paper ${p}`);
+  const picks = exercisePicks(cat, lv);
+  const picked = [...picks.mcq, ...picks.short, ...picks.long.flatMap((p) => [p.a, p.b].filter(Boolean) as string[])];
+  assert.ok(picked.length > 150, "biology exercise paper has questions");
+  for (const id of picked) {
+    const it = cat.byId.get(id)!;
+    assert.ok(it.ex && it.st !== "rem", `${id} in the biology exercise picks is a 2027-syllabus exercise item`);
+  }
+  const allMcq = poolFor(cat, lv, "mcq", true);
+  assert.ok(dropDuplicateMcqs(allMcq).filter((i) => i.ex).length >= allMcq.filter((i) => i.ex).length - 3, "biology exercise MCQs survive the duplicate check");
+}
+
 // Urdu school name
 assert.equal(toUrdu("Govt. High School Model Town, Lahore"), "گورنمنٹ ہائی اسکول ماڈل ٹاؤن، لاہور");
 assert.equal(toUrdu("GGHS No. 2 Gujranwala"), "جی جی ایچ ایس نمبر 2 گوجرانوالہ");
