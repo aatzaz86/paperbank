@@ -2094,6 +2094,2558 @@
    "a": 2,
    "why": "0 ≤ P(E) ≤ 1.",
    "status": "draft"
+  },
+  {
+   "id": "M9-C1-M14",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 19,
+   "diff": "easy",
+   "q": "√7 is:",
+   "o": [
+    "natural number",
+    "rational number",
+    "irrational number",
+    "integer"
+   ],
+   "a": 2,
+   "why": "7 is not a perfect square, so √7 cannot be written as p/q.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(i)",
+   "bp": [
+    "2026SG-G2"
+   ]
+  },
+  {
+   "id": "M9-C1-M15",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 19,
+   "diff": "easy",
+   "q": "π and e are:",
+   "o": [
+    "integers",
+    "rational numbers",
+    "natural numbers",
+    "irrational numbers"
+   ],
+   "a": 3,
+   "why": "Both have non-terminating, non-recurring decimals.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(ii)",
+   "bp": [
+    "2026SW-G1",
+    "2026L-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-M16",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 19,
+   "diff": "easy",
+   "q": "If n is not a perfect square, then √n is:",
+   "o": [
+    "natural number",
+    "irrational number",
+    "rational number",
+    "integer"
+   ],
+   "a": 1,
+   "why": "The square root of a number that is not a perfect square is irrational.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(iii)",
+   "bp": [
+    "2026F-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-M17",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 19,
+   "diff": "easy",
+   "q": "√3 + √5 is:",
+   "o": [
+    "irrational number",
+    "whole number",
+    "rational number",
+    "integer"
+   ],
+   "a": 0,
+   "why": "The sum of these two surds is irrational.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(iv)",
+   "bp": [
+    "2026M-G2",
+    "2026G-G2"
+   ]
+  },
+  {
+   "id": "M9-C1-M18",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 19,
+   "diff": "easy",
+   "q": "For all x ∈ R, x = x is called:",
+   "o": [
+    "transitive property",
+    "symmetric property",
+    "trichotomy property",
+    "reflexive property"
+   ],
+   "a": 3,
+   "why": "Every number equals itself: reflexive property of equality.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(v)"
+  },
+  {
+   "id": "M9-C1-M19",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 19,
+   "diff": "easy",
+   "q": "Let a, b, c ∈ R; then a > b and b > c ⇒ a > c is called ______ property.",
+   "o": [
+    "multiplicative",
+    "transitive",
+    "additive",
+    "trichotomy"
+   ],
+   "a": 1,
+   "why": "a > b and b > c give a > c: transitive property.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(vi)"
+  },
+  {
+   "id": "M9-C1-M20",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 20,
+   "diff": "medium",
+   "q": "If 2ˣ × 8ˣ = 64, then x =",
+   "o": [
+    "5/6",
+    "2/3",
+    "3/4",
+    "3/2"
+   ],
+   "a": 3,
+   "why": "2ˣ × 2^(3x) = 2^(4x) = 2⁶, so 4x = 6 and x = 3/2. (The book's key gives (b); the working gives 3/2.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(vii)",
+   "bp": [
+    "2026SG-G1",
+    "2026L-G2",
+    "2026DGK-G2",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-M21",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 20,
+   "diff": "easy",
+   "q": "Let a, b ∈ R; then a = b and b = a is called ______ property.",
+   "o": [
+    "symmetric",
+    "reflexive",
+    "transitive",
+    "additive"
+   ],
+   "a": 0,
+   "why": "If a = b then b = a: symmetric property of equality. (The book's key gives (a); the property is symmetric.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(viii)"
+  },
+  {
+   "id": "M9-C1-M22",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 20,
+   "diff": "medium",
+   "q": "√75 + √27 =",
+   "o": [
+    "9√3",
+    "5√3",
+    "8√3",
+    "√102"
+   ],
+   "a": 2,
+   "why": "√75 = 5√3 and √27 = 3√3, so the sum is 8√3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(ix)",
+   "bp": [
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-M23",
+   "ch": 1,
+   "sec": "1.2.3",
+   "page": 20,
+   "diff": "easy",
+   "q": "The product of (3 + √5)(3 − √5) is:",
+   "o": [
+    "odd number",
+    "rational number",
+    "irrational number",
+    "prime number"
+   ],
+   "a": 1,
+   "why": "(3 + √5)(3 − √5) = 9 − 5 = 4, a rational number.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q1(x)",
+   "bp": [
+    "2026SW-G2",
+    "2026M-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C2-M13",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 35,
+   "diff": "easy",
+   "q": "The standard form of 5.2 × 10⁶ is:",
+   "o": [
+    "520,000",
+    "52,000",
+    "52,000,000",
+    "5,200,000"
+   ],
+   "a": 3,
+   "why": "Move the decimal point 6 places to the right: 5,200,000.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(i)",
+   "bp": [
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C2-M14",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 35,
+   "diff": "easy",
+   "q": "The scientific notation of 0.00034 is:",
+   "o": [
+    "3.4 × 10⁴",
+    "3.4 × 10⁻³",
+    "3.4 × 10³",
+    "3.4 × 10⁻⁴"
+   ],
+   "a": 3,
+   "why": "The decimal point moves 4 places to the right, so the power is −4.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(ii)",
+   "bp": [
+    "2026G-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-M15",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 35,
+   "diff": "easy",
+   "q": "The base of the common logarithm is:",
+   "o": [
+    "e",
+    "10",
+    "5",
+    "2"
+   ],
+   "a": 1,
+   "why": "Common (Briggs) logarithms have base 10.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(iii)",
+   "bp": [
+    "2026SG-G2",
+    "2026RWP-G1",
+    "2026F-G1",
+    "2026DGK-G1",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-M16",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "easy",
+   "q": "log₂ 2³ =",
+   "o": [
+    "1",
+    "5",
+    "3",
+    "2"
+   ],
+   "a": 2,
+   "why": "log₂ 2³ = 3 log₂ 2 = 3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(iv)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-M17",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 35,
+   "diff": "easy",
+   "q": "log 100 =",
+   "o": [
+    "1",
+    "2",
+    "10",
+    "3"
+   ],
+   "a": 1,
+   "why": "10² = 100, so log 100 = 2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(v)",
+   "bp": [
+    "2026M-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-M18",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 35,
+   "diff": "easy",
+   "q": "If log 2 = 0.3010, then log 200 is:",
+   "o": [
+    "2.6010",
+    "1.3010",
+    "0.6010",
+    "2.3010"
+   ],
+   "a": 3,
+   "why": "log 200 = log 2 + log 100 = 0.3010 + 2 = 2.3010.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(vi)",
+   "bp": [
+    "2026RWP-G2",
+    "2026M-G1",
+    "2026L-G1"
+   ]
+  },
+  {
+   "id": "M9-C2-M19",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 35,
+   "diff": "easy",
+   "q": "log (0) =",
+   "o": [
+    "positive",
+    "undefined",
+    "zero",
+    "negative"
+   ],
+   "a": 1,
+   "why": "No power of 10 equals 0, so log 0 is not defined.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(vii)",
+   "bp": [
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-M20",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 35,
+   "diff": "easy",
+   "q": "log 10,000 =",
+   "o": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "a": 0,
+   "why": "10⁴ = 10,000.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(viii)",
+   "bp": [
+    "2026L-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-M21",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "easy",
+   "q": "log 5 + log 3 =",
+   "o": [
+    "log 0",
+    "log 2",
+    "log (5/3)",
+    "log 15"
+   ],
+   "a": 3,
+   "why": "Product law: log 5 + log 3 = log (5 × 3) = log 15.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(ix)",
+   "rem": true,
+   "bp": [
+    "2026SW-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-M22",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "3⁴ = 81 in logarithmic form is:",
+   "o": [
+    "log₄ 3 = 81",
+    "log₄ 81 = 3",
+    "log₃ 81 = 4",
+    "log₃ 4 = 81"
+   ],
+   "a": 2,
+   "why": "aˣ = y means logₐ y = x, so log₃ 81 = 4.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q1(x)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-M12",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 62,
+   "diff": "medium",
+   "q": "The set-builder form of {1, 1/3, 1/5, 1/7, …} is:",
+   "o": [
+    "{x | x = 1/n, n ∈ W}",
+    "{x | x = 2n + 1, n ∈ W}",
+    "{x | x = 1/(2n + 1), n ∈ W}",
+    "{x | x = 1/(n + 1), n ∈ W}"
+   ],
+   "a": 2,
+   "why": "n = 0, 1, 2, … gives 1/(2n + 1) = 1, 1/3, 1/5, …",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(i)"
+  },
+  {
+   "id": "M9-C3-M13",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 62,
+   "diff": "medium",
+   "q": "If A = { }, then P(A) is:",
+   "o": [
+    "{{ }}",
+    "{1}",
+    "∅",
+    "{ }"
+   ],
+   "a": 0,
+   "why": "The only subset of the empty set is itself, so P(A) = {{ }} = {∅}, a set with one element.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(ii)",
+   "bp": [
+    "2026M-G2",
+    "2026L-G2",
+    "2026G-G2",
+    "2026F-G2",
+    "2026DGK-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C3-M14",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "easy",
+   "q": "If U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4, 5}, then U − (A ∩ B) is:",
+   "o": [
+    "{1, 2, 4, 5}",
+    "{1, 3, 4, 5}",
+    "{2, 3}",
+    "{1, 2, 3}"
+   ],
+   "a": 0,
+   "why": "A ∩ B = {3}, so U − {3} = {1, 2, 4, 5}.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(iii)",
+   "bp": [
+    "2026SW-G2",
+    "2026F-G1"
+   ]
+  },
+  {
+   "id": "M9-C3-M15",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "easy",
+   "q": "If A and B are overlapping sets, then n(A − B) is:",
+   "o": [
+    "n(A)",
+    "n(B)",
+    "A ∩ B",
+    "n(A) − n(A ∩ B)"
+   ],
+   "a": 3,
+   "why": "A − B leaves out the common part, so n(A − B) = n(A) − n(A ∩ B).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(iv)",
+   "bp": [
+    "2026SG-G2",
+    "2026L-G2",
+    "2026BWP-G2",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C3-M16",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "easy",
+   "q": "If A ⊆ B and B − A ≠ ∅, then n(B − A) is:",
+   "o": [
+    "0",
+    "n(B) − n(A)",
+    "n(A)",
+    "n(B)"
+   ],
+   "a": 1,
+   "why": "All of A lies in B, so n(B − A) = n(B) − n(A).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(v)",
+   "bp": [
+    "2026SW-G1",
+    "2026SG-G1",
+    "2026L-G1"
+   ]
+  },
+  {
+   "id": "M9-C3-M17",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "easy",
+   "q": "If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, then n(A ∩ B) is:",
+   "o": [
+    "23",
+    "15",
+    "9",
+    "40"
+   ],
+   "a": 1,
+   "why": "n(A ∩ B) = 30 + 35 − 50 = 15.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(vi)",
+   "bp": [
+    "2026M-G1",
+    "2026G-G2",
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C3-M18",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If A = {1, 2, 3, 4} and B = {x, y, z}, then the cartesian product of A and B has ______ elements.",
+   "o": [
+    "10",
+    "6",
+    "13",
+    "12"
+   ],
+   "a": 3,
+   "why": "n(A × B) = 4 × 3 = 12.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(vii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-M19",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "medium",
+   "q": "If f(x) = x² − 3x + 2, then f(a + 1) is:",
+   "o": [
+    "a² + 1",
+    "a² + 2a + 1",
+    "a + 1",
+    "a² − a"
+   ],
+   "a": 3,
+   "why": "(a + 1)² − 3(a + 1) + 2 = a² + 2a + 1 − 3a − 3 + 2 = a² − a.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(viii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-M20",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If f(x) = 3x + 1 and f(x) = 28, then x is:",
+   "o": [
+    "27",
+    "3",
+    "18",
+    "9"
+   ],
+   "a": 3,
+   "why": "3x + 1 = 28 gives x = 9.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(ix)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-M21",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "medium",
+   "q": "If A = {1, 2, 3}, B = {a, b} and f = {(1, a), (2, b), (3, b)}, then f is:",
+   "o": [
+    "injective",
+    "bijective",
+    "surjective",
+    "into only"
+   ],
+   "a": 2,
+   "why": "Every element of B (a and b) is an image, but 2 and 3 both go to b, so f is onto (surjective) but not one-one.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q1(x)",
+   "rem": true
+  },
+  {
+   "id": "M9-C4-M11",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 80,
+   "diff": "easy",
+   "q": "The factorization of 12x + 36 is:",
+   "o": [
+    "12(x + 3)",
+    "12(3x + 1)",
+    "12(3x)",
+    "x(12 + 36x)"
+   ],
+   "a": 0,
+   "why": "12 is the common factor: 12x + 36 = 12(x + 3).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(i)",
+   "bp": [
+    "2026SW-G1",
+    "2026L-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-M12",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 80,
+   "diff": "easy",
+   "q": "The factors of 4x² − 12x + 9 are:",
+   "o": [
+    "(2x + 3)²",
+    "(2x − 3)(2x + 3)",
+    "(2 + 3x)(2 − 3x)",
+    "(2x − 3)²"
+   ],
+   "a": 3,
+   "why": "4x² − 12x + 9 = (2x)² − 2(2x)(3) + 3² = (2x − 3)². (The book prints 12y for 12x.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(ii)",
+   "bp": [
+    "2026SW-G2",
+    "2026SG-G1",
+    "2026F-G1"
+   ]
+  },
+  {
+   "id": "M9-C4-M13",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 80,
+   "diff": "easy",
+   "q": "The HCF of a³b³ and ab² is:",
+   "o": [
+    "a³b³",
+    "a²b",
+    "a⁴b⁵",
+    "ab²"
+   ],
+   "a": 3,
+   "why": "Take the lowest powers: a¹b².",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(iii)",
+   "bp": [
+    "2026SG-G2",
+    "2026G-G1",
+    "2026F-G2",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-M14",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "easy",
+   "q": "The LCM of 16x², 4x and 30xy is:",
+   "o": [
+    "480x³y",
+    "240x²y",
+    "240xy",
+    "120x⁴y"
+   ],
+   "a": 1,
+   "why": "LCM of 16, 4, 30 is 240; highest powers x² and y: 240x²y.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(iv)",
+   "bp": [
+    "2026RWP-G2",
+    "2026RWP-G1",
+    "2026G-G2",
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-M15",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "easy",
+   "q": "Product of LCM and HCF = ______ of two polynomials.",
+   "o": [
+    "difference",
+    "product",
+    "quotient",
+    "sum"
+   ],
+   "a": 1,
+   "why": "LCM × HCF = product of the two polynomials.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(v)"
+  },
+  {
+   "id": "M9-C4-M16",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 81,
+   "diff": "easy",
+   "q": "The square root of x² − 6x + 9 is:",
+   "o": [
+    "±(x − 3)",
+    "x + 3",
+    "x − 3",
+    "±(x + 3)"
+   ],
+   "a": 0,
+   "why": "x² − 6x + 9 = (x − 3)², whose square root is ±(x − 3).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(vi)",
+   "rem": true
+  },
+  {
+   "id": "M9-C4-M17",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "easy",
+   "q": "The LCM of (a − b)² and (a − b)⁴ is:",
+   "o": [
+    "(a − b)⁶",
+    "(a − b)³",
+    "(a − b)⁴",
+    "(a − b)²"
+   ],
+   "a": 2,
+   "why": "Take the highest power: (a − b)⁴.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(vii)",
+   "bp": [
+    "2026DGK-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C4-M18",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "The factorization of x³ + 3x² + 3x + 1 is:",
+   "o": [
+    "(x − 1)³",
+    "(x + 1)³",
+    "(x + 1)(x² + x + 1)",
+    "(x − 1)(x² − x + 1)"
+   ],
+   "a": 1,
+   "why": "x³ + 3x²(1) + 3x(1)² + 1³ = (x + 1)³.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(viii)"
+  },
+  {
+   "id": "M9-C4-M19",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "A cubic polynomial has degree:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "Cubic means the highest power is 3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(ix)",
+   "bp": [
+    "2026M-G1",
+    "2026G-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-M20",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "One of the factors of x³ − 27 is:",
+   "o": [
+    "x² − 3x + 9",
+    "x − 3",
+    "x + 3",
+    "Both a and c"
+   ],
+   "a": 1,
+   "why": "x³ − 27 = (x − 3)(x² + 3x + 9); x² − 3x + 9 is not a factor, so only x − 3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q1(x)",
+   "bp": [
+    "2026SG-G2",
+    "2026F-G2",
+    "2026DGK-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C5-M09",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 95,
+   "diff": "easy",
+   "q": "Which one of the following is a linear equation?",
+   "o": [
+    "4 = 1 + 3",
+    "2x + 1 = 1",
+    "5x > 7",
+    "4x − 2 < 1"
+   ],
+   "a": 1,
+   "why": "2x + 1 = 1 is an equation of degree one in x; the first two are inequalities and the last has no variable.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(i)",
+   "bp": [
+    "2026SW-G2",
+    "2026SW-G1",
+    "2026L-G2",
+    "2026L-G1"
+   ]
+  },
+  {
+   "id": "M9-C5-M10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 95,
+   "diff": "easy",
+   "q": "The solution of 5x − 10 = 10 is:",
+   "o": [
+    "−4",
+    "0",
+    "50",
+    "4"
+   ],
+   "a": 3,
+   "why": "5x = 20, so x = 4.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(ii)",
+   "bp": [
+    "2026SG-G2",
+    "2026SG-G1",
+    "2026G-G1",
+    "2026F-G2",
+    "2026F-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C5-M11",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 95,
+   "diff": "medium",
+   "q": "If 7x + 4 < 6x + 6, then x belongs to the interval:",
+   "o": [
+    "[2, ∞)",
+    "(−∞, 2)",
+    "(2, ∞)",
+    "(−∞, 2]"
+   ],
+   "a": 1,
+   "why": "7x − 6x < 6 − 4 gives x < 2, i.e. (−∞, 2).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(iii)",
+   "bp": [
+    "2026L-G2",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C5-M12",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 95,
+   "diff": "easy",
+   "q": "A vertical line divides the plane into:",
+   "o": [
+    "left half plane",
+    "two half planes",
+    "full plane",
+    "right half plane"
+   ],
+   "a": 1,
+   "why": "Any line, vertical or not, divides the plane into two half planes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(iv)",
+   "bp": [
+    "2026RWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C5-M13",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 95,
+   "diff": "easy",
+   "q": "The linear equation formed out of a linear inequality is called:",
+   "o": [
+    "none of these",
+    "associated equation",
+    "quadratic equation",
+    "linear equation"
+   ],
+   "a": 1,
+   "why": "Replacing the inequality sign by = gives the associated equation.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(v)"
+  },
+  {
+   "id": "M9-C5-M14",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 95,
+   "diff": "easy",
+   "q": "3x + 4 < 0 is:",
+   "o": [
+    "identity",
+    "inequality",
+    "equation",
+    "not an inequality"
+   ],
+   "a": 1,
+   "why": "It uses the sign <, so it is an inequality.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(vi)",
+   "bp": [
+    "2026RWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C5-M15",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 95,
+   "diff": "easy",
+   "q": "A corner point is also called a:",
+   "o": [
+    "vertex",
+    "region",
+    "curve",
+    "code"
+   ],
+   "a": 0,
+   "why": "A corner point of a feasible region is a vertex.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(vii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C5-M16",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 96,
+   "diff": "easy",
+   "q": "The region restricted to the first quadrant is called the:",
+   "o": [
+    "objective region",
+    "solution region",
+    "feasible region",
+    "region of constraints"
+   ],
+   "a": 2,
+   "why": "With x ≥ 0 and y ≥ 0 the region that satisfies all constraints is the feasible region.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(ix)",
+   "rem": true
+  },
+  {
+   "id": "M9-C5-M17",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 96,
+   "diff": "easy",
+   "q": "A function that is to be maximized or minimized is called:",
+   "o": [
+    "feasible function",
+    "none of these",
+    "objective function",
+    "solution function"
+   ],
+   "a": 2,
+   "why": "The function to be optimized is the objective function.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q1(x)",
+   "rem": true
+  },
+  {
+   "id": "M9-C6-M15",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 120,
+   "diff": "medium",
+   "q": "tan⁻¹ 2 in radians is:",
+   "o": [
+    "1.11",
+    "π/2",
+    "3π/2",
+    "1.11π"
+   ],
+   "a": 0,
+   "why": "tan⁻¹ 2 ≈ 63.43° = 63.43 × π/180 ≈ 1.11 rad.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(i)",
+   "bp": [
+    "2026SG-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C6-M16",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 120,
+   "diff": "easy",
+   "q": "If the hypotenuse is 13 units and θ = 30°, the side opposite θ is:",
+   "o": [
+    "6 units",
+    "7.5 units",
+    "6.5 units",
+    "5 units"
+   ],
+   "a": 2,
+   "why": "Opposite = 13 sin 30° = 6.5 units.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(ii)"
+  },
+  {
+   "id": "M9-C6-M17",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 120,
+   "diff": "easy",
+   "q": "From a point 50 m from a building, the angle of elevation of its top is 45°. The height of the building is:",
+   "o": [
+    "25 m",
+    "70 m",
+    "35 m",
+    "50 m"
+   ],
+   "a": 3,
+   "why": "h = 50 tan 45° = 50 m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C6-M18",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 121,
+   "diff": "easy",
+   "q": "sec²θ − tan²θ =",
+   "o": [
+    "cos²θ",
+    "1",
+    "cot²θ",
+    "sin²θ"
+   ],
+   "a": 1,
+   "why": "1 + tan²θ = sec²θ.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(iv)",
+   "bp": [
+    "2026SW-G1",
+    "2026SG-G2",
+    "2026RWP-G1",
+    "2026G-G1",
+    "2026DGK-G2",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C6-M19",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 121,
+   "diff": "medium",
+   "q": "If sin θ = 3/5 and θ is acute, then cos²θ is:",
+   "o": [
+    "7/25",
+    "4/25",
+    "16/25",
+    "24/25"
+   ],
+   "a": 2,
+   "why": "cos²θ = 1 − 9/25 = 16/25.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(v)",
+   "bp": [
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C6-M20",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 121,
+   "diff": "easy",
+   "q": "5π/24 radians =",
+   "o": [
+    "45°",
+    "37.5°",
+    "30°",
+    "52.5°"
+   ],
+   "a": 1,
+   "why": "(5π/24)(180/π) = 37.5°.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(vi)",
+   "bp": [
+    "2026SW-G2",
+    "2026SG-G1",
+    "2026L-G1",
+    "2026F-G2"
+   ]
+  },
+  {
+   "id": "M9-C6-M21",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 121,
+   "diff": "medium",
+   "q": "292.5° in radians is:",
+   "o": [
+    "1.6π",
+    "17π/6",
+    "1.625π",
+    "17π/4"
+   ],
+   "a": 2,
+   "why": "292.5/180 = 1.625, so 1.625π rad.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(vii)",
+   "bp": [
+    "2026L-G2",
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C6-M22",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 121,
+   "diff": "easy",
+   "q": "Which one is a valid identity?",
+   "o": [
+    "cos(π/2 − θ) = cosec θ",
+    "cos(π/2 − θ) = cos θ",
+    "cos(π/2 − θ) = sin θ",
+    "cos(π/2 − θ) = sec θ"
+   ],
+   "a": 2,
+   "why": "The cosine of the complement of θ is sin θ.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(viii)"
+  },
+  {
+   "id": "M9-C6-M23",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 121,
+   "diff": "easy",
+   "q": "sin 60° =",
+   "o": [
+    "√3/2",
+    "√(3)²",
+    "1/2",
+    "1"
+   ],
+   "a": 0,
+   "why": "sin 60° = √3/2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(ix)",
+   "bp": [
+    "2026M-G2",
+    "2026M-G1",
+    "2026G-G2",
+    "2026F-G1"
+   ]
+  },
+  {
+   "id": "M9-C6-M24",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "easy",
+   "q": "cos²100π + sin²100π =",
+   "o": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "why": "sin²θ + cos²θ = 1 for every θ.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q1(x)",
+   "bp": [
+    "2026RWP-G2",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C7-M12",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "The slope-intercept form of the equation of a line is:",
+   "o": [
+    "y − y₁ = m(x − x₁)",
+    "y = m(x + c)",
+    "ax + by + c = 0",
+    "y = c + mx"
+   ],
+   "a": 3,
+   "why": "y = mx + c, with slope m and y-intercept c.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(i)"
+  },
+  {
+   "id": "M9-C7-M13",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "The gradients of two parallel lines are:",
+   "o": [
+    "negative reciprocals",
+    "zero",
+    "equal",
+    "always undefined"
+   ],
+   "a": 2,
+   "why": "Parallel lines have equal slopes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(ii)",
+   "bp": [
+    "2026RWP-G2",
+    "2026RWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C7-M14",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "If the product of the gradients of two lines is −1, the lines are:",
+   "o": [
+    "coincident",
+    "perpendicular",
+    "collinear",
+    "parallel"
+   ],
+   "a": 1,
+   "why": "m₁m₂ = −1 is the condition for perpendicular lines.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(iii)",
+   "bp": [
+    "2026DGK-G2",
+    "2026DGK-G1",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C7-M15",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 145,
+   "diff": "easy",
+   "q": "The distance between P(1, 2) and Q(4, 6) is:",
+   "o": [
+    "5",
+    "4",
+    "√13",
+    "6"
+   ],
+   "a": 0,
+   "why": "√(3² + 4²) = 5.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(iv)",
+   "bp": [
+    "2026SW-G1",
+    "2026SG-G2",
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C7-M16",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 145,
+   "diff": "easy",
+   "q": "The midpoint of (−2, 4) and (6, −2) is:",
+   "o": [
+    "(4, 2)",
+    "(1, 1)",
+    "(2, 1)",
+    "(0, 0)"
+   ],
+   "a": 2,
+   "why": "((−2 + 6)/2, (4 − 2)/2) = (2, 1).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(v)",
+   "bp": [
+    "2026SG-G1",
+    "2026L-G2"
+   ]
+  },
+  {
+   "id": "M9-C7-M17",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "The equation of the line through (1, 2) and (4, 5) is:",
+   "o": [
+    "y = 2x + 3",
+    "y = x + 2",
+    "y = 3x − 2",
+    "y = x + 1"
+   ],
+   "a": 3,
+   "why": "m = 3/3 = 1 and 2 = 1 + c gives c = 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(vi)",
+   "bp": [
+    "2026M-G2",
+    "2026G-G2",
+    "2026F-G2",
+    "2026F-G1"
+   ]
+  },
+  {
+   "id": "M9-C7-M18",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "The point-slope form of the equation of a line is:",
+   "o": [
+    "y − y₁ = m(x − x₁)",
+    "ax + by + c = 0",
+    "y = m(x + c)",
+    "y = c + mx"
+   ],
+   "a": 0,
+   "why": "Through (x₁, y₁) with slope m: y − y₁ = m(x − x₁).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(vii)",
+   "bp": [
+    "2026L-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C7-M19",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 145,
+   "diff": "easy",
+   "q": "2x + 3y − 6 = 0 in slope-intercept form is:",
+   "o": [
+    "y = −(2/3)x + 2",
+    "y = (2/3)x − 2",
+    "y = (2/3)x + 1",
+    "y = −(2/3)x − 2"
+   ],
+   "a": 0,
+   "why": "3y = −2x + 6, so y = −(2/3)x + 2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(viii)",
+   "bp": [
+    "2026SW-G2",
+    "2026M-G1"
+   ]
+  },
+  {
+   "id": "M9-C7-M20",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 146,
+   "diff": "medium",
+   "q": "The symmetric form of the equation of a line is:",
+   "o": [
+    "(x − x₁)/cos α = (y − y₁)/sin α = r",
+    "x/a + y/b = 1",
+    "(x − x₁)/l = (y − y₁)/m = (z − z₁)/n",
+    "y − y₁ = m(x − x₁)"
+   ],
+   "a": 0,
+   "why": "Through (x₁, y₁) at inclination α: (x − x₁)/cos α = (y − y₁)/sin α = r.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(ix)"
+  },
+  {
+   "id": "M9-C7-M21",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 146,
+   "diff": "medium",
+   "q": "The normal form of the equation of a line is:",
+   "o": [
+    "x/a + y/b = 1",
+    "(x − x₁)/cos α = (y − y₁)/sin α",
+    "x cos α + y sin α = p",
+    "y = mx + c"
+   ],
+   "a": 2,
+   "why": "p is the perpendicular distance from the origin and α its inclination.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q1(x)"
+  },
+  {
+   "id": "M9-C9-M09",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 183,
+   "diff": "easy",
+   "q": "If two polygons are similar, then:",
+   "o": [
+    "corresponding sides are equal",
+    "their volumes are equal",
+    "corresponding angles are equal",
+    "their areas are equal"
+   ],
+   "a": 2,
+   "why": "Similar polygons have equal corresponding angles and proportional (not equal) sides.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(i)",
+   "bp": [
+    "2026RWP-G2",
+    "2026M-G2",
+    "2026BWP-G2",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C9-M10",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "easy",
+   "q": "The ratio of the areas of two similar polygons is:",
+   "o": [
+    "the sum of corresponding sides",
+    "the cube of the ratio of corresponding sides",
+    "the square of the ratio of corresponding sides",
+    "equal to the ratio of their perimeters"
+   ],
+   "a": 2,
+   "why": "Area ratio = (side ratio)².",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(ii)"
+  },
+  {
+   "id": "M9-C9-M11",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 183,
+   "diff": "easy",
+   "q": "Two similar solids have volumes 125 cm³ and 27 cm³. The ratio of their heights is:",
+   "o": [
+    "3 : 5",
+    "25 : 9",
+    "9 : 25",
+    "5 : 3"
+   ],
+   "a": 3,
+   "why": "∛125 : ∛27 = 5 : 3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(iii)",
+   "bp": [
+    "2026SG-G1",
+    "2026M-G1",
+    "2026L-G1"
+   ]
+  },
+  {
+   "id": "M9-C9-M12",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 183,
+   "diff": "easy",
+   "q": "The exterior angle of a regular pentagon is:",
+   "o": [
+    "60°",
+    "45°",
+    "40°",
+    "72°"
+   ],
+   "a": 3,
+   "why": "360° ÷ 5 = 72°.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(iv)",
+   "rem": true
+  },
+  {
+   "id": "M9-C9-M13",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 183,
+   "diff": "medium",
+   "q": "A parallelogram of area 64 cm² is similar to one of area 144 cm². A side of the smaller is 8 cm; the corresponding side of the larger is:",
+   "o": [
+    "10 cm",
+    "16 cm",
+    "12 cm",
+    "18 cm"
+   ],
+   "a": 2,
+   "why": "Side ratio = √(144/64) = 3/2, so 8 × 3/2 = 12 cm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(v)",
+   "bp": [
+    "2026G-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C9-M14",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 184,
+   "diff": "medium",
+   "q": "Two spheres have radii in the ratio 4 : 5. If the surface area of the larger is 500π, the surface area of the smaller is:",
+   "o": [
+    "400π",
+    "256π",
+    "405π",
+    "320π"
+   ],
+   "a": 3,
+   "why": "500π × (4/5)² = 320π.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(vii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C9-M15",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 184,
+   "diff": "medium",
+   "q": "A regular polygon has exterior angle 30°. The number of its diagonals is:",
+   "o": [
+    "72",
+    "108",
+    "90",
+    "54"
+   ],
+   "a": 3,
+   "why": "n = 360/30 = 12; diagonals = 12 × 9/2 = 54.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(viii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C9-M16",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 184,
+   "diff": "medium",
+   "q": "A regular polygon has interior angle 165°. The number of its sides is:",
+   "o": [
+    "16",
+    "15",
+    "20",
+    "24"
+   ],
+   "a": 3,
+   "why": "Exterior angle = 15°, so n = 360/15 = 24.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q1(x)",
+   "rem": true
+  },
+  {
+   "id": "M9-C10-M10",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "x = 5 represents:",
+   "o": [
+    "x-axis",
+    "a line parallel to the x-axis",
+    "a line parallel to the y-axis",
+    "y-axis"
+   ],
+   "a": 2,
+   "why": "x = 5 is the vertical line through (5, 0), parallel to the y-axis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(i)",
+   "bp": [
+    "2026SW-G2",
+    "2026G-G2",
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C10-M11",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "The slope of y = 5x + 3 is:",
+   "o": [
+    "3",
+    "−5",
+    "5",
+    "−3"
+   ],
+   "a": 2,
+   "why": "In y = mx + c the slope is m = 5.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(ii)",
+   "bp": [
+    "2026SW-G1",
+    "2026SG-G2",
+    "2026F-G2"
+   ]
+  },
+  {
+   "id": "M9-C10-M12",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "The y-intercept of y = −2x − 1 is:",
+   "o": [
+    "2",
+    "1",
+    "−1",
+    "−2"
+   ],
+   "a": 2,
+   "why": "Put x = 0: y = −1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(iii)",
+   "bp": [
+    "2026M-G2",
+    "2026L-G1",
+    "2026F-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C10-M13",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "y = x³ cuts the x-axis at:",
+   "o": [
+    "x = 0",
+    "x = 1",
+    "x = −1",
+    "x = 2"
+   ],
+   "a": 0,
+   "why": "x³ = 0 only at x = 0.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(iv)",
+   "bp": [
+    "2026SG-G1",
+    "2026G-G1",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C10-M14",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "The graph of 3^x represents:",
+   "o": [
+    "both growth and decay",
+    "decay",
+    "growth",
+    "a line"
+   ],
+   "a": 2,
+   "why": "With base greater than 1 the exponential function increases: growth.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(v)"
+  },
+  {
+   "id": "M9-C10-M15",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "The graph of y = −x² + 5 opens:",
+   "o": [
+    "to the left",
+    "to the right",
+    "downward",
+    "upward"
+   ],
+   "a": 2,
+   "why": "The coefficient of x² is negative, so the parabola opens downward.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(vi)"
+  },
+  {
+   "id": "M9-C10-M16",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 198,
+   "diff": "easy",
+   "q": "The graph of y = x² − 9 opens:",
+   "o": [
+    "upward",
+    "downward",
+    "to the right",
+    "to the left"
+   ],
+   "a": 0,
+   "why": "The coefficient of x² is positive, so the parabola opens upward.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(vii)"
+  },
+  {
+   "id": "M9-C10-M17",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "y = 5^x is a ______ function.",
+   "o": [
+    "exponential",
+    "quadratic",
+    "linear",
+    "cubic"
+   ],
+   "a": 0,
+   "why": "The variable is in the exponent.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(viii)",
+   "bp": [
+    "2026RWP-G2",
+    "2026M-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C10-M18",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Which one is a reciprocal function?",
+   "o": [
+    "y = 2/x",
+    "y = 5x³",
+    "y = 2x²",
+    "y = 7^x"
+   ],
+   "a": 0,
+   "why": "A reciprocal function has the form y = k/x.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(ix)",
+   "bp": [
+    "2026RWP-G1",
+    "2026L-G2"
+   ]
+  },
+  {
+   "id": "M9-C10-M19",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "y = −3x³ + 7 is a ______ function.",
+   "o": [
+    "reciprocal",
+    "exponential",
+    "cubic",
+    "linear"
+   ],
+   "a": 2,
+   "why": "The highest power of x is 3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q1(x)"
+  },
+  {
+   "id": "M9-C11-M10",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 213,
+   "diff": "easy",
+   "q": "A triangle can be constructed if the sum of the lengths of any two sides is ______ the third side.",
+   "o": [
+    "greater than or equal to",
+    "less than",
+    "equal to",
+    "greater than"
+   ],
+   "a": 3,
+   "why": "Triangle inequality: the sum of any two sides must be greater than the third.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(i)",
+   "bp": [
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C11-M11",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 213,
+   "diff": "easy",
+   "q": "An equilateral triangle:",
+   "o": [
+    "can be isosceles",
+    "can be obtuse-angled",
+    "has each angle 50°",
+    "can be right-angled"
+   ],
+   "a": 0,
+   "why": "All three sides are equal, so in particular two are equal: it is also isosceles. Each angle is 60°.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(ii)",
+   "bp": [
+    "2026SW-G1",
+    "2026M-G1",
+    "2026G-G2"
+   ]
+  },
+  {
+   "id": "M9-C11-M12",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 213,
+   "diff": "easy",
+   "q": "If the sum of two angles of a triangle is less than 90°, the triangle is:",
+   "o": [
+    "obtuse-angled",
+    "acute-angled",
+    "right-angled",
+    "equilateral"
+   ],
+   "a": 0,
+   "why": "The third angle is then more than 90°.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(iii)",
+   "bp": [
+    "2026SG-G1",
+    "2026L-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C11-M13",
+   "ch": 11,
+   "sec": "11.1",
+   "page": 213,
+   "diff": "easy",
+   "q": "The segment joining the midpoint of a side of a triangle to the opposite vertex is called:",
+   "o": [
+    "a median",
+    "a perpendicular bisector",
+    "an angle bisector",
+    "a circle"
+   ],
+   "a": 0,
+   "why": "That is the definition of a median.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(iv)",
+   "bp": [
+    "2026SW-G2",
+    "2026M-G2",
+    "2026F-G1"
+   ]
+  },
+  {
+   "id": "M9-C11-M14",
+   "ch": 11,
+   "sec": "11.3",
+   "page": 213,
+   "diff": "easy",
+   "q": "The angle bisectors of a triangle intersect at:",
+   "o": [
+    "three points",
+    "four points",
+    "one point",
+    "two points"
+   ],
+   "a": 2,
+   "why": "They are concurrent at the incentre.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(v)"
+  },
+  {
+   "id": "M9-C11-M15",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 213,
+   "diff": "easy",
+   "q": "The locus of points at an equal distance from a fixed point is:",
+   "o": [
+    "a perpendicular bisector",
+    "parallel lines",
+    "a circle",
+    "an angle bisector"
+   ],
+   "a": 2,
+   "why": "All points at a fixed distance from a point form a circle.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(vi)",
+   "bp": [
+    "2026SG-G2"
+   ]
+  },
+  {
+   "id": "M9-C11-M16",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 213,
+   "diff": "easy",
+   "q": "The locus of points equidistant from two fixed points is:",
+   "o": [
+    "parallel lines",
+    "a circle",
+    "an angle bisector",
+    "the perpendicular bisector"
+   ],
+   "a": 3,
+   "why": "Points equidistant from A and B lie on the perpendicular bisector of AB.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(vii)",
+   "bp": [
+    "2026RWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C11-M17",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 214,
+   "diff": "easy",
+   "q": "The locus of points at an equal distance from a fixed line is:",
+   "o": [
+    "a pair of parallel lines",
+    "an angle bisector",
+    "a circle",
+    "a perpendicular bisector"
+   ],
+   "a": 0,
+   "why": "Points at distance d from a line lie on two lines parallel to it, one on each side.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(viii)",
+   "bp": [
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C11-M18",
+   "ch": 11,
+   "sec": "11.5",
+   "page": 214,
+   "diff": "easy",
+   "q": "The locus of points equidistant from two intersecting lines is:",
+   "o": [
+    "parallel lines",
+    "a circle",
+    "a perpendicular bisector",
+    "the angle bisectors"
+   ],
+   "a": 3,
+   "why": "Such points lie on the bisectors of the angles between the lines.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 11 Q1(ix)",
+   "bp": [
+    "2026L-G2"
+   ]
+  },
+  {
+   "id": "M9-C12-M10",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 240,
+   "diff": "easy",
+   "q": "Data that can take only specific values is called:",
+   "o": [
+    "discrete",
+    "continuous",
+    "ungrouped",
+    "grouped"
+   ],
+   "a": 0,
+   "why": "Values that can be counted separately form discrete data.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(i)",
+   "bp": [
+    "2026RWP-G2",
+    "2026M-G1",
+    "2026L-G2",
+    "2026G-G2"
+   ]
+  },
+  {
+   "id": "M9-C12-M11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 240,
+   "diff": "easy",
+   "q": "The number of times a value occurs is called its:",
+   "o": [
+    "class boundary",
+    "class limit",
+    "relative frequency",
+    "frequency"
+   ],
+   "a": 3,
+   "why": "That count is the frequency.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(ii)",
+   "bp": [
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C12-M12",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 240,
+   "diff": "easy",
+   "q": "The midpoint of a class is also known as the:",
+   "o": [
+    "class limit",
+    "mean",
+    "median",
+    "class mark"
+   ],
+   "a": 3,
+   "why": "The midpoint of a class interval is its class mark.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(iii)",
+   "bp": [
+    "2026SW-G2",
+    "2026SG-G2",
+    "2026F-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C12-M13",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 240,
+   "diff": "easy",
+   "q": "A frequency polygon can also be constructed using a:",
+   "o": [
+    "bar graph",
+    "class boundaries",
+    "class limit",
+    "histogram"
+   ],
+   "a": 3,
+   "why": "Joining the midpoints of the tops of a histogram's bars gives the frequency polygon.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(iv)",
+   "bp": [
+    "2026L-G1",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C12-M14",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "easy",
+   "q": "The greatest value minus the smallest value is the:",
+   "o": [
+    "class limits",
+    "relative frequency",
+    "midpoint",
+    "range"
+   ],
+   "a": 3,
+   "why": "Range = largest − smallest.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(v)",
+   "bp": [
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C12-M15",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "easy",
+   "q": "A measure of central tendency finds the:",
+   "o": [
+    "middle or centre value",
+    "frequency",
+    "cumulative frequency",
+    "class boundaries"
+   ],
+   "a": 0,
+   "why": "Mean, median and mode describe the centre of the data.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(vi)"
+  },
+  {
+   "id": "M9-C12-M16",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "medium",
+   "q": "The mean of 5, 7, 8, 9 and x is 7.5. The value of x is:",
+   "o": [
+    "5.8",
+    "10",
+    "8",
+    "8.5"
+   ],
+   "a": 3,
+   "why": "Sum = 5 × 7.5 = 37.5, so x = 37.5 − 29 = 8.5.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(vii)",
+   "bp": [
+    "2026SW-G1"
+   ]
+  },
+  {
+   "id": "M9-C12-M17",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "easy",
+   "q": "The mode of 2, 5, 8, 9, 0, 1, 3, 7, 10 is:",
+   "o": [
+    "no mode",
+    "0",
+    "5",
+    "7"
+   ],
+   "a": 0,
+   "why": "No value repeats, so there is no mode.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(viii)"
+  },
+  {
+   "id": "M9-C12-M18",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "easy",
+   "q": "The value that occurs most often in data is the:",
+   "o": [
+    "mode",
+    "mean",
+    "median",
+    "weighted mean"
+   ],
+   "a": 0,
+   "why": "The most frequent value is the mode.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(ix)"
+  },
+  {
+   "id": "M9-C12-M19",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "easy",
+   "q": "The median of 110, 125, 122, 130, 124, 127, 120 is:",
+   "o": [
+    "125",
+    "124",
+    "127",
+    "120"
+   ],
+   "a": 1,
+   "why": "In order 110, 120, 122, 124, 125, 127, 130: the middle (4th) value is 124.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q1(x)",
+   "bp": [
+    "2026RWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C13-M10",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 257,
+   "diff": "easy",
+   "q": "Each element of a sample space is called a:",
+   "o": [
+    "sample point",
+    "experiment",
+    "outcome",
+    "event"
+   ],
+   "a": 0,
+   "why": "An individual element of the sample space is a sample point.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(i)",
+   "bp": [
+    "2026SW-G2",
+    "2026SG-G2",
+    "2026SG-G1",
+    "2026RWP-G1",
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C13-M11",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 257,
+   "diff": "easy",
+   "q": "The outcomes for which an event happens are called:",
+   "o": [
+    "favourable outcomes",
+    "sample points",
+    "outcomes",
+    "sample space"
+   ],
+   "a": 0,
+   "why": "Outcomes that make the event happen are favourable outcomes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(ii)"
+  },
+  {
+   "id": "M9-C13-M12",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 257,
+   "diff": "easy",
+   "q": "How often a specific event occurs compared with the total number of trials is the:",
+   "o": [
+    "expected frequency",
+    "frequency",
+    "sum of relative frequencies",
+    "relative frequency"
+   ],
+   "a": 3,
+   "why": "Relative frequency = frequency of the event ÷ total trials.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(iii)"
+  },
+  {
+   "id": "M9-C13-M13",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 257,
+   "diff": "easy",
+   "q": "Estimated probability is also known as:",
+   "o": [
+    "expected frequency",
+    "sum of expected frequencies",
+    "relative frequency",
+    "class boundaries"
+   ],
+   "a": 2,
+   "why": "Probability estimated from trials is the relative frequency.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(iv)"
+  },
+  {
+   "id": "M9-C13-M14",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 257,
+   "diff": "easy",
+   "q": "The sum of the expected frequencies is equal to:",
+   "o": [
+    "one",
+    "the probability",
+    "the number of trials",
+    "zero"
+   ],
+   "a": 2,
+   "why": "Each expected frequency is P × n, and the probabilities add to 1, so the sum is n.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(v)",
+   "rem": true
+  },
+  {
+   "id": "M9-C13-M15",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 257,
+   "diff": "easy",
+   "q": "The chance of occurrence of a particular event is its:",
+   "o": [
+    "sample space",
+    "probability",
+    "expected frequency",
+    "estimated probability"
+   ],
+   "a": 1,
+   "why": "Probability measures the chance of an event.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(vi)"
+  },
+  {
+   "id": "M9-C13-M16",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 258,
+   "diff": "easy",
+   "q": "An event that will probably occur, with a greater chance, is called:",
+   "o": [
+    "an unlikely event",
+    "equally likely",
+    "a likely event",
+    "a certain event"
+   ],
+   "a": 2,
+   "why": "A probability above 1/2 but below 1 describes a likely event.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(vii)"
+  },
+  {
+   "id": "M9-C13-M17",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 258,
+   "diff": "easy",
+   "q": "The size of the sample space when 4 dice are rolled is:",
+   "o": [
+    "6²",
+    "6³",
+    "6⁶",
+    "6⁴"
+   ],
+   "a": 3,
+   "why": "Each die has 6 outcomes: 6 × 6 × 6 × 6 = 6⁴.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(viii)",
+   "bp": [
+    "2026SW-G1",
+    "2026M-G1"
+   ]
+  },
+  {
+   "id": "M9-C13-M18",
+   "ch": 13,
+   "sec": "13.1",
+   "page": 258,
+   "diff": "easy",
+   "q": "A pair of dice is rolled. The probability of a double 2 is:",
+   "o": [
+    "1/36",
+    "1/3",
+    "1/6",
+    "5/6"
+   ],
+   "a": 0,
+   "why": "Only (2, 2) of 36 outcomes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(ix)",
+   "bp": [
+    "2026DGK-G2",
+    "2026DGK-G1",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C13-M19",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 258,
+   "diff": "medium",
+   "q": "A card is drawn from a pack of 52. The probability that it is neither a jack nor a king is:",
+   "o": [
+    "2/13",
+    "2/52",
+    "11/52",
+    "11/13"
+   ],
+   "a": 3,
+   "why": "1 − 8/52 = 44/52 = 11/13.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q1(x)"
   }
  ],
  "short": [
@@ -3316,6 +5868,1620 @@
    "q": "Differentiate between theoretical probability and relative frequency.",
    "ans": "Theoretical probability is found from equally likely outcomes (favourable/total). Relative frequency is found from an experiment: number of times the event occurs ÷ number of trials.",
    "status": "draft"
+  },
+  {
+   "id": "M9-C1-S12",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 20,
+   "diff": "medium",
+   "q": "If a = 3/2, b = 5/3 and c = 7/5, verify that a(b + c) = ab + ac",
+   "ans": "b + c = 5/3 + 7/5 = 46/15; a(b + c) = (3/2)(46/15) = 23/5. ab + ac = 5/2 + 21/10 = 46/10 = 23/5. Both sides are equal.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q2(i)"
+  },
+  {
+   "id": "M9-C1-S13",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 20,
+   "diff": "medium",
+   "q": "If a = 3/2, b = 5/3 and c = 7/5, verify that (a + b)c = ac + bc",
+   "ans": "a + b = 3/2 + 5/3 = 19/6; (a + b)c = (19/6)(7/5) = 133/30. ac + bc = 21/10 + 7/3 = 63/30 + 70/30 = 133/30. Both sides are equal.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q2(ii)"
+  },
+  {
+   "id": "M9-C1-S14",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 20,
+   "diff": "easy",
+   "q": "Is 0 a rational number? Explain.",
+   "ans": "Yes. 0 can be written as p/q with q ≠ 0, for example 0 = 0/1, so 0 is a rational number.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q4",
+   "bp": [
+    "2026RWP-G1",
+    "2026F-G2"
+   ]
+  },
+  {
+   "id": "M9-C1-S15",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 20,
+   "diff": "easy",
+   "q": "State the trichotomy property of real numbers.",
+   "ans": "For any two real numbers a and b, exactly one of the following is true: a < b, a = b or a > b.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q5"
+  },
+  {
+   "id": "M9-C1-S16",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 20,
+   "diff": "easy",
+   "q": "Find two rational numbers between 4 and 5.",
+   "ans": "For example 4.25 = 17/4 and 4.5 = 9/2 (any two numbers between 4 and 5).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q6"
+  },
+  {
+   "id": "M9-C1-S17",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 20,
+   "diff": "medium",
+   "q": "Simplify: ⁵√(x¹⁵y³⁵/z²⁰)",
+   "ans": "⁵√(x¹⁵y³⁵/z²⁰) = x³y⁷/z⁴.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q7(i)"
+  },
+  {
+   "id": "M9-C1-S18",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 20,
+   "diff": "medium",
+   "q": "Simplify: ∛((27)^(2x))",
+   "ans": "∛(3^(6x)) = 3^(2x).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q7(ii)",
+   "bp": [
+    "2026SW-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-S19",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 20,
+   "diff": "medium",
+   "q": "Simplify: 6(3)^(n+2) / (3^(n+1) − 3ⁿ)",
+   "ans": "6·9·3ⁿ/(3ⁿ(3 − 1)) = 54/2 = 27.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q7(iii)",
+   "bp": [
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-S20",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 20,
+   "diff": "easy",
+   "q": "The sum of three consecutive odd integers is 51. Find the three integers.",
+   "ans": "x + (x + 2) + (x + 4) = 51 → 3x + 6 = 51 → x = 15. The integers are 15, 17 and 19.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q8",
+   "rem": true
+  },
+  {
+   "id": "M9-C1-S21",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 20,
+   "diff": "easy",
+   "q": "Abdullah picked up 96 balls and placed them into two buckets. One bucket has twenty-eight more balls than the other bucket. How many balls were in each bucket?",
+   "ans": "x + (x + 28) = 96 → 2x = 68 → x = 34. The buckets have 34 and 62 balls.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q9",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S12",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in scientific notation: 0.000567",
+   "ans": "5.67 × 10⁻⁴",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q2(i)"
+  },
+  {
+   "id": "M9-C2-S13",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in scientific notation: 734",
+   "ans": "7.34 × 10²",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q2(ii)"
+  },
+  {
+   "id": "M9-C2-S14",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in scientific notation: 0.33 × 10³",
+   "ans": "3.3 × 10²",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q2(iii)",
+   "bp": [
+    "2026RWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C2-S15",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in ordinary notation: 2.6 × 10³",
+   "ans": "2600",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q3(i)"
+  },
+  {
+   "id": "M9-C2-S16",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in ordinary notation: 8.794 × 10⁻⁴",
+   "ans": "0.0008794",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q3(ii)"
+  },
+  {
+   "id": "M9-C2-S17",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in ordinary notation: 6 × 10⁻⁶",
+   "ans": "0.000006",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q3(iii)"
+  },
+  {
+   "id": "M9-C2-S18",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in logarithmic form: 3⁷ = 2187",
+   "ans": "log₃ 2187 = 7",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q4(i)"
+  },
+  {
+   "id": "M9-C2-S19",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in logarithmic form: aᵇ = c",
+   "ans": "logₐ c = b",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q4(ii)",
+   "bp": [
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C2-S20",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in logarithmic form: (12)² = 144",
+   "ans": "log₁₂ 144 = 2",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q4(iii)"
+  },
+  {
+   "id": "M9-C2-S21",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in exponential form: log₄ 8 = x",
+   "ans": "4ˣ = 8",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q5(i)"
+  },
+  {
+   "id": "M9-C2-S22",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in exponential form: log₉ 729 = 3",
+   "ans": "9³ = 729",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q5(ii)"
+  },
+  {
+   "id": "M9-C2-S23",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Write in exponential form: log₄ 1024 = 5",
+   "ans": "4⁵ = 1024",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q5(iii)"
+  },
+  {
+   "id": "M9-C2-S24",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Find the value of x: log₉ x = 0.5",
+   "ans": "x = 9^0.5 = 3",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q6(i)"
+  },
+  {
+   "id": "M9-C2-S25",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Find the value of x: (1/9)^(3x) = 27",
+   "ans": "3^(−6x) = 3³ → x = −1/2",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q6(ii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S26",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 36,
+   "diff": "easy",
+   "q": "Find the value of x: (1/32)^(2x) = 64",
+   "ans": "2^(−10x) = 2⁶ → x = −3/5",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q6(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S27",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Write as a single logarithm: 7 log x − 3 log y²",
+   "ans": "log x⁷ − log y⁶ = log (x⁷/y⁶)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q7(i)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S28",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Write as a single logarithm: 3 log 4 − log 32",
+   "ans": "log (64/32) = log 2",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q7(ii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S29",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Write as a single logarithm: ⅓(log₅ 8 + log₅ 27) − log₅ 3",
+   "ans": "⅓ log₅ 216 − log₅ 3 = log₅ 6 − log₅ 3 = log₅ 2",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q7(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S30",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Expand: log (xyz⁶)",
+   "ans": "log x + log y + 6 log z",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q8(i)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S31",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Expand: log₃ ⁶√(m⁵n³)",
+   "ans": "(1/6)[5 log₃ m + 3 log₃ n]",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q8(ii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S32",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Expand: log √(8x³)",
+   "ans": "½(log 8 + 3 log x) = (3/2)[log 2 + log x]",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q8(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S33",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Use logarithm tables to find the value of: ∛68.24",
+   "ans": "log = (1/3)(1.8340) = 0.6113; antilog = 4.086",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q9(i)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S34",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Use logarithm tables to find the value of: 319.8 × 3.543",
+   "ans": "log = 2.5049 + 0.5494 = 3.0543; antilog = 1133",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q9(ii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-S35",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "q": "Use logarithm tables to find the value of: (36.12 × 750.9)/(113.2 × 9.98)",
+   "ans": "log = 1.5578 + 2.8756 − 2.0538 − 0.9991 = 1.3805; antilog = 24.01",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q9(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S11",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x = 2n, n ∈ N}",
+   "ans": "{2, 4, 6, 8, 10, …}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(i)",
+   "bp": [
+    "2026SG-G2",
+    "2026RWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C3-S12",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x = 2m + 1, m ∈ N}",
+   "ans": "{3, 5, 7, 9, 11, …}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(ii)",
+   "bp": [
+    "2026L-G1",
+    "2026DGK-G1"
+   ]
+  },
+  {
+   "id": "M9-C3-S13",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x = 11n, n ∈ W ∧ n < 11}",
+   "ans": "{0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(iii)"
+  },
+  {
+   "id": "M9-C3-S14",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x ∈ E ∧ 4 < x < 6}",
+   "ans": "There is no even number between 4 and 6, so the set is { }.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(iv)"
+  },
+  {
+   "id": "M9-C3-S15",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x ∈ O ∧ 5 ≤ x < 7}",
+   "ans": "{5} (5 is odd and 5 ≤ 5 < 7).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(v)",
+   "bp": [
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C3-S16",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x ∈ Q ∧ x² = 2}",
+   "ans": "x = ±√2 are not rational, so the set is { }.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(vi)"
+  },
+  {
+   "id": "M9-C3-S17",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x ∈ Q ∧ x = −x}",
+   "ans": "Only x = 0, so the set is {0}.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(vii)"
+  },
+  {
+   "id": "M9-C3-S18",
+   "ch": 3,
+   "sec": "3.1.1",
+   "page": 63,
+   "diff": "easy",
+   "q": "Write the set in tabular form: {x | x ∈ R ∧ x ∉ Q′}",
+   "ans": "The real numbers that are not irrational: the set Q of rational numbers (it cannot be listed completely).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q2(viii)"
+  },
+  {
+   "id": "M9-C3-S19",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of A′",
+   "ans": "A′ = {1, 3, 5, 7, 9}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(i)"
+  },
+  {
+   "id": "M9-C3-S20",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of B′",
+   "ans": "B′ = {6, 7, 8, 9, 10}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(ii)"
+  },
+  {
+   "id": "M9-C3-S21",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of A ∪ B",
+   "ans": "A ∪ B = {1, 2, 3, 4, 5, 6, 8, 10}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(iii)"
+  },
+  {
+   "id": "M9-C3-S22",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of A − B",
+   "ans": "A − B = {6, 8, 10}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(iv)"
+  },
+  {
+   "id": "M9-C3-S23",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of A ∩ C",
+   "ans": "A ∩ C = ∅",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(v)"
+  },
+  {
+   "id": "M9-C3-S24",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of A′ ∪ C′",
+   "ans": "A′ = {1, 3, 5, 7, 9}, C′ = {2, 4, 6, 8, 10}, so A′ ∪ C′ = U",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(vi)"
+  },
+  {
+   "id": "M9-C3-S25",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of A′ ∪ C",
+   "ans": "A′ ∪ C = {1, 3, 5, 7, 9}",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(vii)"
+  },
+  {
+   "id": "M9-C3-S26",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Let U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of U′",
+   "ans": "U′ = ∅",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q3(viii)"
+  },
+  {
+   "id": "M9-C3-S27",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Using Venn diagrams if necessary, find the single set equal to A ∩ U",
+   "ans": "A ∩ U = A",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q4(ii)"
+  },
+  {
+   "id": "M9-C3-S28",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Using Venn diagrams if necessary, find the single set equal to A ∪ U",
+   "ans": "A ∪ U = U",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q4(iii)"
+  },
+  {
+   "id": "M9-C3-S29",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Using Venn diagrams if necessary, find the single set equal to A ∪ ∅",
+   "ans": "A ∪ ∅ = A",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q4(iv)"
+  },
+  {
+   "id": "M9-C3-S30",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Using Venn diagrams if necessary, find the single set equal to ∅ ∩ ∅",
+   "ans": "∅ ∩ ∅ = ∅",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q4(v)"
+  },
+  {
+   "id": "M9-C3-S31",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "q": "Use Venn diagrams to verify: A − B = A ∩ B′",
+   "ans": "A − B is the part of circle A outside circle B. B′ is everything outside B, so A ∩ B′ is also the part of A outside B. The two shaded regions are the same. (The book prints A ∪ B′; the identity is A − B = A ∩ B′.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q5(i)"
+  },
+  {
+   "id": "M9-C3-S32",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "q": "Use Venn diagrams to verify: (A − B)′ ∩ B = B",
+   "ans": "A − B is the part of A outside B, so (A − B)′ is everything else, which contains the whole of B. Hence (A − B)′ ∩ B = B.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q5(ii)"
+  },
+  {
+   "id": "M9-C3-S33",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "easy",
+   "q": "Consider the sets P = {x | x = 5m, m ∈ N} and Q = {x | x = 2m, m ∈ N}. Find P ∩ Q.",
+   "ans": "P = multiples of 5, Q = multiples of 2; numbers that are multiples of both are multiples of 10: P ∩ Q = {10, 20, 30, 40, 50, …}.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q8"
+  },
+  {
+   "id": "M9-C3-S34",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "q": "From suitable properties of union and intersection, deduce: A ∩ (A ∪ B) = A ∪ (A ∩ B)",
+   "ans": "By distributivity of ∩ over ∪: A ∩ (A ∪ B) = (A ∩ A) ∪ (A ∩ B) = A ∪ (A ∩ B). (Both sides equal A.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q9(i)"
+  },
+  {
+   "id": "M9-C3-S35",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "q": "From suitable properties of union and intersection, deduce: A ∪ (A ∩ B) = A ∩ (A ∪ B)",
+   "ans": "By distributivity of ∪ over ∩: A ∪ (A ∩ B) = (A ∪ A) ∩ (A ∪ B) = A ∩ (A ∪ B). (Both sides equal A.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q9(ii)"
+  },
+  {
+   "id": "M9-C3-S36",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If g(x) = 7x − 2 and s(x) = 8x² − 3, find g(0)",
+   "ans": "g(0) = −2",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q10(i)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S37",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If g(x) = 7x − 2 and s(x) = 8x² − 3, find g(−1)",
+   "ans": "g(−1) = −7 − 2 = −9",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q10(ii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S38",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If g(x) = 7x − 2 and s(x) = 8x² − 3, find g(−5/3)",
+   "ans": "g(−5/3) = −35/3 − 2 = −41/3",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q10(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S39",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If g(x) = 7x − 2 and s(x) = 8x² − 3, find s(1)",
+   "ans": "s(1) = 8 − 3 = 5",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q10(iv)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S40",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If g(x) = 7x − 2 and s(x) = 8x² − 3, find s(−9)",
+   "ans": "s(−9) = 648 − 3 = 645",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q10(v)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S41",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "If g(x) = 7x − 2 and s(x) = 8x² − 3, find s(7/2)",
+   "ans": "s(7/2) = 8(49/4) − 3 = 98 − 3 = 95",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q10(vi)",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S42",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "medium",
+   "q": "Given that f(x) = ax + b, where a and b are constants. If f(−2) = 3 and f(4) = 10, find the values of a and b.",
+   "ans": "−2a + b = 3 and 4a + b = 10 → 6a = 7, a = 7/6, b = 3 + 7/3 = 16/3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q11",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S43",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 63,
+   "diff": "easy",
+   "q": "Consider the function k(x) = 7x − 5. If k(x) = 100, find the value of x.",
+   "ans": "7x − 5 = 100 → 7x = 105 → x = 15.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q12",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-S44",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 64,
+   "diff": "medium",
+   "q": "Consider the function g(x) = mx² + n, where m and n are constants. If g(4) = 20 and g(0) = 5, find m and n.",
+   "ans": "g(0) = n = 5; g(4) = 16m + 5 = 20 → m = 15/16.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q13",
+   "rem": true
+  },
+  {
+   "id": "M9-C4-S12",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: 4x³ + 18x² − 12x",
+   "ans": "2x(2x² + 9x − 6)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(i)",
+   "bp": [
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C4-S13",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: x³ + 64y³",
+   "ans": "(x + 4y)(x² − 4xy + 16y²)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(ii)",
+   "bp": [
+    "2026SG-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-S14",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: x³y³ − 8",
+   "ans": "(xy − 2)(x²y² + 2xy + 4)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(iii)",
+   "bp": [
+    "2026RWP-G2",
+    "2026L-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-S15",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: −x² − 23x − 60",
+   "ans": "−(x² + 23x + 60) = −(x + 3)(x + 20)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(iv)"
+  },
+  {
+   "id": "M9-C4-S16",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: 2x² + 7x + 3",
+   "ans": "(2x + 1)(x + 3)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(v)"
+  },
+  {
+   "id": "M9-C4-S17",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: x⁴ + 64",
+   "ans": "(x² + 8)² − 16x² = (x² − 4x + 8)(x² + 4x + 8)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(vi)",
+   "bp": [
+    "2026M-G1"
+   ]
+  },
+  {
+   "id": "M9-C4-S18",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "medium",
+   "q": "Factorize: x⁴ + 2x² + 9",
+   "ans": "(x² + 3)² − 4x² = (x² − 2x + 3)(x² + 2x + 3)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(vii)",
+   "bp": [
+    "2026SW-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-S19",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "medium",
+   "q": "Find the LCM and HCF by the prime factorization method: 4x³ + 12x², 8x² + 16x",
+   "ans": "4x²(x + 3) and 8x(x + 2); HCF = 4x, LCM = 8x²(x + 2)(x + 3).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q3(i)"
+  },
+  {
+   "id": "M9-C4-S20",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "medium",
+   "q": "Find the LCM and HCF by the prime factorization method: x³ + 3x² − 4x, x² − x − 6",
+   "ans": "x(x + 4)(x − 1) and (x − 3)(x + 2); no common factor, so HCF = 1 and LCM = x(x + 4)(x − 1)(x − 3)(x + 2).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q3(ii)"
+  },
+  {
+   "id": "M9-C4-S21",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "medium",
+   "q": "Find the LCM and HCF by the prime factorization method: x² + 8x + 16, x² − 16",
+   "ans": "(x + 4)² and (x − 4)(x + 4); HCF = x + 4, LCM = (x − 4)(x + 4)².",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q3(iii)"
+  },
+  {
+   "id": "M9-C4-S22",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 81,
+   "diff": "medium",
+   "q": "Find the LCM and HCF by the prime factorization method: x³ − 9x, x² − 4x + 3",
+   "ans": "x(x − 3)(x + 3) and (x − 1)(x − 3); HCF = x − 3, LCM = x(x − 1)(x − 3)(x + 3).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q3(iv)"
+  },
+  {
+   "id": "M9-C4-S23",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 81,
+   "diff": "medium",
+   "q": "Find the square root of 16x⁴ + 8x² + 1 by the factorization and the division method.",
+   "ans": "Factorization: 16x⁴ + 8x² + 1 = (4x²)² + 2(4x²)(1) + 1² = (4x² + 1)², so the square root is ±(4x² + 1). Division: first term 4x², remainder 8x² + 1; divisor 8x² + 1 gives quotient 1 and remainder 0; root ±(4x² + 1).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q4",
+   "rem": true
+  },
+  {
+   "id": "M9-C4-S24",
+   "ch": 4,
+   "sec": "4.3.1",
+   "page": 81,
+   "diff": "easy",
+   "q": "Huria is analyzing the total cost of her loan, modelled by C(x) = x² − 8x + 15, where x is the number of years. What is the optimal repayment period for Huria's loan?",
+   "ans": "C(x) = (x − 3)(x − 5) = 0 at x = 3 or x = 5, so the repayment period is 3 or 5 years.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q5",
+   "rem": true
+  },
+  {
+   "id": "M9-C5-S10",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 96,
+   "diff": "easy",
+   "q": "Solve and represent the solution on a number line: (x + 5)/3 = 1 − x",
+   "ans": "x + 5 = 3 − 3x → 4x = −2 → x = −1/2. Mark a dot at −1/2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q2(i)"
+  },
+  {
+   "id": "M9-C5-S11",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 96,
+   "diff": "easy",
+   "q": "Solve and represent the solution on a number line: (2x + 1)/3 + 1/2 = 1 − (x − 1)/3",
+   "ans": "Multiply by 6: 4x + 2 + 3 = 6 − 2x + 2 → 6x = 3 → x = 1/2. Mark a dot at 1/2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q2(ii)"
+  },
+  {
+   "id": "M9-C5-S12",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 96,
+   "diff": "easy",
+   "q": "Solve and represent the solution on a number line: 3x + 7 < 16",
+   "ans": "3x < 9 → x < 3: open circle at 3, shade to the left.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q2(iii)"
+  },
+  {
+   "id": "M9-C5-S13",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 96,
+   "diff": "easy",
+   "q": "Solve and represent the solution on a number line: 5(x − 3) ≥ 26x − (10x + 4)",
+   "ans": "5x − 15 ≥ 16x − 4 → −11x ≥ 11 → x ≤ −1: solid dot at −1, shade to the left.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q2(iv)"
+  },
+  {
+   "id": "M9-C6-S14",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Convert into radians, in terms of π: 255°",
+   "ans": "255π/180 = 17π/12 rad",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q2(a)(i)"
+  },
+  {
+   "id": "M9-C6-S15",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Convert into radians, in terms of π: 75° 45′",
+   "ans": "75.75π/180 = 101π/240 rad",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q2(a)(ii)"
+  },
+  {
+   "id": "M9-C6-S16",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Convert into radians, in terms of π: 142.5°",
+   "ans": "142.5π/180 = 19π/24 rad",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q2(a)(iii)"
+  },
+  {
+   "id": "M9-C6-S17",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Convert into degrees and minutes: 17π/24 rad",
+   "ans": "(17π/24)(180/π) = 127.5° = 127° 30′",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q2(b)(i)"
+  },
+  {
+   "id": "M9-C6-S18",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Convert into degrees and minutes: 7π/12 rad",
+   "ans": "105°",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q2(b)(ii)"
+  },
+  {
+   "id": "M9-C6-S19",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Convert into degrees and minutes: 11π/16 rad",
+   "ans": "123.75° = 123° 45′",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q2(b)(iii)"
+  },
+  {
+   "id": "M9-C6-S20",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Prove that sin θ/(1 − cos θ) = (1 + cos θ)/sin θ",
+   "ans": "LHS = sin θ(1 + cos θ)/(1 − cos²θ) = sin θ(1 + cos θ)/sin²θ = (1 + cos θ)/sin θ = RHS.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q3(i)"
+  },
+  {
+   "id": "M9-C6-S21",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Prove that sin θ(cosec θ − sin θ) = 1/sec²θ",
+   "ans": "LHS = sin θ · (1/sin θ) − sin²θ = 1 − sin²θ = cos²θ = 1/sec²θ = RHS.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q3(ii)"
+  },
+  {
+   "id": "M9-C6-S22",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Prove that (cosec θ − sec θ)/(cosec θ + sec θ) = (1 − tan θ)/(1 + tan θ)",
+   "ans": "Multiply top and bottom by sin θ cos θ: (cos θ − sin θ)/(cos θ + sin θ); divide by cos θ: (1 − tan θ)/(1 + tan θ).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q3(iii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C6-S23",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Prove that tan θ + cot θ = 1/(sin θ cos θ)",
+   "ans": "LHS = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q3(iv)",
+   "rem": true,
+   "bp": [
+    "2026SG-G2"
+   ]
+  },
+  {
+   "id": "M9-C6-S24",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Prove that (cos θ + sin θ)/(cos θ − sin θ) + (cos θ − sin θ)/(cos θ + sin θ) = 2/(1 − 2sin²θ)",
+   "ans": "LHS = [(cos θ + sin θ)² + (cos θ − sin θ)²]/(cos²θ − sin²θ) = 2/(cos²θ − sin²θ) = 2/(1 − 2sin²θ).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q3(v)",
+   "rem": true
+  },
+  {
+   "id": "M9-C6-S25",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "Prove that (1 + cos θ)/(1 − cos θ) = (cosec θ + cot θ)²",
+   "ans": "LHS = (1 + cos θ)²/(1 − cos²θ) = [(1 + cos θ)/sin θ]² = (cosec θ + cot θ)².",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q3(vi)",
+   "rem": true
+  },
+  {
+   "id": "M9-C6-S26",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 122,
+   "diff": "medium",
+   "q": "If tan θ = 3/√2 and θ lies in the first quadrant, find the remaining trigonometric ratios of θ.",
+   "ans": "Opposite 3, adjacent √2, hypotenuse √11. sin θ = 3/√11, cos θ = √2/√11, cosec θ = √11/3, sec θ = √11/√2, cot θ = √2/3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q4"
+  },
+  {
+   "id": "M9-C6-S27",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 122,
+   "diff": "easy",
+   "q": "The angle of elevation of the top of a 30 m high building from a point on the ground is 28°. Find the distance of the point from the building.",
+   "ans": "Distance = 30/tan 28° ≈ 56.42 m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q5",
+   "rem": true
+  },
+  {
+   "id": "M9-C6-S28",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 122,
+   "diff": "easy",
+   "q": "A ladder 10 m long makes an angle of 65° with the ground. Find the height it reaches on the wall.",
+   "ans": "Height = 10 sin 65° ≈ 9.06 m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 6 Q6",
+   "rem": true
+  },
+  {
+   "id": "M9-C7-S12",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 146,
+   "diff": "easy",
+   "q": "Find the distance between A(2, 3) and B(7, 8).",
+   "ans": "d = √(5² + 5²) = 5√2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q2"
+  },
+  {
+   "id": "M9-C7-S13",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 146,
+   "diff": "easy",
+   "q": "Find the midpoint of (4, −2) and (−6, 3).",
+   "ans": "Midpoint = ((4 − 6)/2, (−2 + 3)/2) = (−1, 1/2).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q3"
+  },
+  {
+   "id": "M9-C7-S14",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 146,
+   "diff": "easy",
+   "q": "Find the gradient of the line through (1, 2) and (4, 6).",
+   "ans": "m = (6 − 2)/(4 − 1) = 4/3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q4",
+   "rem": true
+  },
+  {
+   "id": "M9-C7-S15",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 146,
+   "diff": "easy",
+   "q": "Find the equation y = mx + c of the line through (3, 7) and (5, 11).",
+   "ans": "m = 4/2 = 2; 7 = 6 + c → c = 1. y = 2x + 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q5",
+   "rem": true
+  },
+  {
+   "id": "M9-C7-S16",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 146,
+   "diff": "easy",
+   "q": "An airplane flies from (12, 5) to (8, −4). Find the distance it covers.",
+   "ans": "d = √(4² + 9²) = √97 ≈ 9.85 units.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q7",
+   "rem": true
+  },
+  {
+   "id": "M9-C7-S17",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 146,
+   "diff": "easy",
+   "q": "A path runs from (2, 3) to (10, 7). Find its midpoint.",
+   "ans": "Midpoint = (6, 5).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q8",
+   "rem": true
+  },
+  {
+   "id": "M9-C7-S18",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 146,
+   "diff": "easy",
+   "q": "A drone flies from (2, 3) to (10, 15). Find the gradient of its path and the distance it covers.",
+   "ans": "Gradient = 12/8 = 3/2. Distance = √(8² + 12²) = √208 = 4√13 ≈ 14.4 units.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 7 Q9",
+   "rem": true
+  },
+  {
+   "id": "M9-C9-S11",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 184,
+   "diff": "easy",
+   "q": "Two similar bottles are such that one is twice as high as the other. Find the ratio of their surface areas and of their capacities.",
+   "ans": "Length ratio 1 : 2, so surface areas 1 : 4 and capacities 1 : 8 (smaller : larger).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q3",
+   "bp": [
+    "2026SG-G2",
+    "2026RWP-G1",
+    "2026L-G1",
+    "2026F-G1",
+    "2026DGK-G2"
+   ]
+  },
+  {
+   "id": "M9-C9-S12",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 184,
+   "diff": "medium",
+   "q": "Three similar jugs have heights 8 cm, 12 cm and 16 cm. The smallest holds 1/2 litre. Find the capacities of the other two.",
+   "ans": "Height ratio 2 : 3 : 4, so volumes 8 : 27 : 64. Middle: (1/2) × 27/8 = 27/16 ≈ 1.69 litres. Largest: (1/2) × 64/8 = 4 litres.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q5",
+   "bp": [
+    "2026RWP-G2",
+    "2026L-G2",
+    "2026G-G1"
+   ]
+  },
+  {
+   "id": "M9-C9-S13",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 184,
+   "diff": "medium",
+   "q": "Three similar glasses have heights 7.5 cm, 9 cm and 10.5 cm. The tallest holds 343 ml. Find the capacities of the other two.",
+   "ans": "Heights are in the ratio 5 : 6 : 7, so volumes 125 : 216 : 343. The others hold 125 ml and 216 ml.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 9 Q6",
+   "bp": [
+    "2026M-G2",
+    "2026G-G2"
+   ]
+  },
+  {
+   "id": "M9-C10-S10",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Make a table of values and draw the graph of y = 3^(−x) for −2 ≤ x ≤ 4",
+   "ans": "x: −2, −1, 0, 1, 2, 3, 4 → y: 9, 3, 1, 1/3, 1/9, 1/27, 1/81. An exponential decay curve through (0, 1) that approaches the x-axis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q2(i)"
+  },
+  {
+   "id": "M9-C10-S11",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Make a table of values and draw the graph of y = 2/x, x ≠ 0",
+   "ans": "x: −4, −2, −1, −0.5, 0.5, 1, 2, 4 → y: −0.5, −1, −2, −4, 4, 2, 1, 0.5. Two branches in the first and third quadrants; the axes are asymptotes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q2(ii)"
+  },
+  {
+   "id": "M9-C10-S12",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Draw the graph for −5 ≤ x ≤ 5 of y = x² − 3",
+   "ans": "x: −5, −3, −1, 0, 1, 3, 5 → y: 22, 6, −2, −3, −2, 6, 22. A parabola opening upward with lowest point (0, −3), cutting the x-axis at ±√3.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q4(i)"
+  },
+  {
+   "id": "M9-C10-S13",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 199,
+   "diff": "easy",
+   "q": "Draw the graph for −5 ≤ x ≤ 5 of y = 15 − x²",
+   "ans": "x: −5, −3, −1, 0, 1, 3, 5 → y: −10, 6, 14, 15, 14, 6, −10. A parabola opening downward with highest point (0, 15), cutting the x-axis at ±√15.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 10 Q4(ii)"
+  },
+  {
+   "id": "M9-C12-S10",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "easy",
+   "q": "Define frequency distribution.",
+   "ans": "A frequency distribution is a table that arranges data into classes (or single values) and shows the frequency of each class.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q2(i)",
+   "bp": [
+    "2026RWP-G2",
+    "2026F-G1",
+    "2026BWP-G1"
+   ]
+  },
+  {
+   "id": "M9-C12-S11",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "easy",
+   "q": "Define histogram. How is it drawn for unequal class intervals?",
+   "ans": "A histogram is a set of adjacent bars drawn on the class boundaries, with areas proportional to the frequencies. For unequal classes the height of each bar is frequency ÷ class width.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q2(ii)"
+  },
+  {
+   "id": "M9-C12-S12",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "easy",
+   "q": "Define arithmetic mean.",
+   "ans": "The arithmetic mean is the sum of all the values divided by the number of values: x̄ = Σx/n (for grouped data Σfx/Σf).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q2(iii)"
+  },
+  {
+   "id": "M9-C12-S13",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 241,
+   "diff": "easy",
+   "q": "Define median.",
+   "ans": "The median is the middle value of the data when it is arranged in order; for an even number of values it is the mean of the two middle values.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q2(iv)"
+  },
+  {
+   "id": "M9-C12-S14",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "easy",
+   "q": "Biology marks of 45 students: 20–24: 5, 25–29: 8, 30–34: 12, 35–39: 15, 40–44: 3, 45–49: 2. Find the upper class boundary of the 5th class",
+   "ans": "The 5th class is 40–44: upper boundary 44.5.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q5(i)"
+  },
+  {
+   "id": "M9-C12-S15",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "easy",
+   "q": "Biology marks of 45 students: 20–24: 5, 25–29: 8, 30–34: 12, 35–39: 15, 40–44: 3, 45–49: 2. Find the lower class boundaries of all classes",
+   "ans": "19.5, 24.5, 29.5, 34.5, 39.5, 44.5",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q5(ii)"
+  },
+  {
+   "id": "M9-C12-S16",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "easy",
+   "q": "Biology marks of 45 students: 20–24: 5, 25–29: 8, 30–34: 12, 35–39: 15, 40–44: 3, 45–49: 2. Find the midpoints of the classes",
+   "ans": "22, 27, 32, 37, 42, 47",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q5(iii)"
+  },
+  {
+   "id": "M9-C12-S17",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 242,
+   "diff": "easy",
+   "q": "A principal spent Rs 50,000 in five sectors: chairs Rs 15,000, tables Rs 12,000, blackboards Rs 6,000, room renovation Rs 10,000 and gardening Rs 7,000. Find the average spending per sector.",
+   "ans": "Average = 50,000 ÷ 5 = Rs 10,000.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q8"
+  },
+  {
+   "id": "M9-C12-S18",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 242,
+   "diff": "easy",
+   "q": "Saad's marks are 84, 91, 72, 68, 87 and 78. Find his mean marks.",
+   "ans": "Mean = 480/6 = 80.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q9"
+  },
+  {
+   "id": "M9-C12-S19",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 242,
+   "diff": "medium",
+   "q": "Maximum loads (kg) of ropes: 93–97: 2, 98–102: 5, 103–107: 8, 108–112: 12, 113–117: 6, 118–122: 2. Find the mean by the short method.",
+   "ans": "Midpoints 95, 100, 105, 110, 115, 120; take A = 110: D = −15, −10, −5, 0, 5, 10; ΣfD = −70, Σf = 35. Mean = 110 − 70/35 = 108 kg.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q10"
+  },
+  {
+   "id": "M9-C12-S20",
+   "ch": 12,
+   "sec": "12.2",
+   "page": 242,
+   "diff": "easy",
+   "q": "The sums on a pair of dice in eight throws were 8, 5, 6, 6, 9, 4, 3, 11. Find the median and the mode.",
+   "ans": "In order 3, 4, 5, 6, 6, 8, 9, 11: median = (6 + 6)/2 = 6; mode = 6.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q11"
+  },
+  {
+   "id": "M9-C13-S10",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 258,
+   "diff": "easy",
+   "q": "Define relative frequency.",
+   "ans": "Relative frequency of an event = (number of times the event occurs) ÷ (total number of trials). It is an estimate of the probability of the event.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 13 Q2(i)"
   }
  ],
  "long": [
@@ -4137,6 +8303,283 @@
    "q": "The weekly wages (Rs. thousands) of 7 workers are 12, 15, 14, 13, 60, 15, 16. Find the mean and the median, and say which better represents a typical wage.",
    "ans": "Mean = 145/7 ≈ 20.71; median (12, 13, 14, 15, 15, 16, 60) = 15. The median is better: the one high wage of 60 pulls the mean up.",
    "status": "draft"
+  },
+  {
+   "id": "M9-C1-LA05",
+   "ch": 1,
+   "sec": "1.1.5",
+   "page": 20,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "If a = 4/3, b = 5/2 and c = 7/4, verify the associative property of real numbers with respect to addition and multiplication.",
+   "ans": "Addition: (a + b) + c = (4/3 + 5/2) + 7/4 = 23/6 + 7/4 = 67/12; a + (b + c) = 4/3 + (5/2 + 7/4) = 4/3 + 17/4 = 67/12 ✓. Multiplication: (ab)c = (10/3)(7/4) = 35/6; a(bc) = (4/3)(35/8) = 35/6 ✓.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q3",
+   "rem": true
+  },
+  {
+   "id": "M9-C2-LA03",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 36,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In 2016 the population of a country was 22 million and it was growing at 2.5% per year. The population after t years is p(t) = 22(1.025)ᵗ. In which year will the population reach 35 million (to the nearest year)?",
+   "ans": "35 = 22(1.025)ᵗ → (1.025)ᵗ = 35/22 → t = log(35/22)/log 1.025 = 0.2017/0.01072 ≈ 18.8 ≈ 19 years. The population reaches 35 million in about 2016 + 19 = 2035.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 2 Q10",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-LA04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Verify (i) associativity of union (ii) associativity of intersection (iii) distributivity of union over intersection (iv) distributivity of intersection over union, for A = {1, 2, 3, 4}, B = {3, 4, 5, 6, 7, 8} and C = {5, 6, 7, 9, 10}.",
+   "ans": "(i) A ∪ B = {1, …, 8}, (A ∪ B) ∪ C = {1, …, 10}; B ∪ C = {3, …, 10}, A ∪ (B ∪ C) = {1, …, 10} ✓. (ii) A ∩ B = {3, 4}, (A ∩ B) ∩ C = ∅; B ∩ C = {5, 6, 7}, A ∩ (B ∩ C) = ∅ ✓. (iii) A ∪ (B ∩ C) = {1, 2, 3, 4, 5, 6, 7}; A ∪ C = {1, 2, 3, 4, 5, 6, 7, 9, 10}, (A ∪ B) ∩ (A ∪ C) = {1, 2, 3, 4, 5, 6, 7} ✓. (iv) A ∩ (B ∪ C) = {3, 4}; A ∩ C = ∅, (A ∩ B) ∪ (A ∩ C) = {3, 4} ✓.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q6(a)",
+   "bp": [
+    "2026M-G2"
+   ]
+  },
+  {
+   "id": "M9-C3-LA05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Verify (i) associativity of union (ii) associativity of intersection (iii) distributivity of union over intersection (iv) distributivity of intersection over union, for A = N, B = Z and C = Q.",
+   "ans": "N ⊂ Z ⊂ Q. (i) (N ∪ Z) ∪ Q = Z ∪ Q = Q; N ∪ (Z ∪ Q) = N ∪ Q = Q ✓. (ii) (N ∩ Z) ∩ Q = N ∩ Q = N; N ∩ (Z ∩ Q) = N ∩ Z = N ✓. (iii) N ∪ (Z ∩ Q) = N ∪ Z = Z; (N ∪ Z) ∩ (N ∪ Q) = Z ∩ Q = Z ✓. (iv) N ∩ (Z ∪ Q) = N ∩ Q = N; (N ∩ Z) ∪ (N ∩ Q) = N ∪ N = N ✓.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q6(c)"
+  },
+  {
+   "id": "M9-C3-LA06",
+   "ch": 3,
+   "sec": "3.2.3",
+   "page": 64,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "In a class of 180 students, 120 passed mathematics, 90 passed science and 60 passed both. Find how many students passed (i) either subject (ii) neither subject (iii) science but not mathematics, and (iv) how many failed science.",
+   "ans": "(i) n(M ∪ S) = 120 + 90 − 60 = 150. (ii) 180 − 150 = 30. (iii) 90 − 60 = 30. (iv) 180 − 90 = 90 failed science.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q15",
+   "rem": true
+  },
+  {
+   "id": "M9-C4-LA03",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "hard",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Factorize: (x + 3)(x + 4)(x + 5)(x + 6) − 360",
+   "ans": "(x² + 9x + 18)(x² + 9x + 20) − 360; with t = x² + 9x: t² + 38t + 360 − 360 = t(t + 38) = x(x + 9)(x² + 9x + 38).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(viii)",
+   "bp": [
+    "2026SW-G1"
+   ]
+  },
+  {
+   "id": "M9-C1-LB03",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 20,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Salma invested Rs. 3,50,000 in a bank, which paid simple profit at the rate of 7¼% per annum. After 2 years, the rate was increased to 8% per annum. Find the amount she had at the end of 7 years.",
+   "ans": "First 2 years: 350000 × 7.25/100 × 2 = Rs. 50750. Next 5 years: 350000 × 8/100 × 5 = Rs. 140000. Amount = 350000 + 50750 + 140000 = Rs. 5,40,750.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 1 Q10",
+   "rem": true
+  },
+  {
+   "id": "M9-C3-LB03",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Verify (i) associativity of union (ii) associativity of intersection (iii) distributivity of union over intersection (iv) distributivity of intersection over union, for A = ∅, B = {0} and C = {0, 1, 2}.",
+   "ans": "(i) (A ∪ B) ∪ C = {0} ∪ {0, 1, 2} = {0, 1, 2}; A ∪ (B ∪ C) = ∅ ∪ {0, 1, 2} = {0, 1, 2} ✓. (ii) A ∩ anything = ∅, so both sides are ∅ ✓. (iii) A ∪ (B ∩ C) = ∅ ∪ {0} = {0}; (A ∪ B) ∩ (A ∪ C) = {0} ∩ {0, 1, 2} = {0} ✓. (iv) A ∩ (B ∪ C) = ∅; (A ∩ B) ∪ (A ∩ C) = ∅ ∪ ∅ = ∅ ✓.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q6(b)",
+   "bp": [
+    "2026DGK-G2",
+    "2026BWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C3-LB04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 63,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Verify De Morgan's laws for the sets U = {1, 2, 3, …, 20}, A = {2, 4, 6, …, 20} and B = {1, 3, 5, …, 19}.",
+   "ans": "A ∪ B = U, so (A ∪ B)′ = ∅. A′ = B and B′ = A, so A′ ∩ B′ = B ∩ A = ∅ ✓. A ∩ B = ∅, so (A ∩ B)′ = U; A′ ∪ B′ = B ∪ A = U ✓.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 3 Q7",
+   "bp": [
+    "2026SG-G2",
+    "2026RWP-G2"
+   ]
+  },
+  {
+   "id": "M9-C4-LB04",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 81,
+   "diff": "hard",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Factorize: (x² + 6x + 3)(x² + 6x − 9) + 36",
+   "ans": "With t = x² + 6x: (t + 3)(t − 9) + 36 = t² − 6t + 9 = (t − 3)² = (x² + 6x − 3)².",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 4 Q2(ix)"
+  },
+  {
+   "id": "M9-C5-LA04",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 96,
+   "diff": "easy",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Find the solution region of the system by shading: 3x + 2y ≥ 3, 3x − 4y ≤ 12",
+   "ans": "Line 3x + 2y = 3 through (1, 0), (0, 3/2): shade away from the origin. Line 3x − 4y = 12 through (4, 0), (0, −3): shade the origin side. They meet at (2, −3/2); the common part is the solution region.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q3(i)",
+   "rem": true
+  },
+  {
+   "id": "M9-C5-LA05",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 96,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Maximize g(x, y) = x + 4y subject to the constraints x + y ≤ 4, x ≥ 0, y ≥ 0.",
+   "ans": "Corners: (0, 0), (4, 0), (0, 4). g = 0, 4, 16. Maximum value 16 at (0, 4).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q4",
+   "rem": true
+  },
+  {
+   "id": "M9-C5-LB03",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 96,
+   "diff": "easy",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Find the solution region of the system by shading: x + 2y ≤ 6, 2x + y ≤ 4",
+   "ans": "Line x + 2y = 6 through (6, 0), (0, 3); line 2x + y = 4 through (2, 0), (0, 4). Shade the origin side of both; they meet at (2/3, 8/3); the common part is the solution region.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q3(ii)",
+   "rem": true
+  },
+  {
+   "id": "M9-C5-LB04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 96,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "numerical",
+   "q": "Minimize f(x, y) = 3x + 5y subject to the constraints x + 3y ≥ 3, x + y ≥ 2, x ≥ 0, y ≥ 0.",
+   "ans": "Corners of the unbounded feasible region: (3, 0), (3/2, 1/2) and (0, 2). f = 9, 7, 10. Minimum value 7 at (3/2, 1/2).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 5 Q5",
+   "rem": true
+  },
+  {
+   "id": "M9-C12-LA04",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Weights (lb) of 40 people: 138, 164, 150, 132, 144, 125, 149, 157, 146, 158, 140, 147, 136, 148, 152, 144, 168, 126, 138, 176, 163, 119, 154, 165, 146, 173, 142, 147, 135, 153, 140, 135, 161, 145, 135, 142, 150, 156, 145, 128. (i) Make a frequency table with class size 10 (ii) draw a histogram (iii) draw a frequency polygon.",
+   "ans": "(i) 119–128: 4, 129–138: 7, 139–148: 13, 149–158: 9, 159–168: 5, 169–178: 2 (total 40). (ii) Draw bars on the boundaries 118.5, 128.5, …, 178.5 with these heights. (iii) Join the midpoints 123.5, 133.5, 143.5, 153.5, 163.5, 173.5 of the bar tops, adding 113.5 and 183.5 with frequency 0.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q3"
+  },
+  {
+   "id": "M9-C12-LA05",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 242,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a histogram and a frequency polygon for: 5–9: 1, 10–14: 8, 15–19: 18, 20–24: 11, 25–29: 2, 30–34: 5.",
+   "ans": "Class boundaries 4.5, 9.5, …, 34.5; bar heights 1, 8, 18, 11, 2, 5. Join the midpoints 7, 12, 17, 22, 27, 32 of the bar tops, adding 2 and 37 with frequency 0.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q6"
+  },
+  {
+   "id": "M9-C12-LB03",
+   "ch": 12,
+   "sec": "12.1",
+   "page": 241,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Draw a histogram and a frequency polygon on it for the weights: 50–56: 25, 57–59: 32, 60–64: 40, 65–72: 30, 73–75: 15, 76–80: 8 (unequal classes).",
+   "ans": "Widths 7, 3, 5, 8, 3, 5, so heights (frequency ÷ width) are 3.57, 10.67, 8, 3.75, 5, 1.6. Draw bars on the boundaries 49.5, 56.5, 59.5, 64.5, 72.5, 75.5, 80.5 and join the midpoints of the bar tops for the polygon.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Review 12 Q4"
   }
  ]
 }
