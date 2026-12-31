@@ -2604,6 +2604,2239 @@
    "a": 3,
    "why": "Flowering plants.",
    "status": "draft"
+  },
+  {
+   "id": "B9-C1-M16",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "Which branch of biology focuses on the structure and function of cells?",
+   "o": [
+    "Cytology",
+    "Histology",
+    "Microbiology",
+    "Ecology"
+   ],
+   "a": 0,
+   "why": "Cytology is the study of the structure and function of cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.1",
+   "bp": [
+    "2026-SAH-G1"
+   ]
+  },
+  {
+   "id": "B9-C1-M17",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "Which branch of biology studies the processes of heredity and variation?",
+   "o": [
+    "Ecology",
+    "Anatomy",
+    "Embryology",
+    "Genetics"
+   ],
+   "a": 3,
+   "why": "Genetics is the study of genes, heredity and variation.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.2"
+  },
+  {
+   "id": "B9-C1-M18",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "Insulin made through bacteria is an example of the technique of:",
+   "o": [
+    "Parasitology",
+    "Histology",
+    "Biochemistry",
+    "Biotechnology"
+   ],
+   "a": 3,
+   "why": "Biotechnology uses living things such as bacteria to make useful products like insulin.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.3"
+  },
+  {
+   "id": "B9-C1-M19",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "\"The heart pumps blood, the stomach digests food and the kidneys excrete wastes.\" This statement comes from:",
+   "o": [
+    "Physiology",
+    "Morphology",
+    "Anatomy",
+    "Histology"
+   ],
+   "a": 0,
+   "why": "The statement describes the functions of organs, which is physiology.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.4"
+  },
+  {
+   "id": "B9-C1-M20",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 22,
+   "diff": "easy",
+   "q": "Which branch of biology involves the study of classification?",
+   "o": [
+    "Physiology",
+    "Palaeontology",
+    "Biogeography",
+    "Taxonomy"
+   ],
+   "a": 3,
+   "why": "Taxonomy is the study of the naming and classification of organisms.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.5"
+  },
+  {
+   "id": "B9-C1-M21",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 22,
+   "diff": "medium",
+   "q": "Which step comes between making a hypothesis and doing experiments?",
+   "o": [
+    "Making deductions",
+    "Analysing data",
+    "Summarizing results",
+    "Making observations"
+   ],
+   "a": 0,
+   "why": "After a hypothesis is made, its logical consequences (deductions) are drawn and then tested by experiments.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.6"
+  },
+  {
+   "id": "B9-C1-M22",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which is NOT a characteristic of the scientific method?",
+   "o": [
+    "It requires rigorous testing",
+    "It involves formulating hypotheses",
+    "The hypothesis will always be correct",
+    "It relies on evidence"
+   ],
+   "a": 2,
+   "why": "A hypothesis may be proved wrong by experiments; it is not always correct.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.7"
+  },
+  {
+   "id": "B9-C1-M23",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which is the correct sequence of steps of the scientific method?",
+   "o": [
+    "Observations - hypothesis - law - theory",
+    "Observations - hypothesis - deduction - experiments",
+    "Hypothesis - observations - deduction - experiments",
+    "Law - theory - deduction - observations"
+   ],
+   "a": 1,
+   "why": "A scientist observes, makes a hypothesis, draws deductions and then tests them by experiments.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.8"
+  },
+  {
+   "id": "B9-C1-M24",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 23,
+   "diff": "medium",
+   "q": "People who slept near a smoky fire had less chance of suffering from malaria. Why?",
+   "o": [
+    "Smoke kills Plasmodium in their blood",
+    "Fire increases the temperature and Plasmodium are killed in the air",
+    "Mosquitoes cannot tolerate smoke and are repelled",
+    "Smoke kills Plasmodium present in mosquitoes"
+   ],
+   "a": 2,
+   "why": "Smoke keeps mosquitoes away, so fewer bites spread Plasmodium.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.9",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-M25",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 23,
+   "diff": "medium",
+   "q": "Experiments are very important in the scientific method because a researcher:",
+   "o": [
+    "Is sure that he will prove the hypotheses",
+    "Always gets correct results",
+    "Disproves many hypotheses and gets some hypothesis proved",
+    "Gets a chance to work in the laboratory"
+   ],
+   "a": 2,
+   "why": "Experiments test hypotheses: many are rejected and some are supported.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.10",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-M19",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 38,
+   "diff": "easy",
+   "q": "Which taxonomic rank represents the broadest rank?",
+   "o": [
+    "Domain",
+    "Kingdom",
+    "Species",
+    "Genus"
+   ],
+   "a": 0,
+   "why": "Domain is the highest and broadest taxonomic rank.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.1",
+   "bp": [
+    "2026-DGK-G2",
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-M20",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 38,
+   "diff": "easy",
+   "q": "Which characteristic is unique to organisms in domain Archaea?",
+   "o": [
+    "Lack of ribosomes",
+    "Cell walls made of peptidoglycan",
+    "Presence of a nucleus",
+    "Ability to live in extreme environments"
+   ],
+   "a": 3,
+   "why": "Many archaea live in extreme places such as hot springs and very salty water.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.2"
+  },
+  {
+   "id": "B9-C2-M21",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 38,
+   "diff": "medium",
+   "q": "Which is NOT related to bacteria?",
+   "o": [
+    "Their cell wall is made of peptidoglycan",
+    "Most are heterotrophic",
+    "They do not have a nucleus",
+    "They have chlorophyll in their chloroplasts"
+   ],
+   "a": 3,
+   "why": "Bacteria are prokaryotes and have no chloroplasts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.3"
+  },
+  {
+   "id": "B9-C2-M22",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 38,
+   "diff": "easy",
+   "q": "Which of these belongs to domain Eukarya?",
+   "o": [
+    "Escherichia coli",
+    "None of these",
+    "Coronavirus",
+    "Yeast"
+   ],
+   "a": 3,
+   "why": "Yeast is a fungus with eukaryotic cells; E. coli is a bacterium and a virus has no cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.4"
+  },
+  {
+   "id": "B9-C2-M23",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 38,
+   "diff": "easy",
+   "q": "Which key characteristic distinguishes eukaryotic cells from prokaryotic cells?",
+   "o": [
+    "Smaller size",
+    "Presence of a nucleus",
+    "Absence of ribosomes",
+    "Lack of a cell wall"
+   ],
+   "a": 1,
+   "why": "Eukaryotic cells have a true nucleus bounded by a nuclear envelope.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.5"
+  },
+  {
+   "id": "B9-C2-M24",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 38,
+   "diff": "easy",
+   "q": "Which kingdom includes organisms that are primarily unicellular, eukaryotic and often heterotrophic?",
+   "o": [
+    "Plantae",
+    "Protista",
+    "Archaea",
+    "Fungi"
+   ],
+   "a": 1,
+   "why": "Protists are mostly unicellular eukaryotes; many are heterotrophs such as Amoeba.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.6"
+  },
+  {
+   "id": "B9-C2-M25",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 39,
+   "diff": "medium",
+   "q": "Why are fungi included in heterotrophic organisms?",
+   "o": [
+    "They absorb nutrients",
+    "They cannot prepare their food",
+    "They reproduce by spores",
+    "They have chitin in their cell wall"
+   ],
+   "a": 1,
+   "why": "Fungi have no chlorophyll, so they cannot make their own food.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.7",
+   "bp": [
+    "2026-RWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-M26",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 39,
+   "diff": "easy",
+   "q": "Why is it impossible to classify viruses within the traditional biological kingdoms?",
+   "o": [
+    "They lack cellular structure and organelles",
+    "They are smaller than bacteria",
+    "They cannot perform photosynthesis",
+    "They are parasites"
+   ],
+   "a": 0,
+   "why": "Viruses are acellular: they have no cells or organelles.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-M27",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 39,
+   "diff": "easy",
+   "q": "Which is the correct way of writing the scientific name of humans?",
+   "o": [
+    "Homo Sapiens",
+    "homo sapiens",
+    "Homo sapiens (not in italics)",
+    "Homo sapiens (in italics)"
+   ],
+   "a": 3,
+   "why": "The genus starts with a capital letter, the species name is small, and the whole name is printed in italics.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.9",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-M28",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 39,
+   "diff": "easy",
+   "q": "Which information can you get if you know the scientific name of an organism?",
+   "o": [
+    "Class and species",
+    "Kingdom and phylum",
+    "Phylum and genus",
+    "Genus and species"
+   ],
+   "a": 3,
+   "why": "A scientific name has two parts: the genus name and the species name.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.10",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-M17",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "The process of cellular respiration occurs in:",
+   "o": [
+    "Ribosomes",
+    "Mitochondria",
+    "Nucleus",
+    "Golgi apparatus"
+   ],
+   "a": 1,
+   "why": "Aerobic respiration that releases energy takes place in mitochondria.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.1"
+  },
+  {
+   "id": "B9-C3-M18",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "The smooth endoplasmic reticulum is primarily involved in the synthesis of:",
+   "o": [
+    "Lipids",
+    "Nucleic acids",
+    "Carbohydrates",
+    "Proteins"
+   ],
+   "a": 0,
+   "why": "SER has no ribosomes and makes lipids; RER makes proteins.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.2"
+  },
+  {
+   "id": "B9-C3-M19",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "Ribosomes are composed of:",
+   "o": [
+    "Carbohydrates and lipids",
+    "DNA and protein",
+    "RNA and carbohydrates",
+    "RNA and protein"
+   ],
+   "a": 3,
+   "why": "Ribosomes are made of ribosomal RNA and proteins.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.3"
+  },
+  {
+   "id": "B9-C3-M20",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "The primary function of ribosomes is:",
+   "o": [
+    "Energy production",
+    "DNA synthesis",
+    "Lipid synthesis",
+    "Protein synthesis"
+   ],
+   "a": 3,
+   "why": "Ribosomes are the sites of protein synthesis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.4",
+   "rem": true,
+   "bp": [
+    "2026-SGD-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-M21",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "Which organelle is involved in packaging and modifying proteins?",
+   "o": [
+    "Golgi apparatus",
+    "Mitochondria",
+    "Nucleus",
+    "Endoplasmic reticulum"
+   ],
+   "a": 0,
+   "why": "The Golgi apparatus modifies, packs and sends out proteins in vesicles.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.5",
+   "bp": [
+    "2026-RWP-G1",
+    "2026-GUJ-G1",
+    "2026-FSD-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-M22",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "Which organelle is responsible for breaking down waste materials?",
+   "o": [
+    "Mitochondria",
+    "Golgi apparatus",
+    "Lysosome",
+    "Nucleus"
+   ],
+   "a": 2,
+   "why": "Lysosomes contain digestive enzymes that break down wastes and worn-out parts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.6",
+   "bp": [
+    "2026-DGK-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-M23",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 60,
+   "diff": "easy",
+   "q": "Which structure is involved in maintaining cell shape?",
+   "o": [
+    "Lysosome",
+    "Centrioles",
+    "Cytoskeleton",
+    "Nucleus"
+   ],
+   "a": 2,
+   "why": "The cytoskeleton (microtubules and filaments) supports the cell and keeps its shape.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.7",
+   "bp": [
+    "2026-RWP-G2",
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-M24",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "Which specialized region of the nucleus is responsible for ribosome assembly?",
+   "o": [
+    "Nuclear envelope",
+    "Chromatin",
+    "Nucleolus",
+    "Nucleoplasm"
+   ],
+   "a": 2,
+   "why": "The nucleolus makes ribosomal RNA and assembles ribosome subunits. (The book prints \"Chromatin\" twice in the options.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.8",
+   "bp": [
+    "2026-SGD-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-M25",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "The main function of nuclear pores is:",
+   "o": [
+    "Control of the pH of the cell",
+    "Regulation of cell division",
+    "Protein synthesis",
+    "Control of the transport of molecules"
+   ],
+   "a": 3,
+   "why": "Nuclear pores control the movement of molecules such as RNA and proteins in and out of the nucleus.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.9"
+  },
+  {
+   "id": "B9-C3-M26",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "Which is found in animal cells and helps in cell division?",
+   "o": [
+    "Centriole",
+    "Cell membrane",
+    "Vacuole",
+    "Plasmodesma"
+   ],
+   "a": 0,
+   "why": "Centrioles help form the spindle during cell division in animal cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.10",
+   "bp": [
+    "2026-G2",
+    "2022-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-M27",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "Which plays a crucial role in energy production?",
+   "o": [
+    "Mitochondria",
+    "Golgi apparatus",
+    "Endoplasmic reticulum",
+    "Lysosomes"
+   ],
+   "a": 0,
+   "why": "Mitochondria release energy (ATP) by respiration.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.11",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-M28",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 61,
+   "diff": "easy",
+   "q": "In a multicellular plant, which cell type is responsible for the production of glucose?",
+   "o": [
+    "Mesophyll",
+    "Phloem",
+    "Epidermal",
+    "Xylem"
+   ],
+   "a": 0,
+   "why": "Mesophyll cells of the leaf have many chloroplasts and make glucose by photosynthesis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.12"
+  },
+  {
+   "id": "B9-C3-M29",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "medium",
+   "q": "Which organelle can double its number by itself?",
+   "o": [
+    "Ribosomes",
+    "Golgi apparatus",
+    "Mitochondria",
+    "Lysosomes"
+   ],
+   "a": 2,
+   "why": "Mitochondria have their own DNA and ribosomes and divide by themselves.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.13"
+  },
+  {
+   "id": "B9-C3-M30",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "Which is present on the surface of rough endoplasmic reticulum?",
+   "o": [
+    "Ribosomes",
+    "Mitochondria",
+    "Lysosomes",
+    "Vacuoles"
+   ],
+   "a": 0,
+   "why": "RER looks rough because ribosomes are attached to its surface.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.14",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-M16",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 77,
+   "diff": "easy",
+   "q": "In which phase of the cell cycle does maximum growth occur in the cell?",
+   "o": [
+    "S phase",
+    "G2 phase",
+    "G1 phase",
+    "M phase"
+   ],
+   "a": 2,
+   "why": "In G1 the cell grows the most and makes proteins and organelles.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.1",
+   "bp": [
+    "2026-SGD-G2"
+   ]
+  },
+  {
+   "id": "B9-C4-M17",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 77,
+   "diff": "easy",
+   "q": "In which phase of the cell cycle do the chromosomes duplicate?",
+   "o": [
+    "G1 phase",
+    "S phase",
+    "Mitosis",
+    "G2 phase"
+   ],
+   "a": 1,
+   "why": "DNA is copied in the S (synthesis) phase, so each chromosome gets two chromatids.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.2",
+   "bp": [
+    "2026-RWP-G2",
+    "2026-GUJ-G2"
+   ]
+  },
+  {
+   "id": "B9-C4-M18",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 77,
+   "diff": "easy",
+   "q": "Which is NOT a characteristic of mitosis?",
+   "o": [
+    "It occurs in somatic cells",
+    "It results in genetically identical daughter cells",
+    "The chromosome number is halved in daughter cells",
+    "It results in the formation of two daughter cells"
+   ],
+   "a": 2,
+   "why": "Mitosis keeps the chromosome number the same; meiosis halves it.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-M19",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 77,
+   "diff": "easy",
+   "q": "At which stage of mitosis do chromosomes line up in the centre?",
+   "o": [
+    "Anaphase",
+    "Prophase",
+    "Metaphase",
+    "Telophase"
+   ],
+   "a": 2,
+   "why": "In metaphase the chromosomes line up at the equator (metaphase plate).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.4"
+  },
+  {
+   "id": "B9-C4-M20",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 77,
+   "diff": "easy",
+   "q": "If you observe a cell in which the nuclear membrane is reforming around two sets of chromosomes, which stage is it?",
+   "o": [
+    "Telophase",
+    "Prophase",
+    "Metaphase",
+    "Anaphase"
+   ],
+   "a": 0,
+   "why": "In telophase a nuclear envelope forms again around each set of chromosomes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.5"
+  },
+  {
+   "id": "B9-C4-M21",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 77,
+   "diff": "easy",
+   "q": "How does the centrosome contribute to mitosis?",
+   "o": [
+    "It duplicates organelles",
+    "It forms the nuclear envelope",
+    "It initiates DNA replication",
+    "It makes the mitotic spindle"
+   ],
+   "a": 3,
+   "why": "The centrosome (with centrioles) organizes the spindle fibres.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.6"
+  },
+  {
+   "id": "B9-C4-M22",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 77,
+   "diff": "medium",
+   "q": "Centrosomes make the mitotic spindle in:",
+   "o": [
+    "All of these",
+    "Prokaryotic cells",
+    "Plant cells",
+    "Animal cells"
+   ],
+   "a": 3,
+   "why": "Animal cells have centrosomes with centrioles; plant cells form the spindle without them.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.7"
+  },
+  {
+   "id": "B9-C4-M23",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "hard",
+   "q": "An organism has 4 pairs of chromosomes. After meiosis-I, how many chromosomes and chromatids will each daughter cell have?",
+   "o": [
+    "8 chromosomes and 16 chromatids",
+    "4 chromosomes and 4 chromatids",
+    "8 chromosomes and 8 chromatids",
+    "4 chromosomes and 8 chromatids"
+   ],
+   "a": 3,
+   "why": "Meiosis-I separates homologous pairs: 8 become 4 chromosomes, each still with two chromatids, so 8 chromatids.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-M24",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "easy",
+   "q": "Which event is unique to meiosis but not mitosis?",
+   "o": [
+    "Crossing over",
+    "Chromosome alignment",
+    "DNA replication",
+    "Nuclear division"
+   ],
+   "a": 0,
+   "why": "Crossing over between homologous chromosomes happens only in prophase-I of meiosis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.9"
+  },
+  {
+   "id": "B9-C4-M25",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "medium",
+   "q": "Why is meiosis-II necessary after meiosis-I?",
+   "o": [
+    "To replicate chromosomes",
+    "To ensure genetic recombination",
+    "To reduce the chromosome number",
+    "To separate sister chromatids"
+   ],
+   "a": 3,
+   "why": "Meiosis-II separates the sister chromatids of each chromosome, like mitosis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.10"
+  },
+  {
+   "id": "B9-C5-M13",
+   "ch": 5,
+   "sec": "5.1R",
+   "page": 90,
+   "diff": "medium",
+   "q": "A higher level of organization exhibits emergent properties when:",
+   "o": [
+    "The individual parts are more important than the whole",
+    "Its parts function independently",
+    "Its parts interact to perform more functions",
+    "The sum of its parts is greater than the whole"
+   ],
+   "a": 2,
+   "why": "Emergent properties arise when parts interact and can do more together than separately.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-M14",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 90,
+   "diff": "easy",
+   "q": "Which shows the levels of organization from simplest to most complex?",
+   "o": [
+    "Tissue → Cell → Organelle → Organ → Organ system",
+    "Organ system → Tissue → Cell → Organelle → Organ",
+    "Organelle → Cell → Tissue → Organ → Organ system",
+    "Cell → Organ → Tissue → Organelle → Organ system"
+   ],
+   "a": 2,
+   "why": "Organelles make cells, cells make tissues, tissues make organs and organs make organ systems.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.2"
+  },
+  {
+   "id": "B9-C5-M15",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 90,
+   "diff": "medium",
+   "q": "At which level does gas exchange occur between the body and the environment?",
+   "o": [
+    "Cellular level in alveolar cells",
+    "Organelle level in mitochondria",
+    "Tissue level in epithelial tissues",
+    "Organ system level in the respiratory system"
+   ],
+   "a": 3,
+   "why": "Gas exchange with the environment is the job of the respiratory system as a whole.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-M16",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 90,
+   "diff": "easy",
+   "q": "The epithelial tissue in the stomach wall is responsible for producing:",
+   "o": [
+    "Mucus",
+    "Hydrochloric acid",
+    "All of these",
+    "Pepsinogen"
+   ],
+   "a": 2,
+   "why": "Gastric glands in the epithelium secrete mucus, pepsinogen and hydrochloric acid.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.4"
+  },
+  {
+   "id": "B9-C5-M17",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 90,
+   "diff": "medium",
+   "q": "In the wall of the stomach, which tissue also contains blood vessels and nerves?",
+   "o": [
+    "Epithelial tissue",
+    "Outer connective tissue",
+    "Inner connective tissue",
+    "Muscle tissue"
+   ],
+   "a": 2,
+   "why": "The inner connective tissue (submucosa) carries blood vessels and nerves.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.5"
+  },
+  {
+   "id": "B9-C5-M18",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 90,
+   "diff": "easy",
+   "q": "In a leaf, which tissue is responsible for photosynthesis?",
+   "o": [
+    "Mesophyll",
+    "Phloem",
+    "Epidermis",
+    "Xylem"
+   ],
+   "a": 0,
+   "why": "Mesophyll cells have many chloroplasts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.6"
+  },
+  {
+   "id": "B9-C5-M19",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 91,
+   "diff": "easy",
+   "q": "The primary function of xylem tissue in a leaf is to:",
+   "o": [
+    "transport sugars to other parts of the plant",
+    "transport water to the parts of the leaf",
+    "synthesize chlorophyll",
+    "control the opening and closing of stomata"
+   ],
+   "a": 1,
+   "why": "Xylem carries water and minerals; phloem carries sugars.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.7",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-M20",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 91,
+   "diff": "easy",
+   "q": "Which is a function of the human skeletal system?",
+   "o": [
+    "Filtering blood to remove waste products",
+    "Removing carbon dioxide from the blood",
+    "Storing minerals and producing blood cells",
+    "Breaking down food for energy"
+   ],
+   "a": 2,
+   "why": "Bones store calcium and phosphorus, and bone marrow makes blood cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.8"
+  },
+  {
+   "id": "B9-C5-M21",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 91,
+   "diff": "easy",
+   "q": "Which structures are responsible for the transport of food in the plant body?",
+   "o": [
+    "Phloem tissue",
+    "Spongy mesophyll",
+    "Palisade mesophyll",
+    "Xylem tissue"
+   ],
+   "a": 0,
+   "why": "Phloem carries food (sugar) from leaves to other parts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.9"
+  },
+  {
+   "id": "B9-C5-M22",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 91,
+   "diff": "easy",
+   "q": "In a plant, the primary function of the flower is:",
+   "o": [
+    "Transporting water and minerals",
+    "Supporting leaf growth",
+    "Regulating gas exchange",
+    "Facilitating reproduction through pollination"
+   ],
+   "a": 3,
+   "why": "The flower is the reproductive organ of a flowering plant.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.10"
+  },
+  {
+   "id": "B9-C6-M17",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 106,
+   "diff": "easy",
+   "q": "The primary function of carbohydrates is to:",
+   "o": [
+    "Make membranes",
+    "Act as enzymes",
+    "Provide energy",
+    "Regulate processes"
+   ],
+   "a": 2,
+   "why": "Carbohydrates such as glucose are the main source of energy.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C6-M18",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 106,
+   "diff": "easy",
+   "q": "How will you differentiate between monosaccharides and polysaccharides?",
+   "o": [
+    "Polysaccharides are sweet in taste",
+    "Polysaccharides dissolve easily",
+    "Monosaccharides are present in the plant cell wall",
+    "Monosaccharides are single sugars"
+   ],
+   "a": 3,
+   "why": "Monosaccharides are single sugar units; polysaccharides are long chains, not sweet and mostly insoluble.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.2"
+  },
+  {
+   "id": "B9-C6-M19",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 106,
+   "diff": "easy",
+   "q": "What is true about cellulose?",
+   "o": [
+    "It is soluble in water",
+    "It is sweet in taste",
+    "It is digestible by the human digestive system",
+    "It provides structural support in plants"
+   ],
+   "a": 3,
+   "why": "Cellulose forms the plant cell wall; humans cannot digest it.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.3"
+  },
+  {
+   "id": "B9-C6-M20",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 107,
+   "diff": "easy",
+   "q": "Which protein is involved in oxygen transport?",
+   "o": [
+    "Keratin",
+    "Insulin",
+    "Collagen",
+    "Haemoglobin"
+   ],
+   "a": 3,
+   "why": "Haemoglobin in red blood cells carries oxygen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.4",
+   "bp": [
+    "2026-MUL-G2"
+   ]
+  },
+  {
+   "id": "B9-C6-M21",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 107,
+   "diff": "easy",
+   "q": "Which component of an amino acid determines its unique properties?",
+   "o": [
+    "Amino group",
+    "R group (side group)",
+    "Hydrogen group",
+    "Carboxyl group"
+   ],
+   "a": 1,
+   "why": "All amino acids share the amino and carboxyl groups; the R group differs.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.5"
+  },
+  {
+   "id": "B9-C6-M22",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 107,
+   "diff": "easy",
+   "q": "Which proteins are involved in defence against pathogens?",
+   "o": [
+    "Fibrinogen",
+    "Myosin",
+    "Haemoglobin",
+    "Antibodies"
+   ],
+   "a": 3,
+   "why": "Antibodies recognize and destroy germs.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.6",
+   "bp": [
+    "2026-GUJ-G1"
+   ]
+  },
+  {
+   "id": "B9-C6-M23",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 107,
+   "diff": "easy",
+   "q": "What are the units of most lipids?",
+   "o": [
+    "Amino acids",
+    "Fatty acids and glycerol",
+    "Nucleotides",
+    "Simple sugars"
+   ],
+   "a": 1,
+   "why": "Fats and oils are made of glycerol and fatty acids.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.7",
+   "bp": [
+    "2026-RWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C6-M24",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 107,
+   "diff": "easy",
+   "q": "How do unsaturated fatty acids differ from saturated fatty acids?",
+   "o": [
+    "They are solid at room temperature",
+    "They are found only in animal fats",
+    "They have more hydrogen atoms",
+    "They contain double bonds in their hydrocarbon chains"
+   ],
+   "a": 3,
+   "why": "Unsaturated fatty acids have one or more C=C double bonds.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C6-M25",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 107,
+   "diff": "medium",
+   "q": "Which is NOT a function of proteins?",
+   "o": [
+    "Carry genetic information",
+    "Fight against pathogens",
+    "Transport oxygen in the blood",
+    "Help in digesting food"
+   ],
+   "a": 0,
+   "why": "Genetic information is carried by nucleic acids (DNA), not proteins.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.9"
+  },
+  {
+   "id": "B9-C6-M26",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 108,
+   "diff": "easy",
+   "q": "Which components make up a nucleotide?",
+   "o": [
+    "Protein, sugar, base",
+    "Sugar, phosphate, nitrogenous base",
+    "Fatty acid, phosphate, base",
+    "Amino acid, sugar, base"
+   ],
+   "a": 1,
+   "why": "A nucleotide = a pentose sugar + a phosphate group + a nitrogenous base.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.10",
+   "bp": [
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C6-M27",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 108,
+   "diff": "easy",
+   "q": "Which nitrogenous base is found in RNA but not in DNA?",
+   "o": [
+    "Guanine",
+    "Uracil",
+    "Adenine",
+    "Thymine"
+   ],
+   "a": 1,
+   "why": "RNA has uracil in place of thymine.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.11",
+   "bp": [
+    "2026-SGD-G2",
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "B9-C7-M16",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 117,
+   "diff": "easy",
+   "q": "Primarily, all enzymes are:",
+   "o": [
+    "Lipids",
+    "Nucleic acids",
+    "Proteins",
+    "Carbohydrates"
+   ],
+   "a": 2,
+   "why": "Almost all enzymes are proteins (a few RNA enzymes, ribozymes, are exceptions).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.1",
+   "rem": true,
+   "bp": [
+    "2026-MUL-G1",
+    "2026-BWP-G2",
+    "2023-G1"
+   ]
+  },
+  {
+   "id": "B9-C7-M17",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 117,
+   "diff": "easy",
+   "q": "Which best defines an enzyme?",
+   "o": [
+    "A hormone that regulates metabolism",
+    "A chemical that breaks down food",
+    "A molecule that stores energy",
+    "A protein that speeds up reactions"
+   ],
+   "a": 3,
+   "why": "An enzyme is a biological catalyst, usually a protein, that speeds up chemical reactions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.2"
+  },
+  {
+   "id": "B9-C7-M18",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 117,
+   "diff": "easy",
+   "q": "What can happen if an enzyme is exposed to a temperature higher than its optimal temperature?",
+   "o": [
+    "It will become a substrate itself",
+    "It will speed up the reaction and remain stable",
+    "The enzyme's shape will change, potentially reducing its activity",
+    "Its activity rate will increase"
+   ],
+   "a": 2,
+   "why": "High temperature changes the shape of the active site (denaturation), so activity falls.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.3"
+  },
+  {
+   "id": "B9-C7-M19",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 117,
+   "diff": "easy",
+   "q": "Enzymes are specific in their action because:",
+   "o": [
+    "They are consumed in reactions",
+    "Their active sites fit specific substrates",
+    "They are always proteins",
+    "They work only at high temperatures"
+   ],
+   "a": 1,
+   "why": "The shape of the active site fits only a particular substrate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.4",
+   "rem": true
+  },
+  {
+   "id": "B9-C7-M20",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 117,
+   "diff": "medium",
+   "q": "Prosthetic groups are:",
+   "o": [
+    "Proteins in nature",
+    "Loosely attached with enzymes",
+    "Tightly bound to enzymes",
+    "Required by all enzymes"
+   ],
+   "a": 2,
+   "why": "A prosthetic group is a cofactor that is tightly (covalently) bound to the enzyme; coenzymes are loosely attached.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.5"
+  },
+  {
+   "id": "B9-C7-M21",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 117,
+   "diff": "easy",
+   "q": "How does increasing temperature affect enzyme activity?",
+   "o": [
+    "It increases activity up to a point",
+    "It makes enzymes non-functional",
+    "It always decreases activity",
+    "It has no effect on the enzyme"
+   ],
+   "a": 0,
+   "why": "Activity rises up to the optimum temperature and then falls as the enzyme denatures.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.6"
+  },
+  {
+   "id": "B9-C7-M22",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 118,
+   "diff": "easy",
+   "q": "How does a competitive inhibitor affect enzyme action?",
+   "o": [
+    "It attaches to and blocks the active site",
+    "It blocks the cofactors",
+    "It changes the enzyme's shape",
+    "It attaches with the substrate"
+   ],
+   "a": 0,
+   "why": "A competitive inhibitor looks like the substrate and occupies the active site.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.7"
+  },
+  {
+   "id": "B9-C7-M23",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "medium",
+   "q": "An enzyme works best at pH 7.4. It is placed in an acidic solution with pH 4.0. How will this affect the enzyme?",
+   "o": [
+    "The substrate will become inactive in an acidic environment",
+    "The active site will be modified, reducing substrate binding",
+    "It will catalyse reactions faster due to increased H⁺ ions",
+    "It will gain additional active sites"
+   ],
+   "a": 1,
+   "why": "A pH far from the optimum changes the charges and shape of the active site.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.8"
+  },
+  {
+   "id": "B9-C7-M24",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 118,
+   "diff": "easy",
+   "q": "Which is TRUE according to the induced fit model?",
+   "o": [
+    "The substrate attaches to the enzyme at a site other than the active site",
+    "No shape changes occur in the active site or substrate",
+    "The enzyme's active site changes shape to bind the substrate",
+    "The substrate changes shape to bind to the active site"
+   ],
+   "a": 2,
+   "why": "In the induced fit model the active site moulds itself around the substrate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.9"
+  },
+  {
+   "id": "B9-C7-M25",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "medium",
+   "q": "Which is TRUE about the optimum pH of digestive enzymes?",
+   "o": [
+    "Both work at high pH",
+    "Pepsin works at low pH while trypsin works at high pH",
+    "Both work at low pH",
+    "Pepsin works at high pH while trypsin works at low pH"
+   ],
+   "a": 1,
+   "why": "Pepsin works in the acid of the stomach (about pH 2); trypsin works in the alkaline small intestine (about pH 8).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.10"
+  },
+  {
+   "id": "B9-C8-M15",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 130,
+   "diff": "easy",
+   "q": "When we get energy from ATP, which bonds are broken?",
+   "o": [
+    "C-N bonds",
+    "P-P bonds",
+    "C-O bonds",
+    "C-H bonds"
+   ],
+   "a": 1,
+   "why": "Energy is released when the high-energy bond between phosphate groups breaks.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.1",
+   "bp": [
+    "2026-FSD-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-M16",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 130,
+   "diff": "easy",
+   "q": "The light reactions of photosynthesis occur in:",
+   "o": [
+    "Stroma of chloroplasts",
+    "Cytoplasm of the cell",
+    "Thylakoids of chloroplasts",
+    "Plasma membrane of the cell"
+   ],
+   "a": 2,
+   "why": "Chlorophyll in the thylakoid membranes absorbs light for the light reactions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.2"
+  },
+  {
+   "id": "B9-C8-M17",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 130,
+   "diff": "easy",
+   "q": "Which type of chlorophyll is most common in plants?",
+   "o": [
+    "Chlorophyll b",
+    "Chlorophyll d",
+    "Chlorophyll a",
+    "Chlorophyll c"
+   ],
+   "a": 2,
+   "why": "Chlorophyll a is the main photosynthetic pigment in all plants.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-M18",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 130,
+   "diff": "easy",
+   "q": "Which wavelengths are absorbed to the maximum by chlorophylls?",
+   "o": [
+    "Green and blue",
+    "Only green",
+    "Green and red",
+    "Red and blue"
+   ],
+   "a": 3,
+   "why": "Chlorophylls absorb red and blue light most and reflect green.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.4",
+   "bp": [
+    "2023-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-M19",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 131,
+   "diff": "easy",
+   "q": "When yeast ferments glucose, the products are:",
+   "o": [
+    "Alcohol and water",
+    "CO₂ and H₂O",
+    "Alcohol and CO₂",
+    "Lactic acid"
+   ],
+   "a": 2,
+   "why": "Alcoholic fermentation in yeast gives ethanol and carbon dioxide.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.5"
+  },
+  {
+   "id": "B9-C8-M20",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 131,
+   "diff": "easy",
+   "q": "Where do the dark reactions of photosynthesis occur?",
+   "o": [
+    "Thylakoids of chloroplast",
+    "Cytoplasm",
+    "Stroma of chloroplast",
+    "Outer membrane of chloroplast"
+   ],
+   "a": 2,
+   "why": "The dark reactions (Calvin cycle) take place in the stroma.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.6",
+   "bp": [
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-M21",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 131,
+   "diff": "medium",
+   "q": "Which molecule donates electrons in the light-dependent reactions?",
+   "o": [
+    "NADPH",
+    "Oxygen",
+    "Carbon dioxide",
+    "Water"
+   ],
+   "a": 3,
+   "why": "Water is split (photolysis); its electrons go to chlorophyll and oxygen is released.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.7"
+  },
+  {
+   "id": "B9-C8-M22",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 131,
+   "diff": "medium",
+   "q": "Which process in aerobic respiration produces the most ATP?",
+   "o": [
+    "Electron transport chain",
+    "Glycolysis",
+    "Krebs cycle",
+    "Fermentation"
+   ],
+   "a": 0,
+   "why": "Most ATP (about 32 of 36) is made in the electron transport chain.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.8"
+  },
+  {
+   "id": "B9-C8-M23",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "How many ATP are the net profit from one glucose during anaerobic respiration?",
+   "o": [
+    "2",
+    "4",
+    "36",
+    "12"
+   ],
+   "a": 0,
+   "why": "Glycolysis makes 4 ATP and uses 2, so the net gain is 2 ATP.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.9",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-M24",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "A common byproduct of anaerobic respiration in animal cells is:",
+   "o": [
+    "Carbon dioxide",
+    "Water",
+    "Oxygen",
+    "Lactic acid"
+   ],
+   "a": 3,
+   "why": "Muscle cells short of oxygen make lactic acid.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.10"
+  },
+  {
+   "id": "B9-C9-M18",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 149,
+   "diff": "easy",
+   "q": "Which plant nutrient is required in large amounts?",
+   "o": [
+    "Iron",
+    "Potassium",
+    "Boron",
+    "Zinc"
+   ],
+   "a": 1,
+   "why": "Potassium is a macronutrient; iron, zinc and boron are micronutrients.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.1"
+  },
+  {
+   "id": "B9-C9-M19",
+   "ch": 9,
+   "sec": "9.1R",
+   "page": 149,
+   "diff": "easy",
+   "q": "Which element is required for the formation of chlorophyll?",
+   "o": [
+    "Calcium",
+    "Magnesium",
+    "Phosphorus",
+    "Sulphur"
+   ],
+   "a": 1,
+   "why": "Magnesium is at the centre of the chlorophyll molecule.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-M20",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 149,
+   "diff": "easy",
+   "q": "The primary function of root hairs is:",
+   "o": [
+    "Transport of nutrients",
+    "Storage of food",
+    "Synthesis of proteins",
+    "Increase surface area for absorption"
+   ],
+   "a": 3,
+   "why": "Root hairs give a large surface to absorb water and salts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.3",
+   "bp": [
+    "2022-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-M21",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 149,
+   "diff": "easy",
+   "q": "Root hairs absorb salts from the soil by:",
+   "o": [
+    "Osmosis",
+    "Filtration",
+    "Diffusion",
+    "Active transport"
+   ],
+   "a": 3,
+   "why": "Salts are taken in against the concentration gradient by active transport, using energy.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.4",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-M22",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 149,
+   "diff": "easy",
+   "q": "Water moves from the soil into root cells by:",
+   "o": [
+    "Active transport",
+    "Bulk flow",
+    "Osmosis",
+    "Diffusion"
+   ],
+   "a": 2,
+   "why": "Cell sap of root hairs is more concentrated than soil water, so water enters by osmosis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.5"
+  },
+  {
+   "id": "B9-C9-M23",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 149,
+   "diff": "easy",
+   "q": "Transpiration is regulated by:",
+   "o": [
+    "Mesophyll",
+    "Xylem",
+    "Phloem",
+    "Guard cells"
+   ],
+   "a": 3,
+   "why": "Guard cells open and close the stomata.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.6"
+  },
+  {
+   "id": "B9-C9-M24",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 149,
+   "diff": "easy",
+   "q": "Under which condition is there a high rate of transpiration?",
+   "o": [
+    "High humidity",
+    "Low light intensity",
+    "Waterlogged soil",
+    "Wind"
+   ],
+   "a": 3,
+   "why": "Wind removes moist air from around the leaves, so water evaporates faster.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.7",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-M25",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 150,
+   "diff": "easy",
+   "q": "Which ion plays a role in the opening of stomata?",
+   "o": [
+    "Sodium (Na⁺)",
+    "Magnesium (Mg²⁺)",
+    "Calcium (Ca²⁺)",
+    "Potassium (K⁺)"
+   ],
+   "a": 3,
+   "why": "K⁺ ions enter guard cells, water follows by osmosis and the stoma opens.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.8",
+   "bp": [
+    "2026-G2",
+    "2024-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-M26",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 150,
+   "diff": "easy",
+   "q": "In most plants food is transported in the form of:",
+   "o": [
+    "Starch",
+    "Maltose",
+    "Glucose",
+    "Sucrose"
+   ],
+   "a": 3,
+   "why": "Sugar is carried in phloem as sucrose.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.9",
+   "bp": [
+    "2026-GUJ-G1",
+    "2026-DGK-G1",
+    "2022-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-M27",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 150,
+   "diff": "medium",
+   "q": "Which is TRUE according to the pressure flow mechanism?",
+   "o": [
+    "Movement of food in phloem is due to gravity",
+    "Solutes move from low to high concentration",
+    "Water enters the source, creating pressure",
+    "Water is pulled from the sink"
+   ],
+   "a": 2,
+   "why": "Sugar loaded at the source draws in water by osmosis, building pressure that pushes sap to the sink.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.10"
+  },
+  {
+   "id": "B9-C9-M28",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 150,
+   "diff": "easy",
+   "q": "Succulent organs are present in:",
+   "o": [
+    "Xerophytes",
+    "Hydrophytes",
+    "Halophytes",
+    "Mesophytes"
+   ],
+   "a": 0,
+   "why": "Desert plants (xerophytes) store water in fleshy succulent stems or leaves.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.11"
+  },
+  {
+   "id": "B9-C10-M16",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 163,
+   "diff": "easy",
+   "q": "Which organisms commonly reproduce by binary fission?",
+   "o": [
+    "Yeast",
+    "Bacteria",
+    "Plants",
+    "Rhizopus"
+   ],
+   "a": 1,
+   "why": "Bacteria divide into two by binary fission.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.1"
+  },
+  {
+   "id": "B9-C10-M17",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 163,
+   "diff": "easy",
+   "q": "The primary method of reproduction in yeast is:",
+   "o": [
+    "Spore formation",
+    "Budding",
+    "Binary fission",
+    "Fragmentation"
+   ],
+   "a": 1,
+   "why": "Yeast reproduces mainly by budding.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.2",
+   "bp": [
+    "2026-GUJ-G1"
+   ]
+  },
+  {
+   "id": "B9-C10-M18",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 163,
+   "diff": "medium",
+   "q": "Which is true about spore formation in fungi?",
+   "o": [
+    "Fungi produce spores during sexual reproduction",
+    "Fungi produce two kinds of spores",
+    "Spores can only grow into new fungi in dry environments",
+    "Spores are produced to withstand harsh conditions"
+   ],
+   "a": 3,
+   "why": "Spores have thick walls and survive unfavourable conditions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.3"
+  },
+  {
+   "id": "B9-C10-M19",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 163,
+   "diff": "easy",
+   "q": "What happens in some bacteria during harsh conditions?",
+   "o": [
+    "Creation of a bud that detaches from the cell",
+    "Fusion of two bacterial cells",
+    "Formation of thick-walled endospores",
+    "Splitting of the cell into two identical daughter cells"
+   ],
+   "a": 2,
+   "why": "Some bacteria form resistant endospores in bad conditions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.4",
+   "rem": true,
+   "bp": [
+    "2026-G1"
+   ]
+  },
+  {
+   "id": "B9-C10-M20",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 163,
+   "diff": "easy",
+   "q": "Which is an example of vegetative propagation through runners?",
+   "o": [
+    "Potato",
+    "Onion",
+    "Ginger",
+    "Strawberry"
+   ],
+   "a": 3,
+   "why": "Strawberry spreads by runners (stolons) that root at the nodes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.5",
+   "bp": [
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "B9-C10-M21",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 163,
+   "diff": "easy",
+   "q": "Which plant propagates through tubers?",
+   "o": [
+    "Garlic",
+    "Onion",
+    "Potato",
+    "Ginger"
+   ],
+   "a": 2,
+   "why": "A potato is a stem tuber with eyes (buds) that grow into new plants.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.6",
+   "bp": [
+    "2026-RWP-G2",
+    "2026-RWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C10-M22",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 164,
+   "diff": "easy",
+   "q": "The horizontal aboveground stem which produces leaves and roots at its nodes is:",
+   "o": [
+    "Stolon",
+    "Rhizome",
+    "Bulb",
+    "Corm"
+   ],
+   "a": 0,
+   "why": "A stolon (runner) grows along the ground surface; a rhizome grows under the ground.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.7"
+  },
+  {
+   "id": "B9-C10-M23",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 164,
+   "diff": "easy",
+   "q": "Which does NOT help a plant in vegetative propagation?",
+   "o": [
+    "Rhizome",
+    "Flower",
+    "Corm",
+    "Runner"
+   ],
+   "a": 1,
+   "why": "The flower is for sexual reproduction, not vegetative propagation.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.8"
+  },
+  {
+   "id": "B9-C10-M24",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 164,
+   "diff": "easy",
+   "q": "Which part of the flower is responsible for producing pollen?",
+   "o": [
+    "Ovary",
+    "Stigma",
+    "Anther",
+    "Petal"
+   ],
+   "a": 2,
+   "why": "Pollen grains are made in the pollen sacs of the anther.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.9",
+   "bp": [
+    "2026-SGD-G2"
+   ]
+  },
+  {
+   "id": "B9-C10-M25",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 164,
+   "diff": "easy",
+   "q": "Which is NOT a part of the carpel?",
+   "o": [
+    "Style",
+    "Stigma",
+    "Ovary",
+    "Filament"
+   ],
+   "a": 3,
+   "why": "The filament is part of the stamen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.10",
+   "rem": true
+  },
+  {
+   "id": "B9-C10-M26",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 164,
+   "diff": "medium",
+   "q": "Which structure forms the female gametophyte in flowering plants?",
+   "o": [
+    "Ovule",
+    "Sepal",
+    "Anther",
+    "Pollen grain"
+   ],
+   "a": 0,
+   "why": "The embryo sac (female gametophyte) develops inside the ovule.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.11"
+  },
+  {
+   "id": "B9-C10-M27",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 164,
+   "diff": "easy",
+   "q": "The male gametophyte in flowering plants is known as:",
+   "o": [
+    "Ovary",
+    "Carpel",
+    "Embryo sac",
+    "Pollen grain"
+   ],
+   "a": 3,
+   "why": "The pollen grain is the male gametophyte.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.12"
+  },
+  {
+   "id": "B9-C10-M28",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 165,
+   "diff": "medium",
+   "q": "Which structure is triploid (3n)?",
+   "o": [
+    "Sperm",
+    "Endosperm nucleus",
+    "Fusion nucleus",
+    "Egg"
+   ],
+   "a": 1,
+   "why": "A sperm (n) fuses with the fusion nucleus (2n) to form the triploid endosperm nucleus.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.13"
+  },
+  {
+   "id": "B9-C10-M29",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 165,
+   "diff": "easy",
+   "q": "The embryo sac is formed inside the:",
+   "o": [
+    "Ovule",
+    "Filament",
+    "Anther",
+    "Style"
+   ],
+   "a": 0,
+   "why": "The megaspore in the ovule develops into the embryo sac.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.14"
+  },
+  {
+   "id": "B9-C10-M30",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 165,
+   "diff": "medium",
+   "q": "Double fertilization involves:",
+   "o": [
+    "Fertilization of the egg and the tube cell by two sperms",
+    "Fertilization of the egg by two male gametes",
+    "Fertilization of two eggs in the same embryo sac by two sperms",
+    "Fertilization of the egg and the fusion nucleus by two sperms"
+   ],
+   "a": 3,
+   "why": "One sperm fertilizes the egg (zygote) and the other fuses with the fusion nucleus (endosperm).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 10.15",
+   "bp": [
+    "2026-GUJ-G1"
+   ]
   }
  ],
  "short": [
@@ -4136,6 +6369,1432 @@
    "q": "What is double fertilization?",
    "ans": "One sperm fuses with the egg to form a diploid zygote, and the second sperm fuses with the fusion nucleus to form the triploid endosperm nucleus; it is unique to angiosperms.",
    "status": "draft"
+  },
+  {
+   "id": "B9-C1-S17",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "Define the following branches of Biology: Genetics, Anatomy, Palaeontology, Marine Biology, Pathology.",
+   "ans": "Genetics: the study of genes, heredity and variation. Anatomy: the study of the internal structure of organisms. Palaeontology: the study of fossils. Marine Biology: the study of organisms living in the sea. Pathology: the study of diseases, their causes and effects.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.1",
+   "bp": [
+    "2026-SGD-G2",
+    "2026-SGD-G1",
+    "2026-RWP-G2",
+    "2026-GUJ-G1",
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C1-S18",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "Which branch of Biology involves the study of the development of organisms from fertilization to birth or hatching?",
+   "ans": "Embryology. It studies the development of an embryo from the zygote (fertilization) until birth or hatching.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.2",
+   "bp": [
+    "2026-SGD-G1",
+    "2026-GUJ-G2",
+    "2026-DGK-G2"
+   ]
+  },
+  {
+   "id": "B9-C1-S19",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 23,
+   "diff": "medium",
+   "q": "How is the profession of medicine and surgery different from animal husbandry?",
+   "ans": "Medicine and surgery deal with the diagnosis, treatment and prevention of human diseases. Animal husbandry deals with breeding, feeding and caring for farm animals to get milk, meat, eggs and wool.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-S20",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 23,
+   "diff": "easy",
+   "q": "Differentiate between Morphology and Physiology.",
+   "ans": "Morphology is the study of the form and structure of organisms. Physiology is the study of the functions of the parts of organisms, e.g. how the heart pumps blood.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.4",
+   "bp": [
+    "2026-MUL-G1",
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C1-S21",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 23,
+   "diff": "easy",
+   "q": "What is Computational Biology?",
+   "ans": "Computational biology uses computers, mathematics and statistics to collect, store and analyse biological data, e.g. DNA sequences, and to build models of living systems.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.5",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-S22",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 23,
+   "diff": "medium",
+   "q": "What is the role of observation and experimentation in the scientific method?",
+   "ans": "Observation is the first step: it identifies a problem and gives the facts from which a hypothesis is made. Experiments test the deductions of the hypothesis; their results prove or disprove it.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.6"
+  },
+  {
+   "id": "B9-C2-S18",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 40,
+   "diff": "easy",
+   "q": "What is the term used to describe the variety of organisms in ecosystems?",
+   "ans": "Biodiversity: the variety of organisms (plants, animals and microorganisms) present in different ecosystems.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.1",
+   "rem": true,
+   "bp": [
+    "2026-DGK-G2",
+    "2025-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-S19",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 40,
+   "diff": "easy",
+   "q": "How is biodiversity crucial for humans and for the planet Earth?",
+   "ans": "Biodiversity gives humans food, medicines, wood, fibres and clean air and water. It keeps ecosystems stable: food chains, pollination, recycling of nutrients and control of pests all depend on many kinds of organisms.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-S20",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 40,
+   "diff": "easy",
+   "q": "What are the seven taxonomic ranks used in the Linnaean system?",
+   "ans": "Kingdom, phylum (division in plants), class, order, family, genus and species.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.3",
+   "bp": [
+    "2026-RWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-S21",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 40,
+   "diff": "medium",
+   "q": "Write the taxonomic ranks of lion and corn.",
+   "ans": "Lion: Animalia, Chordata, Mammalia, Carnivora, Felidae, Panthera, Panthera leo. Corn: Plantae, Anthophyta, Monocotyledonae, Poales (Commelinales), Poaceae, Zea, Zea mays.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.4",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-S22",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 40,
+   "diff": "medium",
+   "q": "What are the basic differences between archaea and bacteria?",
+   "ans": "Bacteria have a cell wall of peptidoglycan; archaea have no peptidoglycan. Archaea often live in extreme environments (hot springs, salty lakes) and their membrane lipids and ribosomes are different from those of bacteria.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.5"
+  },
+  {
+   "id": "B9-C2-S23",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 40,
+   "diff": "medium",
+   "q": "What are the shortcomings of the three-kingdom classification system?",
+   "ans": "It put prokaryotes (bacteria) and eukaryotic unicellular organisms together in Protista, and put fungi in Plantae though fungi have no chlorophyll and have chitin in their cell wall.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.6",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-S24",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 40,
+   "diff": "easy",
+   "q": "Which kingdom includes organisms that are multicellular and heterotrophic, and lack cell walls?",
+   "ans": "Kingdom Animalia.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.7"
+  },
+  {
+   "id": "B9-C2-S25",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 40,
+   "diff": "easy",
+   "q": "Enlist the distinguishing characteristics of fungi.",
+   "ans": "Fungi are eukaryotic and heterotrophic (absorb food); they have a cell wall of chitin; most are multicellular with a body of hyphae (mycelium), yeast is unicellular; they reproduce by spores; they store food as glycogen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.8",
+   "bp": [
+    "2026-SGD-G1",
+    "2026-RWP-G2",
+    "2026-MUL-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-S26",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 40,
+   "diff": "easy",
+   "q": "List the three domains that encompass all living organisms.",
+   "ans": "Archaea, Bacteria and Eukarya.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.9",
+   "bp": [
+    "2026-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-S27",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 40,
+   "diff": "easy",
+   "q": "Why cannot we classify viruses in any kingdom?",
+   "ans": "Viruses are acellular: they have no cells, no organelles and no metabolism of their own. They reproduce only inside a host cell, so they are placed outside the domains and kingdoms.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.10",
+   "bp": [
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-S28",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 40,
+   "diff": "easy",
+   "q": "How does binomial nomenclature facilitate clear communication about organisms across different languages?",
+   "ans": "Each organism has one scientific name of two Latin words used all over the world, while common names differ from language to language. So scientists of any country know exactly which organism is meant, e.g. Allium cepa for onion (piaz).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.11",
+   "bp": [
+    "2024-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-S17",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "What are the main functions of the cell membrane?",
+   "ans": "It surrounds the cell and separates it from its surroundings, controls the movement of substances in and out (it is selectively permeable), and helps cells recognize and communicate with each other.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.1"
+  },
+  {
+   "id": "B9-C3-S18",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "What key role does the Golgi apparatus play in eukaryotic cells?",
+   "ans": "It receives proteins and lipids from the ER, modifies and packs them into vesicles and sends them to their place or out of the cell (secretion). It also makes lysosomes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.2",
+   "bp": [
+    "2026-SAH-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-S19",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "How do lysosomes contribute to the cell's functioning?",
+   "ans": "Lysosomes contain digestive enzymes. They digest food particles taken in by the cell, break down worn-out organelles and kill bacteria, and their products are reused by the cell.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.3",
+   "bp": [
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-S20",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "Which organelle detoxifies harmful substances and breaks down lipids?",
+   "ans": "Peroxisomes. They break down fatty acids and detoxify harmful substances such as hydrogen peroxide and alcohol (the smooth ER also detoxifies drugs in liver cells).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.4",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-S21",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "What is the smooth endoplasmic reticulum responsible for?",
+   "ans": "The SER has no ribosomes. It makes lipids (e.g. steroids and phospholipids), detoxifies drugs and poisons, and stores and releases calcium ions in muscle cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.5",
+   "bp": [
+    "2026-FSD-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-S22",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "How do the vacuoles in plant cells differ from vacuoles in animal cells?",
+   "ans": "A mature plant cell has one large central vacuole filled with cell sap that keeps the cell turgid. Animal cells have many small, temporary vacuoles (e.g. food vacuoles).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.6",
+   "bp": [
+    "2026-MUL-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-S23",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "medium",
+   "q": "What could happen if lysosomal enzymes stop working properly?",
+   "ans": "Wastes and worn-out parts would not be digested and would pile up inside lysosomes, damaging the cell. This causes lysosomal storage diseases, e.g. Tay-Sachs disease.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.7"
+  },
+  {
+   "id": "B9-C3-S24",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "Why are the cristae important for cellular respiration?",
+   "ans": "Cristae are folds of the inner membrane of mitochondria. They give a large surface for the enzymes and electron transport chain that make ATP, so more energy is produced.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.8"
+  },
+  {
+   "id": "B9-C3-S25",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 61,
+   "diff": "easy",
+   "q": "How are chromatin and chromosomes related?",
+   "ans": "Chromatin is the thread-like DNA with proteins in a non-dividing nucleus. When the cell divides, chromatin coils and condenses to form thick, visible chromosomes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.9",
+   "bp": [
+    "2023-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-S26",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 61,
+   "diff": "easy",
+   "q": "Which type of cell is responsible for sending nerve signals?",
+   "ans": "Nerve cells (neurons). Their long axons carry nerve impulses.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.10",
+   "rem": true,
+   "bp": [
+    "2026-FSD-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-S27",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 62,
+   "diff": "easy",
+   "q": "What do mesophyll cells do in plant leaves?",
+   "ans": "Mesophyll cells contain many chloroplasts and carry out photosynthesis; the spongy mesophyll also helps in gas exchange.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.11"
+  },
+  {
+   "id": "B9-C3-S28",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 62,
+   "diff": "easy",
+   "q": "How would you define a stem cell?",
+   "ans": "A stem cell is an unspecialized cell that can divide again and again and can become different kinds of specialized cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.12",
+   "bp": [
+    "2026-SAH-G1",
+    "2026-GUJ-G1",
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-S29",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "q": "Name the chemical compounds that make up: (a) Cell membrane (b) Fungal cell wall (c) Plant cell wall (d) Bacterial cell wall (e) Ribosomes (f) Chromosomes.",
+   "ans": "(a) Lipids (phospholipids) and proteins, with some carbohydrates. (b) Chitin. (c) Cellulose. (d) Peptidoglycan. (e) RNA and proteins. (f) DNA and proteins.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.13"
+  },
+  {
+   "id": "B9-C4-S15",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 78,
+   "diff": "easy",
+   "q": "Enlist the events that occur during the G1 phase of interphase.",
+   "ans": "The cell grows in size, makes new proteins, enzymes and organelles, makes RNA, and prepares for DNA replication.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.1",
+   "bp": [
+    "2026-RWP-G1",
+    "2026-MUL-G1"
+   ]
+  },
+  {
+   "id": "B9-C4-S16",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 78,
+   "diff": "easy",
+   "q": "What is the main purpose of the S phase in the cell cycle?",
+   "ans": "DNA replication: each chromosome makes a copy of its DNA, so it has two identical sister chromatids before division.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.2",
+   "bp": [
+    "2026-GUJ-G2"
+   ]
+  },
+  {
+   "id": "B9-C4-S17",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "easy",
+   "q": "During which phase of mitosis do sister chromatids separate?",
+   "ans": "Anaphase. The centromeres split and the spindle fibres pull the sister chromatids to opposite poles.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.3",
+   "bp": [
+    "2026-GUJ-G1",
+    "2026-FSD-G1"
+   ]
+  },
+  {
+   "id": "B9-C4-S18",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "easy",
+   "q": "How does crossing over contribute to genetic variation in meiosis?",
+   "ans": "In prophase-I homologous chromosomes exchange segments of chromatids at chiasmata. This makes new combinations of genes, so the gametes and the offspring are genetically different.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.4",
+   "bp": [
+    "2026-G2",
+    "2024-G2",
+    "2023-G2",
+    "2023-G1",
+    "2022-G2"
+   ]
+  },
+  {
+   "id": "B9-C4-S19",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "easy",
+   "q": "What is the role of spindle fibres in mitosis?",
+   "ans": "Spindle fibres attach to the centromeres (kinetochores) of chromosomes, line them up at the equator in metaphase and pull the chromatids to opposite poles in anaphase.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.5"
+  },
+  {
+   "id": "B9-C4-S20",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "easy",
+   "q": "How is cytokinesis in an animal cell different from a plant cell?",
+   "ans": "In an animal cell the membrane pinches in to form a cleavage furrow that divides the cytoplasm. In a plant cell vesicles from the Golgi form a phragmoplast and a cell plate in the middle, which grows outward to make the new wall.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.6",
+   "bp": [
+    "2026-G1",
+    "2025-G1",
+    "2023-G2",
+    "2022-G2",
+    "2022-G1"
+   ]
+  },
+  {
+   "id": "B9-C4-S21",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "medium",
+   "q": "What is the difference between prophase of mitosis and prophase-I of meiosis-I?",
+   "ans": "In prophase of mitosis chromosomes condense but homologues do not pair. In prophase-I homologous chromosomes pair (synapsis) to form bivalents and crossing over takes place.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.7"
+  },
+  {
+   "id": "B9-C4-S22",
+   "ch": 4,
+   "sec": "4.4",
+   "page": 78,
+   "diff": "easy",
+   "q": "How does meiosis differ from mitosis in terms of chromosome number?",
+   "ans": "Mitosis keeps the chromosome number the same (2n to 2n). Meiosis halves it (2n to n), forming haploid cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-S23",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "easy",
+   "q": "What are the key events of anaphase in mitosis?",
+   "ans": "The centromere of each chromosome divides, sister chromatids separate and are pulled by spindle fibres to opposite poles, and the cell lengthens.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.9",
+   "bp": [
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C4-S24",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "easy",
+   "q": "What is the function of the centrosome during cell division?",
+   "ans": "In animal cells the centrosome duplicates, the two move to opposite poles and organize the spindle fibres (aster and spindle) that move the chromosomes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.10",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-S25",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "easy",
+   "q": "What are sister chromatids, and when do they separate in meiosis?",
+   "ans": "Sister chromatids are the two identical copies of a chromosome joined at the centromere, made in the S phase. In meiosis they separate in anaphase-II.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.11"
+  },
+  {
+   "id": "B9-C4-S26",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "easy",
+   "q": "How is mitosis related to the process of regeneration?",
+   "ans": "Regeneration is the regrowth of lost or damaged parts, e.g. the tail of a lizard. The new cells are made by mitosis, which gives identical cells to rebuild the part.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.12",
+   "bp": [
+    "2025-G1",
+    "2024-G2",
+    "2023-G2"
+   ]
+  },
+  {
+   "id": "B9-C5-S12",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 92,
+   "diff": "easy",
+   "q": "Enlist the levels of organization from cells to organ systems.",
+   "ans": "Cell → tissue → organ → organ system (and organ systems make the organism).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.1"
+  },
+  {
+   "id": "B9-C5-S13",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 92,
+   "diff": "easy",
+   "q": "What are the major roles of the epithelial tissue present in the stomach?",
+   "ans": "It lines the stomach, protects it, and its gastric glands secrete mucus (protects the wall), hydrochloric acid (kills germs, activates pepsin) and pepsinogen (digests proteins).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.2"
+  },
+  {
+   "id": "B9-C5-S14",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 92,
+   "diff": "easy",
+   "q": "How do the smooth muscles contribute to the stomach's function?",
+   "ans": "Layers of smooth muscle contract and relax to churn and mix food with gastric juice and push it into the small intestine.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.3"
+  },
+  {
+   "id": "B9-C5-S15",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "easy",
+   "q": "What is the function of the palisade mesophyll in the leaf?",
+   "ans": "The palisade mesophyll cells are column-shaped, lie under the upper epidermis and have many chloroplasts; they are the main site of photosynthesis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.4"
+  },
+  {
+   "id": "B9-C5-S16",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "easy",
+   "q": "What is the role of the shoot system in plants?",
+   "ans": "The shoot system (stem, leaves, flowers, fruits) supports the plant, makes food by photosynthesis, carries water and food, and carries out reproduction.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.5",
+   "rem": true,
+   "bp": [
+    "2026-MUL-G1"
+   ]
+  },
+  {
+   "id": "B9-C5-S17",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 92,
+   "diff": "easy",
+   "q": "What is homeostasis, and why is it important for organisms?",
+   "ans": "Homeostasis is keeping the internal environment (temperature, water, glucose, pH) constant. It is important because cells and enzymes work properly only within narrow limits.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.6",
+   "bp": [
+    "2026-SAH-G1",
+    "2026-DGK-G2"
+   ]
+  },
+  {
+   "id": "B9-C5-S18",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 92,
+   "diff": "easy",
+   "q": "How does the human body maintain a stable internal temperature?",
+   "ans": "When hot, we sweat and skin blood vessels widen to lose heat. When cold, we shiver and skin blood vessels narrow to keep heat. The brain (hypothalamus) controls this.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.7",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-S19",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "medium",
+   "q": "Differentiate between the following: (i) Tissue and organ (ii) Root system and shoot system (iii) Epidermal and mesophyll tissue (iv) Palisade and spongy mesophyll.",
+   "ans": "(i) A tissue is a group of similar cells doing one job; an organ is made of different tissues doing a particular function. (ii) The root system is underground and absorbs water and anchors; the shoot system is above ground (stem, leaves, flowers). (iii) Epidermal tissue covers and protects the leaf; mesophyll tissue inside does photosynthesis. (iv) Palisade cells are column-shaped, tightly packed with many chloroplasts; spongy cells are round, loosely packed with air spaces for gas exchange.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.8",
+   "bp": [
+    "2026-GUJ-G1"
+   ]
+  },
+  {
+   "id": "B9-C6-S17",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 108,
+   "diff": "easy",
+   "q": "What are the main functions of carbohydrates in the body?",
+   "ans": "They are the main source of energy (glucose), store energy (glycogen in animals, starch in plants), form structures (cellulose cell wall), and are parts of other molecules such as DNA, RNA and ATP (ribose, deoxyribose).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.1",
+   "rem": true,
+   "bp": [
+    "2026-MUL-G2",
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C6-S18",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 108,
+   "diff": "easy",
+   "q": "How do the three groups of carbohydrates differ in taste?",
+   "ans": "Monosaccharides and disaccharides (sugars) are sweet, monosaccharides being sweetest, e.g. fructose; polysaccharides such as starch and cellulose are not sweet (tasteless).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.2"
+  },
+  {
+   "id": "B9-C6-S19",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 108,
+   "diff": "easy",
+   "q": "Name two common monosaccharides and two disaccharides.",
+   "ans": "Monosaccharides: glucose and fructose (also galactose). Disaccharides: sucrose and maltose (also lactose).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.3"
+  },
+  {
+   "id": "B9-C6-S20",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 108,
+   "diff": "easy",
+   "q": "Which monosaccharides make a sucrose molecule?",
+   "ans": "Glucose and fructose. One glucose and one fructose join by a glycosidic bond (with the loss of water) to form sucrose.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.4",
+   "rem": true
+  },
+  {
+   "id": "B9-C6-S21",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 108,
+   "diff": "easy",
+   "q": "Give an example of a storage polysaccharide in plants.",
+   "ans": "Starch (stored in potatoes, wheat, rice).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.5"
+  },
+  {
+   "id": "B9-C6-S22",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 108,
+   "diff": "easy",
+   "q": "Define amino acid and draw its structure.",
+   "ans": "An amino acid is the building unit of proteins. It has a central carbon joined to an amino group (-NH₂), a carboxyl group (-COOH), a hydrogen atom and an R group: H₂N-CH(R)-COOH.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.6",
+   "bp": [
+    "2026-FSD-G2",
+    "2026-FSD-G1",
+    "2026-DGK-G2",
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C6-S23",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 108,
+   "diff": "easy",
+   "q": "What are the basic components of lipids? Draw their structures.",
+   "ans": "Glycerol and fatty acids. Glycerol: CH₂OH-CHOH-CH₂OH (an alcohol with three carbons). Fatty acid: a hydrocarbon chain with a carboxyl group, R-COOH, e.g. CH₃(CH₂)₁₄COOH. Three fatty acids join glycerol to form a triglyceride.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.7",
+   "bp": [
+    "2026-SAH-G1"
+   ]
+  },
+  {
+   "id": "B9-C6-S24",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 108,
+   "diff": "easy",
+   "q": "What are the types of RNA? Write their functions.",
+   "ans": "mRNA (messenger RNA) carries the genetic code from DNA to ribosomes; tRNA (transfer RNA) brings amino acids to the ribosomes; rRNA (ribosomal RNA) forms ribosomes with proteins.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.8",
+   "bp": [
+    "2026-GUJ-G2",
+    "2026-G2",
+    "2026-FSD-G1"
+   ]
+  },
+  {
+   "id": "B9-C6-S25",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 108,
+   "diff": "easy",
+   "q": "Briefly describe the function of DNA.",
+   "ans": "DNA is the hereditary material. It stores genetic information in genes, passes it to the next generation by copying itself, and controls the making of proteins (through RNA) and so all activities of the cell.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.9"
+  },
+  {
+   "id": "B9-C7-S15",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 118,
+   "diff": "easy",
+   "q": "Define metabolism. Differentiate between catabolism and anabolism.",
+   "ans": "Metabolism is the sum of all chemical reactions in a living organism. Catabolism breaks large molecules into small ones and releases energy (e.g. respiration). Anabolism builds large molecules from small ones and uses energy (e.g. photosynthesis, protein synthesis).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.1",
+   "bp": [
+    "2026-RWP-G2",
+    "2026-G1",
+    "2025-G2"
+   ]
+  },
+  {
+   "id": "B9-C7-S16",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 118,
+   "diff": "easy",
+   "q": "Which type of metabolism demands input of energy? Give an example.",
+   "ans": "Anabolism needs energy, e.g. photosynthesis (glucose made from carbon dioxide and water) or making proteins from amino acids.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C7-S17",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 118,
+   "diff": "easy",
+   "q": "Define an enzyme. What is its role in metabolism?",
+   "ans": "An enzyme is a biological catalyst, mostly a protein, that speeds up a chemical reaction without being used up. It lowers the activation energy, so metabolic reactions take place quickly at body temperature.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.3",
+   "bp": [
+    "2026-SGD-G2",
+    "2026-SGD-G1",
+    "2026-GUJ-G1",
+    "2026-BWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C7-S18",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 118,
+   "diff": "easy",
+   "q": "What is the active site of an enzyme? State its importance in enzyme specificity.",
+   "ans": "The active site is the small part of the enzyme where the substrate binds and the reaction takes place. Its shape and charges fit only a particular substrate, so each enzyme acts on one substrate (specificity).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.4",
+   "bp": [
+    "2026-GUJ-G2",
+    "2026-FSD-G1",
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C7-S19",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 118,
+   "diff": "easy",
+   "q": "Provide an example of a specific enzyme-substrate pair.",
+   "ans": "Amylase acts on starch; also pepsin on proteins, lipase on fats, maltase on maltose.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.5",
+   "rem": true
+  },
+  {
+   "id": "B9-C7-S20",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "easy",
+   "q": "What is the effect of substrate concentration on enzyme activity?",
+   "ans": "Activity increases as substrate concentration increases, until all active sites are occupied (saturation); after that, adding more substrate does not increase the rate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.6"
+  },
+  {
+   "id": "B9-C7-S21",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "easy",
+   "q": "Provide two examples of enzymes that operate optimally at specific pH.",
+   "ans": "Pepsin works best at about pH 2 (stomach); trypsin works best at about pH 8 (small intestine). Salivary amylase works at about pH 7.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.7"
+  },
+  {
+   "id": "B9-C7-S22",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "easy",
+   "q": "What do you mean by optimum temperature and pH?",
+   "ans": "The optimum temperature or pH is the temperature or pH at which an enzyme works at its fastest rate, e.g. about 37 °C for most human enzymes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.8"
+  },
+  {
+   "id": "B9-C7-S23",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 118,
+   "diff": "easy",
+   "q": "Which type of enzyme inhibitors inhibit the enzymes without attaching to the active site?",
+   "ans": "Non-competitive inhibitors. They bind to another site of the enzyme and change the shape of the active site.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.9",
+   "bp": [
+    "2026-SAH-G1"
+   ]
+  },
+  {
+   "id": "B9-C7-S24",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 118,
+   "diff": "easy",
+   "q": "Differentiate between competitive and non-competitive inhibition.",
+   "ans": "A competitive inhibitor resembles the substrate and binds the active site, competing with the substrate; more substrate can overcome it. A non-competitive inhibitor binds elsewhere on the enzyme and changes the active site's shape; more substrate cannot overcome it.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.10"
+  },
+  {
+   "id": "B9-C8-S16",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 132,
+   "diff": "easy",
+   "q": "Write the importance of oxidation-reduction reactions.",
+   "ans": "Redox reactions transfer electrons and energy. Photosynthesis (reduction of CO₂) stores energy in glucose; respiration (oxidation of glucose) releases it to make ATP. They are the basis of energy flow in living things.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.1",
+   "bp": [
+    "2026-MUL-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-S17",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 132,
+   "diff": "easy",
+   "q": "What do ATP and ADP mean? What are the roles of these molecules for cellular metabolism?",
+   "ans": "ATP is adenosine triphosphate, ADP is adenosine diphosphate. ATP stores energy in its phosphate bonds; when it breaks to ADP + phosphate, energy is released for cell work. ADP takes energy from respiration to form ATP again (ATP-ADP cycle).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.2",
+   "bp": [
+    "2026-MUL-G1",
+    "2026-GUJ-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-S18",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 132,
+   "diff": "easy",
+   "q": "Write down the word equation for photosynthesis.",
+   "ans": "Carbon dioxide + water → (light, chlorophyll) → glucose + oxygen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-S19",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 132,
+   "diff": "easy",
+   "q": "Why is chlorophyll important for photosynthesis?",
+   "ans": "Chlorophyll absorbs light energy (red and blue) and changes it into chemical energy; without it plants cannot make food.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.4",
+   "bp": [
+    "2026-DGK-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-S20",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 132,
+   "diff": "easy",
+   "q": "How is oxygen produced during photosynthesis?",
+   "ans": "In the light reactions water molecules are split by light energy (photolysis): 2H₂O → 4H⁺ + 4e⁻ + O₂. The oxygen is released as a by-product.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.5",
+   "bp": [
+    "2026-MUL-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-S21",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 132,
+   "diff": "easy",
+   "q": "Which organisms carry out photosynthesis? Which cell organelle is responsible for the absorption of light for photosynthesis?",
+   "ans": "Plants, algae and some bacteria (cyanobacteria). Chloroplasts absorb light for photosynthesis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.6"
+  },
+  {
+   "id": "B9-C8-S22",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "State the main purpose of cellular respiration.",
+   "ans": "To break down glucose and release its energy in the form of ATP for the activities of the cell.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.7",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-S23",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "State the equation (in words or symbols) for aerobic respiration.",
+   "ans": "Glucose + oxygen → carbon dioxide + water + energy (ATP); C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-S24",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "Write a brief note on the role of oxygen in aerobic respiration.",
+   "ans": "Oxygen is the final electron acceptor at the end of the electron transport chain; it combines with electrons and hydrogen ions to form water. Without it the chain stops and little ATP is made.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.9",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-S25",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "Define anaerobic and aerobic respiration.",
+   "ans": "Aerobic respiration breaks glucose completely in the presence of oxygen into CO₂ and water, giving much energy (36-38 ATP). Anaerobic respiration breaks glucose partly without oxygen into lactic acid or alcohol and CO₂, giving 2 ATP.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.10",
+   "bp": [
+    "2026-SAH-G1",
+    "2026-GUJ-G1",
+    "2026-G1",
+    "2026-FSD-G1",
+    "2026-DGK-G2",
+    "2026-BWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-S26",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "What are the end products of anaerobic respiration in animals and yeast?",
+   "ans": "Animals (muscles): lactic acid and a little energy. Yeast: ethanol (alcohol), carbon dioxide and a little energy.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.11"
+  },
+  {
+   "id": "B9-C8-S27",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "easy",
+   "q": "How do muscles respond to oxygen deficiency during intense exercise?",
+   "ans": "Muscle cells switch to anaerobic respiration (lactic acid fermentation) to get some ATP; lactic acid builds up and causes fatigue and cramps. Later extra oxygen is used to remove it (oxygen debt).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.12",
+   "bp": [
+    "2026-RWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-S28",
+   "ch": 8,
+   "sec": "8.3R",
+   "page": 132,
+   "diff": "easy",
+   "q": "List ways in which respiratory energy is used in the body.",
+   "ans": "Muscle contraction, active transport, making proteins and other molecules (growth and repair), cell division, nerve impulses and keeping body temperature.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.13",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-S21",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 150,
+   "diff": "easy",
+   "q": "Define mineral nutrition in plants.",
+   "ans": "Mineral nutrition is the absorption of mineral salts (such as nitrates, phosphates, potassium and magnesium) from the soil and their use by plants for growth and metabolism.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-S22",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 150,
+   "diff": "easy",
+   "q": "Define macronutrients and micronutrients and give examples.",
+   "ans": "Macronutrients are needed in large amounts, e.g. nitrogen, phosphorus, potassium, calcium, magnesium, sulphur. Micronutrients are needed in very small amounts, e.g. iron, zinc, copper, boron, manganese.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.2",
+   "bp": [
+    "2025-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-S23",
+   "ch": 9,
+   "sec": "9.1R",
+   "page": 150,
+   "diff": "easy",
+   "q": "State the roles of nitrogen and magnesium in plants.",
+   "ans": "Nitrogen is needed to make proteins, nucleic acids and chlorophyll (its lack gives yellow leaves and poor growth). Magnesium is part of chlorophyll and activates enzymes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-S24",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 150,
+   "diff": "easy",
+   "q": "Define transpiration and its types.",
+   "ans": "Transpiration is the loss of water as vapour from the aerial parts of plants. Types: stomatal (through stomata, most), cuticular (through the cuticle) and lenticular (through lenticels in bark).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.4",
+   "bp": [
+    "2026-G2",
+    "2026-FSD-G2",
+    "2024-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-S25",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 150,
+   "diff": "easy",
+   "q": "How is the transpirational pull important in plants?",
+   "ans": "Water lost from leaves pulls up the column of water in the xylem from roots to leaves (cohesion of water molecules). This is the main force that lifts water and salts in tall plants.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.5",
+   "bp": [
+    "2026-G1",
+    "2024-G1",
+    "2023-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-S26",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 150,
+   "diff": "easy",
+   "q": "Transpiration is the loss of water from plants. Is it a harmful phenomenon? If no, what is its importance?",
+   "ans": "It is a necessary evil: water is lost, but transpiration cools the leaves, causes the transpirational pull that lifts water and minerals, and keeps cells turgid. Too much transpiration causes wilting.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.6",
+   "bp": [
+    "2026-SGD-G2",
+    "2026-DGK-G1",
+    "2026-BWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-S27",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 150,
+   "diff": "medium",
+   "q": "Differentiate between: (i) Xylem and phloem (ii) Transpiration and guttation (iii) Hydrophytes and halophytes (iv) Hydrophytes and xerophytes (v) Lenticular transpiration and stomatal transpiration.",
+   "ans": "(i) Xylem carries water and salts upwards and is mostly dead cells; phloem carries food both ways and has living sieve tubes. (ii) Transpiration is loss of water vapour through stomata; guttation is loss of liquid water drops through hydathodes at leaf edges. (iii) Hydrophytes live in fresh water; halophytes live in salty soil or water. (iv) Hydrophytes have plenty of water; xerophytes live in dry places and save water. (v) Lenticular transpiration is through lenticels in bark (small); stomatal is through stomata of leaves (most of the water).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.7",
+   "bp": [
+    "2026-RWP-G2",
+    "2026-GUJ-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-S28",
+   "ch": 9,
+   "sec": "9.7",
+   "page": 150,
+   "diff": "easy",
+   "q": "How do the plants of rubber and keekar excrete their wastes?",
+   "ans": "They store waste products as latex (rubber) and gum (keekar) in special cells or ducts, which ooze out of the bark.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.8"
+  },
+  {
+   "id": "B9-C10-S15",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "Write a short note on budding in yeast.",
+   "ans": "A small outgrowth (bud) forms on the yeast cell; the nucleus divides and one nucleus moves into the bud. The bud grows and separates, or stays attached and forms a chain of cells.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.1",
+   "bp": [
+    "2026-RWP-G1",
+    "2026-FSD-G2"
+   ]
+  },
+  {
+   "id": "B9-C10-S16",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "Write a short note on spore formation in fungi.",
+   "ans": "Fungi such as Rhizopus form sporangia at the tips of hyphae. Many spores are made inside; when the sporangium bursts they are carried by air and each grows into a new fungus in suitable conditions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.2"
+  },
+  {
+   "id": "B9-C10-S17",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "What are the advantages of spore formation in fungi and bacteria?",
+   "ans": "Large numbers are made quickly; they are light and spread far; thick walls let them survive heat, cold and drought.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C10-S18",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "Describe how vegetative propagation occurs through runners.",
+   "ans": "Runners (stolons) are thin stems growing along the soil surface from the parent plant. At their nodes they form roots and buds that grow into new plants, which separate when the runner dies, e.g. strawberry, grass.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.4",
+   "bp": [
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C10-S19",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "State how potatoes reproduce through tubers.",
+   "ans": "A potato tuber is a swollen underground stem with food. Its eyes are buds; when planted, each eye sprouts into a shoot and roots using the stored food, forming a new plant.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.5",
+   "bp": [
+    "2026-RWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C10-S20",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 165,
+   "diff": "easy",
+   "q": "Describe the advantages and disadvantages of vegetative propagation.",
+   "ans": "Advantages: quick and sure, new plants are identical to the parent (good qualities kept), seedless plants (banana) can be grown. Disadvantages: no variation, so all plants can be killed by the same disease; crowding near the parent.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.6",
+   "bp": [
+    "2026-SAH-G1",
+    "2026-MUL-G1",
+    "2026-GUJ-G1",
+    "2026-G2",
+    "2026-FSD-G1",
+    "2026-DGK-G2"
+   ]
+  },
+  {
+   "id": "B9-C10-S21",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 165,
+   "diff": "easy",
+   "q": "Name the four whorls present in a flower and also tell the components of each whorl.",
+   "ans": "Calyx (sepals), corolla (petals), androecium (stamens, each with anther and filament) and gynoecium (carpels, each with stigma, style and ovary).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.7"
+  },
+  {
+   "id": "B9-C10-S22",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 165,
+   "diff": "medium",
+   "q": "Briefly describe the formation of egg cell and polar nuclei within the embryo sac of a flower.",
+   "ans": "In the ovule a megaspore mother cell divides by meiosis; one megaspore survives and its nucleus divides three times by mitosis to form 8 nuclei. One near the micropyle becomes the egg cell (with two synergids), two in the centre are the polar nuclei that fuse into the fusion nucleus, and three at the other end are antipodals.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.8"
+  },
+  {
+   "id": "B9-C10-S23",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 166,
+   "diff": "medium",
+   "q": "Differentiate between: (i) Asexual and sexual reproduction (ii) Binary fission in bacteria and amoeba (iii) Stolon and rhizome (iv) Bulb and corm (v) Cutting and grafting (vi) Vegetative propagation and artificial propagation (vii) Male and female gametophytes (viii) Calyx and corolla (ix) Stamen and carpel.",
+   "ans": "(i) Asexual: one parent, no gametes, identical offspring; sexual: gametes fuse, offspring vary. (ii) Bacteria: DNA copies and the cell splits without mitosis; Amoeba: nucleus divides by mitosis, then the cytoplasm. (iii) Stolon grows above ground; rhizome grows underground (ginger). (iv) Bulb: short stem with fleshy leaves (onion); corm: swollen solid stem (arvi). (v) Cutting: a piece of stem planted to root; grafting: a shoot (scion) joined to a rooted plant (stock). (vi) Vegetative propagation occurs naturally; artificial propagation is done by humans. (vii) Male gametophyte is the pollen grain; female is the embryo sac. (viii) Calyx is the outer whorl of sepals (protects bud); corolla is the whorl of petals (attracts insects). (ix) Stamen is the male part (anther, filament); carpel is the female part (stigma, style, ovary).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 10.9",
+   "bp": [
+    "2026-SGD-G1",
+    "2026-SAH-G1",
+    "2026-RWP-G2",
+    "2026-RWP-G1",
+    "2026-FSD-G1",
+    "2026-DGK-G2",
+    "2026-DGK-G1",
+    "2026-BWP-G1"
+   ]
   }
  ],
  "long": [
@@ -4788,6 +8447,1476 @@
    "q": "Describe the parts of a flower.",
    "ans": "The receptacle is the swollen tip of the stalk bearing four whorls. Calyx: green sepals protecting the bud. Corolla: coloured petals attracting pollinators. Androecium: stamens, each with filament and anther containing pollen sacs. Gynoecium (pistil): carpels with stigma, style and ovary containing ovules.",
    "status": "draft"
+  },
+  {
+   "id": "B9-C1-LA04",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Link the study of Biology with that of Physics, Chemistry, Statistics, Geography, Economics and Computer Science.",
+   "ans": "Biology uses other sciences. Physics: biophysics applies the laws of physics to living things (e.g. movement, nerve impulses, X-rays). Chemistry: biochemistry studies the chemicals and reactions of life (e.g. respiration, digestion). Statistics: biostatistics analyses biological data (e.g. results of experiments, population counts). Geography: biogeography studies the distribution of organisms in different regions. Economics: bioeconomics studies the cost and profit of biological resources (e.g. crops, fisheries). Computer science: bioinformatics and computational biology store and analyse biological data such as DNA sequences.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.1",
+   "rem": true,
+   "bp": [
+    "2023-G1"
+   ]
+  },
+  {
+   "id": "B9-C1-LA05",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain how the study of Biology can lead to different professional studies.",
+   "ans": "After biology students can choose many careers: medicine and surgery (doctors treat and prevent human diseases), pharmacy (preparing and testing medicines), animal husbandry and veterinary science (care of farm animals), agriculture and horticulture (growing crops, fruit and flowers), fisheries, forestry, biotechnology (making useful products with organisms), and research and teaching.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-LA06",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What are the basic steps a scientist adopts in order to solve a scientific problem?",
+   "ans": "The steps of the scientific method: 1. Observation and recognizing the problem (qualitative and quantitative observations). 2. Making a hypothesis: a tentative, testable explanation. 3. Deductions: logical consequences of the hypothesis in 'if-then' form. 4. Experimentation: deductions are tested with a control group and an experimental group. 5. Summarizing and analysing results (tables, graphs, statistics). 6. Reporting the results so others can check them. A hypothesis supported many times becomes a theory and then a law.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.5"
+  },
+  {
+   "id": "B9-C1-LA07",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 24,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the work of different scientists in discovering the cause of malaria.",
+   "ans": "Hippocrates described the symptoms of malaria. People thought it was caused by bad air (mal-aria) of marshes. In 1880 Laveran found Plasmodium in the blood of malaria patients. A.F.A. King (1883) observed that people who slept under nets or near smoky fires got malaria less and suggested that mosquitoes spread it. In 1897 Ronald Ross found Plasmodium in the stomach of Anopheles mosquitoes that had bitten malaria patients, and showed with sparrows that Culex mosquitoes pass bird malaria. So Plasmodium is the cause and the female Anopheles mosquito is the vector.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.6",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-LA08",
+   "ch": 1,
+   "sec": "1.1",
+   "page": 24,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Why is it important to classify biology into different branches such as botany, zoology, and microbiology? How does specialization benefit scientific research?",
+   "ans": "Living things are too many and too varied for one person to study. Branches let scientists focus on one group or one level of life, use special methods and go deep. Specialists then share results, so research is faster and more exact.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 1.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-LA09",
+   "ch": 1,
+   "sec": "1.6",
+   "page": 24,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "How can a scientist apply the scientific method to confirm an observation that a certain plant species grows more quickly in shady places than in direct sunlight?",
+   "ans": "Hypothesis: the plant grows faster in shade. Deduction: if seedlings are kept in shade, they will grow taller than those in sunlight. Experiment: grow equal seedlings in shade (experimental group) and in sunlight (control) with the same soil, water and temperature; measure height every week. Analyse the data; if shade plants grow faster each time, the hypothesis is supported.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 1.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-LA05",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Discuss biodiversity and its significance in maintaining the health of ecosystems.",
+   "ans": "Biodiversity is the variety of organisms in different ecosystems. Significance: 1. Ecological stability: many species make many food chains, so the ecosystem recovers from changes. 2. Nutrient recycling by decomposers. 3. Pollination of crops by insects and birds. 4. Natural resources: food, wood, fibre and medicines. 5. Clean air and water: plants give oxygen and forests protect water and soil. Loss of species weakens the ecosystem.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.1",
+   "rem": true,
+   "bp": [
+    "2026-RWP-G2",
+    "2026-MUL-G2",
+    "2026-GUJ-G1",
+    "2026-FSD-G1"
+   ]
+  },
+  {
+   "id": "B9-C2-LA06",
+   "ch": 2,
+   "sec": "2.2R",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the importance of classification in biology and how it helps us understand the relationships between different organisms.",
+   "ans": "Classification arranges organisms into groups on the basis of similarities and differences. It makes the study of millions of organisms easy, gives each organism a place and a name, helps identify new organisms, and shows evolutionary relationships: organisms in the same genus or family are more closely related than those in different classes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-LA07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the Linnaean system of classification in detail, stating the seven taxonomic ranks and their relationships.",
+   "ans": "Linnaeus grouped organisms into seven ranks (taxa). Species: organisms that can interbreed and produce fertile offspring. Similar species form a genus, similar genera a family, families an order, orders a class, classes a phylum (division in plants) and phyla a kingdom. Going up from species to kingdom the number of organisms increases and their similarities decrease. Domain was later added above kingdom. Example: human - Animalia, Chordata, Mammalia, Primates, Hominidae, Homo, Homo sapiens.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.3",
+   "bp": [
+    "2025-G1",
+    "2022-G2"
+   ]
+  },
+  {
+   "id": "B9-C2-LA08",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the diagnostic characteristics of the four kingdoms within the domain Eukarya.",
+   "ans": "Protista: mostly unicellular eukaryotes, some simple multicellular; plant-like (algae), animal-like (protozoa) and fungus-like. Fungi: heterotrophs that absorb food, cell wall of chitin, body of hyphae, reproduce by spores. Plantae: multicellular autotrophs with chlorophyll and a cellulose cell wall; store starch. Animalia: multicellular heterotrophs that ingest food, no cell wall, most can move.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.5"
+  },
+  {
+   "id": "B9-C2-LA09",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 40,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "How might placing an organism in the incorrect taxonomic group affect conservation or scientific studies?",
+   "ans": "A wrong group gives wrong ideas of its relatives, its needs and how rare it is. A rare species may not be protected, research results (e.g. on medicines) may be applied to the wrong organisms, and data from different studies cannot be compared.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 2.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-LA10",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 40,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Imagine you discover a new organism. What steps would you take to classify and name it according to the principles of binomial nomenclature?",
+   "ans": "Study its cells and features (nucleus, cell wall, nutrition, body plan) and compare with known organisms to place it in a domain, kingdom and lower ranks down to genus. If no species matches, give it a new two-part Latin name: genus with a capital letter and a new species name in small letters, in italics, and publish its description.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 2.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-LA04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the fluid mosaic model of the cell membrane.",
+   "ans": "Singer and Nicolson (1972) proposed the fluid mosaic model. The membrane is a double layer of phospholipids: their water-loving heads face outwards and the fatty tails face inwards. Proteins are scattered in it like a mosaic: some pass through the whole bilayer (channels and carriers), others lie on the surfaces. Carbohydrate chains attached to proteins and lipids form glycoproteins and glycolipids that help cells recognize each other; cholesterol keeps it stable. The lipids and proteins can move sideways, so the membrane is fluid. It is selectively permeable.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.1",
+   "bp": [
+    "2026-SAH-G1",
+    "2026-RWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-LA05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Discuss the components of the nucleus.",
+   "ans": "The nucleus is the control centre of the cell. 1. Nuclear envelope: double membrane with nuclear pores that control traffic of molecules. 2. Nucleoplasm: the fluid inside. 3. Chromatin: DNA with proteins; it condenses into chromosomes during division and carries genes that control the cell's activities and heredity. 4. Nucleolus: makes ribosomal RNA and assembles ribosome subunits.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.3",
+   "bp": [
+    "2026-MUL-G1",
+    "2026-GUJ-G1",
+    "2026-FSD-G1",
+    "2026-BWP-G1",
+    "2025-G2",
+    "2025-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-LA06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the structure and function of lysosome and endoplasmic reticulum.",
+   "ans": "Lysosomes: small sacs bounded by a single membrane, made by the Golgi apparatus, containing digestive enzymes. They digest food taken in, worn-out organelles and bacteria. Endoplasmic reticulum: a network of membranes and channels joined to the nuclear envelope. Rough ER has ribosomes and makes and transports proteins. Smooth ER has no ribosomes; it makes lipids, detoxifies drugs and stores calcium. Both form transport channels through the cytoplasm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.4"
+  },
+  {
+   "id": "B9-C3-LA07",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the structure and functions of the chloroplast.",
+   "ans": "A chloroplast is a plastid found in plant and algal cells. It has a double outer membrane. Inside is a fluid, the stroma, with enzymes, DNA and ribosomes. In the stroma are flat sacs, the thylakoids, stacked into grana; their membranes contain chlorophyll. Functions: absorbs light and carries out photosynthesis; the light reactions occur on the thylakoids and the dark reactions in the stroma; it makes glucose and releases oxygen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.6",
+   "bp": [
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C3-LA08",
+   "ch": 3,
+   "sec": "3.4R",
+   "page": 62,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the concept of division of labour and how it applies in multicellular organisms. Give at least three examples.",
+   "ans": "Division of labour means different parts do different jobs. In a cell each organelle has its own job. In a multicellular organism cells become specialized and form tissues and organs that each do a particular job, so the whole body works well. Examples: red blood cells carry oxygen; nerve cells carry messages; muscle cells contract for movement; root hair cells absorb water; guard cells open and close stomata.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.9",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-LA09",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What impact might mitochondrial dysfunction or absence have on other organelles' ability to operate in a cell?",
+   "ans": "Mitochondria make most of the cell's ATP. Without it, ribosomes cannot make proteins, the ER and Golgi cannot make and move materials, active transport by the membrane stops and the nucleus cannot copy DNA, so the cell weakens and may die.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 3.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-LA10",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What may happen if the coordination between the ribosomes and the nucleus were to fail, and why is it so important?",
+   "ans": "The nucleus sends instructions (mRNA) and makes ribosome subunits; ribosomes read the mRNA to make proteins. If this fails, the right enzymes and structural proteins are not made, so metabolism, growth and repair stop. It is important because proteins do almost all the work of the cell.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 3.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-LB03",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 24,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Science is a collaborative field in which scientists work together to share knowledge. Prove this statement by giving examples.",
+   "ans": "Scientists build on each other's work and share results through journals and conferences. Examples: the cause of malaria was found step by step by Laveran (Plasmodium in blood) and Ross (Plasmodium in mosquitoes); the structure of DNA was found by Watson and Crick using the X-ray pictures of Rosalind Franklin and Wilkins; the Human Genome Project was done by scientists of many countries together.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C1-LB04",
+   "ch": 1,
+   "sec": "1.7",
+   "page": 24,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How is a hypothesis converted to theory, law and principle?",
+   "ans": "A hypothesis is a tentative explanation of observations. When it is tested again and again by experiments and is supported each time, it becomes a theory. A theory that stays true after repeated tests over a long time and is accepted by scientists becomes a law or principle, a uniform and constant fact of nature (e.g. Mendel's laws, cell theory being accepted as a principle). A law can still be changed if new evidence goes against it.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.4"
+  },
+  {
+   "id": "B9-C1-LB05",
+   "ch": 1,
+   "sec": "1.8",
+   "page": 24,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a descriptive note on the experiments performed by Ross.",
+   "ans": "Ronald Ross let Anopheles mosquitoes bite a malaria patient and found Plasmodium growing in their stomach wall. He then worked with sparrows: Culex mosquitoes that bit sparrows with bird malaria carried Plasmodium to their salivary glands, and when they bit healthy sparrows, those sparrows got malaria. This proved that mosquitoes transmit Plasmodium.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.7",
+   "rem": true
+  },
+  {
+   "id": "B9-C2-LB03",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 40,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Compare and contrast the domains Archaea and Bacteria, focusing on their key characteristics.",
+   "ans": "Alike: both are prokaryotes (no nucleus, no membrane-bound organelles), unicellular, have 70S ribosomes and a circular DNA. Different: bacteria have peptidoglycan in the cell wall, archaea do not; archaea have different membrane lipids; many archaea live in extreme habitats (hot springs, salt lakes, swamps making methane), bacteria live almost everywhere; some bacteria cause disease, no archaea are known to.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.4"
+  },
+  {
+   "id": "B9-C2-LB04",
+   "ch": 2,
+   "sec": "2.7",
+   "page": 40,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the challenges of classifying viruses within the traditional three domains of life.",
+   "ans": "The domains are based on cell type, but viruses have no cells: only nucleic acid (DNA or RNA) in a protein coat. They have no metabolism and reproduce only inside living cells, yet they have genes and can change. Outside a host they act like non-living particles, so they fit no domain and are kept in a separate group.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.6"
+  },
+  {
+   "id": "B9-C2-LB05",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 40,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the rules and guidelines for suggesting scientific names to organisms.",
+   "ans": "Binomial nomenclature (Linnaeus): 1. A scientific name has two parts, the genus name and the species name. 2. The genus begins with a capital letter, the species name with a small letter. 3. The name is printed in italics or underlined when handwritten. 4. Names are in Latin or Latinized. 5. Each species has only one scientific name, e.g. Homo sapiens, Allium cepa.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.7",
+   "bp": [
+    "2026-G2",
+    "2026-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-LB04",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the structure and functions of the cell wall.",
+   "ans": "The cell wall is a non-living layer outside the cell membrane of plant, fungal and bacterial cells. In plants it is made of cellulose: the middle lamella (pectin) joins neighbouring cells, the primary wall forms first and in some cells a thick secondary wall (with lignin) is laid inside it. Plasmodesmata connect adjacent cells. Functions: gives shape, support and protection, prevents bursting when water enters, and is permeable to water and solutes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.2"
+  },
+  {
+   "id": "B9-C3-LB05",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the formation and function of the Golgi complex.",
+   "ans": "The Golgi complex is a stack of flat membrane sacs (cisternae). Vesicles carrying proteins and lipids bud off from the ER and fuse with its forming (cis) face. Inside, the molecules are modified (e.g. carbohydrates added) and sorted, then packed into Golgi vesicles at the maturing (trans) face. Functions: secretion of proteins such as enzymes and hormones, making lysosomes, and making cell wall material in plants.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.5",
+   "bp": [
+    "2026-SAH-G1"
+   ]
+  },
+  {
+   "id": "B9-C3-LB06",
+   "ch": 3,
+   "sec": "3.2",
+   "page": 62,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How does turgor pressure develop in a plant cell?",
+   "ans": "When a plant cell is in water, water enters its central vacuole by osmosis because the cell sap is more concentrated. The vacuole swells and presses the cytoplasm and cell membrane against the cell wall. This pressure is turgor pressure; the strong cell wall stops the cell from bursting, so the cell becomes firm (turgid). Turgor keeps soft parts of plants upright.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.7"
+  },
+  {
+   "id": "B9-C3-LB07",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 62,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write any four differences between a plant cell and an animal cell.",
+   "ans": "1. Plant cells have a cellulose cell wall; animal cells have none. 2. Plant cells have chloroplasts; animal cells do not. 3. Plant cells have one large central vacuole; animal cells have small temporary vacuoles. 4. Animal cells have centrioles; most plant cells do not. 5. Plant cells store starch, animal cells store glycogen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C3-LB08",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 62,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a note on cell specialization.",
+   "ans": "In multicellular organisms cells change their shape and structure to do one particular job; this is cell specialization (differentiation). Examples: red blood cells have no nucleus and are biconcave to carry more oxygen; nerve cells have long axons to carry impulses; muscle cells contract; root hair cells have long extensions to absorb water; palisade mesophyll cells have many chloroplasts for photosynthesis. Specialized cells form tissues and organs.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.10"
+  },
+  {
+   "id": "B9-C4-LA03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the events that occur during the phases of mitosis.",
+   "ans": "Prophase: chromatin condenses into chromosomes with two chromatids; the nucleolus and nuclear envelope disappear; the spindle forms (centrioles move to poles in animal cells). Metaphase: chromosomes line up at the equator; spindle fibres attach to their centromeres. Anaphase: centromeres divide; sister chromatids move to opposite poles. Telophase: chromosomes reach the poles and uncoil; a nuclear envelope and nucleolus form around each set; the spindle disappears. Two nuclei with the same number of chromosomes are formed, followed by cytokinesis.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.1"
+  },
+  {
+   "id": "B9-C4-LA04",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the events that occur during the phases of meiosis-I.",
+   "ans": "Prophase-I: chromosomes condense; homologous chromosomes pair (synapsis) to form bivalents (tetrads); crossing over occurs at chiasmata; the nuclear envelope and nucleolus disappear and the spindle forms. Metaphase-I: bivalents line up at the equator. Anaphase-I: homologous chromosomes (each still with two chromatids) separate and move to opposite poles. Telophase-I: two haploid nuclei form and cytokinesis gives two cells, each with half the chromosome number.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.4"
+  },
+  {
+   "id": "B9-C4-LA05",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 78,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What role might mistakes in the cell cycle checkpoints play in the emergence of cancer?",
+   "ans": "Checkpoints stop a cell with damaged DNA from dividing. If they fail, damaged cells keep dividing without control, form a tumour and may spread (cancer).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 4.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-LA06",
+   "ch": 4,
+   "sec": "4.1",
+   "page": 78,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Why do skin cells divide continuously throughout an organism's existence, but nerve and muscle cells permanently exit the cell cycle?",
+   "ans": "Skin cells are lost and damaged all the time, so they must be replaced by mitosis. Nerve and muscle cells are highly specialized; they enter G0 and stop dividing so that their structure and connections stay stable.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 4.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-LA03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the levels of organization in a multicellular organism. How does each level contribute to the overall functioning of an organism?",
+   "ans": "1. Subatomic and atomic level: atoms make up matter. 2. Molecular level: atoms join to form biomolecules (proteins, DNA). 3. Organelle level: molecules form organelles, each with a job. 4. Cellular level: the cell is the basic unit of life. 5. Tissue level: similar cells form tissues (e.g. muscle). 6. Organ level: tissues form organs (heart, leaf). 7. Organ system level: organs work together (digestive system, shoot system). 8. Organism: all systems together. Each level does its own job and supports the next, so the organism works as a whole.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.1",
+   "bp": [
+    "2024-G2",
+    "2022-G2",
+    "2022-G1"
+   ]
+  },
+  {
+   "id": "B9-C5-LA04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the tissue composition of the stomach. How does each tissue contribute to the digestive function of the stomach?",
+   "ans": "1. Epithelial tissue lines the inside; its gastric glands secrete mucus, hydrochloric acid and pepsinogen for protein digestion and protection. 2. Inner connective tissue has blood vessels that bring oxygen and nutrients and take away absorbed materials, and nerves that control secretion. 3. Muscle tissue (layers of smooth muscle) churns and mixes food and moves it on. 4. Outer connective tissue covers and protects the stomach and joins it to nearby organs.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.3"
+  },
+  {
+   "id": "B9-C5-LA05",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the tissue composition of the leaf. How does each tissue contribute to the functions of the leaf?",
+   "ans": "1. Epidermis (upper and lower) with waxy cuticle protects and reduces water loss; the lower epidermis has stomata with guard cells for gas exchange and transpiration. 2. Palisade mesophyll: tightly packed column cells with many chloroplasts, main site of photosynthesis. 3. Spongy mesophyll: loose cells with air spaces for gas exchange and some photosynthesis. 4. Vascular tissue in veins: xylem brings water and minerals, phloem carries the food made to other parts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.4"
+  },
+  {
+   "id": "B9-C5-LA06",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define homeostasis and explain its importance. Discuss how different organ systems work together to maintain homeostasis.",
+   "ans": "Homeostasis is the maintenance of a stable internal environment. Importance: enzymes and cells work only at suitable temperature, pH, water and glucose levels. Organ systems: nervous and endocrine systems detect changes and send messages; respiratory system keeps oxygen and carbon dioxide balanced; circulatory system carries materials and heat; excretory system removes wastes and controls water and salts; skin controls temperature by sweating; liver and pancreas control glucose.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.9",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-LA07",
+   "ch": 5,
+   "sec": "5.4R",
+   "page": 92,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe how the respiratory and circulatory systems work together to maintain homeostasis of oxygen and carbon dioxide levels in the body.",
+   "ans": "In the lungs oxygen diffuses from the alveoli into the blood and carbon dioxide from the blood into the alveoli. The heart pumps oxygen-rich blood to all tissues, where oxygen enters the cells and carbon dioxide enters the blood, which returns to the lungs. When carbon dioxide rises (e.g. exercise) the brain increases the rate of breathing and heartbeat.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.10",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-LA08",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 92,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "How does the structure of epithelial tissue relate to its function in different parts of the body?",
+   "ans": "Thin flat (squamous) cells in alveoli and capillaries allow fast diffusion; column cells with glands in the stomach and intestine secrete and absorb; many layers in the skin protect; ciliated cells in the trachea move mucus.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 5.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-LA09",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 92,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Evaluate the importance of organ systems working in harmony and predict the consequences of a failure in one system on the others.",
+   "ans": "Systems depend on each other. If the kidneys fail, wastes and water build up and damage the heart and nerves; if the heart fails, no organ gets oxygen; if the lungs fail, blood carries too little oxygen and too much carbon dioxide. So harmony keeps the body alive.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 5.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C6-LA05",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 108,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Write a comprehensive note on the structures and roles of the three classes of carbohydrates.",
+   "ans": "Carbohydrates are made of C, H and O, (CH₂O)n. 1. Monosaccharides: single sugar units, sweet and soluble, e.g. glucose, fructose (6C), ribose (5C); glucose is the main energy source. 2. Disaccharides: two monosaccharides joined by a glycosidic bond, sweet and soluble, e.g. sucrose (glucose + fructose, cane sugar), maltose (glucose + glucose), lactose (milk sugar); they are carried and digested to give energy. 3. Polysaccharides: long chains of many glucose units, not sweet, mostly insoluble: starch (food store in plants), glycogen (store in liver and muscles), cellulose (plant cell wall), chitin (fungal wall and insect skeleton).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.1"
+  },
+  {
+   "id": "B9-C6-LA06",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 108,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the basic structure of fats and oils. Explain how lipids play a role in energy storage.",
+   "ans": "Fats and oils are triglycerides: one glycerol molecule joined to three fatty acids by ester bonds, with the loss of three water molecules. Fats (saturated fatty acids) are solid; oils (unsaturated) are liquid. Energy storage: one gram of fat gives about twice the energy of a gram of carbohydrate (about 38 kJ against 17 kJ); fat is stored in adipose tissue under the skin and around organs and in seeds; it is insoluble, so it stores much energy in little space, and also insulates the body.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.4"
+  },
+  {
+   "id": "B9-C6-LA07",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 108,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the double helix structure of DNA, and discuss the base pairing in this structure.",
+   "ans": "Watson and Crick (1953) proposed that DNA has two long strands of nucleotides twisted around each other like a spiral ladder (double helix). Each nucleotide has deoxyribose sugar, a phosphate and a base (A, T, G or C). Sugar and phosphate form the sides of the ladder; bases form the steps. The two strands are joined by hydrogen bonds between bases: adenine always pairs with thymine (two bonds) and guanine with cytosine (three bonds). This complementary pairing lets DNA copy itself exactly.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.5"
+  },
+  {
+   "id": "B9-C6-LA08",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 108,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain how the information in DNA is converted to RNA and then to proteins.",
+   "ans": "This is the central dogma: DNA → RNA → protein. Transcription: in the nucleus a gene of DNA is copied into mRNA using the base-pairing rule (U in place of T). The mRNA goes out to the ribosome. Translation: the ribosome reads the mRNA three bases (a codon) at a time; tRNA molecules bring the matching amino acids, which are joined by peptide bonds in the order of the codons to make a protein.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.6",
+   "rem": true
+  },
+  {
+   "id": "B9-C6-LA09",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 108,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Evaluate the importance of water in the functioning of biomolecules.",
+   "ans": "Water is the medium in which biomolecules dissolve and react; it takes part in hydrolysis and condensation, gives shape to proteins and DNA, carries substances and keeps temperature stable.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 6.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C6-LA10",
+   "ch": 6,
+   "sec": "6.1",
+   "page": 108,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find the amount/percentage of carbohydrates, proteins, fats and water in the following food products and compare them with each other: Roti (40 g), Burger, Cucumber, Egg, Rice (100 g), Potato fries (100 g), Carrot.",
+   "ans": "Answers depend on the food labels used. Roughly: roti and rice are rich in carbohydrates; egg is rich in protein and fat; fries and burger are high in fat and carbohydrate; cucumber and carrot are mostly water (above 85 to 95%) with little carbohydrate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 6.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C4-LB03",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe cytokinesis in animal and plant cells.",
+   "ans": "Cytokinesis is the division of the cytoplasm after the nucleus divides. Animal cell: a ring of actin filaments contracts under the cell membrane at the equator, forming a cleavage furrow that deepens until the cell is pinched into two. Plant cell: the rigid wall cannot pinch, so Golgi vesicles collect at the equator to form a phragmoplast; they fuse into a cell plate that grows outward and joins the old wall, and cellulose is laid down to make the new walls.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.2",
+   "rem": true,
+   "bp": [
+    "2026-G1",
+    "2025-G1",
+    "2023-G2",
+    "2022-G2",
+    "2022-G1"
+   ]
+  },
+  {
+   "id": "B9-C4-LB04",
+   "ch": 4,
+   "sec": "4.2",
+   "page": 78,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the significance of mitosis.",
+   "ans": "Mitosis makes two cells genetically identical to the parent cell. It is needed for: 1. growth of multicellular organisms, 2. repair and replacement of worn-out cells (skin, blood cells), 3. regeneration of lost parts, 4. asexual reproduction (e.g. budding, vegetative propagation), 5. keeping the chromosome number constant. Uncontrolled mitosis causes tumours and cancer.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.3"
+  },
+  {
+   "id": "B9-C4-LB05",
+   "ch": 4,
+   "sec": "4.3",
+   "page": 78,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the significance of meiosis.",
+   "ans": "1. Meiosis forms haploid gametes (or spores), so the chromosome number stays constant from generation to generation after fertilization. 2. Crossing over and random assortment of chromosomes give genetic variation. 3. Variation helps species adapt and evolve. 4. It makes sexual reproduction possible.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.5",
+   "bp": [
+    "2025-G2",
+    "2024-G1"
+   ]
+  },
+  {
+   "id": "B9-C5-LB03",
+   "ch": 5,
+   "sec": "5.1",
+   "page": 92,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What is a tissue level? Explain plant and animal tissues.",
+   "ans": "A tissue is a group of similar cells that work together for one function. Plant tissues: meristematic tissue (dividing cells for growth) and permanent tissues such as epidermal (protection), ground tissue/mesophyll (food making and storage) and vascular tissues xylem (water) and phloem (food). Animal tissues: epithelial (covering, glands), connective (support and binding, e.g. bone, blood), muscle (movement) and nervous tissue (messages).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.2"
+  },
+  {
+   "id": "B9-C5-LB04",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 92,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How do the organ systems come together to form the human body?",
+   "ans": "Each system does a main job: digestive (food), respiratory (gas exchange), circulatory (transport), excretory (removing wastes), nervous and endocrine (control), skeletal and muscular (support and movement), reproductive. They depend on each other, e.g. the circulatory system carries oxygen from the lungs and food from the intestine to all cells, while the nervous system controls them all; together they make one working body.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.5"
+  },
+  {
+   "id": "B9-C5-LB05",
+   "ch": 5,
+   "sec": "5.4R",
+   "page": 92,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the roles of the digestive system and the excretory system in homeostasis.",
+   "ans": "Digestive system: breaks down food and absorbs nutrients and water so that glucose and other substances in the blood stay at the right level; the liver stores extra glucose as glycogen. Excretory system: kidneys filter blood, remove urea and extra salts and control the amount of water in the body; skin and lungs also remove wastes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.6",
+   "rem": true
+  },
+  {
+   "id": "B9-C5-LB06",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the functions of various plant organs.",
+   "ans": "Root: anchors the plant, absorbs water and minerals, sometimes stores food. Stem: supports leaves and flowers, carries water and food, may store food. Leaf: photosynthesis, gas exchange and transpiration. Flower: reproduction (pollination and fertilization). Fruit: protects seeds and helps their dispersal. Seed: grows into a new plant.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.7"
+  },
+  {
+   "id": "B9-C5-LB07",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 92,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the structure and function of the plant root system.",
+   "ans": "The root system is the underground part. It may be a tap root system (one main root with branches, dicots) or a fibrous root system (many thin roots, monocots). Root tips have a root cap and root hairs that give a large surface. Functions: anchoring the plant, absorbing water and minerals, conducting them to the stem, storing food (carrot, radish).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.8"
+  },
+  {
+   "id": "B9-C6-LB03",
+   "ch": 6,
+   "sec": "6.3",
+   "page": 108,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the functions of proteins.",
+   "ans": "1. Structural: keratin (hair, nails), collagen (bones, skin). 2. Enzymes speed up reactions (amylase, pepsin). 3. Transport: haemoglobin carries oxygen. 4. Hormones: insulin controls blood glucose. 5. Defence: antibodies fight germs. 6. Movement: actin and myosin in muscles. 7. Blood clotting: fibrinogen. 8. Energy source when needed.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.2",
+   "bp": [
+    "2026-G1",
+    "2026-FSD-G2",
+    "2026-DGK-G2",
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C6-LB04",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 108,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "What are fatty acids? Explain their types.",
+   "ans": "Fatty acids are long hydrocarbon chains with a carboxyl group (R-COOH); they join with glycerol to form fats and oils. Saturated fatty acids have only single C-C bonds, are solid at room temperature and are found mostly in animal fats (butter, ghee); too much raises the risk of heart disease. Unsaturated fatty acids have one or more C=C double bonds, are liquid at room temperature and are found in plant oils (sunflower, olive) and fish oils.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.3"
+  },
+  {
+   "id": "B9-C7-LA03",
+   "ch": 7,
+   "sec": "7.2",
+   "page": 118,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the characteristics of enzymes.",
+   "ans": "1. Most enzymes are globular proteins (some are RNA, ribozymes). 2. They speed up reactions by lowering the activation energy. 3. They are not used up and can be used again. 4. They are specific: each acts on a particular substrate because of the shape of its active site. 5. They work best at an optimum temperature and pH and are denatured by heat. 6. A small amount works on a large amount of substrate. 7. Many need cofactors (metal ions, coenzymes or prosthetic groups). 8. They can be inhibited.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.1",
+   "bp": [
+    "2026-G1",
+    "2026-BWP-G2",
+    "2026-BWP-G1",
+    "2025-G1"
+   ]
+  },
+  {
+   "id": "B9-C7-LA04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the factors that affect the activity of enzymes.",
+   "ans": "1. Temperature: activity rises up to the optimum, then the enzyme is denatured. 2. pH: each enzyme has an optimum pH; other pH values change the active site. 3. Substrate concentration: rate increases until the active sites are saturated. 4. Enzyme concentration: more enzyme gives a faster rate if substrate is plenty. 5. Inhibitors reduce activity. 6. Cofactors are needed by some enzymes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.4",
+   "rem": true
+  },
+  {
+   "id": "B9-C7-LA05",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 118,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Compare the Lock-and-Key and Induced Fit models of enzyme action.",
+   "ans": "Lock-and-key model (Emil Fischer, 1894): the active site has a fixed, rigid shape and the substrate fits it exactly like a key in a lock. Induced fit model (Koshland, 1958): the active site is flexible; when the substrate binds, the active site changes its shape to fit it closely. Both explain specificity and the enzyme-substrate complex; the induced fit model also explains why some enzymes act on a few similar substrates.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.5",
+   "bp": [
+    "2024-G2",
+    "2024-G1",
+    "2023-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-LA03",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Outline the processes involved in photosynthesis.",
+   "ans": "Photosynthesis: 6CO₂ + 6H₂O → (light, chlorophyll) → C₆H₁₂O₆ + 6O₂. 1. Light reactions (thylakoids): chlorophyll absorbs light; water is split, releasing oxygen, electrons and H⁺; the energy is used to make ATP and NADPH. 2. Dark reactions or Calvin cycle (stroma): CO₂ is fixed with RuBP and reduced using ATP and NADPH to make glucose; RuBP is regenerated.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.2",
+   "bp": [
+    "2025-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-LA04",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Outline the mechanism of aerobic respiration.",
+   "ans": "1. Glycolysis (cytoplasm): glucose is broken into 2 pyruvic acid with a net gain of 2 ATP and 2 NADH. 2. Pyruvic acid enters mitochondria and is changed to acetyl CoA, releasing CO₂. 3. Krebs cycle (matrix): acetyl CoA is broken down, releasing CO₂ and forming NADH, FADH₂ and 2 ATP. 4. Electron transport chain (cristae): electrons from NADH and FADH₂ pass along carriers, energy makes about 32 ATP, and oxygen accepts the electrons to form water. Total about 36-38 ATP per glucose.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.5",
+   "bp": [
+    "2024-G2",
+    "2023-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-LA05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Compare the processes of respiration and photosynthesis.",
+   "ans": "Photosynthesis takes place in chloroplasts of green cells, needs light, uses CO₂ and water, makes glucose and oxygen, stores energy (anabolic) and occurs only in light. Respiration takes place in the cytoplasm and mitochondria of all living cells, needs no light, uses glucose and oxygen, gives CO₂, water and ATP, releases energy (catabolic) and occurs day and night. Each uses the products of the other.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.6",
+   "rem": true,
+   "bp": [
+    "2025-G2"
+   ]
+  },
+  {
+   "id": "B9-C8-LA06",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 132,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "How does the structure of ATP enable it to store and release energy efficiently?",
+   "ans": "Its three negatively charged phosphate groups repel each other, so the bonds between them hold much energy and break easily. Removing one phosphate gives a fixed, useful amount of energy, and ATP is quickly rebuilt from ADP.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 8.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C9-LA04",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the events involved in the opening and closing of stomata.",
+   "ans": "Each stoma is surrounded by two kidney-shaped guard cells with thick inner walls. Opening (light): guard cells make sugar by photosynthesis and take in K⁺ ions; water enters them by osmosis, they become turgid and bend outward, and the pore opens. Closing (dark or water shortage): K⁺ ions and sugar leave, water goes out, guard cells become flaccid and the pore closes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.1",
+   "bp": [
+    "2026-SGD-G2",
+    "2026-GUJ-G2",
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-LA05",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the internal structure of root and describe the uptake of salt and water by root.",
+   "ans": "From outside in: epidermis with root hairs, cortex (large cells with spaces), endodermis (one layer with Casparian strips), pericycle, and vascular tissue (xylem and phloem). Water enters root hairs by osmosis and salts by active transport. They pass through the cortex cell to cell or along cell walls, through the endodermis into the xylem, and are carried up to the stem.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.2"
+  },
+  {
+   "id": "B9-C9-LA06",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the mechanism of transport of water and salt in plants.",
+   "ans": "Water and salts enter roots and reach the xylem. They rise in xylem vessels mainly by transpirational pull: water evaporates from leaf cells, which then take water from the xylem; because water molecules stick to each other (cohesion) and to the walls (adhesion), a continuous column is pulled up from root to leaf (cohesion-tension theory). Root pressure also pushes water up a little.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.4",
+   "bp": [
+    "2026-SGD-G1",
+    "2026-SAH-G1",
+    "2026-GUJ-G1",
+    "2026-G1",
+    "2026-FSD-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-LA07",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the mechanism of food translocation by the Pressure Flow Mechanism.",
+   "ans": "Sugar (sucrose) made in leaves (source) is actively loaded into sieve tubes. Water from the xylem enters by osmosis, building high pressure. At the sink (roots, fruits, growing parts) sugar is removed and water leaves, so pressure is low. Phloem sap flows from high to low pressure, i.e. from source to sink, in either direction.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.5",
+   "bp": [
+    "2026-RWP-G2",
+    "2022-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-LA08",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain osmotic adjustments in hydrophytes, xerophytes and halophytes.",
+   "ans": "Hydrophytes (fresh water) get too much water: they have little or no cuticle, few or no stomata on submerged parts and air spaces; their cells do not burst because of the cell wall. Xerophytes (deserts) save water: thick cuticle, sunken stomata, small or spiny leaves, deep roots and succulent organs that store water. Halophytes (salty soil) keep a high salt concentration in their cells so they can still absorb water, and remove extra salts by salt glands.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.9",
+   "bp": [
+    "2026-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-LA09",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 150,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Why do plants transpire more on a windy day compared to a humid one?",
+   "ans": "Wind removes the moist air near the leaf surface, keeping a steep gradient of water vapour, so water evaporates fast. In humid air the air already holds much vapour, so the gradient and transpiration are small.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 9.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C10-LA03",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 166,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What do you mean by vegetative propagation? Differentiate among different plant structures modified for vegetative propagation.",
+   "ans": "Vegetative propagation is asexual reproduction in which new plants grow from vegetative parts (root, stem, leaf). Structures: Stolon/runner: horizontal stem above ground rooting at nodes (strawberry). Rhizome: horizontal underground stem with nodes and buds (ginger). Tuber: swollen tip of an underground stem with eyes (potato). Bulb: short underground stem with fleshy leaves (onion, garlic). Corm: short, swollen, solid underground stem (arvi, crocus). Suckers grow from underground stems (mint), and leaves form buds in Bryophyllum.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 10.2"
+  },
+  {
+   "id": "B9-C10-LA04",
+   "ch": 10,
+   "sec": "10.2",
+   "page": 166,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the ways by which humans can grow new plants by using the vegetative parts of the parent plants.",
+   "ans": "Artificial propagation: 1. Cutting: a piece of stem with nodes is planted in moist soil and grows roots (rose, sugarcane). 2. Grafting: a shoot (scion) of a good plant is joined to a rooted plant (stock) and they grow as one (mango, citrus). 3. Layering: a branch is bent and covered with soil until it roots, then cut off (jasmine). 4. Tissue culture: small pieces of tissue grow into many plants on a nutrient medium.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 10.3"
+  },
+  {
+   "id": "B9-C10-LA05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 166,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the life cycle of flowering plants, focusing on the alternation between the gametophyte and sporophyte generations.",
+   "ans": "The plant body is the sporophyte (2n). In the anther, microspore mother cells divide by meiosis into microspores, which become pollen grains (male gametophytes) with two sperms. In the ovule, a megaspore forms by meiosis and develops into the embryo sac (female gametophyte) with an egg and a fusion nucleus. After pollination the pollen tube carries sperms to the embryo sac; double fertilization forms a zygote (2n) and an endosperm (3n). The zygote grows into an embryo in the seed, which germinates into a new sporophyte. Thus sporophyte and gametophyte generations alternate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 10.5"
+  },
+  {
+   "id": "B9-C10-LA06",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 166,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Why are spores considered an adaptation for survival in harsh environmental conditions?",
+   "ans": "Spores have thick protective walls, need little water, stay dormant for long and are made in huge numbers, so some survive heat, cold and drought and grow when conditions improve.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 10.1",
+   "rem": true
+  },
+  {
+   "id": "B9-C10-LA07",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 166,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "How do asexual and sexual reproduction contribute differently to the genetic diversity of plant populations?",
+   "ans": "Asexual reproduction makes identical copies, so diversity stays low. Sexual reproduction mixes genes of two parents through meiosis and fertilization, giving variation that helps the population adapt.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 10.2",
+   "rem": true
+  },
+  {
+   "id": "B9-C10-LA08",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 166,
+   "diff": "hard",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "How does the pollen tube facilitate the process of fertilization in flowering plants?",
+   "ans": "After pollination the pollen grain grows a tube through the stigma and style into the ovule; it carries the two sperms to the embryo sac, so fertilization takes place without water.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Inquisitive 10.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C7-LB04",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe how temperature extremes can inhibit enzyme activity and lead to enzyme denaturation.",
+   "ans": "At low temperature molecules move slowly and collide less, so enzymes work slowly but are not damaged. As temperature rises activity increases up to the optimum (about 37 °C in humans). Above the optimum, heat breaks the weak bonds that hold the enzyme's shape; the active site changes and the substrate no longer fits. This is denaturation, and it is usually permanent.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.2"
+  },
+  {
+   "id": "B9-C7-LB05",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 118,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How does pH affect enzyme activity?",
+   "ans": "Each enzyme works best at its optimum pH, e.g. pepsin at pH 2, salivary amylase at about pH 7, trypsin at about pH 8. A change in pH changes the charges on the amino acids of the active site, so the substrate binds less well and activity falls. A large change can denature the enzyme.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.3",
+   "bp": [
+    "2025-G1"
+   ]
+  },
+  {
+   "id": "B9-C8-LB03",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain ATP as a molecule that is the chief energy currency of all cells.",
+   "ans": "ATP (adenosine triphosphate) is made of adenine, ribose sugar and three phosphate groups; the last two are joined by high-energy bonds. When the last phosphate is removed (ATP → ADP + Pi) about 7.3 kcal per mole of energy is released for muscle work, active transport, synthesis and nerve impulses. ADP is changed back to ATP using energy from respiration. Because all cells store and spend energy in this one form, ATP is called the energy currency.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.1"
+  },
+  {
+   "id": "B9-C8-LB04",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Write a note on the intake of carbon dioxide and water by plants.",
+   "ans": "Carbon dioxide enters leaves from the air through stomata and diffuses through air spaces of the spongy mesophyll into the mesophyll cells. Water is absorbed from the soil by root hairs by osmosis, goes up the xylem of root and stem by transpiration pull and reaches the mesophyll cells through the veins of the leaf.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.3",
+   "rem": true
+  },
+  {
+   "id": "B9-C8-LB05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the types and importance of anaerobic respiration.",
+   "ans": "Anaerobic respiration breaks glucose without oxygen and gives 2 ATP. 1. Alcoholic fermentation (yeast, some bacteria): pyruvic acid → ethanol + CO₂; used in making bread and alcohol. 2. Lactic acid fermentation (muscles, some bacteria): pyruvic acid → lactic acid; gives muscles quick energy when oxygen is short and is used to make yogurt and cheese.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.4",
+   "bp": [
+    "2026-RWP-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-LB03",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 150,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe temperature, wind and humidity as the factors affecting the rate of transpiration.",
+   "ans": "Temperature: higher temperature increases evaporation and the rate of transpiration. Wind: removes the moist air around leaves, so transpiration increases. Humidity: humid air has much water vapour, so transpiration slows; dry air increases it.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.3",
+   "rem": true,
+   "bp": [
+    "2024-G2"
+   ]
+  },
+  {
+   "id": "B9-C9-LB04",
+   "ch": 9,
+   "sec": "9.7",
+   "page": 150,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "How do the plants excrete extra water and salts from their bodies?",
+   "ans": "Extra water is lost as vapour by transpiration and as drops by guttation through hydathodes. Extra salts are stored in vacuoles or old leaves that fall, or are given out by salt glands on the leaves of halophytes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.6"
+  },
+  {
+   "id": "B9-C9-LB05",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 150,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the process of gaseous exchange in plants.",
+   "ans": "Gases are exchanged by diffusion through stomata in leaves, lenticels in stems and the surface of roots. In light, CO₂ enters for photosynthesis and extra O₂ goes out; in the dark, O₂ enters for respiration and CO₂ goes out. Inside, gases move through air spaces of the spongy mesophyll.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.7",
+   "bp": [
+    "2026-MUL-G2",
+    "2026-DGK-G1"
+   ]
+  },
+  {
+   "id": "B9-C9-LB06",
+   "ch": 9,
+   "sec": "9.7",
+   "page": 150,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the mechanisms/adaptations in plants for excretion of wastes.",
+   "ans": "Plants have few wastes. CO₂ and O₂ are given out by diffusion through stomata and lenticels; extra water by transpiration and guttation; some wastes are stored in vacuoles or in leaves and bark that are shed; others are stored as gums, resins, latex, tannins or crystals (e.g. rubber latex, keekar gum).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.8",
+   "rem": true
+  },
+  {
+   "id": "B9-C10-LB04",
+   "ch": 10,
+   "sec": "10.1",
+   "page": 166,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process of binary fission in bacteria and describe how it leads to the formation of two daughter bacteria.",
+   "ans": "The bacterium grows to about double its size. Its circular DNA, attached to the cell membrane, copies itself. The two DNA copies move apart as the cell lengthens. The cell membrane grows inward and a new cell wall forms across the middle, dividing the cell into two identical daughter bacteria, each with one DNA. Under good conditions this can happen every 20 minutes.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 10.1",
+   "bp": [
+    "2026-MUL-G2",
+    "2026-BWP-G2"
+   ]
+  },
+  {
+   "id": "B9-C10-LB05",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 166,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Define sporophyte and gametophyte. State their roles in the life cycle of plants.",
+   "ans": "The sporophyte is the diploid (2n) generation that produces haploid spores by meiosis; in flowering plants it is the main plant. The gametophyte is the haploid (n) generation that grows from a spore and produces gametes by mitosis (pollen grain and embryo sac in flowering plants). Gametes fuse to form a zygote that grows into a new sporophyte, so the two generations alternate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 10.4"
+  },
+  {
+   "id": "B9-C10-LB06",
+   "ch": 10,
+   "sec": "10.3",
+   "page": 166,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe how the female gametophyte (embryo sac) develops within the ovule of a flower.",
+   "ans": "Inside the ovule a megaspore mother cell (2n) divides by meiosis into four megaspores; three degenerate. The surviving megaspore enlarges and its nucleus divides three times by mitosis, giving eight nuclei. Walls form: three cells at the micropylar end (egg and two synergids), three antipodals at the other end, and two polar nuclei in the centre that fuse to form the fusion nucleus. This seven-celled structure is the embryo sac.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 10.6"
   }
  ]
 }
