@@ -31,7 +31,8 @@ SUBJECTS = {
                     long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                     oldpapers="scripts/drafts/oldpapers_b9.py", short_rule={}),
     "mathematics": dict(prefix="M9", textbook="PCTB new curriculum, 2025-26 English medium",
-                        drafts=["scripts/drafts/math9_ch1_6.py", "scripts/drafts/math9_ch7_13.py"],
+                        drafts=["scripts/drafts/math9_ch1_6.py", "scripts/drafts/math9_ch7_13.py", "scripts/drafts/math9_exercise.py",
+                                "scripts/drafts/math9_exercise_b.py", "scripts/drafts/math9_exercise_c.py"],
                         long_marks={"a": 4, "b": 4}, long_kind={"a": "numerical", "b": "numerical"},
                         oldpapers="scripts/drafts/oldpapers_m9.py",
                         # old maths papers: any 6 of 9 short questions (2 marks); 3 long questions with Q9 compulsory,
@@ -125,13 +126,15 @@ def board_papers(cfg):
         for p in load(cfg["oldpapers"])["PAPERS"]:
             for it in p["items"]:
                 seen[(it["type"], it["key"])].add(p["id"])
+                seen[("@", f"{p['id']}:{it['no']}")].add(p["id"])  # one exact paper item, for exercise board tags
     return seen
 
 
 def exercise_fields(q, kind, seen):
     """Extra fields of a book-exercise question: exn (the book's label, "CRQ 1.5"), rem (removed by ALP 2026-27)
     and bp (ids of board papers that asked the same question, newest first). Board keys are "type|key", or a bare key
-    that belongs to one question type in the old papers (the item's own type wins when the key has several)."""
+    that belongs to one question type in the old papers (the item's own type wins when the key has several), or
+    "@<paper id>:<question no>" for one exact question of one paper (maths, where the keys name a whole topic)."""
     if not q.get("ex"):
         return {}
     out = {"ex": True}
@@ -139,7 +142,9 @@ def exercise_fields(q, kind, seen):
     if q.get("rem"): out["rem"] = True
     pids = set()
     for k in q.get("board", ()):
-        if "|" in k:
+        if k.startswith("@"):  # "@2026L-G1:5a": that one question of that paper
+            hit = seen.get(("@", k[1:]))
+        elif "|" in k:
             t, k2 = k.split("|", 1)
             hit = seen.get((t, k2))
         else:
