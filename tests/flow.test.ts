@@ -1,7 +1,7 @@
 // Checks for the topic → question → paper flow and the old papers. Run with: npm test
 import { makeUrdu, urLongNote } from "../src/lib/paperLang";
 import assert from "node:assert/strict";
-import { bankWithBoard, boardPaperName, dropDuplicateMcqs, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey } from "../src/lib/catalog";
+import { allTopicKeys, bankWithBoard, boardPaperName, dropDuplicateMcqs, getCatalog, liveTopicKeys, mostRepeated, poolFor, topicKey, wholeChapterRemoved } from "../src/lib/catalog";
 import { addLongPart, bookHalves, exercisePicks, longSameChapter, pickTest, testSetupFor, TEST_OPTIONS, TEST_SIZES, buildCustomPaper, DEFAULT_CUSTOM, oldPaperToPaper, remixOldPaper, removeLongPart, swapCustom } from "../src/lib/custom";
 import { generateBoardPaper, rng } from "../src/lib/generator";
 import { getPattern } from "../src/lib/bank";
@@ -343,13 +343,19 @@ console.log(`  ${subject} ${cls}: ${cat.items.length} questions, ${cat.oldPapers
   assert.ok(dropDuplicateMcqs(allMcq).filter((i) => i.ex).length >= allMcq.filter((i) => i.ex).length - 3, "maths exercise MCQs survive the duplicate check");
 }
 
-// Punjab 9 Computer Science: the exercise at the end of each unit (unit 2 is deleted for 2027), same fields as the sciences
+// Punjab 9 Computer Science: the exercise at the end of each unit (unit 2 is deleted for 2027 but listed, marked), same fields as the sciences
 {
   const cat = getCatalog("punjab-9-computer")!;
   const ex = cat.items.filter((i) => i.ex);
   assert.ok(ex.length > 150, "computer 9 exercise loaded");
   assert.ok(ex.every((i) => /^(MCQ|Short|Long) \d+\.\d+$/.test(i.exn ?? "")), "every computer exercise item has its book label");
-  assert.ok(!ex.some((i) => i.ch === 2), "no exercise from the deleted unit 2");
+  const u2 = ex.filter((i) => i.ch === 2);
+  assert.ok(u2.length === 25 && u2.every((i) => i.st === "rem"), "unit 2 exercise (deleted for 2027) is all marked removed");
+  assert.ok(wholeChapterRemoved(cat, 2) && !wholeChapterRemoved(cat, 1), "unit 2 reads as a whole removed unit");
+  for (const t of ["mcq", "short", "long"] as const) {
+    assert.ok(!poolFor(cat, liveTopicKeys(cat), t, true).some((i) => i.ch === 2), `unit 2 ${t} not in the live-topic picker pool`);
+    assert.ok(poolFor(cat, allTopicKeys(cat), t, true).some((i) => i.ch === 2 && i.ex), `unit 2 ${t} listed with every topic (Exercise card)`);
+  }
   const rem = ex.filter((i) => i.st === "rem");
   assert.ok(rem.length > 0 && rem.length < ex.length, "some computer exercise items are out of the 2027 syllabus");
   const liveBankIds = new Set([...cat.bank.mcq, ...cat.bank.short, ...cat.bank.long].map((q) => q.id));

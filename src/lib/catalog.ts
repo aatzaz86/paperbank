@@ -1348,6 +1348,22 @@ export const topicKey = (ch: number, sec: string) => `${ch}|${sec}`;
 /** Label shown next to anything outside the 2027 syllabus. */
 export const NOT_2027 = "Not in 2027";
 
+/** Label for a question from a unit that the ALP 2026-27 removes in full (e.g. Computer 9 unit 2). */
+export const NOT_ALP_2027 = "Not in ALP 2027";
+
+/** Every topic of the book, removed ones included. */
+export function allTopicKeys(cat: Catalog): Set<string> {
+  const out = new Set<string>();
+  for (const [ch, list] of Object.entries(cat.topics)) for (const t of list) out.add(topicKey(Number(ch), t.sec));
+  return out;
+}
+
+/** The ALP 2026-27 removes every topic of this chapter. */
+export const wholeChapterRemoved = (cat: Catalog, ch: number | null) => {
+  const list = cat.topics[ch ?? 0];
+  return !!list?.length && list.every((t) => t.removed);
+};
+
 /** Every topic that is in the 2027 syllabus. */
 export function liveTopicKeys(cat: Catalog): Set<string> {
   const out = new Set<string>();

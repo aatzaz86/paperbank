@@ -351,7 +351,7 @@ export function App() {
     return (
       <>
         {header}
-        <QuestionPicker catalog={catalog} topicKeys={topics} kindLabel={isTaskPattern(pattern) ? (k) => kindLabel(pattern, k) : undefined} longKinds={isTaskPattern(pattern) ? longKinds(pattern) : undefined} picks={picks} onPicks={setPicks} startFilter={exerciseMode ? "exercise" : "all"} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
+        <QuestionPicker catalog={catalog} topicKeys={topics} kindLabel={isTaskPattern(pattern) ? (k) => kindLabel(pattern, k) : undefined} longKinds={isTaskPattern(pattern) ? longKinds(pattern) : undefined} picks={picks} onPicks={setPicks} startFilter={exerciseMode ? "exercise" : "all"} allExercise={exerciseMode} onBack={() => go("topics")} onMake={() => { setSeed(newSeed()); go("custom"); }} />
       </>
     );
 

@@ -42,7 +42,7 @@ SUBJECTS = {
                         long_note_rule={2022: "Attempt any 2 questions."}, short_rule={}),
     "computer": dict(prefix="CS9", textbook="PCTB revised 2026-27 (Computer Science & Entrepreneurship)",
                      drafts=["scripts/drafts/computer9_ch1_4.py", "scripts/drafts/computer9_ch5_9.py", "scripts/drafts/computer9_exercise.py",
-                             "scripts/drafts/computer9_exercise_b.py"],
+                             "scripts/drafts/computer9_exercise_b.py", "scripts/drafts/computer9_exercise_u2.py"],
                      why="scripts/drafts/why_punjab-9-computer.json",
                      long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                      oldpapers="scripts/drafts/oldpapers_cs9.py",
