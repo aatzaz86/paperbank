@@ -1388,10 +1388,24 @@ export function poolFor(cat: Catalog, topicKeys: Set<string>, type: QuestionType
  * teacher doesn't see — or pick — the same question twice. Short/long wording is too terse to
  * compare this way, so they are returned unchanged.
  */
+const SUP_DIGITS: Record<string, string> = { "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9" };
+/** The numbers in a text, sorted, so "log 100" and "log 1000" (or "x² − 9" and "−x² + 5") never read as one question. */
+const numbersIn = (t: string) => (t.replace(/[⁰-⁹₀-₉¹²³]/g, (c) => SUP_DIGITS[c] ?? c).replace(/(\d),(\d)/g, "$1$2").match(/\d+(\.\d+)?/g) ?? []).sort().join(" ");
+const answerText = (i: QItem) => (i.o && i.a !== undefined ? i.o[i.a] ?? "" : "");
+const sameAnswer = (x: QItem, y: QItem) => {
+  const a = answerText(x), b = answerText(y);
+  if (!a || !b) return true;
+  if (words(a).size && words(b).size) return similar(a, b);
+  return a.replace(/\s+/g, "").toLowerCase() === b.replace(/\s+/g, "").toLowerCase();
+};
+/** Two MCQs ask the same thing: most key words shared, the same numbers and, when the question has no numbers, the same answer. */
+const sameMcq = (x: QItem, y: QItem) =>
+  similar(x.q, y.q) && numbersIn(x.q) === numbersIn(y.q) && (numbersIn(x.q) !== "" || sameAnswer(x, y));
+
 export function dropDuplicateMcqs(items: QItem[]): QItem[] {
   const kept: QItem[] = [];
   for (const i of items) {
-    const at = i.type === "mcq" ? kept.findIndex((k) => k.ch === i.ch && similar(k.q, i.q)) : -1;
+    const at = i.type === "mcq" ? kept.findIndex((k) => k.ch === i.ch && sameMcq(k, i)) : -1;
     if (at < 0) kept.push(i);
     else if (i.ex && !kept[at].ex) kept[at] = i; // the book's own exercise MCQ wins (it carries its board-paper mention)
   }
