@@ -41,7 +41,9 @@ SUBJECTS = {
                         long_note="Attempt any 3 questions; question 9 is compulsory.",
                         long_note_rule={2022: "Attempt any 2 questions."}, short_rule={}),
     "computer": dict(prefix="CS9", textbook="PCTB revised 2026-27 (Computer Science & Entrepreneurship)",
-                     drafts=["scripts/drafts/computer9_ch1_4.py", "scripts/drafts/computer9_ch5_9.py"],
+                     drafts=["scripts/drafts/computer9_ch1_4.py", "scripts/drafts/computer9_ch5_9.py", "scripts/drafts/computer9_exercise.py",
+                             "scripts/drafts/computer9_exercise_b.py"],
+                     why="scripts/drafts/why_punjab-9-computer.json",
                      long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                      oldpapers="scripts/drafts/oldpapers_cs9.py",
                      # 2026 papers: any 4 of 6 short questions (2 marks); Q5-Q7 one 8-mark question each, attempt any 2
@@ -162,7 +164,7 @@ def export(name, cfg):
     subject, cls = cfg.get("subject", name), cfg.get("cls", 9)
     drafts = [load(p) for p in cfg["drafts"] if os.path.exists(p)]
     # Optional fuller "Why" explanations for the online test: scripts/drafts/why_<name>.json maps question text -> explanation.
-    why_path = f"scripts/drafts/why_{name}.json"
+    why_path = cfg.get("why", f"scripts/drafts/why_{name}.json")
     why_override = json.load(open(why_path, encoding="utf-8")) if os.path.exists(why_path) else {}
     bank = {"board": "punjab", "class": cls, "subject": subject, "textbook": cfg["textbook"], "mcq": [], "short": [], "long": []}
     count = collections.Counter()

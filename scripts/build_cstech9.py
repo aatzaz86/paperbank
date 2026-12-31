@@ -64,8 +64,8 @@ def main():
     for kind, tag in (("mcq", "M"), ("short", "S"), ("long", "L")):
         count = {}
         for q in sorted(gen[kind], key=lambda x: (MAP.get(x["ch"], (99,))[0], x["id"])):
-            if q["ch"] not in MAP:
-                continue
+            if q["ch"] not in MAP or q.get("ex"):
+                continue  # ex: the general book's end-of-chapter exercise items carry its page numbers and board papers
             tech, off = MAP[q["ch"]]
             n = copy.deepcopy(q)
             count[tech] = count.get(tech, 0) + 1
