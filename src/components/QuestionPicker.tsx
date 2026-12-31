@@ -24,6 +24,8 @@ interface Props {
   kindLabel?: (kind?: string) => string | undefined;
   /** Task subjects whose long questions are short-base kinds (Tarjuma): these kinds get the Long tab. */
   longKinds?: Set<string>;
+  /** Filter the list opens on: the Exercise card opens on "Exercise only" (nothing ticked). */
+  startFilter?: "all" | "exercise";
 }
 
 const TABS: { type: QuestionType; label: string; unit: string }[] = [
@@ -47,7 +49,7 @@ function autoOrder(pool: QItem[], seed: number): QItem[] {
 
 const short = (t: string, n = 90) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
 
-export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel, longKinds }: Props) {
+export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onMake, kindLabel, longKinds, startFilter }: Props) {
   // virtual Long tab: long kinds of a task subject are stored with the short picks
   const virt = !!longKinds && longKinds.size > 0;
   const isVLong = (i?: QItem) => virt && !!i && i.type === "short" && longKinds!.has(i.kind ?? "");
@@ -57,7 +59,7 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   const [tab, setTab] = useState<QuestionType>("mcq");
   const [part, setPart] = useState<Part>("a");
   const [target, setTarget] = useState<number | null>(null); // long question waiting for a part
-  const [filter, setFilter] = useState<Filter>("all");
+  const [filter, setFilter] = useState<Filter>(() => (startFilter === "exercise" && catalog.items.some((i) => i.ex) ? "exercise" : "all"));
   const [search, setSearch] = useState("");
   const [add, setAdd] = useState(DEFAULT_ADD);
   const [seed, setSeed] = useState(7);
@@ -123,12 +125,15 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
     setToast(single ? `Added as long question ${at + 1}.` : `Added as part (${part}) of long question ${at + 1}.`);
   };
 
+  // with "Exercise only" on, "Add for me" adds exercise questions of the 2027 syllabus only
+  const addPool = (l: QItem[]) => (filter === "exercise" ? l.filter((i) => i.ex && i.st !== "rem") : l);
+
   const addForMe = () => {
     setSeed((s) => s + 1);
     const n = add[tab];
     if (tab !== "long" || virt) {
       const k = store(tab);
-      const extra = autoOrder(pools[tab].filter((i) => !chosen.has(i.id)), seed).slice(0, n).map((i) => i.id);
+      const extra = autoOrder(addPool(pools[tab]).filter((i) => !chosen.has(i.id)), seed).slice(0, n).map((i) => i.id);
       if (!extra.length) return setToast(`All ${TABS.find((t) => t.type === tab)!.unit} from these topics are already in your paper.`);
       onPicks({ ...picks, [k]: [...picks[k], ...extra] });
       setFilter("selected");
@@ -137,8 +142,8 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
     }
     // long: complete questions missing a part first, then make new ones; (b) from a different chapter than (a) when possible
     const usedNow = new Set(longIds(picks.long));
-    const freeA = autoOrder(pools.long.filter((i) => i.part === "a" && !usedNow.has(i.id)), seed);
-    const freeB = autoOrder(pools.long.filter((i) => i.part === "b" && !usedNow.has(i.id)), seed + 1);
+    const freeA = autoOrder(addPool(pools.long).filter((i) => i.part === "a" && !usedNow.has(i.id)), seed);
+    const freeB = autoOrder(addPool(pools.long).filter((i) => i.part === "b" && !usedNow.has(i.id)), seed + 1);
     const takeB = (avoidCh: number | null) => {
       const k = freeB.findIndex((i) => i.ch !== avoidCh);
       return k >= 0 ? freeB.splice(k, 1)[0] : freeB.shift();
