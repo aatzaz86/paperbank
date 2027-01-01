@@ -85,7 +85,10 @@ SUBJECTS = {
                               "scripts/drafts/physics11_exercise.py", "scripts/drafts/physics11_exercise_b.py", "scripts/drafts/physics11_exercise_c.py"],
                       long_marks={"a": 5, "b": 3}, long_kind={"a": "descriptive", "b": "numerical"}, oldpapers=None),
     "mathematics11": dict(subject="mathematics", cls=11, prefix="M11", textbook="PECTAA 1st edition 2025, English medium",
-                          drafts=["scripts/drafts/math11_ch1_7.py", "scripts/drafts/math11_ch9_14.py"],
+                          drafts=["scripts/drafts/math11_ch1_7.py", "scripts/drafts/math11_ch9_14.py",
+                                  "scripts/drafts/math11_exercise_u1_3.py", "scripts/drafts/math11_exercise_u4_5.py", "scripts/drafts/math11_exercise_u6.py",
+                                  "scripts/drafts/math11_exercise_u7_9.py", "scripts/drafts/math11_exercise_u10_11.py", "scripts/drafts/math11_exercise_u12_13.py",
+                                  "scripts/drafts/math11_exercise_u14.py"],
                           long_marks={"a": 5, "b": 5}, long_kind={"a": "numerical", "b": "numerical"}, oldpapers=None, roman_subparts=True, short_rule={}),
     "biology11": dict(subject="biology", cls=11, prefix="B11", textbook="PECTAA 1st edition 2025, English medium",
                       drafts=["scripts/drafts/bio11_ch1_6.py", "scripts/drafts/bio11_ch8_12.py"],
@@ -184,6 +187,21 @@ def export(name, cfg):
         for en, ur in zip(q.get("o") or [], q.get("o_ur") or []):
             if ur: urdu[en] = ur
     rng = random.Random(20261128)
+    # DUP: a book-exercise question that the bank already has (same text): that bank question becomes the exercise item
+    same = {x["dup"]: x for d in drafts for x in d.get("DUP", [])}
+    used = set()
+    def ex_same(q):
+        x = same.get(q["q"])
+        if x is None or q.get("ex"):
+            return q
+        used.add(q["q"])
+        return dict(q, ex=True, exn=x["exn"], rem=x["rem"], board=[])
+    for d in drafts:
+        d["SHORT"] = [ex_same(q) for q in d["SHORT"]]
+        d["LONG_A"] = [ex_same(q) for q in d["LONG_A"]]
+        d["LONG_B"] = [ex_same(q) for q in d["LONG_B"]]
+    if set(same) - used:
+        raise SystemExit(f"DUP text not found in the bank: {sorted(set(same) - used)[:3]}")
     for d in drafts:
         for q in d["MCQ"]:
             if "ex_mcq" in cfg and count[(q["ch"], "M")] >= cfg["ex_mcq"][q["ch"]]:
