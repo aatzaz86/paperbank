@@ -81,7 +81,8 @@ SUBJECTS = {
                        long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     # Class 11 (1st year): new PECTAA book 2025; part (a) 5 marks descriptive, part (b) 3 marks numerical
     "physics11": dict(subject="physics", cls=11, prefix="P11", textbook="PECTAA 1st edition 2025, English medium",
-                      drafts=["scripts/drafts/physics11_ch1_4.py", "scripts/drafts/physics11_ch5_8.py", "scripts/drafts/physics11_ch9_12.py"],
+                      drafts=["scripts/drafts/physics11_ch1_4.py", "scripts/drafts/physics11_ch5_8.py", "scripts/drafts/physics11_ch9_12.py",
+                              "scripts/drafts/physics11_exercise.py", "scripts/drafts/physics11_exercise_b.py", "scripts/drafts/physics11_exercise_c.py"],
                       long_marks={"a": 5, "b": 3}, long_kind={"a": "descriptive", "b": "numerical"}, oldpapers=None),
     "mathematics11": dict(subject="mathematics", cls=11, prefix="M11", textbook="PECTAA 1st edition 2025, English medium",
                           drafts=["scripts/drafts/math11_ch1_7.py", "scripts/drafts/math11_ch9_14.py"],
