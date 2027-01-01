@@ -58,7 +58,9 @@ export function QuestionPicker({ catalog, topicKeys, picks, onPicks, onBack, onM
   // where a tab's picks are kept (never called for the real Long tab)
   const store = (t: QuestionType): "mcq" | "short" => (t === "mcq" ? "mcq" : "short");
   const inTab = (t: QuestionType) => (id: string) => !virt || t === "mcq" || (t === "long") === isVLong(catalog.byId.get(id));
-  const [tab, setTab] = useState<QuestionType>("mcq");
+  // On the Exercise card, open on the first tab that has exercise questions (Maths 11's book exercises have no MCQs)
+  const [tab, setTab] = useState<QuestionType>(() =>
+    startFilter === "exercise" && !catalog.items.some((i) => i.ex && i.type === "mcq") && catalog.items.some((i) => i.ex && i.type === "short") ? "short" : "mcq");
   const [part, setPart] = useState<Part>("a");
   const [target, setTarget] = useState<number | null>(null); // long question waiting for a part
   const [filter, setFilter] = useState<Filter>(() => (startFilter === "exercise" && catalog.items.some((i) => i.ex) ? "exercise" : "all"));
