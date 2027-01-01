@@ -283,6 +283,17 @@ console.log(`  ${subject} ${cls}: ${cat.items.length} questions, ${cat.oldPapers
   assert.ok(dropDuplicateMcqs(allMcq).filter((i) => i.ex).length >= allMcq.filter((i) => i.ex).length - 3, "biology exercise MCQs survive the duplicate check");
 }
 
+// Punjab 10 Biology: the book's end-of-chapter exercise (no board papers on the new book yet)
+{
+  const cat = getCatalog("punjab-10-biology")!;
+  const ex = cat.items.filter((i) => i.ex);
+  assert.ok(ex.length > 200, "biology 10 exercise loaded");
+  assert.ok(ex.every((i) => /^(MCQ|Short|Long|Inquisitive) \d+\.\d+(\([iv]+\))?$/.test(i.exn ?? "")), "every biology 10 exercise item has its book label");
+  const rem = ex.filter((i) => i.st === "rem");
+  assert.ok(rem.length > 0 && rem.length < ex.length, "some biology 10 exercise items are out of the 2027 syllabus");
+  assert.ok(ex.filter((i) => i.exn?.startsWith("Inquisitive")).every((i) => i.st === "rem"), "all biology 10 inquisitive questions are removed for 2027");
+}
+
 // Punjab 9 Chemistry: the book's end-of-chapter exercise, same fields as physics and biology
 {
   const cat = getCatalog("punjab-9-chemistry")!;
