@@ -62,7 +62,7 @@ SUBJECTS = {
                           long_marks={"a": 4, "b": 4}, long_kind={"a": "numerical", "b": "numerical"},
                           oldpapers="scripts/drafts/oldpapers_math10.py", roman_subparts=True, short_rule={}),
     "biology10": dict(subject="biology", cls=10, prefix="B10", textbook="PCTB new curriculum, 2025-26 English medium",
-                      drafts=["scripts/drafts/bio10_ch1_5.py", "scripts/drafts/bio10_ch6_10.py"],
+                      drafts=["scripts/drafts/bio10_ch1_5.py", "scripts/drafts/bio10_ch6_10.py", "scripts/drafts/biology10_exercise.py", "scripts/drafts/biology10_exercise_b.py"],
                       long_marks={"a": 5, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"},
                       oldpapers="scripts/drafts/oldpapers_bio10.py", short_rule={}),
     # whole 10-mark long questions (exercise questions), stored as part "a"; no part "b"
