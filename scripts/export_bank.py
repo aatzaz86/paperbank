@@ -76,7 +76,8 @@ SUBJECTS = {
                          oldpapers="scripts/drafts/oldpapers_ps10.py", short_rule={}),
     # new book in 2026-27: no board papers yet
     "computer10": dict(subject="computer", cls=10, prefix="CS10", textbook="PECTAA 2026-27 (Computer Science & Entrepreneurship), English medium",
-                       drafts=["scripts/drafts/computer10_ch1_4.py", "scripts/drafts/computer10_ch5_8.py"],
+                       drafts=["scripts/drafts/computer10_ch1_4.py", "scripts/drafts/computer10_ch5_8.py",
+                               "scripts/drafts/computer10_exercise.py", "scripts/drafts/computer10_exercise_b.py"],
                        long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     # Class 11 (1st year): new PECTAA book 2025; part (a) 5 marks descriptive, part (b) 3 marks numerical
     "physics11": dict(subject="physics", cls=11, prefix="P11", textbook="PECTAA 1st edition 2025, English medium",
