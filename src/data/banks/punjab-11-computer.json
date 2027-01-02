@@ -223,7 +223,9 @@
    ],
    "a": 0,
    "why": "Good project planning starts with understanding the project's scope and the tasks it involves.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.5"
   },
   {
    "id": "CS11-C1-M14",
@@ -1090,7 +1092,9 @@
    ],
    "a": 0,
    "why": "Depth First Search visits every vertex and edge once, so its time complexity is O(V + E).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.8"
   },
   {
    "id": "CS11-C3-M17",
@@ -1124,7 +1128,9 @@
    ],
    "a": 0,
    "why": "The 'in' keyword checks whether an item exists in a list, returning True or False.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.2"
   },
   {
    "id": "CS11-C4-M02",
@@ -1192,7 +1198,9 @@
    ],
    "a": 1,
    "why": "pop removes and returns the item from the top of the stack.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.3"
   },
   {
    "id": "CS11-C4-M06",
@@ -1821,7 +1829,9 @@
    ],
    "a": 1,
    "why": "A hybrid cloud combines public and private cloud, using each where it fits best.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.4"
   },
   {
    "id": "CS11-C6-M09",
@@ -2042,7 +2052,9 @@
    ],
    "a": 3,
    "why": "Spyware is harmful software that secretly monitors a user's activity.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.3"
   },
   {
    "id": "CS11-C7-M07",
@@ -2093,7 +2105,9 @@
    ],
    "a": 1,
    "why": "Pharming secretly redirects users to fake websites without their knowledge.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.4"
   },
   {
    "id": "CS11-C7-M10",
@@ -2263,7 +2277,9 @@
    ],
    "a": 2,
    "why": "The Boolean operator NOT excludes a term from search results.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.2"
   },
   {
    "id": "CS11-C8-M06",
@@ -2348,7 +2364,9 @@
    ],
    "a": 0,
    "why": "Physical property is a tangible object, so it is not a form of intellectual property.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.9"
   },
   {
    "id": "CS11-C8-M11",
@@ -2450,7 +2468,9 @@
    ],
    "a": 2,
    "why": "Brainstorming is used in the ideate stage to generate many possible ideas.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.4"
   },
   {
    "id": "CS11-C9-M03",
@@ -2586,7 +2606,9 @@
    ],
    "a": 1,
    "why": "The main goal of entrepreneurship is to solve problems and create value for customers.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.1"
   },
   {
    "id": "CS11-C9-M11",
@@ -2621,6 +2643,1237 @@
    "a": 0,
    "why": "Using a story to connect a brand with customers' emotions is storytelling.",
    "status": "draft"
+  },
+  {
+   "id": "CS11-C1-M26",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 18,
+   "diff": "easy",
+   "q": "Primary purpose of the Software Development Life Cycle (SDLC) is to:",
+   "o": [
+    "design websites",
+    "manage database systems",
+    "create hardware components",
+    "deliver high-quality software within time and cost estimates"
+   ],
+   "a": 3,
+   "why": "The SDLC is a step-by-step plan for building good software on time and within budget.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.1"
+  },
+  {
+   "id": "CS11-C1-M27",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 18,
+   "diff": "easy",
+   "q": "A type of requirement specifying system performance:",
+   "o": [
+    "Functional Requirements",
+    "Operational Requirements",
+    "Technical Requirements",
+    "Non-Functional Requirements"
+   ],
+   "a": 3,
+   "why": "Non-functional requirements describe how well the system works, such as speed and performance.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.2"
+  },
+  {
+   "id": "CS11-C1-M28",
+   "ch": 1,
+   "sec": "1.2",
+   "page": 18,
+   "diff": "easy",
+   "q": "Role of a framework in the context of SDLC is to:",
+   "o": [
+    "write code from scratch",
+    "manage hardware",
+    "provide a structured foundation with predefined components and architectures",
+    "perform manual testing"
+   ],
+   "a": 2,
+   "why": "A framework gives ready-made components and a structure, so developers do not start from zero.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.3"
+  },
+  {
+   "id": "CS11-C1-M29",
+   "ch": 1,
+   "sec": "1.3",
+   "page": 18,
+   "diff": "easy",
+   "q": "Software development model involving short cycles or sprints:",
+   "o": [
+    "Agile Methodology",
+    "Lean Software Development",
+    "Scrum",
+    "Waterfall Model"
+   ],
+   "a": 0,
+   "why": "Agile builds software in short cycles called sprints (Scrum is one way of doing Agile).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.4"
+  },
+  {
+   "id": "CS11-C1-M30",
+   "ch": 1,
+   "sec": "1.4",
+   "page": 18,
+   "diff": "easy",
+   "q": "Factor that does not influence cost estimation of a software project:",
+   "o": [
+    "Scope of the project",
+    "Operational costs",
+    "Number of meetings held",
+    "Technology stack"
+   ],
+   "a": 2,
+   "why": "Scope, technology and running costs change the cost; the number of meetings does not.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.6"
+  },
+  {
+   "id": "CS11-C1-M31",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 18,
+   "diff": "easy",
+   "q": "The purpose of Use Case Diagrams is to:",
+   "o": [
+    "define the system's user interface design",
+    "identify and document the system's functional requirements",
+    "illustrate the database schema",
+    "document the system's architecture"
+   ],
+   "a": 1,
+   "why": "A use case diagram shows what users (actors) can do with the system, i.e. its functional requirements.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 1.7",
+   "rem": true
+  },
+  {
+   "id": "CS11-C2-M24",
+   "ch": 2,
+   "sec": "2.1",
+   "page": 39,
+   "diff": "easy",
+   "q": "An action needed during Python installation to run from the command line easily:",
+   "o": [
+    "Choose a different IDE",
+    "Uncheck \"Add Python to PATH\"",
+    "Check \"Add Python to PATH\"",
+    "Install only the IDE"
+   ],
+   "a": 2,
+   "why": "Adding Python to PATH lets you type 'python' in any command window.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.1"
+  },
+  {
+   "id": "CS11-C2-M25",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 39,
+   "diff": "easy",
+   "q": "A valid variable name in Python is:",
+   "o": [
+    "variable1",
+    "1variable",
+    "variable-name",
+    "variable name"
+   ],
+   "a": 0,
+   "why": "A name may not start with a digit or contain hyphens or spaces.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.2"
+  },
+  {
+   "id": "CS11-C2-M26",
+   "ch": 2,
+   "sec": "2.2",
+   "page": 39,
+   "diff": "easy",
+   "q": "Output of the following piece of code is:\nage = 25\nprint(\" Age : \", age)",
+   "o": [
+    "Age",
+    "Age: 25",
+    "25",
+    "age"
+   ],
+   "a": 1,
+   "why": "print() shows the text followed by the value of age: ' Age :  25'.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.3"
+  },
+  {
+   "id": "CS11-C2-M27",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 39,
+   "diff": "easy",
+   "q": "The operator used for exponentiation in Python is:",
+   "o": [
+    "/",
+    "//",
+    "*",
+    "**"
+   ],
+   "a": 3,
+   "why": "** is the exponentiation operator, so 2 ** 3 = 8.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.4"
+  },
+  {
+   "id": "CS11-C2-M28",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "easy",
+   "q": "A loop used to iterate over a collection such as lists is:",
+   "o": [
+    "repeat",
+    "while",
+    "for",
+    "do-while"
+   ],
+   "a": 2,
+   "why": "for item in my_list: visits each item.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.5"
+  },
+  {
+   "id": "CS11-C2-M29",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "easy",
+   "q": "A range( ) function used to generate a sequence of numbers:",
+   "o": [
+    "Creates a sequence of numbers",
+    "Calculates the sum of numbers",
+    "Generates a list of numbers",
+    "Prints a range of numbers"
+   ],
+   "a": 0,
+   "why": "range() creates a sequence of numbers (the book's key says d, which is wrong).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.6",
+   "rem": true
+  },
+  {
+   "id": "CS11-C2-M30",
+   "ch": 2,
+   "sec": "2.5",
+   "page": 39,
+   "diff": "easy",
+   "q": "A keyword used to define a function in Python:",
+   "o": [
+    "define",
+    "func",
+    "def",
+    "function"
+   ],
+   "a": 2,
+   "why": "def name(): defines a function.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.7"
+  },
+  {
+   "id": "CS11-C2-M31",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 39,
+   "diff": "medium",
+   "q": "The Output of the following code is:\ntemperature, humidity, wind_speed = 25, 60, 15\nprint(\"Hot and humid\" if temperature > 30 and humidity > 50 else \"Warm and breezy\" if temperature == 25 and wind_speed > 10 else \"Cool and dry\" if temperature < 20 and humidity < 30 else \"Moderate\")",
+   "o": [
+    "Nothing",
+    "Warm",
+    "Cool",
+    "Hot"
+   ],
+   "a": 1,
+   "why": "temperature is not above 30, but it equals 25 and wind_speed 15 > 10, so 'Warm and breezy' is printed.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.8"
+  },
+  {
+   "id": "CS11-C2-M32",
+   "ch": 2,
+   "sec": "2.6",
+   "page": 39,
+   "diff": "easy",
+   "q": "The operation used to combine two lists in Python:",
+   "o": [
+    "merge()",
+    "concat()",
+    "combine()",
+    "+"
+   ],
+   "a": 3,
+   "why": "[1, 2] + [3] gives [1, 2, 3].",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 2.9"
+  },
+  {
+   "id": "CS11-C3-M18",
+   "ch": 3,
+   "sec": "3.1",
+   "page": 54,
+   "diff": "easy",
+   "q": "The characteristic of a well-defined problem is:",
+   "o": [
+    "Vague processes and inputs",
+    "Undefined solutions",
+    "Clear goals, inputs, processes, and outputs",
+    "Ambiguous goals and unclear requirements"
+   ],
+   "a": 2,
+   "why": "A well-defined problem states exactly what goes in, what must be done and what comes out.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.1"
+  },
+  {
+   "id": "CS11-C3-M19",
+   "ch": 3,
+   "sec": "3.3R",
+   "page": 54,
+   "diff": "easy",
+   "q": "Complexity class representing problems solvable efficiently by a deterministic algorithm:",
+   "o": [
+    "NP",
+    "NP-complete",
+    "NP-hard",
+    "P"
+   ],
+   "a": 3,
+   "why": "P = problems solvable in polynomial time by a deterministic algorithm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.2",
+   "rem": true
+  },
+  {
+   "id": "CS11-C3-M20",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 54,
+   "diff": "easy",
+   "q": "The statement that applies to unsolvable problems:",
+   "o": [
+    "They are always in NP class",
+    "They require exponential time to solve",
+    "They cannot be solved by any algorithm",
+    "They can be solved in polynomial time"
+   ],
+   "a": 2,
+   "why": "An unsolvable problem (e.g. the Halting Problem) has no algorithm that always gives the answer.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.3",
+   "rem": true
+  },
+  {
+   "id": "CS11-C3-M21",
+   "ch": 3,
+   "sec": "3.3R",
+   "page": 54,
+   "diff": "easy",
+   "q": "The meaning of NP in computational complexity is:",
+   "o": [
+    "Numerical Polynomial time",
+    "Non-deterministic Polynomial time",
+    "Negative Polynomial time",
+    "Non-trivial Polynomial time"
+   ],
+   "a": 1,
+   "why": "NP problems have answers that can be checked in polynomial time.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.4",
+   "rem": true
+  },
+  {
+   "id": "CS11-C3-M22",
+   "ch": 3,
+   "sec": "3.5",
+   "page": 54,
+   "diff": "easy",
+   "q": "A scenario where Dynamic Programming proves most useful:",
+   "o": [
+    "Problems with overlapping subproblems and optimal substructure",
+    "Problems solved by making local choices",
+    "Problems without overlapping subproblems",
+    "Problems divided into independent subproblems"
+   ],
+   "a": 0,
+   "why": "DP stores answers of repeated subproblems and builds the best answer from them.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.6"
+  },
+  {
+   "id": "CS11-C3-M23",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 54,
+   "diff": "easy",
+   "q": "An algorithm that sorts data by stepping through the list and swapping adjacent elements if needed is:",
+   "o": [
+    "Quick Sort",
+    "Merge Sort",
+    "Bubble Sort",
+    "Selection Sort"
+   ],
+   "a": 2,
+   "why": "Bubble sort compares and swaps neighbouring elements.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.7"
+  },
+  {
+   "id": "CS11-C3-M24",
+   "ch": 3,
+   "sec": "3.4",
+   "page": 55,
+   "diff": "easy",
+   "q": "Best description of time complexity:",
+   "o": [
+    "Efficiency as input size grows",
+    "Time taken as a function of input size",
+    "Upper bound of space requirements",
+    "Amount of memory an algorithm needs"
+   ],
+   "a": 1,
+   "why": "Time complexity tells how the running time grows with the input size n.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.9"
+  },
+  {
+   "id": "CS11-C3-M25",
+   "ch": 3,
+   "sec": "3.6",
+   "page": 55,
+   "diff": "easy",
+   "q": "An algorithm with a time complexity of O(n log n):",
+   "o": [
+    "Bubble Sort",
+    "Insertion Sort",
+    "Merge Sort",
+    "Binary Search"
+   ],
+   "a": 2,
+   "why": "Merge sort is O(n log n); bubble and insertion sort are O(n²), binary search O(log n).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 3.10"
+  },
+  {
+   "id": "CS11-C4-M19",
+   "ch": 4,
+   "sec": "4.1.1",
+   "page": 65,
+   "diff": "easy",
+   "q": "The function used to add an item at the end of a list in Python:",
+   "o": [
+    "remove( )",
+    "append( )",
+    "insert( )",
+    "pop( )"
+   ],
+   "a": 1,
+   "why": "list.append(x) adds x at the end.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.1"
+  },
+  {
+   "id": "CS11-C4-M20",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 65,
+   "diff": "easy",
+   "q": "The operation used to add an item to a queue:",
+   "o": [
+    "Enqueue",
+    "Dequeue",
+    "Remove",
+    "Peek"
+   ],
+   "a": 0,
+   "why": "Enqueue adds at the rear; dequeue removes from the front.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.4"
+  },
+  {
+   "id": "CS11-C4-M21",
+   "ch": 4,
+   "sec": "4.1.4",
+   "page": 65,
+   "diff": "easy",
+   "q": "True statement about the height of a tree:",
+   "o": [
+    "Always equal to the number of nodes in the tree",
+    "Number of nodes from the root to the deepest node",
+    "Number of edges from the root to the deepest node",
+    "Number of children of the root node"
+   ],
+   "a": 2,
+   "why": "Height counts the edges on the longest path from the root down to a leaf.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.5"
+  },
+  {
+   "id": "CS11-C4-M22",
+   "ch": 4,
+   "sec": "4.1.5",
+   "page": 65,
+   "diff": "easy",
+   "q": "A scenario where a graph data structure is most suitable:",
+   "o": [
+    "All of the above",
+    "Representing connections in a social network",
+    "Modeling a line of customers in a store",
+    "Managing a to-do list"
+   ],
+   "a": 1,
+   "why": "People are vertices and friendships are edges; a to-do list is a list and a line is a queue.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 4.6"
+  },
+  {
+   "id": "CS11-C5-M17",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 84,
+   "diff": "easy",
+   "q": "An example of a basic statistical model:",
+   "o": [
+    "Neural Networks",
+    "Linear Regression",
+    "Decision Trees",
+    "Support Vector Machines"
+   ],
+   "a": 1,
+   "why": "Linear regression fits a straight line y = a + bx; the others are machine-learning models.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.1",
+   "rem": true
+  },
+  {
+   "id": "CS11-C5-M18",
+   "ch": 5,
+   "sec": "5.2",
+   "page": 84,
+   "diff": "easy",
+   "q": "The activity involved in experimental design in data science:",
+   "o": [
+    "Collecting and analyzing data systematically",
+    "Creating visualizations",
+    "Building databases",
+    "Writing code for machine learning"
+   ],
+   "a": 0,
+   "why": "Experimental design plans how data will be collected and analysed in a controlled, systematic way.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.2"
+  },
+  {
+   "id": "CS11-C5-M19",
+   "ch": 5,
+   "sec": "5.5",
+   "page": 84,
+   "diff": "easy",
+   "q": "A commonly used tool for creating data visualizations:",
+   "o": [
+    "Tableau",
+    "Python (Matplotlib)",
+    "MS Excel",
+    "All of the above"
+   ],
+   "a": 3,
+   "why": "Excel, Matplotlib and Tableau can all make charts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.3"
+  },
+  {
+   "id": "CS11-C5-M20",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 84,
+   "diff": "easy",
+   "q": "The meaning of the slope in a linear regression model:",
+   "o": [
+    "The mean of the data",
+    "The change in the dependent variable for a unit change in the independent variable",
+    "The error term",
+    "The intercept of the model"
+   ],
+   "a": 1,
+   "why": "In y = a + bx, the slope b tells how much y changes when x increases by 1.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.4",
+   "rem": true
+  },
+  {
+   "id": "CS11-C5-M21",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 84,
+   "diff": "easy",
+   "q": "An example of a real-world application of statistical models:",
+   "o": [
+    "Predicting house prices",
+    "Writing essays",
+    "Designing websites",
+    "Creating social media posts"
+   ],
+   "a": 0,
+   "why": "A model can predict price from size, location and other data.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.5",
+   "rem": true
+  },
+  {
+   "id": "CS11-C5-M22",
+   "ch": 5,
+   "sec": "5.4",
+   "page": 84,
+   "diff": "easy",
+   "q": "Option not considered a benefit of data visualization:",
+   "o": [
+    "Identifying trends and patterns",
+    "Making data more complex",
+    "Communicating insights effectively",
+    "Summarizing large datasets"
+   ],
+   "a": 1,
+   "why": "Visualization makes data easier, not more complex (the book's key says b, which is wrong).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.6"
+  },
+  {
+   "id": "CS11-C5-M23",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 84,
+   "diff": "easy",
+   "q": "A primary goal of K-Means Clustering:",
+   "o": [
+    "To group data into clusters based on similarity",
+    "To reduce the dimensionality of data",
+    "To predict continuous outcomes",
+    "To classify data into predefined categories"
+   ],
+   "a": 0,
+   "why": "K-Means puts similar data points into K groups without using labels.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.7",
+   "rem": true
+  },
+  {
+   "id": "CS11-C5-M24",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 85,
+   "diff": "easy",
+   "q": "The meaning of \"K\" in K-Means Clustering:",
+   "o": [
+    "Number of clusters to be formed",
+    "Number of data points in the dataset",
+    "Number of features in the dataset",
+    "Number of iterations required for convergence"
+   ],
+   "a": 0,
+   "why": "K is the number of clusters chosen before the algorithm runs.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 5.8",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-M16",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 99,
+   "diff": "easy",
+   "q": "The main benefit of edge computing:",
+   "o": [
+    "Lower cost",
+    "Reduced latency",
+    "Increased complexity",
+    "Enhanced security"
+   ],
+   "a": 1,
+   "why": "Data is processed near its source, so responses are faster (less delay).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.1"
+  },
+  {
+   "id": "CS11-C6-M17",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 99,
+   "diff": "easy",
+   "q": "A cloud deployment model with resources shared among multiple organizations with common concerns:",
+   "o": [
+    "Community Cloud",
+    "Public Cloud",
+    "Private Cloud",
+    "Hybrid Cloud"
+   ],
+   "a": 0,
+   "why": "A community cloud is shared by organizations with similar needs, e.g. hospitals.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.2"
+  },
+  {
+   "id": "CS11-C6-M18",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 99,
+   "diff": "easy",
+   "q": "The advantage of using a distributed ledger in blockchain technology:",
+   "o": [
+    "Easy alteration of transaction histories",
+    "Enhanced transparency and security through decentralized verification",
+    "Lower computational requirements",
+    "Centralized control for quick decision-making"
+   ],
+   "a": 1,
+   "why": "Every participant keeps a copy and verifies records, so the ledger is transparent and hard to tamper with.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.3",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-M19",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 99,
+   "diff": "easy",
+   "q": "The purpose of a distributed ledger in blockchain:",
+   "o": [
+    "Data visibility only to central authority",
+    "Fewer participants required",
+    "Central authority management",
+    "Secure and transparent data sharing among multiple participants"
+   ],
+   "a": 3,
+   "why": "The shared ledger lets many participants see and trust the same records.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.5",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-M20",
+   "ch": 6,
+   "sec": "6.2",
+   "page": 99,
+   "diff": "easy",
+   "q": "A cloud service offering a platform for developing, running, and managing applications without managing infrastructure:",
+   "o": [
+    "Data as a Service (DaaS)",
+    "Software as a Service (SaaS)",
+    "Platform as a Service (PaaS)",
+    "Infrastructure as a Service (IaaS)"
+   ],
+   "a": 2,
+   "why": "PaaS gives developers a ready platform, e.g. Google App Engine.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.6"
+  },
+  {
+   "id": "CS11-C6-M21",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 99,
+   "diff": "easy",
+   "q": "The service model enabling application deployment without server management:",
+   "o": [
+    "Infrastructure as a Service (IaaS)",
+    "Software as a Service (SaaS)",
+    "Serverless Architecture",
+    "Platform as a Service (PaaS)"
+   ],
+   "a": 2,
+   "why": "In serverless computing the provider runs and scales the servers; developers only deploy code.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.7"
+  },
+  {
+   "id": "CS11-C6-M22",
+   "ch": 6,
+   "sec": "6.5",
+   "page": 99,
+   "diff": "easy",
+   "q": "The feature introduced in Blockchain 2.0 beyond cryptocurrency:",
+   "o": [
+    "Better graphics",
+    "Decentralized applications and smart contracts",
+    "Enhanced mining techniques",
+    "Faster internet speeds"
+   ],
+   "a": 1,
+   "why": "Blockchain 2.0 (e.g. Ethereum) added smart contracts and dApps (the book's key says d, which is wrong).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.8",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-M23",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 100,
+   "diff": "easy",
+   "q": "The primary advantage of serverless architectures:",
+   "o": [
+    "Cost savings",
+    "Manual scaling",
+    "Constant server management",
+    "Increased hardware needs"
+   ],
+   "a": 0,
+   "why": "You pay only for the time your code runs and do not manage servers.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 6.9"
+  },
+  {
+   "id": "CS11-C7-M15",
+   "ch": 7,
+   "sec": "7.1",
+   "page": 113,
+   "diff": "easy",
+   "q": "The purpose of the \"Limitations of Liability\" clause in Terms of Use:",
+   "o": [
+    "Provides user rights for damages",
+    "Ensures full company responsibility",
+    "Guarantees constant service availability",
+    "Limits company's liability"
+   ],
+   "a": 3,
+   "why": "It limits what the company must pay if something goes wrong with the service.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.2"
+  },
+  {
+   "id": "CS11-C7-M16",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 113,
+   "diff": "easy",
+   "q": "The impact of the digital divide on education:",
+   "o": [
+    "Creates inequality in digital resource access",
+    "Replaces traditional teaching methods",
+    "No educational impact",
+    "Improves learning for all"
+   ],
+   "a": 0,
+   "why": "Students without devices or internet fall behind those who have them.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.5",
+   "rem": true
+  },
+  {
+   "id": "CS11-C7-M17",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 113,
+   "diff": "easy",
+   "q": "The reason for understanding bias during information evaluation:",
+   "o": [
+    "Recognizing the source's agenda",
+    "Ignoring other viewpoints",
+    "Validating all sources equally",
+    "Avoiding evaluation altogether"
+   ],
+   "a": 0,
+   "why": "Knowing a source's bias shows what it wants you to believe.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.6"
+  },
+  {
+   "id": "CS11-C7-M18",
+   "ch": 7,
+   "sec": "7.4",
+   "page": 113,
+   "diff": "easy",
+   "q": "The positive societal impact of computing systems:",
+   "o": [
+    "Spread of misinformation",
+    "Heightened privacy concerns",
+    "Widened technology gap",
+    "Improved information accessibility"
+   ],
+   "a": 3,
+   "why": "Computers and the internet make information easy to reach; the other options are negative impacts.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.7"
+  },
+  {
+   "id": "CS11-C7-M19",
+   "ch": 7,
+   "sec": "7.5",
+   "page": 113,
+   "diff": "easy",
+   "q": "The practice considered ethical when using information:",
+   "o": [
+    "Copying content without permission",
+    "Using unverified information",
+    "Ignoring source attribution",
+    "Respecting copyright and avoiding plagiarism"
+   ],
+   "a": 3,
+   "why": "Ethical use means giving credit and respecting the owner's rights.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 7.8"
+  },
+  {
+   "id": "CS11-C8-M15",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "The key component of digital literacy:",
+   "o": [
+    "Understanding agricultural methods",
+    "Practicing public speaking",
+    "Using digital tools effectively",
+    "Writing poetry"
+   ],
+   "a": 2,
+   "why": "Digital literacy is the ability to use digital tools to find, evaluate and share information.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.1"
+  },
+  {
+   "id": "CS11-C8-M16",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "The essential skill for evaluating online sources:",
+   "o": [
+    "Guessing the source's credibility",
+    "Knowing the content creator's name",
+    "Checking if content is from a trusted entity",
+    "Reading the content multiple times"
+   ],
+   "a": 2,
+   "why": "Check whether the author or website is reliable and trustworthy.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.3"
+  },
+  {
+   "id": "CS11-C8-M17",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 122,
+   "diff": "easy",
+   "q": "Importance of being specific when formulating a research question:",
+   "o": [
+    "To include as much information as possible",
+    "To clearly define what you want to find and avoid vagueness",
+    "To ensure it covers a wide range of topics",
+    "To make the research more generalizable"
+   ],
+   "a": 1,
+   "why": "A specific question keeps the research focused.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.4"
+  },
+  {
+   "id": "CS11-C8-M18",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 122,
+   "diff": "easy",
+   "q": "The meaning of \"peer-reviewed\" article:",
+   "o": [
+    "Reviewed by other experts in the field",
+    "Freely available online",
+    "Published in a magazine",
+    "Edited by a single expert"
+   ],
+   "a": 0,
+   "why": "Experts in the same field check the article before it is published.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.5"
+  },
+  {
+   "id": "CS11-C8-M19",
+   "ch": 8,
+   "sec": "8.2",
+   "page": 122,
+   "diff": "easy",
+   "q": "The key purpose of online libraries:",
+   "o": [
+    "Providing access to entertainment",
+    "Offering a variety of academic resources",
+    "Selling digital books and materials",
+    "Promoting social media interaction"
+   ],
+   "a": 1,
+   "why": "Online libraries give access to books, journals and other study material.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.6"
+  },
+  {
+   "id": "CS11-C8-M20",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 123,
+   "diff": "easy",
+   "q": "An essential component of ethical research:",
+   "o": [
+    "Ignoring consent if research is important",
+    "Avoiding plagiarism and giving proper credit",
+    "Collecting data regardless of participant privacy",
+    "Publishing only positive results"
+   ],
+   "a": 1,
+   "why": "Ethical research credits others' work and respects participants.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.7"
+  },
+  {
+   "id": "CS11-C8-M21",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 123,
+   "diff": "easy",
+   "q": "The research ethics principle focused on honesty in reporting findings:",
+   "o": [
+    "Integrity",
+    "Avoiding Bias",
+    "Informed Consent",
+    "Confidentiality"
+   ],
+   "a": 0,
+   "why": "Integrity means reporting results honestly without changing them.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.8"
+  },
+  {
+   "id": "CS11-C8-M22",
+   "ch": 8,
+   "sec": "8.4",
+   "page": 123,
+   "diff": "easy",
+   "q": "Way for a company to protect a trade secret:",
+   "o": [
+    "Publish it in a journal",
+    "Register it with the IPO",
+    "Apply for a trademark",
+    "Keep it confidential and use legal agreements"
+   ],
+   "a": 3,
+   "why": "Trade secrets are not registered; they are kept secret with non-disclosure agreements.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 8.10"
+  },
+  {
+   "id": "CS11-C9-M13",
+   "ch": 9,
+   "sec": "9.1",
+   "page": 139,
+   "diff": "easy",
+   "q": "A principle of Design Thinking is:",
+   "o": [
+    "Emphasizing short-term gains",
+    "Focusing on profits",
+    "Minimizing risks",
+    "Human-centered approach"
+   ],
+   "a": 3,
+   "why": "Design thinking starts from the needs of the people who will use the solution.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.2"
+  },
+  {
+   "id": "CS11-C9-M14",
+   "ch": 9,
+   "sec": "9.2",
+   "page": 139,
+   "diff": "easy",
+   "q": "The first step in creating a business plan involves:",
+   "o": [
+    "Financial forecasting",
+    "Defining the business idea",
+    "Setting sales targets",
+    "Market analysis"
+   ],
+   "a": 1,
+   "why": "You must first be clear about the business idea before analysing the market or money.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.3"
+  },
+  {
+   "id": "CS11-C9-M15",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 139,
+   "diff": "easy",
+   "q": "The purpose of collecting market insights is:",
+   "o": [
+    "To calculate taxes",
+    "To understand customer needs and market trends",
+    "To manage inventory",
+    "To set product prices"
+   ],
+   "a": 1,
+   "why": "Market insights show what customers want and how the market is changing.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.5"
+  },
+  {
+   "id": "CS11-C9-M16",
+   "ch": 9,
+   "sec": "9.3",
+   "page": 139,
+   "diff": "easy",
+   "q": "A successful business pitch should be:",
+   "o": [
+    "Long and detailed",
+    "Clear and persuasive",
+    "Focused on personal achievements",
+    "Directed only at investors"
+   ],
+   "a": 1,
+   "why": "A pitch must explain the idea quickly and convince the listener.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.6"
+  },
+  {
+   "id": "CS11-C9-M17",
+   "ch": 9,
+   "sec": "9.4",
+   "page": 139,
+   "diff": "easy",
+   "q": "A key component of effective marketing is:",
+   "o": [
+    "Random advertising",
+    "Reducing production costs",
+    "High pricing",
+    "Strong brand identity"
+   ],
+   "a": 3,
+   "why": "A strong brand makes customers recognise and trust the business.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.7"
+  },
+  {
+   "id": "CS11-C9-M18",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 140,
+   "diff": "easy",
+   "q": "Financial concepts for business help entrepreneurs to:",
+   "o": [
+    "Manage resources and plan for growth",
+    "Compete with larger companies",
+    "Avoid paying taxes",
+    "Increase spending"
+   ],
+   "a": 0,
+   "why": "Budgeting, cash flow and profit/loss help manage money and plan growth.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.8",
+   "rem": true
+  },
+  {
+   "id": "CS11-C9-M19",
+   "ch": 9,
+   "sec": "9.6",
+   "page": 140,
+   "diff": "easy",
+   "q": "A crucial skill for storytelling in business is:",
+   "o": [
+    "High financial investment",
+    "Technical expertise",
+    "Physical strength",
+    "Emotional connection"
+   ],
+   "a": 3,
+   "why": "A good business story connects with the feelings of customers.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.9"
+  },
+  {
+   "id": "CS11-C9-M20",
+   "ch": 9,
+   "sec": "9.8",
+   "page": 140,
+   "diff": "easy",
+   "q": "Innovation in business focuses on:",
+   "o": [
+    "Increasing production speed",
+    "Reducing operational costs",
+    "Inventing new technologies",
+    "Improving existing products and processes"
+   ],
+   "a": 3,
+   "why": "Innovation means putting new ideas into practice to make products and processes better.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 9.10"
   }
  ],
  "short": [
@@ -2642,7 +3895,9 @@
    "diff": "easy",
    "q": "Differentiate between functional and non-functional requirements.",
    "ans": "Functional requirements state what the system must do (login, add to cart, print report). Non-functional requirements state how well it must work (speed, security, usability, reliability).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.1"
   },
   {
    "id": "CS11-C1-S03",
@@ -2652,7 +3907,9 @@
    "diff": "medium",
    "q": "Why is the testing phase important in SDLC? Give two reasons.",
    "ans": "It finds and fixes bugs before users get the software, and confirms that the software meets the requirements and works reliably, saving cost of later fixes.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.2"
   },
   {
    "id": "CS11-C1-S04",
@@ -2662,7 +3919,9 @@
    "diff": "medium",
    "q": "Illustrate continuous integration in Agile methodology and its importance.",
    "ans": "Developers merge their code changes into a shared repository several times a day, where automated builds and tests run; errors are found early and the software is always in working condition.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.3"
   },
   {
    "id": "CS11-C1-S05",
@@ -2672,7 +3931,9 @@
    "diff": "medium",
    "q": "Write the main steps of risk assessment and management.",
    "ans": "Identify risks, analyze their likelihood and impact, develop mitigation strategies, and monitor and review risks during the project.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.4"
   },
   {
    "id": "CS11-C1-S06",
@@ -2682,7 +3943,9 @@
    "diff": "medium",
    "q": "Describe the Factory pattern with an example.",
    "ans": "A factory method creates objects for the program without the program naming the exact class, e.g. a shape factory returns a Circle or Square object depending on the input; adding new types is easy.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.7"
   },
   {
    "id": "CS11-C1-S07",
@@ -2792,7 +4055,9 @@
    "diff": "easy",
    "q": "Explain the purpose of comments in Python code.",
    "ans": "Comments (starting with #) explain the code to readers and help in maintenance; the interpreter ignores them.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.1"
   },
   {
    "id": "CS11-C2-S02",
@@ -2802,7 +4067,9 @@
    "diff": "easy",
    "q": "Differentiate between integer and float data types with examples.",
    "ans": "int stores whole numbers without decimal point, e.g. age = 17; float stores numbers with a decimal point, e.g. price = 99.5.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.2"
   },
   {
    "id": "CS11-C2-S03",
@@ -2812,7 +4079,9 @@
    "diff": "medium",
    "q": "Define operator precedence with an example.",
    "ans": "The order in which operators are evaluated. In 2 + 3 * 4, multiplication is done first, so the result is 14 not 20.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.3"
   },
   {
    "id": "CS11-C2-S04",
@@ -2822,7 +4091,9 @@
    "diff": "medium",
    "q": "How does the short-hand if-else differ from the regular if-else?",
    "ans": "Short-hand puts the whole decision on one line: result = 'Pass' if marks >= 33 else 'Fail'; the regular form uses separate indented if and else blocks.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.4"
   },
   {
    "id": "CS11-C2-S05",
@@ -2832,7 +4103,9 @@
    "diff": "medium",
    "q": "Explain how default parameters work in Python functions.",
    "ans": "A parameter given a value in the definition is used when the caller does not pass it: def greet(name='Student'): greet() prints for 'Student', greet('Ali') uses 'Ali'.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.6"
   },
   {
    "id": "CS11-C2-S06",
@@ -2842,7 +4115,9 @@
    "diff": "medium",
    "q": "Why is modular programming useful in Python?",
    "ans": "Code is divided into small modules/functions that can be reused, tested and maintained separately; teams can work on different modules.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.7"
   },
   {
    "id": "CS11-C2-S07",
@@ -2932,7 +4207,9 @@
    "diff": "easy",
    "q": "Differentiate between well-defined and ill-defined problems.",
    "ans": "Well-defined problems have clear goals, inputs and steps (sorting marks). Ill-defined problems have unclear goals or many possible answers (designing the best city transport).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.1"
   },
   {
    "id": "CS11-C3-S02",
@@ -2942,7 +4219,9 @@
    "diff": "medium",
    "q": "Outline the main steps of the generate-and-test method.",
    "ans": "Generate a possible solution, test whether it meets the requirements, accept it if it does or else generate the next candidate, and repeat until a solution is found.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.2"
   },
   {
    "id": "CS11-C3-S03",
@@ -2952,7 +4231,9 @@
    "diff": "medium",
    "q": "Compare tractable and intractable problems.",
    "ans": "Tractable problems are solved in polynomial time and stay manageable for large inputs (sorting). Intractable problems need exponential time and become impractical for large inputs (Travelling Salesman).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.3"
   },
   {
    "id": "CS11-C3-S04",
@@ -2962,7 +4243,9 @@
    "diff": "easy",
    "q": "Summarize the key idea behind greedy algorithms.",
    "ans": "At every step choose the option that looks best at that moment, hoping it leads to the best overall solution, e.g. giving change with the largest coins first.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.4"
   },
   {
    "id": "CS11-C3-S05",
@@ -2972,7 +4255,9 @@
    "diff": "medium",
    "q": "Discuss the advantages of dynamic programming.",
    "ans": "It stores results of overlapping sub-problems so they are not solved again, greatly reducing time (Fibonacci), and gives optimal solutions.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.5"
   },
   {
    "id": "CS11-C3-S06",
@@ -2982,7 +4267,9 @@
    "diff": "medium",
    "q": "Compare BFS with DFS.",
    "ans": "BFS explores level by level using a queue and finds the shortest path in unweighted graphs; DFS goes deep along one path using a stack/recursion and uses less memory.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.6"
   },
   {
    "id": "CS11-C3-S07",
@@ -2992,7 +4279,9 @@
    "diff": "medium",
    "q": "Why is breaking down a problem into smaller components important?",
    "ans": "Smaller parts are easier to understand, solve, test and reuse; teams can work on parts in parallel.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.7"
   },
   {
    "id": "CS11-C3-S08",
@@ -3002,7 +4291,9 @@
    "diff": "easy",
    "q": "Identify key factors used to evaluate the performance of an algorithm.",
    "ans": "Time complexity (speed), space complexity (memory), correctness and scalability.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 3.8"
   },
   {
    "id": "CS11-C3-S09",
@@ -3062,7 +4353,9 @@
    "diff": "medium",
    "q": "Explain how the insert() function works in Python lists with an example.",
    "ans": "insert(index, item) places the item at the given index and shifts others right: L = [1, 2, 4]; L.insert(2, 3) gives [1, 2, 3, 4].",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.1"
   },
   {
    "id": "CS11-C4-S02",
@@ -3072,7 +4365,9 @@
    "diff": "medium",
    "q": "What issues arise when two variables reference the same list? Give an example.",
    "ans": "Both names point to one list, so a change through one appears in the other: a = [1, 2]; b = a; b.append(3) makes a = [1, 2, 3]. Use b = a.copy() to avoid this.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.2"
   },
   {
    "id": "CS11-C4-S03",
@@ -3082,7 +4377,9 @@
    "diff": "easy",
    "q": "Define a stack and explain the LIFO principle.",
    "ans": "A stack is a linear structure where items are added and removed from one end (top). Last In, First Out: the item added last is removed first, like a pile of plates.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.3"
   },
   {
    "id": "CS11-C4-S04",
@@ -3092,7 +4389,9 @@
    "diff": "easy",
    "q": "Differentiate between enqueue and dequeue operations of a queue.",
    "ans": "Enqueue adds an item at the rear of the queue; dequeue removes the item from the front.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.4"
   },
   {
    "id": "CS11-C4-S05",
@@ -3102,7 +4401,9 @@
    "diff": "easy",
    "q": "Name two basic operations performed on a stack.",
    "ans": "Push (add an item on top) and pop (remove the top item); also peek to see the top.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.5"
   },
   {
    "id": "CS11-C4-S06",
@@ -3192,7 +4493,9 @@
    "diff": "easy",
    "q": "Briefly describe two types of data visualization.",
    "ans": "Bar chart: compares values of categories (marks of subjects). Line graph: shows trends over time (temperature over a week).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.3"
   },
   {
    "id": "CS11-C5-S02",
@@ -3202,7 +4505,9 @@
    "diff": "medium",
    "q": "How does visualizing data help in understanding descriptive statistics?",
    "ans": "Charts show the centre, spread and pattern of data at a glance, revealing trends, outliers and comparisons that are hard to see in tables.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.4"
   },
   {
    "id": "CS11-C5-S03",
@@ -3332,7 +4637,9 @@
    "diff": "medium",
    "q": "What is edge computing and how does it benefit data processing?",
    "ans": "Processing data near its source (devices, local servers) instead of a far cloud data centre; it reduces delay (latency) and bandwidth and allows real-time decisions.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.3"
   },
   {
    "id": "CS11-C6-S02",
@@ -3342,7 +4649,9 @@
    "diff": "medium",
    "q": "Describe the concept of serverless architecture.",
    "ans": "Developers write and deploy functions while the cloud provider runs and manages servers automatically; code runs only when triggered and is billed per use (AWS Lambda).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.4"
   },
   {
    "id": "CS11-C6-S03",
@@ -3352,7 +4661,9 @@
    "diff": "medium",
    "q": "What advantages do serverless architectures offer to developers?",
    "ans": "No server management, automatic scaling, pay only for execution time, faster development and deployment.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.6"
   },
   {
    "id": "CS11-C6-S04",
@@ -3362,7 +4673,9 @@
    "diff": "medium",
    "q": "How does edge computing improve the efficiency of autonomous vehicles?",
    "ans": "Sensor data is processed inside or near the vehicle, so it can brake or turn in milliseconds without waiting for a distant cloud.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.8"
   },
   {
    "id": "CS11-C6-S05",
@@ -3372,7 +4685,9 @@
    "diff": "medium",
    "q": "Differentiate between elasticity and on-demand access in cloud computing.",
    "ans": "Elasticity: resources automatically increase or decrease with workload. On-demand access: users get resources whenever they need them, self-service, without waiting for the provider.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.9"
   },
   {
    "id": "CS11-C6-S06",
@@ -3462,7 +4777,9 @@
    "diff": "medium",
    "q": "Why is it important for users to understand the Terms of Use?",
    "ans": "They tell users their rights and obligations, how their data will be used, fees and limits, and the consequences of misuse, so users can make informed decisions and avoid legal problems.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.1"
   },
   {
    "id": "CS11-C7-S02",
@@ -3472,7 +4789,9 @@
    "diff": "medium",
    "q": "Differentiate between phishing and pharming.",
    "ans": "Phishing tricks users through fake emails or messages to give personal details. Pharming secretly redirects users from a real website to a fake one, even if they type the correct address.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.2"
   },
   {
    "id": "CS11-C7-S03",
@@ -3482,7 +4801,9 @@
    "diff": "medium",
    "q": "What are the key steps in evaluating information sources?",
    "ans": "Check the author and publisher, accuracy (compare with other sources), date (currency), purpose or bias, and evidence or references.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.4"
   },
   {
    "id": "CS11-C7-S04",
@@ -3492,7 +4813,9 @@
    "diff": "medium",
    "q": "How does responsible data sharing contribute to ethical use of information?",
    "ans": "Sharing only with permission, protecting private data and sharing accurate information builds trust, protects privacy and prevents misuse and misinformation.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.5"
   },
   {
    "id": "CS11-C7-S05",
@@ -3592,7 +4915,9 @@
    "diff": "medium",
    "q": "How can one ensure the reliability of information found in online research?",
    "ans": "Use trusted sources (government, educational, peer-reviewed), check the author and date, compare with other sources and look for evidence.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.1"
   },
   {
    "id": "CS11-C8-S02",
@@ -3602,7 +4927,9 @@
    "diff": "easy",
    "q": "Why is it important to evaluate the reliability of online sources?",
    "ans": "Much online information is false, outdated or biased; evaluation ensures we use correct information and avoid spreading misinformation.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.2"
   },
   {
    "id": "CS11-C8-S03",
@@ -3612,7 +4939,9 @@
    "diff": "medium",
    "q": "Why should specific keywords be used when searching online?",
    "ans": "Specific keywords give relevant, focused results and save time, e.g. 'modern irrigation techniques for wheat' instead of 'farming'.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.3"
   },
   {
    "id": "CS11-C8-S04",
@@ -3622,7 +4951,9 @@
    "diff": "easy",
    "q": "Describe the purpose of a trademark.",
    "ans": "A trademark (logo, name, sign) identifies a company's goods or services, distinguishes them from others and builds brand recognition.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.4"
   },
   {
    "id": "CS11-C8-S05",
@@ -3632,7 +4963,9 @@
    "diff": "medium",
    "q": "How does copyright differ from patent protection?",
    "ans": "Copyright protects creative works (books, music, software) automatically and for a long time. A patent protects a new invention, must be applied for and lasts for a limited period.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 8.5"
   },
   {
    "id": "CS11-C8-S06",
@@ -3712,7 +5045,9 @@
    "diff": "easy",
    "q": "Briefly define entrepreneurship.",
    "ans": "Identifying a problem or opportunity and starting a business that offers a new or better solution, taking risks to create value.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.1"
   },
   {
    "id": "CS11-C9-S02",
@@ -3722,7 +5057,9 @@
    "diff": "easy",
    "q": "What is the main focus of design thinking?",
    "ans": "Understanding users' needs deeply (empathy) and creating, testing and improving solutions centred on the user.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.2"
   },
   {
    "id": "CS11-C9-S03",
@@ -3732,7 +5069,9 @@
    "diff": "medium",
    "q": "List the key steps (parts) involved in creating a business plan.",
    "ans": "Executive summary, business description, market analysis, products or services, marketing and sales strategy, and financial plan.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.3"
   },
   {
    "id": "CS11-C9-S04",
@@ -3742,7 +5081,9 @@
    "diff": "medium",
    "q": "Why is market research important for a new business?",
    "ans": "It shows customers' needs, market size, prices and competitors, so the business can make informed decisions and reduce risk.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.4"
   },
   {
    "id": "CS11-C9-S05",
@@ -3752,7 +5093,9 @@
    "diff": "medium",
    "q": "Explain the importance of a business pitch.",
    "ans": "A pitch briefly and convincingly presents the idea to investors or partners to get funding, support and feedback.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.5"
   },
   {
    "id": "CS11-C9-S06",
@@ -3762,7 +5105,9 @@
    "diff": "medium",
    "q": "How can storytelling benefit a business?",
    "ans": "Stories make a brand memorable, build emotional connection and trust with customers and explain products clearly.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.6"
   },
   {
    "id": "CS11-C9-S07",
@@ -3772,7 +5117,9 @@
    "diff": "medium",
    "q": "Why is collaboration important in the entrepreneurial process?",
    "ans": "Teams combine different skills and ideas, share work, solve problems faster and create better products.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.8"
   },
   {
    "id": "CS11-C9-S08",
@@ -3823,6 +5170,148 @@
    "q": "Why is understanding customer needs important for marketing?",
    "ans": "Products and messages that match needs attract and keep customers, increasing sales and loyalty.",
    "status": "draft"
+  },
+  {
+   "id": "CS11-C1-S17",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 19,
+   "diff": "easy",
+   "q": "Explain the purpose of a Use Case Diagram in software development.",
+   "ans": "A use case diagram shows the actors (users or other systems) and the use cases (tasks) they perform with the system. It captures the functional requirements in a simple picture, so clients and developers agree on what the system must do.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.5",
+   "rem": true
+  },
+  {
+   "id": "CS11-C1-S18",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 19,
+   "diff": "medium",
+   "q": "Compare and contrast a Sequence Diagram with an Activity Diagram, highlighting the key differences.",
+   "ans": "Both are UML behaviour diagrams. A sequence diagram shows how objects interact by sending messages to each other in time order (lifelines and arrows). An activity diagram shows the flow of steps, decisions and parallel actions in a process, like a flowchart, without focusing on which object sends which message.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 1.6",
+   "rem": true
+  },
+  {
+   "id": "CS11-C2-S15",
+   "ch": 2,
+   "sec": "2.4",
+   "page": 40,
+   "diff": "easy",
+   "q": "Explain the use of the range() function in a for loop.",
+   "ans": "range() produces a sequence of numbers that the for loop goes through one by one. range(stop), range(start, stop) and range(start, stop, step) are used, e.g. for i in range(1, 6): print(i) prints 1 to 5 (the stop value is not included).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.5",
+   "rem": true
+  },
+  {
+   "id": "CS11-C2-S16",
+   "ch": 2,
+   "sec": "2.8",
+   "page": 40,
+   "diff": "easy",
+   "q": "Explain the difference between a class and an object in Python.",
+   "ans": "A class is a blueprint that defines attributes and methods, e.g. class Car:. An object is a real instance created from the class, e.g. my_car = Car(); many objects can be made from one class, each with its own data.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 2.8",
+   "rem": true
+  },
+  {
+   "id": "CS11-C4-S14",
+   "ch": 4,
+   "sec": "4.1.3",
+   "page": 66,
+   "diff": "easy",
+   "q": "What is difference between enqueue ( ) and dequeue ( ).",
+   "ans": "enqueue() adds a new element at the rear (end) of a queue, e.g. q.append(5). dequeue() removes and returns the element at the front, e.g. q.pop(0) or q.popleft(). Together they keep the FIFO order.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 4.6"
+  },
+  {
+   "id": "CS11-C5-S15",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 85,
+   "diff": "easy",
+   "q": "What is the importance of building statistical models in real-world applications?",
+   "ans": "Statistical models find patterns and relationships in data, so we can explain what is happening and predict future values, e.g. forecasting sales, predicting weather or crop yield. They help people and businesses make decisions based on evidence.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.1",
+   "rem": true
+  },
+  {
+   "id": "CS11-C5-S16",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 85,
+   "diff": "easy",
+   "q": "Name one basic statistical model used for predicting outcomes and explain its purpose.",
+   "ans": "Linear regression. It fits a straight line y = a + bx between an input (independent variable x) and an output (dependent variable y), so y can be predicted for a new x, e.g. predicting house price from its size.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 5.2",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-S14",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 100,
+   "diff": "medium",
+   "q": "Analyze the role of Peer-to-Peer Networks in Blockchain. How do they function and why are they essential?",
+   "ans": "In a blockchain, every computer (node) is connected directly to others without a central server. Each node keeps a copy of the ledger, shares new transactions and blocks with its peers and helps verify them by consensus. This makes the system decentralized, transparent and hard to tamper with, and there is no single point of failure.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.1",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-S15",
+   "ch": 6,
+   "sec": "6.4",
+   "page": 100,
+   "diff": "easy",
+   "q": "Describe the concept of immutability in blockchain. Why is it a critical feature?",
+   "ans": "Immutability means that once a block is added, its data cannot be changed or deleted. Each block stores the hash of the previous block, so changing one block breaks the whole chain and the other nodes reject it. This keeps records trustworthy and prevents fraud, e.g. in payments or land records.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 6.2",
+   "rem": true
+  },
+  {
+   "id": "CS11-C7-S14",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 114,
+   "diff": "easy",
+   "q": "Identify two impacts of the digital divide on social and civic participation.",
+   "ans": "1. People without internet or digital skills cannot use online government services, e-banking or job portals, so they miss opportunities. 2. They take less part in public discussion and civic life, e.g. online petitions, news and social media, so their voices are not heard and inequality grows.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 7.3",
+   "rem": true
+  },
+  {
+   "id": "CS11-C9-S13",
+   "ch": 9,
+   "sec": "9.5",
+   "page": 140,
+   "diff": "easy",
+   "q": "Describe one financial concept that is important for business.",
+   "ans": "Cash flow: the money coming into and going out of a business over a period. Positive cash flow means the business can pay its bills, salaries and suppliers on time; tracking it helps avoid running out of money even when the business is making a profit.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 9.7",
+   "rem": true
   }
  ],
  "long": [
@@ -3837,7 +5326,9 @@
    "kind": "descriptive",
    "q": "You are managing a project to develop a simple mobile application. Describe how you would use Agile methodology.",
    "ans": "Make a product backlog of features with the client; plan short sprints (2 weeks) building a few features each (login, profile, notifications); daily stand-up meetings; continuous integration and test-driven development; demo working app to the client at end of each sprint and take feedback; adapt the plan for the next sprint; release improved versions frequently.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.2"
   },
   {
    "id": "CS11-C1-LA02",
@@ -3876,7 +5367,9 @@
    "kind": "descriptive",
    "q": "Discuss the role of language editors, translators and debuggers in creating and maintaining software, with examples.",
    "ans": "Editors (Notepad++, VS Code) are used to write and edit code with syntax highlighting. Translators (compilers like GCC, interpreters like Python) convert code into machine code. Debuggers (pdb, built-in IDE debuggers) run code step by step, set breakpoints and inspect variables to find errors. Together they make development faster and more accurate.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.5"
   },
   {
    "id": "CS11-C1-LA05",
@@ -3902,7 +5395,9 @@
    "kind": "descriptive",
    "q": "Write a Python program using a while loop that prints all odd numbers between 1 and 100. Also count and print the total number of odd numbers.",
    "ans": "n = 1; count = 0; while n <= 100: (if n % 2 != 0: print(n); count += 1); n += 1; then print('Total odd numbers:', count). Output: 1, 3, 5, ... 99 and Total odd numbers: 50.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.6"
   },
   {
    "id": "CS11-C2-LA02",
@@ -3915,7 +5410,9 @@
    "kind": "descriptive",
    "q": "Write a Python program that takes a number as input and checks whether it is positive, negative or zero using if-elif-else.",
    "ans": "num = float(input('Enter a number: ')); if num > 0: print('Positive') elif num < 0: print('Negative') else: print('Zero').",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.5"
   },
   {
    "id": "CS11-C2-LA03",
@@ -3928,7 +5425,9 @@
    "kind": "descriptive",
    "q": "Explain the concept of variables in Python with naming rules and examples.",
    "ans": "A variable is a name that stores a value in memory; created by assignment (marks = 85); type is decided automatically (dynamic typing): int, float, str, bool. Rules: start with letter or _, only letters/digits/_, no keywords, case-sensitive. Values can change: marks = 90.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.4"
   },
   {
    "id": "CS11-C2-LA04",
@@ -3980,7 +5479,9 @@
    "kind": "descriptive",
    "q": "Discuss the nature of optimization problems and give real-world examples.",
    "ans": "Optimization problems find the best solution (minimum or maximum) among many possible ones under constraints. Examples: shortest route in Google Maps, timetable scheduling, minimum cost delivery routes (TSP), maximum profit from limited resources, best packing of a bag (knapsack).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.3"
   },
   {
    "id": "CS11-C3-LA02",
@@ -4045,7 +5546,9 @@
    "kind": "descriptive",
    "q": "Discuss the dynamic size property of lists in Python. How does it make lists flexible?",
    "ans": "Python lists can grow or shrink at run time; no size is fixed in advance. append(), insert(), extend() add; remove(), pop(), del delete. Memory is managed automatically. So lists can store unknown amounts of data, e.g. adding students as they enrol.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.1"
   },
   {
    "id": "CS11-C4-LA02",
@@ -4058,7 +5561,9 @@
    "kind": "descriptive",
    "q": "Explain the operations on a stack with a real-life example and Python code.",
    "ans": "Stack = LIFO. Push: add on top; pop: remove top; peek: view top; isEmpty. Example: pile of plates, undo. Code: stack = []; stack.append(10); stack.append(20); stack.pop() → 20; stack[-1] → 10.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.2"
   },
   {
    "id": "CS11-C4-LA03",
@@ -4071,7 +5576,9 @@
    "kind": "descriptive",
    "q": "Write a simple program to implement a queue (insertion and deletion).",
    "ans": "queue = []; queue.append('A'); queue.append('B'); queue.append('C')  # enqueue at rear; first = queue.pop(0)  # dequeue from front → 'A'; print(queue) → ['B', 'C']. FIFO order.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.3"
   },
   {
    "id": "CS11-C4-LA04",
@@ -4084,7 +5591,9 @@
    "kind": "descriptive",
    "q": "Define a tree and explain its properties.",
    "ans": "Non-linear hierarchical structure of nodes connected by edges. Properties: one root; each node except root has exactly one parent; leaves have no children; no cycles; n nodes have n − 1 edges; height = edges from root to deepest leaf; subtrees.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.4"
   },
   {
    "id": "CS11-C4-LA05",
@@ -4097,7 +5606,9 @@
    "kind": "descriptive",
    "q": "What is a graph? Explain the differences between directed and undirected graphs.",
    "ans": "A graph G = (V, E) is a set of vertices connected by edges. Directed: edges have direction (A → B), e.g. web links, Twitter follows. Undirected: edges both ways, e.g. Facebook friends, road between cities. Also weighted/unweighted, cyclic/acyclic.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 4.5"
   },
   {
    "id": "CS11-C5-LA01",
@@ -4318,7 +5829,9 @@
    "kind": "descriptive",
    "q": "Discuss the difference between time complexity and space complexity. How do they impact the choice of an algorithm?",
    "ans": "Time complexity: how running time grows with input (O(n), O(n²)). Space complexity: how much memory grows. Choice depends on the limit: large data needs low time complexity (binary search O(log n) over linear O(n)); memory-limited devices need low space; often a trade-off (dynamic programming uses more memory for speed).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.5"
   },
   {
    "id": "CS11-C3-LB02",
@@ -4331,7 +5844,9 @@
    "kind": "descriptive",
    "q": "Discuss the characteristics of search problems and compare linear search and binary search.",
    "ans": "Search: find a target in a collection; input data and key, output position or not found. Linear: checks each element in turn, works on unsorted data, O(n). Binary: sorted data, compare with middle and discard half, O(log n) - much faster for large lists (1,000,000 items: about 20 steps).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.2"
   },
   {
    "id": "CS11-C3-LB03",
@@ -4344,7 +5859,9 @@
    "kind": "descriptive",
    "q": "Explain the process and time complexity of bubble sort. Compare it with selection sort.",
    "ans": "Bubble sort compares adjacent pairs and swaps if out of order; largest bubbles to the end each pass; n−1 passes; O(n²) (best O(n) if already sorted with a flag). Selection sort finds the minimum and swaps it into place; also O(n²) but fewer swaps (n−1).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.4"
   },
   {
    "id": "CS11-C3-LB04",
@@ -4435,7 +5952,9 @@
    "kind": "descriptive",
    "q": "Discuss the types of data visualizations and their uses.",
    "ans": "Bar chart: compare categories (sales of products). Line graph: trends over time (monthly temperature). Histogram: distribution of continuous data (marks ranges). Scatter plot: relationship between two variables (study hours vs marks). Pie chart: parts of a whole.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.3"
   },
   {
    "id": "CS11-C5-LB02",
@@ -4448,7 +5967,9 @@
    "kind": "descriptive",
    "q": "Explain the data collection methods.",
    "ans": "Surveys: questionnaires/online forms to many people (student opinions). Observations: watching and recording behaviour (traffic count). Experiments: changing one factor and measuring effect under control (fertilizer on plant growth). Choice depends on purpose, cost and accuracy.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.4"
   },
   {
    "id": "CS11-C5-LB03",
@@ -4461,7 +5982,9 @@
    "kind": "descriptive",
    "q": "Discuss measures of central tendency with examples.",
    "ans": "Mean = sum/number (marks 40, 50, 60 → 50). Median = middle of ordered data (even count: average of two middle values). Mode = most frequent (shoe sizes). Mean is affected by extreme values; median is better for skewed data such as incomes.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.5"
   },
   {
    "id": "CS11-C5-LB04",
@@ -4500,7 +6023,9 @@
    "kind": "descriptive",
    "q": "Define cloud deployment models and assess the differences among them.",
    "ans": "Public cloud: shared by many users, owned by provider, low cost, less control (AWS, Azure). Private cloud: one organization, more security and control, costly. Hybrid cloud: mix of public and private, flexible (bank keeps sensitive data private, uses public for apps). Multi-cloud: services from several providers to avoid vendor lock-in.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.1"
   },
   {
    "id": "CS11-C6-LA02",
@@ -4513,7 +6038,9 @@
    "kind": "descriptive",
    "q": "Classify the types of cloud services and compare them.",
    "ans": "IaaS: virtual machines, storage, networks; user manages OS and apps (AWS EC2). PaaS: platform with runtime, database, tools; user manages only apps (Google App Engine). SaaS: complete software over internet; user just uses it (Gmail, Office 365). Control decreases and convenience increases from IaaS to SaaS.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.2"
   },
   {
    "id": "CS11-C6-LA03",
@@ -4526,7 +6053,9 @@
    "kind": "descriptive",
    "q": "Discuss the advancements and benefits of edge computing in modern technology.",
    "ans": "Processing at or near the data source (IoT devices, local servers, 5G towers). Benefits: low latency for real-time apps (self-driving cars, smart traffic, health monitors), less bandwidth and cloud cost, works with poor connectivity, better privacy as data stays local.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.3"
   },
   {
    "id": "CS11-C7-LA01",
@@ -4539,7 +6068,9 @@
    "kind": "descriptive",
    "q": "Explain the common clauses found in Terms of Use and how they protect both the service provider and the user.",
    "ans": "User obligations (rules users must follow, e.g. Careem valid phone number) protect provider from misuse. Limitation of liability (bank app downtime) protects provider. Privacy and data use (how WhatsApp stores messages) protects users. Intellectual property (news website content) protects provider's content. Termination of service (Facebook suspends violators) protects community and provider; users know the rules clearly.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.1"
   },
   {
    "id": "CS11-C7-LA02",
@@ -4552,7 +6083,9 @@
    "kind": "descriptive",
    "q": "Explain how critical thinking skills contribute to responsible information utilization. Give real-life examples.",
    "ans": "Critical thinking means questioning and evaluating information: checking source, evidence, bias and date before believing or sharing. Examples: verifying a viral health remedy with WHO/doctor sites before forwarding; checking a news story on several reliable channels; comparing product reviews before buying. It prevents misinformation and leads to better decisions.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.3"
   },
   {
    "id": "CS11-C7-LA03",
@@ -4565,7 +6098,9 @@
    "kind": "descriptive",
    "q": "Discuss the importance of collaborative problem solving in a digital environment. How can human-machine collaboration enhance it?",
    "ans": "Teams use online tools (Google Docs, Teams) to share knowledge, work across places and solve problems faster. Human-machine collaboration: AI analyses large data, suggests solutions, automates routine tasks while humans give judgement and creativity, e.g. doctors with AI diagnosis tools, engineers with simulation software.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.4"
   },
   {
    "id": "CS11-C7-LA04",
@@ -4669,7 +6204,9 @@
    "kind": "descriptive",
    "q": "Discuss the different types of online research and their purposes with examples.",
    "ans": "General information (Google search on a topic), academic (journals and books for assignments), market (trends, customers, competitors for a new product), fact-checking (verify news from several sources), health (symptoms, treatments from trusted medical sites).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.1"
   },
   {
    "id": "CS11-C8-LA03",
@@ -4682,7 +6219,9 @@
    "kind": "descriptive",
    "q": "Explain digital literacy and its key components. How does it help in effective use of digital tools?",
    "ans": "Ability to use digital tools to find, understand, create and share information. Components: using technology, searching for information, evaluating sources, creating digital content, online safety and privacy. Helps students and professionals work efficiently, avoid false information and stay safe.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.2"
   },
   {
    "id": "CS11-C9-LA04",
@@ -4695,7 +6234,9 @@
    "kind": "descriptive",
    "q": "Discuss the importance of design thinking in developing business solutions.",
    "ans": "User-centred method: empathize (understand users), define (state problem), ideate (brainstorm), prototype (simple model), test (feedback and improve). Helps businesses create products people really need, reduces risk, encourages creativity, e.g. a food ordering app designed around user experience.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.1"
   },
   {
    "id": "CS11-C9-LA05",
@@ -4708,7 +6249,9 @@
    "kind": "descriptive",
    "q": "Explain the process of creating a business plan and why each step is important.",
    "ans": "Executive summary (quick overview for investors), business description (what and for whom), market analysis (customers, competitors), products/services (features and benefits), marketing and sales strategy (attract and keep customers), financial plan (budget, funding, revenue). Each step guides decisions and convinces investors.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.2"
   },
   {
    "id": "CS11-C6-LB01",
@@ -4747,7 +6290,9 @@
    "kind": "descriptive",
    "q": "Describe cloud deployment models with examples.",
    "ans": "Public (Google Cloud for a startup website), private (a bank's own data centre cloud), hybrid (university keeps student records private and uses public cloud for its website), multi-cloud (company uses AWS for storage and Azure for AI).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.5"
   },
   {
    "id": "CS11-C7-LB01",
@@ -4825,7 +6370,9 @@
    "kind": "descriptive",
    "q": "What is intellectual property? Explain its types with examples.",
    "ans": "Legal rights over creations of the mind. Patents (new solar panel), trademarks (National Foods logo), copyrights (novel, software), industrial designs (unique bottle shape), trade secrets (secret recipe).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.5"
   },
   {
    "id": "CS11-C8-LB02",
@@ -4877,7 +6424,9 @@
    "kind": "descriptive",
    "q": "How does market insight influence business decisions? Give examples.",
    "ans": "Market research (surveys, focus groups, qualitative and quantitative data) shows needs, trends and competition. Businesses decide products, prices, locations and advertising, e.g. a café adds healthy menu after survey; a clothing brand stocks trending designs.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.3"
   },
   {
    "id": "CS11-C9-LB02",
@@ -4890,7 +6439,9 @@
    "kind": "descriptive",
    "q": "What are the essential components of a marketing and sales strategy? How can they be tailored for different markets?",
    "ans": "Understanding the market (target customers), marketing plan (product, price, place, promotion), sales tactics, understanding customer needs and feedback. Tailoring: social media for youth, local fairs/radio in rural areas, language and price adjusted to the market.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.4"
   },
   {
    "id": "CS11-C9-LB03",
@@ -4903,7 +6454,9 @@
    "kind": "descriptive",
    "q": "Discuss the role of communication and storytelling in building a brand and connecting with customers.",
    "ans": "Clear communication explains value and builds trust; storytelling gives the brand a human face and emotional connection, making it memorable (founder's journey, customer success stories). Developed through practice, listening and feedback.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 9.5"
   },
   {
    "id": "CS11-C9-LB04",
@@ -4930,6 +6483,195 @@
    "q": "Explain market research techniques.",
    "ans": "Qualitative (interviews, focus groups - opinions and reasons) and quantitative (surveys, sales data - numbers); customer surveys and focus groups; analysing market data with digital tools to find trends and make decisions.",
    "status": "draft"
+  },
+  {
+   "id": "CS11-C1-LA06",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 19,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Design a flowchart for a user registration process in a software application. Outline its key steps.",
+   "ans": "Flowchart (in words): Start → Display registration form → Input name, email, password → Decision: all fields filled and valid? (No → show error message → back to form) → Decision: email already registered? (Yes → show 'account exists' → back to form) → Save user data in the database → Send confirmation email → Display 'Registration successful' → Stop.\nKey steps: (1) show the form, (2) take input, (3) validate the data, (4) check for duplicate accounts, (5) store the record, (6) confirm to the user. Symbols: oval for Start/Stop, parallelogram for input/output, rectangle for processes, diamond for decisions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.1",
+   "rem": true
+  },
+  {
+   "id": "CS11-C1-LA07",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 19,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "You are developing a food delivery application. Create a Sequence Diagram to show the process of placing an order, from the customer selecting items to the delivery of the order.",
+   "ans": "Lifelines (left to right): Customer, App, Restaurant, Payment Gateway, Delivery Rider.\nMessages in order: 1. Customer → App: select items and place order. 2. App → Payment Gateway: process payment. 3. Payment Gateway → App: payment confirmed. 4. App → Restaurant: send order. 5. Restaurant → App: order accepted / food ready. 6. App → Delivery Rider: assign delivery. 7. Rider → Restaurant: pick up food. 8. Rider → Customer: deliver order. 9. App → Customer: order delivered notification.\nEach arrow is drawn top to bottom in time order; return messages are dashed arrows.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.4",
+   "rem": true
+  },
+  {
+   "id": "CS11-C2-LA07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Evaluate the following Python expressions.\n(b) (25 + 3 * 4 ** 2 - 6) / (2 ** 3 + 1) - 7\n(d) 45 / (2 ** 2 + 3 * 4) + 8 * (7 - 3)",
+   "ans": "(b) ** first: 4 ** 2 = 16 and 2 ** 3 = 8. Then 3 * 16 = 48, so (25 + 48 - 6) / (8 + 1) - 7 = 67 / 9 - 7 = 7.444... - 7 = 0.444... (Python prints 0.44444444444444464).\n(d) Brackets: 2 ** 2 + 3 * 4 = 4 + 12 = 16 and 7 - 3 = 4. Then 45 / 16 = 2.8125 and 8 * 4 = 32, so 2.8125 + 32 = 34.8125.\nOrder used: brackets, **, then * / // %, then + -, left to right; / always gives a float.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.1(b, d)"
+  },
+  {
+   "id": "CS11-C3-LA06",
+   "ch": 3,
+   "sec": "3.3",
+   "page": 55,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Provide a detailed explanation of why the Halting Problem is considered unsolvable and its implications in computer science.",
+   "ans": "The Halting Problem asks: given any program P and input I, can an algorithm H always decide whether P stops (halts) or runs forever?\nAlan Turing (1936) proved no such H can exist. Proof idea: suppose H exists. Build a program D that takes a program X, asks H whether X halts on itself, and then does the opposite (loops forever if H says 'halts', stops if H says 'loops'). Now run D on itself: if D halts, it must loop; if it loops, it must halt - a contradiction. So H cannot exist.\nImplications: (1) some problems can never be solved by any computer, however fast; (2) no tool can perfectly detect every infinite loop or bug in all programs; (3) it marks the limits of computation and led to the study of undecidable problems (e.g. perfect virus detection, full program verification are impossible in general), so software tools use approximations and testing instead.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 3.1",
+   "rem": true
+  },
+  {
+   "id": "CS11-C1-LB06",
+   "ch": 1,
+   "sec": "1.5",
+   "page": 19,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Consider an online banking system. Create a Use Case Diagram to show the interactions between customers, bank staff, and the system.",
+   "ans": "Actors: Customer, Bank Staff (and the Bank System boundary).\nUse cases of Customer: Log in, View balance, Transfer funds, Pay bills, View statement, Change password.\nUse cases of Bank Staff: Log in, Open/close account, Approve loans, Manage customer records, Generate reports.\nDiagram (in words): a rectangle labelled 'Online Banking System' contains ovals for each use case; the Customer stick figure is on the left and the Bank Staff stick figure on the right, each joined by lines to its use cases. 'Transfer funds' and 'Pay bills' <<include>> 'Verify OTP'; both actors share 'Log in'.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 1.3",
+   "rem": true
+  },
+  {
+   "id": "CS11-C2-LB07",
+   "ch": 2,
+   "sec": "2.3",
+   "page": 40,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Evaluate the following Python expression: (12 + 6 * (5 - 2)) ** 2 / ((4 ** 2 - 7) + 10)",
+   "ans": "Inner brackets: 5 - 2 = 3, 6 * 3 = 18, 12 + 18 = 30; 4 ** 2 = 16, 16 - 7 = 9, 9 + 10 = 19.\nThen 30 ** 2 = 900 and 900 / 19 = 47.36842105263158.\nBrackets first, then exponent, then division.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 2.1(c)",
+   "rem": true
+  },
+  {
+   "id": "CS11-C5-LA06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 85,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the role and importance of statistical models in solving real-world problems.",
+   "ans": "A statistical model is a mathematical description of how variables are related, built from data.\nRole: (1) Describe - summarise large data and show relationships (e.g. study hours vs marks). (2) Predict - estimate future or unknown values (sales next month, house prices, weather). (3) Classify/group - put data into groups (e.g. K-Means groups similar customers). (4) Decide - test which option works better and support evidence-based decisions.\nImportance: reduces guesswork, saves cost and time, helps planning in business, health (predicting disease risk), agriculture (crop yield), banking (loan risk) and government (population growth). Models must be trained on good data and evaluated for accuracy before use.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.1",
+   "rem": true
+  },
+  {
+   "id": "CS11-C6-LA05",
+   "ch": 6,
+   "sec": "6.6",
+   "page": 100,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the concept of serverless architectures and their impact on application development.",
+   "ans": "Serverless architecture (Function as a Service) is a cloud model in which developers write small functions and the cloud provider (e.g. AWS Lambda, Azure Functions, Google Cloud Functions) runs them automatically when an event happens. Servers still exist, but the provider manages, scales and maintains them.\nImpact on development: (1) no server setup or maintenance, so developers focus on code and features; (2) automatic scaling up and down with demand; (3) pay only for the time code runs, lowering cost; (4) faster development and deployment of apps and updates; (5) event-driven design, e.g. resizing an image when it is uploaded.\nLimitations: cold-start delay, less control over the environment, time limits on functions and dependence on one provider.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 6.4",
+   "rem": true
+  },
+  {
+   "id": "CS11-C7-LA06",
+   "ch": 7,
+   "sec": "7.3",
+   "page": 114,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the concept of bridging the digital divide and discuss the roles of government initiatives in addressing this issue. Provide relevant examples from Pakistan.",
+   "ans": "The digital divide is the gap between people who have access to computers, the internet and digital skills and those who do not (e.g. urban vs rural, rich vs poor, men vs women). Bridging it means giving everyone affordable access, devices and the skills to use them.\nRole of government: build internet infrastructure in remote areas, make devices and data affordable, train people in digital skills, put public services online and make policies for inclusion.\nExamples from Pakistan: Digital Pakistan programme; Universal Service Fund (USF) projects bringing broadband and mobile coverage to rural areas; Prime Minister's Laptop Scheme for students; DigiSkills.pk free online freelancing courses; e-Rozgaar centres in Punjab; Punjab IT Board's e-Khidmat centres and online services; National Freelance Training Programme. These increase access, skills and income, reducing the divide.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 7.2",
+   "rem": true
+  },
+  {
+   "id": "CS11-C8-LA04",
+   "ch": 8,
+   "sec": "8.1",
+   "page": 124,
+   "diff": "medium",
+   "part": "a",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Explain the process of developing a clear and focused research question. Illustrate your answer with examples of well-formulated and poorly-formulated research questions.",
+   "ans": "Steps: (1) Choose a broad topic of interest. (2) Do preliminary reading to learn what is known and find a gap. (3) Narrow the topic to one aspect, group, place and time. (4) Write the question so it is clear, specific, researchable (data can be found) and not answerable with a simple yes/no. (5) Check and refine it: is it too broad, too narrow or biased?\nPoorly formulated: 'Is social media bad?' (vague, yes/no, no group or measure); 'What about technology in schools?' (too broad).\nWell formulated: 'How does daily time spent on social media affect the sleep hours of Class 11 students in Lahore?'; 'What effect does using online quizzes have on the mathematics test scores of Grade 9 students in a semester?'\nA good question guides what data to collect, which sources to search and how to analyse the results.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.3"
+  },
+  {
+   "id": "CS11-C5-LB06",
+   "ch": 5,
+   "sec": "5.3",
+   "page": 85,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Describe the steps involved in building a basic statistical model (e.g., linear regression). Include details on data collection, model training, and evaluation.",
+   "ans": "1. Define the problem: what to predict (y) and from what (x), e.g. house price from area.\n2. Data collection: gather relevant, reliable data (surveys, records, sensors); enough samples.\n3. Data preparation: clean errors and duplicates, handle missing values, convert to numbers, split into training and testing sets.\n4. Choose the model: linear regression y = a + bx (a = intercept, b = slope).\n5. Train the model: use the training data to find a and b that give the least error (least squares).\n6. Evaluate: test on unseen data; measure error (e.g. mean squared error) or R² to see how well the line fits.\n7. Use and improve: predict new values, monitor results and retrain with new data.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 5.2",
+   "rem": true
+  },
+  {
+   "id": "CS11-C8-LB05",
+   "ch": 8,
+   "sec": "8.3",
+   "page": 124,
+   "diff": "medium",
+   "part": "b",
+   "marks": 4,
+   "kind": "descriptive",
+   "q": "Discuss the importance of research ethics in maintaining the credibility and reliability of research findings. Explain how unethical practices could affect the research community and society.",
+   "ans": "Research ethics are moral principles for conducting research: honesty/integrity, informed consent, confidentiality, avoiding plagiarism, avoiding bias and accountability.\nImportance: honest data and methods make findings credible and reliable; others can repeat and trust the results; participants are protected; proper credit respects other researchers' work.\nEffects of unethical practices (fabricating or falsifying data, plagiarism, hiding negative results, ignoring consent): (1) false findings mislead other researchers, wasting time and money; (2) loss of trust in science and institutions; (3) harm to society, e.g. unsafe medicines or wrong policies based on fake results; (4) harm or privacy loss for participants; (5) penalties for the researcher such as retracted papers, loss of job or degree, and legal action.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Long 8.4"
   }
  ]
 }

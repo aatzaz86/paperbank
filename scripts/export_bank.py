@@ -120,7 +120,9 @@ SUBJECTS = {
                          ex_mcq={1: 8, 2: 10, 4: 5, 5: 10},
                          long_marks={"a": 8, "b": 8}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     "computer11": dict(subject="computer", cls=11, prefix="CS11", textbook="PECTAA 2025 (Computer Science & Entrepreneurship), English medium",
-                       drafts=["scripts/drafts/cs11_ch1_5.py", "scripts/drafts/cs11_ch6_9.py"],
+                       drafts=["scripts/drafts/cs11_ch1_5.py", "scripts/drafts/cs11_ch6_9.py",
+                               "scripts/drafts/computer11_exercise.py", "scripts/drafts/computer11_exercise_b.py"],
+                       why="scripts/drafts/why_punjab-11-computer.json",
                        long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
 }
 
