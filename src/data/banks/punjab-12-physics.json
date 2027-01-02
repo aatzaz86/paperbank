@@ -172,7 +172,9 @@
    ],
    "a": 2,
    "why": "v = √(3P/ρ) = √(1.6 × 10⁵) = 400 m s⁻¹.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.5"
   },
   {
    "id": "P12-C13-M11",
@@ -223,7 +225,9 @@
    ],
    "a": 2,
    "why": "v ∝ √(T/m) → √(¼) = ½.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.2"
   },
   {
    "id": "P12-C13-M14",
@@ -716,7 +720,9 @@
    ],
    "a": 0,
    "why": "Their phase difference changes randomly.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.1"
   },
   {
    "id": "P12-C15-M05",
@@ -801,7 +807,9 @@
    ],
    "a": 2,
    "why": "Reflected rays from two surfaces interfere.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.5"
   },
   {
    "id": "P12-C15-M10",
@@ -1107,7 +1115,9 @@
    ],
    "a": 2,
    "why": "C increases while Q is fixed, so V = Q/C falls.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.3"
   },
   {
    "id": "P12-C16-M14",
@@ -1141,7 +1151,9 @@
    ],
    "a": 2,
    "why": "Energy density ½ε₀E².",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.7"
   },
   {
    "id": "P12-C16-M16",
@@ -1175,7 +1187,9 @@
    ],
    "a": 3,
    "why": "RC determines the rate.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.6"
   },
   {
    "id": "P12-C16-M18",
@@ -1362,7 +1376,9 @@
    ],
    "a": 0,
    "why": "cos 90° = 0.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.4"
   },
   {
    "id": "P12-C17-M11",
@@ -1430,7 +1446,9 @@
    ],
    "a": 0,
    "why": "f ∝ 1/√C.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.9"
   },
   {
    "id": "P12-C17-M15",
@@ -1481,7 +1499,10 @@
    ],
    "a": 1,
    "why": "u = B²/2μ₀.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.7",
+   "rem": true
   },
   {
    "id": "P12-C17-M18",
@@ -1549,7 +1570,10 @@
    ],
    "a": 2,
    "why": "Highest frequency.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.4",
+   "rem": true
   },
   {
    "id": "P12-C18-M04",
@@ -1566,7 +1590,9 @@
    ],
    "a": 0,
    "why": "Photoelectric effect.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.1"
   },
   {
    "id": "P12-C18-M05",
@@ -1702,7 +1728,10 @@
    ],
    "a": 1,
    "why": "Davisson–Germer experiment.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.2",
+   "rem": true
   },
   {
    "id": "P12-C18-M13",
@@ -1719,7 +1748,9 @@
    ],
    "a": 0,
    "why": "λ = h/mv; largest mass.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.7"
   },
   {
    "id": "P12-C18-M14",
@@ -1753,7 +1784,9 @@
    ],
    "a": 1,
    "why": "Δx ~ λ.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.11"
   },
   {
    "id": "P12-C18-M16",
@@ -1923,7 +1956,9 @@
    ],
    "a": 0,
    "why": "Nucleon number is conserved.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.8"
   },
   {
    "id": "P12-C19-M10",
@@ -1991,7 +2026,9 @@
    ],
    "a": 2,
    "why": "4 half-lives in 120 min.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.1"
   },
   {
    "id": "P12-C19-M14",
@@ -2025,7 +2062,9 @@
    ],
    "a": 3,
    "why": "Excited nucleus falls to a lower level.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.2"
   },
   {
    "id": "P12-C20-M01",
@@ -2042,7 +2081,9 @@
    ],
    "a": 2,
    "why": "Crystals vibrate with applied voltage and vice versa.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.3"
   },
   {
    "id": "P12-C20-M02",
@@ -2059,7 +2100,9 @@
    ],
    "a": 0,
    "why": "Frequency above 20 kHz (MHz in medicine).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.7"
   },
   {
    "id": "P12-C20-M03",
@@ -2076,7 +2119,9 @@
    ],
    "a": 3,
    "why": "Soft tissues and the fetus.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.4"
   },
   {
    "id": "P12-C20-M04",
@@ -2127,7 +2172,9 @@
    ],
    "a": 0,
    "why": "K and L shell vacancies.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.8"
   },
   {
    "id": "P12-C20-M07",
@@ -2144,7 +2191,9 @@
    ],
    "a": 2,
    "why": "Different attenuation of tissues.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.5"
   },
   {
    "id": "P12-C20-M08",
@@ -2195,7 +2244,9 @@
    ],
    "a": 2,
    "why": "Measured in watts.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.1"
   },
   {
    "id": "P12-C21-M02",
@@ -2229,7 +2280,9 @@
    ],
    "a": 2,
    "why": "F = L/4πd² gives d.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.2"
   },
   {
    "id": "P12-C21-M04",
@@ -2246,7 +2299,9 @@
    ],
    "a": 2,
    "why": "λ_max T = constant.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.3"
   },
   {
    "id": "P12-C21-M05",
@@ -2314,7 +2369,9 @@
    ],
    "a": 2,
    "why": "v = H₀d.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.7"
   },
   {
    "id": "P12-C21-M09",
@@ -2331,7 +2388,9 @@
    ],
    "a": 1,
    "why": "Components: atmosphere, hydrosphere, cryosphere, lithosphere, biosphere.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.8"
   },
   {
    "id": "P12-C21-M10",
@@ -2348,7 +2407,10 @@
    ],
    "a": 1,
    "why": "Rotation of the Earth.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.9",
+   "rem": true
   },
   {
    "id": "P12-C21-M11",
@@ -2365,7 +2427,10 @@
    ],
    "a": 2,
    "why": "Density differences.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.10",
+   "rem": true
   },
   {
    "id": "P12-C21-M12",
@@ -2383,6 +2448,1019 @@
    "a": 3,
    "why": "Angle of incidence.",
    "status": "draft"
+  },
+  {
+   "id": "P12-C13-M21",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 12,
+   "diff": "easy",
+   "q": "Which condition is necessary for most gases to behave nearly ideally?",
+   "o": [
+    "Constant temperature and low pressure",
+    "Low temperature and low pressure",
+    "High temperature and constant pressure",
+    "High temperature and low pressure"
+   ],
+   "a": 3,
+   "why": "At high temperature and low pressure molecules are far apart and intermolecular forces are negligible.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.1"
+  },
+  {
+   "id": "P12-C13-M22",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 13,
+   "diff": "easy",
+   "q": "The rms speed of the gas at 27 °C is v. If temperature of the gas is raised to 327 °C, the rms speed of the gas is:",
+   "o": [
+    "v",
+    "v/√2",
+    "v√2",
+    "3v"
+   ],
+   "a": 2,
+   "why": "v ∝ √T: T goes from 300 K to 600 K, so v becomes √2 v.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.3"
+  },
+  {
+   "id": "P12-C13-M23",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 13,
+   "diff": "easy",
+   "q": "Ratio of the rms velocities of O₂ and H₂ at equal temperature will be:",
+   "o": [
+    "1:4",
+    "4:1",
+    "2:1",
+    "1:1"
+   ],
+   "a": 0,
+   "why": "v ∝ 1/√M: √(2/32) = 1/4.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.4"
+  },
+  {
+   "id": "P12-C13-M24",
+   "ch": 13,
+   "sec": "13.2",
+   "page": 13,
+   "diff": "easy",
+   "q": "Which statement is not the statement of kinetic theory of gases?",
+   "o": [
+    "Molecules interact during collisions",
+    "Molecules are tiny hard spheres undergoing inelastic collisions",
+    "Molecules are in continuous random motion",
+    "Collisions are of short duration"
+   ],
+   "a": 1,
+   "why": "Kinetic theory assumes perfectly elastic collisions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.6"
+  },
+  {
+   "id": "P12-C13-M25",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 13,
+   "diff": "easy",
+   "q": "Which equation ensures that a star remains stable against gravitational collapse?",
+   "o": [
+    "Hydrostatic equilibrium equation",
+    "Energy gravitational equation",
+    "Energy transport equation",
+    "Mass continuity equation"
+   ],
+   "a": 0,
+   "why": "Hydrostatic equilibrium: the outward pressure gradient balances gravity at every radius.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C13-M26",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 13,
+   "diff": "easy",
+   "q": "What happens to a star when its gravitational force becomes greater than its internal pressure?",
+   "o": [
+    "The star expands and becomes a red giant",
+    "The star remains stable with no changes",
+    "The star contracts and its core temperature increases",
+    "Nuclear fusion stops immediately"
+   ],
+   "a": 2,
+   "why": "Gravity wins, so the star contracts; the compression heats the core.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 13.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-M19",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 39,
+   "diff": "easy",
+   "q": "While determining time period of simple pendulum, we keep the amplitude:",
+   "o": [
+    "large",
+    "small",
+    "maximum",
+    "zero"
+   ],
+   "a": 1,
+   "why": "T = 2π√(l/g) holds only for small amplitude (sin θ ≈ θ).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.1"
+  },
+  {
+   "id": "P12-C14-M20",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 39,
+   "diff": "easy",
+   "q": "In simple harmonic motion, the acceleration of a body is zero, when:",
+   "o": [
+    "velocity is zero",
+    "both velocity and displacement are maximum",
+    "both velocity and displacement are zero",
+    "displacement is zero"
+   ],
+   "a": 3,
+   "why": "a = −ω²x, so a = 0 at x = 0 (the mean position).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.2"
+  },
+  {
+   "id": "P12-C14-M21",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 39,
+   "diff": "easy",
+   "q": "If a tunnel is bored through the centre of Earth and a stone is dropped into it, then:",
+   "o": [
+    "stone will stop at the centre of Earth",
+    "stone will move out from other side of the tunnel",
+    "stone will perform S.H.M.",
+    "none of these"
+   ],
+   "a": 2,
+   "why": "Inside the Earth g ∝ distance from the centre and is directed towards it, so the motion is SHM.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.3"
+  },
+  {
+   "id": "P12-C14-M22",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 39,
+   "diff": "easy",
+   "q": "Which of the following variables has zero value at the extreme position in S.H.M?",
+   "o": [
+    "Displacement",
+    "Angular frequency",
+    "Acceleration",
+    "Speed"
+   ],
+   "a": 3,
+   "why": "At the extreme position the body momentarily stops.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.4"
+  },
+  {
+   "id": "P12-C14-M23",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 39,
+   "diff": "easy",
+   "q": "Which of the following force is responsible for S.H.M?",
+   "o": [
+    "Frictional force",
+    "Restoring force",
+    "Applied force",
+    "Elastic force"
+   ],
+   "a": 1,
+   "why": "SHM needs a restoring force F = −kx.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.5"
+  },
+  {
+   "id": "P12-C14-M24",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 39,
+   "diff": "easy",
+   "q": "The velocity of a particle moving with S.H.M at the mean position is:",
+   "o": [
+    "minimum",
+    "maximum",
+    "none of these",
+    "zero"
+   ],
+   "a": 1,
+   "why": "v = ω√(x₀² − x²) is maximum (ωx₀) at x = 0.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.6"
+  },
+  {
+   "id": "P12-C14-M25",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 39,
+   "diff": "easy",
+   "q": "A child swinging on a swing in sitting position, stands up, then time period of the swing will:",
+   "o": [
+    "increase",
+    "remain same",
+    "decrease",
+    "become zero"
+   ],
+   "a": 2,
+   "why": "Standing raises the centre of mass, shortening the effective length, so T = 2π√(l/g) decreases.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.7"
+  },
+  {
+   "id": "P12-C14-M26",
+   "ch": 14,
+   "sec": "14.7",
+   "page": 39,
+   "diff": "easy",
+   "q": "The total energy of a particle executing S.H.M is proportional to:",
+   "o": [
+    "frequency of oscillation",
+    "amplitude of motion",
+    "velocity of motion",
+    "square of amplitude of motion"
+   ],
+   "a": 3,
+   "why": "E = ½kx₀² ∝ x₀².",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-M27",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 39,
+   "diff": "easy",
+   "q": "The period of simple pendulum increases how many times if its length is doubled?",
+   "o": [
+    "√2 times",
+    "4 times",
+    "8 times",
+    "2 times"
+   ],
+   "a": 0,
+   "why": "T ∝ √l, so doubling l multiplies T by √2.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 14.9"
+  },
+  {
+   "id": "P12-C15-M15",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 54,
+   "diff": "easy",
+   "q": "Monochromatic light illuminates two narrow parallel slits. The interference pattern which results is observed on a screen some distance beyond the slits. Which change increases the separation between the dark lines of the interference pattern?",
+   "o": [
+    "Decreasing the distance between the screen and the slits",
+    "Using monochromatic light of longer wavelength",
+    "Monochromatic light of higher frequency",
+    "Increasing the distance between the slits"
+   ],
+   "a": 1,
+   "why": "Fringe spacing Δy = λL/d increases with λ.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.2",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-M16",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 54,
+   "diff": "easy",
+   "q": "Using monochromatic light, interference fringes are produced on a screen placed a distance L from a pair of slits of separation d. The separation of the fringes is y. Both d and L are now doubled. What is the new fringe separation?",
+   "o": [
+    "y/2",
+    "2y",
+    "y",
+    "4y"
+   ],
+   "a": 2,
+   "why": "y = λL/d; doubling both L and d leaves y unchanged.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-M17",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 54,
+   "diff": "easy",
+   "q": "Which of the following is not a necessary condition for two waves to produce interference?",
+   "o": [
+    "Waves must be coherent",
+    "Waves must have same amplitude",
+    "Waves must be moving in same direction",
+    "Waves must be of same type"
+   ],
+   "a": 1,
+   "why": "Interference needs coherent waves of the same type; equal amplitudes only make the minima completely dark.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.4"
+  },
+  {
+   "id": "P12-C15-M18",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 55,
+   "diff": "easy",
+   "q": "Continuous water waves are diffracted through a gap in a barrier in a ripple tank. Which change will cause the diffraction of the waves to increase?",
+   "o": [
+    "Increasing the frequency of the waves",
+    "Reducing the width of the gap",
+    "Reducing the wavelength of the waves",
+    "Increasing the width of the gap"
+   ],
+   "a": 1,
+   "why": "Diffraction is greater when the gap is narrower, comparable to the wavelength.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-M19",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 55,
+   "diff": "easy",
+   "q": "Which property of a light wave can be determined using a diffraction grating?",
+   "o": [
+    "Wavelength",
+    "Intensity",
+    "Speed",
+    "Amplitude"
+   ],
+   "a": 0,
+   "why": "d sin θ = nλ gives λ from the measured angle.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-M20",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 55,
+   "diff": "easy",
+   "q": "The central maximum in a diffraction grating is called:",
+   "o": [
+    "first order",
+    "zero order",
+    "second order",
+    "higher order"
+   ],
+   "a": 1,
+   "why": "The central maximum is n = 0, the zero-order image.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 15.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-M19",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "What is the work done on an electron by a potential difference of 100 volts?",
+   "o": [
+    "1.6 × 10⁻¹⁹ eV",
+    "1.6 × 10⁻¹⁷ eV",
+    "6.25 × 10⁻¹⁷ eV",
+    "100 eV"
+   ],
+   "a": 3,
+   "why": "W = qV = e × 100 V = 100 eV.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.1"
+  },
+  {
+   "id": "P12-C16-M20",
+   "ch": 16,
+   "sec": "16.4",
+   "page": 79,
+   "diff": "easy",
+   "q": "A parallel plate capacitor of capacitance 50 µF is connected to a battery of 12 volts. The charge stored on each plate is:",
+   "o": [
+    "6 × 10⁻⁴ C",
+    "60 µC",
+    "4.2 µC",
+    "4 × 10⁴ C"
+   ],
+   "a": 0,
+   "why": "Q = CV = 50 × 10⁻⁶ × 12 = 6 × 10⁻⁴ C.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.2"
+  },
+  {
+   "id": "P12-C16-M21",
+   "ch": 16,
+   "sec": "16.1",
+   "page": 79,
+   "diff": "easy",
+   "q": "The electric potential at a point A is 50 V and at B is 80 V. If the electric field between the charges is uniform, what can be said about the motion of a positive charge from A to B?",
+   "o": [
+    "None of these statements is true",
+    "Work is done against the electric field",
+    "No work is done",
+    "Work is done by the electric field"
+   ],
+   "a": 1,
+   "why": "A positive charge is moved to a higher potential, so work q(V_B - V_A) = q × 30 V is done against the field.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.5"
+  },
+  {
+   "id": "P12-C16-M22",
+   "ch": 16,
+   "sec": "16.7",
+   "page": 79,
+   "diff": "easy",
+   "q": "A capacitor of capacitance 1 µF is subjected to a 4000 volts potential difference. The energy stored in it is:",
+   "o": [
+    "64 J",
+    "8 J",
+    "16 J",
+    "32 J"
+   ],
+   "a": 1,
+   "why": "E = ½CV² = ½ × 10⁻⁶ × (4000)² = 8 J.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-M23",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 80,
+   "diff": "easy",
+   "q": "The electric potential energy of a point charge q at some point in an electric field is equal to:",
+   "o": [
+    "q/(4πε₀r²)",
+    "qV",
+    "q/(4πε₀r)",
+    "V²"
+   ],
+   "a": 1,
+   "why": "Potential energy U = qV, where V is the potential at that point.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.9"
+  },
+  {
+   "id": "P12-C16-M24",
+   "ch": 16,
+   "sec": "16.9",
+   "page": 80,
+   "diff": "easy",
+   "q": "The time constant of a capacitor discharging through a resistor is the time in seconds in which the initial charge Q₀ drops to:",
+   "o": [
+    "0.25 Q₀",
+    "0.69 Q₀",
+    "0.50 Q₀",
+    "0.37 Q₀"
+   ],
+   "a": 3,
+   "why": "At t = RC, Q = Q₀e⁻¹ = 0.37 Q₀.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 16.10",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-M19",
+   "ch": 17,
+   "sec": "17.14",
+   "page": 111,
+   "diff": "easy",
+   "q": "Name of the device that is used as a part of the charging circuit for mobile phones is:",
+   "o": [
+    "battery",
+    "half-wave rectifier",
+    "AC generator",
+    "full-wave bridge rectifier"
+   ],
+   "a": 3,
+   "why": "A charger converts AC mains into DC with a full-wave bridge rectifier.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-M20",
+   "ch": 17,
+   "sec": "17.8",
+   "page": 111,
+   "diff": "easy",
+   "q": "A 10 µF capacitor is plugged into a 110 V_rms, 60 Hz voltage source, with an ammeter in series. The value of I_rms that passes through the capacitor is:",
+   "o": [
+    "0.0415 mA",
+    "0.415 A",
+    "0.0415 A",
+    "415 A"
+   ],
+   "a": 1,
+   "why": "I = V ωC = 110 × 2π × 60 × 10 × 10⁻⁶ = 0.415 A.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.2"
+  },
+  {
+   "id": "P12-C17-M21",
+   "ch": 17,
+   "sec": "17.5",
+   "page": 111,
+   "diff": "easy",
+   "q": "Through which of the AC-circuit elements are both emf and current in phase?",
+   "o": [
+    "inductor",
+    "LED",
+    "capacitor",
+    "resistance"
+   ],
+   "a": 3,
+   "why": "In a pure resistance V and I reach their maxima together (phase difference 0).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.5"
+  },
+  {
+   "id": "P12-C17-M22",
+   "ch": 17,
+   "sec": "17.10",
+   "page": 111,
+   "diff": "easy",
+   "q": "RC-time constant is measured in:",
+   "o": [
+    "ohm",
+    "volts",
+    "henry",
+    "second"
+   ],
+   "a": 3,
+   "why": "τ = RC: ohm × farad = (V/A)(C/V) = C/A = second.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-M23",
+   "ch": 17,
+   "sec": "17.17",
+   "page": 111,
+   "diff": "easy",
+   "q": "The magnitude of mutual inductance M between two coils, when a current changing at 20 A s⁻¹ in one coil induces an emf of 50 mV in the other, is:",
+   "o": [
+    "0.0025 µH",
+    "25 mH",
+    "2.5 mH",
+    "5 mH"
+   ],
+   "a": 2,
+   "why": "M = ε/(ΔI/Δt) = 0.050 V / 20 A s⁻¹ = 2.5 × 10⁻³ H = 2.5 mH.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 17.10"
+  },
+  {
+   "id": "P12-C18-M17",
+   "ch": 18,
+   "sec": "18.1",
+   "page": 129,
+   "diff": "easy",
+   "q": "The dimensions of Planck's constant are the same as that of:",
+   "o": [
+    "angular momentum",
+    "momentum",
+    "torque",
+    "gravitational constant"
+   ],
+   "a": 0,
+   "why": "h = E/f has unit J s = kg m² s⁻¹ [ML²T⁻¹], the same as angular momentum (mvr).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.3"
+  },
+  {
+   "id": "P12-C18-M18",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 129,
+   "diff": "easy",
+   "q": "de Broglie waves are associated with:",
+   "o": [
+    "all moving particles",
+    "moving neutral particles only",
+    "moving charged particles only",
+    "all particles whether in motion or at rest"
+   ],
+   "a": 0,
+   "why": "λ = h/mv: every moving particle, charged or neutral, has a wave; for v = 0 there is no wave.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.5"
+  },
+  {
+   "id": "P12-C18-M19",
+   "ch": 18,
+   "sec": "18.6",
+   "page": 129,
+   "diff": "easy",
+   "q": "An electron microscope employs the principle that:",
+   "o": [
+    "electrons can be focused by an electric field",
+    "all of the above",
+    "electrons can be focused by a magnetic field",
+    "electrons have a wave nature"
+   ],
+   "a": 1,
+   "why": "It uses the short de Broglie wavelength of electrons, focused by electric and magnetic lenses.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-M20",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 129,
+   "diff": "easy",
+   "q": "The Balmer series is obtained when all the transitions of electrons terminate at:",
+   "o": [
+    "n = 3",
+    "n = 2",
+    "n = 4",
+    "n = 1"
+   ],
+   "a": 1,
+   "why": "Balmer series: transitions from n = 3, 4, 5, ... down to n = 2 (visible lines).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-M21",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 130,
+   "diff": "easy",
+   "q": "The spectrum in which different colours are not diffused into each other and are separated by dark spaces is usually known as:",
+   "o": [
+    "line spectrum",
+    "absorption spectrum",
+    "band spectrum",
+    "continuous spectrum"
+   ],
+   "a": 0,
+   "why": "Sharp separate bright lines with dark gaps form a line spectrum.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-M22",
+   "ch": 18,
+   "sec": "18.8",
+   "page": 130,
+   "diff": "easy",
+   "q": "Using the uncertainty principle, it can be proved that:",
+   "o": [
+    "electron lies out of the nucleus",
+    "light has wave nature",
+    "light has particle nature",
+    "there is always uncertainty in measuring accurately energy and momentum for atomic particles"
+   ],
+   "a": 0,
+   "why": "Δx ≈ 10⁻¹⁴ m gives Δp so large that an electron would need v > c, so electrons cannot exist inside the nucleus.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 18.10"
+  },
+  {
+   "id": "P12-C19-M16",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 149,
+   "diff": "easy",
+   "q": "Cadmium rods are used in a nuclear reactor for:",
+   "o": [
+    "absorbing neutrons",
+    "slowing down fast neutrons",
+    "starting the nuclear reaction",
+    "speeding up slow neutrons"
+   ],
+   "a": 0,
+   "why": "Cadmium has a large neutron-capture cross-section; control rods absorb neutrons to control the chain reaction.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-M17",
+   "ch": 19,
+   "sec": "19.2",
+   "page": 149,
+   "diff": "easy",
+   "q": "The mass of fissionable material needed for a self-sustaining chain reaction is called:",
+   "o": [
+    "sub-critical mass",
+    "Fermi mass",
+    "supercritical mass",
+    "critical mass"
+   ],
+   "a": 3,
+   "why": "The minimum mass in which the chain reaction just sustains itself is the critical mass.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-M18",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 149,
+   "diff": "easy",
+   "q": "Graphite and heavy water are two common moderators used in a nuclear reactor. The function of the moderator is:",
+   "o": [
+    "to control the energy released in the reactor",
+    "to cool the reactor",
+    "to absorb the neutrons and stop the chain reaction",
+    "to slow down the neutrons to thermal energies"
+   ],
+   "a": 3,
+   "why": "A moderator slows fast fission neutrons to thermal speeds, at which they cause fission of U-235 most readily.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-M19",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 149,
+   "diff": "easy",
+   "q": "The mass of a nucleus is always:",
+   "o": [
+    "equal to the mass of all other nuclei of the same element",
+    "an integral number of proton masses",
+    "equal to the sum of the masses of protons and neutrons",
+    "less than the sum of masses of the constituent particles"
+   ],
+   "a": 3,
+   "why": "Mass defect: part of the nucleons' mass appears as binding energy, so the nucleus is lighter than its free nucleons.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.6"
+  },
+  {
+   "id": "P12-C19-M20",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 149,
+   "diff": "easy",
+   "q": "Binding energy per nucleon is:",
+   "o": [
+    "least for heavy nuclei",
+    "greater for heavy nuclei",
+    "greater for medium weight nuclei",
+    "greater for light nuclei"
+   ],
+   "a": 2,
+   "why": "The B.E./nucleon curve peaks (about 8.8 MeV) for medium nuclei near iron-56.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.7"
+  },
+  {
+   "id": "P12-C19-M21",
+   "ch": 19,
+   "sec": "19.6",
+   "page": 149,
+   "diff": "easy",
+   "q": "Radioactive tracers are also employed to follow the path that various chemicals or food constituents take in:",
+   "o": [
+    "plants",
+    "animals",
+    "human bodies",
+    "all of these"
+   ],
+   "a": 3,
+   "why": "Tracers are used in medicine, animal studies and agriculture (e.g. P-32 uptake by plants).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-M22",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 150,
+   "diff": "easy",
+   "q": "The K.E. of the fission fragments is ultimately converted to:",
+   "o": [
+    "chemical energy",
+    "heat energy",
+    "magnetic energy",
+    "potential energy"
+   ],
+   "a": 1,
+   "why": "The fragments are stopped by collisions in the fuel and moderator, so their K.E. becomes heat (used to make steam).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 19.10",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-M10",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 162,
+   "diff": "easy",
+   "q": "What kind of radiation is detected in a PET scan after positron annihilation?",
+   "o": [
+    "Beta particles",
+    "Alpha particles",
+    "X-rays",
+    "Gamma rays"
+   ],
+   "a": 3,
+   "why": "e⁺ + e⁻ → two 511 keV γ-ray photons moving in opposite directions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-M11",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 162,
+   "diff": "easy",
+   "q": "What is the role of coincidence detection in PET scanning?",
+   "o": [
+    "To control the temperature of the scanner",
+    "To block unwanted radiation",
+    "To detect gamma rays arriving simultaneously",
+    "To generate X-rays"
+   ],
+   "a": 2,
+   "why": "Only two γ-photons arriving at opposite detectors at the same time are counted, fixing the line on which annihilation occurred.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.2",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-M12",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 162,
+   "diff": "easy",
+   "q": "What advantage does a CT scan have over a standard X-ray image?",
+   "o": [
+    "Simpler equipment",
+    "Uses sound waves instead of X-rays",
+    "Produces 3D images from 2D slices",
+    "Less radiation exposure"
+   ],
+   "a": 2,
+   "why": "CT combines many cross-sectional X-ray slices by computer into a 3-D image, removing overlap of organs.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-M13",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 162,
+   "diff": "easy",
+   "q": "What does CT stand for in medical imaging?",
+   "o": [
+    "Computed Telemetry",
+    "Centralized Therapy",
+    "Combined Tomography",
+    "Computed Tomography"
+   ],
+   "a": 3,
+   "why": "CT = Computed Tomography (computer-built images of body slices).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 20.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C21-M13",
+   "ch": 21,
+   "sec": "21.4",
+   "page": 180,
+   "diff": "easy",
+   "q": "Which equation correctly represents the Stefan-Boltzmann law?",
+   "o": [
+    "L = 4πr²σT⁴",
+    "L = σrT²",
+    "L = πr²T",
+    "L = 4πr²"
+   ],
+   "a": 0,
+   "why": "Power per unit area σT⁴ times the surface area 4πr² of the star.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.4"
+  },
+  {
+   "id": "P12-C21-M14",
+   "ch": 21,
+   "sec": "21.5",
+   "page": 180,
+   "diff": "easy",
+   "q": "To estimate a star's radius, which combination of laws is most useful?",
+   "o": [
+    "Wien's law",
+    "Inverse-square law and Hubble's law",
+    "Stefan-Boltzmann's law",
+    "Thermohaline circulation and Wien's law"
+   ],
+   "a": 2,
+   "why": "L = 4πr²σT⁴ gives r = √(L/4πσT⁴) (T itself from Wien's law).",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.5"
+  },
+  {
+   "id": "P12-C21-M15",
+   "ch": 21,
+   "sec": "21.7",
+   "page": 180,
+   "diff": "easy",
+   "q": "What does a redshift in the spectral lines of a distant galaxy indicate?",
+   "o": [
+    "The galaxy is moving towards us",
+    "The galaxy is rotating faster",
+    "The wavelength of emitted light is increasing",
+    "The galaxy is cooling down"
+   ],
+   "a": 2,
+   "why": "Redshift: observed wavelengths are longer than emitted, because the galaxy is receding.",
+   "status": "draft",
+   "ex": true,
+   "exn": "MCQ 21.6",
+   "rem": true
   }
  ],
  "short": [
@@ -2394,7 +3472,9 @@
    "diff": "easy",
    "q": "Do all gases have the same average translational kinetic energy at the same temperature? Justify your answer.",
    "ans": "Yes. <K.E.> = (3/2)k_BT depends only on absolute temperature, not on the mass or kind of molecule. Hydrogen and oxygen at the same temperature have equal average K.E., though hydrogen molecules move faster.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.1"
   },
   {
    "id": "P12-C13-S02",
@@ -2404,7 +3484,9 @@
    "diff": "medium",
    "q": "A vessel contains a mixture of two different gases. Will the mean kinetic energy per molecule of both gases be equal? Explain.",
    "ans": "Yes. Both gases are at the same temperature, and the mean translational K.E. per molecule (3/2)k_BT depends only on temperature. The lighter molecules have a higher rms speed.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.2"
   },
   {
    "id": "P12-C13-S03",
@@ -2414,7 +3496,9 @@
    "diff": "easy",
    "q": "If the density of a gas is doubled keeping other factors unchanged, what is the effect on its pressure?",
    "ans": "P = ⅓ρ<v²>. With the same mean-square speed, doubling the density doubles the pressure.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.3"
   },
   {
    "id": "P12-C13-S04",
@@ -2424,7 +3508,9 @@
    "diff": "easy",
    "q": "A gas enclosed in a container is heated. What is the effect on the pressure?",
    "ans": "Heating raises the temperature, so molecules move faster. They hit the walls more often and with greater momentum change, so the pressure increases.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.4"
   },
   {
    "id": "P12-C13-S05",
@@ -2434,7 +3520,9 @@
    "diff": "medium",
    "q": "The number of molecules of a gas in a container is doubled. What is the effect on the rms speed?",
    "ans": "None, if the temperature is unchanged: v_rms = √(3k_BT/m) depends only on temperature and molecular mass. (The pressure doubles.)",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.5"
   },
   {
    "id": "P12-C13-S06",
@@ -2444,7 +3532,9 @@
    "diff": "medium",
    "q": "Why is it not possible to increase the temperature of a gas while keeping its volume and pressure constant?",
    "ans": "PV = nRT. With n fixed, constant P and V give constant T. Raising T would raise the molecular speeds and hence the pressure (or the volume).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.6"
   },
   {
    "id": "P12-C13-S07",
@@ -2454,7 +3544,9 @@
    "diff": "medium",
    "q": "What will be the kinetic energy of gas molecules near absolute zero? Explain.",
    "ans": "<K.E.> = (3/2)k_BT, so as T approaches 0 K the average translational K.E. approaches zero; molecular motion almost stops (in practice the gas liquefies first).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 13.1"
   },
   {
    "id": "P12-C13-S08",
@@ -2464,7 +3556,9 @@
    "diff": "medium",
    "q": "What is the average kinetic energy of oxygen and nitrogen molecules in a room at room temperature?",
    "ans": "Both have the same average translational K.E., (3/2)k_BT = 1.5 × 1.38 × 10⁻²³ × 300 ≈ 6.2 × 10⁻²¹ J, because it depends only on temperature.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 13.2"
   },
   {
    "id": "P12-C13-S09",
@@ -2474,7 +3568,10 @@
    "diff": "hard",
    "q": "Is it possible to boil water at room temperature without heating? Explain.",
    "ans": "Yes, by lowering the pressure (e.g. with a vacuum pump). Water boils when its vapour pressure equals the outside pressure; at low pressure this happens at room temperature.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 13.4",
+   "rem": true
   },
   {
    "id": "P12-C13-S10",
@@ -2484,7 +3581,9 @@
    "diff": "easy",
    "q": "Explain how a drop of ink in a beaker of water behaves.",
    "ans": "The ink slowly spreads through the water without stirring. Water molecules in random motion collide with ink particles and carry them in random directions (Brownian motion / diffusion) until the colour is uniform.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 13.5"
   },
   {
    "id": "P12-C13-S11",
@@ -2544,7 +3643,9 @@
    "diff": "easy",
    "q": "Define simple harmonic motion and write its equation.",
    "ans": "Motion in which the acceleration is directly proportional to the displacement from the mean position and always directed towards it: a = −ω²x.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.1"
   },
   {
    "id": "P12-C14-S02",
@@ -2554,7 +3655,9 @@
    "diff": "easy",
    "q": "What role do shock absorbers play in vehicles on a bumpy road?",
    "ans": "They provide damping: the oscillations of the body on its springs die out quickly because energy is absorbed (as heat in oil), giving a smooth ride.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.8"
   },
   {
    "id": "P12-C14-S03",
@@ -2564,7 +3667,9 @@
    "diff": "medium",
    "q": "Will a pendulum that keeps correct time at Karachi be accurate at Murree or at the top of Mount Everest? Explain.",
    "ans": "No. T = 2π√(l/g). At height g is smaller, so T is larger and the clock loses time (runs slow).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 14.3"
   },
   {
    "id": "P12-C14-S04",
@@ -2624,7 +3729,9 @@
    "diff": "medium",
    "q": "Why are soldiers asked to break step while crossing a bridge?",
    "ans": "Their regular steps could match the natural frequency of the bridge and cause resonance, building up large, dangerous oscillations.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 14.1"
   },
   {
    "id": "P12-C14-S10",
@@ -2634,7 +3741,9 @@
    "diff": "easy",
    "q": "Distinguish between free and forced oscillations.",
    "ans": "Free oscillations occur at the natural frequency after a single disturbance. Forced oscillations are produced by a periodic external force and occur at the driving frequency.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.3"
   },
   {
    "id": "P12-C14-S11",
@@ -2674,7 +3783,9 @@
    "diff": "medium",
    "q": "What is the significance of the path difference in deriving Bragg's equation?",
    "ans": "X-rays reflected from successive crystal planes travel an extra distance 2d sin θ. They reinforce only when this path difference equals a whole number of wavelengths: 2d sin θ = mλ.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 15.5"
   },
   {
    "id": "P12-C15-S03",
@@ -2684,7 +3795,9 @@
    "diff": "medium",
    "q": "In Young's double slit experiment, what happens to the fringe spacing if the apparatus is placed in water? Why?",
    "ans": "It decreases. The wavelength in water is λ/n (n ≈ 1.33), and fringe spacing Δy = λL/d is proportional to wavelength.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.4"
   },
   {
    "id": "P12-C15-S04",
@@ -2694,7 +3807,9 @@
    "diff": "medium",
    "q": "Compare the double slit arrangements for light and for sound.",
    "ans": "Both need two coherent sources and give alternate maxima and minima. For light the slits and fringe spacing are tiny (λ ~ 10⁻⁷ m) and seen on a screen; for sound, two loudspeakers from one generator are metres apart and the loud/quiet regions are detected with a microphone or the ear.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.5"
   },
   {
    "id": "P12-C15-S05",
@@ -2764,7 +3879,9 @@
    "diff": "medium",
    "q": "If the absolute potential at a point is zero, what can you say about the electric intensity at that point?",
    "ans": "Not necessarily zero. E depends on the rate of change of potential with distance, not on its value; e.g. midway between equal and opposite charges V = 0 but E ≠ 0.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.1"
   },
   {
    "id": "P12-C16-S02",
@@ -2774,7 +3891,9 @@
    "diff": "easy",
    "q": "Is electron-volt a unit of potential difference or of energy? Explain.",
    "ans": "Energy. It is the energy gained by an electron accelerated through a potential difference of 1 V: 1 eV = 1.6 × 10⁻¹⁹ J.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.2"
   },
   {
    "id": "P12-C16-S03",
@@ -2784,7 +3903,9 @@
    "diff": "easy",
    "q": "Define capacitance and give its unit.",
    "ans": "The ratio of the charge on either plate to the potential difference between the plates, C = Q/V. Unit: farad (1 F = 1 C V⁻¹).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.3"
   },
   {
    "id": "P12-C16-S04",
@@ -2794,7 +3915,9 @@
    "diff": "easy",
    "q": "Define dielectric constant and give its mathematical form.",
    "ans": "The ratio of the capacitance with a dielectric between the plates to the capacitance with vacuum: εᵣ = C_med/C_vac (dimensionless, ≥ 1).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.4"
   },
   {
    "id": "P12-C16-S05",
@@ -2804,7 +3927,9 @@
    "diff": "easy",
    "q": "How does the capacitance of a capacitor change if the separation between its plates is increased?",
    "ans": "C = ε₀εᵣA/d, so increasing the separation decreases the capacitance in the same ratio.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.5"
   },
   {
    "id": "P12-C16-S06",
@@ -2814,7 +3939,9 @@
    "diff": "medium",
    "q": "How is electric potential different from electric potential energy? Give an example.",
    "ans": "Potential is energy per unit charge (V = U/q, volts); potential energy is the energy of a particular charge (U = qV, joules). At a point of 10 V, a 2 C charge has 20 J of P.E. but the potential is still 10 V.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.1"
   },
   {
    "id": "P12-C16-S07",
@@ -2824,7 +3951,9 @@
    "diff": "medium",
    "q": "How does electric potential help us understand the motion of charges in an electric field?",
    "ans": "Positive charges move from higher to lower potential and negative charges from lower to higher, losing P.E. and gaining K.E.; the gain in K.E. equals qΔV.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.2"
   },
   {
    "id": "P12-C16-S08",
@@ -2834,7 +3963,9 @@
    "diff": "medium",
    "q": "The electric field is the negative gradient of potential. What does the negative sign indicate?",
    "ans": "E points in the direction in which potential decreases. E.g. between capacitor plates the field points from the positive (high V) to the negative (low V) plate.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.3"
   },
   {
    "id": "P12-C16-S09",
@@ -2844,7 +3975,9 @@
    "diff": "medium",
    "q": "A capacitor stores energy. Is this energy on the plates, in the dielectric or in the field? Explain.",
    "ans": "In the electric field between the plates. Work done in moving charge against the field is stored as field energy, with density ½ε₀εᵣE².",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.6"
   },
   {
    "id": "P12-C16-S10",
@@ -2854,7 +3987,9 @@
    "diff": "medium",
    "q": "Why does the capacitance increase when a dielectric is inserted between the plates?",
    "ans": "The dielectric is polarized; its induced surface charges produce a field opposite to the applied field, reducing E and V for the same charge, so C = Q/V increases by εᵣ.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.7"
   },
   {
    "id": "P12-C16-S11",
@@ -2864,7 +3999,10 @@
    "diff": "medium",
    "q": "When a capacitor is charging, no charge crosses the gap between the plates, yet current is said to flow. Explain.",
    "ans": "Electrons flow in the external circuit from one plate to the battery and from the battery to the other plate, so current flows in the wires while the plates gain opposite charges.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.4",
+   "rem": true
   },
   {
    "id": "P12-C16-S12",
@@ -2884,7 +4022,9 @@
    "diff": "easy",
    "q": "What is the difference between peak-to-peak value and amplitude of a sine wave?",
    "ans": "Amplitude (peak value) is the maximum value from zero to the crest. Peak-to-peak is from the positive peak to the negative peak, i.e. twice the amplitude.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.3"
   },
   {
    "id": "P12-C17-S02",
@@ -2894,7 +4034,9 @@
    "diff": "medium",
    "q": "What happens when an AC line touches a DC line?",
    "ans": "The AC is superimposed on the DC; large unwanted currents flow, devices on either line may be damaged and there is a risk of short circuit and fire.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.2"
   },
   {
    "id": "P12-C17-S03",
@@ -2904,7 +4046,9 @@
    "diff": "easy",
    "q": "Why are choke coils preferred over resistors for limiting current in AC circuits?",
    "ans": "A choke limits current by its inductive reactance without consuming power (current lags by 90°), while a resistor wastes energy as heat.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.5"
   },
   {
    "id": "P12-C17-S04",
@@ -2934,7 +4078,9 @@
    "diff": "medium",
    "q": "Give four applications of resonance in LRC circuits.",
    "ans": "Tuning radios and TVs, oscillators, filters selecting a frequency band, metal detectors, induction heating, wireless charging.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.7"
   },
   {
    "id": "P12-C17-S07",
@@ -2944,7 +4090,9 @@
    "diff": "easy",
    "q": "What is meant by the rating of electrical appliances?",
    "ans": "The power (and voltage) at which an appliance is designed to work, e.g. 100 W, 220 V; it tells the energy used per second and the current drawn.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.1"
   },
   {
    "id": "P12-C17-S08",
@@ -2954,7 +4102,9 @@
    "diff": "medium",
    "q": "The energy stored in an inductor is analogous to the kinetic energy of a moving mass. Justify.",
    "ans": "U = ½LI² is like K.E. = ½mv²: inductance plays the role of mass (inertia opposing change) and current the role of velocity.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.2"
   },
   {
    "id": "P12-C17-S09",
@@ -2964,7 +4114,9 @@
    "diff": "medium",
    "q": "How does self-induction show itself when a current is switched on or off?",
    "ans": "On switching on, a back emf opposes the growth of current so it rises gradually. On switching off, the induced emf tries to maintain the current, often causing a spark across the switch.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.5"
   },
   {
    "id": "P12-C17-S10",
@@ -2974,7 +4126,10 @@
    "diff": "hard",
    "q": "Is it possible to have mutual inductance using a combination of four coils? Justify.",
    "ans": "Yes. Each pair of coils whose magnetic flux links the other has a mutual inductance; changing current in any coil induces emfs in the other three if they share flux (e.g. wound on a common core).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.6",
+   "rem": true
   },
   {
    "id": "P12-C17-S11",
@@ -2984,7 +4139,9 @@
    "diff": "medium",
    "q": "Currents of the order of 0.1 A through the human body are fatal. Is death caused by heating or something else?",
    "ans": "Not mainly by heating. The current interferes with the nerve signals controlling the heart, causing ventricular fibrillation and stopping the heart and breathing.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.7"
   },
   {
    "id": "P12-C17-S12",
@@ -3004,7 +4161,9 @@
    "diff": "easy",
    "q": "What are the safety measures when working with AC or DC?",
    "ans": "Switch off and isolate the supply, use insulated tools, shoes and gloves, earth the appliances, use fuses/circuit breakers, never touch wires with wet hands.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.3"
   },
   {
    "id": "P12-C18-S01",
@@ -3014,7 +4173,9 @@
    "diff": "easy",
    "q": "State Planck's quantum relation and explain how photon energy depends on frequency.",
    "ans": "Radiation is emitted or absorbed in packets (quanta) of energy E = hf. Photon energy is directly proportional to frequency (inversely to wavelength).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.1"
   },
   {
    "id": "P12-C18-S02",
@@ -3024,7 +4185,9 @@
    "diff": "medium",
    "q": "Is the work function of a metal related to the threshold frequency? State briefly.",
    "ans": "Yes: φ = hf₀. A photon of frequency below f₀ cannot supply the minimum energy needed to free an electron.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.4"
   },
   {
    "id": "P12-C18-S03",
@@ -3034,7 +4197,9 @@
    "diff": "medium",
    "q": "Radiation of a certain frequency ejects electrons from one metal but not from another. Why?",
    "ans": "The metals have different work functions. The photon energy hf exceeds the work function (threshold frequency) of the first metal but not of the second.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.6"
   },
   {
    "id": "P12-C18-S04",
@@ -3044,7 +4209,9 @@
    "diff": "easy",
    "q": "How does the photoelectric current vary with the intensity of incident light?",
    "ans": "Above the threshold frequency, the current is directly proportional to intensity, since more photons eject more electrons per second.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.2"
   },
   {
    "id": "P12-C18-S05",
@@ -3054,7 +4221,9 @@
    "diff": "easy",
    "q": "Which has more energy, a photon of UV radiation or a photon of yellow light?",
    "ans": "UV, because its frequency is higher and E = hf.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.3"
   },
   {
    "id": "P12-C18-S06",
@@ -3064,7 +4233,9 @@
    "diff": "medium",
    "q": "Why can we observe wave-like properties of electrons but not of a flying tennis ball?",
    "ans": "λ = h/mv. For an electron, m is tiny and λ is comparable to atomic spacing, so diffraction is seen. For a tennis ball λ is about 10⁻³⁴ m, far too small to detect.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.5"
   },
   {
    "id": "P12-C18-S07",
@@ -3074,7 +4245,9 @@
    "diff": "medium",
    "q": "Will high-frequency light eject more electrons than low-frequency light? Explain.",
    "ans": "Not necessarily. The number of electrons depends on intensity (number of photons). Higher frequency gives each electron more K.E., provided both frequencies are above the threshold.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.7"
   },
   {
    "id": "P12-C18-S08",
@@ -3094,7 +4267,10 @@
    "diff": "medium",
    "q": "The mass of a photon is considered zero. How can it have momentum?",
    "ans": "Momentum comes from its energy: p = E/c = h/λ. Compton scattering and radiation pressure show that photons transfer momentum.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.10",
+   "rem": true
   },
   {
    "id": "P12-C18-S10",
@@ -3104,7 +4280,10 @@
    "diff": "medium",
    "q": "Light can eject electrons from a metal and can also be diffracted. Comment.",
    "ans": "Light has a dual nature: the photoelectric effect shows its particle (photon) nature, and diffraction/interference show its wave nature.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.2",
+   "rem": true
   },
   {
    "id": "P12-C18-S11",
@@ -3124,7 +4303,9 @@
    "diff": "easy",
    "q": "Define binding energy. How is it calculated?",
    "ans": "The energy needed to break a nucleus into its separate nucleons (or released when it is formed). BE = Δm c², where Δm = (Zm_p + Nm_n) − m_nucleus; 1 u = 931 MeV.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.1"
   },
   {
    "id": "P12-C19-S02",
@@ -3134,7 +4315,9 @@
    "diff": "medium",
    "q": "Comment: 'In radioactive decay, if the probability of decay per unit time is doubled, its half-life is also doubled.'",
    "ans": "Wrong. T½ = 0.693/λ, so doubling the decay constant λ halves the half-life.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.2"
   },
   {
    "id": "P12-C19-S03",
@@ -3144,7 +4327,9 @@
    "diff": "easy",
    "q": "After four half-lives, what percentage of a radioactive sample remains?",
    "ans": "(½)⁴ = 1/16 = 6.25%.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.3"
   },
   {
    "id": "P12-C19-S04",
@@ -3154,7 +4339,9 @@
    "diff": "easy",
    "q": "What is meant by the half-life of a radioactive material?",
    "ans": "The time in which half of the radioactive nuclei in a sample decay (activity falls to half). It is constant for a given nuclide.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.7"
   },
   {
    "id": "P12-C19-S05",
@@ -3164,7 +4351,9 @@
    "diff": "medium",
    "q": "What is meant by controlled and uncontrolled fission chain reaction?",
    "ans": "Controlled: on average one neutron per fission causes another fission, so energy is released steadily (power reactor). Uncontrolled: more than one, so the reaction grows explosively (atom bomb).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.8"
   },
   {
    "id": "P12-C19-S06",
@@ -3174,7 +4363,9 @@
    "diff": "medium",
    "q": "The activity of a sample falls by 10% in a year. What will it be after another year?",
    "ans": "Decay is exponential: each year it becomes 0.9 of the previous value, so after two years 0.9 × 0.9 = 0.81, i.e. 81% of the original (a further 9% of the original).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.3"
   },
   {
    "id": "P12-C19-S07",
@@ -3194,7 +4385,9 @@
    "diff": "medium",
    "q": "What factors make a fusion reaction difficult to achieve?",
    "ans": "Nuclei are positively charged and repel strongly; extremely high temperature (~10⁷ K) and pressure/density are needed, and the hot plasma must be confined long enough.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.5"
   },
   {
    "id": "P12-C19-S09",
@@ -3204,7 +4397,10 @@
    "diff": "easy",
    "q": "How is energy generated in the Sun?",
    "ans": "By nuclear fusion: hydrogen nuclei fuse into helium at about 10⁷ K in the core; the mass defect is released as energy (E = Δmc²).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.6",
+   "rem": true
   },
   {
    "id": "P12-C19-S10",
@@ -3224,7 +4420,10 @@
    "diff": "medium",
    "q": "How is a nuclear reaction different from a chemical reaction?",
    "ans": "Nuclear reactions change nuclei (new elements may form) and release millions of eV per reaction; chemical reactions only rearrange outer electrons and release a few eV.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.6",
+   "rem": true
   },
   {
    "id": "P12-C19-S12",
@@ -3244,7 +4443,9 @@
    "diff": "easy",
    "q": "Which physical effect enables ultrasound transducers to produce sound waves?",
    "ans": "The (inverse) piezoelectric effect: an alternating voltage across a quartz/PZT crystal makes it vibrate and emit ultrasound; returning echoes produce a voltage.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.2"
   },
   {
    "id": "P12-C20-S02",
@@ -3254,7 +4455,9 @@
    "diff": "easy",
    "q": "Mention one area of the body commonly examined using ultrasound.",
    "ans": "The abdomen (liver, gall bladder, kidneys), the fetus during pregnancy, the heart (echocardiography).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.3"
   },
   {
    "id": "P12-C20-S03",
@@ -3264,7 +4467,9 @@
    "diff": "easy",
    "q": "What causes contrast in X-ray images of different body tissues?",
    "ans": "Different tissues absorb (attenuate) X-rays differently depending on density, thickness and atomic number; bone absorbs more than soft tissue, so they appear lighter.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.4"
   },
   {
    "id": "P12-C20-S04",
@@ -3274,7 +4479,9 @@
    "diff": "medium",
    "q": "Why is ultrasound not effective for imaging air-filled organs like the lungs?",
    "ans": "Almost all ultrasound is reflected at a tissue–air boundary because their acoustic impedances differ greatly, so little energy enters the lungs to form an image.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 20.2"
   },
   {
    "id": "P12-C20-S05",
@@ -3284,7 +4491,9 @@
    "diff": "medium",
    "q": "What happens when X-ray contrast between two tissues is too low? Suggest a solution.",
    "ans": "The tissues cannot be distinguished. A contrast medium (barium sulphate, iodine compound) which absorbs X-rays strongly can be given, or the tube voltage adjusted.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 20.3"
   },
   {
    "id": "P12-C20-S06",
@@ -3334,7 +4543,9 @@
    "diff": "easy",
    "q": "Define luminosity of a star.",
    "ans": "The total power (energy per second) radiated by a star in all directions; unit watt.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.1"
   },
   {
    "id": "P12-C21-S02",
@@ -3344,7 +4555,9 @@
    "diff": "medium",
    "q": "State the inverse-square law for radiant flux intensity and give its significance.",
    "ans": "F = L/4πd²: flux received falls as the square of distance. Knowing L and F, the distance can be found; it explains why a luminous star may look faint.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.2"
   },
   {
    "id": "P12-C21-S03",
@@ -3354,7 +4567,9 @@
    "diff": "medium",
    "q": "What is a standard candle and how is it used to measure distances to galaxies?",
    "ans": "An object of known luminosity (Cepheid variables, type Ia supernovae). Measuring its flux F gives distance d = √(L/4πF).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.3"
   },
   {
    "id": "P12-C21-S04",
@@ -3364,7 +4579,9 @@
    "diff": "easy",
    "q": "State Stefan–Boltzmann's law and the quantities it relates.",
    "ans": "Power radiated per unit area of a blackbody is σT⁴; for a star L = 4πr²σT⁴ relates luminosity, radius and surface temperature.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.4"
   },
   {
    "id": "P12-C21-S05",
@@ -3374,7 +4591,10 @@
    "diff": "medium",
    "q": "How can you estimate the radius of a star using Wien's and Stefan–Boltzmann's laws?",
    "ans": "Wien's law gives T from the peak wavelength (T = 2.9 × 10⁻³/λ_max). With L known, r = √(L/(4πσT⁴)).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.5",
+   "rem": true
   },
   {
    "id": "P12-C21-S06",
@@ -3384,7 +4604,9 @@
    "diff": "medium",
    "q": "State Hubble's law. What is its connection with the Big Bang theory?",
    "ans": "v = H₀d: galaxies recede with speeds proportional to their distance. The universe is expanding, so it was once concentrated at a point, supporting the Big Bang.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.6"
   },
   {
    "id": "P12-C21-S07",
@@ -3394,7 +4616,10 @@
    "diff": "easy",
    "q": "List the five major components of Earth's climate system.",
    "ans": "Atmosphere, hydrosphere (oceans), cryosphere (ice), lithosphere (land) and biosphere (living things).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 21.7",
+   "rem": true
   },
   {
    "id": "P12-C21-S08",
@@ -3404,7 +4629,10 @@
    "diff": "medium",
    "q": "Why do astronomers use radiant flux intensity instead of total power to compare stars at different distances?",
    "ans": "Only the flux reaching Earth can be measured directly; it depends on both luminosity and distance, so flux is used and corrected by the inverse-square law.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 21.1",
+   "rem": true
   },
   {
    "id": "P12-C21-S09",
@@ -3414,7 +4642,10 @@
    "diff": "medium",
    "q": "How would the spectrum of light from galaxies look if the universe were not expanding?",
    "ans": "Spectral lines would appear at their laboratory wavelengths (no systematic redshift), apart from small random shifts due to local motions.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 21.4",
+   "rem": true
   },
   {
    "id": "P12-C21-S10",
@@ -3424,7 +4655,10 @@
    "diff": "medium",
    "q": "Explain how increasing greenhouse gases can create an imbalance in Earth's energy budget.",
    "ans": "They absorb outgoing infrared radiation and re-emit part of it back to the surface, so less energy escapes than arrives; the extra energy warms the Earth.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 21.6",
+   "rem": true
   },
   {
    "id": "P12-C21-S11",
@@ -3435,6 +4669,755 @@
    "q": "How do ocean salinity and temperature drive deep ocean circulation?",
    "ans": "Cold, salty water near the poles is dense and sinks, spreading along the ocean floor; warmer water flows in at the surface to replace it, forming the global conveyor belt.",
    "status": "draft"
+  },
+  {
+   "id": "P12-C13-S16",
+   "ch": 13,
+   "sec": "13.3",
+   "page": 13,
+   "diff": "easy",
+   "q": "On reducing the volume of a gas at constant temperature, the pressure of the gas increases. Explain briefly on the basis of kinetic theory of gases.",
+   "ans": "At constant temperature the mean speed of the molecules stays the same, but in a smaller volume there are more molecules per unit volume and they have less distance to travel between walls. So they strike the walls more often, the rate of change of momentum per unit area increases and the pressure rises (P = ⅓(N/V)m<v²>, so P ∝ 1/V: Boyle's law).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C13-S17",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 14,
+   "diff": "easy",
+   "q": "How does the balance between gravitational force and internal pressure determine whether a star expands or contracts during its evolution?",
+   "ans": "Gravity pulls the star's matter inward while the gas and radiation pressure from the hot core pushes outward. If they balance (hydrostatic equilibrium) the star is stable; if gravity is stronger the star contracts and heats up; if the internal pressure is stronger the star expands (e.g. into a red giant).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 13.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C13-S18",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 14,
+   "diff": "medium",
+   "q": "Consider a gas enclosed in a sealed container. By what factor does the gas temperature change if: (a) the volume and pressure are both doubled? (b) the volume is halved and the pressure is tripled?",
+   "ans": "For a fixed amount of gas PV = nRT, so T ∝ PV. (a) PV becomes 2 × 2 = 4 times, so the temperature becomes 4 times. (b) PV becomes ½ × 3 = 3/2 times, so the temperature becomes 1.5 times.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 13.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-S13",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 40,
+   "diff": "easy",
+   "q": "State the basic conditions for frictionless system to execute simple harmonic motion.",
+   "ans": "(i) A restoring force must act on the body when it is displaced from its mean (equilibrium) position. (ii) This force (and the acceleration) must be directly proportional to the displacement and always directed towards the mean position: F = −kx, a = −ω²x. (iii) The system must have inertia (mass) so that it overshoots the mean position.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.2"
+  },
+  {
+   "id": "P12-C14-S14",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 40,
+   "diff": "easy",
+   "q": "Why we cannot construct an ideal simple pendulum? Explain briefly.",
+   "ans": "An ideal simple pendulum needs a point mass (the whole mass concentrated at a point) hung by a weightless, inextensible string from a frictionless support, swinging without air resistance. No real bob is a point, every string has mass and stretches, and friction and air resistance always act, so an ideal simple pendulum can only be approximated.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.4"
+  },
+  {
+   "id": "P12-C14-S15",
+   "ch": 14,
+   "sec": "14.11",
+   "page": 40,
+   "diff": "easy",
+   "q": "How does sharpness of resonance occur?",
+   "ans": "Sharpness of resonance depends on damping. When damping is small, the amplitude rises steeply to a large value only very close to the natural frequency and falls off quickly on either side, giving a sharp resonance peak. With large damping the peak is low and broad, so the resonance is flat.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-S16",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 40,
+   "diff": "easy",
+   "q": "What would happen to the time period if the Earth suddenly stop rotating?",
+   "ans": "The Earth's rotation reduces the effective g (except at the poles) because part of gravity provides the centripetal force. If the rotation stopped, g would increase slightly (most at the equator, unchanged at the poles), so the period T = 2π√(l/g) of a pendulum would decrease slightly.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.6"
+  },
+  {
+   "id": "P12-C14-S17",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 40,
+   "diff": "easy",
+   "q": "What is restoring force? What provides restoring force for simple harmonic oscillator in the following cases? (i) Simple pendulum (ii) Spring",
+   "ans": "Restoring force is the force that always pulls a displaced body back towards its mean position and is proportional to the displacement (F = −kx). (i) Simple pendulum: the component of the bob's weight along the arc, mg sin θ. (ii) Spring: the elastic force of the stretched or compressed spring, F = −kx (Hooke's law).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 14.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-S18",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 40,
+   "diff": "medium",
+   "q": "A girl is swinging in the sitting position. Describe, how will the period of swing be changed if she stands up?",
+   "ans": "The swing acts as a simple pendulum whose length is the distance from the support to the centre of mass. When the girl stands up, her centre of mass rises, so the effective length l decreases. Since T = 2π√(l/g), the period of the swing decreases.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 14.2"
+  },
+  {
+   "id": "P12-C14-S19",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 40,
+   "diff": "medium",
+   "q": "A wire hangs from a dark high tower so that its upper end is not visible. How can we determine the length of a tower?",
+   "ans": "Tie a heavy bob to the lower end of the wire so that it forms a simple pendulum, set it swinging with a small amplitude and measure its time period T with a stop watch (time several oscillations). Then from T = 2π√(l/g), the length l = gT²/4π², which gives the height of the point of suspension, i.e. the height of the tower.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 14.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-S20",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 40,
+   "diff": "medium",
+   "q": "Will the period of a vibrating spring increase, decrease or remain constant by addition of more mass? Explain.",
+   "ans": "The period of a mass-spring system is T = 2π√(m/k). Adding more mass increases m while k stays the same, so the period increases (T ∝ √m; e.g. four times the mass doubles the period).",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 14.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-S21",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 40,
+   "diff": "medium",
+   "q": "Can a simple pendulum vibrate at centre of the Earth? Explain.",
+   "ans": "No. At the centre of the Earth g = 0, so the bob has no weight and there is no restoring force (mg sin θ = 0). From T = 2π√(l/g), T becomes infinite, i.e. the pendulum does not oscillate.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 14.6"
+  },
+  {
+   "id": "P12-C15-S11",
+   "ch": 15,
+   "sec": "15.2",
+   "page": 55,
+   "diff": "easy",
+   "q": "Can Huygens' principle be applied to sound and water waves? Explain briefly.",
+   "ans": "Yes. Huygens' principle holds for all waves: every point of a wavefront of sound or water waves acts as a source of secondary wavelets, and the envelope of these wavelets gives the new wavefront (this explains their reflection, refraction and diffraction).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.1"
+  },
+  {
+   "id": "P12-C15-S12",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 55,
+   "diff": "easy",
+   "q": "Why is no interference pattern produced by the two headlights of a car? Explain briefly.",
+   "ans": "The two headlights are independent sources. Their light is not coherent (the phase difference changes randomly and rapidly) and is not monochromatic, so no steady interference pattern can form; we only see uniform illumination.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.2"
+  },
+  {
+   "id": "P12-C15-S13",
+   "ch": 15,
+   "sec": "15.6",
+   "page": 55,
+   "diff": "easy",
+   "q": "Why is an interference pattern observed on soap bubbles but not on window glass or windscreens of cars?",
+   "ans": "A soap film is very thin (comparable to the wavelength of light), so light reflected from its two surfaces has a small path difference and interferes, giving colours. Window glass is thousands of wavelengths thick; the path difference is large and varies, so the light from the two surfaces is not coherent and no pattern is seen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.3"
+  },
+  {
+   "id": "P12-C15-S14",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 55,
+   "diff": "easy",
+   "q": "For a diffraction grating, what are the advantages of using (a) many slits, (b) narrow slits and (c) closely spaced slits? Explain.",
+   "ans": "(a) Many slits make the maxima very sharp and bright, so their angles (and λ) can be measured precisely. (b) Narrow slits spread (diffract) the light widely, so many orders are formed and are bright. (c) Closely spaced slits (small d) give large angles, since sin θ = nλ/d, so the orders are well separated.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-S15",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 55,
+   "diff": "easy",
+   "q": "How can the number of orders in a given diffraction grating be increased?",
+   "ans": "Since sin θ = nλ/d ≤ 1, the highest order is n_max = d/λ. For a given grating (fixed d) the number of orders is increased by using light of shorter wavelength.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-S16",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 55,
+   "diff": "easy",
+   "q": "Explain how the pattern would change if red light is replaced with blue light in a given diffraction grating.",
+   "ans": "Blue light has a shorter wavelength, so by d sin θ = nλ each order appears at a smaller angle: the lines come closer to the central maximum and more orders can be seen.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-S17",
+   "ch": 15,
+   "sec": "15.7",
+   "page": 55,
+   "diff": "easy",
+   "q": "Why is the central spot in Newton's rings dark?",
+   "ans": "At the point of contact the air film has zero thickness, so the path difference is zero; but the ray reflected from the lower glass surface (denser medium) suffers a phase change of π (λ/2). The two reflected rays are therefore out of phase and interfere destructively, giving a dark centre.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 15.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-S18",
+   "ch": 15,
+   "sec": "15.1",
+   "page": 55,
+   "diff": "medium",
+   "q": "Light is sometimes described as rays and sometimes as waves. Construct diagrams to explain the differences in both.",
+   "ans": "Ray picture: light is drawn as straight arrows showing the direction of travel; it explains rectilinear propagation, shadows, reflection and refraction (geometrical optics). Wave picture: light is drawn as wavefronts (surfaces of equal phase) with rays perpendicular to them - plane wavefronts for parallel rays, spherical wavefronts around a point source; it explains interference, diffraction and polarization. So a ray is only the direction of propagation of a wavefront.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 15.1"
+  },
+  {
+   "id": "P12-C15-S19",
+   "ch": 15,
+   "sec": "15.3",
+   "page": 56,
+   "diff": "medium",
+   "q": "Suppose white light falls on a double slit arrangement such that one slit is covered with a red filter (650 nm) and the other with a blue filter (400 nm). Explain what would be observed on the screen.",
+   "ans": "No interference fringes are seen. Red light comes from one slit and blue light from the other; waves of different wavelengths (frequencies) are not coherent, so no stable pattern forms. The screen shows the overlapping diffraction patches of red and blue light (a uniform magenta region where they overlap).",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 15.2"
+  },
+  {
+   "id": "P12-C15-S20",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 56,
+   "diff": "medium",
+   "q": "What will be the effect on the width and brightness of the fringes in a double slit interference experiment if we decrease the width of one slit to half, keeping all other things the same?",
+   "ans": "Fringe width Δy = λL/d does not depend on slit width, so it stays the same. Less light passes the narrower slit, so the amplitudes become unequal: bright fringes become less bright and dark fringes are no longer completely dark, i.e. the contrast of the pattern decreases.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 15.3"
+  },
+  {
+   "id": "P12-C15-S21",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 56,
+   "diff": "medium",
+   "q": "Why can we readily observe diffraction effects for sound waves and water waves, but not for light? Is this because light travels so much faster than these other waves? Explain.",
+   "ans": "No, speed has nothing to do with it. Diffraction is noticeable only when the size of the gap or obstacle is comparable to the wavelength. Sound and water waves have wavelengths of centimetres to metres, like doors and gaps around us, so they bend easily; light has a wavelength of about 5 × 10⁻⁷ m, far smaller than everyday openings, so its diffraction is seen only with very narrow slits or fine gratings.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 15.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-S13",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 80,
+   "diff": "easy",
+   "q": "When will the energy stored in three capacitors be greater: (i) when they are connected in series, (ii) when they are connected in parallel?",
+   "ans": "For the same applied voltage V, E = ½C_eq V². In parallel C_eq = C₁ + C₂ + C₃ is largest, while in series C_eq is smaller than the smallest capacitance. So more energy is stored when they are connected in parallel.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-S14",
+   "ch": 16,
+   "sec": "16.9",
+   "page": 80,
+   "diff": "easy",
+   "q": "What is time constant? Give its definition.",
+   "ans": "The time constant of an RC circuit is τ = RC (unit: second). It is the time in which a discharging capacitor loses charge to 1/e ≈ 37% of its initial value (or a charging capacitor reaches 63% of its final charge).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 16.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-S15",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 80,
+   "diff": "medium",
+   "q": "Two capacitors can be connected in parallel or in series. Explain how the total energy stored differs in the two configurations.",
+   "ans": "With the same source voltage V, the stored energy is E = ½C_eq V². In parallel C_eq = C₁ + C₂, the largest value, so the energy is maximum (each capacitor gets the full V). In series 1/C_eq = 1/C₁ + 1/C₂, so C_eq is less than either capacitance and the energy is smaller. E.g. two 2 µF capacitors on 10 V: parallel 4 µF gives 200 µJ, series 1 µF gives 50 µJ.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 16.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-S14",
+   "ch": 17,
+   "sec": "17.10",
+   "page": 112,
+   "diff": "easy",
+   "q": "What impact does resistance have on capacitance?",
+   "ans": "Resistance does not change the capacitance, which depends only on plate area, separation and dielectric (C = ε₀εᵣA/d). In an RC circuit the resistance controls how fast the capacitor charges or discharges: the time constant τ = RC, so a larger R makes charging and discharging slower.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-S15",
+   "ch": 17,
+   "sec": "17.10",
+   "page": 112,
+   "diff": "easy",
+   "q": "Why are RC circuits used in timing circuits?",
+   "ans": "A capacitor charges or discharges through a resistor at a definite rate fixed by the time constant τ = RC (it reaches 63% of its final charge in one τ). Choosing R and C gives a fixed, adjustable time delay, so RC circuits are used for timers, flashers, wipers and oscillators.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-S16",
+   "ch": 17,
+   "sec": "17.1",
+   "page": 112,
+   "diff": "easy",
+   "q": "Define rms values of voltage and current with their phasor diagrams.",
+   "ans": "The rms value of an alternating current (voltage) is the steady direct current (voltage) that produces the same heat in a resistor in the same time: I_rms = I₀/√2 = 0.707 I₀ and V_rms = V₀/√2. On a phasor diagram V and I are rotating vectors of lengths V₀ and I₀ turning at angular speed ω; their projections give the instantaneous values, and for a resistor the two phasors lie along the same line (in phase).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 17.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-S17",
+   "ch": 17,
+   "sec": "17.12",
+   "page": 112,
+   "diff": "medium",
+   "q": "When the frequency is at \"off resonance\" in an LCR-series circuit, the voltages across the inductor and capacitor can be significantly larger than the source voltage. Justify.",
+   "ans": "V_L = IX_L and V_C = IX_C are 180° out of phase, so they partly cancel: the source voltage is V = √(V_R² + (V_L − V_C)²). Only the difference V_L − V_C must be less than V, so each of V_L and V_C alone can be much larger than V when X_L and X_C are large compared with R and the current is large, i.e. at and near resonance (at exact resonance V_L = V_C = QV).",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 17.4"
+  },
+  {
+   "id": "P12-C18-S12",
+   "ch": 18,
+   "sec": "18.5",
+   "page": 130,
+   "diff": "easy",
+   "q": "When does light behave as a wave and when does it behave as consisting of particles?",
+   "ans": "Light behaves as a wave while it travels and spreads, as in interference, diffraction and polarization. It behaves as particles (photons of energy hf) when it interacts with matter and exchanges energy, as in the photoelectric effect, Compton effect and pair production. It never shows both natures in the same experiment.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S13",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 130,
+   "diff": "easy",
+   "q": "Name two possible spectral line series in the spectrum of atomic hydrogen. In which region of the electromagnetic spectrum does each lie?",
+   "ans": "Lyman series (transitions to n = 1) lies in the ultraviolet region; Balmer series (transitions to n = 2) lies in the visible region. (Also Paschen, n = 3, Brackett, n = 4, and Pfund, n = 5, in the infrared.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S14",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 130,
+   "diff": "easy",
+   "q": "What is meant by Compton shift, and on which factors does it depend?",
+   "ans": "Compton shift is the increase in wavelength of X-rays scattered by free electrons: Δλ = λ′ − λ = (h/m₀c)(1 − cos θ). It depends only on the scattering angle θ (zero at 0°, maximum 2h/m₀c = 4.85 pm at 180°) and on the rest mass of the scattering particle; it does not depend on the incident wavelength or the target material.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 18.10",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S15",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 130,
+   "diff": "medium",
+   "q": "Why do solids give rise to a continuous spectrum while hot vapours emit a line spectrum?",
+   "ans": "In a solid the atoms are packed closely and interact strongly, so their energy levels spread into wide, overlapping bands; transitions between them can have any energy, giving all wavelengths (a continuous spectrum). In a hot vapour the atoms are far apart and almost free, so each keeps its own sharp discrete energy levels; transitions give only definite photon energies hf = E₂ − E₁, i.e. a line spectrum characteristic of the element.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S16",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 131,
+   "diff": "medium",
+   "q": "Why do X-rays have different properties from light even though both originate from the transition of electrons between different energy levels in excited atoms? Describe briefly.",
+   "ans": "Light is emitted when outer (valence) electrons jump between closely spaced outer levels, a few eV apart, so the photons have low energy and long wavelength (~400–700 nm). X-rays are emitted when an inner-shell vacancy (K or L shell) of a heavy atom is filled by an electron from a higher shell; these levels differ by thousands of eV, so the photons have much higher energy (E = hc/λ), very short wavelength (~0.01–10 nm) and great penetrating power.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S17",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 131,
+   "diff": "medium",
+   "q": "Is energy conserved when an atom emits a photon of light? Describe how.",
+   "ans": "Yes. An excited atom drops from a higher level E₂ to a lower level E₁, and the energy lost by the atom is carried away by the photon: hf = E₂ − E₁. The atom's loss of energy equals exactly the photon's energy (apart from a negligible recoil energy), so total energy is conserved.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S18",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 131,
+   "diff": "medium",
+   "q": "How can the spectrum of the hydrogen atom contain many spectral lines when the hydrogen atom contains one electron only?",
+   "ans": "A hydrogen gas sample contains a huge number of atoms. When excited, different atoms have their electron in different higher levels (n = 2, 3, 4, ...) and each electron can return by different jumps, e.g. 3 → 2, 3 → 1, 4 → 2, ... Each jump gives a photon of definite energy hf = Eₙ − Eₘ, so all these transitions together produce many lines (Lyman, Balmer, Paschen series).",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-S19",
+   "ch": 18,
+   "sec": "18.8",
+   "page": 131,
+   "diff": "medium",
+   "q": "What should be the speed of an electron if it is to be confined in a box of the size of the nucleus?",
+   "ans": "Nuclear size Δx ≈ 10⁻¹⁴ m. From Δx Δp ≈ h: Δp ≈ 6.63 × 10⁻³⁴/10⁻¹⁴ = 6.6 × 10⁻²⁰ kg m s⁻¹, so v ≈ Δp/m = 6.6 × 10⁻²⁰/9.11 × 10⁻³¹ ≈ 7 × 10¹⁰ m s⁻¹ (even with ħ/2 it is ~6 × 10⁹ m s⁻¹), greater than the speed of light. Since this is impossible, an electron cannot be confined inside a nucleus.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.6"
+  },
+  {
+   "id": "P12-C18-S20",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 131,
+   "diff": "medium",
+   "q": "An incident X-ray on a metal surface is scattered. What is the wavelength, frequency, energy and speed of the scattered X-ray as compared to the incident X-ray?",
+   "ans": "In Compton scattering the X-ray photon gives part of its energy to an electron. So the scattered X-ray has a longer wavelength (λ′ = λ + (h/m₀c)(1 − cos θ)), lower frequency and lower energy (E = hf) than the incident X-ray, but the same speed c, because all electromagnetic radiation travels at c.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.7"
+  },
+  {
+   "id": "P12-C18-S21",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 131,
+   "diff": "medium",
+   "q": "Why do energy and momentum conservation play a key role in describing the Compton effect?",
+   "ans": "Compton treated the X-ray as a photon of energy hf and momentum h/λ colliding elastically with a free electron, like billiard balls. Applying conservation of energy (hf = hf′ + K.E. of electron) and of momentum along and perpendicular to the incident direction gives Δλ = (h/m₀c)(1 − cos θ), which matched experiment. This success proved that photons carry momentum and behave as particles.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.8"
+  },
+  {
+   "id": "P12-C18-S22",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 131,
+   "diff": "medium",
+   "q": "Describe how a line emission spectrum leads to an understanding of the existence of discrete electron energy levels in atoms.",
+   "ans": "A line spectrum contains only certain sharp wavelengths. Each line means photons of one definite energy E = hc/λ. If electrons could have any energy, the emitted photons would have all energies and the spectrum would be continuous. Since only definite energies appear, the electron must jump between fixed, discrete energy levels with hf = E₂ − E₁; the wavelengths of hydrogen lines fit 1/λ = R_H(1/p² − 1/n²), i.e. levels Eₙ = −13.6/n² eV.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 18.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-S13",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 150,
+   "diff": "easy",
+   "q": "Why is natural uranium said to be a low grade nuclear fuel? Describe briefly.",
+   "ans": "Natural uranium is about 99.3% U-238 and only about 0.7% fissile U-235. U-238 does not fission with slow neutrons and captures many neutrons, so a chain reaction is hard to sustain; the fuel has to be enriched to about 3% U-235 for reactors.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-S14",
+   "ch": 19,
+   "sec": "19.6",
+   "page": 150,
+   "diff": "easy",
+   "q": "Give an application of radioactive tracers in medicine.",
+   "ans": "Iodine-131 is given to a patient and its uptake by the thyroid gland is measured with a detector to diagnose thyroid disorders (Tc-99m is used similarly to image organs; tracers also locate blood clots and tumours).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 19.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-S15",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 150,
+   "diff": "medium",
+   "q": "In what ways is a nuclear power station different from a fossil fuel burning power station called a thermal power plant?",
+   "ans": "Both boil water to drive a steam turbine and generator. A nuclear station gets its heat from controlled fission of U-235 in a reactor (with moderator, control rods and shielding), needs very little fuel, emits no CO₂ or smoke, but produces radioactive waste; a thermal plant burns coal, oil or gas, needs huge amounts of fuel and emits CO₂ and other pollutants.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-S16",
+   "ch": 19,
+   "sec": "19.4",
+   "page": 150,
+   "diff": "medium",
+   "q": "If fusion reactors are developed, what advantages are they likely to have over fission nuclear reactors?",
+   "ans": "Fuel (deuterium from sea water, tritium bred from lithium) is practically unlimited and cheap; energy released per unit mass is larger; the products (helium) are not radioactive, so there is little long-lived waste; a runaway chain reaction is impossible, so they are inherently safer.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.2",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-S17",
+   "ch": 19,
+   "sec": "19.5",
+   "page": 150,
+   "diff": "medium",
+   "q": "A source has an activity of 10 × 10⁴ Bq and a half-life of 20 minutes. What will be the activity of the source after one hour?",
+   "ans": "1 hour = 60 min = 3 half-lives. A = A₀/2³ = (10 × 10⁴ Bq)/8 = 1.25 × 10⁴ Bq.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.4"
+  },
+  {
+   "id": "P12-C19-S18",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 150,
+   "diff": "medium",
+   "q": "Suggest a reason why neutrons are absorbed in the boron rods and the rods become hot as a result of this reaction.",
+   "ans": "Boron-10 has a very large cross-section for capturing slow neutrons (¹⁰B + n → ⁷Li + α). The α-particle and lithium nucleus produced carry kinetic energy (about 2.8 MeV) which they lose by collisions inside the rod, so the rod heats up; the rods therefore also need cooling.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 19.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S10",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 162,
+   "diff": "easy",
+   "q": "Which type of radiation is produced during a PET scan?",
+   "ans": "Gamma radiation: a positron from the tracer (e.g. F-18) annihilates with an electron producing two 0.511 MeV γ-ray photons travelling in opposite directions.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S11",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 163,
+   "diff": "easy",
+   "q": "State one major difference between a CT scan and a standard X-ray image.",
+   "ans": "A standard X-ray gives a single 2-D shadow image in which organs overlap; a CT scan takes X-ray images from many angles and a computer builds cross-sectional slices (and a 3-D image), so overlapping structures are separated.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S12",
+   "ch": 20,
+   "sec": "20.2",
+   "page": 163,
+   "diff": "easy",
+   "q": "What occurs when ultrasound hits the boundary between two tissues?",
+   "ans": "Part of the ultrasound is reflected as an echo and the rest is transmitted; the fraction reflected depends on the difference in acoustic impedance (Z = ρc) of the two tissues. The echo time gives the depth of the boundary.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S13",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 163,
+   "diff": "easy",
+   "q": "What does the abbreviation \"CT\" stand for, and how does it improve imaging?",
+   "ans": "CT stands for Computed Tomography. A rotating X-ray tube and detectors record many projections, and a computer reconstructs thin cross-sectional slices; this removes overlap of organs, shows small density differences of soft tissues and allows 3-D images.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S14",
+   "ch": 20,
+   "sec": "20.3",
+   "page": 163,
+   "diff": "easy",
+   "q": "What do you know about the terms Kα, Kβ, Kγ X-rays?",
+   "ans": "They are characteristic X-ray lines of the K-series: after an electron is knocked out of the K-shell, the vacancy is filled by an electron from the L-shell (Kα), M-shell (Kβ) or N-shell (Kγ), emitting an X-ray photon of energy equal to the energy difference; E(Kγ) > E(Kβ) > E(Kα).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Short 20.8"
+  },
+  {
+   "id": "P12-C20-S15",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 163,
+   "diff": "medium",
+   "q": "What does a time difference in detecting gamma rays at two detectors indicate in a PET scan?",
+   "ans": "The two 511 keV photons travel in opposite directions at speed c; if one reaches its detector Δt earlier, the annihilation point is nearer to that detector by cΔt/2 from the midpoint of the line joining the detectors. So the time difference locates the source along that line (time-of-flight PET).",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 20.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S16",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 163,
+   "diff": "medium",
+   "q": "How does CT scanning reduce the overlapping of organs seen in plain X-rays?",
+   "ans": "A plain X-ray adds up the absorption of all tissues along each ray, so organs overlap in one shadow. CT records X-ray attenuation through a thin slice from hundreds of angles while the tube rotates; a computer reconstructs the attenuation at each point of the slice, so every organ appears in its true position in separate slices without overlap.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 20.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S17",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 163,
+   "diff": "medium",
+   "q": "What could be a possible medical cause of uneven tracer concentration seen in a PET brain scan?",
+   "ans": "The tracer (FDG, a glucose analogue) collects where metabolism is high. A spot of very high uptake may be a tumour or the focus of epileptic activity; areas of low uptake may show damage from a stroke, injury or dementia such as Alzheimer's disease.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 20.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-S18",
+   "ch": 20,
+   "sec": "20.5",
+   "page": 163,
+   "diff": "medium",
+   "q": "What is the purpose of lead collimators in PET gamma-ray detectors?",
+   "ans": "Lead strongly absorbs γ-rays. Collimators (septa) let only γ-rays travelling along the required directions reach each detector and block scattered and stray photons, reducing random and false coincidences and so improving the sharpness and contrast of the image.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 20.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C21-S12",
+   "ch": 21,
+   "sec": "21.3",
+   "page": 181,
+   "diff": "medium",
+   "q": "What is the role of standard candles in determining distances to far away galaxies? Explain why their known luminosity is critical for accurate measurements.",
+   "ans": "A standard candle (e.g. a Cepheid variable or a type Ia supernova) is an object whose luminosity L is known. Measuring its radiant flux F at Earth and using F = L/4πd² gives d = √(L/4πF). Since d depends on L, any error in the assumed luminosity gives a wrong distance, so L must be accurately known (calibrated).",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 21.2"
+  },
+  {
+   "id": "P12-C21-S13",
+   "ch": 21,
+   "sec": "21.7",
+   "page": 181,
+   "diff": "medium",
+   "q": "Why do the lines in the emission or absorption spectra of distant galaxies appear at longer wavelengths than expected, and what does this tell us about their motion?",
+   "ans": "Because the galaxies are moving away from us (and space itself is expanding), the light is Doppler / cosmologically red-shifted: z = Δλ/λ = v/c. The longer wavelengths show the galaxies are receding, and the larger the redshift the faster they recede - evidence for an expanding universe.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 21.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C21-S14",
+   "ch": 21,
+   "sec": "21.11",
+   "page": 181,
+   "diff": "medium",
+   "q": "Describe how energy transfer from the Sun influences global climate patterns. How does the imbalance of solar energy between the equator and the poles affect atmospheric circulation?",
+   "ans": "Solar radiation heats the Earth's surface and drives winds, ocean currents, evaporation and rainfall. The equator receives sunlight nearly vertically (more energy per unit area) while the poles receive slanting rays, so the tropics have an energy surplus and the poles a deficit. Warm air rises at the equator and moves poleward, cold air sinks and returns, forming the Hadley, Ferrel and polar cells; these circulations (with ocean currents) carry heat from the equator to the poles and set global wind and rainfall patterns.",
+   "status": "draft",
+   "ex": true,
+   "exn": "CRQ 21.5",
+   "rem": true
   }
  ],
  "long": [
@@ -3449,7 +5432,9 @@
    "kind": "descriptive",
    "q": "Derive the expression for the pressure exerted by a gas on the walls of its container, P = ⅓ρ<v²>.",
    "ans": "A molecule of mass m moving with vₓ in a cube of side L has momentum change −2mvₓ per collision with a wall and returns after time 2L/vₓ, so force = mvₓ²/L and pressure = mvₓ²/L³. Summing over N molecules: P = (m/L³)(vₓ₁² + vₓ₂² + …) = (Nm/V)<vₓ²>. Random motion gives <vₓ²> = ⅓<v²>, so P = ⅓(Nm/V)<v²> = ⅓ρ<v²>, i.e. PV = ⅓Nm<v²>.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 13.1"
   },
   {
    "id": "P12-C13-LA02",
@@ -3462,7 +5447,9 @@
    "kind": "descriptive",
    "q": "Show that the temperature of an ideal gas is a direct measure of the average translational kinetic energy of its molecules.",
    "ans": "From kinetic theory PV = ⅓Nm<v²> = ⅔N(½m<v²>). The gas law gives PV = Nk_BT. Equating: ⅔N<K.E.> = Nk_BT, so <K.E.> = (3/2)k_BT. The average translational K.E. is proportional to absolute temperature, so temperature measures it directly.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 13.5"
   },
   {
    "id": "P12-C13-LA03",
@@ -3488,7 +5475,9 @@
    "kind": "descriptive",
    "q": "Explain the Boltzmann distribution law on the basis of statistical physics.",
    "ans": "For a large number of molecules, statistical physics uses probability. Molecules can occupy energy levels E₁, E₂, …. The ratio of populations of two levels is N₂/N₁ = e^(−ΔE/k_BT), the Boltzmann factor. The probability of a state falls exponentially with its energy, so more molecules are in lower states; raising T increases the population of higher states. Maxwell–Boltzmann statistics also gives the speed distribution of molecules.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 13.3"
   },
   {
    "id": "P12-C13-LA05",
@@ -3514,7 +5503,9 @@
    "kind": "descriptive",
    "q": "Show that the motion of a mass attached to a horizontal spring is SHM and derive its time period.",
    "ans": "Restoring force F = −kx, so a = −(k/m)x = −ω²x with ω = √(k/m). Acceleration is proportional to displacement and opposite to it, so the motion is SHM. T = 2π/ω = 2π√(m/k), independent of amplitude; f = (1/2π)√(k/m).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 14.1"
   },
   {
    "id": "P12-C14-LA02",
@@ -3527,7 +5518,9 @@
    "kind": "descriptive",
    "q": "Show that the motion of a simple pendulum is SHM for small amplitude and derive its time period.",
    "ans": "Restoring force along the arc = −mg sin θ ≈ −mgθ = −mg x/l for small θ. So a = −(g/l)x = −ω²x with ω = √(g/l). Hence SHM with T = 2π√(l/g), independent of mass and (small) amplitude.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 14.3"
   },
   {
    "id": "P12-C14-LA03",
@@ -3657,7 +5650,9 @@
    "kind": "numerical",
    "q": "Calculate the rms velocity of hydrogen molecules at STP. Density of hydrogen at STP = 8.957 × 10⁻² kg m⁻³ (P = 1.013 × 10⁵ Pa).",
    "ans": "v = √(3P/ρ) = √(3 × 1.013 × 10⁵ / 0.08957) ≈ 1.84 × 10³ m s⁻¹.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 13.1"
   },
   {
    "id": "P12-C13-LB04",
@@ -3670,7 +5665,9 @@
    "kind": "numerical",
    "q": "Find the pressure of oxygen gas at 0 °C if its density is 1.44 kg m⁻³ and rms speed is 456.4 m s⁻¹.",
    "ans": "P = ⅓ρv² = ⅓ × 1.44 × (456.4)² ≈ 1.0 × 10⁵ N m⁻².",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 13.2"
   },
   {
    "id": "P12-C13-LB05",
@@ -3683,7 +5680,9 @@
    "kind": "numerical",
    "q": "At what temperature will the rms speed of gas molecules be three times its value at STP?",
    "ans": "v ∝ √T, so T = 9 × 273 = 2457 K = 2184 °C.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 13.3"
   },
   {
    "id": "P12-C13-LB06",
@@ -3696,7 +5695,9 @@
    "kind": "numerical",
    "q": "A gas at 80 °C has pressure 5 × 10⁻¹⁰ N m⁻². Find the number of molecules per cubic metre. (k_B = 1.38 × 10⁻²³ J K⁻¹)",
    "ans": "n = P/(k_BT) = 5 × 10⁻¹⁰ / (1.38 × 10⁻²³ × 353) ≈ 1.02 × 10¹¹ molecules m⁻³.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 13.4"
   },
   {
    "id": "P12-C13-LB07",
@@ -3800,7 +5801,9 @@
    "kind": "numerical",
    "q": "Coherent light of wavelength 450 nm falls on a pair of slits. On a screen 1.80 m away the distance between dark fringes is 3.90 mm. Find the slit separation.",
    "ans": "d = λL/Δy = 450 × 10⁻⁹ × 1.80 / 3.90 × 10⁻³ ≈ 2.08 × 10⁻⁴ m.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.3"
   },
   {
    "id": "P12-C15-LB02",
@@ -3865,7 +5868,9 @@
    "kind": "descriptive",
    "q": "Derive an expression for the absolute electric potential at a point due to a point charge q.",
    "ans": "Work to bring a unit positive charge from infinity to distance r is found by dividing the path into small steps; in a step from r₂ to r₁ the average field is kq/(r₁r₂), so the work is kq(1/r₁ − 1/r₂). Adding all steps from ∞ to r gives V = kq/r = q/(4πε₀r).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 16.1"
   },
   {
    "id": "P12-C16-LA02",
@@ -3878,7 +5883,9 @@
    "kind": "descriptive",
    "q": "What is a capacitor? Derive the capacitance of a parallel plate capacitor and explain the role of a dielectric.",
    "ans": "Two conductors separated by an insulator storing charge. For plates of area A, separation d, charge Q: E = σ/ε₀ = Q/(ε₀A), V = Ed = Qd/(ε₀A), so C = Q/V = ε₀A/d. A dielectric of constant εᵣ is polarized, reduces the field and raises C to εᵣε₀A/d; it also prevents breakdown and supports the plates.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 16.2"
   },
   {
    "id": "P12-C16-LA03",
@@ -3891,7 +5898,9 @@
    "kind": "descriptive",
    "q": "Determine the electric potential energy stored in a capacitor from the area under the potential–charge graph.",
    "ans": "While charging, V rises linearly with q (V = q/C). Work to add dq is V dq; total work = area under the V–q graph = triangle ½QV. So U = ½QV = ½CV² = Q²/2C. For a parallel plate capacitor this gives energy density ½ε₀εᵣE².",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 16.4"
   },
   {
    "id": "P12-C16-LA04",
@@ -3917,7 +5926,9 @@
    "kind": "descriptive",
    "q": "Describe some uses of capacitors in household appliances.",
    "ans": "Camera flash (stores and quickly releases energy), fans and air conditioners (motor start/run capacitors), power supplies (smoothing), radios and TVs (tuning and filtering), computer memory and keyboards, touch screens.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 16.6"
   },
   {
    "id": "P12-C16-LA06",
@@ -3943,7 +5954,9 @@
    "kind": "descriptive",
    "q": "Explain the behaviour of a capacitor in an AC circuit. Derive the expression for capacitive reactance and show why current leads voltage by 90°.",
    "ans": "With V = V₀ sin ωt across C, q = CV₀ sin ωt and i = dq/dt = ωCV₀ cos ωt = I₀ sin(ωt + 90°). So I₀ = V₀/(1/ωC) and X_C = 1/ωC = 1/(2πfC). The current is maximum when the capacitor is uncharged, so it leads the voltage by 90°; X_C falls as frequency rises (capacitor blocks DC).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 17.1"
   },
   {
    "id": "P12-C17-LA02",
@@ -3956,7 +5969,9 @@
    "kind": "descriptive",
    "q": "Explain the behaviour of an inductor in an AC circuit. Derive the inductive reactance and show why current lags the voltage by 90°.",
    "ans": "With i = I₀ sin ωt, the back emf L di/dt must be balanced by the applied voltage: V = ωLI₀ cos ωt = V₀ sin(ωt + 90°). So V₀/I₀ = ωL: X_L = 2πfL. The voltage leads (current lags) by 90°; average power is zero; X_L increases with frequency.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 17.2"
   },
   {
    "id": "P12-C17-LA03",
@@ -3969,7 +5984,9 @@
    "kind": "descriptive",
    "q": "Explain the RLC series circuit. Find its impedance and the condition for resonance.",
    "ans": "V_R in phase with I, V_L leads I by 90°, V_C lags by 90°. Phasor sum: V = I√(R² + (X_L − X_C)²), so Z = √(R² + (X_L − X_C)²) and tan φ = (X_L − X_C)/R. At resonance X_L = X_C, Z = R (minimum), current is maximum and in phase with V; f₀ = 1/(2π√(LC)). Used in tuning circuits.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 17.6"
   },
   {
    "id": "P12-C17-LA04",
@@ -4021,7 +6038,9 @@
    "kind": "descriptive",
    "q": "What is the photoelectric effect? Describe its experimental arrangement and observations, and explain them using Einstein's photoelectric equation.",
    "ans": "Emission of electrons from a metal when light of suitable frequency falls on it. Setup: evacuated tube with metal cathode and anode, variable potential, ammeter. Observations: no emission below f₀ whatever the intensity; current ∝ intensity; K.E._max (= eV₀) depends on frequency only; emission is instantaneous. Einstein: each photon gives energy hf to one electron, hf = φ + ½mv²_max with φ = hf₀, explaining all observations.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 18.1"
   },
   {
    "id": "P12-C18-LA02",
@@ -4060,7 +6079,9 @@
    "kind": "descriptive",
    "q": "State and explain the uncertainty principle. What is its significance?",
    "ans": "Heisenberg: it is impossible to measure position and momentum simultaneously with unlimited accuracy, Δx Δp ≥ h/2π; similarly ΔE Δt ≥ h/2π. Observing an electron with light of short wavelength (small Δx) gives it a large kick (large Δp). Significance: electrons cannot be inside the nucleus, orbits are replaced by probabilities, it is a basic law of the microscopic world.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 18.5"
   },
   {
    "id": "P12-C18-LA05",
@@ -4086,7 +6107,9 @@
    "kind": "numerical",
    "q": "A particle with charge 0.1 μC starts from rest in a uniform field of 60 N C⁻¹. Find its K.E. after it has moved 2 m.",
    "ans": "K.E. = qEd = 0.1 × 10⁻⁶ × 60 × 2 = 1.2 × 10⁻⁵ J.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.1"
   },
   {
    "id": "P12-C16-LB02",
@@ -4099,7 +6122,9 @@
    "kind": "numerical",
    "q": "Through what potential difference must an electron fall to acquire a speed of 2 × 10⁶ m s⁻¹?",
    "ans": "V = mv²/2e = 9.1 × 10⁻³¹ × 4 × 10¹² / 3.2 × 10⁻¹⁹ ≈ 11.4 V.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.2"
   },
   {
    "id": "P12-C16-LB03",
@@ -4112,7 +6137,9 @@
    "kind": "numerical",
    "q": "V_A − V_B = 84 V and V_C − V_B = 24 V. Find the work done in moving a 40 μC charge from C to A.",
    "ans": "V_A − V_C = 60 V; W = qΔV = 40 × 10⁻⁶ × 60 = 2.4 × 10⁻³ J.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.3"
   },
   {
    "id": "P12-C16-LB04",
@@ -4125,7 +6152,9 @@
    "kind": "numerical",
    "q": "A parallel plate capacitor has capacitance 6 μF with a dielectric. The plate area is 1.2 m² and the separation 9 × 10⁻⁶ m. Find the dielectric constant.",
    "ans": "εᵣ = Cd/(ε₀A) = 6 × 10⁻⁶ × 9 × 10⁻⁶ / (8.85 × 10⁻¹² × 1.2) ≈ 5.1.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.4"
   },
   {
    "id": "P12-C16-LB05",
@@ -4138,7 +6167,9 @@
    "kind": "numerical",
    "q": "A 15 μF capacitor is charged to 300 V. Find the energy stored in it.",
    "ans": "U = ½CV² = ½ × 15 × 10⁻⁶ × 9 × 10⁴ = 0.675 J.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.5"
   },
   {
    "id": "P12-C16-LB06",
@@ -4151,7 +6182,9 @@
    "kind": "numerical",
    "q": "A 3 μF capacitor is charged to 240 V. How many electrons have been transferred from one plate to the other?",
    "ans": "Q = CV = 7.2 × 10⁻⁴ C; n = Q/e = 7.2 × 10⁻⁴ / 1.6 × 10⁻¹⁹ = 4.5 × 10¹⁵.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.7"
   },
   {
    "id": "P12-C16-LB07",
@@ -4177,7 +6210,9 @@
    "kind": "numerical",
    "q": "An alternating current is I = 420 sin(100πt). Find the rms current and the frequency.",
    "ans": "I_rms = 420/√2 ≈ 297 A; ω = 100π → f = 50 Hz.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 17.2"
   },
   {
    "id": "P12-C17-LB02",
@@ -4190,7 +6225,9 @@
    "kind": "numerical",
    "q": "A 50 Hz AC of peak value 1 A flows in the primary of a transformer. If the mutual inductance is 1.5 H, find the mean induced voltage in the secondary.",
    "ans": "In a quarter cycle (T/4 = 5 ms) current changes by 1 A: ε = M ΔI/Δt = 1.5 × 1 / 0.005 = 300 V.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 17.3"
   },
   {
    "id": "P12-C17-LB03",
@@ -4203,7 +6240,9 @@
    "kind": "numerical",
    "q": "A 220 V, 2 kHz AC source is connected across a 10 μF capacitor. Find the reactance and the current.",
    "ans": "X_C = 1/(2π × 2000 × 10⁻⁵) ≈ 7.96 Ω; I = 220/7.96 ≈ 27.6 A.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 17.4"
   },
   {
    "id": "P12-C17-LB04",
@@ -4216,7 +6255,9 @@
    "kind": "numerical",
    "q": "In a coil of inductance 150 mH, the current changes steadily from 50 mA to 30 mA in 164 ms. Find the magnitude and direction of the induced emf.",
    "ans": "ε = L ΔI/Δt = 0.15 × 0.02 / 0.164 ≈ 18.3 mV, in the same direction as the original current (opposing the decrease).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 17.5"
   },
   {
    "id": "P12-C17-LB05",
@@ -4255,7 +6296,9 @@
    "kind": "numerical",
    "q": "A photon has a wavelength of 350 nm. Find its energy in joules and in eV.",
    "ans": "E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ / 3.5 × 10⁻⁷ ≈ 5.68 × 10⁻¹⁹ J = 3.55 eV.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.1"
   },
   {
    "id": "P12-C18-LB02",
@@ -4333,7 +6376,9 @@
    "kind": "descriptive",
    "q": "Define mass defect and binding energy. What information is given by the curve of binding energy per nucleon against nucleon number?",
    "ans": "Mass defect Δm = Zm_p + Nm_n − M; binding energy = Δm c². The curve rises steeply for light nuclei, peaks near A ≈ 56 (Fe, ~8.8 MeV per nucleon) and falls slowly for heavy nuclei. Medium nuclei are most stable; fusion of light nuclei and fission of heavy nuclei both increase BE per nucleon and release energy.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 19.1"
   },
   {
    "id": "P12-C19-LA02",
@@ -4346,7 +6391,9 @@
    "kind": "descriptive",
    "q": "What is nuclear fission? Explain critical mass and the fission chain reaction.",
    "ans": "A heavy nucleus (U-235) absorbs a slow neutron and splits into two medium nuclei plus 2–3 neutrons and ~200 MeV. These neutrons can cause further fissions: a chain reaction. Critical mass is the minimum mass in which, on average, one neutron per fission causes another fission so the reaction is self-sustaining; below it (subcritical) too many neutrons escape; above it (supercritical) the reaction grows rapidly.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 19.2"
   },
   {
    "id": "P12-C19-LA03",
@@ -4372,7 +6419,9 @@
    "kind": "descriptive",
    "q": "What is half-life? Derive the relation between number of half-lives and time, and explain how to calculate remaining and decayed quantity.",
    "ans": "Half-life is the time for half the nuclei to decay. After n half-lives, N = N₀(½)ⁿ with n = t/T½. Decayed amount = N₀ − N = N₀(1 − (½)ⁿ). Activity A = λN decreases the same way; T½ = 0.693/λ.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 19.6"
   },
   {
    "id": "P12-C19-LA05",
@@ -4385,7 +6434,9 @@
    "kind": "descriptive",
    "q": "Explain why very light and very heavy nuclei are unstable and how they can be a source of huge energy.",
    "ans": "Their binding energy per nucleon is less than that of medium nuclei. Heavy nuclei have large Coulomb repulsion between many protons; light nuclei have few nucleons to bind. When heavy nuclei split (fission) or light nuclei combine (fusion), products have higher BE per nucleon; the mass defect appears as large energy (E = Δmc²).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 19.4"
   },
   {
    "id": "P12-C20-LA01",
@@ -4398,7 +6449,9 @@
    "kind": "descriptive",
    "q": "What is the piezoelectric effect? How does it allow a transducer to both emit and detect ultrasound?",
    "ans": "Certain crystals (quartz, PZT) produce a voltage when squeezed or stretched, and change shape when a voltage is applied. An alternating voltage at the crystal's resonant frequency makes it vibrate and emit ultrasound pulses. Returning echoes squeeze the crystal and generate small voltages, which are processed into an image.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 20.1"
   },
   {
    "id": "P12-C20-LA02",
@@ -4411,7 +6464,9 @@
    "kind": "descriptive",
    "q": "Describe how an ultrasound image is created using echoes and reflected sound waves.",
    "ans": "Short pulses from the transducer enter the body through a coupling gel. At each boundary between tissues with different acoustic impedance part of the wave is reflected. The time delay of each echo gives depth (d = vt/2) and its strength gives the nature of the boundary. Sweeping the beam (B-scan) builds a 2-D image of soft tissues; Doppler shifts show blood flow.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 20.2"
   },
   {
    "id": "P12-C20-LA03",
@@ -4424,7 +6479,9 @@
    "kind": "descriptive",
    "q": "Explain how the absorption (attenuation) of X-rays by different tissues creates contrast in the image. Give an example.",
    "ans": "X-ray intensity decreases exponentially through matter; attenuation depends on density, thickness and atomic number. Bone (Ca, high density) absorbs much more than muscle or fat, so less radiation reaches the film behind it and it appears white; air in lungs absorbs little and appears dark. Contrast media (barium meal) make soft organs like the gut visible.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 20.3"
   },
   {
    "id": "P12-C20-LA04",
@@ -4437,7 +6494,9 @@
    "kind": "descriptive",
    "q": "Explain the production of continuous and characteristic X-rays.",
    "ans": "In an X-ray tube electrons accelerated through high V strike a metal target. Continuous X-rays: electrons decelerate in the field of nuclei, emitting a range of photon energies up to eV (λ_min = hc/eV). Characteristic X-rays: an electron knocks out an inner (K) electron; an outer electron falls into the vacancy emitting a photon of definite energy (Kα from L, Kβ from M), giving sharp lines typical of the target.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 20.6"
   },
   {
    "id": "P12-C21-LA01",
@@ -4450,7 +6509,9 @@
    "kind": "descriptive",
    "q": "How does luminosity help astronomers understand stars? How is the inverse-square law used to find how bright a star appears from Earth?",
    "ans": "Luminosity is the total power radiated; it tells the size and temperature of a star (L = 4πr²σT⁴). It spreads over a sphere of area 4πd², so the flux at Earth is F = L/4πd². Example: the Sun, L = 3.8 × 10²⁶ W at 1.5 × 10¹¹ m, gives F ≈ 1.3 × 10³ W m⁻².",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 21.1"
   },
   {
    "id": "P12-C21-LA02",
@@ -4463,7 +6524,9 @@
    "kind": "descriptive",
    "q": "Explain how astronomers use standard candles to measure distances to galaxies. What makes an object suitable as a standard candle?",
    "ans": "A standard candle has a known luminosity L (from its type, e.g. Cepheid period–luminosity relation or type Ia supernova peak brightness). Measure its flux F; then d = √(L/4πF). It must be bright enough to see far away and have a reliably known luminosity.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 21.2"
   },
   {
    "id": "P12-C21-LA03",
@@ -4476,7 +6539,9 @@
    "kind": "descriptive",
    "q": "How does Wien's displacement law help determine the temperature of a star? Explain with an example.",
    "ans": "A star radiates like a blackbody; the wavelength of maximum emission is inversely proportional to temperature: λ_max T = 2.9 × 10⁻³ m K. Measuring λ_max from the spectrum gives T. E.g. λ_max = 500 nm gives T ≈ 5800 K (Sun); blue stars are hotter, red stars cooler.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 21.3"
   },
   {
    "id": "P12-C21-LA04",
@@ -4489,7 +6554,9 @@
    "kind": "descriptive",
    "q": "State the Stefan–Boltzmann law. How can it be used to find a star's luminosity and radius?",
    "ans": "Energy radiated per second per unit area of a blackbody is σT⁴ (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴). For a star L = 4πr²σT⁴. If r and T are known, L follows; if L (from flux and distance) and T (from Wien's law) are known, r = √(L/4πσT⁴).",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 21.4"
   },
   {
    "id": "P12-C21-LA05",
@@ -4502,7 +6569,10 @@
    "kind": "descriptive",
    "q": "Describe Earth's climate system and explain how salinity and thermohaline circulation transport heat from the equator toward the poles.",
    "ans": "The climate system has five interacting parts: atmosphere, hydrosphere, cryosphere, lithosphere and biosphere, exchanging energy and matter. The equator receives more solar energy than the poles. Warm surface water flows poleward, cools and (with salt left behind when sea ice forms) becomes dense and sinks; it spreads along the ocean floor and rises elsewhere—a conveyor belt taking ~1000 years that carries heat to high latitudes.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 21.6",
+   "rem": true
   },
   {
    "id": "P12-C21-LA06",
@@ -4528,7 +6598,9 @@
    "kind": "numerical",
    "q": "Find the mass defect and binding energy of a deuteron (mass 3.3435 × 10⁻²⁷ kg). m_p = 1.6726 × 10⁻²⁷ kg, m_n = 1.6749 × 10⁻²⁷ kg.",
    "ans": "Δm = (1.6726 + 1.6749 − 3.3435) × 10⁻²⁷ = 0.0040 × 10⁻²⁷ kg; BE = Δmc² = 4.0 × 10⁻³⁰ × 9 × 10¹⁶ = 3.6 × 10⁻¹³ J ≈ 2.23 MeV.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 19.1"
   },
   {
    "id": "P12-C19-LB02",
@@ -4541,7 +6613,9 @@
    "kind": "numerical",
    "q": "The decay constant of strontium is 1.99 × 10⁻⁵ s⁻¹. Find its half-life.",
    "ans": "T½ = 0.693/λ = 0.693/1.99 × 10⁻⁵ ≈ 3.48 × 10⁴ s ≈ 9.7 h.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 19.2"
   },
   {
    "id": "P12-C19-LB03",
@@ -4554,7 +6628,9 @@
    "kind": "numerical",
    "q": "The half-life of krypton is 3.16 min. How much of 40 g will be left after 12.64 min?",
    "ans": "n = 12.64/3.16 = 4; left = 40/16 = 2.5 g.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 19.3"
   },
   {
    "id": "P12-C19-LB04",
@@ -4606,7 +6682,9 @@
    "kind": "numerical",
    "q": "An electron jumps from E₁ = −3.5 × 10⁻¹⁹ J to E₂ = −12.0 × 10⁻¹⁹ J. Find the wavelength of the emitted radiation.",
    "ans": "ΔE = 8.5 × 10⁻¹⁹ J; λ = hc/ΔE = 6.63 × 10⁻³⁴ × 3 × 10⁸ / 8.5 × 10⁻¹⁹ ≈ 234 nm.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 20.1"
   },
   {
    "id": "P12-C20-LB02",
@@ -4619,7 +6697,9 @@
    "kind": "numerical",
    "q": "Electrons in an X-ray tube are accelerated through 3000 V. Find the minimum wavelength of the X-rays produced.",
    "ans": "λ_min = hc/eV = 6.63 × 10⁻³⁴ × 3 × 10⁸ / (1.6 × 10⁻¹⁹ × 3000) ≈ 4.14 × 10⁻¹⁰ m.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 20.2"
   },
   {
    "id": "P12-C20-LB03",
@@ -4658,7 +6738,9 @@
    "kind": "numerical",
    "q": "A star radiates a total power of 3.6 × 10²⁶ W. What radiant flux does the Earth receive at 1.5 × 10¹¹ m from it?",
    "ans": "F = L/4πd² = 3.6 × 10²⁶ / (4π × 2.25 × 10²²) ≈ 1.3 × 10³ W m⁻².",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.1"
   },
   {
    "id": "P12-C21-LB02",
@@ -4671,7 +6753,9 @@
    "kind": "numerical",
    "q": "A supernova used as a standard candle has luminosity 1.0 × 10³⁶ W. If the observed flux at Earth is 2.0 × 10⁻¹² W m⁻², find its distance.",
    "ans": "d = √(L/4πF) = √(10³⁶ / (4π × 2 × 10⁻¹²)) ≈ 2.0 × 10²³ m.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.2"
   },
   {
    "id": "P12-C21-LB03",
@@ -4684,7 +6768,9 @@
    "kind": "numerical",
    "q": "The peak wavelength of radiation from a star is 500 nm. Estimate its surface temperature.",
    "ans": "T = 2.9 × 10⁻³ / 500 × 10⁻⁹ ≈ 5800 K.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.3"
   },
   {
    "id": "P12-C21-LB04",
@@ -4697,7 +6783,9 @@
    "kind": "numerical",
    "q": "Calculate the luminosity of a star of radius 7.0 × 10⁸ m and surface temperature 6000 K.",
    "ans": "L = 4πr²σT⁴ = 4π × 4.9 × 10¹⁷ × 5.67 × 10⁻⁸ × 1.296 × 10¹⁵ ≈ 4.5 × 10²⁶ W.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.4"
   },
   {
    "id": "P12-C21-LB05",
@@ -4710,7 +6798,9 @@
    "kind": "numerical",
    "q": "A star emits a total power of 3.9 × 10²⁶ W and has a surface temperature of 5800 K. Estimate its radius.",
    "ans": "r = √(L/4πσT⁴) = √(3.9 × 10²⁶ / (4π × 5.67 × 10⁻⁸ × 1.13 × 10¹⁵)) ≈ 7.0 × 10⁸ m.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.5"
   },
   {
    "id": "P12-C21-LB06",
@@ -4723,7 +6813,854 @@
    "kind": "numerical",
    "q": "A galaxy recedes from the Earth at 2.1 × 10⁷ m s⁻¹. Using H₀ = 70 km s⁻¹ Mpc⁻¹, find its distance.",
    "ans": "d = v/H₀ = 2.1 × 10⁴ km s⁻¹ / 70 = 300 Mpc ≈ 300 × 3.09 × 10²² m ≈ 9.3 × 10²⁴ m.",
-   "status": "draft"
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.8"
+  },
+  {
+   "id": "P12-C13-LA06",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 14,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Write the expression for rms speed, and most probable speed of a gas molecule.",
+   "ans": "Root-mean-square speed: the square root of the mean of the squares of the molecular speeds, v_rms = √<v²> = √[(v₁² + v₂² + ... + v_N²)/N].\nFrom P = ⅓ρ<v²>: v_rms = √(3P/ρ).\nFrom ½m<v²> = (3/2)k_BT: v_rms = √(3k_BT/m) = √(3RT/M), where m is the mass of one molecule, M the molar mass and R = N_A k_B.\nMost probable speed: the speed possessed by the largest number of molecules (the peak of the Maxwell-Boltzmann speed distribution), v_p = √(2k_BT/m) = √(2RT/M).\nMean (average) speed: v_avg = √(8k_BT/πm).\nComparison: v_p : v_avg : v_rms = √2 : √(8/π) : √3 ≈ 1 : 1.13 : 1.22, so v_p < v_avg < v_rms. All three increase as √T and decrease as 1/√M; e.g. at the same temperature hydrogen molecules move 4 times faster than oxygen molecules.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 13.2"
+  },
+  {
+   "id": "P12-C13-LA07",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 14,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the pressure role on the neutron star.",
+   "ans": "A neutron star is the collapsed core (about 10-20 km across, 1.4-3 solar masses) left after a supernova of a massive star. Its enormous gravity tries to crush it further; what holds it up is pressure.\n1. Thermal gas pressure is no longer enough: the core has used up its nuclear fuel.\n2. During the collapse electrons are forced into protons (p + e⁻ → n + ν), so the star is made mostly of neutrons packed to nuclear density (about 10¹⁷ kg m⁻³; a teaspoon has a mass of billions of kilograms).\n3. Neutrons obey the Pauli exclusion principle: no two can occupy the same quantum state. Squeezed together they fill higher and higher momentum states and exert neutron degeneracy pressure, which does not depend on temperature.\n4. Equilibrium: degeneracy pressure (helped by the strong nuclear repulsion at very short range) balances gravity, P_internal = P_gravity (P_g ≈ GM²/R⁴), so the star is stable.\n5. If the mass exceeds about 3 solar masses (the Tolman-Oppenheimer-Volkoff limit), even neutron degeneracy pressure cannot resist gravity and the star collapses into a black hole.\nThe collapse also squeezes the magnetic field lines together, giving rapidly rotating neutron stars (pulsars) very strong fields.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 13.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C13-LA08",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 14,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain stellar evolution in terms of the balance between gravitational pressure and internal pressure, and how stellar mass determines whether a star ends as white dwarf, neutron star or black hole.",
+   "ans": "A star's life is a contest between gravity (pulling matter inward, P_g ≈ GM²/R⁴) and internal pressure (gas and radiation pressure pushing outward).\n1. Birth: a nebula of gas and dust contracts under gravity; contraction heats it into a protostar.\n2. Main sequence: when the core reaches about 10⁷ K, hydrogen fuses into helium. The energy released keeps the internal pressure equal to gravity (hydrostatic equilibrium), so the star is stable for most of its life.\n3. Red giant / supergiant: when core hydrogen runs out, the core contracts and heats, while the outer layers expand and cool. Heavier elements may fuse in the core.\n4. The end depends on the mass:\n(a) Low-mass stars (like the Sun, core below about 1.4 solar masses, the Chandrasekhar limit): the outer layers drift off as a planetary nebula; the core is held up by electron degeneracy pressure and becomes a white dwarf.\n(b) Massive stars (about 8-20 solar masses): the iron core collapses, giving a supernova; electrons and protons combine into neutrons and neutron degeneracy pressure supports the remnant, a neutron star (about 1.4-3 solar masses).\n(c) Very massive stars (remnant above about 3 solar masses): no pressure can stop the collapse; the core becomes a black hole, from which not even light escapes.\nSo the star expands when internal pressure exceeds gravity and contracts when gravity exceeds internal pressure, and its mass decides which pressure (if any) finally stops the collapse.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 13.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-LA06",
+   "ch": 14,
+   "sec": "14.4",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Show that motion of the projection of a particle moving around a circle with constant speed is S.H.M and derive a relation for its instantaneous velocity.",
+   "ans": "Let a particle P move anticlockwise round a circle of radius x₀ with constant angular speed ω, starting on the x-axis. After time t the radius OP makes angle θ = ωt with the x-axis. Let Q be the foot of the perpendicular from P on the diameter (the projection).\nDisplacement: x = OQ = x₀ cos θ = x₀ cos ωt.\nAcceleration: P has centripetal acceleration a_c = ω²x₀ towards O. Its component along the diameter is the acceleration of Q: a = −ω²x₀ cos ωt = −ω²x.\nSince a ∝ −x (proportional to displacement and directed towards the mean position O), the projection Q executes SHM with amplitude x₀, angular frequency ω and period T = 2π/ω.\nInstantaneous velocity: P has speed v₀ = ωx₀ along the tangent. Its component parallel to the diameter is the velocity of Q: v = −v₀ sin θ = −ωx₀ sin ωt. Since sin θ = √(x₀² − x²)/x₀, the magnitude is v = ω√(x₀² − x²).\nAt the mean position (x = 0) v = ωx₀ (maximum); at the extreme positions (x = ±x₀) v = 0.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 14.2",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-LA07",
+   "ch": 14,
+   "sec": "14.7",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Derive expressions for K.E. and P.E. of the mass-spring system executing S.H.M. Also prove that its total energy remains same.",
+   "ans": "Consider a mass m on a spring of constant k, oscillating with amplitude x₀ and angular frequency ω = √(k/m).\nP.E.: the work done to stretch the spring by x against the average force ½kx is P.E. = ½kx².\nK.E.: the velocity at displacement x is v = ω√(x₀² − x²), so K.E. = ½mv² = ½mω²(x₀² − x²) = ½k(x₀² − x²) (using mω² = k).\nTotal energy: E = K.E. + P.E. = ½k(x₀² − x²) + ½kx² = ½kx₀².\nSince k and x₀ are constant, the total energy is the same at every point of the motion (for no friction).\nAt the mean position (x = 0): P.E. = 0, K.E. = ½kx₀² (maximum). At the extreme positions (x = ±x₀): K.E. = 0, P.E. = ½kx₀² (maximum). In between, energy changes from one form to the other; K.E. = P.E. at x = x₀/√2. The total energy is proportional to the square of the amplitude.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 14.4"
+  },
+  {
+   "id": "P12-C14-LA08",
+   "ch": 14,
+   "sec": "14.10",
+   "page": 40,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain resonance. Give some of its advantages and disadvantages.",
+   "ans": "Resonance: when a system is driven by a periodic force whose frequency equals its natural frequency, it absorbs energy most efficiently and oscillates with maximum amplitude. This is resonance. Example: a child on a swing pushed at the swing's natural frequency goes higher and higher; a pendulum of equal length set swinging by another on the same rod (Barton's pendulums).\nThe amplitude at resonance is limited by damping: small damping gives a large, sharp resonance.\nAdvantages (uses): tuning a radio or TV to a station (electrical resonance of an LC circuit); microwave ovens (water molecules absorb energy at their resonant frequency); musical instruments (air columns and strings resonate); magnetic resonance imaging (MRI); quartz crystal oscillators in clocks; swings.\nDisadvantages (dangers): bridges can collapse if wind or marching feet drive them at their natural frequency (Tacoma Narrows bridge, 1940), so soldiers break step on bridges; machines and buildings can vibrate destructively (earthquakes); glass can shatter at a resonant sound; loose parts of vehicles rattle at certain speeds.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 14.5"
+  },
+  {
+   "id": "P12-C14-LA09",
+   "ch": 14,
+   "sec": "14.5",
+   "page": 41,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Discuss physical significance of phase in simple harmonic motion, and explain how does it relate to timing and synchronization of oscillation?",
+   "ans": "In SHM x = x₀ sin(ωt + φ). The angle θ = ωt + φ is the phase; φ is the initial phase (phase constant) at t = 0.\nSignificance: the phase gives, at any instant, the complete state of the oscillation: displacement x = x₀ sin θ, velocity v = ωx₀ cos θ and direction of motion. E.g. θ = 0: at the mean position moving outward; θ = π/2: at the positive extreme, at rest; θ = π: at the mean position moving the other way. One complete oscillation corresponds to a phase change of 2π.\nTiming: phase changes uniformly with time, θ = ωt + φ, so a phase of 2π corresponds to one period T; a phase difference Δφ corresponds to a time difference Δt = (Δφ/2π)T. Thus phase is a measure of where in its cycle an oscillator is, i.e. of timing.\nSynchronization: two oscillators of the same frequency are in phase (Δφ = 0, 2π, ...) when they reach the same position in the same direction at the same time; they are out of phase (Δφ = π) when they move opposite to each other. Keeping a constant phase difference keeps oscillators synchronized: e.g. pendulum clocks, the AC generators of a power grid, coherent light sources for interference, resonance (driving force in step with the motion) and the two pendulums in Barton's experiment.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 14.6"
+  },
+  {
+   "id": "P12-C13-LB08",
+   "ch": 13,
+   "sec": "13.4",
+   "page": 14,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "The temperature and pressure in the Sun's atmosphere are 2.00 × 10⁶ K and 0.0300 Pa respectively. Calculate the rms speed of free electrons (mass of the electron = 9.11 × 10⁻³¹ kg). (k_B = 1.38 × 10⁻²³ J K⁻¹)",
+   "ans": "v_rms = √(3k_BT/m) (the pressure is not needed)\n= √(3 × 1.38 × 10⁻²³ J K⁻¹ × 2.00 × 10⁶ K / 9.11 × 10⁻³¹ kg)\n= √(9.09 × 10¹³) m s⁻¹ = 9.5 × 10⁶ m s⁻¹.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 13.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C13-LB09",
+   "ch": 13,
+   "sec": "13.6",
+   "page": 14,
+   "diff": "hard",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A star has a mass enclosed within radius r equal to 2.0 × 10³⁰ kg, density 1500 kg m⁻³ and radius 7.0 × 10⁸ m. Calculate the gravitational force inside the star. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "ans": "Gravitational force on a mass m at radius r inside the star: F = GM(r)m/r², with M(r) = (4/3)πr³ρ, so F = (4/3)πGρr·m.\nUsing the density: F/m = (4/3) × 3.14 × 6.67 × 10⁻¹¹ × 1500 × 7.0 × 10⁸ = 2.93 × 10² N kg⁻¹, i.e. F ≈ 2.9 × 10² m N (book: 2.94 × 10² N on mass m).\nUsing the given mass: F/m = GM/r² = 6.67 × 10⁻¹¹ × 2.0 × 10³⁰ / (7.0 × 10⁸)² = 2.7 × 10² N kg⁻¹ (the two data are only roughly consistent).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 13.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-LB07",
+   "ch": 14,
+   "sec": "14.2",
+   "page": 41,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A body is executing S.H.M of amplitude 0.05 m and frequency 10 Hz. Find the value of (a) acceleration (b) velocity.",
+   "ans": "ω = 2πf = 2π × 10 = 62.8 rad s⁻¹.\n(a) Maximum acceleration a = ω²x₀ = (62.8)² × 0.05 = 197 m s⁻².\n(b) Maximum velocity v = ωx₀ = 62.8 × 0.05 = 3.14 m s⁻¹.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 14.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-LB08",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 41,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A mass of 0.5 kg is suspended from a spring. The spring is stretched 0.098 m. Find: (i) the period of oscillation of mass when it is given a small displacement. (ii) frequency of oscillation of spring. (g = 9.8 m s⁻²)",
+   "ans": "k = mg/x = (0.5 × 9.8)/0.098 = 50 N m⁻¹.\n(i) T = 2π√(m/k) = 2π√(0.5/50) = 2π × 0.1 = 0.628 s.\n(ii) f = 1/T = 1/0.628 = 1.59 Hz.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 14.2"
+  },
+  {
+   "id": "P12-C14-LB09",
+   "ch": 14,
+   "sec": "14.7",
+   "page": 41,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A ball of mass 0.5 kg is attached to an elastic spring. The spring is compressed by 10 cm by a force of 45 N. Calculate the energy stored in the spring. What will be the maximum velocity of the ball if the compressing force is suddenly removed?",
+   "ans": "k = F/x = 45/0.10 = 450 N m⁻¹.\nEnergy stored E = ½kx² = ½ × 450 × (0.10)² = 2.25 J.\nAll of it becomes K.E. at the mean position: ½mv² = 2.25 J, so v = √(2 × 2.25/0.5) = √9 = 3 m s⁻¹.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 14.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-LB10",
+   "ch": 14,
+   "sec": "14.7",
+   "page": 41,
+   "diff": "hard",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A 8.0 kg body executes S.H.M with amplitude 30 cm. The restoring force is 60 N, when the displacement is 30 cm. Find: (i) time period (ii) acceleration, speed, K.E. and P.E. when displacement is 12 cm.",
+   "ans": "k = F/x = 60/0.30 = 200 N m⁻¹; ω = √(k/m) = √(200/8.0) = 5 rad s⁻¹.\n(i) T = 2π/ω = 2π/5 = 1.26 s ≈ 1.3 s.\n(ii) At x = 0.12 m: a = kx/m = 200 × 0.12/8.0 = 3.0 m s⁻²;\nv = ω√(x₀² − x²) = 5√(0.09 − 0.0144) = 1.37 m s⁻¹ ≈ 1.4 m s⁻¹;\nK.E. = ½mv² = ½ × 8.0 × 1.89 = 7.6 J;\nP.E. = ½kx² = ½ × 200 × (0.12)² = 1.44 J (total ½kx₀² = 9.0 J).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 14.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C14-LB11",
+   "ch": 14,
+   "sec": "14.3",
+   "page": 41,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "What should be the length of a simple pendulum whose time period is one second? What is its frequency? (g = 9.8 m s⁻²)",
+   "ans": "T = 2π√(l/g), so l = gT²/4π² = 9.8 × 1²/(4 × 3.14²) = 0.248 m ≈ 0.25 m.\nf = 1/T = 1/1 s = 1 Hz.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 14.5"
+  },
+  {
+   "id": "P12-C14-LB12",
+   "ch": 14,
+   "sec": "14.7",
+   "page": 41,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A block of mass 5 kg is dropped from a height of 0.8 m onto a spring of spring constant 1960 N m⁻¹. Find the displacement through which the spring will be compressed. (g = 9.8 m s⁻²)",
+   "ans": "Loss of P.E. of the block = energy stored in the spring.\nNeglecting the small extra fall during compression (book's method): mgh = ½kx², 5 × 9.8 × 0.8 = ½ × 1960 × x², 39.2 = 980x², x = √0.04 = 0.2 m.\nTaking the extra fall x into account: mg(h + x) = ½kx², 980x² − 49x − 39.2 = 0, x = 0.23 m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 14.6"
+  },
+  {
+   "id": "P12-C16-LA07",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 81,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Derive formulae for parallel and series combinations of capacitors.",
+   "ans": "Parallel combination: capacitors C₁, C₂, C₃ are connected between the same two points, so each has the same p.d. V, but the charges differ: Q₁ = C₁V, Q₂ = C₂V, Q₃ = C₃V. Total charge Q = Q₁ + Q₂ + Q₃ = (C₁ + C₂ + C₃)V. For the equivalent capacitor Q = C_eq V, so C_eq = C₁ + C₂ + C₃ (C_eq is larger than the largest capacitance).\nSeries combination: the capacitors are connected end to end. The battery gives +Q to the first plate and -Q to the last; by induction every capacitor carries the same charge Q. The p.d.s add: V = V₁ + V₂ + V₃ = Q/C₁ + Q/C₂ + Q/C₃. For the equivalent capacitor V = Q/C_eq, so 1/C_eq = 1/C₁ + 1/C₂ + 1/C₃ (C_eq is smaller than the smallest capacitance).\nFor n equal capacitors C: parallel C_eq = nC, series C_eq = C/n.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 16.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-LA08",
+   "ch": 16,
+   "sec": "16.8",
+   "page": 81,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the charging and discharging of a capacitor by drawing circuit diagrams and graphs between charge versus time. What is the time constant for a capacitor discharging through a resistor?",
+   "ans": "Charging: a capacitor C, resistor R, battery of emf V₀ and switch are in series. When the switch is closed, current I₀ = V₀/R flows at first; as charge builds up the capacitor p.d. opposes the battery, so the current falls. The charge grows exponentially: q = Q₀(1 - e^(-t/RC)), with Q₀ = CV₀. The q-t graph rises steeply from zero and levels off at Q₀ (reaches 0.63 Q₀ at t = RC).\nDischarging: the charged capacitor is connected across R alone. It drives a current I = V/R which falls as the charge leaks away: q = Q₀e^(-t/RC), I = I₀e^(-t/RC). The q-t graph falls exponentially from Q₀ towards zero (0.37 Q₀ at t = RC, half charge at t½ = 0.69 RC).\nTime constant: τ = RC (ohm × farad = second) is the time in which the charge of a discharging capacitor falls to 1/e ≈ 37% of its initial value. A large RC means slow charging/discharging; a small RC means fast.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 16.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-LB06",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Coherent light of wavelength 500 nm is incident on two very narrow and closely spaced slits. The interference pattern is observed on a very tall screen that is 2.00 m from the slits. Near the centre of the screen the separation between two adjacent interference maxima is 3.53 cm. What is the distance on the screen between the m = 49 and m = 50 maxima?",
+   "ans": "Near the centre Δy = λL/d, so d = λL/Δy = (500 × 10⁻⁹ × 2.00)/0.0353 = 2.83 × 10⁻⁵ m. Far from the centre the small-angle formula fails: sin θₘ = mλ/d and yₘ = L tan θₘ. m = 49: sin θ = 49 × 500 × 10⁻⁹/2.83 × 10⁻⁵ = 0.865, θ = 59.9°, y = 2.00 × tan 59.9° = 3.445 m. m = 50: sin θ = 0.883, θ = 61.9°, y = 3.753 m. Distance = 3.753 - 3.445 ≈ 0.31 m (30.7 cm).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.1"
+  },
+  {
+   "id": "P12-C15-LB07",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Young's experiment is performed with light from excited helium atoms (λ = 502 nm). Fringes are measured carefully on a screen 1.20 m away from the double slit, and the centre of the 20th fringe (not counting the central bright fringe) is found to be 10.6 mm from the centre of the central bright fringe. What is the separation of the two slits?",
+   "ans": "Bright fringe: yₘ = mλL/d, so d = mλL/yₘ = (20 × 502 × 10⁻⁹ × 1.20)/(10.6 × 10⁻³) = 1.14 × 10⁻³ m = 1.14 mm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.2"
+  },
+  {
+   "id": "P12-C15-LB08",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Two slits spaced 0.450 mm apart are placed 75.0 cm from a screen. What is the distance between the second and third dark lines of the interference pattern on the screen when the slits are illuminated with coherent light of wavelength 500 nm?",
+   "ans": "Adjacent dark lines are one fringe spacing apart: Δy = λL/d = (500 × 10⁻⁹ × 0.750)/(0.450 × 10⁻³) = 8.33 × 10⁻⁴ m = 0.833 mm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.4"
+  },
+  {
+   "id": "P12-C15-LB09",
+   "ch": 15,
+   "sec": "15.5",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Two very narrow slits are spaced 1.80 mm apart and are placed 35.0 cm from a screen. What is the distance between the first and second dark lines of the interference pattern when the slits are illuminated with coherent light of wavelength 550 nm?",
+   "ans": "Δy = λL/d = (550 × 10⁻⁹ × 0.350)/(1.80 × 10⁻³) = 1.07 × 10⁻⁴ m = 0.107 mm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-LB10",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Monochromatic light is at normal incidence on a plane transmission grating. The first-order maximum in the interference pattern is at an angle of 11.3°. What is the angular position of the fourth-order maximum?",
+   "ans": "d sin θₙ = nλ, so sin θ₄ = 4 sin θ₁ = 4 × sin 11.3° = 4 × 0.196 = 0.784; θ₄ = sin⁻¹ 0.784 = 51.6°.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C15-LB11",
+   "ch": 15,
+   "sec": "15.8",
+   "page": 56,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "If a diffraction grating produces a third-order bright spot for red light of wavelength 700 nm at 65° from the central maximum, at what angle will the second-order bright spot be for violet light of wavelength 400 nm?",
+   "ans": "Grating spacing: d = nλ/sin θ = (3 × 700 × 10⁻⁹)/sin 65° = 2.32 × 10⁻⁶ m. Violet, n = 2: sin θ = (2 × 400 × 10⁻⁹)/(2.32 × 10⁻⁶) = 0.345; θ = 20.2°.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 15.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-LB08",
+   "ch": 16,
+   "sec": "16.6",
+   "page": 81,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Two capacitors of 2.0 µF and 8.0 µF capacitances are connected in series and a potential difference of 300 volts is applied. Find the charge and potential difference for each capacitor.",
+   "ans": "Series: 1/C = 1/2.0 + 1/8.0 = 5/8, C = 1.6 µF. Charge (same on both): Q = CV = 1.6 × 10⁻⁶ × 300 = 4.8 × 10⁻⁴ C. V₁ = Q/C₁ = 4.8 × 10⁻⁴/2.0 × 10⁻⁶ = 240 V; V₂ = Q/C₂ = 4.8 × 10⁻⁴/8.0 × 10⁻⁶ = 60 V (check: 240 + 60 = 300 V).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-LB09",
+   "ch": 16,
+   "sec": "16.3",
+   "page": 81,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Two positive point charges are held at two points 1.2 m apart. They are then moved towards each other so that their electric potential energy becomes double its previous value. How far apart are they at their new positions?",
+   "ans": "U = kq₁q₂/r, so U ∝ 1/r. U₂ = 2U₁ gives r₂ = r₁/2 = 1.2/2 = 0.6 m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C16-LB10",
+   "ch": 16,
+   "sec": "16.9",
+   "page": 81,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A 100 µF capacitor is initially charged to 8 V. It is allowed to discharge through a 500 Ω resistor. Find the voltage across the capacitor after 0.5 s.",
+   "ans": "RC = 500 × 100 × 10⁻⁶ = 0.05 s. V = V₀e^(-t/RC) = 8 × e^(-0.5/0.05) = 8 × e⁻¹⁰ = 8 × 4.54 × 10⁻⁵ = 3.6 × 10⁻⁴ V.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 16.9",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-LA07",
+   "ch": 17,
+   "sec": "17.13",
+   "page": 112,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define RLC-parallel circuit. Also write its key properties.",
+   "ans": "An RLC-parallel circuit has a resistor R, an inductor L and a capacitor C connected in parallel across the same AC source V = V₀ sin ωt. Key properties: (1) the voltage across each branch is the same; (2) branch currents are I_R = V/R (in phase with V), I_L = V/X_L (lags V by 90°), I_C = V/X_C (leads V by 90°); (3) the total current is the phasor sum I = √(I_R² + (I_C − I_L)²) and the impedance Z = V/I, with 1/Z = √(1/R² + (1/X_C − 1/X_L)²); (4) the phase angle is tan φ = (I_C − I_L)/I_R = R(1/X_C − 1/X_L); (5) at resonance X_L = X_C, f₀ = 1/(2π√(LC)), I_L and I_C cancel, the impedance is maximum (Z = R) and the line current is minimum and in phase with V; so a parallel LC circuit is used as a rejector (tank) circuit in tuning and filter circuits.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 17.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-LA08",
+   "ch": 17,
+   "sec": "17.10",
+   "page": 112,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Find expression for impedance in case of RC and RL-series circuits.",
+   "ans": "Series circuit: the same current I flows through each element, so take I as the reference phasor. RC series: V_R = IR in phase with I, V_C = IX_C lagging I by 90°, X_C = 1/(ωC). V² = V_R² + V_C² = I²(R² + X_C²), so Z = V/I = √(R² + (1/ωC)²); the current leads V by φ = tan⁻¹(X_C/R) = tan⁻¹(1/ωCR). RL series: V_R = IR in phase with I, V_L = IX_L leading I by 90°, X_L = ωL. V² = V_R² + V_L² = I²(R² + X_L²), so Z = √(R² + ω²L²); the current lags V by φ = tan⁻¹(ωL/R). In both, Z is in ohms and P = VI cos φ = I²R (only R consumes power).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 17.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-LA09",
+   "ch": 17,
+   "sec": "17.14",
+   "page": 112,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define full-wave rectification. Draw circuit, input and output signal phasor diagrams to explain how full-wave rectification is achieved by use of full-wave bridge rectifier.",
+   "ans": "Full-wave rectification converts both halves of an AC cycle into current in one direction through the load. Bridge rectifier: four diodes D₁–D₄ form a bridge; AC (from a transformer secondary) is applied to one diagonal and the load R_L to the other. Positive half cycle: D₁ and D₃ are forward biased (D₂, D₄ reverse), current flows through R_L from top to bottom. Negative half cycle: D₂ and D₄ conduct (D₁, D₃ off), and current again flows through R_L from top to bottom. Input: a sine wave; output: a series of positive half-sine pulses with no gaps (pulsating DC of frequency 2f). A capacitor across R_L smooths the output into nearly steady DC. Advantages: no centre-tapped transformer needed, higher efficiency than half-wave rectification.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 17.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-LA06",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 131,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe de Broglie waves associated with material particles and discuss wave-particle duality.",
+   "ans": "De Broglie (1924) proposed that, as light has a dual nature, moving material particles also have a wave nature. A particle of mass m moving with speed v (momentum p = mv) has a wavelength λ = h/p = h/mv (from E = hf = pc for a photon, λ = h/p). For an electron accelerated through V volts, p = √(2meV), so λ = h/√(2meV); for 100 V, λ ≈ 0.12 nm, comparable with atomic spacing. For everyday objects λ is far too small to detect (a 0.1 kg ball at 10 m s⁻¹ has λ ≈ 6.6 × 10⁻³⁴ m). Evidence: Davisson–Germer and G. P. Thomson showed electron diffraction by crystals, matching λ = h/mv; electron microscopes use it. Wave-particle duality: light shows wave nature in interference and diffraction and particle nature in photoelectric and Compton effects; electrons show particle nature (definite charge and mass, tracks) and wave nature (diffraction). Both natures are complementary: a given experiment shows one or the other, never both at once.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 18.2"
+  },
+  {
+   "id": "P12-C18-LA07",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 131,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Explain the appearance and formation of emission and absorption line spectra from excited atoms. How can they be used to identify the presence of various elements in a mixture of vapours?",
+   "ans": "Atoms have discrete energy levels. Emission: when a gas or vapour is excited (by heating or an electric discharge), electrons rise to higher levels and then fall back, emitting photons hf = E₂ − E₁; through a spectrometer these appear as bright coloured lines on a dark background (emission line spectrum). Absorption: when white light passes through a cooler gas, atoms absorb only photons whose energy equals a difference of their levels and jump up; the transmitted spectrum is continuous with dark lines at exactly those wavelengths (absorption spectrum, e.g. Fraunhofer lines in sunlight). The emission and absorption lines of an element are at the same wavelengths. Identification: every element has its own unique set of energy levels and so its own pattern of lines (a 'fingerprint'), e.g. sodium's yellow doublet at 589 nm. The spectrum of a mixture contains the line patterns of all elements present; matching the observed lines with known patterns identifies each element (spectral analysis, used for stars and in industry).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 18.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-LA08",
+   "ch": 18,
+   "sec": "18.6",
+   "page": 131,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe the transmission electron microscope. What are the similarities and differences between an electron microscope and an optical microscope?",
+   "ans": "Principle: fast electrons have a very short de Broglie wavelength λ = h/√(2meV) (~0.005 nm at 50 kV), so the resolving power is far higher than with light. Construction (TEM): an electron gun (heated filament) emits electrons accelerated by a high voltage in an evacuated column; magnetic (or electric) condenser lens focuses the beam onto a very thin specimen; electrons passing through the specimen are focused by the objective lens and the image is magnified by projector lenses onto a fluorescent screen or photographic plate / camera. Similarities with an optical microscope: both use a source, condenser, objective and projector (eyepiece) lenses to form a magnified image, and both have resolution limited by wavelength. Differences: electron beam instead of light; magnetic/electric lenses instead of glass lenses; works in vacuum; specimen must be very thin (or coated); image seen on a screen, not by the eye directly; magnification ~10⁵–10⁶ and resolution ~0.1–0.5 nm compared with ~2000× and ~200 nm for an optical microscope; an electron microscope is expensive and cannot view living specimens.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 18.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-LB07",
+   "ch": 17,
+   "sec": "17.10",
+   "page": 112,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "An AC circuit consisting of a resistance of 20 Ω and a capacitor of capacitance 40 µF is connected to an AC supply of 110 V having frequency 50 Hz. Calculate: (a) the capacitive reactance (b) the current in the circuit (c) the phase between the voltage and current in a capacitive circuit.",
+   "ans": "(a) X_C = 1/(2πfC) = 1/(2π × 50 × 40 × 10⁻⁶) = 79.58 Ω. (b) Z = √(R² + X_C²) = √(20² + 79.58²) = 82.05 Ω; I = V/Z = 110/82.05 = 1.34 A. (c) In a capacitive circuit the current leads the voltage (by 90° or π/2 rad for a pure capacitor).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 17.1",
+   "rem": true
+  },
+  {
+   "id": "P12-C17-LB08",
+   "ch": 17,
+   "sec": "17.7",
+   "page": 113,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A choke coil is needed to operate a lamp at 160 V_rms and 50 Hz. The lamp has a resistance of 5 Ω when running at 10 A_rms. Calculate the inductance of the choke coil.",
+   "ans": "Z = V/I = 160/10 = 16 Ω. With the (resistance-free) choke in series with the lamp: Z² = R² + X_L², so X_L = √(16² − 5²) = √231 = 15.2 Ω. L = X_L/(2πf) = 15.2/(2π × 50) = 0.0484 H = 48.4 mH.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 17.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-LB07",
+   "ch": 18,
+   "sec": "18.7",
+   "page": 131,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A certain atom has a separation in energy of 3 × 10⁻¹⁹ J between two of its energy levels. What frequency photon is required to make the atom change from the lower state to the higher state?",
+   "ans": "hf = ΔE, so f = ΔE/h = 3 × 10⁻¹⁹ J / 6.63 × 10⁻³⁴ J s = 4.5 × 10¹⁴ Hz.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.2",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-LB08",
+   "ch": 18,
+   "sec": "18.1",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "What is the wavelength of a photon with an energy of 10 × 10⁻¹⁹ J?",
+   "ans": "E = hc/λ, so λ = hc/E = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(10 × 10⁻¹⁹) = 1.99 × 10⁻⁷ m (199 nm).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.3"
+  },
+  {
+   "id": "P12-C18-LB09",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Calculate the threshold frequency for sodium metal whose work function is 2.28 eV and the value of h is 6.63 × 10⁻³⁴ J s.",
+   "ans": "φ = 2.28 × 1.6 × 10⁻¹⁹ = 3.65 × 10⁻¹⁹ J. φ = hf₀, so f₀ = φ/h = 3.65 × 10⁻¹⁹/6.63 × 10⁻³⁴ = 5.5 × 10¹⁴ Hz.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.4"
+  },
+  {
+   "id": "P12-C18-LB10",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "What can be the longest wavelength for photoelectric emission from tungsten if its work function is 4.54 eV?",
+   "ans": "λ₀ = hc/φ = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(4.54 × 1.6 × 10⁻¹⁹) = 2.74 × 10⁻⁷ m ≈ 273 nm (hc = 1240 eV nm gives 273 nm).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.5"
+  },
+  {
+   "id": "P12-C18-LB11",
+   "ch": 18,
+   "sec": "18.4",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "An electron is accelerated in an evacuated tube from rest through a potential difference of 550 V. What will be its final momentum? Calculate the wavelength associated with this electron.",
+   "ans": "K.E. = eV = p²/2m, so p = √(2meV) = √(2 × 9.11 × 10⁻³¹ × 1.6 × 10⁻¹⁹ × 550) = 1.27 × 10⁻²³ N s. λ = h/p = 6.63 × 10⁻³⁴/1.266 × 10⁻²³ = 5.24 × 10⁻¹¹ m (the book, rounding p to 1.27 × 10⁻²³, gives 5.22 × 10⁻¹¹ m).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.6"
+  },
+  {
+   "id": "P12-C18-LB12",
+   "ch": 18,
+   "sec": "18.8",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "The position of a free electron is determined with an uncertainty of 10⁻⁷ m. What is the uncertainty in its velocity? What would be the position of the electron after one second?",
+   "ans": "Δx Δp ≥ ħ/2 with Δp = mΔv: Δv = h/(4π m Δx) = 6.63 × 10⁻³⁴/(4π × 9.11 × 10⁻³¹ × 10⁻⁷) = 5.8 × 10² ≈ 6 × 10² m s⁻¹. After 1 s the position is uncertain by Δv × t ≈ 6 × 10² m: the electron could be anywhere within a distance of about 6 × 10² m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.7",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-LB13",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A stationary nickel nucleus of mass 9.95 × 10⁻²⁶ kg emits a photon of energy 1.17 MeV. Find: (i) the wavelength of the photon and its momentum, (ii) the speed of the nucleus after the emission of the photon.",
+   "ans": "E = 1.17 × 10⁶ × 1.6 × 10⁻¹⁹ = 1.87 × 10⁻¹³ J. (i) λ = hc/E = (6.63 × 10⁻³⁴ × 3 × 10⁸)/1.87 × 10⁻¹³ = 1.06 × 10⁻¹² m; p = E/c = h/λ = 6.24 × 10⁻²² N s (book 6.25 × 10⁻²²). (ii) Momentum is conserved (initially zero), so the nucleus recoils with momentum 6.24 × 10⁻²² N s: v = p/M = 6.24 × 10⁻²²/9.95 × 10⁻²⁶ = 6.27 × 10³ m s⁻¹ (book 6.29 × 10³ m s⁻¹).",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.8",
+   "rem": true
+  },
+  {
+   "id": "P12-C18-LB14",
+   "ch": 18,
+   "sec": "18.2",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "The work function of a metal is 3.5 eV. Light of wavelength 450 nm is incident on the surface. Find out whether electrons will be emitted from the surface by the photoelectric effect.",
+   "ans": "Photon energy E = hc/λ = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(450 × 10⁻⁹) = 4.42 × 10⁻¹⁹ J = 2.76 eV. Since 2.76 eV < φ = 3.5 eV, no electrons will be emitted.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.9"
+  },
+  {
+   "id": "P12-C18-LB15",
+   "ch": 18,
+   "sec": "18.3",
+   "page": 132,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A 90 keV X-ray photon is fired at a carbon target and Compton scattering occurs. Find the wavelength of the incident photon and the wavelength of the scattered photon for scattering angles of (a) 30° (b) 60°.",
+   "ans": "λ = hc/E = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(90 × 10³ × 1.6 × 10⁻¹⁹) = 1.38 × 10⁻¹¹ m = 13.8 pm. Δλ = (h/m₀c)(1 − cos θ) with h/m₀c = 2.43 pm. (a) θ = 30°: Δλ = 2.43 × 0.134 = 0.33 pm, λ′ = 14.1 pm. (b) θ = 60°: Δλ = 2.43 × 0.5 = 1.21 pm, λ′ = 15.0 pm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 18.10"
+  },
+  {
+   "id": "P12-C19-LA06",
+   "ch": 19,
+   "sec": "19.3",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Describe a nuclear power reactor with its components and their functions.",
+   "ans": "A nuclear reactor produces heat by a controlled fission chain reaction. Components: (1) Fuel rods - enriched uranium (about 3% U-235) or plutonium; fission releases about 200 MeV per nucleus plus 2-3 neutrons. (2) Moderator - graphite, heavy or ordinary water; slows fast neutrons to thermal energies so that they cause further fission. (3) Control rods - cadmium or boron; absorb neutrons; lowered or raised to keep exactly one neutron per fission causing a new fission (controlled chain reaction, k = 1). (4) Coolant - water, heavy water or CO₂ gas; carries heat from the core to a heat exchanger where water is boiled to steam. (5) Heat exchanger, turbine and generator - steam drives the turbine which turns the generator; steam is condensed and recycled. (6) Shielding - thick concrete and steel absorb neutrons and γ-rays and protect workers. Radioactive spent fuel is stored safely.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 19.3",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-LA07",
+   "ch": 19,
+   "sec": "19.6",
+   "page": 150,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What are radioactive tracers? Give some applications in medical diagnostics and treatment.",
+   "ans": "A radioactive tracer is a radioisotope (usually a γ-emitter of short half-life) mixed with or attached to a substance so that the path, location or concentration of that substance can be followed with a detector (GM counter, gamma camera), because a radioisotope behaves chemically like the stable isotope. Diagnostics: I-131 uptake shows thyroid function; Tc-99m (6 h half-life) is used to image bone, heart, brain, kidneys and liver; Na-24 in blood locates clots and blockages; F-18 (as FDG) is used in PET scans to find tumours. Treatment: I-131 in larger doses destroys overactive or cancerous thyroid tissue; Co-60 γ-rays (radiotherapy) kill cancer cells; P-32 treats some blood disorders; radioactive seeds are implanted in tumours (brachytherapy). Doses are kept low and half-lives short to limit harm.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 19.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-LA05",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 163,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Compare CT and conventional X-ray imaging with respect to image clarity and diagnostic value.",
+   "ans": "Conventional X-ray: X-rays pass once through the body onto film or a digital detector giving one 2-D shadow image; all structures along a ray overlap; good for bones (high contrast) and chest, but soft tissues of similar density are hard to tell apart; quick, cheap, low dose. CT: a rotating X-ray tube and detector ring take many projections; a computer reconstructs thin cross-sectional slices and 3-D images; no overlap, much better contrast resolution (small density differences of soft tissue, e.g. brain, liver, tumours, bleeding), exact position and size of a lesion can be measured; can be enhanced with contrast media. Drawbacks of CT: higher radiation dose, costly equipment, longer procedure. So CT has higher clarity and diagnostic value for complex internal injuries and soft-tissue disease, while plain X-ray is preferred for simple fractures and routine chest checks.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 20.4",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-LA06",
+   "ch": 20,
+   "sec": "20.4",
+   "page": 163,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "Define tomography and explain how CT scanning creates 3D images using 2D slices.",
+   "ans": "Tomography is imaging of the body section by section (slices) using a penetrating wave. In CT, the patient lies on a couch inside a gantry; a thin fan-shaped X-ray beam from a tube rotating around the patient passes through one slice and the transmitted intensity is measured by a ring of detectors at many angles. The attenuation along each ray is recorded; a computer divides the slice into small elements (voxels/pixels) and, by back-projection, calculates the attenuation coefficient of each element, displaying it as a grey level - a 2-D cross-sectional image. The couch is then moved (or moves continuously in spiral CT) and many consecutive slices are taken. The computer stacks these 2-D slices to build a 3-D image that can be rotated and viewed from any direction.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 20.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C21-LA07",
+   "ch": 21,
+   "sec": "21.7",
+   "page": 181,
+   "diff": "medium",
+   "part": "a",
+   "marks": 5,
+   "kind": "descriptive",
+   "q": "What is redshift, and how does the shifting of spectral lines support the idea that the universe is expanding? Explain using the redshift formula and describe how this leads to Hubble's law and the Big Bang Theory.",
+   "ans": "Redshift is the increase in wavelength of light from a receding source; spectral lines of known elements (e.g. hydrogen 656 nm) appear shifted towards the red end. Redshift z = Δλ/λ₀ = (λ_observed − λ₀)/λ₀ ≈ v/c for v ≪ c, so the recession speed v = zc. Observations show the spectra of almost all distant galaxies are red-shifted, i.e. they are moving away from us in every direction. Hubble (1929) found that the recession speed is proportional to distance: v = H₀d (H₀ ≈ 70 km s⁻¹ Mpc⁻¹); this is Hubble's law. Galaxies far away recede faster, which is what happens if space itself is stretching uniformly - the universe is expanding. Running the expansion backwards, all matter was once together in an extremely hot, dense state; the universe began with the Big Bang about 1/H₀ ≈ 13.8 billion years ago. (Supported also by the cosmic microwave background radiation.) Example: a line at 656 nm seen at 700 nm gives z = 0.067, v ≈ 2.0 × 10⁷ m s⁻¹, d = v/H₀ ≈ 290 Mpc.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Comprehensive 21.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-LB07",
+   "ch": 19,
+   "sec": "19.5",
+   "page": 151,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "An alpha particle has an energy of 5.56 MeV when released from a radium atom. Determine its velocity. (mass of alpha particle = 6.64 × 10⁻²⁷ kg)",
+   "ans": "E = 5.56 MeV = 5.56 × 10⁶ × 1.6 × 10⁻¹⁹ = 8.90 × 10⁻¹³ J. ½mv² = E ⇒ v = √(2E/m) = √(2 × 8.90 × 10⁻¹³ / 6.64 × 10⁻²⁷) = √(2.68 × 10¹⁴) = 1.64 × 10⁷ m s⁻¹. (The book prints 1.68 × 10⁷ m s⁻¹.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 19.5",
+   "rem": true
+  },
+  {
+   "id": "P12-C19-LB08",
+   "ch": 19,
+   "sec": "19.1",
+   "page": 151,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Find the energy released during the nuclear reaction: ⁷₃Li + ¹₁H → 2 ⁴₂He. Mass of ⁴₂He = 4.00388 u, ¹₁H = 1.00814 u and ⁷₃Li = 7.01823 u.",
+   "ans": "Mass before = 7.01823 + 1.00814 = 8.02637 u; mass after = 2 × 4.00388 = 8.00776 u. Δm = 0.01861 u. Energy released E = Δm × 931 MeV = 0.01861 × 931 = 17.3 MeV. (The book prints 19.2 MeV, which does not follow from the given masses.)",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 19.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C20-LB05",
+   "ch": 20,
+   "sec": "20.3",
+   "page": 164,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "The wavelength of Kα X-ray from copper is 1.377 × 10⁻¹⁰ m. What is the energy difference between the two levels from which this transition results?",
+   "ans": "ΔE = hc/λ = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(1.377 × 10⁻¹⁰) = 1.44 × 10⁻¹⁵ J = 1.44 × 10⁻¹⁵/1.6 × 10⁻¹⁹ eV = 9.03 × 10³ eV = 9.03 keV.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 20.3"
+  },
+  {
+   "id": "P12-C20-LB06",
+   "ch": 20,
+   "sec": "20.3",
+   "page": 164,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A tungsten target is struck by electrons that have been accelerated from rest through 40 kV potential difference. Find the shortest wavelength of the bremsstrahlung radiation emitted.",
+   "ans": "eV = hc/λ_min ⇒ λ_min = hc/eV = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(1.6 × 10⁻¹⁹ × 40 × 10³) = 3.1 × 10⁻¹¹ m = 0.31 × 10⁻¹⁰ m.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 20.4"
+  },
+  {
+   "id": "P12-C21-LB07",
+   "ch": 21,
+   "sec": "21.7",
+   "page": 182,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "A spectral line that normally appears at 656 nm is observed from a distant galaxy at 700 nm. Calculate the redshift of the galaxy.",
+   "ans": "z = (λ − λ₀)/λ₀ = (700 − 656)/656 = 44/656 = 0.067 (no unit; the book prints 0.067 m). The galaxy recedes at v ≈ zc = 2.0 × 10⁷ m s⁻¹.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.6",
+   "rem": true
+  },
+  {
+   "id": "P12-C21-LB08",
+   "ch": 21,
+   "sec": "21.7",
+   "page": 182,
+   "diff": "medium",
+   "part": "b",
+   "marks": 3,
+   "kind": "numerical",
+   "q": "Light from a galaxy is redshifted, showing a shift value of 0.1. Determine the speed at which the galaxy is receding from the Earth.",
+   "ans": "z = v/c ⇒ v = zc = 0.1 × 3 × 10⁸ m s⁻¹ = 3 × 10⁷ m s⁻¹ = 30,000 km s⁻¹.",
+   "status": "draft",
+   "ex": true,
+   "exn": "Numerical 21.7",
+   "rem": true
   }
  ]
 }

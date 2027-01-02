@@ -102,7 +102,9 @@ SUBJECTS = {
                         long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     # Class 12 (2nd year): new PECTAA book 2026; chapters numbered 13-21
     "physics12": dict(subject="physics", cls=12, prefix="P12", textbook="PECTAA 2026, English medium",
-                      drafts=["scripts/drafts/physics12_ch13_15.py", "scripts/drafts/physics12_ch16_18.py", "scripts/drafts/physics12_ch19_21.py"],
+                      drafts=["scripts/drafts/physics12_ch13_15.py", "scripts/drafts/physics12_ch16_18.py", "scripts/drafts/physics12_ch19_21.py",
+                              "scripts/drafts/physics12_exercise_a.py", "scripts/drafts/physics12_exercise_b.py",
+                              "scripts/drafts/physics12_exercise_c.py", "scripts/drafts/physics12_exercise_d.py"],
                       long_marks={"a": 5, "b": 3}, long_kind={"a": "descriptive", "b": "numerical"}, oldpapers=None),
     "mathematics12": dict(subject="mathematics", cls=12, prefix="M12", textbook="PECTAA 2026, English medium",
                           drafts=["scripts/drafts/math12_ch1_6.py", "scripts/drafts/math12_ch7_11.py"],
