@@ -298,7 +298,7 @@ ITEMS = [
    ["H₂", "CO", "CO₂", "CH₄"], 2,
    "2RCOOH + Na₂CO₃ → 2RCOONa + H₂O + CO₂ (effervescence)."),
  M(23, 5, 113, "23.1", "Which type of alcohols produces aldehydes?",
-   ["Primary", "Secondary", "Tertiary", "both a and b"], 0,
+   ["Primary", "Secondary", "Tertiary", "both primary and secondary"], 0,
    "Mild oxidation of a primary alcohol (RCH₂OH) gives an aldehyde (RCHO)."),
  M(23, 6, 113, "23.3.1", "The hybridization of the oxygen of the carbonyl group is:",
    ["sp", "sp²", "sp³", "dsp²"], 1,

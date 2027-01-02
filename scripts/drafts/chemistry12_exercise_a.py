@@ -294,7 +294,7 @@ ITEMS = [
    ["Pentan-1-ol", "Pentan-2-ol", "2,2-dimethylpropan-1-ol", "2-methylbutan-2-ol"], 1,
    "In pentan-2-ol, C-2 carries four different groups (H, OH, CH₃, C₃H₇); none of the others has a chiral carbon."),
  M(19, 7, 54, "19.9", "In what ways could two compounds of molecular formula C₂H₂Br₂ be related to each other?",
-   ["optical isomers", "cis-trans isomers", "constitutional isomers", "both b and c"], 3,
+   ["optical isomers", "cis-trans isomers", "constitutional isomers", "both cis-trans and constitutional isomers"], 3,
    "1,1-dibromoethene and 1,2-dibromoethene are constitutional isomers; cis- and trans-1,2-dibromoethene are cis-trans isomers."),
  M(19, 8, 54, "19.9", "Which of following shows cis-trans isomerism?", ["1-butene", "propene", "2-butene", "1,1-dichloro ethene"], 2,
    "In but-2-ene each double-bond carbon carries two different groups (H and CH₃)."),
