@@ -22,7 +22,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FAQS = [
-  { q: "Is the paper generator free?", a: "Yes. You can build a full board-pattern paper for any board, class and subject and preview it for free. One paper a day is free to download as PDF or Word." },
+  { q: "Is the paper generator free?", a: "Yes. You can build a full board-pattern paper for any board, class and subject and preview it for free. Two papers a day are free to download as PDF or Word." },
   { q: "Which boards, classes and subjects are supported?", a: "Punjab, Federal, Sindh, KPK and Balochistan boards plus PCTB middle school, covering Class 6 to 12 across all major subjects, each following the official 2027 syllabus and the real marks distribution." },
   { q: "Can I make my own paper and a chapter test?", a: "Yes. Choose whole-book, selected chapters or specific topics, and the generator builds a board-pattern paper, a model paper, or a chapter-wise or half-book test with the correct marks." },
   { q: "Where do the questions come from?", a: "Questions are written in our own words from the official textbooks, and old board questions are typed from the printed past papers. Nothing is copied from other websites." },
