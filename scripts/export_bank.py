@@ -122,7 +122,7 @@ SUBJECTS = {
                        long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     # Class 12 Pakistan Studies: whole 8-mark long questions (exercise questions), stored as part "a"; no part "b"
     "pakstudies12": dict(subject="pakstudies", cls=12, prefix="PS12", textbook="PECTAA Mutalia-e-Pakistan 12 (2026), Urdu medium (questions in English, Urdu wording in the Urdu file)",
-                         drafts=["scripts/drafts/pakstudies12.py"],
+                         drafts=["scripts/drafts/pakstudies12.py", "scripts/drafts/pakstudies12_exercise.py"],
                          ex_mcq={1: 8, 2: 10, 4: 5, 5: 10},
                          long_marks={"a": 8, "b": 8}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     "computer11": dict(subject="computer", cls=11, prefix="CS11", textbook="PECTAA 2025 (Computer Science & Entrepreneurship), English medium",
@@ -215,7 +215,7 @@ def export(name, cfg):
         raise SystemExit(f"DUP text not found in the bank: {sorted(set(same) - used)[:3]}")
     for d in drafts:
         for q in d["MCQ"]:
-            if "ex_mcq" in cfg and count[(q["ch"], "M")] >= cfg["ex_mcq"][q["ch"]]:
+            if "ex_mcq" in cfg and not q.get("ex") and count[(q["ch"], "M")] >= cfg["ex_mcq"].get(q["ch"], 0):
                 continue  # text MCQ, not in the book exercise: the board sets MCQs from the exercise only
             order = list(range(4))
             rng.shuffle(order)
