@@ -78,7 +78,10 @@
 .cm-school p.cm-small { font-size: calc(9.5pt * var(--fit)); color: #3b4a42; }
 .cm-meta { display: flex; justify-content: space-between; margin-top: calc(6mm * var(--fit)); padding-top: calc(5.5mm * var(--fit)); border-top: .4mm solid var(--accent2); font-size: calc(10.5pt * var(--fit)); }
 .cm-meta .cm-date { margin-inline-start: auto; }
-.cm-title { text-align: center; margin: calc(13mm * var(--fit)) 0 calc(11mm * var(--fit)); }
+/* ".cm-sheet" in front so the site-wide ".pbsite h2" rule (margin 0, a font size that changes with
+   the window width) does not win: the gap above and below the heading stays the same on screen,
+   in print and in the PDF. */
+.cm-sheet .cm-title { text-align: center; margin: calc(8mm * var(--fit)) 0 calc(7mm * var(--fit)); font-size: calc(12.5pt * var(--fit)); line-height: 1; letter-spacing: normal; text-wrap: nowrap; }
 /* The certificate's name: big and tall so it reads clearly, always on one line (the component
    shrinks it a little if the longer "School Leaving Certificate" would not fit the width). */
 .cm-title span { display: inline-block; max-width: 100%; box-sizing: border-box; white-space: nowrap; font-family: "Cinzel", "Libre Baskerville", serif; font-weight: 700; font-size: calc(26pt * var(--fit)); line-height: 1.25; color: #fff; background: var(--accent); padding: calc(4mm * var(--fit)) 10mm; border-radius: 2.5mm; letter-spacing: 1px; }
