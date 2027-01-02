@@ -204,6 +204,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
   const sheet = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
   const schoolH1 = useRef<HTMLHeadingElement>(null);
+  const titleEl = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     try {
@@ -247,6 +248,13 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
       h.style.fontSize = "";
       const base = parseFloat(getComputedStyle(h).fontSize);
       for (let k = 1; k > 0.45 && h.scrollWidth > h.clientWidth + 1; k -= 0.03) h.style.fontSize = `${base * k}px`;
+    }
+    // Same for the certificate's name (the heading in the coloured band).
+    const t = titleEl.current;
+    if (t) {
+      t.style.fontSize = "";
+      const base = parseFloat(getComputedStyle(t).fontSize);
+      for (let k = 1; k > 0.6 && t.scrollWidth > t.clientWidth + 1; k -= 0.02) t.style.fontSize = `${base * k}px`;
     }
     setFit(f);
   }, [st, wmm, hmm, fontTick]);
@@ -630,7 +638,7 @@ export function CertificateMaker({ initial }: { initial?: Partial<State> } = {})
                   {st.show.certNo && <span>{L("Certificate No.", "سرٹیفکیٹ نمبر")}: {V(st.certNo, 22)}</span>}
                   {st.show.issueDate && <span className="cm-date">{L("Date", "تاریخ")}: {V(fmtDate(st.issueDate, st.lang), 26)}</span>}
                 </div>
-                <h2 className="cm-title"><span>{title}</span></h2>
+                <h2 className="cm-title"><span ref={titleEl}>{title}</span></h2>
                 <div className={`cm-text ${st.photo && st.show.photo ? "has-photo" : ""}`}>
                   {st.photo && st.show.photo && (
                     // eslint-disable-next-line @next/next/no-img-element

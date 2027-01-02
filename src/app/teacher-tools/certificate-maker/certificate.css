@@ -79,7 +79,9 @@
 .cm-meta { display: flex; justify-content: space-between; margin-top: calc(6mm * var(--fit)); padding-top: calc(5.5mm * var(--fit)); border-top: .4mm solid var(--accent2); font-size: calc(10.5pt * var(--fit)); }
 .cm-meta .cm-date { margin-inline-start: auto; }
 .cm-title { text-align: center; margin: calc(13mm * var(--fit)) 0 calc(11mm * var(--fit)); }
-.cm-title span { display: inline-block; font-family: "Cinzel", "Libre Baskerville", serif; font-size: calc(20pt * var(--fit)); color: #fff; background: var(--accent); padding: 2.5mm 9mm; border-radius: 2mm; letter-spacing: 1px; }
+/* The certificate's name: big and tall so it reads clearly, always on one line (the component
+   shrinks it a little if the longer "School Leaving Certificate" would not fit the width). */
+.cm-title span { display: inline-block; max-width: 100%; box-sizing: border-box; white-space: nowrap; font-family: "Cinzel", "Libre Baskerville", serif; font-weight: 700; font-size: calc(26pt * var(--fit)); line-height: 1.25; color: #fff; background: var(--accent); padding: calc(4mm * var(--fit)) 10mm; border-radius: 2.5mm; letter-spacing: 1px; }
 .cm-sheet.frame-simple .cm-title span { background: #fff; color: #111; border: .5mm solid #111; }
 .cm-text { flex: 1 1 auto; text-align: justify; text-justify: inter-word; text-align-last: start; line-height: 2.05; hyphens: none; }
 .cm-text p { margin: 0 0 calc(4mm * var(--fit)); }
@@ -109,7 +111,7 @@
 /* Urdu: right to left, Nastaliq. */
 .cm-sheet.rtl .cm-body { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; font-size: calc(13.5pt * var(--fit)); }
 .cm-sheet.rtl .cm-school h1, .cm-sheet.rtl .cm-title span { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; letter-spacing: 0; line-height: 1.9; }
-.cm-sheet.rtl .cm-title span { padding: 0 9mm 1.5mm; }
+.cm-sheet.rtl .cm-title span { padding: calc(1mm * var(--fit)) 10mm calc(3mm * var(--fit)); }
 .cm-sheet.rtl .cm-text { line-height: 2.5; }
 .cm-sheet.rtl .cm-border::before { left: auto; right: 4mm; border-right: .8mm solid var(--accent2); border-left: 0; }
 .cm-sheet.rtl .cm-border::after { right: auto; left: 4mm; border-left: .8mm solid var(--accent2); border-right: 0; }

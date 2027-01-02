@@ -115,7 +115,7 @@ export default async function SubjectPage({
           <h3>
             Generate a {label} paper now
           </h3>
-          <p>Full board pattern, fresh questions every time. 1 free paper every day.</p>
+          <p>Full board pattern, fresh questions every time. 2 free papers every day.</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
             <Link href={genHref} className="btn-primary btn-lg">
               Create {label} Paper →

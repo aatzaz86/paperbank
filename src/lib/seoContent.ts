@@ -152,7 +152,7 @@ export function subjectFaqs(
   faqs.push({
     q: `How can I generate a ${b.name} ${classTitle(cls)} ${label} model paper for free?`,
     a: `Open the PaperBank generator, choose ${b.name}, ${classTitle(cls)} and ${label}, then click generate. ` +
-      `You can make one paper free every day, download it as a PDF or Word file, or print it directly.`,
+      `You can make two papers free every day, download them as PDF or Word files, or print them directly.`,
   });
 
   faqs.push({
