@@ -94,7 +94,9 @@ SUBJECTS = {
                       drafts=["scripts/drafts/bio11_ch1_6.py", "scripts/drafts/bio11_ch8_12.py"],
                       long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     "chemistry11": dict(subject="chemistry", cls=11, prefix="C11", textbook="PECTAA 1st edition 2025, English medium",
-                        drafts=["scripts/drafts/chem11_ch1_7.py", "scripts/drafts/chem11_ch8_14.py"],
+                        drafts=["scripts/drafts/chem11_ch1_7.py", "scripts/drafts/chem11_ch8_14.py",
+                                "scripts/drafts/chemistry11_exercise_a.py", "scripts/drafts/chemistry11_exercise_b.py",
+                                "scripts/drafts/chemistry11_exercise_c.py", "scripts/drafts/chemistry11_exercise_d.py"],
                         long_marks={"a": 4, "b": 4}, long_kind={"a": "descriptive", "b": "descriptive"}, oldpapers=None),
     # Class 12 (2nd year): new PECTAA book 2026; chapters numbered 13-21
     "physics12": dict(subject="physics", cls=12, prefix="P12", textbook="PECTAA 2026, English medium",
@@ -197,6 +199,7 @@ def export(name, cfg):
         used.add(q["q"])
         return dict(q, ex=True, exn=x["exn"], rem=x["rem"], board=[])
     for d in drafts:
+        d["MCQ"] = [ex_same(q) for q in d["MCQ"]]
         d["SHORT"] = [ex_same(q) for q in d["SHORT"]]
         d["LONG_A"] = [ex_same(q) for q in d["LONG_A"]]
         d["LONG_B"] = [ex_same(q) for q in d["LONG_B"]]

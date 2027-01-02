@@ -182,7 +182,7 @@ SHORT = [
  S(12, "12.5", 269, "medium", "Write the reactions of photochemical smog formation.", "NO₂ + sunlight → NO + O; O + O₂ → O₃; hydrocarbons + O₃/O → radicals that convert NO to NO₂; NO₂ + RCO-OO· → PAN."),
  S(12, "12.6", 270, "medium", "What is the construction and function of a catalytic converter?", "A steel case in the exhaust with a ceramic honeycomb coated with Pt, Pd and Rh. It converts CO to CO₂, unburnt hydrocarbons to CO₂ + H₂O and NOx to N₂."),
  S(12, "12.8", 272, "medium", "Why is sulfur quite unreactive at room temperature?", "It exists as stable S₈ ring molecules with strong S-S bonds; on heating the rings break and sulfur becomes reactive."),
- S(12, "12.9", 273, "medium", "Which are the most stable oxidation states of sulfur in water at pH 0 and pH 14?", "At both pH 0 and pH 14 the +6 state (HSO₄⁻/SO₄²⁻ and SO₄²⁻) is the most stable."),
+ S(12, "12.9", 273, "medium", "Which are the most stable oxidation states of sulfur in water at pH 0 and pH 14?", "At pH 0 (acid) the −2 state, H₂S, is the most stable; at pH 14 (base) the +6 state, SO₄²⁻, is the most stable."),
  S(12, "12.10", 274, "medium", "How does sulfur react with halogens?", "On heating, S with Cl₂ forms S₂Cl₂ and SCl₂; with F₂ forms SF₆; it does not react directly with iodine."),
  S(12, "12.11", 275, "easy", "What is the role of sulfur in the vulcanization of rubber?", "Sulfur forms cross-links (-S-S- bridges) between rubber chains, making rubber harder, elastic, less sticky and heat resistant."),
  S(12, "12.11", 275, "medium", "What is the composition of gunpowder and its combustion reaction?", "KNO₃ (75%), charcoal (15%) and sulfur (10%). 2KNO₃ + S + 3C → K₂S + N₂ + 3CO₂; large volume of hot gases causes explosion."),
